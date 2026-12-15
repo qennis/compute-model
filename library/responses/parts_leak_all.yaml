@@ -1,0 +1,11 @@
+# D-RS-FADE-06m: the all-parts leakage pin. A labelled PARTS-CUT SENSITIVITY, not a fade state: every
+# part cut on every lever at scenario.cut_effectiveness.part's row low (leakage at its high; the draws' 5th percentile is 0.335, the
+# median 0.665); spare-part pools as drawn. It was the state parts_stocked before 06m (06k: its whole effect was this pin). Never drawn
+# or averaged. Tier assumptions: reach F all / O none (the strict per-row map, D-RS-FADE-06k, 06l, 06m), coupling on F.
+id: parts_leak_all
+kind: response
+label: "All-parts leakage pin (every part cut at its effectiveness row low), a parts-cut sensitivity at the reach headline tiers, not a fade state"
+status: stub
+sources: [D-RS-FADE-06k, D-RS-FADE-06m]
+hits: {}
+model_flags: {fade_form: reach, parts_supply: leak_all}

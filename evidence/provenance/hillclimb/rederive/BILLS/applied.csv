@@ -1,0 +1,12 @@
+param_id,before,after,status,why
+nonfab.smuggled.reach.NDAA,0|0.25|0.5,0|0.25|0.5,applied,new
+nonfab.smuggled.csa_lag_q,2|2.33|6.33,2|2.33|6.33,applied,new
+nonfab.licensed.reach.NDAA,0|0|0.1,0|0|0.1,applied,new
+nonfab.licensed.reach,0.9|1|1,0.9|1|1,applied,keep
+nonfab.smuggled.reach,0.1|0.3|0.6,0.1|0.3|0.6,applied,keep
+nonfab.rented.reach,0|0.05|0.2,0|0.05|0.2,applied,keep
+scenario.import_reach,0|0.4|0.85,0|0.4|0.85,applied,keep
+nonfab.stockpile.share,0|0.1|0.5,0|0.1|0.5,applied,keep
+flag:ndaa.package_arms,,,not applied: no such parameter,
+flag:affiliates_rule.baseline,,,not applied: no such parameter,
+flag:overwatch.h20_coverage,,,not applied: no such parameter,

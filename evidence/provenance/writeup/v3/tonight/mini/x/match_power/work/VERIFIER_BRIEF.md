@@ -1,0 +1,7 @@
+# Verifier instructions (shared)
+Working folder: ~/scraper/match_power. Skim MACMINI_BRIEF.md for context/rules. You did NOT collect these claims; be independent and adversarial.
+For your assigned work/claims_<CODE>.csv:
+- For every claim: open sources/<claim_id>.txt and check the quote appears verbatim (allow whitespace/hyphenation differences). For a sample of at least 1/3 of A/B claims (all A claims if feasible), re-open the live URL (WebFetch or the helper: python3 -I /private/tmp/claude-501/-Users-chinatalk-scraper-match-power/4abfe18d-bc5b-4530-887d-e41cf99f257b/scratchpad/fetch_source.py <out> <url> -- save re-fetches to work/verify/<claim_id>.txt, never overwrite sources/).
+- Check: value/low/high match the quote and unit; date/as_of right; grade appropriate (A primary recent specific; B credible secondary citing primary; C weak/old/inferred; D judgement); pre-2025 flagged; derivations arithmetic correct; quote_en faithful.
+- Set verifier_status to accepted / corrected / rejected and write verifier_notes (what you checked; what you changed). If corrected, fix the fields in place and say what changed. Do not add new claims except: if a claim is wrong and you find the right figure, add a new row with id PW-<CODE>-V01.. and supersedes=<old id>.
+- Write the updated file to work/claims_<CODE>_verified.csv (same header, python csv module). Append a section to work/verify_log_<CODE>.md: counts by status, notable problems, sources re-opened, and whether notes_<CODE>.md proposed ranges still hold given your corrections.

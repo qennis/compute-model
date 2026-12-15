@@ -1,0 +1,16 @@
+row,capture_id,check,where,result
+QS-DR-038-l1,C-83798d416343004a,PASS,p.4,kept
+QS-FR-015-l1,C-c56ef91c3295e3af,FAIL,,loses the attachment: flagged
+QS-FR-016-l1,C-123222a2c9a93e3a,PASS,p.2,kept
+QS-FR-024-l1,C-eee6234901316f6b,PASS,p.30,kept
+QS-FR-037-l1,C-8ce53b501cae3d30,FAIL,,loses the attachment: flagged
+QS-RT-020-l1,C-cad78f485082bfc7,PASS,p.11,kept
+QS-RW-024-l1,C-59d35d2f988ffb42,PASS,p.14,kept
+QS-USS-034-l1,C-794d2b4cf3c0dd46,PASS,raw HTML (tags and meta included),kept
+QS-FR-010-l2,C-d39cfe7e87e2d438,PASS,p.4,kept
+QS-DR-033-l2,C-0c56afd73d773b87,PASS,p.1,kept
+QS-RW-001-l2,C-0c56afd73d773b87,PASS,p.2,kept
+QS-SP-010-l3,C-b406c2b688d9d77d,PASS,html:main,kept
+QS-SP-011-l3,C-b406c2b688d9d77d,PASS,html:main,kept
+QS-CTS-022-l2,C-df630100dedc8a1e,FAIL,,already detached (round 4); probes only
+QS-CTS-023-l2,C-df630100dedc8a1e,FAIL,,already detached (round 4); probes only

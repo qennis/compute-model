@@ -1,0 +1,13 @@
+# Restructure grid (D-RS-GRID-11; D-RS-INT-FADE item 2): the no-service-fade COMPANION of the fade_discrete
+# slice. D-RS-INT-FADE requires every presentation of fade_discrete to show the no-fade figure beside it; the grid's horizons hold q16
+# and q28 (q24 is not in the catalogue), so the companion is written at every horizon of the same combos. model.service_mode none:
+# Western tools do not fade without OEM service (the configs' service_as_spec / spec_v1 setting; with every fade mechanism off the
+# decomposition equals it exactly, D-RS-INT-FADECARD). A reference for reading fade_discrete, not a response China chooses and not a
+# scenario: never the headline, never averaged with it.
+id: fade_none
+kind: response
+label: "No service fade (reference beside the fade_discrete slice; not a response or a scenario)"
+status: example
+sources: [D-RS-INT-FADE, D-RS-INT-FADECARD]
+hits: {}
+model_flags: {service_mode: none}

@@ -1,0 +1,631 @@
+entry,paired,config,series,draws,quarters,bit_for_bit,max_abs_diff,p50_q16,sample
+match_s4281,R0,phase6.allied[M],delay_china_installed,1000,31,True,0.0,8.490518694120903,s1_n1000
+match_s4281,R0,phase6.allied[M],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_s4281,R0,phase6.allied[M],relative_installed,1000,31,True,0.0,8.490518694120903,s1_n1000
+match_s4281,R0,phase6.allied[M],delay_china_used_trend,1000,31,True,0.0,3.468057752506051,s1_n1000
+match_s4281,R0,phase6.allied[M],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_s4281,R0,phase6.allied[M],relative_used_trend,1000,31,True,0.0,3.468057752506051,s1_n1000
+match_s4281,R0,phase6.allied[M],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281,R0,phase6.allied[M],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281,R0,phase6.allied[M],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281,retal_tc,phase6.allied[M],delay_china_installed,1000,31,True,0.0,8.490518694120903,s1_n1000
+match_s4281,retal_tc,phase6.allied[M],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_s4281,retal_tc,phase6.allied[M],relative_installed,1000,31,True,0.0,8.329196700974581,s1_n1000
+match_s4281,retal_tc,phase6.allied[M],delay_china_used_trend,1000,31,True,0.0,3.468057752506051,s1_n1000
+match_s4281,retal_tc,phase6.allied[M],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_s4281,retal_tc,phase6.allied[M],relative_used_trend,1000,31,True,0.0,3.4404188182688573,s1_n1000
+match_s4281,retal_tc,phase6.allied[M],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281,retal_tc,phase6.allied[M],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281,retal_tc,phase6.allied[M],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_adopt,R0,phase6.allied[S4281],delay_china_installed,1000,31,True,0.0,4.650805716493057,s1_n1000
+match_s4281_adopt,R0,phase6.allied[S4281],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_adopt,R0,phase6.allied[S4281],relative_installed,1000,31,True,0.0,4.650805716493057,s1_n1000
+match_s4281_adopt,R0,phase6.allied[S4281],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_adopt,R0,phase6.allied[S4281],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_adopt,R0,phase6.allied[S4281],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_adopt,R0,phase6.allied[S4281],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_adopt,R0,phase6.allied[S4281],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_adopt,R0,phase6.allied[S4281],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_adopt,retal_tc,phase6.allied[S4281],delay_china_installed,1000,31,True,0.0,4.650805716493057,s1_n1000
+match_s4281_adopt,retal_tc,phase6.allied[S4281],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_adopt,retal_tc,phase6.allied[S4281],relative_installed,1000,31,True,0.0,4.505444630091796,s1_n1000
+match_s4281_adopt,retal_tc,phase6.allied[S4281],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_adopt,retal_tc,phase6.allied[S4281],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_adopt,retal_tc,phase6.allied[S4281],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_adopt,retal_tc,phase6.allied[S4281],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_adopt,retal_tc,phase6.allied[S4281],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_adopt,retal_tc,phase6.allied[S4281],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_chips,R0,phase6.allied[M+chips],delay_china_installed,1000,31,True,0.0,10.349993577054324,s1_n1000
+match_s4281_chips,R0,phase6.allied[M+chips],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_chips,R0,phase6.allied[M+chips],relative_installed,1000,31,True,0.0,10.349993577054324,s1_n1000
+match_s4281_chips,R0,phase6.allied[M+chips],delay_china_used_trend,1000,31,True,0.0,5.408656635434598,s1_n1000
+match_s4281_chips,R0,phase6.allied[M+chips],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_chips,R0,phase6.allied[M+chips],relative_used_trend,1000,31,True,0.0,5.408656635434598,s1_n1000
+match_s4281_chips,R0,phase6.allied[M+chips],delay_china_used_flat,1000,31,True,0.0,0.6227550499864067,s1_n1000
+match_s4281_chips,R0,phase6.allied[M+chips],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_chips,R0,phase6.allied[M+chips],relative_used_flat,1000,31,True,0.0,0.6227550499864067,s1_n1000
+match_s4281_chips,retal_tc,phase6.allied[M+chips],delay_china_installed,1000,31,True,0.0,10.349993577054324,s1_n1000
+match_s4281_chips,retal_tc,phase6.allied[M+chips],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_chips,retal_tc,phase6.allied[M+chips],relative_installed,1000,31,True,0.0,10.219241660555348,s1_n1000
+match_s4281_chips,retal_tc,phase6.allied[M+chips],delay_china_used_trend,1000,31,True,0.0,5.408656635434598,s1_n1000
+match_s4281_chips,retal_tc,phase6.allied[M+chips],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_chips,retal_tc,phase6.allied[M+chips],relative_used_trend,1000,31,True,0.0,5.370591064416163,s1_n1000
+match_s4281_chips,retal_tc,phase6.allied[M+chips],delay_china_used_flat,1000,31,True,0.0,0.6227550499864067,s1_n1000
+match_s4281_chips,retal_tc,phase6.allied[M+chips],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_chips,retal_tc,phase6.allied[M+chips],relative_used_flat,1000,31,True,0.0,0.4585170081447254,s1_n1000
+match_s4281_jpresist,R0,phase6.allied[M+JPresist],delay_china_installed,1000,31,True,0.0,8.490518694120903,s1_n1000
+match_s4281_jpresist,R0,phase6.allied[M+JPresist],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_jpresist,R0,phase6.allied[M+JPresist],relative_installed,1000,31,True,0.0,8.490518694120903,s1_n1000
+match_s4281_jpresist,R0,phase6.allied[M+JPresist],delay_china_used_trend,1000,31,True,0.0,3.468057752506051,s1_n1000
+match_s4281_jpresist,R0,phase6.allied[M+JPresist],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_jpresist,R0,phase6.allied[M+JPresist],relative_used_trend,1000,31,True,0.0,3.468057752506051,s1_n1000
+match_s4281_jpresist,R0,phase6.allied[M+JPresist],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_jpresist,R0,phase6.allied[M+JPresist],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_jpresist,R0,phase6.allied[M+JPresist],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_jpresist,retal_tc,phase6.allied[M+JPresist],delay_china_installed,1000,31,True,0.0,8.490518694120903,s1_n1000
+match_s4281_jpresist,retal_tc,phase6.allied[M+JPresist],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_jpresist,retal_tc,phase6.allied[M+JPresist],relative_installed,1000,31,True,0.0,8.329196700974581,s1_n1000
+match_s4281_jpresist,retal_tc,phase6.allied[M+JPresist],delay_china_used_trend,1000,31,True,0.0,3.468057752506051,s1_n1000
+match_s4281_jpresist,retal_tc,phase6.allied[M+JPresist],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_jpresist,retal_tc,phase6.allied[M+JPresist],relative_used_trend,1000,31,True,0.0,3.4404188182688573,s1_n1000
+match_s4281_jpresist,retal_tc,phase6.allied[M+JPresist],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_jpresist,retal_tc,phase6.allied[M+JPresist],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_s4281_jpresist,retal_tc,phase6.allied[M+JPresist],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_conc_impl,R0,phase6.allied[M+conc-impl],delay_china_installed,1000,31,True,0.0,5.24148264819897,s1_n1000
+match_conc_impl,R0,phase6.allied[M+conc-impl],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_conc_impl,R0,phase6.allied[M+conc-impl],relative_installed,1000,31,True,0.0,5.24148264819897,s1_n1000
+match_conc_impl,R0,phase6.allied[M+conc-impl],delay_china_used_trend,1000,31,True,0.0,0.2425028877580706,s1_n1000
+match_conc_impl,R0,phase6.allied[M+conc-impl],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_conc_impl,R0,phase6.allied[M+conc-impl],relative_used_trend,1000,31,True,0.0,0.2425028877580706,s1_n1000
+match_conc_impl,R0,phase6.allied[M+conc-impl],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_conc_impl,R0,phase6.allied[M+conc-impl],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_conc_impl,R0,phase6.allied[M+conc-impl],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_conc_impl,retal_tc,phase6.allied[M+conc-impl],delay_china_installed,1000,31,True,0.0,5.24148264819897,s1_n1000
+match_conc_impl,retal_tc,phase6.allied[M+conc-impl],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_conc_impl,retal_tc,phase6.allied[M+conc-impl],relative_installed,1000,31,True,0.0,5.1083999650794905,s1_n1000
+match_conc_impl,retal_tc,phase6.allied[M+conc-impl],delay_china_used_trend,1000,31,True,0.0,0.2425028877580706,s1_n1000
+match_conc_impl,retal_tc,phase6.allied[M+conc-impl],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_conc_impl,retal_tc,phase6.allied[M+conc-impl],relative_used_trend,1000,31,True,0.0,0.15079642636516333,s1_n1000
+match_conc_impl,retal_tc,phase6.allied[M+conc-impl],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_conc_impl,retal_tc,phase6.allied[M+conc-impl],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_conc_impl,retal_tc,phase6.allied[M+conc-impl],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_conc_chips,R0,phase6.allied[M+conc-chips],delay_china_installed,1000,31,True,0.0,8.325525331353512,s1_n1000
+match_conc_chips,R0,phase6.allied[M+conc-chips],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_conc_chips,R0,phase6.allied[M+conc-chips],relative_installed,1000,31,True,0.0,8.325525331353512,s1_n1000
+match_conc_chips,R0,phase6.allied[M+conc-chips],delay_china_used_trend,1000,31,True,0.0,3.2761537998637316,s1_n1000
+match_conc_chips,R0,phase6.allied[M+conc-chips],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_conc_chips,R0,phase6.allied[M+conc-chips],relative_used_trend,1000,31,True,0.0,3.2761537998637316,s1_n1000
+match_conc_chips,R0,phase6.allied[M+conc-chips],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_conc_chips,R0,phase6.allied[M+conc-chips],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_conc_chips,R0,phase6.allied[M+conc-chips],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_conc_chips,retal_tc,phase6.allied[M+conc-chips],delay_china_installed,1000,31,True,0.0,8.325525331353512,s1_n1000
+match_conc_chips,retal_tc,phase6.allied[M+conc-chips],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_conc_chips,retal_tc,phase6.allied[M+conc-chips],relative_installed,1000,31,True,0.0,8.175540625994616,s1_n1000
+match_conc_chips,retal_tc,phase6.allied[M+conc-chips],delay_china_used_trend,1000,31,True,0.0,3.2761537998637316,s1_n1000
+match_conc_chips,retal_tc,phase6.allied[M+conc-chips],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_conc_chips,retal_tc,phase6.allied[M+conc-chips],relative_used_trend,1000,31,True,0.0,3.2181480666882836,s1_n1000
+match_conc_chips,retal_tc,phase6.allied[M+conc-chips],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_conc_chips,retal_tc,phase6.allied[M+conc-chips],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_conc_chips,retal_tc,phase6.allied[M+conc-chips],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold,R0,phase6.allied[M-fold],delay_china_installed,1000,31,True,0.0,7.711275611155236,s1_n1000
+match_fold,R0,phase6.allied[M-fold],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_fold,R0,phase6.allied[M-fold],relative_installed,1000,31,True,0.0,7.711275611155236,s1_n1000
+match_fold,R0,phase6.allied[M-fold],delay_china_used_trend,1000,31,True,0.0,2.8003885640705253,s1_n1000
+match_fold,R0,phase6.allied[M-fold],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_fold,R0,phase6.allied[M-fold],relative_used_trend,1000,31,True,0.0,2.8003885640705253,s1_n1000
+match_fold,R0,phase6.allied[M-fold],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold,R0,phase6.allied[M-fold],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold,R0,phase6.allied[M-fold],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold,retal_tc,phase6.allied[M-fold],delay_china_installed,1000,31,True,0.0,7.711275611155236,s1_n1000
+match_fold,retal_tc,phase6.allied[M-fold],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_fold,retal_tc,phase6.allied[M-fold],relative_installed,1000,31,True,0.0,7.569869754337404,s1_n1000
+match_fold,retal_tc,phase6.allied[M-fold],delay_china_used_trend,1000,31,True,0.0,2.8003885640705253,s1_n1000
+match_fold,retal_tc,phase6.allied[M-fold],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_fold,retal_tc,phase6.allied[M-fold],relative_used_trend,1000,31,True,0.0,2.7574652967813353,s1_n1000
+match_fold,retal_tc,phase6.allied[M-fold],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold,retal_tc,phase6.allied[M-fold],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold,retal_tc,phase6.allied[M-fold],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_allies,R0,phase6.allied[M-fold-allies],delay_china_installed,1000,31,True,0.0,6.500100016460152,s1_n1000
+match_fold_allies,R0,phase6.allied[M-fold-allies],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_fold_allies,R0,phase6.allied[M-fold-allies],relative_installed,1000,31,True,0.0,6.500100016460152,s1_n1000
+match_fold_allies,R0,phase6.allied[M-fold-allies],delay_china_used_trend,1000,31,True,0.0,1.6252651199274286,s1_n1000
+match_fold_allies,R0,phase6.allied[M-fold-allies],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_fold_allies,R0,phase6.allied[M-fold-allies],relative_used_trend,1000,31,True,0.0,1.6252651199274286,s1_n1000
+match_fold_allies,R0,phase6.allied[M-fold-allies],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_allies,R0,phase6.allied[M-fold-allies],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_allies,R0,phase6.allied[M-fold-allies],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_allies,retal_tc,phase6.allied[M-fold-allies],delay_china_installed,1000,31,True,0.0,6.500100016460152,s1_n1000
+match_fold_allies,retal_tc,phase6.allied[M-fold-allies],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_fold_allies,retal_tc,phase6.allied[M-fold-allies],relative_installed,1000,31,True,0.0,6.404717234453278,s1_n1000
+match_fold_allies,retal_tc,phase6.allied[M-fold-allies],delay_china_used_trend,1000,31,True,0.0,1.6252651199274286,s1_n1000
+match_fold_allies,retal_tc,phase6.allied[M-fold-allies],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_fold_allies,retal_tc,phase6.allied[M-fold-allies],relative_used_trend,1000,31,True,0.0,1.5724149124328726,s1_n1000
+match_fold_allies,retal_tc,phase6.allied[M-fold-allies],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_allies,retal_tc,phase6.allied[M-fold-allies],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_allies,retal_tc,phase6.allied[M-fold-allies],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_p4,R0,phase6.allied[M-fold-p4],delay_china_installed,1000,31,True,0.0,6.770213763061996,s1_n1000
+match_fold_p4,R0,phase6.allied[M-fold-p4],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_fold_p4,R0,phase6.allied[M-fold-p4],relative_installed,1000,31,True,0.0,6.770213763061996,s1_n1000
+match_fold_p4,R0,phase6.allied[M-fold-p4],delay_china_used_trend,1000,31,True,0.0,1.911820887704943,s1_n1000
+match_fold_p4,R0,phase6.allied[M-fold-p4],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_fold_p4,R0,phase6.allied[M-fold-p4],relative_used_trend,1000,31,True,0.0,1.911820887704943,s1_n1000
+match_fold_p4,R0,phase6.allied[M-fold-p4],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_p4,R0,phase6.allied[M-fold-p4],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_p4,R0,phase6.allied[M-fold-p4],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_p4,retal_tc,phase6.allied[M-fold-p4],delay_china_installed,1000,31,True,0.0,6.770213763061996,s1_n1000
+match_fold_p4,retal_tc,phase6.allied[M-fold-p4],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_fold_p4,retal_tc,phase6.allied[M-fold-p4],relative_installed,1000,31,True,0.0,6.653111710359628,s1_n1000
+match_fold_p4,retal_tc,phase6.allied[M-fold-p4],delay_china_used_trend,1000,31,True,0.0,1.911820887704943,s1_n1000
+match_fold_p4,retal_tc,phase6.allied[M-fold-p4],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_fold_p4,retal_tc,phase6.allied[M-fold-p4],relative_used_trend,1000,31,True,0.0,1.8882158579456618,s1_n1000
+match_fold_p4,retal_tc,phase6.allied[M-fold-p4],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_p4,retal_tc,phase6.allied[M-fold-p4],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_p4,retal_tc,phase6.allied[M-fold-p4],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_nlsolo,R0,phase6.allied[M-fold-NLsolo],delay_china_installed,1000,31,True,0.0,7.097045839687939,s1_n1000
+match_fold_nlsolo,R0,phase6.allied[M-fold-NLsolo],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_fold_nlsolo,R0,phase6.allied[M-fold-NLsolo],relative_installed,1000,31,True,0.0,7.097045839687939,s1_n1000
+match_fold_nlsolo,R0,phase6.allied[M-fold-NLsolo],delay_china_used_trend,1000,31,True,0.0,2.079384908977719,s1_n1000
+match_fold_nlsolo,R0,phase6.allied[M-fold-NLsolo],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_fold_nlsolo,R0,phase6.allied[M-fold-NLsolo],relative_used_trend,1000,31,True,0.0,2.079384908977719,s1_n1000
+match_fold_nlsolo,R0,phase6.allied[M-fold-NLsolo],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_nlsolo,R0,phase6.allied[M-fold-NLsolo],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_nlsolo,R0,phase6.allied[M-fold-NLsolo],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_nlsolo,retal_tc,phase6.allied[M-fold-NLsolo],delay_china_installed,1000,31,True,0.0,7.097045839687939,s1_n1000
+match_fold_nlsolo,retal_tc,phase6.allied[M-fold-NLsolo],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_fold_nlsolo,retal_tc,phase6.allied[M-fold-NLsolo],relative_installed,1000,31,True,0.0,6.977654890358124,s1_n1000
+match_fold_nlsolo,retal_tc,phase6.allied[M-fold-NLsolo],delay_china_used_trend,1000,31,True,0.0,2.079384908977719,s1_n1000
+match_fold_nlsolo,retal_tc,phase6.allied[M-fold-NLsolo],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_fold_nlsolo,retal_tc,phase6.allied[M-fold-NLsolo],relative_used_trend,1000,31,True,0.0,2.03006991174235,s1_n1000
+match_fold_nlsolo,retal_tc,phase6.allied[M-fold-NLsolo],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_nlsolo,retal_tc,phase6.allied[M-fold-NLsolo],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_fold_nlsolo,retal_tc,phase6.allied[M-fold-NLsolo],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo,R0,phase6.allied[M-NLsolo],delay_china_installed,1000,31,True,0.0,8.262834592654471,s1_n1000
+match_nlsolo,R0,phase6.allied[M-NLsolo],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo,R0,phase6.allied[M-NLsolo],relative_installed,1000,31,True,0.0,8.262834592654471,s1_n1000
+match_nlsolo,R0,phase6.allied[M-NLsolo],delay_china_used_trend,1000,31,True,0.0,3.1993761513032206,s1_n1000
+match_nlsolo,R0,phase6.allied[M-NLsolo],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo,R0,phase6.allied[M-NLsolo],relative_used_trend,1000,31,True,0.0,3.1993761513032206,s1_n1000
+match_nlsolo,R0,phase6.allied[M-NLsolo],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo,R0,phase6.allied[M-NLsolo],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo,R0,phase6.allied[M-NLsolo],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo,retal_tc,phase6.allied[M-NLsolo],delay_china_installed,1000,31,True,0.0,8.262834592654471,s1_n1000
+match_nlsolo,retal_tc,phase6.allied[M-NLsolo],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo,retal_tc,phase6.allied[M-NLsolo],relative_installed,1000,31,True,0.0,8.049279380176774,s1_n1000
+match_nlsolo,retal_tc,phase6.allied[M-NLsolo],delay_china_used_trend,1000,31,True,0.0,3.1993761513032206,s1_n1000
+match_nlsolo,retal_tc,phase6.allied[M-NLsolo],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo,retal_tc,phase6.allied[M-NLsolo],relative_used_trend,1000,31,True,0.0,3.1533673153766806,s1_n1000
+match_nlsolo,retal_tc,phase6.allied[M-NLsolo],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo,retal_tc,phase6.allied[M-NLsolo],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo,retal_tc,phase6.allied[M-NLsolo],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo,R0,phase6.allied[M-JPsolo],delay_china_installed,1000,31,True,0.0,8.259280462440573,s1_n1000
+match_jpsolo,R0,phase6.allied[M-JPsolo],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo,R0,phase6.allied[M-JPsolo],relative_installed,1000,31,True,0.0,8.259280462440573,s1_n1000
+match_jpsolo,R0,phase6.allied[M-JPsolo],delay_china_used_trend,1000,31,True,0.0,3.2691292655304673,s1_n1000
+match_jpsolo,R0,phase6.allied[M-JPsolo],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo,R0,phase6.allied[M-JPsolo],relative_used_trend,1000,31,True,0.0,3.2691292655304673,s1_n1000
+match_jpsolo,R0,phase6.allied[M-JPsolo],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo,R0,phase6.allied[M-JPsolo],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo,R0,phase6.allied[M-JPsolo],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo,retal_tc,phase6.allied[M-JPsolo],delay_china_installed,1000,31,True,0.0,8.259280462440573,s1_n1000
+match_jpsolo,retal_tc,phase6.allied[M-JPsolo],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo,retal_tc,phase6.allied[M-JPsolo],relative_installed,1000,31,True,0.0,8.049279380176774,s1_n1000
+match_jpsolo,retal_tc,phase6.allied[M-JPsolo],delay_china_used_trend,1000,31,True,0.0,3.2691292655304673,s1_n1000
+match_jpsolo,retal_tc,phase6.allied[M-JPsolo],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo,retal_tc,phase6.allied[M-JPsolo],relative_used_trend,1000,31,True,0.0,3.183118907427845,s1_n1000
+match_jpsolo,retal_tc,phase6.allied[M-JPsolo],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo,retal_tc,phase6.allied[M-JPsolo],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo,retal_tc,phase6.allied[M-JPsolo],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo_reimp,R0,phase6.allied[M-NLsolo-reimp],delay_china_installed,1000,31,True,0.0,8.424907509789481,s1_n1000
+match_nlsolo_reimp,R0,phase6.allied[M-NLsolo-reimp],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo_reimp,R0,phase6.allied[M-NLsolo-reimp],relative_installed,1000,31,True,0.0,8.424907509789481,s1_n1000
+match_nlsolo_reimp,R0,phase6.allied[M-NLsolo-reimp],delay_china_used_trend,1000,31,True,0.0,3.3661585957651337,s1_n1000
+match_nlsolo_reimp,R0,phase6.allied[M-NLsolo-reimp],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo_reimp,R0,phase6.allied[M-NLsolo-reimp],relative_used_trend,1000,31,True,0.0,3.3661585957651337,s1_n1000
+match_nlsolo_reimp,R0,phase6.allied[M-NLsolo-reimp],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo_reimp,R0,phase6.allied[M-NLsolo-reimp],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo_reimp,R0,phase6.allied[M-NLsolo-reimp],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo_reimp,retal_tc,phase6.allied[M-NLsolo-reimp],delay_china_installed,1000,31,True,0.0,8.424907509789481,s1_n1000
+match_nlsolo_reimp,retal_tc,phase6.allied[M-NLsolo-reimp],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo_reimp,retal_tc,phase6.allied[M-NLsolo-reimp],relative_installed,1000,31,True,0.0,8.216640053437745,s1_n1000
+match_nlsolo_reimp,retal_tc,phase6.allied[M-NLsolo-reimp],delay_china_used_trend,1000,31,True,0.0,3.3661585957651337,s1_n1000
+match_nlsolo_reimp,retal_tc,phase6.allied[M-NLsolo-reimp],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo_reimp,retal_tc,phase6.allied[M-NLsolo-reimp],relative_used_trend,1000,31,True,0.0,3.343220054889983,s1_n1000
+match_nlsolo_reimp,retal_tc,phase6.allied[M-NLsolo-reimp],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo_reimp,retal_tc,phase6.allied[M-NLsolo-reimp],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_nlsolo_reimp,retal_tc,phase6.allied[M-NLsolo-reimp],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo_reimp,R0,phase6.allied[M-JPsolo-reimp],delay_china_installed,1000,31,True,0.0,8.410810187315903,s1_n1000
+match_jpsolo_reimp,R0,phase6.allied[M-JPsolo-reimp],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo_reimp,R0,phase6.allied[M-JPsolo-reimp],relative_installed,1000,31,True,0.0,8.410810187315903,s1_n1000
+match_jpsolo_reimp,R0,phase6.allied[M-JPsolo-reimp],delay_china_used_trend,1000,31,True,0.0,3.399856575952379,s1_n1000
+match_jpsolo_reimp,R0,phase6.allied[M-JPsolo-reimp],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo_reimp,R0,phase6.allied[M-JPsolo-reimp],relative_used_trend,1000,31,True,0.0,3.399856575952379,s1_n1000
+match_jpsolo_reimp,R0,phase6.allied[M-JPsolo-reimp],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo_reimp,R0,phase6.allied[M-JPsolo-reimp],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo_reimp,R0,phase6.allied[M-JPsolo-reimp],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo_reimp,retal_tc,phase6.allied[M-JPsolo-reimp],delay_china_installed,1000,31,True,0.0,8.410810187315903,s1_n1000
+match_jpsolo_reimp,retal_tc,phase6.allied[M-JPsolo-reimp],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo_reimp,retal_tc,phase6.allied[M-JPsolo-reimp],relative_installed,1000,31,True,0.0,8.203960257355856,s1_n1000
+match_jpsolo_reimp,retal_tc,phase6.allied[M-JPsolo-reimp],delay_china_used_trend,1000,31,True,0.0,3.399856575952379,s1_n1000
+match_jpsolo_reimp,retal_tc,phase6.allied[M-JPsolo-reimp],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo_reimp,retal_tc,phase6.allied[M-JPsolo-reimp],relative_used_trend,1000,31,True,0.0,3.3430039367827993,s1_n1000
+match_jpsolo_reimp,retal_tc,phase6.allied[M-JPsolo-reimp],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo_reimp,retal_tc,phase6.allied[M-JPsolo-reimp],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_jpsolo_reimp,retal_tc,phase6.allied[M-JPsolo-reimp],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,R0,phase6.allied[M-execignore],delay_china_installed,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,R0,phase6.allied[M-execignore],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,R0,phase6.allied[M-execignore],relative_installed,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,R0,phase6.allied[M-execignore],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,R0,phase6.allied[M-execignore],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,R0,phase6.allied[M-execignore],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,R0,phase6.allied[M-execignore],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,R0,phase6.allied[M-execignore],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,R0,phase6.allied[M-execignore],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,retal_tc,phase6.allied[M-execignore],delay_china_installed,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,retal_tc,phase6.allied[M-execignore],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,retal_tc,phase6.allied[M-execignore],relative_installed,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,retal_tc,phase6.allied[M-execignore],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,retal_tc,phase6.allied[M-execignore],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,retal_tc,phase6.allied[M-execignore],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,retal_tc,phase6.allied[M-execignore],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,retal_tc,phase6.allied[M-execignore],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_ignore,retal_tc,phase6.allied[M-execignore],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_late,R0,phase6.allied[M-execlate],delay_china_installed,1000,31,True,0.0,7.120621411300746,s1_n1000
+match_exec_late,R0,phase6.allied[M-execlate],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_exec_late,R0,phase6.allied[M-execlate],relative_installed,1000,31,True,0.0,7.120621411300746,s1_n1000
+match_exec_late,R0,phase6.allied[M-execlate],delay_china_used_trend,1000,31,True,0.0,2.0764179397009226,s1_n1000
+match_exec_late,R0,phase6.allied[M-execlate],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_exec_late,R0,phase6.allied[M-execlate],relative_used_trend,1000,31,True,0.0,2.0764179397009226,s1_n1000
+match_exec_late,R0,phase6.allied[M-execlate],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_late,R0,phase6.allied[M-execlate],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_late,R0,phase6.allied[M-execlate],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_late,retal_tc,phase6.allied[M-execlate],delay_china_installed,1000,31,True,0.0,7.120621411300746,s1_n1000
+match_exec_late,retal_tc,phase6.allied[M-execlate],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_exec_late,retal_tc,phase6.allied[M-execlate],relative_installed,1000,31,True,0.0,6.910684472657429,s1_n1000
+match_exec_late,retal_tc,phase6.allied[M-execlate],delay_china_used_trend,1000,31,True,0.0,2.0764179397009226,s1_n1000
+match_exec_late,retal_tc,phase6.allied[M-execlate],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_exec_late,retal_tc,phase6.allied[M-execlate],relative_used_trend,1000,31,True,0.0,2.0540407799153275,s1_n1000
+match_exec_late,retal_tc,phase6.allied[M-execlate],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_late,retal_tc,phase6.allied[M-execlate],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_late,retal_tc,phase6.allied[M-execlate],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_partial,R0,phase6.allied[M-execpartial],delay_china_installed,1000,31,True,0.0,0.6842619300080823,s1_n1000
+match_exec_partial,R0,phase6.allied[M-execpartial],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_exec_partial,R0,phase6.allied[M-execpartial],relative_installed,1000,31,True,0.0,0.6842619300080823,s1_n1000
+match_exec_partial,R0,phase6.allied[M-execpartial],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_exec_partial,R0,phase6.allied[M-execpartial],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_exec_partial,R0,phase6.allied[M-execpartial],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_exec_partial,R0,phase6.allied[M-execpartial],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_partial,R0,phase6.allied[M-execpartial],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_partial,R0,phase6.allied[M-execpartial],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_partial,retal_tc,phase6.allied[M-execpartial],delay_china_installed,1000,31,True,0.0,0.6842619300080823,s1_n1000
+match_exec_partial,retal_tc,phase6.allied[M-execpartial],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_exec_partial,retal_tc,phase6.allied[M-execpartial],relative_installed,1000,31,True,0.0,0.5899707252693833,s1_n1000
+match_exec_partial,retal_tc,phase6.allied[M-execpartial],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_exec_partial,retal_tc,phase6.allied[M-execpartial],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_exec_partial,retal_tc,phase6.allied[M-execpartial],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_exec_partial,retal_tc,phase6.allied[M-execpartial],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_partial,retal_tc,phase6.allied[M-execpartial],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_exec_partial,retal_tc,phase6.allied[M-execpartial],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040,R0,phase6.allied[M] + variants.vehicle_sa6691,delay_china_installed,1000,31,True,0.0,14.173307718311978,s1_n1000
+match_ndaa6040,R0,phase6.allied[M] + variants.vehicle_sa6691,delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040,R0,phase6.allied[M] + variants.vehicle_sa6691,relative_installed,1000,31,True,0.0,14.173307718311978,s1_n1000
+match_ndaa6040,R0,phase6.allied[M] + variants.vehicle_sa6691,delay_china_used_trend,1000,31,True,0.0,9.38343348727253,s1_n1000
+match_ndaa6040,R0,phase6.allied[M] + variants.vehicle_sa6691,delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040,R0,phase6.allied[M] + variants.vehicle_sa6691,relative_used_trend,1000,31,True,0.0,9.38343348727253,s1_n1000
+match_ndaa6040,R0,phase6.allied[M] + variants.vehicle_sa6691,delay_china_used_flat,1000,31,True,0.0,4.623524063505009,s1_n1000
+match_ndaa6040,R0,phase6.allied[M] + variants.vehicle_sa6691,delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040,R0,phase6.allied[M] + variants.vehicle_sa6691,relative_used_flat,1000,31,True,0.0,4.623524063505009,s1_n1000
+match_ndaa6040,retal_tc,phase6.allied[M] + variants.vehicle_sa6691,delay_china_installed,1000,31,True,0.0,14.173307718311978,s1_n1000
+match_ndaa6040,retal_tc,phase6.allied[M] + variants.vehicle_sa6691,delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040,retal_tc,phase6.allied[M] + variants.vehicle_sa6691,relative_installed,1000,31,True,0.0,14.04984387577223,s1_n1000
+match_ndaa6040,retal_tc,phase6.allied[M] + variants.vehicle_sa6691,delay_china_used_trend,1000,31,True,0.0,9.38343348727253,s1_n1000
+match_ndaa6040,retal_tc,phase6.allied[M] + variants.vehicle_sa6691,delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040,retal_tc,phase6.allied[M] + variants.vehicle_sa6691,relative_used_trend,1000,31,True,0.0,9.355986901967423,s1_n1000
+match_ndaa6040,retal_tc,phase6.allied[M] + variants.vehicle_sa6691,delay_china_used_flat,1000,31,True,0.0,4.623524063505009,s1_n1000
+match_ndaa6040,retal_tc,phase6.allied[M] + variants.vehicle_sa6691,delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040,retal_tc,phase6.allied[M] + variants.vehicle_sa6691,relative_used_flat,1000,31,True,0.0,4.549530161479015,s1_n1000
+match_ndaa6040_text_measures,R0,phase6.allied[M] + variants.ndaa_text_measures,delay_china_installed,1000,31,True,0.0,14.73372432830251,s1_n1000
+match_ndaa6040_text_measures,R0,phase6.allied[M] + variants.ndaa_text_measures,delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040_text_measures,R0,phase6.allied[M] + variants.ndaa_text_measures,relative_installed,1000,31,True,0.0,14.73372432830251,s1_n1000
+match_ndaa6040_text_measures,R0,phase6.allied[M] + variants.ndaa_text_measures,delay_china_used_trend,1000,31,True,0.0,10.170039773386087,s1_n1000
+match_ndaa6040_text_measures,R0,phase6.allied[M] + variants.ndaa_text_measures,delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040_text_measures,R0,phase6.allied[M] + variants.ndaa_text_measures,relative_used_trend,1000,31,True,0.0,10.170039773386087,s1_n1000
+match_ndaa6040_text_measures,R0,phase6.allied[M] + variants.ndaa_text_measures,delay_china_used_flat,1000,31,True,0.0,5.2692528157852205,s1_n1000
+match_ndaa6040_text_measures,R0,phase6.allied[M] + variants.ndaa_text_measures,delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040_text_measures,R0,phase6.allied[M] + variants.ndaa_text_measures,relative_used_flat,1000,31,True,0.0,5.2692528157852205,s1_n1000
+match_ndaa6040_text_measures,retal_tc,phase6.allied[M] + variants.ndaa_text_measures,delay_china_installed,1000,31,True,0.0,14.73372432830251,s1_n1000
+match_ndaa6040_text_measures,retal_tc,phase6.allied[M] + variants.ndaa_text_measures,delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040_text_measures,retal_tc,phase6.allied[M] + variants.ndaa_text_measures,relative_installed,1000,31,True,0.0,14.58661181541115,s1_n1000
+match_ndaa6040_text_measures,retal_tc,phase6.allied[M] + variants.ndaa_text_measures,delay_china_used_trend,1000,31,True,0.0,10.170039773386087,s1_n1000
+match_ndaa6040_text_measures,retal_tc,phase6.allied[M] + variants.ndaa_text_measures,delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040_text_measures,retal_tc,phase6.allied[M] + variants.ndaa_text_measures,relative_used_trend,1000,31,True,0.0,10.139444804614179,s1_n1000
+match_ndaa6040_text_measures,retal_tc,phase6.allied[M] + variants.ndaa_text_measures,delay_china_used_flat,1000,31,True,0.0,5.2692528157852205,s1_n1000
+match_ndaa6040_text_measures,retal_tc,phase6.allied[M] + variants.ndaa_text_measures,delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040_text_measures,retal_tc,phase6.allied[M] + variants.ndaa_text_measures,relative_used_flat,1000,31,True,0.0,5.150238580502336,s1_n1000
+match_ndaa6040_all_measures,R0,phase6.allied[M] + variants.ndaa_all_measures,delay_china_installed,1000,31,True,0.0,14.73372432830251,s1_n1000
+match_ndaa6040_all_measures,R0,phase6.allied[M] + variants.ndaa_all_measures,delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040_all_measures,R0,phase6.allied[M] + variants.ndaa_all_measures,relative_installed,1000,31,True,0.0,14.73372432830251,s1_n1000
+match_ndaa6040_all_measures,R0,phase6.allied[M] + variants.ndaa_all_measures,delay_china_used_trend,1000,31,True,0.0,10.170039773386087,s1_n1000
+match_ndaa6040_all_measures,R0,phase6.allied[M] + variants.ndaa_all_measures,delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040_all_measures,R0,phase6.allied[M] + variants.ndaa_all_measures,relative_used_trend,1000,31,True,0.0,10.170039773386087,s1_n1000
+match_ndaa6040_all_measures,R0,phase6.allied[M] + variants.ndaa_all_measures,delay_china_used_flat,1000,31,True,0.0,5.2692528157852205,s1_n1000
+match_ndaa6040_all_measures,R0,phase6.allied[M] + variants.ndaa_all_measures,delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040_all_measures,R0,phase6.allied[M] + variants.ndaa_all_measures,relative_used_flat,1000,31,True,0.0,5.2692528157852205,s1_n1000
+match_ndaa6040_all_measures,retal_tc,phase6.allied[M] + variants.ndaa_all_measures,delay_china_installed,1000,31,True,0.0,14.73372432830251,s1_n1000
+match_ndaa6040_all_measures,retal_tc,phase6.allied[M] + variants.ndaa_all_measures,delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040_all_measures,retal_tc,phase6.allied[M] + variants.ndaa_all_measures,relative_installed,1000,31,True,0.0,14.58661181541115,s1_n1000
+match_ndaa6040_all_measures,retal_tc,phase6.allied[M] + variants.ndaa_all_measures,delay_china_used_trend,1000,31,True,0.0,10.170039773386087,s1_n1000
+match_ndaa6040_all_measures,retal_tc,phase6.allied[M] + variants.ndaa_all_measures,delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040_all_measures,retal_tc,phase6.allied[M] + variants.ndaa_all_measures,relative_used_trend,1000,31,True,0.0,10.139444804614179,s1_n1000
+match_ndaa6040_all_measures,retal_tc,phase6.allied[M] + variants.ndaa_all_measures,delay_china_used_flat,1000,31,True,0.0,5.2692528157852205,s1_n1000
+match_ndaa6040_all_measures,retal_tc,phase6.allied[M] + variants.ndaa_all_measures,delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_ndaa6040_all_measures,retal_tc,phase6.allied[M] + variants.ndaa_all_measures,relative_used_flat,1000,31,True,0.0,5.150238580502336,s1_n1000
+match_rasa,R0,phase6.allied[M] + variants.rasa_bill,delay_china_installed,1000,31,True,0.0,8.490518694120903,s1_n1000
+match_rasa,R0,phase6.allied[M] + variants.rasa_bill,delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_rasa,R0,phase6.allied[M] + variants.rasa_bill,relative_installed,1000,31,True,0.0,8.490518694120903,s1_n1000
+match_rasa,R0,phase6.allied[M] + variants.rasa_bill,delay_china_used_trend,1000,31,True,0.0,3.468057752506051,s1_n1000
+match_rasa,R0,phase6.allied[M] + variants.rasa_bill,delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_rasa,R0,phase6.allied[M] + variants.rasa_bill,relative_used_trend,1000,31,True,0.0,3.468057752506051,s1_n1000
+match_rasa,R0,phase6.allied[M] + variants.rasa_bill,delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_rasa,R0,phase6.allied[M] + variants.rasa_bill,delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_rasa,R0,phase6.allied[M] + variants.rasa_bill,relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_rasa,retal_tc,phase6.allied[M] + variants.rasa_bill,delay_china_installed,1000,31,True,0.0,8.490518694120903,s1_n1000
+match_rasa,retal_tc,phase6.allied[M] + variants.rasa_bill,delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_rasa,retal_tc,phase6.allied[M] + variants.rasa_bill,relative_installed,1000,31,True,0.0,8.329196700974581,s1_n1000
+match_rasa,retal_tc,phase6.allied[M] + variants.rasa_bill,delay_china_used_trend,1000,31,True,0.0,3.468057752506051,s1_n1000
+match_rasa,retal_tc,phase6.allied[M] + variants.rasa_bill,delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_rasa,retal_tc,phase6.allied[M] + variants.rasa_bill,relative_used_trend,1000,31,True,0.0,3.4404188182688573,s1_n1000
+match_rasa,retal_tc,phase6.allied[M] + variants.rasa_bill,delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_rasa,retal_tc,phase6.allied[M] + variants.rasa_bill,delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_rasa,retal_tc,phase6.allied[M] + variants.rasa_bill,relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_measures_all,R0,phase6.allied[M] + variants.measures_all,delay_china_installed,1000,31,True,0.0,8.971878482370869,s1_n1000
+match_measures_all,R0,phase6.allied[M] + variants.measures_all,delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_measures_all,R0,phase6.allied[M] + variants.measures_all,relative_installed,1000,31,True,0.0,8.971878482370869,s1_n1000
+match_measures_all,R0,phase6.allied[M] + variants.measures_all,delay_china_used_trend,1000,31,True,0.0,3.910532512526382,s1_n1000
+match_measures_all,R0,phase6.allied[M] + variants.measures_all,delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_measures_all,R0,phase6.allied[M] + variants.measures_all,relative_used_trend,1000,31,True,0.0,3.910532512526382,s1_n1000
+match_measures_all,R0,phase6.allied[M] + variants.measures_all,delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_measures_all,R0,phase6.allied[M] + variants.measures_all,delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_measures_all,R0,phase6.allied[M] + variants.measures_all,relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_measures_all,retal_tc,phase6.allied[M] + variants.measures_all,delay_china_installed,1000,31,True,0.0,8.971878482370869,s1_n1000
+match_measures_all,retal_tc,phase6.allied[M] + variants.measures_all,delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+match_measures_all,retal_tc,phase6.allied[M] + variants.measures_all,relative_installed,1000,31,True,0.0,8.771585828813986,s1_n1000
+match_measures_all,retal_tc,phase6.allied[M] + variants.measures_all,delay_china_used_trend,1000,31,True,0.0,3.910532512526382,s1_n1000
+match_measures_all,retal_tc,phase6.allied[M] + variants.measures_all,delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+match_measures_all,retal_tc,phase6.allied[M] + variants.measures_all,relative_used_trend,1000,31,True,0.0,3.8566225564152745,s1_n1000
+match_measures_all,retal_tc,phase6.allied[M] + variants.measures_all,delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_measures_all,retal_tc,phase6.allied[M] + variants.measures_all,delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+match_measures_all,retal_tc,phase6.allied[M] + variants.measures_all,relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281,R0,phase2.allied[S4281],delay_china_installed,1000,31,True,0.0,4.606730841000019,s1_n1000
+text_s4281,R0,phase2.allied[S4281],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_s4281,R0,phase2.allied[S4281],relative_installed,1000,31,True,0.0,4.606730841000019,s1_n1000
+text_s4281,R0,phase2.allied[S4281],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281,R0,phase2.allied[S4281],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281,R0,phase2.allied[S4281],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281,R0,phase2.allied[S4281],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281,R0,phase2.allied[S4281],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281,R0,phase2.allied[S4281],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281,retal_tc,phase2.allied[S4281],delay_china_installed,1000,31,True,0.0,4.606730841000019,s1_n1000
+text_s4281,retal_tc,phase2.allied[S4281],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_s4281,retal_tc,phase2.allied[S4281],relative_installed,1000,31,True,0.0,4.492577729014426,s1_n1000
+text_s4281,retal_tc,phase2.allied[S4281],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281,retal_tc,phase2.allied[S4281],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281,retal_tc,phase2.allied[S4281],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281,retal_tc,phase2.allied[S4281],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281,retal_tc,phase2.allied[S4281],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281,retal_tc,phase2.allied[S4281],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_svc,R0,phase2.allied[S4281-svc],delay_china_installed,1000,31,True,0.0,6.609537694047178,s1_n1000
+text_s4281_svc,R0,phase2.allied[S4281-svc],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_svc,R0,phase2.allied[S4281-svc],relative_installed,1000,31,True,0.0,6.609537694047178,s1_n1000
+text_s4281_svc,R0,phase2.allied[S4281-svc],delay_china_used_trend,1000,31,True,0.0,1.647623085739328,s1_n1000
+text_s4281_svc,R0,phase2.allied[S4281-svc],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_svc,R0,phase2.allied[S4281-svc],relative_used_trend,1000,31,True,0.0,1.647623085739328,s1_n1000
+text_s4281_svc,R0,phase2.allied[S4281-svc],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_svc,R0,phase2.allied[S4281-svc],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_svc,R0,phase2.allied[S4281-svc],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_svc,retal_tc,phase2.allied[S4281-svc],delay_china_installed,1000,31,True,0.0,6.609537694047178,s1_n1000
+text_s4281_svc,retal_tc,phase2.allied[S4281-svc],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_svc,retal_tc,phase2.allied[S4281-svc],relative_installed,1000,31,True,0.0,6.485851764897719,s1_n1000
+text_s4281_svc,retal_tc,phase2.allied[S4281-svc],delay_china_used_trend,1000,31,True,0.0,1.647623085739328,s1_n1000
+text_s4281_svc,retal_tc,phase2.allied[S4281-svc],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_svc,retal_tc,phase2.allied[S4281-svc],relative_used_trend,1000,31,True,0.0,1.5802900033690994,s1_n1000
+text_s4281_svc,retal_tc,phase2.allied[S4281-svc],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_svc,retal_tc,phase2.allied[S4281-svc],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_svc,retal_tc,phase2.allied[S4281-svc],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_sa6691,R0,phase2.allied[SA6691],delay_china_installed,1000,31,True,0.0,6.057073971964394,s1_n1000
+text_sa6691,R0,phase2.allied[SA6691],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_sa6691,R0,phase2.allied[SA6691],relative_installed,1000,31,True,0.0,6.057073971964394,s1_n1000
+text_sa6691,R0,phase2.allied[SA6691],delay_china_used_trend,1000,31,True,0.0,1.0690500630557498,s1_n1000
+text_sa6691,R0,phase2.allied[SA6691],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_sa6691,R0,phase2.allied[SA6691],relative_used_trend,1000,31,True,0.0,1.0690500630557498,s1_n1000
+text_sa6691,R0,phase2.allied[SA6691],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_sa6691,R0,phase2.allied[SA6691],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_sa6691,R0,phase2.allied[SA6691],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_sa6691,retal_tc,phase2.allied[SA6691],delay_china_installed,1000,31,True,0.0,6.057073971964394,s1_n1000
+text_sa6691,retal_tc,phase2.allied[SA6691],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_sa6691,retal_tc,phase2.allied[SA6691],relative_installed,1000,31,True,0.0,5.874480807495245,s1_n1000
+text_sa6691,retal_tc,phase2.allied[SA6691],delay_china_used_trend,1000,31,True,0.0,1.0690500630557498,s1_n1000
+text_sa6691,retal_tc,phase2.allied[SA6691],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_sa6691,retal_tc,phase2.allied[SA6691],relative_used_trend,1000,31,True,0.0,1.0242789581664136,s1_n1000
+text_sa6691,retal_tc,phase2.allied[SA6691],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_sa6691,retal_tc,phase2.allied[SA6691],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_sa6691,retal_tc,phase2.allied[SA6691],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_housesub,R0,phase2.allied[HouseSub],delay_china_installed,1000,31,True,0.0,4.05939719101363,s1_n1000
+text_housesub,R0,phase2.allied[HouseSub],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_housesub,R0,phase2.allied[HouseSub],relative_installed,1000,31,True,0.0,4.05939719101363,s1_n1000
+text_housesub,R0,phase2.allied[HouseSub],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_housesub,R0,phase2.allied[HouseSub],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_housesub,R0,phase2.allied[HouseSub],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_housesub,R0,phase2.allied[HouseSub],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_housesub,R0,phase2.allied[HouseSub],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_housesub,R0,phase2.allied[HouseSub],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_housesub,retal_tc,phase2.allied[HouseSub],delay_china_installed,1000,31,True,0.0,4.05939719101363,s1_n1000
+text_housesub,retal_tc,phase2.allied[HouseSub],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_housesub,retal_tc,phase2.allied[HouseSub],relative_installed,1000,31,True,0.0,3.9150462584721506,s1_n1000
+text_housesub,retal_tc,phase2.allied[HouseSub],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_housesub,retal_tc,phase2.allied[HouseSub],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_housesub,retal_tc,phase2.allied[HouseSub],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_housesub,retal_tc,phase2.allied[HouseSub],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_housesub,retal_tc,phase2.allied[HouseSub],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_housesub,retal_tc,phase2.allied[HouseSub],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170,R0,phase2.allied[HR8170],delay_china_installed,1000,31,True,0.0,6.114133378506294,s1_n1000
+text_hr8170,R0,phase2.allied[HR8170],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170,R0,phase2.allied[HR8170],relative_installed,1000,31,True,0.0,6.114133378506294,s1_n1000
+text_hr8170,R0,phase2.allied[HR8170],delay_china_used_trend,1000,31,True,0.0,1.1166191017978484,s1_n1000
+text_hr8170,R0,phase2.allied[HR8170],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170,R0,phase2.allied[HR8170],relative_used_trend,1000,31,True,0.0,1.1166191017978484,s1_n1000
+text_hr8170,R0,phase2.allied[HR8170],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170,R0,phase2.allied[HR8170],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170,R0,phase2.allied[HR8170],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170,retal_tc,phase2.allied[HR8170],delay_china_installed,1000,31,True,0.0,6.114133378506294,s1_n1000
+text_hr8170,retal_tc,phase2.allied[HR8170],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170,retal_tc,phase2.allied[HR8170],relative_installed,1000,31,True,0.0,5.918162736457287,s1_n1000
+text_hr8170,retal_tc,phase2.allied[HR8170],delay_china_used_trend,1000,31,True,0.0,1.1166191017978484,s1_n1000
+text_hr8170,retal_tc,phase2.allied[HR8170],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170,retal_tc,phase2.allied[HR8170],relative_used_trend,1000,31,True,0.0,1.0422072070335684,s1_n1000
+text_hr8170,retal_tc,phase2.allied[HR8170],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170,retal_tc,phase2.allied[HR8170],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170,retal_tc,phase2.allied[HR8170],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_housesub_lapse,R0,phase2.allied[HouseSub-lapse],delay_china_installed,1000,31,True,0.0,4.05939719101363,s1_n1000
+text_housesub_lapse,R0,phase2.allied[HouseSub-lapse],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_housesub_lapse,R0,phase2.allied[HouseSub-lapse],relative_installed,1000,31,True,0.0,4.05939719101363,s1_n1000
+text_housesub_lapse,R0,phase2.allied[HouseSub-lapse],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_housesub_lapse,R0,phase2.allied[HouseSub-lapse],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_housesub_lapse,R0,phase2.allied[HouseSub-lapse],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_housesub_lapse,R0,phase2.allied[HouseSub-lapse],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_housesub_lapse,R0,phase2.allied[HouseSub-lapse],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_housesub_lapse,R0,phase2.allied[HouseSub-lapse],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_housesub_lapse,retal_tc,phase2.allied[HouseSub-lapse],delay_china_installed,1000,31,True,0.0,4.05939719101363,s1_n1000
+text_housesub_lapse,retal_tc,phase2.allied[HouseSub-lapse],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_housesub_lapse,retal_tc,phase2.allied[HouseSub-lapse],relative_installed,1000,31,True,0.0,3.9150462584721506,s1_n1000
+text_housesub_lapse,retal_tc,phase2.allied[HouseSub-lapse],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_housesub_lapse,retal_tc,phase2.allied[HouseSub-lapse],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_housesub_lapse,retal_tc,phase2.allied[HouseSub-lapse],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_housesub_lapse,retal_tc,phase2.allied[HouseSub-lapse],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_housesub_lapse,retal_tc,phase2.allied[HouseSub-lapse],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_housesub_lapse,retal_tc,phase2.allied[HouseSub-lapse],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170_lapse,R0,phase2.allied[HR8170-lapse],delay_china_installed,1000,31,True,0.0,6.114133378506294,s1_n1000
+text_hr8170_lapse,R0,phase2.allied[HR8170-lapse],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170_lapse,R0,phase2.allied[HR8170-lapse],relative_installed,1000,31,True,0.0,6.114133378506294,s1_n1000
+text_hr8170_lapse,R0,phase2.allied[HR8170-lapse],delay_china_used_trend,1000,31,True,0.0,1.1166191017978484,s1_n1000
+text_hr8170_lapse,R0,phase2.allied[HR8170-lapse],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170_lapse,R0,phase2.allied[HR8170-lapse],relative_used_trend,1000,31,True,0.0,1.1166191017978484,s1_n1000
+text_hr8170_lapse,R0,phase2.allied[HR8170-lapse],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170_lapse,R0,phase2.allied[HR8170-lapse],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170_lapse,R0,phase2.allied[HR8170-lapse],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170_lapse,retal_tc,phase2.allied[HR8170-lapse],delay_china_installed,1000,31,True,0.0,6.114133378506294,s1_n1000
+text_hr8170_lapse,retal_tc,phase2.allied[HR8170-lapse],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170_lapse,retal_tc,phase2.allied[HR8170-lapse],relative_installed,1000,31,True,0.0,5.918162736457287,s1_n1000
+text_hr8170_lapse,retal_tc,phase2.allied[HR8170-lapse],delay_china_used_trend,1000,31,True,0.0,1.1166191017978484,s1_n1000
+text_hr8170_lapse,retal_tc,phase2.allied[HR8170-lapse],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170_lapse,retal_tc,phase2.allied[HR8170-lapse],relative_used_trend,1000,31,True,0.0,1.0422072070335684,s1_n1000
+text_hr8170_lapse,retal_tc,phase2.allied[HR8170-lapse],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170_lapse,retal_tc,phase2.allied[HR8170-lapse],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_hr8170_lapse,retal_tc,phase2.allied[HR8170-lapse],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_chips,R0,phase2.allied[S4281+chips],delay_china_installed,1000,31,True,0.0,6.343440411382566,s1_n1000
+text_s4281_chips,R0,phase2.allied[S4281+chips],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_chips,R0,phase2.allied[S4281+chips],relative_installed,1000,31,True,0.0,6.343440411382566,s1_n1000
+text_s4281_chips,R0,phase2.allied[S4281+chips],delay_china_used_trend,1000,31,True,0.0,1.343052946169923,s1_n1000
+text_s4281_chips,R0,phase2.allied[S4281+chips],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_chips,R0,phase2.allied[S4281+chips],relative_used_trend,1000,31,True,0.0,1.343052946169923,s1_n1000
+text_s4281_chips,R0,phase2.allied[S4281+chips],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_chips,R0,phase2.allied[S4281+chips],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_chips,R0,phase2.allied[S4281+chips],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_chips,retal_tc,phase2.allied[S4281+chips],delay_china_installed,1000,31,True,0.0,6.343440411382566,s1_n1000
+text_s4281_chips,retal_tc,phase2.allied[S4281+chips],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_chips,retal_tc,phase2.allied[S4281+chips],relative_installed,1000,31,True,0.0,6.161518926680532,s1_n1000
+text_s4281_chips,retal_tc,phase2.allied[S4281+chips],delay_china_used_trend,1000,31,True,0.0,1.343052946169923,s1_n1000
+text_s4281_chips,retal_tc,phase2.allied[S4281+chips],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_chips,retal_tc,phase2.allied[S4281+chips],relative_used_trend,1000,31,True,0.0,1.285693796014499,s1_n1000
+text_s4281_chips,retal_tc,phase2.allied[S4281+chips],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_chips,retal_tc,phase2.allied[S4281+chips],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_chips,retal_tc,phase2.allied[S4281+chips],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_jpresist,R0,phase2.allied[S4281+JPresist],delay_china_installed,1000,31,True,0.0,6.819029396266199,s1_n1000
+text_s4281_jpresist,R0,phase2.allied[S4281+JPresist],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_jpresist,R0,phase2.allied[S4281+JPresist],relative_installed,1000,31,True,0.0,6.819029396266199,s1_n1000
+text_s4281_jpresist,R0,phase2.allied[S4281+JPresist],delay_china_used_trend,1000,31,True,0.0,2.0307239452886314,s1_n1000
+text_s4281_jpresist,R0,phase2.allied[S4281+JPresist],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_jpresist,R0,phase2.allied[S4281+JPresist],relative_used_trend,1000,31,True,0.0,2.0307239452886314,s1_n1000
+text_s4281_jpresist,R0,phase2.allied[S4281+JPresist],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_jpresist,R0,phase2.allied[S4281+JPresist],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_jpresist,R0,phase2.allied[S4281+JPresist],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_jpresist,retal_tc,phase2.allied[S4281+JPresist],delay_china_installed,1000,31,True,0.0,6.819029396266199,s1_n1000
+text_s4281_jpresist,retal_tc,phase2.allied[S4281+JPresist],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_jpresist,retal_tc,phase2.allied[S4281+JPresist],relative_installed,1000,31,True,0.0,6.689259571515743,s1_n1000
+text_s4281_jpresist,retal_tc,phase2.allied[S4281+JPresist],delay_china_used_trend,1000,31,True,0.0,2.0307239452886314,s1_n1000
+text_s4281_jpresist,retal_tc,phase2.allied[S4281+JPresist],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_jpresist,retal_tc,phase2.allied[S4281+JPresist],relative_used_trend,1000,31,True,0.0,1.9816749227671693,s1_n1000
+text_s4281_jpresist,retal_tc,phase2.allied[S4281+JPresist],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_jpresist,retal_tc,phase2.allied[S4281+JPresist],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_jpresist,retal_tc,phase2.allied[S4281+JPresist],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_jpresist_alone,R0,phase2.allied[JPresist-alone],delay_china_installed,1000,31,True,0.0,3.3165340044183216,s1_n1000
+text_jpresist_alone,R0,phase2.allied[JPresist-alone],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_jpresist_alone,R0,phase2.allied[JPresist-alone],relative_installed,1000,31,True,0.0,3.3165340044183216,s1_n1000
+text_jpresist_alone,R0,phase2.allied[JPresist-alone],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_jpresist_alone,R0,phase2.allied[JPresist-alone],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_jpresist_alone,R0,phase2.allied[JPresist-alone],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_jpresist_alone,R0,phase2.allied[JPresist-alone],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_jpresist_alone,R0,phase2.allied[JPresist-alone],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_jpresist_alone,R0,phase2.allied[JPresist-alone],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_jpresist_alone,retal_tc,phase2.allied[JPresist-alone],delay_china_installed,1000,31,True,0.0,3.3165340044183216,s1_n1000
+text_jpresist_alone,retal_tc,phase2.allied[JPresist-alone],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_jpresist_alone,retal_tc,phase2.allied[JPresist-alone],relative_installed,1000,31,True,0.0,3.1819726909687835,s1_n1000
+text_jpresist_alone,retal_tc,phase2.allied[JPresist-alone],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_jpresist_alone,retal_tc,phase2.allied[JPresist-alone],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_jpresist_alone,retal_tc,phase2.allied[JPresist-alone],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_jpresist_alone,retal_tc,phase2.allied[JPresist-alone],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_jpresist_alone,retal_tc,phase2.allied[JPresist-alone],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_jpresist_alone,retal_tc,phase2.allied[JPresist-alone],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_impl,R0,phase2.allied[S4281+conc-impl],delay_china_installed,1000,31,True,0.0,2.8312985029861277,s1_n1000
+text_s4281_conc_impl,R0,phase2.allied[S4281+conc-impl],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_impl,R0,phase2.allied[S4281+conc-impl],relative_installed,1000,31,True,0.0,2.8312985029861277,s1_n1000
+text_s4281_conc_impl,R0,phase2.allied[S4281+conc-impl],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_impl,R0,phase2.allied[S4281+conc-impl],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_impl,R0,phase2.allied[S4281+conc-impl],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_impl,R0,phase2.allied[S4281+conc-impl],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_impl,R0,phase2.allied[S4281+conc-impl],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_impl,R0,phase2.allied[S4281+conc-impl],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_impl,retal_tc,phase2.allied[S4281+conc-impl],delay_china_installed,1000,31,True,0.0,2.8312985029861277,s1_n1000
+text_s4281_conc_impl,retal_tc,phase2.allied[S4281+conc-impl],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_impl,retal_tc,phase2.allied[S4281+conc-impl],relative_installed,1000,31,True,0.0,2.664915346565941,s1_n1000
+text_s4281_conc_impl,retal_tc,phase2.allied[S4281+conc-impl],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_impl,retal_tc,phase2.allied[S4281+conc-impl],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_impl,retal_tc,phase2.allied[S4281+conc-impl],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_impl,retal_tc,phase2.allied[S4281+conc-impl],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_impl,retal_tc,phase2.allied[S4281+conc-impl],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_impl,retal_tc,phase2.allied[S4281+conc-impl],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_chips,R0,phase2.allied[S4281+conc-chips],delay_china_installed,1000,31,True,0.0,4.474328291281072,s1_n1000
+text_s4281_conc_chips,R0,phase2.allied[S4281+conc-chips],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_chips,R0,phase2.allied[S4281+conc-chips],relative_installed,1000,31,True,0.0,4.474328291281072,s1_n1000
+text_s4281_conc_chips,R0,phase2.allied[S4281+conc-chips],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_chips,R0,phase2.allied[S4281+conc-chips],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_chips,R0,phase2.allied[S4281+conc-chips],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_chips,R0,phase2.allied[S4281+conc-chips],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_chips,R0,phase2.allied[S4281+conc-chips],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_chips,R0,phase2.allied[S4281+conc-chips],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_chips,retal_tc,phase2.allied[S4281+conc-chips],delay_china_installed,1000,31,True,0.0,4.474328291281072,s1_n1000
+text_s4281_conc_chips,retal_tc,phase2.allied[S4281+conc-chips],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_chips,retal_tc,phase2.allied[S4281+conc-chips],relative_installed,1000,31,True,0.0,4.324011946521232,s1_n1000
+text_s4281_conc_chips,retal_tc,phase2.allied[S4281+conc-chips],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_chips,retal_tc,phase2.allied[S4281+conc-chips],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_chips,retal_tc,phase2.allied[S4281+conc-chips],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_chips,retal_tc,phase2.allied[S4281+conc-chips],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_chips,retal_tc,phase2.allied[S4281+conc-chips],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_conc_chips,retal_tc,phase2.allied[S4281+conc-chips],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_concession,R0,phase2.allied[S4281+concession],delay_china_installed,1000,31,True,0.0,2.6453520759916547,s1_n1000
+text_s4281_concession,R0,phase2.allied[S4281+concession],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_concession,R0,phase2.allied[S4281+concession],relative_installed,1000,31,True,0.0,2.6453520759916547,s1_n1000
+text_s4281_concession,R0,phase2.allied[S4281+concession],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_concession,R0,phase2.allied[S4281+concession],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_concession,R0,phase2.allied[S4281+concession],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_concession,R0,phase2.allied[S4281+concession],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_concession,R0,phase2.allied[S4281+concession],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_concession,R0,phase2.allied[S4281+concession],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_concession,retal_tc,phase2.allied[S4281+concession],delay_china_installed,1000,31,True,0.0,2.6453520759916547,s1_n1000
+text_s4281_concession,retal_tc,phase2.allied[S4281+concession],delay_west_installed,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_concession,retal_tc,phase2.allied[S4281+concession],relative_installed,1000,31,True,0.0,2.509344910287224,s1_n1000
+text_s4281_concession,retal_tc,phase2.allied[S4281+concession],delay_china_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_concession,retal_tc,phase2.allied[S4281+concession],delay_west_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_concession,retal_tc,phase2.allied[S4281+concession],relative_used_trend,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_concession,retal_tc,phase2.allied[S4281+concession],delay_china_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_concession,retal_tc,phase2.allied[S4281+concession],delay_west_used_flat,1000,31,True,0.0,0.0,s1_n1000
+text_s4281_concession,retal_tc,phase2.allied[S4281+concession],relative_used_flat,1000,31,True,0.0,0.0,s1_n1000

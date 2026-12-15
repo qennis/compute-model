@@ -1,0 +1,174 @@
+# The parameter rows each phase-7 change introduced or changed (model.p7out: the paired chain of effects from the phase-6 canonical
+# run; docs/history/TOY_MODEL_PHASE7.md B.3 and G.3). A row whose value now differs from the reference run's (runs/p6-c87fc8013f24/params_used.csv),
+# or that the reference does not have, must be listed under exactly one change (tests/test_model.py). The research blocks' lists are
+# written by pipeline.evidence.proposals from the adopted proposals; the decisions' and fixes' are kept here by hand.
+changes:
+  decision 7:
+  - fleet.rest.headroom
+  FIX-009:
+  - node.JP.gallium.share
+  - node.JP.inp.share
+  - node.JP.tungsten.share
+  - west.tungsten.japan_share
+  FIX-011:
+  - node.JP.hf.upstream
+  - west.hf.china_share
+  FIX-012:
+  - west.battery.china_share
+  - west.nd_magnet.origin_share
+  FIX-013:
+  - west.optics_module.design_out
+  C.1:
+  - litho.service_tau_q
+  - retal.R2.depth
+  - west.gate0
+  Q3:
+  - fleet.etch.ai_fab_share
+  - fleet.import_qual_lag_q
+  - fleet.logic.ai_hbm_share
+  - idle.etch.share
+  - idle.warehoused.share
+  - realloc.mix.lag_q
+  - realloc.mix.lag_q.hbm
+  - realloc.mix.ramp_q
+  - realloc.mix.ramp_q.hbm
+  - realloc.mix.yield.hbm
+  - realloc.tools.lag_q.etch
+  Q4:
+  - conv.N_Z0_quarters
+  - conv.N_Z0_quarters.in_china
+  - conv.chip_growth_q
+  - conv.fu.N_Z0_quarters.T10k
+  - conv.fu.N_Z0_quarters.T1k
+  - conv.fu.N_Z0_quarters.T2k
+  - conv.fu.N_Z0_quarters.T2k.in_china
+  - conv.fu.idle_usable
+  - conv.fu.share_new.T10k
+  - conv.fu.share_new.T1k
+  - conv.fu.share_new.T2k
+  - conv.fu.use_share
+  - conv.fu.use_share_end
+  - conv.idc_extra
+  - conv.life_econ_q
+  - conv.output_mh100e_q
+  - conv.rho_phys
+  - conv.scattered_usable
+  - conv.stock_growth_q
+  - conv.use_share_scattered
+  - nonfab.licensed.fu_share.T10k
+  - nonfab.licensed.fu_share.T1k
+  - nonfab.licensed.fu_share.T2k
+  - nonfab.rented.fu_share
+  - nonfab.smuggled.fu_share.T10k
+  - nonfab.smuggled.fu_share.T1k
+  - nonfab.smuggled.fu_share.T2k
+  Q6:
+  - concession.licensed_add
+  - concession.licensed_add_ration
+  - nonfab.licensed.cap
+  - nonfab.licensed.fill_prob
+  - nonfab.licensed.growth_q_ration
+  - nonfab.licensed.share
+  - nonfab.licensed.share_fill
+  - nonfab.licensed.share_ration
+  - nonfab.rented.cut_lag_q
+  - nonfab.rented.growth_q_late
+  - nonfab.rented.growth_q_near
+  - nonfab.rented.reach
+  - nonfab.rented.rule_enact_q
+  - nonfab.rented.rule_prob
+  - nonfab.rented.rule_reach
+  - nonfab.rented.rule_u
+  - nonfab.rented.share
+  - nonfab.rented.termination_yr
+  - nonfab.smuggled.growth_q_late
+  - nonfab.smuggled.growth_q_near
+  - nonfab.smuggled.reach
+  - nonfab.smuggled.share
+  - nonfab.x_unit_mh100e
+  Q5:
+  - allyfold.JP.solo_prob
+  - allyfold.NL.solo_prob_fold.sens
+  - concession.q
+  - concession.relief_goods.HR8170
+  - concession.relief_goods.HSUB
+  - concession.relief_goods.S4281
+  - concession.relief_goods.SA6691
+  - concession.relief_service.HSUB
+  - concession.relief_service.S4281
+  - fold.cert_extra_q.HSUB
+  - fold.cert_extra_q.S4281
+  - fold.prob
+  - fold.prob.HSUB
+  - fold.q_fast
+  - fold.q_fast_share.HR8170
+  - fold.q_fast_share.HSUB
+  - fold.q_fast_share.S4281
+  - fold.q_fast_share.SA6691
+  - fold.q_fast_u
+  - fold.q_slow
+  - fold.relief_goods.HR8170
+  - fold.relief_goods.HSUB
+  - fold.relief_goods.S4281
+  - fold.relief_goods.SA6691
+  - fold.relief_service.HR8170
+  - fold.relief_service.HSUB
+  - fold.relief_service.S4281
+  - fold.relief_service.SA6691
+  Q7:
+  - ally.cert_q.KR
+  - ally.cert_q.SG
+  - ally.leakage.KR
+  - hbm.bond.share_kr
+  - hbm.bond.share_sgnl
+  - hbm.bond.share_us
+  - hbm.growth_q
+  - hbm.metro.share_jp
+  - hbm.metro.share_us
+  - hbm.pre_cut.JP
+  - hbm.pre_cut.KR
+  - hbm.pre_cut.NL
+  - hbm.pre_cut.SG
+  - hbm.pre_cut.US
+  - hbm.thin.share_jp
+  - hbm.tsv.share_jp
+  - hbm.tsv.share_us
+  - hbm_bond.A_rel_end
+  - hbm_bond.A_rel_start
+  - hbm_bond.N_W0
+  - hbm_bond.alpha_tool
+  - hbm_bond.delta_tool_q
+  - hbm_bond.qual_lag_q
+  - hbm_depo.A_rel_end
+  - hbm_depo.A_rel_start
+  - hbm_depo.N_W0
+  - hbm_depo.alpha_tool
+  - hbm_depo.delta_tool_q
+  - hbm_metro.A_rel_start
+  - hbm_metro.N_W0
+  - hbm_metro.alpha_tool
+  - hbm_metro.delta_tool_q
+  - hbm_metro.qual_lag_q
+  - hbm_thin.A_rel_end
+  - hbm_thin.A_rel_start
+  - hbm_thin.N_W0
+  - hbm_thin.alpha_tool
+  - hbm_thin.delta_tool_q
+  - hbm_thin.qual_lag_q
+  - hbm_tsv.A_rel_end
+  - hbm_tsv.A_rel_start
+  - hbm_tsv.N_W0
+  - hbm_tsv.alpha_tool
+  - hbm_tsv.delta_tool_q
+  - hbm_tsv.qual_lag_q
+  - realloc.tools.reach.b21.hbm_bond
+  - realloc.tools.reach.b21.hbm_depo
+  - realloc.tools.reach.b21.hbm_metro
+  - realloc.tools.reach.b21.hbm_thin
+  - realloc.tools.reach.b21.hbm_tsv
+  # D-HC-E1-01 (restructure lane E1, 2026-12-04): service.local_cover 0|0.3|0.7 -> 0|0.3|0.9 and service.local_lag_q 1|3|8 -> 0|3|8
+  # (widen only, expert interview XLG-001-q1, XLG-004-q1, grade C). Value changes only; both rows are read only under the variant
+  # service_local, so no default-model step moves. Claimed by the chain's last step, as later value changes are.
+  D-HC-E1-01 values:
+  - service.local_cover
+  - service.local_lag_q

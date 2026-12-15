@@ -1,0 +1,18 @@
+pair,q,side,old_p05,old_p50,old_p95,old_mean,new_p05,new_p50,new_p95,new_mean,paired_diff_p50,paired_diff_p05,paired_diff_p95,region,unit,paired_unit,changed,seed,draws,git
+M x TC,8,china,0.174767,0.848026,3.83945,1.27282,0.174767,0.848026,3.83945,1.27282,0,0,0,,,,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,16,china,2.28129,7.5727,14.6188,7.8103,2.28129,7.5727,14.6188,7.8103,0,0,0,,,,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,28,china,6.91172,18.1147,31.4843,18.5551,6.91172,18.1147,31.4843,18.5551,0,0,0,,,,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,8,west,0,0,1.01546,0.166284,0,0,1.01528,0.166261,0,-9.04257e-05,6.05692e-05,,,,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,16,west,0,0,1.49892,0.233476,0,0,1.49892,0.233422,0,-8.5872e-05,7.21624e-05,,,,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,28,west,0,0,1.30934,0.230483,0,0,1.30935,0.230439,0,-4.75808e-05,3.221e-05,,,,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,8,relative,-0.270911,0.775499,3.77574,1.10653,-0.270982,0.775611,3.77567,1.10656,0,-6.05692e-05,9.04257e-05,,,,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,16,relative,2.03491,7.43891,14.5884,7.57683,2.03491,7.43891,14.5884,7.57688,0,-7.21624e-05,8.5872e-05,,,,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,28,relative,6.4828,17.7805,31.3069,18.3246,6.4828,17.7805,31.3069,18.3246,0,-3.221e-05,4.75808e-05,,,,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,installed_2027Q4,level,51.1294,74.0646,102.359,75.2217,51.9684,74.0879,101.797,75.2381,6.25098e-05,-0.00818693,0.0149792,us,M H100e,relative,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,powered_2027Q4,level,46.8726,70.044,97.9634,71.0171,47.2859,70.0225,97.1921,71.0324,6.44912e-05,-0.00819507,0.0148601,us,M H100e,relative,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,installed_end2026,level,21.3772,30.4406,41.0958,30.696,21.6647,30.4786,40.8304,30.7031,6.89024e-05,-0.00821568,0.01477,us,M H100e,relative,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,installed_end2026,level,8.46108,12.0484,16.2657,12.1495,8.57486,12.0634,16.1607,12.1523,6.89024e-05,-0.00821568,0.01477,us,M B300e,relative,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,installed_2027Q4,level,59.8338,86.0318,117.11,87.0771,60.6689,86.0139,116.359,87.0974,6.24125e-05,-0.00818363,0.0149886,west,M H100e,relative,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,powered_2027Q4,level,53.9872,80.2252,111.121,81.7328,54.7881,80.2802,110.398,81.7513,6.44773e-05,-0.00820588,0.0148545,west,M H100e,relative,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,installed_end2026,level,24.3753,34.561,46.217,34.7699,24.7391,34.5156,45.8269,34.7781,6.89024e-05,-0.00821568,0.01477,west,M H100e,relative,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt
+M x TC,installed_end2026,level,9.64772,13.6792,18.2927,13.7619,9.79174,13.6613,18.1383,13.7651,6.89024e-05,-0.00821568,0.01477,west,M B300e,relative,model.west_core_cn_scale: sales -> own,1,1000,48b6a164+wt

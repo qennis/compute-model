@@ -1,0 +1,68 @@
+# FY27 NDAA Sec. 10323 (MATCH, final House text of 8 Dec 2026): the headline MATCH family under the final text
+# (D-RS-P1NDAA-01..04). Built as match_ndaa6040 is (base match_s4281: the US layer, NL / JP on the mirror rows, KR / SG on the HBM
+# bonders), with the final text's allied extension date: the C-B route's keys written here (cert_fixed), lag = the one-time waiver.
+id: match_ndaa10323
+kind: policy
+label: "FY27 NDAA Sec. 10323: countrywide controls, presumption of denial on transfers, servicing licensed case by case, allies not matched brought under US jurisdiction (central state)"
+status: example
+sources: [D-RS-P1NDAA-01, D-RS-P1NDAA-02, D-RS-P1NDAA-03, D-RS-P1NDAA-04, D-RS-FIX237-02, D-RS-FIX237-03, D-RS-FIX237-04,
+          D-RS-ADD237-06, D-RS-ADD237-07, D-RS-ADD237-14, D-RS-ADD237-15, D-RS-ADD237-16, D-RS-K8A237-01, D-RS-K8A237-02, D-RS-K8A237-03]
+base: match_s4281
+hits:
+  china:
+    # (b)(2)(B), (c)(2), pp. 3874-3876: an ally not harmonized -> US jurisdiction over its chokepoint SME by the certification date
+    # (the C-B route: imposed leakage), the (c)(3) one-time waiver as the lag after the US cut. cert_fixed: model/cert.py leaves
+    # these levers to the keys below (C-B-fast's keys, with the final text's date in place of cert.rule_q.fast.SA6691).
+    cert_fixed: NL,JP,KR,SG
+    # (c)(1)(C), (c)(2)(B)(iii): tools and parts to (k)(8) covered facilities prohibited at covered_share.<g>.NDAA10323 (D-RS-K8A237-03)
+    covered_tier: prohibit
+    imposed:NL: true
+    imposed:JP: true
+    imposed:KR: true
+    imposed:SG: true
+    lag:NL: ndaa10323.waiver_q
+    lag:JP: ndaa10323.waiver_q
+    lag:KR: ndaa10323.waiver_q
+    lag:SG: ndaa10323.waiver_q
+    impose_q:NL: null
+    impose_q:JP: null
+    impose_q:KR: null
+    impose_q:SG: null
+    deadline_q:NL: null
+    deadline_q:JP: null
+    deadline_q:KR: null
+    deadline_q:SG: null
+    # (j): sunset five years after enactment (22 Dec 2031 at the central), after the 2030 reporting horizon: false and true run the
+    # same through 2030Q4 (the engine runs on to 2035Q4, where only cells past the sunset differ); false is (j)(2)'s savings-clause
+    # reading (D-RS-ADD237-10, -10a; the lapse state is match_ndaa10323_lapse, sunset_q quarters after the cut)
+    sunset: false
+    # (k)(7), pp. 3885-3886; (c)(1)(B), (c)(2)(B)(ii): servicing needs a licence with NO presumption of denial (D-RS-FIX237-02):
+    # case by case on the US lever and on the allies under US jurisdiction (the presumption is match_ndaa10323_svcpod)
+    service:US: ndaa10323.service_denial
+    service_cbc:NL: ndaa10323.service_denial
+    service_cbc:JP: ndaa10323.service_denial
+    service_cbc:KR: ndaa10323.service_denial
+    service_cbc:SG: ndaa10323.service_denial
+    # (a)(3), p. 3872 lists components to Chinese toolmakers for consideration, but they are cut anyway (D-RS-ADD237-15, -16): (k)(8)(C),
+    # p. 3887, makes "any producer ... of semiconductor manufacturing equipment that is restricted by United States end-user or end-use
+    # controls" (PRC-headquartered) a covered facility, and EAR 744.23(a)(4) (an SME end-use control, capture C-d20b1de550d1d8c8)
+    # restricts every PRC-headquartered toolmaker, AMEC included; (c)(1)(C) / (c)(2)(B)(iii) prohibit every applicable item to a covered
+    # facility, US and imposed allies alike. So no component key is off: the JP and US subsystems to every domestic maker group, the
+    # chucks and the RF generators are all cut (the US rows are the increment of a prohibition over 744.23's presumption of denial). The
+    # TSV deposition / etch, hybrid bonding and TCB tools are key chokepoint SME by (a)(2)(A)(ii)(II) and cut as the rest (D-RS-ADD237-14).
+    # (k)(8) covered facilities: covered_share.<g>.NDAA10323 re-derived from the final text (D-RS-K8A237-01), so the fleet_only guard
+    # (D-RS-FIX237-04) is gone: service_scope facility* / resist_reach facility run on those rows (the central stays fleet, D-RS-K8A237-02)
+model_flags:
+  # the final text's own rows (D-RS-ADD237-07; was SA6691, D-RS-P1NDAA-01): fold.q_fast_share.NDAA10323, the fold ceilings
+  # ndaa10323.fold_* (core.TEXT_ROWS), the (c)(2)(A) reach cells reach.cb.<cat>.NDAA10323; no July (SA6691) or S. 4281 row is read
+  bill_text: NDAA10323
+  cert_scenario:
+    NL: C-B-fast
+    JP: C-B-fast
+    rest: as_NL
+  ca_layer: mirror
+note: >-
+  Sources: House text H.R. 11244 (Rules print 8 Dec 2026 5:30 pm), evkit capture C-5395c35429c10b01, Sec. 10323 pp. 3870-3889
+  (SECTIONS.csv rows). Scope central: every tool group in (DUV immersion in by (a)(2)(A)(ii)(I); dry DUV out by (a)(2)(B), inert: no
+  dry group), every component to the Chinese toolmakers cut as (k)(8)(C) covered facilities (D-RS-ADD237-15, -16; was the consideration list out, D-RS-FIX237-03, then per lever at the listed makers, D-RS-ADD237-06); the final text's own rows (bill_text NDAA10323, D-RS-ADD237-07). Servicing case by case (D-RS-FIX237-02). Timing: the engines' cut (scenario.cut_start_q) = enactment + 150 days at
+  the central (2027Q3). Country of concern per 10 U.S.C. 4872(f): China in the model.

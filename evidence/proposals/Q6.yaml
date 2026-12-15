@@ -1,0 +1,829 @@
+# Q6 proposals, transcribed from research/Q4/Q6/model_handoff.md (non-fab flows: rented, licensed, smuggled), with the
+# reasoning rows of research/Q4/Q6/flows.csv and concessions.csv that the handoff points to. Units as in params/:
+# "x" = multiple of domestic fab output per quarter at 2027Q1 (0.30M H100e a quarter; 1.0x = 1.2M H100e a year).
+block: Q6
+handoff: research/Q4/Q6/model_handoff.md
+handoff_date: 2026-10-15
+author: Q6 verifier
+proposals:
+  - id: Q6-P01
+    section: "1. Proposed values"
+    param: nonfab.rented.share
+    kind: existing
+    current: [0.17, 0.42, 1.0]
+    proposed: [0.25, 0.55, 1.1]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: x fab output per quarter at 2027Q1
+    grade: C
+    method: conversion of three estimates kept side by side
+    basis: >-
+      Rented additions 0.3 / 0.65 / 1.3M H100e/yr. Kept side by side: Epoch-tracked Johor/Batam sites +0.735M in
+      Jan-Oct 2026 = 1.06M/yr annualised (Q6-D-001); SemiAnalysis +0.67 GW/yr converted = 0.33-0.80M/yr (Q6-D-002);
+      B9b 0.5M.
+    claims: [Q6-D-001, Q6-D-002, B9b-007, Q6-1-002, Q6-1-009, Q6-1-010, Q6-V-001, Q6-V-002]
+    structure: ""
+    notes: >-
+      Additions entering 2027 (frontier-usable, most revocable). flows.csv rented/share: 0.3/1.2, 0.65/1.2, 1.3/1.2;
+      B9b had 0.17|0.42|1.0, raised because Epoch's 2026 site series and the Sep-Oct 2026 leases (Tencent-Oracle)
+      post-date B9b. flows.csv rented/additions: low 0.3 = the SemiAnalysis conversion's low end; high 1.3 = the
+      Epoch annualised rate plus Tencent-Oracle not overlapping (Tencent-Oracle 100k chips, 0.1-0.25M H100e over the
+      lease ramp, may overlap Oracle Batam's 'Tencent #speculative'). Claims: Q6-D-001 and Q6-D-002 from the handoff
+      cell; 'B9b 0.5M' (flows.csv 'B9b§4') matched to B9b-007 (nonfab.rented.share, annual rate 0.2 / 0.5 / 1.2M
+      H100e); Q6-1-002, Q6-1-009, Q6-1-010, Q6-V-001, Q6-V-002 from flows.csv rented/additions.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P01 (the handoff's values) replaces nonfab.rented.share's values (0.17|0.42|1).
+
+  - id: Q6-P02
+    section: "1. Proposed values"
+    param: nonfab.rented.growth_q
+    kind: existing
+    current: [-0.05, 0.05, 0.12]
+    proposed: null
+    alternative: [-0.08, 0.02, 0.10]
+    alternative_note: if one row must stay
+    distribution: range
+    unit: per quarter
+    grade: D
+    method: judgement
+    basis: >-
+      Leased GW doubling 2026-29 (Q6-1-023) and per-watt gains vs a front-loaded 2026 Johor ramp, host limits,
+      renters' stated shift home (Q6-V-003). If one row must stay: -0.08 / 0.02 / 0.10.
+    claims: [Q6-1-023, Q6-V-003, Q6-D-001, Q6-1-021, Q6-1-019, B9-005, B9-010, Q6-1-036, Q6-2-027]
+    structure: two phases
+    notes: >-
+      "Replace with two phases": to 2027Q4 -0.05 / 0.03 / 0.10 (nonfab.rented.growth_q_near, Q6-P03); 2028-2034
+      -0.10 / 0.00 / 0.08 (nonfab.rented.growth_q_late, Q6-P04). Section 2: a level of additions at 2027Q1 times a
+      two-phase growth rate. Claims: Q6-1-023 and Q6-V-003 from the handoff cell, the rest from the two flows.csv
+      rented/growth rows; 'compute per watt 0.04-0.085/q (B9)' matched to B9-010 (0.043 to 0.085 a quarter) and
+      B9-005 (leased GW doubling times compute per watt x1.2-1.4 a year).
+    status: adopted
+    reason: >-
+      Replaced by two phases under model.nonfab_growth two_phase (the default): nonfab.rented.growth_q_near (Q6-P03) to
+      2027Q4 and growth_q_late (Q6-P04) after. The single row keeps its values (-0.05|0.05|0.12) for the variant
+      nonfab_growth_single; the handoff's single-row fallback (-0.08|0.02|0.10, 'if one row must stay') is not needed and not
+      taken.
+
+  - id: Q6-P03
+    section: "1. Proposed values"
+    param: nonfab.rented.growth_q_near
+    kind: new
+    current: null
+    proposed: [-0.05, 0.03, 0.10]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: per quarter
+    grade: D
+    method: judgement on C inputs
+    basis: >-
+      Leased GW doubling 2026-29 (Q6-1-023) and per-watt gains vs a front-loaded 2026 Johor ramp, host limits,
+      renters' stated shift home (Q6-V-003). If one row must stay: -0.08 / 0.02 / 0.10.
+    claims: [Q6-1-023, Q6-V-003, Q6-D-001, Q6-1-021, Q6-1-019, B9-005, B9-010]
+    structure: "two phases: a level of additions at 2027Q1 times a two-phase growth rate"
+    notes: >-
+      To 2027Q4, with no new rule (flows.csv: 'to ~2027'; rules are carried as steps, not in growth). Section 2:
+      near-term rates are evidence-based to about 2027. flows.csv rented/growth near_term: up: leased GW doubling
+      2026-29 (0.058/q on capacity, roughly constant GW additions) plus compute per watt 0.04-0.085/q (B9); down: the
+      2026 Johor ramp looks front-loaded (two DayOne sites already ~895 MW), Malaysia permit and project vetting,
+      Nvidia's Asian buyer cull, Tencent ties capacity to domestic GPU ramp; 'Judgement on C inputs.' Claims: Q6-1-023
+      and Q6-V-003 from the handoff cell; Q6-D-001, Q6-1-021, Q6-1-019 from flows.csv; B9 matched to B9-010 and
+      B9-005.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P03 (the handoff's values), the new row nonfab.rented.growth_q_near; read under
+      model.nonfab_growth two_phase (the default; variant nonfab_growth_single) for the first four quarters.
+
+  - id: Q6-P04
+    section: "1. Proposed values"
+    param: nonfab.rented.growth_q_late
+    kind: new
+    current: null
+    proposed: [-0.10, 0.00, 0.08]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: per quarter
+    grade: D
+    method: judgement (wide scenario range with stated reasoning)
+    basis: >-
+      Leased GW doubling 2026-29 (Q6-1-023) and per-watt gains vs a front-loaded 2026 Johor ramp, host limits,
+      renters' stated shift home (Q6-V-003). If one row must stay: -0.08 / 0.02 / 0.10.
+    claims: [Q6-1-023, Q6-V-003, Q6-1-036, Q6-1-021, Q6-2-027]
+    structure: "two phases: a level of additions at 2027Q1 times a two-phase growth rate"
+    notes: >-
+      2028-2034. Section 2: long-run ranges are wide scenario ranges with stated reasoning, not extrapolations.
+      flows.csv rented/growth long_run: low: Huawei 960/970/980 cadence and renters' stated intent to bring capacity
+      home (Tencent CSO), host-state limits, a rule; high: Alibaba 20 GW-by-2032 build-out and Malaysia's 4.5 GW
+      announced pipeline tenanted, Rubin-class per-watt gains; no source measures post-2028; equivalent level range
+      0-2.5M H100e/yr by 2034. Claims: Q6-1-023 and Q6-V-003 from the handoff cell; Q6-1-036, Q6-1-021, Q6-2-027
+      from flows.csv.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P04 (the handoff's values), the new row nonfab.rented.growth_q_late; read under
+      model.nonfab_growth two_phase from 2028 on.
+
+  - id: Q6-P05
+    section: "1. Proposed values"
+    param: nonfab.rented.reach
+    kind: existing
+    current: [0, 0.4, 0.7]
+    proposed: [0, 0.05, 0.2]
+    alternative: [0, 0.35, 0.85]
+    alternative_note: single row spanning both
+    distribution: range
+    unit: share
+    grade: D
+    method: judgement
+    basis: >-
+      BIS 31 May 2026 guidance reaches new chips at Chinese-owned sites only, installed kept 'until further notice'
+      (Q6-1-025). Bills need a Secretary determination (Q6-1-014/015).
+    claims: [Q6-1-025, Q6-1-014, Q6-1-015, Q6-1-029, Q6-1-018]
+    structure: >-
+      plus a step: with probability rule_prob a remote-access rule takes effect cut_lag_q after enactment and removes
+      reach of the rented stock and flow (the rule's reach is nonfab.rented.rule_reach, Q6-P06)
+    notes: >-
+      Proposed = today's rules (0 / 0.05 / 0.2); with a remote-access rule 0.2 / 0.5 / 0.85 is nonfab.rented.rule_reach
+      (Q6-P06); the alternative is the handoff's single row spanning both. Grade: the handoff's cell reads 'A (rule
+      text) / D (reach)'; D is the grade of the value. flows.csv rented/rule_BIS_guidance gives the same 0.0 / 0.05 /
+      0.2 as 'fraction of rented additions cut', graded 'A (rule) / C (reach)' (C against the handoff's D): reaches
+      exports of new chips to Chinese-HQ or Chinese-parented entities anywhere; text has no cloud, remote or lease;
+      leases from non-Chinese operators (the main channel per FT) are outside it; installed systems keep running until
+      BIS says otherwise (0-1 q by BIS notice). flows.csv also has rented/rule_host (host-country rules, 0.0 / 0.05 /
+      0.2, step, 2-4 q, C), which the handoff does not carry. Claims: Q6-1-025, Q6-1-014, Q6-1-015 from the handoff
+      cell ('Q6-1-014/015' expanded); Q6-1-029, Q6-1-018 from flows.csv rented/rule_BIS_guidance.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P05 (the handoff's values) replaces nonfab.rented.reach's values (0|0.4|0.7): today's
+      rules, the bill's CHIPS lever; a remote-access rule is nonfab.rented.rule_reach (Q6-P06) under model.rented_rule.
+
+  - id: Q6-P06
+    section: "1. Proposed values"
+    param: nonfab.rented.rule_reach
+    kind: new
+    current: null
+    proposed: [0.2, 0.5, 0.85]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: D
+    method: judgement
+    basis: >-
+      BIS 31 May 2026 guidance reaches new chips at Chinese-owned sites only, installed kept 'until further notice'
+      (Q6-1-025). Bills need a Secretary determination (Q6-1-014/015).
+    claims: [Q6-1-025, Q6-1-014, Q6-1-015, Q6-1-035, Q6-1-021, Q6-1-034]
+    structure: >-
+      plus a step: with probability rule_prob a remote-access rule takes effect cut_lag_q after enactment and removes
+      reach of the rented stock and flow
+    notes: >-
+      Reach with a remote-access rule in force; section 2's step 'removes reach of the rented stock and flow'.
+      flows.csv rented/rule_remote_access_reach ('fraction of rented stock and additions cut'; 2-8 q after enactment;
+      existing 5-yr leases may be grandfathered): both bill texts act only after a Secretary determination of serious
+      risk; Senate text is narrow (IaaS, 'foreign person of concern', listed uses), House text broad (any foreign
+      person, 'could pose'); Nvidia reads RASA as possibly barring cloud services to any China-parented firm;
+      foreign-owned operators (~3 of 4.5 GW in Malaysia, no US persons) are harder to reach than Oracle/US clouds;
+      Cloud Security Act is voluntary reporting (no cut). Grade: the handoff's cell reads 'A (rule text) / D
+      (reach)'; flows.csv D. Claims: Q6-1-025, Q6-1-014, Q6-1-015 from the handoff cell; Q6-1-035, Q6-1-021,
+      Q6-1-034 from flows.csv.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P06 (the handoff's values), the new row nonfab.rented.rule_reach; read under
+      model.rented_rule drawn (the default; variant rented_rule_none): what a remote-access rule removes of the rented stream
+      and the leased pool, baseline and scenarios alike.
+
+  - id: Q6-P07
+    section: "1. Proposed values"
+    param: nonfab.rented.rule_prob
+    kind: new
+    current: null
+    proposed: [0.03, 0.10, 0.25]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: probability
+    grade: D
+    method: judgement
+    basis: >-
+      Senate Banking no action since Jan 2026; Commerce draft not followed up by 15 Oct; Busan truce (Q6-1-020).
+    claims: [Q6-1-020, Q6-1-014, Q6-1-015, Q6-1-004, Q6-1-006, Q6-1-013]
+    structure: >-
+      plus a step: with probability rule_prob a remote-access rule takes effect cut_lag_q after enactment and removes
+      reach of the rented stock and flow
+    notes: >-
+      P(remote-access rule in force by end-2027) (RASA S.3519/H.R.2683, or a Commerce rule). flows.csv
+      rented/rule_remote_access: H.R.2683 passed 369-22 on 12 Jan 2026, in Senate Banking since 13 Jan with no action;
+      S.3519 referred 17 Dec 2025, no action; Commerce draft reported Aug 2026, no follow-up found by 15 Oct; a March
+      2026 draft reportedly withdrawn within ~1 week (D); lawyers doubt authority without statute; Busan truce extended
+      and Beijing treats new controls as violations; 'Judgement.' Claims: Q6-1-020 from the handoff cell; Q6-1-014,
+      Q6-1-015, Q6-1-004, Q6-1-006, Q6-1-013 from flows.csv.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P07 (the handoff's values), the new row nonfab.rented.rule_prob; read under
+      model.rented_rule drawn, with the event draw nonfab.rented.rule_u and the enactment quarter nonfab.rented.rule_enact_q
+      (support rows; 'in force by end-2027' read as enactment by end-2027, logged).
+    rows: [nonfab.rented.rule_u, nonfab.rented.rule_enact_q]
+
+  - id: Q6-P08
+    section: "1. Proposed values"
+    param: nonfab.rented.cut_lag_q
+    kind: new
+    current: null
+    proposed: [2, 4, 8]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: D
+    method: judgement (nearest analogue)
+    basis: >-
+      Determination then rulemaking; Chip Security Act's 180-day clause is the nearest analogue (Q6-3-022). Existing
+      5-year leases may be grandfathered.
+    claims: [Q6-3-022, Q6-1-014, Q6-1-015]
+    structure: >-
+      plus a step: with probability rule_prob a remote-access rule takes effect cut_lag_q after enactment and removes
+      reach of the rented stock and flow
+    notes: >-
+      Quarters from enactment to effect. flows.csv rented/rule_remote_access gives 'enactment + Secretary
+      determination + rule: 2-8 q after enactment' (no central; the central 4 is the handoff's). The rule's probability
+      (nonfab.rented.rule_prob) is stated as 'in force by end-2027'; the handoff does not say whether this lag runs
+      inside or after that horizon. Claims: Q6-3-022 from the handoff cell; Q6-1-014 and Q6-1-015 (the bill texts'
+      Secretary determination, cited for the same point in the reach row) added for 'Determination'.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P08 (the handoff's values), the new row nonfab.rented.cut_lag_q; read under
+      model.rented_rule drawn: the rule takes effect this long after its enactment.
+
+  - id: Q6-P09
+    section: "1. Proposed values"
+    param: nonfab.licensed.share
+    kind: existing
+    current: [0.01, 0.07, 0.75]
+    proposed: [0.005, 0.03, 0.07]
+    alternative: null
+    alternative_note: ""
+    distribution: two states
+    unit: x fab output per quarter at 2027Q1
+    grade: {low: B, central: B, high: C}
+    method: derived from observed shipments (Q6-2-038)
+    basis: >-
+      Q6-2-038 (corrected).
+    claims: [Q6-2-038, Q6-2-001, Q6-2-002, Q6-2-003, Q6-2-007, Q6-2-008]
+    structure: ""
+    notes: >-
+      The phase-3 single row. Proposed cell: 'ration level 0.005 / 0.03 / 0.07; fill as below' (fill:
+      nonfab.licensed.share_fill 0.1 / 0.4 / 0.83 until nonfab.licensed.cap, Q6-P12, Q6-P13); transcribed as it stands.
+      Grade: the cell reads 'B / C', taken as the ration row's 'B (low, central) / C (high)' (same values, same claim);
+      it could instead mean B for the ration level and C for fill. Q6-2-038 (corrected) gives 0.0 | 0.03 | 0.07: low
+      0.0 against the handoff's 0.005. Claims: Q6-2-038 from the handoff cell; Q6-2-001, Q6-2-002, Q6-2-003, Q6-2-007,
+      Q6-2-008 from flows.csv licensed/ration_level.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P09 (the handoff's values) replaces nonfab.licensed.share's values (0.01|0.07|0.75); read
+      only under model.licensed_state uniform (phase 3).
+
+  - id: Q6-P10
+    section: "1. Proposed values"
+    param: nonfab.licensed.fill_prob
+    kind: existing
+    current: [0.05, 0.3, 0.7]
+    proposed: [0.03, 0.12, 0.3]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: probability
+    grade: D
+    method: judgement (product of two judged probabilities)
+    basis: >-
+      P(US licences hold) x P(Beijing lifts the per-order gate by 2027) = 0.75 x 0.2 (Q6-2-040, corrected). No data
+      point supports 0.7.
+    claims: [Q6-2-040, Q6-2-001, Q6-2-010, Q6-2-012, Q6-2-013, Q6-2-003, Q6-2-023, Q6-2-036-c1]
+    structure: ""
+    notes: >-
+      P(US cap fills rather than Beijing rations) through 2027; section 2: two states drawn once. flows.csv
+      licensed/state: 0.75 x 0.2 = 0.15, rounded down for Nvidia's zero China DC guide and the 24 Sep 2026 summit
+      producing no chip deal; Beijing relenting on the non-controlled RTX Pro 5500 (D) is the only sign of movement.
+      Q6-2-040 (corrected): the third gate (domestic supply stays short) is a cause of the second and is not
+      multiplied in. flows.csv also has licensed/long_run_mix, P(open-market path by 2030) 0.1 / 0.2 / 0.4 (D), and
+      long_run_closed / long_run_open levels to 2034, which the handoff does not carry. Claims: Q6-2-040 from the
+      handoff cell; the rest from flows.csv licensed/state.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P10 (the handoff's values) replaces nonfab.licensed.fill_prob's values (0.05|0.3|0.7).
+
+  - id: Q6-P11
+    section: "1. Proposed values"
+    param: nonfab.licensed.share_ration
+    kind: existing
+    current: [0.01, 0.07, 0.15]
+    proposed: [0.005, 0.03, 0.07]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: x fab output per quarter at 2027Q1
+    grade: {low: B, central: B, high: C}
+    method: observed range
+    basis: >-
+      H200 0 in Feb-Jun 2026, ~20k in one quarter, guided 0 for Aug-Oct; MI308 0.01-0.04 (Q6-2-001/003/007/008).
+    claims: [Q6-2-001, Q6-2-003, Q6-2-007, Q6-2-008, Q6-2-038, Q6-2-002]
+    structure: ""
+    notes: >-
+      Ration state. Section 2: 'Ration: flat level share_ration, small steps up on concessions
+      (concession.licensed_add_ration).' flows.csv licensed/ration_level gives 0.0 / 0.03 / 0.07 (low 0.0 against the
+      handoff's 0.005; Q6-2-038 also 0.0; SUMMARY.md gives 0.005 / 0.03 / 0.07): H20 ~0 since mid-2025; MI308
+      ~0.03-0.04 in Q4 2025 then ~0.01; H200 ~20k (0.067) in the quarter to Jul/Aug; 'Placeholder 0.07 is the top of
+      the observed range, not its centre.' Reach 0.9-1.0 within 1 q. Claims: Q6-2-001, Q6-2-003, Q6-2-007, Q6-2-008
+      from the handoff cell ('Q6-2-001/003/007/008' expanded); Q6-2-038, Q6-2-002 from flows.csv.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P11 (the handoff's values) replaces nonfab.licensed.share_ration's values
+      (0.01|0.07|0.15).
+
+  - id: Q6-P12
+    section: "1. Proposed values"
+    param: nonfab.licensed.share_fill
+    kind: existing
+    current: [0.275, 0.55, 0.825]
+    proposed: [0.1, 0.4, 0.83]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: x fab output per quarter at 2027Q1
+    grade: C
+    method: arithmetic on the cap (Q6-2-039)
+    basis: >-
+      Cap reached in 12 / 6 / 3.4 quarters (Q6-2-039).
+    claims: [Q6-2-039, Q6-2-035, Q6-2-004, Q6-2-037, Q6-2-016]
+    structure: >-
+      paid only until a cumulative cap is reached: flow share_fill until the cumulative cap is reached, then zero
+      unless the cap rises with US sales
+    notes: >-
+      Fill state, 'paid only until a cumulative cap is reached' (nonfab.licensed.cap, Q6-P13); fill-state growth none
+      (step to cap). Section 2: a constant fill rate held to 2034 overshoots the cap about 26-fold. flows.csv
+      licensed/fill_level: at the ~0.85M cap, 12 / 6 / 3.4 quarters give 0.24 / 0.47 / 0.83; the low cap 0.4M over 12
+      q gives 0.11; Hong Kong landing and ~0.5-0.7M Nvidia inventory limit the pace. The proposed central 0.4 is not
+      derived in either file. Q6-2-039 itself computes 5.2 (3.4-12.6) quarters to exhaust the cap at the current 0.55 /
+      0.825 / 0.27. Current: the handoff states 0.275 / 0.55 / 0.825; params/china_fleet.csv has 0.27 / 0.55 / 0.825
+      (lowered after the canonical run, which used 0.275). Claims: Q6-2-039 from the handoff cell; the rest from
+      flows.csv licensed/fill_level.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P12 (the handoff's values) replaces nonfab.licensed.share_fill's values (0.27|0.55|0.825);
+      paid until the cap nonfab.licensed.cap under model.licensed_cap.
+
+  - id: Q6-P13
+    section: "1. Proposed values"
+    param: nonfab.licensed.cap
+    kind: new
+    current: null
+    proposed: [0.4, 0.85, 1.0]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: M H100e cumulative
+    grade: {low: C, central: B, high: C}
+    method: source estimate (CNAS via B9b) and per-firm arithmetic
+    basis: >-
+      CNAS via B9b; per-firm 75-100k x ~10 (Q6-2-004, Q6-2-035). Rises only with US sales.
+    claims: [Q6-2-004, Q6-2-035, B9b-001, B9b-009]
+    structure: >-
+      Fill: flow share_fill until the cumulative cap is reached, then zero unless the cap rises with US sales
+    notes: >-
+      Cumulative licensed cap (H200 + MI325X). Grade: the cell reads 'B (850k) / C': central B, ends C. flows.csv
+      licensed/cap: aggregate ~850k (CNAS, B9b); per-company 75k (Bloomberg) vs 100k (FT) x ~10 firms = 0.75-1.0M;
+      grows with US sales (the cap is 50% of cumulative US sales, Q6-2-035). Claims: Q6-2-004, Q6-2-035 from the
+      handoff cell; 'CNAS via B9b' (flows.csv 'B9b§1.4') matched to B9b-001 and B9b-009, the B9b rows whose sources
+      cite CNAS's cap of about 850,000 H200 (B9b section 1.4, the dated licensing table, has no evidence row of its
+      own); Q6-2-035 (Introl) also cites CNAS.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P13 (the handoff's values), the new row nonfab.licensed.cap; read under model.licensed_cap
+      (the default; variant licensed_cap_off) in the fill state, in quarters of 2027Q1 output at nonfab.x_unit_mh100e (a
+      support row: Q6's unit, 0.30M H100e a quarter); a concession adds within the state and the cap still binds.
+    rows: [nonfab.x_unit_mh100e]
+
+  - id: Q6-P14
+    section: "1. Proposed values"
+    param: nonfab.licensed.growth_q
+    kind: existing
+    current: [-0.1, 0, 0.15]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: two states
+    unit: per quarter
+    grade: D
+    method: judgement
+    basis: >-
+      Every move since 2022 was a step.
+    claims: [Q6-2-033, Q6-2-024, Q6-2-023, Q6-2-013]
+    structure: "two states: ration -0.15/0/0.05, fill none (step to cap)"
+    notes: >-
+      Proposed cell: 'ration state -0.15 / 0 / 0.05; fill state none (step to cap)'. The ration-state rate is
+      nonfab.licensed.growth_q_ration (Q6-P15). flows.csv labels its licensed/ration_growth row '=
+      nonfab.licensed.growth_q'. The current row's evidence (B9b-002) already says a rate fits badly because every
+      move since 2022 was a step. Claims: the handoff cell cites none; Q6-2-033, Q6-2-024, Q6-2-023, Q6-2-013 from
+      flows.csv licensed/ration_growth.
+    status: adopted
+    reason: >-
+      Two states under model.licensed_cap (the default): the ration state grows at nonfab.licensed.growth_q_ration (Q6-P15),
+      the fill state not at all (a step to the cap). The row keeps its values (-0.1|0|0.15) for the variant licensed_cap_off
+      and licensed_state uniform.
+
+  - id: Q6-P15
+    section: "1. Proposed values"
+    param: nonfab.licensed.growth_q_ration
+    kind: new
+    current: null
+    proposed: [-0.15, 0, 0.05]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: per quarter
+    grade: D
+    method: judgement
+    basis: >-
+      Every move since 2022 was a step.
+    claims: [Q6-2-033, Q6-2-024, Q6-2-023, Q6-2-013]
+    structure: "two states: ration-state growth here; fill state none (step to cap)"
+    notes: >-
+      Ration state only. flows.csv licensed/ration_growth (form 'rate (fits badly; steps)'): every move since 2022 was
+      a step (licence, CAC order, NDRC batch); under ration the level is flat; the drift is down as domestic-preference
+      rules widen (state-funded DCs domestic-only). Section 2 describes the ration state as a 'flat level'. Claims:
+      the handoff cell cites none; all four from flows.csv licensed/ration_growth.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P15 (the handoff's values), the new row nonfab.licensed.growth_q_ration; read under
+      model.licensed_cap in the ration state, in place of nonfab.licensed.growth_q.
+
+  - id: Q6-P16
+    section: "1. Proposed values"
+    param: nonfab.licensed.reach
+    kind: keep
+    current: [0.9, 1, 1]
+    proposed: [0.9, 1.0, 1.0]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: A
+    method: observed episode
+    basis: >-
+      B9b episode 3; H200 must pass US inspection.
+    claims: [B9b-020, B9b-013, Q6-2-010]
+    structure: ""
+    notes: >-
+      Keep, 'within 1 quarter'. flows.csv licensed/reach: Apr 2025: $4.6bn/q of H20 to zero within a quarter; H200
+      must pass US inspection, so a US stop is immediate. 'B9b episode 3' (B9b section 6, episode 3: the 9 Apr 2025
+      H20 licence requirement; flows.csv 'B9b§6') matched to B9b-020 (nonfab.licensed.reach) and B9b-013
+      (target.licensed_cut_speed_q); Q6-2-010 from flows.csv.
+    status: adopted
+    reason: >-
+      Kept: values unchanged (0.9|1|1); its derivation (adopt_range on B9b-020) now also cites B9b-013 and Q6-2-010.
+
+  - id: Q6-P17
+    section: "1. Proposed values"
+    param: nonfab.smuggled.share
+    kind: existing
+    current: [0.12, 0.33, 0.85]
+    proposed: [0.10, 0.30, 0.80]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: x fab output per quarter at 2027Q1
+    grade: C
+    method: 2025 estimates (Q6-D-003) adjusted for 2026 signals (judgement)
+    basis: >-
+      2025: Epoch 0.40, ChinaTalk 0.26, Epoch Q4 allocation 0.32 (Q6-D-003). No 2026 estimate; 2026 signals mostly
+      down (Q6-3-007, -015, -005, -030).
+    claims: [Q6-D-003, Q6-3-007, Q6-3-015, Q6-3-005, Q6-3-030, Q6-3-010, Q6-3-011, Q6-1-019]
+    structure: ""
+    notes: >-
+      Smuggled flow at 2027Q1. flows.csv smuggled/level: Epoch 0.40 has a CI to ~1.07; 2026 signals mostly down:
+      Malaysia route -80% (B), B300 grey price 4M to 7M yuan with Reuters citing a crackdown drying up supply (C),
+      largest pipeline indicted Mar 2026 (A), Nvidia buyer cull (C), 56 of 130 Taiwan-case servers seized (B); up:
+      B300 is 2.53 H100e per chip; demand rising. Reach by enforcement only, 0.15-0.55. Claims: Q6-D-003, Q6-3-007,
+      Q6-3-015, Q6-3-005, Q6-3-030 from the handoff cell ('-015, -005, -030' expanded); Q6-3-010, Q6-3-011, Q6-1-019
+      from flows.csv smuggled/level.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P17 (the handoff's values) replaces nonfab.smuggled.share's values (0.12|0.33|0.85).
+
+  - id: Q6-P18
+    section: "1. Proposed values"
+    param: nonfab.smuggled.growth_q
+    kind: existing
+    current: [-0.08, 0, 0.08]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: per quarter
+    grade: D
+    method: judgement
+    basis: >-
+      Enforcement tightened on three layers in 2026; per-chip gains push up.
+    claims: [Q6-3-007, Q6-3-015, Q6-3-005, Q6-3-030, Q6-3-020, Q6-3-032, Q6-3-022, Q6-3-023]
+    structure: two phases
+    notes: >-
+      Proposed cell: to 2027Q4 -0.10 / -0.02 / 0.06 (nonfab.smuggled.growth_q_near, Q6-P19); 2028-2034 -0.12 / -0.02 /
+      0.08 (nonfab.smuggled.growth_q_late, Q6-P20). Section 2: level times growth, with a separate long-run rate. The
+      handoff gives no single-row fallback for smuggled. Claims: the handoff cell cites none; the union of the two
+      flows.csv smuggled/growth rows.
+    status: adopted
+    reason: >-
+      Replaced by two phases under model.nonfab_growth two_phase (the default): nonfab.smuggled.growth_q_near (Q6-P19) to
+      2027Q4 and growth_q_late (Q6-P20) after. The single row keeps its values (-0.08|0|0.08) for the variant
+      nonfab_growth_single.
+
+  - id: Q6-P19
+    section: "1. Proposed values"
+    param: nonfab.smuggled.growth_q_near
+    kind: new
+    current: null
+    proposed: [-0.10, -0.02, 0.06]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: per quarter
+    grade: D
+    method: judgement
+    basis: >-
+      Enforcement tightened on three layers in 2026; per-chip gains push up.
+    claims: [Q6-3-007, Q6-3-015, Q6-3-005, Q6-3-030, Q6-3-020, Q6-3-032]
+    structure: "two phases: level times growth, with a separate long-run rate"
+    notes: >-
+      To 2027Q4 (flows.csv: 'to ~2027'). flows.csv smuggled/growth near_term: net slightly negative: three
+      enforcement layers tightened in 2026 (white list, parent-HQ test, prosecutions; BIS penalties x20 2024-25); high
+      allows per-chip gains (0.04-0.085/q) at a constant unit count; researchers' -0.10|-0.03|+0.04, widened at the
+      top. Claims: the handoff cell cites none; all from flows.csv.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P19 (the handoff's values), the new row nonfab.smuggled.growth_q_near; read under
+      model.nonfab_growth two_phase for the first four quarters.
+
+  - id: Q6-P20
+    section: "1. Proposed values"
+    param: nonfab.smuggled.growth_q_late
+    kind: new
+    current: null
+    proposed: [-0.12, -0.02, 0.08]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: per quarter
+    grade: D
+    method: judgement (wide scenario range with stated reasoning)
+    basis: >-
+      Enforcement tightened on three layers in 2026; per-chip gains push up.
+    claims: [Q6-3-022, Q6-3-032, Q6-3-023]
+    structure: "two phases: level times growth, with a separate long-run rate"
+    notes: >-
+      2028-2034; section 2: a wide scenario range, not an extrapolation. flows.csv smuggled/growth long_run: down: Chip
+      Security Act if enacted; Rubin liquid-cooled racks harder to hide; up: per-GPU compute ~3.3x B300 (vendor),
+      premium up to ~80% pays for evasion; not a continuation of the near term. Claims: the handoff cell cites none;
+      all from flows.csv.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P20 (the handoff's values), the new row nonfab.smuggled.growth_q_late; read under
+      model.nonfab_growth two_phase from 2028 on.
+
+  - id: Q6-P21
+    section: "1. Proposed values"
+    param: nonfab.smuggled.reach
+    kind: existing
+    current: [0.1, 0.3, 0.6]
+    proposed: [0.15, 0.30, 0.55]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: judgement (central kept at 0.30)
+    basis: >-
+      Detection prior 25% (assumption); one route -80%; 43% seized in one detected case.
+    claims: [Q6-3-012, Q6-3-015, Q6-3-030, Q6-1-019, B9b-021]
+    structure: ""
+    notes: >-
+      Section 2: enforcement reach as now. flows.csv smuggled/reach: Epoch detection prior 25% (assumption); one route
+      -80% but rerouting unmeasured; 43% seized in one detected case (selection bias); 'Central kept at 0.30.' Claims:
+      the handoff cell cites none; Q6-3-012, Q6-3-015, Q6-3-030, Q6-1-019 from flows.csv; 'B9b§7' matched to B9b-021
+      (nonfab.smuggled.reach).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P21 (the handoff's values) replaces nonfab.smuggled.reach's values (0.1|0.3|0.6).
+
+  - id: Q6-P22
+    section: "1. Proposed values"
+    param: concession.licensed_add_ration
+    kind: existing
+    current: [0, 0.01, 0.05]
+    proposed: [0, 0.02, 0.07]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: x fab output per quarter at 2027Q1
+    grade: {low: B, central: B, high: C}
+    method: observed episodes
+    basis: >-
+      H20 concession ~0; H200 concession 0.022 averaged, 0.067 at peak.
+    claims: [Q6-2-025, Q6-2-033, Q6-2-003, Q6-2-001, Q6-2-002, Q6-2-009, Q6-2-032, Q6-2-013, B9b-009]
+    structure: ""
+    notes: >-
+      Ration state ('small steps up on concessions', section 2). Grade: the cell reads 'B (low, central) / C'.
+      concessions.csv: H20 licences (Jul-Aug 2025) ~0, about 1% of the prior rate; H200 policy (Dec 2025 to Feb 2026)
+      0.0 | 0.02 | 0.07 x domestic output per quarter (3-q average 0.022; peak quarter 0.067), lag 2-3 q. SUMMARY.md:
+      rented and smuggled show no direct response to any concession. Claims: the handoff cell cites none; the
+      concessions.csv licensed rows 'H20 licences (15% revenue share)' and 'H200 policy'; their 'B9b§6' matched to
+      B9b-009 (concession.licensed_boost_add, the two concessions' volumes).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P22 (the handoff's values) replaces concession.licensed_add_ration's values (0|0.01|0.05);
+      Q5's keep row (Q5-P45) is superseded: Q6, the handoff on licensed flows, proposes new values on its own measurements
+      (docs/phase7/READINGS.md).
+
+  - id: Q6-P23
+    section: "1. Proposed values"
+    param: concession.licensed_add
+    kind: existing
+    current: [0, 0.05, 0.7]
+    proposed: [0, 0.02, 0.07]
+    alternative: null
+    alternative_note: ""
+    distribution: two states
+    unit: x fab output per quarter at 2027Q1
+    grade: {low: B, central: B, high: C}
+    method: observed episodes
+    basis: >-
+      As above [the concession.licensed_add_ration row: H20 concession ~0; H200 concession 0.022 averaged, 0.067 at
+      peak].
+    claims: [Q6-2-025, Q6-2-033, Q6-2-003, Q6-2-001, Q6-2-002, Q6-2-009, Q6-2-032, Q6-2-013, B9b-009]
+    structure: ""
+    notes: >-
+      params/scenario.csv row. Proposed cell: '0 / 0.02 / 0.07 if Beijing keeps rationing; the 0.7 tail belongs to the
+      fill state'. Grade: the cell reads 'B / C', taken as the ration row's 'B (low, central) / C'. Claims as
+      concession.licensed_add_ration ('As above').
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P23 (the handoff's values) replaces concession.licensed_add's values (0|0.05|0.7); Q5's
+      keep row (Q5-P44) is superseded: Q6, the handoff on licensed flows, proposes new values on its own measurements
+      (docs/phase7/READINGS.md).
+
+  - id: Q6-P24
+    section: "1. Proposed values"
+    param: concession.licensed_add_fill
+    kind: keep
+    current: [0, 0.1, 0.4]
+    proposed: [0, 0.1, 0.4]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: x fab output per quarter at 2027Q1
+    grade: D
+    method: placeholder
+    basis: >-
+      No episode raised the cap.
+    claims: [Q6-2-003, Q6-2-001, Q6-2-002, Q6-2-009, Q6-2-032, Q6-2-013, B9b-009, Q6-2-034, Q6-1-020, Q6-2-023]
+    structure: ""
+    notes: >-
+      Proposed cell: 'keep; placeholder'. Claims: the handoff cell cites none; the concessions.csv licensed episodes
+      since the cap was set (H200 policy; Beijing summit 14-15 May 2026; Xi state visit, Washington, 24 Sep 2026: no
+      chip deliverable); 'B9b§6' matched to B9b-009; 'B9b§1.4' (the summit date) has no matching evidence row. The
+      current params note reads 'A licensing concession when the cap fills: the cap is raised', but the row is a flow
+      (x fab output per quarter) while the proposed fill state is bounded by a cumulative cap in M H100e
+      (nonfab.licensed.cap); the handoff does not restate the row in cap units.
+    status: adopted
+    reason: >-
+      Kept: values unchanged (0|0.1|0.4), a placeholder; its judgement derivation now cites the handoff's claims (grade C).
+      Under model.licensed_cap a concession in the fill state adds within the state and does not raise the cap.
+
+  - id: Q6-P25
+    section: "2. Functional form"
+    param: nonfab.rented.termination_yr
+    kind: new
+    current: null
+    proposed: [0, 0.03, 0.15]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share per year
+    grade: C
+    method: judgement on one observed cut
+    basis: >-
+      Operator terminations (0-0.15 a year, central 0.03) are a small separate drain.
+    claims: [Q6-1-011, Q6-1-012, Q6-1-038, Q6-1-019]
+    structure: a small separate drain
+    notes: >-
+      Section 2 gives no grade; C is flows.csv rented/provider_cut's ('Operator or provider termination of Chinese
+      tenants (no rule)', fraction per year; revocability 'contractual: immediate; observed ~4 months'; time to cut 0-2
+      q): rental structure gives no title to the tenant (Aolani), so termination is possible at once, but tenants are
+      anchor customers (ByteDance ~75% of Nscale 2025 sales); one observed cut: Bridge re-let Megaspeed's 68.4 MW
+      (memo Feb 2026); Nvidia white list limits new supply to SEA operators. Claims: all from flows.csv.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q6-P25 (the handoff's values), the new row nonfab.rented.termination_yr; read under
+      model.rented_termination true (the default; variant rented_termination_off): the leased pool's yearly drain, baseline
+      and scenarios alike.
+
+  - id: Q6-P26
+    section: "2. Functional form"
+    param: nonfab.rented.frontier_share
+    kind: new
+    current: null
+    proposed: [0.3, 0.6, 0.9]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: D
+    method: judgement
+    basis: >-
+      Rented compute is counted as frontier-usable; the share used for frontier training is unmeasured (0.3 / 0.6 /
+      0.9, D) and is a flag, not a discount.
+    claims: [Q6-1-018, Q6-1-037, Q6-1-016, Q6-1-028, Q6-1-007]
+    structure: a flag, not a discount
+    notes: >-
+      Flag only: the headline counts rented compute as frontier-usable (flows.csv: 'headline counts 1.0'). flows.csv
+      rented/frontier_use: for: FT/Reuters, firms train newest LLMs offshore after Apr 2025 (C); Tencent says leased
+      compute is first for training Hunyuan (B); Moonshot allegation (D); against: ChinaTalk latency claim (C, no
+      measurement); no measurement either way. Claims: all from flows.csv.
+    status: rejected
+    reason: >-
+      'A flag, not a discount' (section 2): the headline counts rented compute as frontier-usable (nonfab.rented.fu_share =
+      1, Q4-P30) and the unmeasured share used for frontier training does not scale it, so it is not a model parameter. Kept
+      as evidence (Q6-P26).
+
+  - id: Q6-P27
+    section: "2. Functional form"
+    param: nonfab.smuggled.csa_prob
+    kind: new
+    current: null
+    proposed: [0.05, 0.2, 0.4]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: probability
+    grade: D
+    method: judgement
+    basis: >-
+      Smuggled: [...] the Chip Security Act as an optional step (P enacted by end-2027 0.05 / 0.2 / 0.4, D; affects
+      new transfers 2+ quarters after enactment).
+    claims: [Q6-3-022, Q6-3-023]
+    structure: optional step (variant)
+    notes: >-
+      P(Chip Security Act, H.R.3447, enacted by end-2027). flows.csv smuggled/rule_chip_security_act (grade 'A (text)
+      / D (probability)'): ordered reported 42-0 on 26 Mar 2026, not passed; 180 days after enactment; applies before
+      export, reexport or in-country transfer abroad; installed base not covered; Nvidia's own verification is opt-in.
+      The step's size is not in the handoff: flows.csv gives reach_with_rule '0.1-0.5 of new flow' (no central, no
+      parameter named). Claims: both from flows.csv.
+    status: deferred
+    reason: >-
+      The Chip Security Act is an optional step in the handoff (section 2) with no effect size: flows.csv gives only
+      'reach_with_rule 0.1-0.5 of new flow', with no central and no parameter. Deferred until its size is researched; kept as
+      evidence (Q6-P27).
+
+  - id: Q6-P28
+    section: "2. Functional form"
+    param: nonfab.smuggled.csa_lag_q
+    kind: new
+    current: null
+    proposed: [null, 2, null]
+    alternative: null
+    alternative_note: ""
+    distribution: fixed
+    unit: quarters
+    grade: A
+    method: bill text (180 days after enactment)
+    basis: >-
+      Smuggled: [...] the Chip Security Act as an optional step (P enacted by end-2027 0.05 / 0.2 / 0.4, D; affects
+      new transfers 2+ quarters after enactment).
+    claims: [Q6-3-022]
+    structure: optional step (variant)
+    notes: >-
+      'affects new transfers 2+ quarters after enactment' (flows.csv: '>=2 q after enactment, new transfers only';
+      time to cut '2+'): 2 is a minimum, from the bill's 'Not later than 180 days after the date of the enactment'
+      clause (Q6-3-022, A). Grade A is flows.csv's 'A (text)'; section 2 grades only the probability (D).
+    status: deferred
+    reason: >-
+      As Q6-P27: the Chip Security Act step has no effect size in the handoff, so its lag is not read; deferred with it.
+# Phase 7 (Q4/Q6 block): the six section-3 boundary rules need no change: the model's non-fab flows start at 2027Q1 and the
+# offshore stock at 2027Q1 is inside the starting stock (conv.N_Z0_quarters, and the frontier-usable conv.fu.N_Z0_quarters.<T>).
+boundaries:
+  - >-
+    Stock at 2027Q1 belongs to Q4-R1. Offshore rented stock is ~1.03M H100e at 2026Q1 (ChinaTalk, B9b) and 1.37M
+    H100e at the four Epoch-tracked sites by Oct 2026 (Q6-D-001). If Q4 counts the offshore stock in
+    `conv.N_Z0_quarters` (Q4-R2 does, as frontier-usable), Q6 flows start at 2027Q1 and must not re-add 2026
+    additions.
+  - >-
+    Megaspeed (Q6-3-013, ~50k GPUs unaccounted) straddles rented and smuggled: count it once.
+  - >-
+    Oracle Batam's 'Tencent #speculative' tag (Q6-V-002) may be part of the Tencent-Oracle 100k lease (Q6-1-002).
+  - >-
+    H200 kept in Hong Kong count as licensed, not rented, though their revocability resembles rental.
+  - >-
+    IDC's 678k Nvidia units in H1 2026 (Q6-2-028) are not licensed flow; Nvidia says Hopper to China was under 1% of
+    Data Center revenue.
+  - >-
+    Stockpiled TSMC dies are inside domestic output (B9b section 3); no Q6 row.

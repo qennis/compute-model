@@ -1,0 +1,28 @@
+# An interviewee's alternative policy, the lower end of pol_el_cxmt_huahong's range (CHECK_a1, D-RS-INT-03): the entity listing on CXMT's HBM chain only.
+id: pol_el_cxmt_huahong_hbm
+kind: policy
+label: "Entity listing of CXMT and Hua Hong, HBM chain only: CXMT's HBM tool imports stop, OEM servicing and spare parts continue"
+status: example
+sources: [D-RS-A1-03, D-RS-INT-03]
+field_sources:
+  hits.china: D-RS-INT-03
+hits:
+  china:
+    # pol_el_cxmt_huahong without its pro rata logic-chain cut (scanners, tracks, etch at el.cxmt_huahong.tool_share): neither listed
+    # firm makes AI logic chips (Hua Hong is mature-node logic, CXMT memory), so the five HBM groups (CXMT's HBM wafer starts) are
+    # the listing's direct path to AI compute
+    tool:hbm_tsv: 1
+    tool:hbm_depo: 1
+    tool:hbm_bond: 1
+    tool:hbm_thin: 1
+    tool:hbm_metro: 1
+    service:US: 0
+    service:NL: 0
+    service:JP: 0
+    service:KR: 0
+    service:SG: 0
+    sunset: false
+note: >-
+  Integration (D-RS-INT-03), after the Fable check of lane A1 (CHECK_a1.csv, b86331c5): the HBM-chain-only reading of the entity
+  listing, reported with pol_el_cxmt_huahong as the range of the listing's effect (this entry the lower end; the pro rata logic cut
+  the upper reading). No takeover trigger (the interviewee: the listing triggers none). Grade D, provisional.

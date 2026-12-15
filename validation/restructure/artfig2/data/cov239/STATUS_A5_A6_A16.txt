@@ -1,0 +1,100 @@
+PER-FIGURE STATUS, every figure in the pack (updated after the cc616859 re-run). Each row was checked against its own figures/<fig>_data.csv
+(status, n_draws and the hashes in the source column) and its caption's dated line. Not guessed. artfig2 run b8cae029 is
+restructure/artfig2 with integration cc616859 merged; its model code is identical to cc616859.
+figure | final/provisional | build | runs | evidence
+A1_china, A1_china_log, A1_us, A1_us_log | final | cc616859 | 10,000 | status ok, n_draws 10000, source grid-20261209-cc616859
+A2 | final | cc616859 | 10,000 | caption cc616859; A2 keys from the artfig2-a2a4a7 run on cc616859 (scripts b8cae029, data committed in b26d7370), asserted against grid-20261209-cc616859 (0.0)
+A3 | final | cc616859 (inputs) | none (dated timeline) | no status column; caption build cc616859
+A4 | final | cc616859 | 10,000 | status final, n_draws 10000, artfig2 run b8cae029; mix range in data_ADD6 (cc616859)
+A5, A6 | final | cc616859 | 10,000 | status final, n_draws 10000, artfig2 run b8cae029
+A7 | final | cc616859 | 10,000 | status final, n_draws 10000, artfig2 run b8cae029
+A8, A9 | final | cc616859 | 10,000 | status ok, n_draws 10000, grid cc616859
+A10 | final | 1857fdc1 (realloc grid grid-20261209-1857fdc1-realloc) | 10,000 | dollar cells only. The cc616859 grids have no ndaa_fy27_final reallocation dollar cells, and the delay lookup fix does not touch dollars; no model run
+A11, A11_range, A12, A12_range | final | 98a6372d (retaliation dollar runs) | 10,000 | status ok, n_draws 10000; caption build 98a6372d; no grid dependency
+A13, A14, A15 | final | cc616859 | 10,000 | status ok, n_draws 10000, grid cc616859
+A16a | final | cc616859 | 10,000 | status final, n_draws 10000, artfig2 run b8cae029 (no dated line of its own; shares A16b's caption)
+A16b | final | cc616859 | 10,000 | status final, n_draws 10000, caption build cc616859
+A17 | final | cc616859 | none (model-size counts) | status ok; caption cc616859; source column cites 16b7adcb (figures lane)
+A18 | final | cc616859 | 10,000 | status ok, n_draws 10000, grid cc616859
+A19 | final | not model (GACC customs data) | none | status ok; '85051110' in the source column is the HS code, not a build
+A20 | final | not model (evidence table) | none | no status column
+A21 | final | 98a6372d | 10,000 | status ok, n_draws 10000; caption build 98a6372d
+A22 | final | not model (sourced timeline) | none | status column holds source grades
+A23 | final | cc616859 | 10,000 (n_draws 8,071 / 9,999 after the registered exclusion of runs with package delay < 1 month) | status final, artfig2 run b8cae029
+A24 | final | cc616859 (params) | none (sourced + model inputs) | status sourced / model input; caption cc616859
+A25, A26 | final | cc616859 | 10,000 | status ok, n_draws 10000, grid cc616859
+A27 | final | cc616859 | 10,000 | status final, n_draws 10000, artfig2 run b8cae029; single layers + synergy in data_ADD6 (cc616859)
+No figure is provisional.
+
+RE-RUN ON cc616859 (delay lookup fix D-RS-LAGFIX-02, landed): a2_a4_a7, a23 / a27, a16, addendum6 (a4mix, rental, a27b) and a5_a6_fleet
+were re-run serially, one process each, 10,000 runs each, on restructure/artfig2 at b8cae029. Runs are in ~/match_data/artfig2_cc616859 and
+copied to validation/restructure/artfig2/data. A2's assert against grid-20261209-cc616859 passed (0.0). Then the fig_* and numbers_* scripts.
+OLD -> NEW (1857fdc1 -> cc616859): NO owned ARTICLE_NUMBERS key changes by > 0.01. That covers A5/A6/A16 (52 rows), A2/A4/A7/A23/A27
+(43 rows) and the addendum-6 keys (A4MIX, RENTAL, A27B). The per-draw outputs match too: the max |diff| is 0 for the A16 tornado / VOI, A5_A6 and
+A4_A7, and at most 5e-14 for A16 base, A2, A23 and A27. None of my outputs reads an early-quarter delay (all are end-2028 / end-2030), so nothing
+to flag. The realloc_cost_usd keys stay on the 1857fdc1 realloc grid (no cc616859 cells; dollars untouched by the fix).
+
+STATUS lane ARTFIG2 (A5, A6, A16a, A16b, A23, A27, A4, A7, A2 keys), 9 Dec 2026
+
+BUILD cc616859 now (see the table above; every value is equal to the 1857fdc1 run). The notes below were written on 1857fdc1 (integration; run grid-20261209-1857fdc1): 10,000 runs (grid seeds 1-5 x 2,000), China only where stated, no retaliation. Scratch worktree ~/match_wt/artfig2_rerun at integration d4c87443 with restructure/artfig2 merged in (its run ids show the scratch merge HEAD as "scripts").
+
+FINAL (re-run landed): A5, A6, A16a, A16b. They are no longer provisional. Files: figures/A5, A6, A16a, A16b (.png/.svg/_data.csv), captions_A5_A6_A16.txt, footnotes_A5_A6_A16.txt, ARTICLE_NUMBERS_A5_A6_A16.csv (52 rows, n_draws 10000, model 1857fdc1), COMPLIANCE_A5_A6_A16.csv.
+NEW (registered, run, final data; titles are drafts for Quinn): A23, A27, A4, A7, and the A2 gap keys. Files: figures/A23, A27, A4, A7, captions_A2_A4_A7_A23_A27.txt, footnotes_A2_A4_A7_A23_A27.txt, ARTICLE_NUMBERS_A2_A4_A7_A23_A27.csv (43 rows), COMPLIANCE_A2_A4_A7_A23_A27.csv.
+
+Addendum 5 fixes:
+1. A6 title gives RUNNABLE shares, computed from the trough rows: about 6 in 10 (headline 0.62), 4 in 10 (parts dry 0.39).
+2. A16a:
+   (a) bars are the per-run swing, median plus a 5-95% line;
+   (b) candidates are of any kind, plus cut_effectiveness.service, cut_effectiveness.tool, hbm.headroom and conv.chip_growth_q (D-RS-ARTFIG2-01d). New in the top 10: litho.beta (+3.9 months, a grade-D judgement) and conv.chip_growth_q (-2.4). cut_effectiveness.service and hbm.headroom do not move the delay; tool moves it by a median 0.0;
+   (c) 10,000 runs on 1857fdc1 everywhere.
+3. A5/A6/A16 re-run on the final build.
+5. There are no rebuild-time, reproduction or "every source saved" claims.
+
+OLD (d10ec50f) -> NEW (1857fdc1), median (5-95%):
+- A5: scanner loss end-2030 26.7% (13.6-42.9) -> 26.7% (13.5-42.9); 1 yr 22.1% -> 22.1%; 2 yr 25.5% -> 25.5%. Fab runs all 13.9% -> 13.9%; none 27.4% -> 27.4%. Etch 2.0% -> 1.9%. Chinese scanner cover 2030Q4 61% (23-85) -> 61% (23-85).
+- A6: scanner runnable at the low point 61% (35-92) -> 62% (35-96); end-2030 83% -> 85%. Parts dry low point 39% (13-66) -> 39% (13-68). Scanner spares first bind 2028Q2 (2027Q3-2029Q4) -> 2028Q3 (2027Q3-2030Q2); they bind by 2030Q4 in 97% -> 96% of runs. Etch spares bind by 2030Q4 in 32% -> 31% of runs.
+- A16: delay end-2030 8.8 (3.1-16.5) -> 9.1 (3.3-16.7) months.
+  - Tornado: parts leakage +8.0 -> +7.7; etch headroom +7.0 -> +7.0; service denial +5.6 -> +5.6; cut start -3.2 -> -3.3. New: litho.beta +3.9; chip growth -2.4.
+  - VOI: etch headroom 17% -> 17%; parts leakage 5.0% -> 3.0%; every other input < 0.5%.
+
+A23 (D-RS-ARTFIG2-02): allied share of the package's end-2030 China delay, per run.
+- No reallocation: 75% (40-93), with 1 run under 1 month excluded.
+- Mix: 4-87%, range only; 1,929 runs (19%) under 1 month excluded.
+- Built-in checks passed: allied cuts exactly 0 in the US-only states; China-only parity 0.
+A27 (D-RS-ARTFIG2-03, -03a): Sec. 10323, static China, end-2030, months.
+- Goods 2.3 (1.0-5.1); + parts 5.0 (1.6-12.0); + servicing case by case 8.0 (2.4-15.5); presumption of denial 11.4 (4.7-18.9).
+- Increments: parts +2.4, servicing +2.4, svcpod +3.0.
+- Cut checks passed.
+A2 gap (D-RS-ARTFIG2-04): calendar delays, China only.
+- overwatch: 0.006 (end-2028) and 0.006 (end-2030) months.
+- remote: 0.51 and 0.42.
+- csa: 0.07 and 0.14.
+- match10323: 1.8 and 8.0.
+- ndaa: 2.6 and 9.1.
+- The definition equals the grid qexport's delay_china_installed at step 8 / 16 for every draw (maximum difference 0). Note: GRID.csv's months cells are quarters after the cut (q4-q28), not calendar dates; there is no calendar months cell to compare against.
+A4 / A7 (D-RS-ARTFIG2-04): the engine's out['bind'].
+- Under the package, litho binds in 14% / 52% / 56% of runs in 2027Q4 / 2028Q4 / 2030Q4 (no new controls: 3% / 6% / 11%).
+- litho_bind_q under the package: 2028Q4 (2027Q3 to not by 2030Q4); it never binds by 2030Q4 in 27% of runs.
+- HBM binds in 67 / 53 / 37% of runs (no new controls) and 60 / 34 / 30% (package).
+- HBM-cap lift in AI-chip output, 2030Q4: median 0% (95th percentile 39% with no new controls, 25% under the package).
+A25: SUPERSEDED. The H200-release state now exists (ndaa_fy27_final_h200, D-RS-FILL238-02); A25 is package vs package + H200 (D-RS-ARTFIG2-09). The end-2027 per-run change is in figures/A25_data.csv (median -2.0 months, 5-95% -3.6 to 0.0; grid-20261209-7cb3c624); FILL_A3.csv has delay_pkg_h200_* and diff_pkg_h200_minus_pkg_*.
+Item 5 (lead):
+- realloc_cost_usd_{2028,2030} for floor / mix / full: added from the realloc grid's GRID.csv cells, 5-95% only (Class U).
+- SUPERSEDED: realloc_cost_pp and cut_share_nonAI are now produced by a direct run, at each run's cut + 8 quarters: FILL_A2.csv realloc_cost_pp_y2_{floor,mix,full} (5-95% only) and cut_share_nonAI_y2 (median and 5-95%), run artfig2-fill-realloc seeds 1-5 n 10000, model 7cb3c624 (grid-20261209-7cb3c624 cells; D-RS-ARTFIG2-07 / -10); old and new values in REALLOC_COVERAGE_A4.csv. Still not produced: realloc_cost_share_less, which no note defines.
+- rental_leaky_2028 / _2030: PRODUCED under addendum 6 (D-RS-ARTFIG2-06; NUMBERS_ADD6.txt, data_ADD6/), as a counterfactual outside the package, range only. NOT produced: rental_per_tenth_2028 and rental_evasion_threshold, which no note defines.
+
+MISSING EXPORT COLUMNS (for A5/A6 from the grid): per-group svc[ai|rest] fade; Chinese scanner recalibration cover by quarter; U[g][W] / N[g][W]. Also missing for A10: per-draw rest_loss, rest_loss_cut and realloc_cost.
+
+RERUN (from ~/MATCH; run one at a time, check df first and stop if under 3 GB):
+  BUILD=1857fdc1; BASE=d4c87443; WT=~/match_wt/artfig2_rerun; OUT=~/match_data/artfig2_$BUILD; mkdir -p "$OUT"
+  git worktree add --detach "$WT" "$BASE" && cd "$WT" && git merge --no-edit restructure/artfig2   # decisions.yaml: keep both appended blocks
+  export PYTHONPATH=$PWD OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1; PY=~/MATCH/.venv-uv/bin/python; S=validation/restructure/artfig2/src; PK=$MATCH_COMMS_DIR/outbox/article_pack_2026-12-09
+  $PY -W ignore $S/a16_sensitivity.py --n 2000 --workers 1 --out "$OUT/a16"         # --n per seed: x5 = 10,000; about 10 min
+  $PY -W ignore $S/a5_a6_fleet.py --n 2000 --out "$OUT/a56"
+  $PY -W ignore $S/a23_a27_states.py --fig a23 --build $BUILD --out "$OUT/a23"
+  $PY -W ignore $S/a23_a27_states.py --fig a27 --build $BUILD --out "$OUT/a27"
+  $PY -W ignore $S/a2_a4_a7.py --build $BUILD --qexport ~/match_data/qexport/grid-20261209-$BUILD --out "$OUT/a2a4a7"
+  # copy $OUT/*/* into validation/restructure/artfig2/data/ (on restructure/artfig2), then render from that data dir D:
+  $PY $S/fig_a5_a6_a16.py D D "$PK/figures" $BUILD;  $PY $S/numbers_a5_a6_a16.py D D "$PK/ARTICLE_NUMBERS_A5_A6_A16.csv" $BUILD
+  $PY $S/fig_a23_a27_a4_a7.py D D D "$PK/figures" $BUILD;  $PY $S/numbers_a2_a4_a7_a23_a27.py D D D "$PK/ARTICLE_NUMBERS_A2_A4_A7_A23_A27.csv" ~/match_data/qexport/grid-20261209-$BUILD-realloc/grid/GRID.csv
+Captions and footnotes are hand-written: update their numbers after any re-run.

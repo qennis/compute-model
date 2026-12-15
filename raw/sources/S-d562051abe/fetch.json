@@ -1,0 +1,24 @@
+{
+ "source_id": "S-d562051abe",
+ "url": "https://www.linkedin.com/company/asml/people/?facetGeoRegion=102890883&keywords=customer%20service",
+ "url_normalized": "https://www.linkedin.com/company/asml/people/?facetGeoRegion=102890883&keywords=customer+service",
+ "retrieved_at": "2026-10-16T04:17:03Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fasml%2Fpeople%2F%3FfacetGeoRegion%3D102890883%26keywords%3Dcustomer%2520service",
+ "redirects": [
+  "https://www.linkedin.com/company/asml/people/?facetGeoRegion=102890883&keywords=customer%20service"
+ ],
+ "content_type": "text/html",
+ "bytes": 432698,
+ "sha256": "8c740879a9edb8bc15e9ff2e84f694589d87ee66d275d9f3f41d8bb806234605",
+ "payload": "raw/sources/S-d562051abe/payload.html",
+ "warc": "raw/sources/S-d562051abe/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "",
+ "wayback_timestamp": "",
+ "wayback_status": "",
+ "wayback_lookup": "ok",
+ "cdx_lookup": "ok, no capture with status 200"
+}

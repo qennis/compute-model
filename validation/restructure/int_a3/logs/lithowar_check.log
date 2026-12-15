@@ -1,0 +1,25 @@
+aish_f [True, True, True]
+tdn_f [True, True, True]
+sloc_f [True, True, True]
+aish_s [True, True, True]
+tdn_s [True, True, True]
+sloc_s [True, True, True]
+  item        pair                series  draws  bit_for_bit  max_abs_diff   p50_q16      git
+aish_f      M / R0 delay_china_installed   1000         True           0.0 13.735228 62f36498
+aish_f  M-mix / R0 delay_china_installed   1000         True           0.0  1.969177 62f36498
+aish_f M-full / R0 delay_china_installed   1000         True           0.0  0.239731 62f36498
+ tdn_f      M / R0 delay_china_installed   1000         True           0.0 13.964654 62f36498
+ tdn_f  M-mix / R0 delay_china_installed   1000         True           0.0  1.973932 62f36498
+ tdn_f M-full / R0 delay_china_installed   1000         True           0.0  0.245536 62f36498
+sloc_f      M / R0 delay_china_installed   1000         True           0.0 13.771148 62f36498
+sloc_f  M-mix / R0 delay_china_installed   1000         True           0.0  1.975392 62f36498
+sloc_f M-full / R0 delay_china_installed   1000         True           0.0  0.239731 62f36498
+aish_s      M / R0 delay_china_installed   1000         True           0.0 10.321439 62f36498
+aish_s  M-mix / R0 delay_china_installed   1000         True           0.0  1.217077 62f36498
+aish_s M-full / R0 delay_china_installed   1000         True           0.0  0.012477 62f36498
+ tdn_s      M / R0 delay_china_installed   1000         True           0.0 10.815264 62f36498
+ tdn_s  M-mix / R0 delay_china_installed   1000         True           0.0  1.225415 62f36498
+ tdn_s M-full / R0 delay_china_installed   1000         True           0.0  0.012573 62f36498
+sloc_s      M / R0 delay_china_installed   1000         True           0.0 10.398275 62f36498
+sloc_s  M-mix / R0 delay_china_installed   1000         True           0.0  1.233699 62f36498
+sloc_s M-full / R0 delay_china_installed   1000         True           0.0  0.012477 62f36498

@@ -1,0 +1,116 @@
+# Firms whose filings, earnings calls and investor-relations records are pulled into the raw layer (raw/filings/, manifest
+# raw/manifests/filings.csv). Written 2026-10-26 for the systematic pull Quinn asked for (no questionnaire; the model's ranges
+# are to be re-derived from documents). Tickers are as best known when written: the pull agents verify each one against the
+# exchange's own lookup (cninfo orgId, SEC CIK, EDINET code, DART corp code) and record the verified id in the manifest. A firm
+# is added by a pull agent only when the model's evidence or parameter notes name it (say which row in the commit message).
+#
+# tier 1: the model reads a quantity about the firm directly (a fab, a lever's vendor, a seed). tier 2: context (a competitor,
+# a supplier one step removed). Window: 2019-01-01 to today (the 2022 controls' pre-period through the latest filing).
+
+china:
+  fabs_memory:
+    - {id: smic, name: SMIC, tickers: ["688981.SH", "0981.HK"], tier: 1}
+    - {id: huahong, name: Hua Hong Semiconductor, tickers: ["688347.SH", "1347.HK"], tier: 1}
+    - {id: nexchip, name: Nexchip, tickers: ["688249.SH"], tier: 2}
+    - {id: cansemi, name: CanSemi (粤芯半导体), tickers: [], note: "prospectus and inquiry replies (SSE/SZSE review site)", tier: 1}
+    - {id: cxmt, name: CXMT (长鑫), tickers: [], note: "STAR prospectus 2025-26 and inquiry replies", tier: 1}
+    - {id: ymtc, name: YMTC (长江存储), tickers: [], note: "bond prospectuses (chinabond / exchanges), any listing filings", tier: 1}
+    - {id: xmc, name: XMC (武汉新芯), tickers: [], note: "prospectus and inquiry replies", tier: 1}
+    - {id: sien, name: SiEn (芯恩), tickers: [], note: "prospectus if any", tier: 2}
+  chip_designers:
+    - {id: cambricon, name: Cambricon, tickers: ["688256.SH"], tier: 1}
+    - {id: hygon, name: Hygon, tickers: ["688041.SH"], tier: 1}
+    - {id: moorethreads, name: Moore Threads, tickers: ["688795.SH"], tier: 2}
+    - {id: metax, name: MetaX, tickers: ["688802.SH"], tier: 2}
+    - {id: biren, name: Biren, tickers: ["6082.HK"], tier: 2}
+    - {id: huawei, name: Huawei, tickers: [], note: "annual reports (huawei.com), bond prospectuses", tier: 1}
+  packaging:
+    - {id: tongfu, name: Tongfu Microelectronics, tickers: ["002156.SZ"], tier: 1}
+    - {id: jcet, name: JCET, tickers: ["600584.SH"], tier: 2}
+    - {id: huatian, name: Tianshui Huatian, tickers: ["002185.SZ"], tier: 2}
+  toolmakers:
+    - {id: naura, name: Naura, tickers: ["002371.SZ"], tier: 1}
+    - {id: amec, name: AMEC, tickers: ["688012.SH"], tier: 1}
+    - {id: piotech, name: Piotech, tickers: ["688072.SH"], tier: 1}
+    - {id: acm_sh, name: ACM Research (Shanghai), tickers: ["688082.SH"], tier: 1}
+    - {id: hwatsing, name: Hwatsing, tickers: ["688120.SH"], tier: 1}
+    - {id: kingsemi, name: Kingsemi, tickers: ["688037.SH"], tier: 1}
+    - {id: skyverse, name: Skyverse, tickers: ["688361.SH"], tier: 1}
+    - {id: wanye, name: Wanye (Kingstone implant), tickers: ["600641.SH"], tier: 2}
+    - {id: jingce, name: Jingce Electronic, tickers: ["300567.SZ"], tier: 2}
+    - {id: changchuan, name: Hangzhou Changchuan (testers), tickers: ["300604.SZ"], tier: 2}
+    - {id: smee, name: SMEE, tickers: [], note: "unlisted: any filing, prospectus or bond document", tier: 1}
+  parts_materials:
+    - {id: fortune_precision, name: Shenyang Fortune Precision (富创精密), tickers: ["688409.SH"], tier: 1}
+    - {id: yingjie, name: Yingjie Electric (RF power), tickers: ["300820.SZ"], tier: 1}
+    - {id: jiangfeng, name: Konfoong / Jiangfeng (targets, parts), tickers: ["300666.SZ"], tier: 2}
+    - {id: anji, name: Anji Microelectronics, tickers: ["688019.SH"], tier: 2}
+    - {id: sinyang, name: Shanghai Sinyang, tickers: ["300236.SZ"], tier: 2}
+  magnets_rare_earths:
+    - {id: jlmag, name: JL Mag, tickers: ["300748.SZ", "6680.HK"], tier: 1}
+    - {id: zksh, name: Zhong Ke San Huan, tickers: ["000970.SZ"], tier: 2}
+    - {id: yunsheng, name: Ningbo Yunsheng, tickers: ["600366.SH"], tier: 2}
+    - {id: northern_re, name: China Northern Rare Earth, tickers: ["600111.SH"], tier: 1}
+    - {id: zhenghai, name: Zhenghai Magnetic, tickers: ["300224.SZ"], tier: 2}
+
+west:
+  litho_and_fab_tools:
+    - {id: asml, name: ASML, tickers: ["ASML"], tier: 1}
+    - {id: amat, name: Applied Materials, tickers: ["AMAT"], tier: 1}
+    - {id: lam, name: Lam Research, tickers: ["LRCX"], tier: 1}
+    - {id: kla, name: KLA, tickers: ["KLAC"], tier: 1}
+    - {id: tel, name: Tokyo Electron, tickers: ["8035.T"], tier: 1}
+    - {id: screen, name: SCREEN Holdings, tickers: ["7735.T"], tier: 1}
+    - {id: kokusai, name: Kokusai Electric, tickers: ["6525.T"], tier: 1}
+    - {id: canon, name: Canon, tickers: ["7751.T", "CAJ"], tier: 1}
+    - {id: nikon, name: Nikon, tickers: ["7731.T"], tier: 1}
+    - {id: hitachi_ht, name: Hitachi High-Tech (in Hitachi's filings), tickers: ["6501.T"], tier: 2}
+    - {id: asmi, name: ASM International, tickers: ["ASM.AS"], tier: 1}
+    - {id: ulvac, name: ULVAC, tickers: ["6728.T"], tier: 2}
+    - {id: ebara, name: Ebara, tickers: ["6361.T"], tier: 2}
+    - {id: lasertec, name: Lasertec, tickers: ["6920.T"], tier: 2}
+    - {id: gigaphoton, name: Gigaphoton (in Komatsu's filings), tickers: ["6301.T"], tier: 2}
+  metrology_test:
+    - {id: onto, name: Onto Innovation, tickers: ["ONTO"], tier: 1}
+    - {id: nova, name: Nova, tickers: ["NVMI"], tier: 1}
+    - {id: camtek, name: Camtek, tickers: ["CAMT"], tier: 1}
+    - {id: advantest, name: Advantest, tickers: ["6857.T"], tier: 1}
+    - {id: teradyne, name: Teradyne, tickers: ["TER"], tier: 2}
+  back_end_hbm:
+    - {id: disco, name: DISCO, tickers: ["6146.T"], tier: 1}
+    - {id: accretech, name: Tokyo Seimitsu (Accretech), tickers: ["7729.T"], tier: 1}
+    - {id: besi, name: BE Semiconductor, tickers: ["BESI.AS"], tier: 1}
+    - {id: asmpt, name: ASMPT, tickers: ["0522.HK"], tier: 1}
+    - {id: hanmi, name: Hanmi Semiconductor, tickers: ["042700.KS"], tier: 1}
+  subsystems_parts:
+    - {id: mks, name: MKS Instruments, tickers: ["MKSI"], tier: 1}
+    - {id: aeis, name: Advanced Energy, tickers: ["AEIS"], tier: 1}
+    - {id: ucti, name: Ultra Clean, tickers: ["UCTT"], tier: 1}
+    - {id: ichor, name: Ichor, tickers: ["ICHR"], tier: 1}
+    - {id: entegris, name: Entegris, tickers: ["ENTG"], tier: 1}
+    - {id: coherent, name: Coherent, tickers: ["COHR"], tier: 2}
+    - {id: tokai_carbon, name: Tokai Carbon, tickers: ["5301.T"], tier: 1}
+    - {id: ferrotec, name: Ferrotec, tickers: ["6890.T"], tier: 1}
+    - {id: shinetsu, name: Shin-Etsu Chemical, tickers: ["4063.T"], tier: 1}
+    - {id: sumco, name: SUMCO, tickers: ["3436.T"], tier: 2}
+  chips_memory:
+    - {id: nvidia, name: Nvidia, tickers: ["NVDA"], tier: 1}
+    - {id: amd, name: AMD, tickers: ["AMD"], tier: 2}
+    - {id: tsmc, name: TSMC, tickers: ["TSM", "2330.TW"], tier: 1}
+    - {id: skhynix, name: SK hynix, tickers: ["000660.KS"], tier: 1}
+    - {id: samsung, name: Samsung Electronics, tickers: ["005930.KS"], tier: 1}
+    - {id: micron, name: Micron, tickers: ["MU"], tier: 1}
+  west_module:
+    - {id: mp, name: MP Materials, tickers: ["MP"], tier: 1}
+    - {id: lynas, name: Lynas, tickers: ["LYC.AX"], tier: 1}
+    - {id: neo, name: Neo Performance Materials, tickers: ["NEO.TO"], tier: 1}
+    - {id: proterial, name: Proterial, tickers: [], note: "unlisted since 2023: reports on its site", tier: 2}
+    - {id: tdk, name: TDK, tickers: ["6762.T"], tier: 2}
+    - {id: navitas, name: Navitas, tickers: ["NVTS"], tier: 1}
+    - {id: infineon, name: Infineon, tickers: ["IFX.DE"], tier: 1}
+    - {id: vertiv, name: Vertiv, tickers: ["VRT"], tier: 1}
+    - {id: eaton, name: Eaton, tickers: ["ETN"], tier: 1}
+    - {id: schneider, name: Schneider Electric, tickers: ["SU.PA"], tier: 2}
+    - {id: gev, name: GE Vernova, tickers: ["GEV"], tier: 2}
+    - {id: hubbell, name: Hubbell, tickers: ["HUBB"], tier: 2}
+    - {id: murata, name: Murata, tickers: ["6981.T"], tier: 2}

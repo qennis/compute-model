@@ -1,0 +1,18 @@
+# D-RS-FADE-06, 06a, 06b, 06d: the reach fade at the headline tiers.
+# The DEFAULT since D-RS-FADE-07 (the strict-tier fade is the best supported by the evidence): this slice equals the default config (no flag). Before D-RS-FADE-07 it was a named slice beside the continuous default;
+# the old default is the slice fade_continuous (variant fade_form_continuous). Tier assumptions: tier F (fab-run calibrations: tier F = dose, handling only (the strict per-row map, D-RS-FADE-06k, 06l, 06m, 07d, 07e; research/FADEEV2/tier_map.csv)) all = 1; tier O (the other 15 tiered rows: table, clamp, level, reticle, alignment, lens_heating, lens_heating_up, immersion, immersion_up, lens_ageing, welle, welle_up, matching, matching_up, grid) none = 0; held: light_source, bandwidth (not read); coupling loop on tier F; repair_down drawn (0|0.018|0.10; a parts term on the litho parts clock, D-RS-FADE-07d).
+# Why the stability-loop (BaseLiner-type) evidence does not move the coupled rows grid, lens_ageing, reticle, alignment and level by
+# itself (D-RS-FADE-06m): their drift_q rows are residual drift AFTER the stability loop (Q1 bracket 1b); crediting
+# the loop again would count it twice. Only a separate fab-run calibration that removes the residual moves a row. grid's wafer-stage
+# accuracy calibration (FADE-212-09-c2) put it in F (06m) until D-RS-FADE-07e: it is the in-situ PM class
+# Q1's row already nets, so grid is O; matching / matching_up are O since D-RS-FADE-07d (commissioning, not recurring matching).
+# Coupling (D-RS-FADE-06d): the loop term is on tier F at the headline (the fab makes and requalifies its monitor and
+# matching wafers); coupling on O is the named sensitivity "golden-tool re-anchoring lost" (fade_reach_coupling_O), always shown beside
+# the headline, never blended. Rows in params/fade_reach.csv (params_resp/ before D-RS-FADE-07).
+id: fade_reach_headline
+kind: response
+label: "Reach fade, F all / O none (the headline tiers, note 216: coupling on F), the default since D-RS-FADE-07"
+status: stub
+sources: [D-RS-FADE-06, D-RS-FADE-06d, D-RS-FADE-06k, D-RS-FADE-07]
+hits: {}
+model_flags: {fade_form: reach, cal_reach_F: all, cal_reach_O: none, reach_coupling: F}

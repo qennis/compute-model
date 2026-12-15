@@ -1,0 +1,9 @@
+kind,param_id,status_before,status_after,values_before,values_after,grade_before,grade_after,decision,effect_lead_slice
+row,fleet.logic.ai_fab_share,cts_only_no_primary_found,cts_only_no_primary_found,0.18|0.33|0.53,0.18|0.33|0.53,C,C,D-RS-PX3b-02,"none (no value change; relative installed months identical on every draw, px3b_effect.csv)"
+row,fleet.logic.ai_inflow_share,cts_only_no_primary_found,cts_only_no_primary_found,0.11|0.22|0.35,0.11|0.22|0.35,C,C,D-RS-PX3b-02,"none (no value change; relative installed months identical on every draw, px3b_effect.csv)"
+row,fleet.logic.ai_hbm_share,cts_only_no_primary_found,cts_only_no_primary_found,0.3|0.5|0.65,0.3|0.5|0.65,C,C,D-RS-PX3b-02,"none (no value change; relative installed months identical on every draw, px3b_effect.csv)"
+row,allyfold.JP.follow_relief_service,cts_only_no_primary_found,independent,0.2|0.6|1,0.2|0.6|1,C,C,D-RS-PX3b-03,"none (no value change; relative installed months identical on every draw, px3b_effect.csv)"
+row,econ.cn.cn_owned_share,cts_only_no_primary_found,cts_only_no_primary_found,0.75|0.86|0.94,0.75|0.86|0.94,C,C,D-RS-PX3b-02,"none (no value change; relative installed months identical on every draw, px3b_effect.csv)"
+status_count_all_px,independent,51,52,,,,,,
+status_count_all_px,cts_as_one_of_several,44,44,,,,,,
+status_count_all_px,cts_only_no_primary_found,30,29,,,,,,

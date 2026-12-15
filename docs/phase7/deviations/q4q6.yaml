@@ -1,0 +1,173 @@
+# Phase 7, step B, block Q4/Q6 (research/Q4/model_handoff.md; research/Q4/Q6/model_handoff.md): the structural changes, for the main
+# session to merge into analysis_plan/deviations.yaml. Every one is behind a model flag in configs/toy.yaml whose default is the new rule;
+# the rule before is a named variant, and with every flag at its old value (variant chip_stock_p6, and chain7_phase6) the China block's
+# outputs equal the phase-6 code's bit for bit (tests/test_phase7_q4q6.py). No ensemble was run to look at results.
+- id: P7-Q4Q6-01
+  type: new
+  date: '2026-10-16'
+  change: >-
+    China's chip stock counts the frontier-usable (FU) stock by default (model.stock_def fu): accelerators in clusters of at least
+    model.fu_threshold owned or rented by organisations that train or serve frontier-class models, plus compute rented abroad. The
+    starting stock is conv.fu.N_Z0_quarters.<T> quarters of t=0 output in place of conv.N_Z0_quarters, and what enters the stock is
+    weighted by its FU share (domestic output conv.fu.share_new.<T>; the stockpile of foreign-made dies at the same share, being domestic
+    output; licensed and smuggled imports nonfab.<k>.fu_share.<T>; rented compute nonfab.rented.fu_share = 1). Retirement, the scarcity
+    response, efficiency by cohort, power and compute run on the counted stock as they ran on every chip. Compute in use reads the FU
+    fleet's rows (conv.fu.use_share, conv.fu.idle_usable, conv.fu.use_share_end), and the chips left out (the scattered pool: the same
+    retirement rule on the complement of the starting stock and of every addition, no scarcity response, compute = chips x conv.p_Z)
+    can stand in at conv.scattered_usable of their idle capacity (core.used gains a `spare` term). THE HEADLINE'S OUTCOME DEFINITION
+    CHANGES: installed and in-use compute, and so every delay, are now those of the frontier-usable stock, not of every chip (a question
+    for Quinn).
+  reason: >-
+    Q4 section 1 defines the headline stock as frontier-usable and section 2 requires the inflow to be FU too ("If the headline stock is
+    FU, the new chips that enter it must be FU too"); section 6 gives the use and idle rows under the FU definition. Readings taken
+    (closest to the text, none settled by debate): (1) the scattered pool's in-use formula used = min(use x c0, (use + usable x (1 -
+    use)) x c + scattered_usable x (1 - use_scattered) x c_scattered) (the handoff gives the rows, not the formula); (2) the leased part
+    of the starting stock (conv.rent_stock0, researched as a share of the all-in stock including offshore compute) keeps its quantity
+    under fu: conv.rent_stock0 x conv.N_Z0_quarters x nonfab.rented.fu_share, as a share of the FU starting stock, at most all of it
+    (the rows are drawn apart); (3) the starting stock is spread over ages as before, over conv.N_Z0_quarters quarters (the span of
+    acquisitions, the same for the FU stock); (4) under the variant nonfab merged the one non-fab stream has no FU share and enters in
+    full; (5) out["made"], out["inflow"] and out["nonfab"] stay every chip (what China adds; the SMIC backtest and the validation
+    checks read them), the counted stock alone is weighted.
+  results_seen_first: 'no'
+  flag_or_variant: '`stock_def: fu` (default); variant `stock_all` (`stock_def: all`, the rule before)'
+  evidence: >-
+    Q4-P01, Q4-P04, Q4-P05, Q4-P06, Q4-P08, Q4-P09, Q4-P10, Q4-P19, Q4-P20, Q4-P21, Q4-P22, Q4-P23, Q4-P24 to Q4-P30
+    (research/Q4/model_handoff.md sections 1, 2, 6, 7; research/Q4/stock_split.csv route B)
+- id: P7-Q4Q6-02
+  type: new
+  date: '2026-10-16'
+  change: >-
+    The FU stock's cluster-size threshold is a switch with three values (model.fu_threshold: T2k, the default, 2,000 accelerators |
+    T1k | T10k), selecting each threshold's starting stock, FU share of new output and FU shares of the non-fab streams.
+  reason: >-
+    Q4 section 1: "Make N a structural switch conv.fu_threshold with three values" (central 2,000: the smallest publicly documented
+    pretraining cluster for a released Chinese frontier base model, DeepSeek-V3 on 2,048 H800).
+  results_seen_first: 'no'
+  flag_or_variant: '`fu_threshold: T2k` (default); variants `fu_1k`, `fu_10k`'
+  evidence: Q4-P01 (research/Q4/model_handoff.md section 1)
+- id: P7-Q4Q6-03
+  type: new
+  date: '2026-10-16'
+  change: >-
+    Chip retirement is split into physical and economic by default (model.retire_mode split): every age loses conv.rho_phys a quarter,
+    and chips leave for economic reasons on a logistic in age centred on L = conv.life_econ_q with standard deviation L/4 (survival
+    S(a) = 1/(1 + exp((a - L)/s)), s = (L/4) sqrt(3)/pi; a bin's economic survival over a step is S(a + dt)/S(a)); age bins run to
+    conv.life_max_q, beyond which everything retires, and the starting stock is spread over them as before (model.stock_age). Scarcity
+    acts on economic retirement only: under model.scarce_life a scenario stretches L to L (1 + lambda s_t), lambda = k/(1 - k), k =
+    conv.keep_share, capped at conv.life_max_q, which replaces (under split) the kept old chips of retire_mode lifetime. Efficiency by
+    cohort (eta_mode cohort) gives each cohort the share its age bins kept. The leased pool ages by the same survival with no stretch
+    (it is the baseline's in every run).
+  reason: >-
+    Q4 sections 3 and 4: physical loss and economic life are separate mechanisms with separate evidence ("N_{a+1,t+1} = N_{a,t} x
+    (1 - h_p) x (1 - h_e(a)), with h_e(a) a logistic step centred on L_e (SD ~ L_e/4) to avoid cliffs"); keep_share applies "to economic
+    retirement only ... As a life stretch, L_e x (1 + lambda s_t) with lambda = k/(1-k)". Readings taken: (1) the handoff and
+    research/Q4/retirement.csv (Q4-D-004) name s_t without defining it (retirement.csv writes h_e,t = h_e x (1 - k x s_t/(s_t + eps)),
+    and "full scarcity" is s_t = 1), so s_t = max(0, 1 - N_Z(t)/N_Z_baseline(t)) at the step before (0 in the baseline); (2) the cap at
+    conv.life_max_q applies to L at every step (min(L (1 + lambda s_t), life_max)), so a drawn economic life above the drawn maximum is
+    the maximum; (3) model.scarce_life none (variant fixed_life) turns the stretch off under split, so that variant keeps its meaning
+    (no scarcity response); (4) model.old_power (kept chips' power) is read under lifetime only, where kept chips exist.
+  results_seen_first: 'no'
+  flag_or_variant: '`retire_mode: split` (default); variant `retire_lifetime` (`retire_mode: lifetime`, the rule before); `constant` as before'
+  evidence: Q4-P13, Q4-P14, Q4-P15, Q4-P16, Q4-P17 (research/Q4/model_handoff.md sections 3-4; research/Q4/retirement.csv; Q4-D-004)
+- id: P7-Q4Q6-04
+  type: new
+  date: '2026-10-16'
+  change: >-
+    The starting chip stock is young by default (model.stock_age young): acquired at a rate that grew by conv.stock_growth_q a quarter
+    up to 2027Q1, so each older quarter holds less; the even spread is the variant.
+  reason: >-
+    Q4 section 2: vintages at end-2026 are 2026 44%, 2025 36%, 2024 15%, 2023 4%, earlier 1%, and "The even spread overstates old chips
+    several-fold"; the geometric spread fits at g = 0.19 (proposed 0.12 / 0.17 / 0.24).
+  results_seen_first: 'no'
+  flag_or_variant: '`stock_age: young` (default); variant `stock_even` (`stock_age: even`, the rule before)'
+  evidence: Q4-P12 (research/Q4/model_handoff.md section 2, AGE FIT)
+- id: P7-Q4Q6-05
+  type: new
+  date: '2026-10-16'
+  change: >-
+    Rented and smuggled compute grow in two phases by default (model.nonfab_growth two_phase): nonfab.<k>.growth_q_near for the first
+    four quarters (to 2027Q4) and nonfab.<k>.growth_q_late after, share x (1 + near)^min(q, 4) x (1 + late)^max(q - 4, 0), q in
+    quarters since 2027Q1.
+  reason: >-
+    Q6 sections 1-2: "replace with two phases: to 2027Q4 ...; 2028-2034 ..." for both streams; "Near-term rates are evidence-based to
+    about 2027; long-run ranges are wide scenario ranges with stated reasoning, not extrapolations."
+  results_seen_first: 'no'
+  flag_or_variant: '`nonfab_growth: two_phase` (default); variant `nonfab_growth_single` (`nonfab_growth: single`, the rule before)'
+  evidence: Q6-P02, Q6-P03, Q6-P04, Q6-P18, Q6-P19, Q6-P20 (research/Q4/Q6/model_handoff.md sections 1-2)
+- id: P7-Q4Q6-06
+  type: new
+  date: '2026-10-16'
+  change: >-
+    Licensed imports by default (model.licensed_cap true): in the ration state the level grows at nonfab.licensed.growth_q_ration (not
+    growth_q); in the fill state the flow is nonfab.licensed.share_fill, flat, until the cumulative licensed compute reaches
+    nonfab.licensed.cap (M H100e, in quarters of 2027Q1 output at nonfab.x_unit_mh100e = 0.30M H100e a quarter, Q6's unit), then 0. A
+    licensing concession adds within its state as before, and in the fill state the cap still binds. Under licensed_state uniform
+    (phase 3) nothing changes.
+  reason: >-
+    Q6 section 2: "Licensed: two states drawn once. Ration: flat level share_ration ... Fill: flow share_fill until the cumulative cap
+    is reached, then zero unless the cap rises with US sales. A constant fill rate held to 2034 overshoots the cap about 26-fold."
+    Readings taken: (1) a concession does not raise the cap (the handoff: the cap "rises only with US sales"; concession.licensed_add_fill
+    is kept as a placeholder, Q6-P24); (2) the cap binds on the stream before the CHIPS lever's reach (the cap is on what the US
+    licenses; the lever removes its reach of the flow, as for every stream).
+  results_seen_first: 'no'
+  flag_or_variant: '`licensed_cap: true` (default); variant `licensed_cap_off` (`licensed_cap: false`, the rule before)'
+  evidence: Q6-P12, Q6-P13, Q6-P14, Q6-P15 (research/Q4/Q6/model_handoff.md sections 1-2)
+- id: P7-Q4Q6-07
+  type: new
+  date: '2026-10-16'
+  change: >-
+    A US remote-access rule on rented compute, outside the bill (model.rented_rule drawn): in the draws where nonfab.rented.rule_u <
+    nonfab.rented.rule_prob, from nonfab.rented.rule_enact_q + nonfab.rented.cut_lag_q quarters after 2027Q1 on, the rented stream and
+    the leased pool lose nonfab.rented.rule_reach, in the baseline and every scenario alike. The bill's CHIPS lever keeps
+    nonfab.rented.reach (now today's rules, 0 / 0.05 / 0.2). Two support rows that are no handoff proposals: the event draw
+    nonfab.rented.rule_u (0 | 0.5 | 1, as fold.u) and the enactment quarter nonfab.rented.rule_enact_q (0 | 2 | 4).
+  reason: >-
+    Q6 section 2: "Rented: ... plus a step: with probability rule_prob a remote-access rule takes effect cut_lag_q after enactment and
+    removes reach of the rented stock and flow." Reading taken: the handoff's "P(remote-access rule in force by end-2027)" is read as
+    enactment within 2027 (rule_enact_q 0 | 2 | 4), the rule taking effect cut_lag_q (2 | 4 | 8 quarters) later; the probability and the
+    lag do not fit together exactly (in force by end-2027 would leave no room for the lag after a late enactment): a question for Quinn.
+  results_seen_first: 'no'
+  flag_or_variant: '`rented_rule: drawn` (default); variant `rented_rule_none` (`rented_rule: none`, the rule before)'
+  evidence: Q6-P05, Q6-P06, Q6-P07, Q6-P08 (research/Q4/Q6/model_handoff.md sections 1-2)
+- id: P7-Q4Q6-08
+  type: new
+  date: '2026-10-16'
+  change: >-
+    Operators ending leases (model.rented_termination true): the leased pool of compute rented abroad decays by
+    nonfab.rented.termination_yr a year, in the baseline and every scenario alike.
+  reason: Q6 section 2, "Operator terminations (0-0.15 a year, central 0.03) are a small separate drain."
+  results_seen_first: 'no'
+  flag_or_variant: '`rented_termination: true` (default); variant `rented_termination_off` (`rented_termination: false`, the rule before)'
+  evidence: Q6-P25 (research/Q4/Q6/model_handoff.md section 2)
+- id: P7-Q4Q6-09
+  type: new
+  date: '2026-10-16'
+  change: >-
+    A variant (not a default): model.stock_idc high adds conv.idc_extra M H100e to the starting stock at conv.output_mh100e_q M H100e
+    a quarter of 2027Q1 output (under stock_def fu at nonfab.licensed.fu_share.<T>, the excess cards being mostly Nvidia).
+    conv.output_mh100e_q is a support row adopted from the verifier's derivation Q4-D-006 (0.30 / 0.36 / 0.50M H100e a quarter).
+  reason: >-
+    Q4 section 2: "Variant stock_idc_high: IDC counts ~1.4-1.6 times Epoch's cards into China on a like-for-like basis (Q4-D-007),
+    mostly Nvidia ... adds ~0.2 / 0.5 / 1.0M H100e (D) and raises the all-chips N_Z0 by ~1.4 quarters at the central."
+  results_seen_first: 'no'
+  flag_or_variant: '`stock_idc: none` (default); variant `stock_idc_high` (`stock_idc: high`)'
+  evidence: Q4-P11, Q4-D-006, Q4-D-007 (research/Q4/model_handoff.md section 2)
+- id: P7-Q4Q6-10
+  type: new
+  date: '2026-10-16'
+  change: >-
+    Verification: the tests of the mechanisms built in phases 1-3 (fixture `setup` in tests/test_model.py, the model at the end of
+    phase 3) and the phase-4 licensed-state test are pinned to the phase-6 chip stock and non-fab flows (the variant chip_stock_p6's
+    settings, and licensed_cap false), the settings they were written for; the new mechanisms have their own tests
+    (tests/test_phase7_q4q6.py). The phase-7 chain's first step (variant chain7_phase6) carries the block's old settings. One
+    constructed case, test_service_scope_facility_scales_the_service_and_repair_cut_and_is_nested, is pinned to the per-chip growth it
+    was built on (conv.chip_growth_q 0.07, the central before Q4-P18), as _old_gate pins the build-out pace for others.
+  reason: >-
+    The old tests check the old mechanisms (lifetime retirement with kept chips, the even and young spreads, the uncapped licensed
+    states); under the new defaults they would test other mechanisms. As D135 pinned older tests to hbm_vendors lever. At Q4's
+    per-chip growth of 0.10 the documented timing effect (ASSUMPTIONS.md, known limits: parts saved while tools run slower, released
+    later) puts the fleet-wide cut about 3e-5 above facility_named late in that case, against its strict nesting (the code before this
+    block gives the same numbers on the new values; the sibling test allows the effect).
+  results_seen_first: 'no'
+  flag_or_variant: 'tests pinned to `chip_stock_p6` (and `licensed_cap: false`; one case to conv.chip_growth_q 0.07); `chain7_phase6` extended'
+  evidence: Q4 and Q6 blocks (this file, P7-Q4Q6-01 to -08)

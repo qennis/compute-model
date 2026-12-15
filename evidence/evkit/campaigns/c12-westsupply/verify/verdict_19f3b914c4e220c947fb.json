@@ -1,0 +1,17 @@
+{
+ "packet_id": "19f3b914c4e220c947fb",
+ "status": "rejected",
+ "grade": "C",
+ "primary": false,
+ "independence_key": "unnamed industry estimates relayed by Skillings Mining Review 14 Sep 2026",
+ "mapping_expr": "x",
+ "mapped_low": 0.013,
+ "mapped_high": 0.013,
+ "source_title": "Skillings Mining Review, 'Rare earths supply chain 2026: magnet capacity reaches 300,000 tonnes'",
+ "source_date": "2026-09-14",
+ "kind": "attainable",
+ "notes": "Quote exact; arithmetic (400000-380000)/380000/4 = 0.0132. Same article contradicts itself (its later paragraph interpolates 415 kt for 2026, giving 0.023/q), and 'approaching 400,000' is approximate. Grade C (unnamed industry estimates, no method). Definition fit fails as for 40111cae: a 2025-2026 growth rate of China's total capacity, before t=0 (2027Q1), does not map onto per-quarter growth from 2027Q1 of capacity available to Western buyers without an extrapolation and a population judgement. Rejected.",
+ "packet_sha": "19f3b914c4e220c947fb",
+ "better_original": "",
+ "matched_independent_copy": false
+}

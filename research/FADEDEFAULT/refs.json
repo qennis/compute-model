@@ -1,0 +1,97 @@
+{
+"headline": [
+"continuous",
+"",
+"the new default (07c / 07d / 07e: reach; F = dose, handling + coupling loop; O the other 15; repair_down on the litho parts clock, D) vs the old default (fade_form_continuous), same draws"
+],
+"headline@219": [
+"ref219",
+"",
+"the new default (07c / 07d / 07e: reach; F = dose, handling + coupling loop; O the other 15; repair_down on the litho parts clock, D) vs the 219 cell (c85a2842's default: F = dose, matching, matching_up, handling, grid; repair_down on the servicing window from its first step), same draws, run on c85a2842's tree"
+],
+"tiers_219@219": [
+"ref219",
+"",
+"219's tiers on today's code (repair_down on the parts clock) vs the 219 cell: the repair_down re-timing alone (07c / 07d)"
+],
+"headline@tiers": [
+"tiers_219",
+"",
+"the new default vs 219's tiers on today's code: the tier moves alone (07d / 07e: matching, matching_up, grid to O)"
+],
+"headline_explicit": [
+"headline",
+"",
+"the variant fade_reach vs the new default: must be 0"
+],
+"svc_none": [
+"headline",
+"",
+"no service fade (service_mode none) vs the new default"
+],
+"headline_ai_yield_half": [
+"headline",
+"",
+"AI-yield half (cal_reach_F_ai_yield half; no anchor, always shown) vs the new default"
+],
+"state5_coupling_O": [
+"headline",
+"",
+"state 5: coupling loop term on O ('golden-tool re-anchoring lost', always shown) vs the new default"
+],
+"F_half": [
+"headline",
+"",
+"tier F at half vs the new default"
+],
+"O_half": [
+"headline",
+"",
+"tier O at half vs the new default"
+],
+"both_none": [
+"headline",
+"",
+"both tiers none vs the new default"
+],
+"both_all": [
+"headline",
+"",
+"both tiers all vs the new default"
+],
+"parts_stocked": [
+"headline",
+"",
+"parts_stocked vs the new default"
+],
+"parts_dry": [
+"headline",
+"",
+"parts_dry vs the new default"
+],
+"alpha0": [
+"headline",
+"",
+"alpha = 0 (litho part alphas pinned 0) vs the new default"
+],
+"lambda_0.8": [
+"headline",
+"",
+"set-up lambda_q pinned 0.8 vs the new default"
+],
+"grid_in_F": [
+"headline",
+"",
+"grid in F (06m's placement; 07e moved it to O) vs the new default"
+],
+"matching_in_F": [
+"headline",
+"",
+"matching, matching_up in F (07d moved them to O) vs the new default"
+],
+"repair_down_0": [
+"headline",
+"",
+"repair_down pinned 0 vs the new default: the parts term's whole effect"
+]
+}

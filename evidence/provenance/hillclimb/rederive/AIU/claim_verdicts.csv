@@ -1,0 +1,41 @@
+claim_id,verdict,notes
+RAIU-G01,accept,"Quote found (normalised) in the 2Q25 release table; 25.2/24.2/32.0 read; grade A, company-wide revenue share as stated."
+RAIU-G02,accept,Quote found in the 2Q26 release table; 16.9/18.9/25.2 read; (16.9/32.0)^(1/2)=0.73 recomputed.
+RAIU-G03,accept,"Quote found verbatim on p.2 outlook; qualitative, grade A fits."
+RAIU-G04,accept,"Quote exact in the TrendForce relay of the FT; plan from anonymous sources, grade C fits."
+RAIU-G05,accept,Quote exact; FT via TrendForce; grade C fits.
+RAIU-G06,accept,Quote exact; qualitative; the ownership caveat (Huawei denies) is on the same page as the notes say.
+RAIU-G07,accept,"Quote exact; the relay omits the period unit (the claim says so); Tom's relay of the same Nikkei story (RAIU-E03) gives wafer starts per month. One observation with E03, as the reading flags."
+RAIU-G08,accept,Quote found (normalised); IDC preliminary 2025 China data; 46.7M read.
+RAIU-G09,accept,Quote exact; translation faithful; 49.17M worldwide on the same page as the notes say.
+RAIU-G10,accept,Quote exact; translation faithful; IDC 2Q26 China.
+RAIU-G11,accept,"Quote exact; translation faithful; IDC 3Q26 China -15.4%; Huawei double-digit growth, 21.1% share on the page."
+RAIU-G12,accept,Quote found; 8.6/13.1/20% read; +52%/+53% a year = 11.1% a quarter recomputed.
+RAIU-G13,accept,"Quote exact; 26%/32% read; 7.7% (2027-30), 6.1% (2028-30), 6.9% (2027-31 to ~0.38) recomputed."
+RAIU-G14,accept,Quote found; 9% to >30% read; >7.8% a quarter recomputed.
+RAIU-G15,accept,Quote exact; 420k/500k read; +20%/+19% recomputed.
+RAIU-G16,accept,"Quote exact in the CFR appendix assumptions (median 2M, high 4M); grade C fits (assumptions, not estimates)."
+RAIU-G17,accept,"Quote exact (Reuters via WMBD); Xu's own words at Huawei Connect; grade B fits (wire relay of a firm statement, not a filing)."
+RAIU-G18,accept,Quote exact; 30-50k wpm added a year 2026-31 read.
+RAIU-G19,accept,Quote found (normalised); 23% to 75% over 2026-35 read; (0.75/0.23)^(1/9)=1.14 recomputed.
+RAIU-G20,accept,"Computed: 7/45=0.156, 13/60=0.217, 18/80=0.225; 0.086 and 0.009 a quarter recomputed. RVOL-013 and B14_fabs-001.5 are grade C/B as held."
+RAIU-G21,accept,"Computed: 0.111, 0.112, 0.069 and 0.137 a quarter all recomputed; MS 10k/350k=0.029, 40k/500k=0.080."
+RAIU-G22,accept,"Computed: all five (y, c) cases recomputed (0.107, 0.047, 0.036, 0, -0.054)."
+RAIU-G23,accept,"Computed: all four (A, n) cases recomputed (0.057, 0.046, 0.029, 0.071); 80+4A and 62(1+n)^4 as written."
+RAIU-G24,amend,"Cases (ii)-(v) recompute from the 2027 pooled share 0.178 (0.036, 0.055, 0.082, 0.107; case (v) CXMT 0.131x1.137^12=0.61). Case (i) recomputes only from a 2027 pooled share of 0.14 (CXMT at 0.055 in 2027, not 0.131): the derivation did not say so. From the stated 0.178 the same slip (CXMT 0.12 in 2030, SMIC flat) gives -0.003 a quarter. Derivation amended to state both; values unchanged."
+RAIU-G25,accept,Judgement over G20-G24; the cited numbers match the amended G24; cap check 0.33x1.1^12=1.04 recomputed.
+RAIU-E01,accept,"Quote exact in the cls.cn report; translation faithful; 4万片 = 40k 12-inch-equivalent a month; reported speech, grade B fits."
+RAIU-E02,accept,"Quote exact in the 21jingji report; translation faithful; same statement, second newsroom (not an independent observation, as the claim says)."
+RAIU-E03,amend,"Quote found (normalised); below 20,000 wafer starts per month read; <0.24 and <0.17 ratios recomputed. Notes cited a non-existent id (B14_fabs-001): corrected to B14_fabs-001.2."
+RAIU-E04,accept,"Quote exact (UBS note in Tom's); 30-50k (2025), 50-60k (2026E), 150-160k target read; the article itself says UBS's figure is 22/28nm and below."
+RAIU-E05,amend,Quote found (normalised); 45-60k read; ratios 0.53-0.71 and 0.38-0.51 recomputed. Notes cited B14_fabs-001: corrected to B14_fabs-001.2.
+RAIU-E06,accept,Quote found across the page break in the AMEC prospectus (1-1-165/166): 根据SEMI统计，20纳米工艺需要的刻蚀步骤约为50次，而10纳米工艺和7纳米工艺所需刻蚀步骤则超过100次. Bracketed translation faithful.
+RAIU-K01,accept,Quote exact; 38.6/27.8/9.92/5.58 USD m read; all destinations; the HS line is inferred from K03 (the claim says so).
+RAIU-K02,accept,"Quote exact; Nov 10.31, Nov 2024 15.72, Dec estimate 3.94 (from 2.7m over 20 days scaled to 22 working days) all on the page; Q4 sum 19.8 recomputed."
+RAIU-K03,accept,Quote exact; HSK 8486.40-2010 and 31.5m read; March 1-20 provisional 5.5m on the page. GACC 2026Q1 KOR 84864029 = USD 8.46m recomputed from gacc_monthly_v2 (27%).
+RAIU-K04,accept,Quote exact; about USD 80m a quarter read. GACC 2025Q2-Q3 = 13.08+33.43 = 46.5m recomputed (29% of 160m); four quarters 2025Q2-2026Q1 = 80.7m.
+RAIU-K05,accept,"Quote found in the DART interim report table (단위: 백만원 = KRW million); 228,532/302,065 = 0.757 recomputed; grade A fits."
+RAIU-K06,accept,"Quote found in the DART Q1 report; 228,532-45,772 = 182,760 recomputed (~USD 126m at 1,450); GACC 2026Q2 = 36.0m recomputed (29%)."
+RAIU-K07,accept,"Quote exact in (4) 주요매출처; the full list also names ST Micro, PTI, Skyworks, Luxshare; no Chinese memory maker, as the claim says."
+RAIU-K08,accept,Quote exact in the Kiwoom PDF (p.1); forecast wording 할 것으로 예상된다 confirmed; grade C fits.
+RAIU-K09,accept,Quote exact; translation faithful; Merrill note relayed by eToday; grade C fits.

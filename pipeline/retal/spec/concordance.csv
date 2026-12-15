@@ -1,0 +1,398 @@
+end_use,table,code_type,code,weight,source,flag,note
+re:catalysts,BEA2017_detail,NAICS,324110,0.5,USGS_PGM,BY_ANALOGY;EQUAL_WEIGHT,USGS mapping: Palladium/Platinum 'Petroleum' -> 324110 (FCC catalysts at the refinery)
+re:catalysts,BEA2017_detail,NAICS,336390,0.5,USGS_PGM,BY_ANALOGY;EQUAL_WEIGHT,USGS mapping: Palladium/Rhodium 'Automotive' -> 336390; USGS's 'catalysts' 74% is not split between the two (50/50 the writer's)
+re:catalysts,JP2020_basic,JP,208909,1,WRITER,WRITER,その他の化学最終製品
+re:catalysts,ICIO2023,ICIO,C20,0.5,EU_T153,EQUAL_WEIGHT,EU Table 153 (cerium): autocatalysts C20; fluid cracking C19
+re:catalysts,ICIO2023,ICIO,C19,0.5,EU_T153,EQUAL_WEIGHT,
+re:auto_catalysts,BEA2017_detail,NAICS,336390,1,USGS_PGM,BY_ANALOGY,USGS mapping: Palladium/Rhodium 'Automotive' -> 336390
+re:auto_catalysts,JP2020_basic,JP,208909,1,WRITER,WRITER,
+re:auto_catalysts,ICIO2023,ICIO,C20,1,EU_T153,,EU Table 153 (cerium) and Table 160 (neodymium): catalysts C20 (C2029)
+re:fcc,BEA2017_detail,BEA,324110,1,WRITER,WRITER,the refinery as user (the EU's convention)
+re:fcc,JP2020_basic,JP,211101,1,WRITER,WRITER,石油製品
+re:fcc,ICIO2023,ICIO,C19,1,EU_T153,,EU Table 153: fluid cracking C19 (C1920)
+re:glass,BEA2017_detail,BEA,327200,1,WRITER,WRITER,
+re:glass,JP2020_basic,JP,251109,1,WRITER,WRITER,その他のガラス製品
+re:glass,ICIO2023,ICIO,C23,1,EU_T160,,EU Table 160 (Nd) and 164 (Y): glass C23 (C2310)
+re:ceramics,BEA2017_detail,BEA,327100,0.5,WRITER,WRITER;EQUAL_WEIGHT,clay products and refractories
+re:ceramics,BEA2017_detail,BEA,327999,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+re:ceramics,JP2020_basic,JP,253101,0.5,WRITER,WRITER;EQUAL_WEIGHT,陶磁器
+re:ceramics,JP2020_basic,JP,259909,0.5,WRITER,WRITER;EQUAL_WEIGHT,その他の窯業・土石製品
+re:ceramics,ICIO2023,ICIO,C23,1,EU_T160,,EU Table 160 (Nd) and 164 (Y): ceramics C23 (C2331 ceramic tiles)
+re:glass_ceramics,BEA2017_detail,BEA,327200,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+re:glass_ceramics,BEA2017_detail,BEA,327100,0.25,WRITER,WRITER;EQUAL_WEIGHT,
+re:glass_ceramics,BEA2017_detail,BEA,327999,0.25,WRITER,WRITER;EQUAL_WEIGHT,
+re:glass_ceramics,JP2020_basic,JP,251109,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+re:glass_ceramics,JP2020_basic,JP,253101,0.25,WRITER,WRITER;EQUAL_WEIGHT,
+re:glass_ceramics,JP2020_basic,JP,259909,0.25,WRITER,WRITER;EQUAL_WEIGHT,
+re:glass_ceramics,ICIO2023,ICIO,C23,1,EU_T160,,
+re:metallurgy,BEA2017_detail,BEA,331110,1,WRITER,WRITER,iron and steel mills and ferroalloys
+re:metallurgy,JP2020_basic,JP,261102,1,WRITER,WRITER,フェロアロイ
+re:metallurgy,ICIO2023,ICIO,C24,1,EU_T160,,EU Table 160: metal (excl. batteries) C24 (C2410)
+re:polishing,BEA2017_detail,BEA,327910,1,WRITER,WRITER,abrasive products (ceria polishing powder makers): first transformer; the EU books polishing to its user C26
+re:polishing,JP2020_basic,JP,259902,1,WRITER,WRITER,研磨材
+re:polishing,ICIO2023,ICIO,C26,1,EU_T153,,EU Table 153: polishing C26 (C2670 optical instruments)
+re:batteries,BEA2017_detail,BEA,335911,1,WRITER,WRITER,NiMH storage batteries
+re:batteries,JP2020_basic,JP,339903,1,WRITER,WRITER,電池
+re:batteries,ICIO2023,ICIO,C27,1,EU_T160,,EU Table 160: batteries C27 (C2720)
+re:phosphors,BEA2017_detail,BEA,335110,1,WRITER,WRITER,lamps; USGS's yttrium phosphor rows spread over 7 NAICS without weights
+re:phosphors,JP2020_basic,JP,339901,1,WRITER,WRITER,電球類
+re:phosphors,ICIO2023,ICIO,C27,1,EU_T164,,EU Table 164 (Y) and 163 (Tb): lighting C27 (C2740)
+re:pigments,BEA2017_detail,BEA,325130,1,WRITER,WRITER,
+re:pigments,JP2020_basic,JP,202901,1,WRITER,WRITER,無機顔料
+re:pigments,ICIO2023,ICIO,C20,1,WRITER,WRITER,
+re:phosphors_pigments,BEA2017_detail,BEA,335110,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+re:phosphors_pigments,BEA2017_detail,BEA,325130,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+re:phosphors_pigments,JP2020_basic,JP,339901,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+re:phosphors_pigments,JP2020_basic,JP,202901,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+re:phosphors_pigments,ICIO2023,ICIO,C27,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+re:phosphors_pigments,ICIO2023,ICIO,C20,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+re:magnets,BEA2017_detail,BEA,332999,1,CENSUS_RT2-035,CHAIN_TO_MAGNETS,the magnet maker (US imports of sintered NdFeB are NAICS 332999); the 'chained' view spreads it over the magnet application split
+re:magnets,JP2020_basic,JP,339909,1,MIC2020_DEF,CHAIN_TO_MAGNETS,"MIC p. 215: 3399-099 names 永久磁石 (RT2b's row, now cited)"
+re:magnets,ICIO2023,ICIO,C25,1,EU_T160,CHAIN_TO_MAGNETS,EU Table 160 (Nd) and 163 (Tb): magnets C25 (C2599)
+jp_re:ndfeb,JP2020_basic,JP,339909,1,MIC2020_DEF,CHAIN_TO_MAGNETS,"MIC p. 215: 3399-099 names 永久磁石 (RT2b's row, now cited)"
+jp_re:smco,JP2020_basic,JP,339909,1,MIC2020_DEF,CHAIN_TO_MAGNETS,"MIC p. 215: 3399-099 names 永久磁石 (RT2b's row, now cited)"
+jp_re:nimh,JP2020_basic,JP,339903,1,WRITER,WRITER,JOGMEC: ニッケル水素電池
+jp_re:ce_mixed,JP2020_basic,JP,208909,0.25,WRITER,WRITER;EQUAL_WEIGHT,JOGMEC lists: exhaust catalyst promoter; glass polishing; UV-cut glass; FCC catalyst; other
+jp_re:ce_mixed,JP2020_basic,JP,259902,0.25,WRITER,WRITER;EQUAL_WEIGHT,
+jp_re:ce_mixed,JP2020_basic,JP,251109,0.25,WRITER,WRITER;EQUAL_WEIGHT,
+jp_re:ce_mixed,JP2020_basic,JP,211101,0.25,WRITER,WRITER;EQUAL_WEIGHT,
+jp_re:la_mixed,JP2020_basic,JP,339909,0.2,MIC2020_DEF,EQUAL_WEIGHT,MIC p. 215: 3399-099 names 永久磁石 (ferrite magnets fifth); not chained (not NdFeB)
+jp_re:la_mixed,JP2020_basic,JP,311501,0.2,WRITER,WRITER;EQUAL_WEIGHT,optical lenses
+jp_re:la_mixed,JP2020_basic,JP,211101,0.2,WRITER,WRITER;EQUAL_WEIGHT,FCC catalyst
+jp_re:la_mixed,JP2020_basic,JP,329909,0.2,WRITER,WRITER;EQUAL_WEIGHT,ceramic capacitors (MIC p. 212 names コンデンサ in 3299-099)
+jp_re:la_mixed,JP2020_basic,JP,339901,0.2,WRITER,WRITER;EQUAL_WEIGHT,phosphors
+jp_re:y_mixed,JP2020_basic,JP,339901,0.3333333333,WRITER,WRITER;EQUAL_WEIGHT,JOGMEC lists: phosphor (red); optical glass; zirconia stabiliser
+jp_re:y_mixed,JP2020_basic,JP,251109,0.3333333333,WRITER,WRITER;EQUAL_WEIGHT,
+jp_re:y_mixed,JP2020_basic,JP,253101,0.3333333334,MIC2020_DEF,EQUAL_WEIGHT,MIC p. 198: 2531-012 工業用陶磁器 names ファインセラミックス (the zirconia stabiliser third)
+jp_re:eu_phosphor,JP2020_basic,JP,339901,1,WRITER,WRITER,
+mag:wind,BEA2017_detail,BEA,333611,1,WRITER,WRITER,turbine and turbine generator set units (NAICS 333611 includes wind turbines)
+mag:wind,JP2020_basic,JP,331101,1,WRITER,WRITER,回転電気機械 (generators)
+mag:wind,ICIO2023,ICIO,C28,1,WRITER,WRITER,ISIC 2811 engines and turbines
+mag:ev,BEA2017_detail,BEA,336111,0.5,WRITER,WRITER;EQUAL_WEIGHT,vehicle assemblers
+mag:ev,BEA2017_detail,BEA,336112,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+mag:ev,JP2020_basic,JP,351101,0.5,MIC2020_DEF,EQUAL_WEIGHT,乗用車（ハイブリッド車）
+mag:ev,JP2020_basic,JP,351102,0.5,MIC2020_DEF,EQUAL_WEIGHT,MIC p. 218: plug-in hybrids (and so battery cars) are in 3511-02; the 50/50 weight is the writer's
+mag:ev,ICIO2023,ICIO,C29,1,WRITER,WRITER,
+mag:ce,BEA2017_detail,BEA,334112,0.3333333333,WRITER,WRITER;EQUAL_WEIGHT,HDDs
+mag:ce,BEA2017_detail,BEA,334210,0.3333333333,WRITER,WRITER;EQUAL_WEIGHT,phones
+mag:ce,BEA2017_detail,BEA,334300,0.3333333334,WRITER,WRITER;EQUAL_WEIGHT,loudspeakers
+mag:ce,JP2020_basic,JP,342103,0.3333333333,WRITER,WRITER;EQUAL_WEIGHT,電子計算機附属装置
+mag:ce,JP2020_basic,JP,341102,0.3333333333,WRITER,WRITER;EQUAL_WEIGHT,携帯電話機
+mag:ce,JP2020_basic,JP,341202,0.3333333334,WRITER,WRITER;EQUAL_WEIGHT,電気音響機器
+mag:ce,ICIO2023,ICIO,C26,1,WRITER,WRITER,
+mag:indmotor,BEA2017_detail,BEA,335312,1,WRITER,WRITER,motor and generator manufacturing
+mag:indmotor,JP2020_basic,JP,331101,1,WRITER,WRITER,回転電気機械
+mag:indmotor,ICIO2023,ICIO,C27,1,WRITER,WRITER,ISIC 2710
+mag:veh_nondrive,BEA2017_detail,BEA,336320,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+mag:veh_nondrive,BEA2017_detail,BEA,3363A0,0.5,WRITER,WRITER;EQUAL_WEIGHT,steering (EPS) and brakes
+mag:veh_nondrive,JP2020_basic,JP,353102,1,WRITER,WRITER,自動車部品
+mag:veh_nondrive,ICIO2023,ICIO,C29,1,WRITER,WRITER,
+mag:other_sintered,BEA2017_detail,BEA,333991,0.5,WRITER,WRITER;EQUAL_WEIGHT,power tools
+mag:other_sintered,BEA2017_detail,BEA,336991,0.5,WRITER,WRITER;EQUAL_WEIGHT,e-bikes
+mag:other_sintered,JP2020_basic,JP,301603,0.5,MIC2020_DEF,EQUAL_WEIGHT,MIC p. 208: 電動工具 named in 3016-031 機械工具 (power tools half)
+mag:other_sintered,JP2020_basic,JP,359901,0.5,WRITER,WRITER;EQUAL_WEIGHT,自転車 (e-bikes half)
+mag:other_sintered,ICIO2023,ICIO,C28,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+mag:other_sintered,ICIO2023,ICIO,C30,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+mag:bonded,BEA2017_detail,BEA,335220,0.5,WRITER,WRITER;EQUAL_WEIGHT,appliances (IEA: bonded magnets are used in appliances and electronics)
+mag:bonded,BEA2017_detail,BEA,33441A,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+mag:bonded,JP2020_basic,JP,332102,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+mag:bonded,JP2020_basic,JP,329909,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+mag:bonded,ICIO2023,ICIO,C27,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+mag:bonded,ICIO2023,ICIO,C26,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+ga:ic,BEA2017_detail,NAICS,334413,1,USGS,,USGS: analog and digital integrated circuits -> 334413 (RT2-024)
+ga:ic,JP2020_basic,JP,321102,1,WRITER,WRITER,集積回路
+ga:ic,ICIO2023,ICIO,C26,1,EU_T57,,EU Table 57: integrated circuits C26
+ga:opto,BEA2017_detail,NAICS,334413,1,USGS,,USGS: laser diodes and LEDs; photodetectors and solar cells -> 334413 (RT2-025)
+ga:opto,JP2020_basic,JP,321101,1,WRITER,WRITER,半導体素子
+ga:opto,ICIO2023,ICIO,C26,1,WRITER,WRITER,optoelectronic devices are components (C26); the EU books 'lighting' to C27
+ga:lighting,BEA2017_detail,NAICS,334413,1,USGS,,USGS: laser diodes and LEDs -> 334413
+ga:lighting,JP2020_basic,JP,321101,1,WRITER,WRITER,
+ga:lighting,ICIO2023,ICIO,C27,1,EU_T57,,EU Table 57: lighting C27 (C2740)
+ga:cigs,BEA2017_detail,NAICS,334413,1,USGS,,USGS: photodetectors and solar cells -> 334413
+ga:cigs,JP2020_basic,JP,321101,1,WRITER,WRITER,
+ga:cigs,ICIO2023,ICIO,C26,1,EU_T57,,EU Table 57: CIGS solar cells C26
+ga:other_sc,BEA2017_detail,NAICS,334413,1,WRITER,WRITER,
+ga:other_sc,JP2020_basic,JP,321101,1,WRITER,WRITER,
+ga:other_sc,ICIO2023,ICIO,C26,1,WRITER,WRITER,
+ge:fibre,BEA2017_detail,NAICS,335921,1,USGS,,USGS: fiber optics -> 335921 (RT2-026)
+ge:fibre,JP2020_basic,JP,272102,1,WRITER,WRITER,光ファイバケーブル
+ge:fibre,ICIO2023,ICIO,C27,1,EU_T60,,EU Table 60: optical fibres C27
+ge:ir,BEA2017_detail,NAICS,333314,0.25,USGS,EQUAL_WEIGHT,USGS: infrared optics -> 333314 334511 334513 334516 (RT2-027 for 333314)
+ge:ir,BEA2017_detail,NAICS,334511,0.25,USGS,EQUAL_WEIGHT,
+ge:ir,BEA2017_detail,NAICS,334513,0.25,USGS,EQUAL_WEIGHT,
+ge:ir,BEA2017_detail,NAICS,334516,0.25,USGS,EQUAL_WEIGHT,
+ge:ir,JP2020_basic,JP,311501,1,WRITER,WRITER,光学機械・レンズ
+ge:ir,ICIO2023,ICIO,C26,1,EU_T60,,EU Table 60: infrared optics C26
+ge:solar,BEA2017_detail,NAICS,334413,0.5,USGS,EQUAL_WEIGHT,USGS: electronics and solar -> 334413 334419
+ge:solar,BEA2017_detail,NAICS,334419,0.5,USGS,EQUAL_WEIGHT,
+ge:solar,JP2020_basic,JP,321101,1,WRITER,WRITER,
+ge:solar,ICIO2023,ICIO,C26,1,EU_T60,,EU Table 60: satellite solar cells C26
+ge:catalyst,BEA2017_detail,NAICS,325211,1,USGS,WRITER,USGS: 'other including ... polymerization catalysts' includes 325211 (the catalyst row picked from that category: WRITER choice of one code)
+ge:catalyst,JP2020_basic,JP,205103,0.5,MIC2020_DEF,EQUAL_WEIGHT,MIC p. 192: 2051-031 高機能性樹脂 includes PET other than for fibre
+ge:catalyst,JP2020_basic,JP,205109,0.5,MIC2020_DEF,EQUAL_WEIGHT,MIC p. 192: 2051-099 その他の合成樹脂 includes PET for fibre; the 50/50 weight is the writer's
+ge:catalyst,ICIO2023,ICIO,C20,1,WRITER,WRITER,
+sb:us_metal_fr,BEA2017_detail,NAICS,325998,0.5,USGS,WRITER;EQUAL_WEIGHT,USGS flame retardants -> 325998 (RT2-034); 'metal products' -> USGS 'Other' 331491 331492; the 50/50 weight is the writer's
+sb:us_metal_fr,BEA2017_detail,NAICS,331491,0.25,USGS,WRITER;EQUAL_WEIGHT,
+sb:us_metal_fr,BEA2017_detail,NAICS,331492,0.25,USGS,WRITER;EQUAL_WEIGHT,
+sb:us_lead_ammo,BEA2017_detail,NAICS,335911,0.3333333333,USGS,EQUAL_WEIGHT;WRITER,USGS antimonial lead (batteries) 335911 335912; ammunition 332992
+sb:us_lead_ammo,BEA2017_detail,NAICS,335912,0.3333333333,USGS,EQUAL_WEIGHT;WRITER,
+sb:us_lead_ammo,BEA2017_detail,NAICS,332992,0.3333333334,USGS,EQUAL_WEIGHT;WRITER,
+sb:us_nonmetal,BEA2017_detail,NAICS,327110,0.125,USGS,EQUAL_WEIGHT;WRITER,USGS ceramics and glass (7 codes) and rubber (325212)
+sb:us_nonmetal,BEA2017_detail,NAICS,327120,0.125,USGS,EQUAL_WEIGHT;WRITER,
+sb:us_nonmetal,BEA2017_detail,NAICS,327211,0.125,USGS,EQUAL_WEIGHT;WRITER,
+sb:us_nonmetal,BEA2017_detail,NAICS,327212,0.125,USGS,EQUAL_WEIGHT;WRITER,
+sb:us_nonmetal,BEA2017_detail,NAICS,327213,0.125,USGS,EQUAL_WEIGHT;WRITER,
+sb:us_nonmetal,BEA2017_detail,NAICS,327215,0.125,USGS,EQUAL_WEIGHT;WRITER,
+sb:us_nonmetal,BEA2017_detail,NAICS,332999,0.125,USGS,EQUAL_WEIGHT;WRITER,
+sb:us_nonmetal,BEA2017_detail,NAICS,325212,0.125,USGS,EQUAL_WEIGHT;WRITER,
+sb:fr,BEA2017_detail,NAICS,325998,1,USGS,,USGS flame retardants -> 325998
+sb:fr,JP2020_basic,JP,208909,1,WRITER,WRITER,
+sb:fr,ICIO2023,ICIO,C20,1,EU_T2,,EU Table 2: flame retardants C20
+sb:lead_acid,BEA2017_detail,NAICS,335911,1,USGS,WRITER,USGS antimonial lead (batteries) -> 335911 (storage)
+sb:lead_acid,JP2020_basic,JP,339903,1,WRITER,WRITER,
+sb:lead_acid,ICIO2023,ICIO,C27,1,EU_T2,,EU Table 2: lead-acid batteries C27
+sb:lead_alloys,BEA2017_detail,NAICS,331491,1,USGS,WRITER,USGS 'Other' 331491
+sb:lead_alloys,JP2020_basic,JP,272909,1,WRITER,WRITER,その他の非鉄金属製品
+sb:lead_alloys,ICIO2023,ICIO,C25,1,EU_T2,,EU Table 2: lead alloys C25
+sb:plastics,BEA2017_detail,NAICS,325180,0.3333333333,USGS,EQUAL_WEIGHT,USGS plastics -> 325180 325211 325220
+sb:plastics,BEA2017_detail,NAICS,325211,0.3333333333,USGS,EQUAL_WEIGHT,
+sb:plastics,BEA2017_detail,NAICS,325220,0.3333333334,USGS,EQUAL_WEIGHT,
+sb:plastics,JP2020_basic,JP,205102,1,WRITER,WRITER,
+sb:plastics,ICIO2023,ICIO,C20,1,EU_T2,,EU Table 2: plastics C20
+sb:glass_ceramics,BEA2017_detail,NAICS,327110,0.1428571429,USGS,EQUAL_WEIGHT,USGS ceramics and glass (7 codes)
+sb:glass_ceramics,BEA2017_detail,NAICS,327120,0.1428571429,USGS,EQUAL_WEIGHT,
+sb:glass_ceramics,BEA2017_detail,NAICS,327211,0.1428571429,USGS,EQUAL_WEIGHT,
+sb:glass_ceramics,BEA2017_detail,NAICS,327212,0.1428571429,USGS,EQUAL_WEIGHT,
+sb:glass_ceramics,BEA2017_detail,NAICS,327213,0.1428571428,USGS,EQUAL_WEIGHT,
+sb:glass_ceramics,BEA2017_detail,NAICS,327215,0.1428571428,USGS,EQUAL_WEIGHT,
+sb:glass_ceramics,BEA2017_detail,NAICS,332999,0.1428571428,USGS,EQUAL_WEIGHT,
+sb:glass_ceramics,JP2020_basic,JP,251109,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+sb:glass_ceramics,JP2020_basic,JP,253101,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+sb:glass_ceramics,ICIO2023,ICIO,C23,1,EU_T2,,EU Table 2: glass and ceramics C23
+in:fpd,BEA2017_detail,NAICS,334419,1,USGS,WRITER,USGS indium rows include 334419; flat panels picked by the writer
+in:fpd,JP2020_basic,JP,321103,1,WRITER,WRITER,液晶パネル
+in:fpd,ICIO2023,ICIO,C26,1,EU_T70,,EU Table 70: flat panel displays C26
+in:solders,BEA2017_detail,NAICS,331491,1,USGS,WRITER,USGS indium alloys -> 331491
+in:solders,JP2020_basic,JP,272909,1,WRITER,WRITER,
+in:solders,ICIO2023,ICIO,C26,1,EU_T70,,EU Table 70: solders C26
+in:pv,BEA2017_detail,NAICS,334413,1,USGS,WRITER,USGS semiconductors solar cells -> 334413
+in:pv,JP2020_basic,JP,321101,1,WRITER,WRITER,
+in:pv,ICIO2023,ICIO,C26,1,EU_T70,,EU Table 70: PV cells C26
+in:tim,BEA2017_detail,NAICS,334419,1,USGS,WRITER,
+in:tim,JP2020_basic,JP,329909,1,WRITER,WRITER,
+in:tim,ICIO2023,ICIO,C26,1,EU_T70,,EU Table 70: thermal interface material C26
+in:batteries,BEA2017_detail,NAICS,335912,1,WRITER,WRITER,primary (alkaline) batteries
+in:batteries,JP2020_basic,JP,339903,1,WRITER,WRITER,
+in:batteries,ICIO2023,ICIO,C27,1,EU_T70,,EU Table 70: batteries C27
+in:alloys,BEA2017_detail,NAICS,331491,1,USGS,WRITER,
+in:alloys,JP2020_basic,JP,272909,1,WRITER,WRITER,
+in:alloys,ICIO2023,ICIO,C24,1,EU_T70,,EU Table 70: alloys/compounds C24
+in:semis,BEA2017_detail,NAICS,334413,1,USGS,WRITER,
+in:semis,JP2020_basic,JP,321101,1,WRITER,WRITER,
+in:semis,ICIO2023,ICIO,C26,1,EU_T70,,EU Table 70: semiconductors and LEDs C26
+fs:steel,BEA2017_detail,NAICS,331110,1,USGS,,USGS fluorspar steel production -> 331110
+fs:steel,JP2020_basic,JP,261104,1,WRITER,WRITER,粗鋼（電気炉）
+fs:steel,ICIO2023,ICIO,C24,1,EU_T51,,EU Table 51: steel and iron making C24
+fs:refrig,BEA2017_detail,NAICS,333415,0.5,USGS,WRITER;EQUAL_WEIGHT,USGS non-feedstock fluorocarbons rows 333415 and 335228 (subset picked by the writer)
+fs:refrig,BEA2017_detail,NAICS,335228,0.5,USGS,WRITER;EQUAL_WEIGHT,
+fs:refrig,JP2020_basic,JP,291401,0.5,WRITER,WRITER;EQUAL_WEIGHT,冷凍機・温湿調整装置
+fs:refrig,JP2020_basic,JP,332101,0.5,WRITER,WRITER;EQUAL_WEIGHT,民生用エアコンディショナ
+fs:refrig,ICIO2023,ICIO,C27,0.5,EU_T51,EQUAL_WEIGHT,EU Table 51: refrigeration and air conditioning C27 and C29
+fs:refrig,ICIO2023,ICIO,C29,0.5,EU_T51,EQUAL_WEIGHT,
+fs:aluminium,BEA2017_detail,NAICS,331313,1,USGS,,USGS fluorspar aluminum -> 331313
+fs:aluminium,JP2020_basic,JP,271103,1,WRITER,WRITER,
+fs:aluminium,ICIO2023,ICIO,C24,1,EU_T51,,EU Table 51: aluminium making C24
+fs:fluoropolymers,BEA2017_detail,NAICS,325211,1,USGS,WRITER,USGS feedstock fluorocarbons -> 325211 (325212 also listed; writer took the resin row)
+fs:fluoropolymers,JP2020_basic,JP,205109,1,MIC2020_DEF,,MIC p. 192: ふっ素樹脂 is named in 2051-099 その他の合成樹脂
+fs:fluoropolymers,ICIO2023,ICIO,C27,1,EU_T51,,EU Table 51: solid fluoropolymers C27 (the appliance and cable user)
+fs:fluorochem,BEA2017_detail,NAICS,325998,1,USGS,WRITER,USGS non-feedstock fluorocarbons -> 325998
+fs:fluorochem,JP2020_basic,JP,202909,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+fs:fluorochem,JP2020_basic,JP,204909,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+fs:fluorochem,ICIO2023,ICIO,C20,1,EU_T51,,EU Table 51: fluorochemicals C20
+fs:uf6,BEA2017_detail,NAICS,325180,1,WRITER,WRITER,uranium conversion (inorganic chemicals)
+fs:uf6,JP2020_basic,JP,272904,1,WRITER,WRITER,核燃料
+fs:uf6,ICIO2023,ICIO,C24,1,EU_T51,,EU Table 51: UF6 C24
+fs:alkylation,BEA2017_detail,NAICS,324110,1,USGS,WRITER,USGS fluorspar 'Other' includes 324110
+fs:alkylation,JP2020_basic,JP,211101,1,WRITER,WRITER,
+fs:alkylation,ICIO2023,ICIO,C19,1,EU_T51,,EU Table 51: HF in alkylation C19
+gr:refractories,BEA2017_detail,NAICS,327120,1,USGS,,USGS graphite refractories -> 327120 (the refractory maker)
+gr:refractories,JP2020_basic,JP,259101,1,WRITER,WRITER,耐火物
+gr:refractories,ICIO2023,ICIO,C24,1,EU_T86,,EU Table 86: refractories for steelmaking C24 (the steel user)
+gr:foundries,BEA2017_detail,NAICS,331511,0.1666666667,USGS,EQUAL_WEIGHT,USGS graphite foundries (6 codes)
+gr:foundries,BEA2017_detail,NAICS,331512,0.1666666667,USGS,EQUAL_WEIGHT,
+gr:foundries,BEA2017_detail,NAICS,331513,0.1666666667,USGS,EQUAL_WEIGHT,
+gr:foundries,BEA2017_detail,NAICS,331523,0.1666666667,USGS,EQUAL_WEIGHT,
+gr:foundries,BEA2017_detail,NAICS,331524,0.1666666666,USGS,EQUAL_WEIGHT,
+gr:foundries,BEA2017_detail,NAICS,331529,0.1666666666,USGS,EQUAL_WEIGHT,
+gr:foundries,JP2020_basic,JP,263103,1,WRITER,WRITER,鋳鉄品・鍛工品（鉄）
+gr:foundries,ICIO2023,ICIO,C23,1,EU_T86,,EU Table 86: refractories for foundries C23 (as printed)
+gr:recarburising,BEA2017_detail,NAICS,331110,1,USGS,WRITER,USGS graphite electrodes/steel -> 331110
+gr:recarburising,JP2020_basic,JP,261104,1,WRITER,WRITER,
+gr:recarburising,ICIO2023,ICIO,C24,1,EU_T86,,EU Table 86: recarburising C24
+gr:batteries,BEA2017_detail,NAICS,335911,0.5,USGS,EQUAL_WEIGHT,USGS graphite batteries -> 335911 335912 (RT2-028)
+gr:batteries,BEA2017_detail,NAICS,335912,0.5,USGS,EQUAL_WEIGHT,
+gr:batteries,JP2020_basic,JP,339903,1,WRITER,WRITER,
+gr:batteries,ICIO2023,ICIO,C27,1,EU_T86,,EU Table 86: batteries C27
+gr:friction,BEA2017_detail,NAICS,336340,1,USGS,,USGS graphite friction products -> 336340
+gr:friction,JP2020_basic,JP,353102,1,WRITER,WRITER,
+gr:friction,ICIO2023,ICIO,C23,1,EU_T86,,EU Table 86: friction products C23
+gr:lubricants,BEA2017_detail,NAICS,325998,1,WRITER,WRITER,USGS lubricant rows are users (forging; ammunition; gaskets); the writer took the lubricant maker
+gr:lubricants,JP2020_basic,JP,211101,1,MIC2020_DEF,,MIC p. 194: 2111-019 その他の石油製品 names グリース、潤滑油 (JSIC 172)
+gr:lubricants,ICIO2023,ICIO,C20,1,EU_T86,,EU Table 86: lubricants C20
+w:carbides,BEA2017_detail,NAICS,332216,0.1666666667,USGS,EQUAL_WEIGHT,USGS tungsten cemented carbides (6 codes)
+w:carbides,BEA2017_detail,NAICS,333131,0.1666666667,USGS,EQUAL_WEIGHT,
+w:carbides,BEA2017_detail,NAICS,333132,0.1666666667,USGS,EQUAL_WEIGHT,
+w:carbides,BEA2017_detail,NAICS,333511,0.1666666667,USGS,EQUAL_WEIGHT,
+w:carbides,BEA2017_detail,NAICS,333514,0.1666666666,USGS,EQUAL_WEIGHT,
+w:carbides,BEA2017_detail,NAICS,333515,0.1666666666,USGS,EQUAL_WEIGHT,
+w:carbides,JP2020_basic,JP,289903,1,MIC2020_DEF,,"MIC p. 208, note to 3016-031: 超硬工具（粉末や金製品） belong to 2899-03; 2899-032 粉末や金製品 lists 超硬チップ"
+w:carbides,ICIO2023,ICIO,C28,1,EU_T209,,EU Table 209: mill and cutting tools; mining and construction tools; other wear tools C28
+w:metal,BEA2017_detail,NAICS,335110,0.5,USGS,EQUAL_WEIGHT,USGS tungsten mill products -> 335110 335931
+w:metal,BEA2017_detail,NAICS,335931,0.5,USGS,EQUAL_WEIGHT,
+w:metal,JP2020_basic,JP,339909,1,MIC2020_DEF,,MIC p. 215: 3399-099 names 電球・電子用タングステン、モリブデン製品
+w:metal,ICIO2023,ICIO,C26,1,EU_T209,,EU Table 209: lighting and electronic uses C26
+w:alloys,BEA2017_detail,BEA,333611,0.5,WRITER,WRITER;EQUAL_WEIGHT,aeronautics and energy (EU's application)
+w:alloys,BEA2017_detail,BEA,336412,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+w:alloys,JP2020_basic,JP,291102,0.5,WRITER,WRITER;EQUAL_WEIGHT,タービン
+w:alloys,JP2020_basic,JP,359201,0.5,WRITER,WRITER;EQUAL_WEIGHT,航空機
+w:alloys,ICIO2023,ICIO,C28,1,EU_T209,,EU Table 209: aeronautics and energy uses C28
+w:steels,BEA2017_detail,NAICS,331110,0.2,USGS,EQUAL_WEIGHT,USGS tungsten steel and alloys (5 codes)
+w:steels,BEA2017_detail,NAICS,331221,0.2,USGS,EQUAL_WEIGHT,
+w:steels,BEA2017_detail,NAICS,331222,0.2,USGS,EQUAL_WEIGHT,
+w:steels,BEA2017_detail,NAICS,331491,0.2,USGS,EQUAL_WEIGHT,
+w:steels,BEA2017_detail,NAICS,331492,0.2,USGS,EQUAL_WEIGHT,
+w:steels,JP2020_basic,JP,261104,1,WRITER,WRITER,
+w:steels,ICIO2023,ICIO,C25,1,EU_T209,,EU Table 209: high speed steels C25
+w:chemicals,BEA2017_detail,NAICS,325130,0.3333333333,USGS,EQUAL_WEIGHT,USGS tungsten chemicals and other -> 325130 325180 334413 (RT2-032)
+w:chemicals,BEA2017_detail,NAICS,325180,0.3333333333,USGS,EQUAL_WEIGHT,
+w:chemicals,BEA2017_detail,NAICS,334413,0.3333333334,USGS,EQUAL_WEIGHT,
+w:chemicals,JP2020_basic,JP,202909,1,WRITER,WRITER,
+w:chemicals,ICIO2023,ICIO,C20,1,EU_T209,,EU Table 209: catalysts and pigments C20
+ne:lamps,BEA2017_detail,BEA,335110,1,WRITER,WRITER,USGS mapping has no neon rows
+ne:lamps,JP2020_basic,JP,339901,1,WRITER,WRITER,
+ne:lamps,ICIO2023,ICIO,C27,1,WRITER,WRITER,
+ne:semis,BEA2017_detail,BEA,334413,1,WRITER,WRITER,
+ne:semis,JP2020_basic,JP,321102,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+ne:semis,JP2020_basic,JP,321101,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+ne:semis,ICIO2023,ICIO,C26,1,WRITER,WRITER,
+ne:pdp,BEA2017_detail,BEA,33441A,1,WRITER,WRITER,
+ne:pdp,JP2020_basic,JP,321104,1,WRITER,WRITER,フラットパネル・電子管
+ne:pdp,ICIO2023,ICIO,C26,1,WRITER,WRITER,
+y:ceramics,BEA2017_detail,NAICS,327120,0.09090909091,USGS,EQUAL_WEIGHT,"USGS yttrium 'Ceramics' (11 codes, incl. 333611 turbines, 336412 aircraft engines, 334413 semiconductors)"
+y:ceramics,BEA2017_detail,NAICS,327110,0.09090909091,USGS,EQUAL_WEIGHT,
+y:ceramics,BEA2017_detail,NAICS,327910,0.09090909091,USGS,EQUAL_WEIGHT,
+y:ceramics,BEA2017_detail,NAICS,333515,0.09090909091,USGS,EQUAL_WEIGHT,
+y:ceramics,BEA2017_detail,NAICS,333611,0.09090909091,USGS,EQUAL_WEIGHT,
+y:ceramics,BEA2017_detail,NAICS,333618,0.09090909091,USGS,EQUAL_WEIGHT,
+y:ceramics,BEA2017_detail,NAICS,334413,0.09090909091,USGS,EQUAL_WEIGHT,
+y:ceramics,BEA2017_detail,NAICS,334519,0.09090909091,USGS,EQUAL_WEIGHT,
+y:ceramics,BEA2017_detail,NAICS,335921,0.09090909091,USGS,EQUAL_WEIGHT,
+y:ceramics,BEA2017_detail,NAICS,336412,0.09090909091,USGS,EQUAL_WEIGHT,
+y:ceramics,BEA2017_detail,NAICS,339113,0.09090909091,USGS,EQUAL_WEIGHT,
+y:phosphors,BEA2017_detail,NAICS,325130,0.125,USGS,EQUAL_WEIGHT,USGS yttrium 'Phosphors and pigments' (8 codes)
+y:phosphors,BEA2017_detail,NAICS,334111,0.125,USGS,EQUAL_WEIGHT,
+y:phosphors,BEA2017_detail,NAICS,334118,0.125,USGS,EQUAL_WEIGHT,
+y:phosphors,BEA2017_detail,NAICS,334210,0.125,USGS,EQUAL_WEIGHT,
+y:phosphors,BEA2017_detail,NAICS,334220,0.125,USGS,EQUAL_WEIGHT,
+y:phosphors,BEA2017_detail,NAICS,334517,0.125,USGS,EQUAL_WEIGHT,
+y:phosphors,BEA2017_detail,NAICS,335110,0.125,USGS,EQUAL_WEIGHT,
+y:phosphors,BEA2017_detail,NAICS,336320,0.125,USGS,EQUAL_WEIGHT,
+y:glass,BEA2017_detail,NAICS,335921,1,USGS,,USGS yttrium 'Glass' -> 335921
+y:batteries,BEA2017_detail,BEA,335911,1,WRITER,WRITER,NiMH batteries; USGS has no yttrium battery row
+y:ceramics,JP2020_basic,JP,253101,1,MIC2020_DEF,,MIC p. 198: 2531-012 names fine ceramics (YSZ); JOGMEC's zirconia stabiliser
+y:phosphors,JP2020_basic,JP,339901,1,WRITER,WRITER,電球類
+y:glass,JP2020_basic,JP,251109,1,WRITER,WRITER,optical glass
+y:batteries,JP2020_basic,JP,339903,1,WRITER,WRITER,電池
+y:ceramics,ICIO2023,ICIO,C23,1,EU_T164,,EU Table 164: ceramics C23 (as printed: C2331)
+y:phosphors,ICIO2023,ICIO,C27,1,EU_T164,,EU Table 164: lighting C27
+y:glass,ICIO2023,ICIO,C23,1,EU_T164,,EU Table 164: glass C23
+y:batteries,ICIO2023,ICIO,C27,1,EU_T160,,as re:batteries
+y:sensors,BEA2017_detail,BEA,336320,1,WRITER,WRITER,O2 and NOx sensors: motor vehicle electrical and electronic equipment
+y:sensors,JP2020_basic,JP,353102,1,WRITER,WRITER,自動車部品
+y:sensors,ICIO2023,ICIO,C29,1,WRITER,WRITER,
+y:power_turbines,BEA2017_detail,NAICS,333611,1,USGS,,USGS yttrium 'Ceramics' lists 333611
+y:power_turbines,JP2020_basic,JP,291102,1,MIC2020_DEF,,MIC p. 205: 2911-02 タービン names ガスタービン (aircraft turbines excluded)
+y:power_turbines,ICIO2023,ICIO,C28,1,WRITER,WRITER,ISIC 2811 engines and turbines
+y:aero_engines,BEA2017_detail,NAICS,336412,1,USGS,,USGS yttrium 'Ceramics' lists 336412
+y:aero_engines,JP2020_basic,JP,359201,1,MIC2020_DEF,,MIC p. 220: 3592-011 航空機 names 航空機用発動機
+y:aero_engines,ICIO2023,ICIO,C30,1,WRITER,WRITER,ISIC 3030 air and spacecraft
+y:mlcc,BEA2017_detail,NAICS,334416,1,WRITER,WRITER,capacitors (NAICS 334416 -> BEA 33441A)
+y:mlcc,JP2020_basic,JP,329909,1,MIC2020_DEF,,MIC p. 212: 3299-099 その他の電子部品 names コンデンサ
+y:mlcc,ICIO2023,ICIO,C26,1,WRITER,WRITER,
+re:magnets_smco,BEA2017_detail,BEA,332999,1,WRITER,WRITER,"the magnet maker, as NdFeB (RT2-035 is for NdFeB); not chained: no SmCo application split exists"
+re:magnets_smco,JP2020_basic,JP,339909,1,MIC2020_DEF,,MIC p. 215: 永久磁石 in 3399-099; not chained
+re:magnets_smco,ICIO2023,ICIO,C25,1,EU_T162,,EU Table 162: magnets C25 (C2599); not chained
+sm:med_optical,BEA2017_detail,BEA,333314,1,WRITER,WRITER,optical instruments
+sm:med_optical,JP2020_basic,JP,311501,1,WRITER,WRITER,光学機械・レンズ
+sm:med_optical,ICIO2023,ICIO,C26,1,EU_T162,,EU Table 162: medical and optical C26 (C2670)
+gd:mri,BEA2017_detail,BEA,325412,1,WRITER,WRITER,contrast agents: pharmaceutical preparations
+gd:mri,JP2020_basic,JP,207101,1,WRITER,WRITER,医薬品
+gd:mri,ICIO2023,ICIO,C21,1,EU_T157,,EU Table 157: MRI C21 (C2100)
+ree:optical_glass,BEA2017_detail,BEA,327200,0.5,WRITER,WRITER;EQUAL_WEIGHT,glass
+ree:optical_glass,BEA2017_detail,NAICS,335921,0.5,USGS,BY_ANALOGY;EQUAL_WEIGHT,"doped fibre: USGS yttrium 'Glass' -> 335921 (by analogy: a yttrium row used for Er, Ho, Tm, Lu, Yb)"
+ree:optical_glass,JP2020_basic,JP,251109,0.5,WRITER,WRITER;EQUAL_WEIGHT,その他のガラス製品
+ree:optical_glass,JP2020_basic,JP,272102,0.5,WRITER,WRITER;EQUAL_WEIGHT,光ファイバケーブル
+ree:optical_glass,ICIO2023,ICIO,C23,1,EU_T155,,"EU Tables 155 (Er) and 158 (Ho, Lu, Tm, Yb): optical glass C23 (C2310)"
+sc:sofc,BEA2017_detail,NAICS,335999,1,WRITER,WRITER,fuel cells are in NAICS 335999 (all other electrical equipment)
+sc:sofc,JP2020_basic,JP,339909,1,WRITER,WRITER,その他の電気機械器具 (fuel cells not named)
+sc:sofc,ICIO2023,ICIO,C27,1,EU_T185,,EU Table 185: SOFCs C27 (C2790)
+sc:alsc,BEA2017_detail,NAICS,331318,1,WRITER,WRITER,aluminium alloys (NAICS 331318 -> BEA 33131B)
+sc:alsc,JP2020_basic,JP,272902,1,WRITER,WRITER,アルミ圧延製品
+sc:alsc,ICIO2023,ICIO,C25,1,EU_T185,,"EU Table 185: Al-Sc alloys C25 (C2511), as printed"
+lu:pet_detectors,BEA2017_detail,BEA,334517,1,WRITER,WRITER,irradiation apparatus (PET scanners)
+lu:pet_detectors,JP2020_basic,JP,311401,1,WRITER,WRITER,医療用機械器具
+lu:pet_detectors,ICIO2023,ICIO,C26,1,WRITER,WRITER,"ISIC 2660 irradiation, electromedical equipment"
+hf:semis,BEA2017_detail,NAICS,334413,0.5,USGS,EQUAL_WEIGHT,"USGS fluorspar 'Electronics' -> 334412, 334413"
+hf:semis,BEA2017_detail,NAICS,334412,0.5,USGS,EQUAL_WEIGHT,
+hf:semis,JP2020_basic,JP,321101,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+hf:semis,JP2020_basic,JP,321102,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+hf:semis,ICIO2023,ICIO,C26,1,WRITER,WRITER,
+gr:pencils,BEA2017_detail,NAICS,339940,1,USGS,WRITER,USGS has no pencils application: 339940 is one of five codes under graphite 'Other'; the pick is the writer's
+gr:pencils,JP2020_basic,JP,391904,1,MIC2020_DEF,,MIC p. 223: 3919-041 筆記具・文具 names 鉛筆 (RT10c fix; RT10b had 391909)
+gr:pencils,ICIO2023,ICIO,C31T33,1,WRITER,WRITER,ISIC 3290 other manufacturing
+gr:shapes,BEA2017_detail,NAICS,327211,0.07142857143,USGS,EQUAL_WEIGHT,USGS graphite 'Graphite shapes' (14 codes)
+gr:shapes,BEA2017_detail,NAICS,327212,0.07142857143,USGS,EQUAL_WEIGHT,
+gr:shapes,BEA2017_detail,NAICS,327213,0.07142857143,USGS,EQUAL_WEIGHT,
+gr:shapes,BEA2017_detail,NAICS,327215,0.07142857143,USGS,EQUAL_WEIGHT,
+gr:shapes,BEA2017_detail,NAICS,327992,0.07142857143,USGS,EQUAL_WEIGHT,
+gr:shapes,BEA2017_detail,NAICS,332410,0.07142857143,USGS,EQUAL_WEIGHT,
+gr:shapes,BEA2017_detail,NAICS,332420,0.07142857143,USGS,EQUAL_WEIGHT,
+gr:shapes,BEA2017_detail,NAICS,332911,0.07142857143,USGS,EQUAL_WEIGHT,
+gr:shapes,BEA2017_detail,NAICS,332991,0.07142857143,USGS,EQUAL_WEIGHT,
+gr:shapes,BEA2017_detail,NAICS,333242,0.07142857143,USGS,EQUAL_WEIGHT,
+gr:shapes,BEA2017_detail,NAICS,333249,0.07142857143,USGS,EQUAL_WEIGHT,
+gr:shapes,BEA2017_detail,NAICS,333994,0.07142857143,USGS,EQUAL_WEIGHT,
+gr:shapes,BEA2017_detail,NAICS,336413,0.07142857143,USGS,EQUAL_WEIGHT,
+gr:shapes,BEA2017_detail,NAICS,336419,0.07142857143,USGS,EQUAL_WEIGHT,
+gr:shapes,JP2020_basic,JP,259901,1,WRITER,WRITER,炭素・黒鉛製品 (the shape maker)
+gr:shapes,ICIO2023,ICIO,C23,1,WRITER,WRITER,ISIC 2399 other non-metallic mineral products
+mag:eps,BEA2017_detail,BEA,3363A0,1,WRITER,WRITER,electric power steering
+mag:eps,JP2020_basic,JP,353102,1,WRITER,WRITER,electric power steering
+mag:eps,ICIO2023,ICIO,C29,1,WRITER,WRITER,electric power steering
+mag:ebikes,BEA2017_detail,BEA,336991,1,WRITER,WRITER,e-bikes
+mag:ebikes,JP2020_basic,JP,359901,1,WRITER,WRITER,e-bikes
+mag:ebikes,ICIO2023,ICIO,C30,1,WRITER,WRITER,e-bikes
+mag:trains,BEA2017_detail,BEA,336500,1,WRITER,WRITER,trains
+mag:trains,JP2020_basic,JP,359101,1,WRITER,WRITER,trains
+mag:trains,ICIO2023,ICIO,C30,1,WRITER,WRITER,trains
+mag:other_ce,BEA2017_detail,BEA,334111,0.3333333333,WRITER,WRITER;EQUAL_WEIGHT,other consumer electronics
+mag:other_ce,BEA2017_detail,BEA,334210,0.3333333333,WRITER,WRITER;EQUAL_WEIGHT,
+mag:other_ce,BEA2017_detail,BEA,334220,0.3333333333,WRITER,WRITER;EQUAL_WEIGHT,
+mag:other_ce,JP2020_basic,JP,342101,0.3333333333,WRITER,WRITER;EQUAL_WEIGHT,other consumer electronics
+mag:other_ce,JP2020_basic,JP,341102,0.3333333333,WRITER,WRITER;EQUAL_WEIGHT,
+mag:other_ce,JP2020_basic,JP,341201,0.3333333333,WRITER,WRITER;EQUAL_WEIGHT,
+mag:other_ce,ICIO2023,ICIO,C26,1,WRITER,WRITER,other consumer electronics
+mag:aircon,BEA2017_detail,BEA,333415,1,WRITER,WRITER,air conditioning
+mag:aircon,JP2020_basic,JP,332101,0.5,WRITER,WRITER;EQUAL_WEIGHT,air conditioning
+mag:aircon,JP2020_basic,JP,291401,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+mag:aircon,ICIO2023,ICIO,C27,0.5,WRITER,WRITER;EQUAL_WEIGHT,air conditioning
+mag:aircon,ICIO2023,ICIO,C28,0.5,WRITER,WRITER;EQUAL_WEIGHT,
+mag:acoustic,BEA2017_detail,BEA,334300,1,WRITER,WRITER,acoustic transducers
+mag:acoustic,JP2020_basic,JP,341202,1,WRITER,WRITER,acoustic transducers
+mag:acoustic,ICIO2023,ICIO,C26,1,WRITER,WRITER,acoustic transducers
+mag:hdd,BEA2017_detail,BEA,334112,1,WRITER,WRITER,hard disk drives
+mag:hdd,JP2020_basic,JP,342103,1,WRITER,WRITER,hard disk drives
+mag:hdd,ICIO2023,ICIO,C26,1,WRITER,WRITER,hard disk drives
+mag:robotics,BEA2017_detail,BEA,33329A,1,WRITER,WRITER,robotics
+mag:robotics,JP2020_basic,JP,301903,1,WRITER,WRITER,robotics
+mag:robotics,ICIO2023,ICIO,C28,1,WRITER,WRITER,robotics

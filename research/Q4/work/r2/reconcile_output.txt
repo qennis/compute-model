@@ -1,0 +1,37 @@
+DENOM: MIIT 2,185 EFLOPS FP16 (mid-2026, B7) ~ 2.19M H100e; MIIT 1,590 (end-2025, R2-031 src MIIT 2026-01-21); CAICT 788 (2025-06, R2-032)
+DENOM: ChinaTalk Apr 2026 in-China 1.8M H100e (1.2-3.0M) (B9b); Epoch cumulative to Q4 2025 = Nvidia 401,698 + Huawei 707,968 + Cambricon 34,925 + AMD 10,523 + smuggled 662,048 = 1817162 H100e (R1-027..030)
+DENOM: ChinaTalk demand-side minimum 558k, headline 2.8M at 20% utilisation (R2-040)
+SITE VNET Ulanqab 910C 125.8 EFLOPS
+SITE Huawei Horinger 910C 92.0 EFLOPS
+SITE Huawei Wuhu 910C 78.5 EFLOPS
+SITE Alibaba Zhangbei H20 31.6 EFLOPS
+Epoch 4 China sites FP16 EFLOPS = 328.0 = 15.0 % of 2,185 ; 20.6 % of 1,590
+NAMED CM Hohhot 20k (R2-017) 6.7
+NAMED Baidu P800 32k x0.345 (R2-012) 11.0
+NAMED CT Shaoguan 11,520 910C (R2-044) 9.0
+NAMED CT other 3 wanka ~10k x0.5PF (R2-043 est) 15.0
+NAMED CM Harbin ~ Hohhot-size (R2-015 est) 6.7
+NAMED ByteDance 12,288 A100 x0.312 (R2-010) 3.8
+Named wanka-class outside Epoch sites = 52.3 EFLOPS; plus Epoch 4 = 380.2 = 17.4 % of 2,185
+  unnamed 32 clusters at 10k cards x 0.15 PF = 48.0 EFLOPS; wanka total 428.0 = 19.6 % of 2,185; 26.9 % of 1,590
+  unnamed 32 clusters at 10k cards x 0.3 PF = 96.0 EFLOPS; wanka total 476.0 = 21.8 % of 2,185; 30.0 % of 1,590
+  unnamed 32 clusters at 10k cards x 0.78 PF = 249.6 EFLOPS; wanka total 630.0 = 28.8 % of 2,185; 39.6 % of 1,590
+FLOOR wanka (42 x 10k x 0.3 PF) = 125.99999999999999 EFLOPS = 7.9 % of 1,590 (end-2025 count vs end-2025 total)
+TELECOM CM+CT+CU( 50 )= 281.5 EFLOPS = 12.9 % of 2,185
+TELECOM CM+CT+CU( 100 )= 331.5 EFLOPS = 15.2 % of 2,185
+TELECOM CM+CT only = 10.6 %  ; H1 2025: >100 of 788 = 12.7 % (lower bound)
+CAICT 3.8bn card-hours/8760 h = 433790 card-equivalents (2025); H1 2024 1.7bn/4392 h = 387067
+  as share of 2.2M H100e stock (if card~H100e):  19.8 % ; of 3-5M cards: 8.7 - 14.5 %
+TENDER sample RMB 108.0M at 0.85 M per 8-card server = 1016 accelerators
+TENDER sample RMB 108.0M at 1.5 M per 8-card server = 576 accelerators
+TENDER sample RMB 108.0M at 2.33 M per 8-card server = 371 accelerators
+FRONTIER-USABLE T>= 1k in-China: low 0.423 central 0.632 high 0.882
+FRONTIER-USABLE T>= 2k in-China: low 0.365 central 0.552 high 0.815
+FRONTIER-USABLE T>= 10k in-China: low 0.112 central 0.197 high 0.355
+OWNER-ONLY (no size cut): strict hyper/cloud/lab = 0.550/0.650/0.750 ; with telecom & gov user fractions = 0.570/0.741/0.965
+SIZE-ONLY share of stock in clusters >= 1k : 0.512/0.775/1.000
+SIZE-ONLY share of stock in clusters >= 2k : 0.420/0.647/0.940
+SIZE-ONLY share of stock in clusters >= 10k : 0.122/0.221/0.391
+COMBINED incl offshore (1.03M H100e rented/leased, treated frontier-usable at all T) T>= 1k central 0.766 ; in-China-only 0.632 ; offshore share of total 0.364
+COMBINED incl offshore (1.03M H100e rented/leased, treated frontier-usable at all T) T>= 2k central 0.715 ; in-China-only 0.552 ; offshore share of total 0.364
+COMBINED incl offshore (1.03M H100e rented/leased, treated frontier-usable at all T) T>= 10k central 0.489 ; in-China-only 0.197 ; offshore share of total 0.364

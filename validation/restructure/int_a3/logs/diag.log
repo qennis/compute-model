@@ -1,0 +1,41 @@
+default: M/TC relative_installed q16 p50 8.246 (1000 draws, 4 s)
+takeover_no_unlock: M/TC relative_installed q16 p50 7.806 (1000 draws, 3 s)
+takeover_norealloc: M/TC relative_installed q16 p50 7.725 (1000 draws, 3 s)
+takeover: M/TC relative_installed q16 p50 0.110 (1000 draws, 3 s)
+takeover_unlock_only: M/TC relative_installed q16 p50 0.114 (1000 draws, 3 s)
+takeover_mix: M/TC relative_installed q16 p50 0.799 (1000 draws, 3 s)
+takeover_full: M/TC relative_installed q16 p50 0.072 (1000 draws, 3 s)
+takeover_floor: M/TC relative_installed q16 p50 2.025 (1000 draws, 3 s)
+             variant         pair       p05      p50       p95  paired_p50  paired_p05  paired_p95  draws
+             default       M / TC  2.327518 8.246411 15.072908    0.000000    0.000000    0.000000   1000
+             default   M-mix / TC -1.748950 0.764687  4.779487    0.000000    0.000000    0.000000   1000
+             default M-floor / TC -1.107435 2.839589 13.417188    0.000000    0.000000    0.000000   1000
+             default  M-full / TC -2.330276 0.000000  1.783203    0.000000    0.000000    0.000000   1000
+  takeover_no_unlock       M / TC  2.046403 7.806471 14.551581   -0.271087   -1.190364   -0.006250   1000
+  takeover_no_unlock   M-mix / TC -1.750888 0.762844  4.756860    0.000000   -0.110710    0.000000   1000
+  takeover_no_unlock M-floor / TC -1.330970 2.110506 13.235127   -0.001291   -1.899542    0.000000   1000
+  takeover_no_unlock  M-full / TC -2.330276 0.000000  1.781445    0.000000   -0.014653    0.000000   1000
+  takeover_norealloc       M / TC  2.042642 7.725206 14.354267   -0.307676   -1.479213   -0.009382   1000
+  takeover_norealloc   M-mix / TC -1.750888 0.747776  4.556058    0.000000   -0.245257    0.000000   1000
+  takeover_norealloc M-floor / TC -1.330970 1.941868 12.895873   -0.002455   -2.327985    0.000000   1000
+  takeover_norealloc  M-full / TC -2.330276 0.000000  1.781445    0.000000   -0.015462    0.000000   1000
+            takeover       M / TC -2.105525 0.109581  3.169049   -7.733771  -14.449211   -2.392692   1000
+            takeover   M-mix / TC -2.330276 0.000000  1.781445   -0.644204   -4.109960   -0.039285   1000
+            takeover M-floor / TC -2.330276 0.000000  1.781445   -2.987545  -12.855554    0.000000   1000
+            takeover  M-full / TC -2.330276 0.000000  1.781445    0.000000   -0.015462    0.000000   1000
+takeover_unlock_only       M / TC -2.105408 0.113539  3.283330   -7.720370  -14.348382   -2.364319   1000
+takeover_unlock_only   M-mix / TC -2.330276 0.000000  1.783203   -0.639166   -4.109960   -0.039285   1000
+takeover_unlock_only M-floor / TC -2.330276 0.000000  1.783203   -2.984895  -12.855554    0.000000   1000
+takeover_unlock_only  M-full / TC -2.330276 0.000000  1.783203    0.000000    0.000000    0.000000   1000
+        takeover_mix       M / TC -1.736140 0.799044  4.639434   -7.016708  -12.708766   -2.279501   1000
+        takeover_mix   M-mix / TC -1.750888 0.747776  4.556058    0.000000   -0.245257    0.000000   1000
+        takeover_mix M-floor / TC -1.330970 1.941868 12.895873   -0.002455   -2.327985    0.000000   1000
+        takeover_mix  M-full / TC -2.330276 0.000000  1.781445    0.000000   -0.015462    0.000000   1000
+       takeover_full       M / TC -2.267963 0.072090  1.811098   -8.009765  -14.820034   -2.715162   1000
+       takeover_full   M-mix / TC -2.330276 0.000000  1.781445   -0.644204   -4.109960   -0.039285   1000
+       takeover_full M-floor / TC -2.330276 0.000000  1.781445   -2.987545  -12.855554    0.000000   1000
+       takeover_full  M-full / TC -2.330276 0.000000  1.781445    0.000000   -0.015462    0.000000   1000
+      takeover_floor       M / TC -1.266446 2.024721 12.947827   -3.236800  -10.962493   -0.473711   1000
+      takeover_floor   M-mix / TC -1.330970 1.941868 12.895873    0.884375   -1.598230   10.398588   1000
+      takeover_floor M-floor / TC -1.330970 1.941868 12.895873   -0.002455   -2.327985    0.000000   1000
+      takeover_floor  M-full / TC -2.330276 0.000000  1.781445    0.000000   -0.015462    0.000000   1000

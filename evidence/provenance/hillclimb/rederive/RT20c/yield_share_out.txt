@@ -1,0 +1,107 @@
+== 0. Gross dies per wafer (RT17 convention)
+  910B/910C compute die              665.6 mm2  DPW   80.4
+  950 compute die                    410.0 mm2  DPW  139.5
+  J.P. Morgan 700 mm2-equivalent     700.0 mm2  DPW   75.8
+  Kirin 9000S                        107.0 mm2  DPW  596.2
+  Kirin 9030                         140.0 mm2  DPW  448.6
+  (Morgan Stanley uses 78 910B dies a wafer, Q2-3-009/RT20c-006; CSIS 'roughly 80', RASC-027.)
+
+== 1. Reported yields, each at its die, and the D0 each implies (NegBin a=2 / Poisson / Murphy, per cm2)
+  TrendForce/ChosunBiz: 910B ~20% (Jun 2024)     y=0.20 @  666: D0 0.371/0.242/0.286  -> @665 0.20/0.20/0.20  @410 0.32/0.37/0.35   [RT20c-004; die, defects]
+  Reuters via TrendForce: 910C ~20% (Nov 2024)   y=0.20 @  666: D0 0.371/0.242/0.286  -> @665 0.20/0.20/0.20  @410 0.32/0.37/0.35   [W4-044; undefined]
+  TrendForce relay: 910B ~50% (Nov 2024)         y=0.50 @  666: D0 0.124/0.104/0.111  -> @665 0.50/0.50/0.50  @410 0.63/0.65/0.65   [RT20c-003; undefined]
+  CSIS: 910B ~20% full-performance (early 2025)  y=0.20 @  666: D0 0.371/0.242/0.286  -> @665 0.20/0.20/0.20  @410 0.32/0.37/0.35   [RASC-027, RT20c-001; full-performance die (harmless defects counted)]
+  FT: Ascend ~40% (Feb 2025)                     y=0.40 @  666: D0 0.175/0.138/0.150  -> @665 0.40/0.40/0.40  @410 0.54/0.57/0.56   [Q2-3-008, RT20c-008; undefined (CSIS: may include degraded dies)]
+  36Kr/IDC: 910C ~40% (early 2025)               y=0.40 @  666: D0 0.175/0.138/0.150  -> @665 0.40/0.40/0.40  @410 0.54/0.57/0.56   [RASC-031; undefined]
+  Morgan Stanley: 910B ~30% (Sep 2025)           y=0.30 @  666: D0 0.248/0.181/0.204  -> @665 0.30/0.30/0.30  @410 0.44/0.48/0.46   [Q2-3-009, RT20c-005; 'wafer yield']
+  Goldman: SMIC advanced 23% (2026)              y=0.23 @  666: D0 0.326/0.221/0.256  -> @665 0.23/0.23/0.23  @410 0.36/0.40/0.38   [RAIU-G19; node-wide, die unstated (read at 665 here)]
+  CSIS: Kirin 50-70% (mid 70: 0.60)              y=0.60 @  107: D0 0.544/0.477/0.500  -> @665 0.13/0.04/0.08  @410 0.22/0.14/0.18   [RT20c-002; phone SoC]
+  TD Cowen: SMIC 7nm 60-70% (mid 2025)           y=0.65 @  107: D0 0.449/0.403/0.418  -> @665 0.16/0.07/0.11  @410 0.27/0.19/0.23   [RT20c-009; process-wide, mostly phone dies (read at 107 here)]
+  Epoch illustration: Kirin 70% at 137           y=0.70 @  137: D0 0.285/0.260/0.269  -> @665 0.26/0.18/0.22  @410 0.40/0.34/0.37   [RVOL-011; assumption]
+  SemiAnalysis D0 ~0.14 (Sep 2023, hearsay):  @665 0.47/0.39/0.42  @410 0.60/0.56/0.58  [RT20c-011]
+  CTS D0 0.05 (TSMC-like 7nm immersion) :  @665 0.74/0.72/0.72  [Q2-C-004; a mature-fab reference, not SMIC]
+  CTS D0 0.06                           :  @665 0.69/0.67/0.68  [Q2-C-004; a mature-fab reference, not SMIC]
+  CTS D0 0.09                           :  @665 0.59/0.55/0.57  [Q2-C-004; a mature-fab reference, not SMIC]
+  Reading: the phone-die reports (50-70% at 107-137 mm2) imply 0.01-0.26 at 665 mm2 by area scaling (all three
+  models), and the Ascend reports (20-50% at 665) imply 0.70-0.89 at 107 mm2: the two sets meet only at the low
+  end of the Ascend reports and the top of the phone-die reports, and only under clustering (NegBin). Phone-die yields do not
+  transfer to a 665 mm2 die without a clustering assumption; they are not used for the AI range, only for Kirin wafers (s.6).
+
+== 2. The yield range (usable compute dies, SMIC N+2, 2025-26), and its value at the 2026 die sizes (NegBin a=2)
+  low    : 665 mm2 0.20 | 410 mm2 (950) 0.32 | 700 mm2-eq 0.19   (Poisson 410: 0.37; Murphy 410: 0.35)
+  central: 665 mm2 0.35 | 410 mm2 (950) 0.49 | 700 mm2-eq 0.34   (Poisson 410: 0.52; Murphy 410: 0.51)
+  high   : 665 mm2 0.50 | 410 mm2 (950) 0.63 | 700 mm2-eq 0.49   (Poisson 410: 0.65; Murphy 410: 0.65)
+  low = CSIS full-performance 20% (RASC-027) and the 2024 TrendForce/Reuters 20% (RT20c-004, W4-044);
+  central = Morgan Stanley 30% (Q2-3-009, RT20c-005) to FT/IDC 40% (Q2-3-008, RT20c-008, RASC-031), SemiAnalysis D0 0.14 -> 0.39 (RT20c-011);
+  high = TrendForce-relay 910B 50% (RT20c-003) and the binning margin: the 950 ships 28/32-of-36-core parts (RASC-004), so
+  usable > full-performance for 2026; but CSIS says demand for degraded chips is low in Huawei's case (RT20c-001), which
+  argues the 910B/910C usable yield is near 20%. The central 0.35 is an assumed midpoint. N+3 for the 950 would sit lower
+  (TrendForce N+3/N+4 ~20%, RT17-010; AEI 5nm-class ~20%, W4-036): carried by the low corner.
+
+== 3. AI wafer starts at SMIC in 2026 implied by each die-volume reading, across the yield range
+  JPM good dies (H 825k + Cambricon 325k @700)       low y: 6.7k | central y: 3.8k | high y: 2.6k wpm
+  Bloomberg 1.6M Huawei dies (410-665) + Cambricon   low y: 4.9-10.2k | central y: 3.0-5.8k | high y: 2.2-4.1k wpm
+  Epoch 1.5M packages (/0.75 pkg) + Cambricon        low y: 13.1k | central y: 7.9k | high y: 5.8k wpm
+  (low yield -> MORE wafers: the 'low' column is the high-wafer corner.)
+  Morgan Stanley: 13.0k wpm (RVOL-013); CTS: 2.5-4.2k wpm for Ascend 950 at 30-50% die yield (RMGR-101).
+
+== 4. The yield at which each volume fills Morgan Stanley's 13k wpm (all at 665 mm2-equivalent area)
+  JPM 1.15M x 700 mm2: 1.21M 665-eq dies -> required yield at 665 = 0.10
+  Bloomberg 1.6M x 410-665 + Cambricon 325k x 700 (Huawei @410): 1.33M 665-eq dies -> required yield at 665 = 0.11
+  Bloomberg 1.6M x 410-665 + Cambricon 325k x 700 (Huawei @665): 1.94M 665-eq dies -> required yield at 665 = 0.15
+  Epoch 1.5M pkgs /0.75 + Cambricon: 3.24M 665-eq dies -> required yield at 665 = 0.26
+  Morgan Stanley on its own terms: 13k wpm x 12 x 78 dies x 0.30 = 3.65M good 910B-class dies in 2026 (= 1.83M 910C-equivalent die pairs), against Bloomberg's 1.6M Huawei dies (Q4-1-024)
+  Not modelled, each raising the required yield (verifier, RT20c_VERIFY s.3): other designers inside Morgan Stanley's all-AI
+  13k; a wafer-start-to-die lag (~1.26x); line yield (~0.9, assumed); Morgan Stanley's own 78 dies a wafer. Stacked: 0.15-0.24
+  for J.P. Morgan and Bloomberg, 0.41 for Epoch. Area-scaled TD Cowen 60-70% (phone-die, s.1) gives 0.07-0.16 at 665 mm2.
+  So the 13k is below every DIRECTLY reported Ascend yield on these inputs, with a thin margin at the Bloomberg-665 corner.
+  (the per-die area of a 2026 mix with 950s is smaller than 665, which raises the count further). The area-equivalent check above
+  is the cleaner one: it holds the product mix fixed.
+
+== 5. SMIC AI share of 2026 advanced capacity (60k) and the pooled share (RT17 conventions)
+  JPM good dies (H 825k + Cambricon 32 yield high   : wafers 2.6k a_SMIC 0.043 pooled(GD=SMIC) 0.078 pooled(GD=0.5) 0.122
+  JPM good dies (H 825k + Cambricon 32 yield central: wafers 3.8k a_SMIC 0.063 pooled(GD=SMIC) 0.088 pooled(GD=0.5) 0.129
+  JPM good dies (H 825k + Cambricon 32 yield low    : wafers 6.7k a_SMIC 0.111 pooled(GD=SMIC) 0.111 pooled(GD=0.5) 0.148
+  Bloomberg 1.6M Huawei dies (410-665) yield high   : wafers 2.2k a_SMIC 0.037 pooled(GD=SMIC) 0.075 pooled(GD=0.5) 0.119 ;; wafers 4.1k a_SMIC 0.068 pooled(GD=SMIC) 0.090 pooled(GD=0.5) 0.131
+  Bloomberg 1.6M Huawei dies (410-665) yield central: wafers 3.0k a_SMIC 0.050 pooled(GD=SMIC) 0.081 pooled(GD=0.5) 0.124 ;; wafers 5.8k a_SMIC 0.097 pooled(GD=SMIC) 0.104 pooled(GD=0.5) 0.142
+  Bloomberg 1.6M Huawei dies (410-665) yield low    : wafers 4.9k a_SMIC 0.081 pooled(GD=SMIC) 0.096 pooled(GD=0.5) 0.136 ;; wafers 10.2k a_SMIC 0.170 pooled(GD=SMIC) 0.138 pooled(GD=0.5) 0.170
+  Epoch 1.5M packages (/0.75 pkg) + Ca yield high   : wafers 5.8k a_SMIC 0.097 pooled(GD=SMIC) 0.104 pooled(GD=0.5) 0.142
+  Epoch 1.5M packages (/0.75 pkg) + Ca yield central: wafers 7.9k a_SMIC 0.132 pooled(GD=SMIC) 0.121 pooled(GD=0.5) 0.156
+  Epoch 1.5M packages (/0.75 pkg) + Ca yield low    : wafers 13.1k a_SMIC 0.219 pooled(GD=SMIC) 0.162 pooled(GD=0.5) 0.189
+  Span over volumes x yields: 2.2k-13.1k wpm; a_SMIC 0.037-0.219; pooled (GD=SMIC) 0.075-0.162
+  Central yield, mean of the three volume readings: 5.4k wpm; a_SMIC 0.089; pooled (GD=SMIC) 0.100; pooled (GD=0.5) 0.139
+  Mean of the three readings at the low yield (0.20 at 665): a_SMIC 0.152; pooled (GD=SMIC) 0.130
+  Mean of the three readings at the central yield (0.35 at 665): a_SMIC 0.089; pooled (GD=SMIC) 0.100
+  Mean of the three readings at the high yield (0.50 at 665): a_SMIC 0.064; pooled (GD=SMIC) 0.088
+  -> the pooled central depends on the yield taken: 0.09-0.14, not a point at 0.100.
+  Morgan Stanley 13k: a_SMIC 0.217; pooled (GD=SMIC) 0.161; pooled (GD=0.5) 0.188
+  CTS logic 2.5-4.2k: a_SMIC 0.042-0.070
+  Logic-fab share (SMIC + Guangdong only, what the mix result reads; RT17 definition_fit), central yield:
+    GD=SMIC: (24 x 0.089 + 6 x 0.089) / 30 = 0.089
+    GD=0.5: (24 x 0.089 + 6 x 0.500) / 30 = 0.172
+
+== 6. Kirin (phone) wafers: RT17's yield inputs against the yield evidence
+  50M dies, 107 mm2, y 0.70: 10.0k wpm
+  60M dies, 140 mm2, y 0.60: 18.6k wpm
+  65M dies, 140 mm2, y 0.50: 24.2k wpm
+  CSIS (RT20c-002) 50-70% and TD Cowen (RT20c-009) 60-70% for SMIC 7nm phone-class dies support RT17's 0.5-0.7.
+
+== 7. Trajectory to 2028: yield paths and the AI wafers for a given die output
+  Morgan Stanley 30% (2025) -> 70% (2027, 'at the earliest'): 2025 0.30, 2026 0.46, 2027 0.70, 2028 0.70
+  Goldman 23% (2026) -> 50% (2030) -> 75% (2035), geometric: 2026 0.23, 2027 0.28, 2028 0.34
+  FT 20% (2024) -> 40% (2025), target 60%: 2024 0.20, 2025 0.40, 2026 0.60
+  Yield growth a quarter: Morgan Stanley 0.112; Goldman 0.050. At a fixed die output the AI wafers FALL at that rate;
+  (1 + share growth) = (1 + die-output growth) / ((1 + yield growth)(1 + capacity growth)) (ai_use_growth_q is a share of capacity).
+  2027, CFR 2M 950 pkgs + Cambricon 465k, yield@665 0.28 (410: 0.42): 9.6k wpm, a_SMIC 0.120 of 80k, pooled(GD=SMIC) 0.115
+  2027, CFR 2M 950 pkgs + Cambricon 465k, yield@665 0.35 (410: 0.49): 8.0k wpm, a_SMIC 0.100 of 80k, pooled(GD=SMIC) 0.105
+  2027, CFR 2M 950 pkgs + Cambricon 465k, yield@665 0.70 (410: 0.80): 4.7k wpm, a_SMIC 0.059 of 80k, pooled(GD=SMIC) 0.086
+  Like for like on CFR's path (RAIU-G16: 1M 950s in 2026, 2M in 2027; 60k then 80k; Cambricon 325k then 465k):
+    held 0.35      : a_SMIC 2026 0.072 -> 2027 0.100, growth +0.087 a quarter
+    Goldman        : a_SMIC 2026 0.101 -> 2027 0.120, growth +0.043 a quarter
+    Morgan Stanley : a_SMIC 2026 0.058 -> 2027 0.059, growth +0.006 a quarter
+  CFR high (4M 950 pkgs in 2027) at yield@665 0.20: a_SMIC 0.281 of 80k
+  CFR high (4M 950 pkgs in 2027) at yield@665 0.35: a_SMIC 0.181 of 80k
+  CFR high (4M 950 pkgs in 2027) at yield@665 0.50: a_SMIC 0.139 of 80k
+  -> the yield route does not fix the sign or size of ai_use_growth_q (about -0.07 to +0.09 a quarter by base).
+  Morgan Stanley 2027: 18k of 80k = 0.225 (RVOL-013), i.e. its own wafer path rises even as its yield more than doubles:
+  18k x 12 x 78 x 0.70 = 11.8M good 910B-class dies in 2027.

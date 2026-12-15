@@ -1,0 +1,17 @@
+{
+ "packet_id": "e4eecac15308248c5f75",
+ "packet_sha": "e4eecac15308248c5f75",
+ "status": "needs-human",
+ "grade": "B",
+ "primary": false,
+ "independence_key": "YMTC (CCSH Corporation, 长江存储控股) STAR Market IPO prospectus (draft), SSE, 21 Aug 2026",
+ "mapping_expr": "x",
+ "mapped_low": 3.32,
+ "mapped_high": 3.32,
+ "matched_independent_copy": false,
+ "source_title": "长江存储控股股份有限公司 首次公开发行股票并在科创板上市招股说明书（申报稿）",
+ "source_date": "2026-08-21",
+ "better_original": "",
+ "kind": "point",
+ "notes": "Read PDF p.111 (1-1-110, 主要原材料采购情况, 单位 万元, consolidated issuer, 2025 total purchases 1,622,817.83) and p.187 (1-1-186, 存货构成, 单位 万元, 2025.12.31 原材料 账面余额 448,756.97). Same entity (consolidated CCSH/YMTC), same period (FY2025 / 31 Dec 2025), same unit (10k yuan); arithmetic 448,756.97/1,622,817.83*12 = 3.32 checks. Fuzzy flag is only the line-broken '备品备件' cell; grade capped at B by the gate (record itself is a primary filing). Definition fit fails: stock.cover_months (model/china.py l.589) is the shared spare-part pool in months of gross part failures at full use (pool_per_slot = cover_months/12 * failures per slot-year). This packet is all raw materials (wafers, chemicals, resist, gases, targets, spares) in months of all raw-material purchases. Mapping to the parameter needs judgements the record does not settle: spare-part share of the inventory line is not disclosed; purchases differ from gross failures (repairs make gross failures exceed purchases, so true cover is below x on that account; growth/stock build makes purchases exceed consumption, so true cover is above x on that account); the filing (p.110) says the 备品备件 purchase line grew mainly through 系统级产品材料 (system-level product materials, not tool parts); p.177-178 says part of the spares were stockpiled at line build-out, are old and carry heavy write-downs (原材料 provision 91,075.60 of 448,756.97), so the gross balance includes spares of doubtful usability. No bound direction follows. Primary, relevant firm-level evidence for an entity-listed fab, so left to the lead rather than rejected; if used, only as a weak proxy point."
+}

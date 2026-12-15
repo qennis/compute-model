@@ -1,0 +1,21 @@
+{
+ "source_id": "S-0f2d3f744a",
+ "url": "https://api.census.gov/data/timeseries/asm/industry",
+ "url_normalized": "https://api.census.gov/data/timeseries/asm/industry",
+ "retrieved_at": "2026-11-18T04:03:46Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://api.census.gov/data/timeseries/asm/industry",
+ "redirects": [],
+ "content_type": "application/json;charset=utf-8",
+ "bytes": 3036,
+ "sha256": "d03f716dc7d143b5d6de15c2ff6ea58bbca9281eebea7ab14f88e64f8f829f8e",
+ "payload": "raw/sources/S-0f2d3f744a/payload.json",
+ "warc": "raw/sources/S-0f2d3f744a/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "http://web.archive.org/web/20260820065019/https://api.census.gov/data/timeseries/asm/industry",
+ "wayback_timestamp": "20260820065019",
+ "wayback_status": "200",
+ "wayback_lookup": "ok"
+}

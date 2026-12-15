@@ -1,0 +1,776 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B13-019","read by a derivation","B13","","stock.cover_months","6|12|24","6.0","12.0","24.0","months of gross failures","2020-09-30","","","","C","","","T-24f3fc178f","Nikkei via KrASIA, 2020-09-30 (opened): SMIC bought 'more than a year's worth of consumable parts'; shared reserve with other chipmakers","","","","","",""
+"B13c-002","read by a derivation","B13c","","svc.scanner.bandwidth.drift_q","0|0.01|0.04","0.0","0.01","0.04","share per quarter","2026-10-14","","","","D","","W1-025;W1-241","T-3eb69ac785","Q1 row 'light source: line narrowing and bandwidth metrology' (local): meter scale set against factory spectrometer W1-025/W1-241 (A, mechanism); no rate","","","","","",""
+"B17-059","read by a derivation","B17","","litho.light_src.us_share","0.2|0.6|0.9","0.2","0.6","0.9","share of fleet","2018-2021","","","","C","","","T-2d8ae9ab53","Gigaphoton release 2018-05-23 (opened by subagent); Business Wire 2020-12-15 (snippet)","","","","","",""
+"B19-007","read by a derivation","B19","","allyfold.JP.follow_relief_goods","0.1|0.4|1.0","0.1","0.4","1.0","share","2023-2026","","","","C","","","T-0c9e1d614e","B17 sec. 4d (Japanese aggregate flow 1.5x after 2023 controls); my reasoning","","","","","",""
+"B20_inflow-009.1","cited by a handoff keep row; cited by a handoff proposal","B20","2024Q4","smic_adv_kwpm","15|22|32","15.0","22.0","32.0","k wafers/month (12-inch)","2024Q4","","","","B","","","T-f17358b50f","CSIS (Dec 2024 industry sources): about 20k 7nm wafers a month; litho on hand for 85k FinFET wpm across SN1 and SN2. TD Cowen (note cited Jun 2025): about 20k wspm. Tech Taiwan supplier: 'just over 20k' rising to over 30k by early 2025","","","","","",""
+"B21-001","cited by a handoff proposal; read by a derivation","B21","","hbm.tsv.share_us","0.2|0.5|0.8","0.2","0.5","0.8","share of group","2024-08 to 2026","","","","C","","","T-6f779353ff","TrendForce 2023 (Lam sole TSV etch to Samsung/SK hynix; in params); Nikkei via TrendForce ?p=12622 (opened: CXMT ordered HBM tools from US and Japan; AMAT and Lam got licences); China customs 84862041 by origin (local comtrade_tl.csv)","","","","","",""
+"B21-037","read by a derivation","B21","","realloc.tools.reach.hbm_metro","0.1|0.35|0.6","0.1","0.35","0.6","","2025 to 2026-03","","","","C","","","T-a87c3ca4f0","Camtek: >50% of 2025Q2 orders from OSATs (call summary, C) and 49% of 2025 revenue from China (20-F, A); own reasoning","","","","","",""
+"B21_tools-002.1","cited by a handoff proposal","B21","CXMT / TSV liner/barrier/seed deposition","tool count","2-10 implied","","","","systems","","","","","C","","","","Own reasoning; customs CVD/PVD origin mix","","","","","",""
+"B3-020","read by a derivation","B3","","retal.R3.japan_share.gallium","0.1|0.22|0.35","0.1","0.22","0.35","","2026-10-12","","","","A","","","T-cf838a62f5","USGS MCS 2026: US gallium import sources 2021-24 Canada 28%, Japan 22%, China 18%, Germany 16%; Japan the only non-Chinese, non-Russian primary producer (3-5 t)","","","","","",""
+"B9-007","read by a derivation","B9","","west.gate0","0.03|0.13|0.2","0.03","0.13","0.2","share of P_W0 per quarter","2026-10","","","","B","","","T-7fbbfa1270","west_gate.md; AI 2027 (29 GW 2026 to 62 GW 2027, opened); Goldman/UBS capex paths (snippets)","","","","","",""
+"P2S-066","read by a derivation","pair2_china_litho_materials","Third-party retrofit of NXT:1980i bypassing ASML","natural_experiment","SMIC and Huawei-linked fabs installed secondary-market wafer stages, high-precision lenses and alignment sensors on NXT:1980i, using third-party engineering teams and bypassing ASML (Dutch rules bar ASML upgrades >1%); reportedly improved overlay and throughput toward 7nm-class production","","","","qualitative","2025-12-19","","","","B","","","S-b4c0c29e37","Financial Times via Cryptopolitan (CTS cites the same)","https://www.cryptopolitan.com/china-retrofitted-asml-lithography-gear/","raw/sources/S-b4c0c29e37","","","",""
+"P3S-016","read by a derivation","pair3_us_grid_power","Li-ion batteries (US imports)","share","China 66.5% of US Li-ion import volume Q2 2026 (60.3% Q1 2026; 77% Q2 2025); total 215,942 mt Q2, of which ESS/non-EV 193,370 mt; H1 2026 imports -31% YoY","","","","% of mt","Q2 2026","","","","A","","","S-4be68cc78c","S&P Global Commodity Insights, Aug 24 2026","https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/082426-us-lithium-ion-battery-imports-rebound-in-q2-despite-trade-friction","raw/sources/S-4be68cc78c","","","",""
+"P3S-065","read by a derivation","pair3_us_grid_power","BESS buffer in months (conversion attempt)","stock","No public aggregate US BESS cell inventory found. Proxies: (a) safe-harbored stock (Greenflash alone >=10 GWh, ~2 months of national installs); (b) the pre-tariff import peak of 385,829 t in Q4 2024 followed by H1 2026 imports -31% YoY while installs rose ~23% suggests a drawdown of 2024-25 stock; (c) demand ~5-6 GWh/month (H1 2026 ~31 GWh)","","","","months","Q2 2026","","","","C","","","S-4be68cc78c","Derived from P3S-016, P3S-063, P3A-054","https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/082426-us-lithium-ion-battery-imports-rebound-in-q2-despite-trade-friction","raw/sources/S-4be68cc78c","","","",""
+"P3S-067","read by a derivation","pair3_us_grid_power","US BESS cell demand vs North American production","substitution","US LFP BESS cell demand forecast to outstrip North American production until 2028; imports continue despite tariffs","","","","year of balance","Mar 2 2026","","","","B","","","S-7b39824ba5","Benchmark Mineral Intelligence (paywalled)","https://source.benchmarkminerals.com/article/us-bess-cell-demand-outstripping-north-american-production-until-2028-despite-tariffs","raw/sources/S-7b39824ba5","","","",""
+"Q1-P06","a handoff proposal","Q1","proposed values for the model parameter svc.scanner_q1.updates.drift_q (Q1 handoff, drift_estimates.csv, row 'software: updates and new options' (change_vs_b13b))","svc.scanner_q1.updates.drift_q","0","0","0","0.01","share per quarter","2026-10-14","","","drift_estimates.csv, row 'software: updates and new options' (change_vs_b13b)","D","change_vs_b13b: ""keep"" (b13b_value ""0/0/0.01 (yield)""). Derivation: ""Updates do not degrade a tool; fabs avoid upgrades because they shift calibration state (W1-086, A). Brake on node progress, not fade. The A source supports the direction (no degradation); the 0/0/0.01 values are B13b assumptions (D)."" SUMMARY.md section 5: ""Unchanged: the remaining rows.""","W1-086","T-e5f1510773","research/Q1/SUMMARY.md, section drift_estimates.csv, row 'software: updates and new options' (change_vs_b13b)","","","","","",""
+"Q3-D-074","cited by a handoff keep row; cited by a handoff proposal","Q3","line_qualification / CXMT_HF","CXMT post-IPO plan (28 Sept 2026 board; announcement 2026-09-29): use of RMB 13.0bn of RMB 36.81bn surplus proceeds on a new 'technology R&D project' (total RMB 24.1bn, equipment RMB 22.4bn, 30-month build, inside the existing Hefei Xinqiao 12-inch fab) and RMB 5.0bn on a back-end test base phase II (total RMB 10.8bn, DRAM test and module assembly, new site in Feixi, 37-month build). No HBM, TSV or stacking text. The stated reason for the test plant is that external test capacity could become the bottleneck.","R&D project RMB 24.1bn, build period 30 months (10 quarters); test base phase II RMB 10.8bn, build period 37 months (12 quarters); surplus proceeds RMB 36.81bn","10.0","","12.0","quarters (build period)","2026-09-28","计划建设一座测试工厂，为 DRAM 存储芯片提供测试以及模组组装。项目总投资金额 108.00 亿元建设周期 37 个月","A test plant for DRAM chips and module assembly is planned; total investment RMB 10.8bn; build period 37 months.","pp.1-5 (项目基本情况; 项目投资概算)","A","30 months = 10 quarters; 37 months = 12.3 quarters.","","S-d1a83d6079","长鑫科技关于使用部分超募资金投资建设新项目的公告","https://static.cninfo.com.cn/finalpage/2026-09-29/1225586345.PDF","raw/sources/S-d1a83d6079","build/source_text/S-d1a83d6079-d00592c011-v3.txt","exact","research agent's saved excerpt","及全体董事保证本公告内容不存在任何虚假记载、误导性陈
+述或者重大遗漏，并对其内容的真实性、准确性和完整性依法承担法律责任。
+重要内容提示：
+ 超募资金金额及使用用途
+长鑫科技集团股份有限公司（以下简称“公司”、“长鑫科技”）拟使用超募
+资金人民币 130.00 亿元投资新建技术研发项目，同时，公司拟通过增资和借款
+方式向全资子公司长鑫存储产品（合肥）有限公司（以下简称“长鑫产品合肥”）
+提供超募资金人民币 50.00 亿元，由长鑫产品合肥投资新建“长鑫存储产品（合
+肥）有限公司存储器晶圆后道测试基地二期项目”。
+ 公司于 2026 年 9 月 28 日召开第二届董事会第六次会议，审议通过了《关
+于使用部分超募资金投资建设新项目的议案》。中国国际金融股份有限公司、中
+信建投证券股份有限公司（以下简称“保荐机构”）对本事项出具了明确无异议
+的核查意见。该议案尚需提交公司股东会审议。
+ 本次投资不构成关联交易，亦不构成重大资产重组。
+ 相关风险提示：本项目实施过程中可能存在宏观政策、市场环境、团队
+建设、项目进度等方面的不确定性风险。敬请广大投资者理性投资，并注意投资
+风险。
+一、募集资金基本情况
+根据中国证券监督管理委员会《关于同意长鑫科技集团股份有限公司首次公
+开发行股票注册的批复》（证监许可〔2026〕1344 号），公司首次公开发行人民币
+普通股（A 股）7,691,301,608 股（含超额配售选择权全额行使），募集资金总额
+2
+为人民币 6,660,667.19 万元，扣除发行费用（不含增值税，含印花税）人民币
+29,627.82 万元，募集资金净额为人民币 6,631,039.38 万元。上述募集资金到位情
+况已经德勤华永会计师事务所（特殊普通合伙）审验，并出具了《验资报告》（德
+师报（验）字（26）第 00292 号、德师报（验）字（26）第 00306 号）。
+公司对募集资金采取了专户存储制度，设立了相关募集资金专项账户。募集
+资金到账后，已全部存放于经公司董事会批准开设的募集资金专项账户内，公司
+与保荐机构、存放募集资金的商业银行签署了募集资金监管协议。
+二、超募资金使用安排
+超募资金金额 3,681,039.38 万元
+目前已使用金额 0 万元
+本次使用用途及金额
+新项目，技术研发项目，项目投资总额 241.00 亿元，其中拟使
+用超募资金投入金额为 130.00 亿元
+新项目，长鑫存储产品（合肥）有限公司存储器晶圆后道测试
+基地二期项目，项目投资总额 108.00 亿元，其中拟使用超募资金
+投入金额为 50.00 亿元，通过向全资子公司增资和提供借款方式
+使用
+募集资金到账时间 2026 年 7 月 22 日
+（一）项目基本情况
+1、技术研发项目
+新建项目名称 技术研发项目
+实施主体 长鑫科技集团股份有限公司
+实施地点 安徽省合肥经济技术开发区新桥科技创新示范区长鑫 12 英寸存储器晶圆制造基地内
+项目内容 本项目主要用于技术研发。
+项目总投资金额 241.00 亿元
+建设周期 30 个月
+2、长鑫存储产品（合肥）有限公司存储器晶圆后道测试基地二期项目
+新建项目名称 长鑫存储产品（合肥）有限公司存储器晶圆后道测试基地二期项目
+实施主体 长鑫存储产品（合肥）有限公司
+实施地点 合肥市肥西县创新大道与皋城路交叉口西南侧
+项目内容 计划建设一座测试工厂，为 DRAM 存储芯片提供测试以及模组组装。
+项目总投资金额 108.00 亿元
+建设周期 "
+"Q3-I-041","cited by a handoff keep row; cited by a handoff proposal","Q3","utilisation / NEW_HH_GROUP / all_tools","Hua Hong Semiconductor (HK-listed: Hua Hong Fab 8 Shanghai, Fab 7 Wuxi and ramping Fab 9 Wuxi) consolidated quarterly capacity utilisation and wafers shipped","Utilisation 103.8% (4Q25), 103.2% (3Q25), 109.5% (4Q24); average 106.1% for 2025. Wafers shipped (k 8-in eq): 1,448 (4Q25), 1,213 (3Q25), 1,400 (4Q24)","","","","% ; k 8-inch-equivalent wafers per quarter","2025-12-31","Wafers shipped ( in thousands 8” equivalent wafers) 1,448 1,213 1,400 19.4 % 3.4 % Capacity utilization 1 103.8 % 103.2 % 109.5 % 0.6 (5.7)","4Q25 / 3Q25 / 4Q24: shipments 1,448k / 1,213k / 1,400k 8-in-eq wafers; utilisation 103.8% / 103.2% / 109.5%. The company says it ran at full capacity throughout 2025, average 106.1%.","p.2-3 (management quote); results table 'Capacity utilization'","A","","","S-2ea4490a9c","Hua Hong Semiconductor: Reports 2025 Fourth Quarter Results (News Release)","https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0212/2026021200389.pdf","raw/sources/S-2ea4490a9c","build/source_text/S-2ea4490a9c-6fff3ae389-v3.txt","fuzzy","archived source (live capture)","audited) 
+4Q 2024 
+(Unaudited) 
+3Q 2025 
+(Unaudited) 
+YoY 
+Change 
+QoQ 
+Change 
+Revenue 659,882   539,177   635,180  22.4 % 3.9 % 
+Gross profit 85,464   61,426   85,854  39.1 % (0.5)% 
+Gross margin 13.0 % 11.4 % 13.5 % 1.6     (0.5)    
+Operating expenses (130,165)  (110,626)  (100,433) 17.7 % 29.6 % 
+Other income / (loss) net 34,110   (40,468)  17,752  (184.3)% 92.1 % 
+(Loss) / profit before tax (10,591)  (89,668)  3,173  (88.2)% (433.8)% 
+Income tax expense (8,069)  (6,596)  (10,363) 22.3 % (22.1)% 
+Loss for the period (18,660)  (96,264)  (7,190) (80.6)% 159.5 % 
+Net profit margin (2.8)% (17.9)% (1.1)% 15.1     (1.7)    
+Attributable to:      
+Owners of the parent 17,454   (25,199) 25,725  (169.3)% (32.2)% 
+Non-controlling interests (36,114)  (71,065) (32,915) (49.2)% 9.7 % 
+      
+Earnings per share attributable to 
+owners of the parent      
+Basic 0.010   (0.015) 0.015  (166.7)% (33.3)% 
+Diluted 0.010   (0.015) 0.015  (166.7)% (33.3)% 
+Wafers shipped  
+(in thousands 8” equivalent wafers) 1,448   1,213  1,400  19.4 % 3.4 % 
+Capacity utilization1 103.8 % 103.2 % 109.5 % 0.6     (5.7)    
+ROE2 1.2 % (1.6)% 1.6 % 2.8     (0.4)    
+ 
+ 
+ 
+ 
+  
+ 
+1The capacity utilization is calculated based on average monthly equivalent wafers output divided by total estimated monthly capacity.  
+2Profit attributable to owners of the parent / weighted average net assets attributable to owners of the parent. 
+Fourth Quarter 2025 
+• Revenue reached another all -time high of US$659.9 million, 22.4% over 4Q 2024, and 3.9% 
+over 3Q 2025,"
+"Q3-I-093","cited by a handoff proposal","Q3","idle_unqualified / NEXCHIP / all_tools","Nexchip (N1-N3 + phase 4, consolidated) 待安装设备 (equipment awaiting installation, a CIP sub-line) closing balance: RMB 1.39bn (2022), 5.63bn (2023), 9.38bn (2024), 11.69bn (2025); additions 5.91 / 6.96 / 7.79bn; transfers to fixed assets 1.67 / 3.20 / 5.49bn. Phase 3 buildings RMB 6.45bn 100% transferred in 2025; phase 4 buildings (budget RMB 2.50bn) 1.4% done.","11.69","1.39","11.69","11.69","RMB bn equipment awaiting installation, year-end","2022-12 to 2025-12","待安装设备 11,685,105,924.13 | 9,384,774,214.37 (期末 | 期初); 待安装设备 - 9,384,774,214.37 7,787,000,744.21 5,486,669,034.45 - 11,685,105,924.13","Equipment awaiting installation RMB 11.69bn at end-2025 vs 9.38bn at end-2024: additions 7.79bn, transferred to fixed assets 5.49bn.","2025 AR pp.193-194; 2024 AR p.208; 2023 AR p.214","A","work/scripts/I2b_cip_fabs.py. Dwell of equipment-only CIP (avg balance / transfers x12): 25.2 months (2023), 28.1 (2024), 23.0 (2025). Closing/transfers: 40 / 35 / 26 months. Earlier (2020-22) value was 2.5-8 months (Q3-I-049): dwell lengthened 3-10x as the balance grew 8x. Transfer rule: moves to fixed assets on 'installation and commissioning completed' (2025 AR p.154).","Q3-I-025","S-46a64944f1","晶合集成 2023-2025 年年度报告 在建工程","https://static.cninfo.com.cn/finalpage/2026-03-27/1225037053.PDF","raw/sources/S-46a64944f1","build/source_text/S-46a64944f1-97d765401e-v3.txt","mismatch","archived source (live capture)","币种：人民币
+项目 期末余额 期初余额账面余额 减值准备 账面价值 账面余额 减值准备 账面价值
+房屋及建筑物、动力及基础设施 35,131,629.45 - 35,131,629.45 3,837,090,614.34 - 3,837,090,614.34
+待安装设备 11,685,105,924.13 - 11,685,105,924.13 9,384,774,214.37 - 9,384,774,214.37
+合计 11,720,237,553.58 - 11,720,237,553.58 13,221,864,828.71 - 13,221,864,828.71
+(2).重要在建工程项目本期变动情况
+√适用 □不适用
+单位：元 币种：人民币
+项目名
+称 预算数 期初余额 本期增加金额 本期转入固定资产金额
+本
+期
+其
+他
+减
+少
+金
+额
+期末
+余额
+工程累
+计投入
+占预算
+比例(%)
+工程进
+度
+利息资本化累
+计金额
+其中：本期利息
+资本化金额
+本期
+利息
+资本
+化率
+(%)
+资金来
+源
+房屋及建
+筑物、动
+力及基础
+设施-三
+期项目
+6,452,156,700.00 3,837,090,614.34 291,694,274.53 4,128,784,888.87 - - 92.05 100.00% 151,781,313.91 64,718,957.68 1.56
+自有及
+金融机
+构贷款
+房屋及建
+筑物、动
+力及基础
+设施-四
+期项目
+2,504,876,000.00 - 35,131,629.45 - - 35,131,629.45 1.40 1.40% - - -
+自有及
+金融机
+构贷款
+合肥晶合集成电路股份有限公司2025 年年度报告
+194 / 266
+待安装设
+备 - 9,384,774,214.37 7,787,000,744.21 5,486,669,034.45 - 11,685,105,924.13 - - - - -
+自有及
+金融机
+构贷款
+合计 8,957,032,700.00 13,221,864,828.71 8,113,826,648.19 9,615,453,923.32 - 11,720,237,553.58 / / 151,781,313.91 64,718,957.68 / /
+合肥晶合集成电路股份有限公司2025年年度报告
+195 / 266
+(3).本期计提在建工程减值准备情况
+□适用 √不适用
+(4).在建工程的减值测试情况
+□适用 √不适用
+其他说明
+√适用 □不适用
+期末在建工程未发生减值情形，无需计提在建工程减值准备。
+工程物资
+(1).工程物资情况
+□适用 √不适用
+23、 生产性生物资产
+(1).采用成本计量模式的生产性生物资产
+□适用 √不适用
+(2).采用成本计量模式的生产性生物资产的减值测试情况
+□适用 √不适用
+(3).采用公允价值计量模式的生产性生物资产
+□适用 √不适用
+其他说明
+□适用 √不适用
+24、 油气资产
+(1).油气资产情况
+□适用 √不适用
+(2).油气资产的减值测试情况
+□适用 √不适用
+其他说明：
+无
+25、 使用权资产
+(1).使用权资产情况
+√适用 □不适用
+单位：元 币种：人民币
+项目 房屋及建筑物 合计
+合肥晶合集成电路股份有限公司2025年年度报告
+196 / 266
+一、账面原值
+1.期初余额 8,502,436.19 8,502,436.19
+2.本期增加金额
+3.本期减少金额 8,502,436.19 8,502,436.19
+4.期末余额
+二、累计折旧
+1.期初余额 7,645,431.76 7,64"
+"Q4-3-002","cited by a handoff proposal","Q4","physical_failure / A100-SXM 80GB / licensed","Failed jobs attributed to GPU/NVLink/node/ECC infrastructure faults over a 6-month trace (Mar-Aug 2023): NVLink 54, CUDA 21, Node Failure 16, ECC 12 = 103 job failures on Seren (2,288 A100) + Kalos (2,416 A100). Job-failure events, not GPUs lost.","0.0109","0.007","0.0109","0.0122","hardware-attributed job failures per GPU per quarter (events, not replacements)","2023-03 to 2023-08","Addressing these infrastructure failures requires meticulous diagnostic efforts to pinpoint the source of the problems, often leading to the maintenance or replacement of defective hardware, which results in significant restart costs.","(English original)","Table 3; Sec 5 'Infrastructure Failures'","A","Central: hardware-attributed infrastructure rows NVLink 54 + CUDA 21 + Node Failure 16 + ECC 12 = 103 job failures; 103 / 4,704 GPUs / 2 quarters (six months) = 0.0109 per GPU-quarter. Low: NVLink + ECC only (66): 66/4,704/2 = 0.0070. High: add Network Error (12): 115/4,704/2 = 0.0122. Both clusters pooled; assumes all GPUs in service for all six months.","","S-0740739eb4","Characterization of Large Language Model Development in the Datacenter (Acme), Table 3","https://arxiv.org/html/2403.07648","raw/sources/S-0740739eb4","build/source_text/S-0740739eb4-850b3b022f-v3.txt","exact","archived source (live capture)","ng framework problems in § B . 
+ 
+ 
+ Infrastructure Failures Cause Most Severe Impact .
+As shown in Table  3 , jobs that fail because of infrastructure issues often use a substantial number of GPUs ( GPU Demand ) and require considerable effort to restart ( Time to Restart ). They take over 82% GPU resources ( GPU Time ) with only 11% failed job quantity ( Num ). Most of these jobs are long-term pretraining tasks that can experience hardware failures multiple times, such as issues with GPU (e.g.,  CUDAError ,  ECCError ), NVLink ( NVLinkError ), and network system ( NCCLRemoteError ,  S3StorageError ). Note that  NodeFailure  indicates uncategorized errors caused by unclear hardware issues. Addressing these infrastructure failures requires meticulous diagnostic efforts to pinpoint the source of the problems, often leading to the maintenance or replacement of defective hardware, which results in significant restart costs. 
+ 
+ 
+ Failures Caused by High Temperature . Another noteworthy observation is that training 7B models in  Kalos  tend to result in GPU overheating, which can cause  NVLinkError  or  ECCError . This phenomenon is largely due to the highly optimized communication cost, resulting in an exceptionally low GPU idle rate. We observe that the overall temperature in the cluster server room increased by approximately  5 ∘ 5^{\circ} C when training these models. Besides, we find most of these jobs occurred in July 2023, which is the hottest month on record  [ 63 ] . This anomalous climate may be a potential cause of these failures, which is aligned with the finding recently reported by Microsoft  [ 10"
+"Q4-3-037","cited by a handoff keep row; cited by a handoff proposal","Q4","rental_price / AI compute instances (mixed; includes T-Head Zhenwu 810E; old-chip lines not itemised) / mixed","2026 list-price increases for AI compute: Alibaba Cloud +5% to +34% on compute-card products from 2026-04-18; Baidu AI Cloud about +5% to +30% from 2026-04-18; Tencent Cloud +5% on AI compute from 2026-05-09; JD Cloud pledged no rise (2026-03-18). Reasons given: surging AI compute demand and higher core-hardware supply cost.","0.05","0.05","0.05","0.34","list-price increase on AI compute products, March-May 2026 (one-time step)","2026-03 to 2026-05","阿里云决定于 2026 年 4 月 18 日起对 AI 算力、CPFS（智算版）等服务价格进行调整。其中平头哥真武 810E 等算力卡产品上涨 5%-34%","Alibaba Cloud will adjust AI compute and CPFS prices from 2026-04-18; compute-card products such as T-Head Zhenwu 810E rise 5%-34%","full article","B","none; as stated","","S-66409d6ff7","阿里百度之后，腾讯云宣布 AI 算力、容器服务、EMR 相关产品涨价 5% (IT之家)","https://www.ithome.com/0/937/363.htm","raw/sources/S-66409d6ff7","build/source_text/S-66409d6ff7-730fa04009-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 阿里百度之后，腾讯云宣布 AI 算力、容器服务、EMR 相关产品涨价 5% - IT之家 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页 
+ 
+ IT圈 
+ 最会买 
+ 
+ 
+ 
+ 设置 
+ 
+ 
+ 日夜间   
+ 随系统 
+ 浅色 
+ 深色 
+ 
+ 
+ 
+ 主题色   黑色 
+ 
+ 
+ 
+ 投稿 
+ 
+ 订阅 
+ 
+ RSS订阅 
+ 收藏IT之家 
+ 
+ 
+ 
+ 软媒应用 
+ 
+ App客户端 
+ 要知App 
+ 软媒魔方 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 业界 
+ 手机 
+ 电脑 
+ 测评 
+ 视频 
+ AI 
+ 苹果 
+ iPhone 
+ 鸿蒙 
+ 软件 
+ 
+ 
+ 智车 
+ 数码 
+ 学院 
+ 游戏 
+ 直播 
+ 5G 
+ 微软 
+ Win10 
+ Win11 
+ 专题 
+ 
+ 
+ 
+ 搜索 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页   >   智能时代 > 人工智能 
+ 
+ 阿里百度之后，腾讯云宣布 AI 算力、容器服务、EMR 相关产品涨价 5% 
+ 
+ 
+ 2026/4/9 13:01:21 
+ 来源： IT之家 
+ 作者： 汪淼 
+ 责编： 汪淼 
+ 
+ 
+ 
+ 评论： 
+ 
+ 
+ 
+ 感谢IT之家网友  若怡 、 西窗  的线索投递！ 
+ IT之家  4 月 9 日消息，腾讯云今日（4 月 9 日）发布 AI 算力、容器服务、EMR 相关产品价格调整公告。 鉴于全球 AI 算力需求持续激增，核心硬件供应链成本大幅上涨，为保障服务质量及算力资源的持续供给， 腾讯云将于 2026 年 5 月 9 日起 ，对 AI 算力、容器服务及弹性 MapReduce（EMR）相关产品刊例价进行调整。 AI 算力相关产品服务：上调 5%； 容器服务 TKE-原生节点相关产品服务：上调 5%； 弹性 MapReduce（EMR）相关产品服务：上调 5%。 如果用户在 2026 年 5 月 9 日之前已购买上述相关产品及服务， 当前订单 / 计费周期内价格不受影响 ，新价格将在下一个续费周期生效。 综合IT之家此前报道， 阿里云、百度云 已在今年 3 月相继宣布上调 AI 算力服务与存储产品的价格， 因全球 AI 需求爆发、供应链涨价，行业核心硬件采购成本显著上涨。经审慎评估， 阿里云决定于 2026 年 4 月 18 日起 对 AI 算力、CPFS（智算版）等服务价格进行调整。 其中平头哥真武 810E 等算力卡产品上涨 5%-34%，文件"
+"Q4-4-008","cited by a handoff proposal","Q4","roadmap / Ascend 960DT / 960PR / 970 / 980 / domestic","Huawei's own 2026 roadmap: 960DT Q1 2027, 960PR Q3 2027, 970 in 2028, 980 in 2029; 'compute specifications continue to double' each generation; Atlas 960E SuperPoD 4,096 NPUs, 8 EFLOPS FP8","doubling per generation, one generation per year","","","","x per generation","announced 2026-09-17","Ascend 960DT will be available in Q1 2027, three quarters ahead of the company's original roadmap. And the Ascend 960PR will be ready in Q3 2027, one quarter ahead of schedule.","","press release text","A","8 EFLOPS / 4,096 = 1.95 PFLOPS FP8 per 960 chip; doubling per year = ln2/4 = 0.173 per quarter","","S-0dd47b74be","Huawei Connect 2026 press release: Advancing the Agentic World, Building a Solid Silicon Foundation","https://www.malaymail.com/news/money/mediaoutreach/2026/09/17/advancing-the-agentic-world-building-a-solid-silicon-foundation/488406","raw/sources/S-0dd47b74be","build/source_text/S-0dd47b74be-c38659921b-v3.txt","exact","archived source (live capture)","luster communications that account for over 40% of total training time, severely constraining Model FLOPs Utilization (MFU). Simulation results from Huawei's Markov Lab show that a 100k-NPU cluster built with 4k-NPU SuperPoDs can deliver a 2.75x increase in MFU compared to a 100k-NPU cluster composed of 8-NPU servers.    11-chip UnifiedBus-powered portfolio for SuperPoDs and SuperClusters; the Atlas 960E SuperPoD  – the industry's first to use NPO    The Ascend series of chips is the most critical component in Huawei's 11-chip UnifiedBus-powered portfolio for SuperPoDs and SuperClusters. Development on Ascend 960 has exceeded the company's expectations, with performance doubling as planned. Ascend 960DT will be available in Q1 2027, three quarters ahead of the company's original roadmap. And the Ascend 960PR will be ready in Q3 2027, one quarter ahead of schedule.   ""We're evolving our Ascend chip series on a one-generation-a-year cycle,"" said Wang in his keynote. ""In 2028 and 2029, we will roll out the Ascend 970 and 980 chips, respectively. Thanks to the Tau (τ) Scaling Law, not only will their compute specifications continue to double, but you can also expect to see huge improvements across the board in terms of memory bandwidth, memory capacity, interconnect bandwidth, and more.""   In addition to Ascend chips, Huawei has also developed a complete portfolio of chips for AI infrastructure, based on UnifiedBus, delivering key capabilities that cover computing, interconnect, storage, and management.   ""SuperPoDs are designed to coordinate multiple NP"
+"Q4-4-009","cited by a handoff proposal","Q4","volume_date / Ascend 910C (Atlas 900 A3 SuperPoD, 384 NPUs each) / domestic","Atlas 900 A3 SuperPoDs deployed to date (installed/deployed, each up to 384 910C), as of Sep 2026","over 1,000 SuperPoDs","1000.0","","","SuperPoDs (x384 = >=384,000 910C packages if fully populated)","2026-09-17","To date, over 1,000 Atlas 900 A3 SuperPoDs have been deployed, and Atlas 950 SuperPoD is seeing large-scale commercial use.","","press release text","A","1,000 x 384 = 384,000 910C packages max if every pod is full (not all deployments may be full pods)","","S-0dd47b74be","Huawei Connect 2026 press release: Advancing the Agentic World","https://www.malaymail.com/news/money/mediaoutreach/2026/09/17/advancing-the-agentic-world-building-a-solid-silicon-foundation/488406","raw/sources/S-0dd47b74be","build/source_text/S-0dd47b74be-c38659921b-v3.txt","exact","archived source (live capture)","nge of models and applications.   For customers, Huawei provides flexible on-premises and cloud compute solutions for its customers to accelerate intelligent transformation across industries.   With diverse forms of compute, including solutions for micro-, low-tier, mid-range, and massive computing power – Huawei is driving the expansion of on-device and in-vehicle AI, making intelligence truly ubiquitous.   Additionally, Huawei is dedicated to building next-generation communications networks to bring readily available compute and intelligence to every person, home, and organization.    SuperPoDs gain broad consensus, with adoption growing in industries, academia, and research institutes    To date, over 1,000 Atlas 900 A3 SuperPoDs have been deployed, and Atlas 950 SuperPoD is seeing large-scale commercial use.   While adoption continues to grow, SuperPoDs have gained broad acceptance across industry, academia, and research institutions as a key direction for AI infrastructure.  Currently, a SuperPoD is explicitly defined as a computing system in which multiple computing nodes are tightly coupled through high-speed interconnect protocols, featuring unified memory addressing across physical nodes — functioning like a single logical computer.    SuperPoDs are the go-to choice for AI infrastructure buildout.  Right now, 100k-NPU computing clusters have become the baseline for training SOTA models. However, traditional server architectures result in intra-cluster communications that account for over 4"
+"Q4-4-017","cited by a handoff proposal","Q4","nvidia_spec / H100 SXM 80GB / n/a","H100 SXM tensor throughput as printed (with sparsity), HBM3 bandwidth, TDP, NVLink","BF16 1,979 and FP8 3,958 TFLOPS with sparsity => 989 and 1,979 dense; 3.35 TB/s; 700 W; NVLink 900 GB/s","","","","TFLOPS","H100 shipping 2022Q4 (Epoch release 2022-09-20; volume 2023)","BFLOAT16 Tensor Core* 1,979 teraFLOPS ... FP8 Tensor Core* 3,958 teraFLOPS ... GPU Memory Bandwidth 3.35TB/s ... Up to 700W ... NVLink: 900GB/s ... * With sparsity","","Product Specifications","A","dense = sparse / 2: BF16 989.5, FP8 1,979","","S-1df8c67aae","NVIDIA H100 Tensor Core GPU (product page)","https://www.nvidia.com/en-us/data-center/h100/","raw/sources/S-1df8c67aae","build/source_text/S-1df8c67aae-930be7ac46-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ H100 GPU | NVIDIA 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NVIDIA Home 
+ NVIDIA Home 
+ 
+ 
+ 
+ 
+ 
+ Menu 
+ Menu icon 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Menu 
+ Menu icon 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Close 
+ Close icon 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Close 
+ Close icon 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Close 
+ Close icon 
+ 
+ 
+ 
+ 
+ 
+ Caret down icon 
+ Accordion is closed, click to open. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret down icon 
+ Accordion is closed, click to open. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret up icon 
+ Accordion is open, click to close. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret right icon 
+ Click to expand 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret right icon 
+ Click to expand 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret right icon 
+ Click to expand menu. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret left icon 
+ Click to collapse menu. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret left icon 
+ Click to collapse menu. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret left icon 
+ Click to collapse menu. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Shopping Cart 
+ Click to see cart items 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Search icon 
+ Click to search 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Visit your regional NVIDIA website for local content, pricing, and where to buy partners specific to your country"
+"Q4-4-047","cited by a handoff proposal","Q4","volume_date / Mix-weighted H100e per chip shipped by year: Huawei Ascend; Nvidia global; Nvidia China-spec / mixed","Sum of Epoch median H100e divided by sum of Epoch median units, by calendar year, from the Epoch timelines CSV (computed in-page 2026-10-15)","Huawei: 2024 0.400 (450k units, 180k H100e); 2025 0.660 (800k, 528k); 2026 H1 0.719 (566k, 407k). Nvidia all: 2022 0.347; 2023 0.848; 2024 0.867; 2025 2.001; 2026 Q1-Q3 2.514. Nvidia China-spec (A800/H800/H20): 2022 0.315; 2023 0.694; 2024 0.150; 2025 0.150. Nvidia non-China-spec: 2022 0.348; 2023 0.878; 2024 1.106; 2025 2.251","","","","H100e per chip shipped","calendar years 2022-2026Q3","Q1 2025 - Ascend 910C,Huawei,2025-01-01,2025-03-31,,150000","Derived column; underlying rows in work/r4/epoch_timelines_rows.txt","all rows","C","H100e per chip(year) = sum(H100e median over the year's quarterly rows) / sum(units median). Huawei 2024: (400k x 0.35 + 52k x 0.77)/452k ~ 0.40; 2025: (200k x 0.34 + 600k x 0.77)/800k = 0.66. Year-over-year Huawei: 0.400 -> 0.660 = +65% (13.4%/q at 4 quarters); 0.660 -> 0.719 = +9% over ~3 quarters (midpoints 2025.5 -> 2026.25) = 3.0%/q. Nvidia 2022-2025: 0.347 -> 2.001 = 5.8x in 12 quarters = 15.8%/q (mix shift to Hopper then Blackwell, plus Epoch's higher B200/B300 rating).","","S-9942f87292","Epoch AI chip sales timelines by chip (CSV), derived","https://epoch.ai/data/ai_chip_sales_timelines_by_chip.csv","raw/sources/S-9942f87292","build/source_text/S-9942f87292-2c6f94afde-v3.txt","fuzzy","archived source (live capture)","00,6700,31101400
+FY25 Q1 - MI325X,AMD,2025-01-01,2025-03-31,,32505,19778,52008,42704.0,25984.0,68328.0,,Estimates generated on: 08-27-2026 16:14,MI325X,Joshua You,2026-08-27 20:17:02+00:00,Instinct MI325X,1000,32505000,19778000.0,52008000,15000,15000,487575000
+Q1 2025 Ascend 910B,Huawei,2025-01-01,2025-03-31,,50000,37500,66500,16816.5,11946.5,23883.25,see methodology,Confidence intervals in units are relatively unprincipled due to lack of revenue model. Don't take them too literally. H100e conversion incorporates some uncertainty over average chip specifications. See methodology,Ascend 910B,Joshua You,2026-01-28 17:14:46+00:00,Ascend 910B,400,20000000,15000000.0,26600000,15000,15000,750000000
+Q1 2025 Ascend 910C,Huawei,2025-01-01,2025-03-31,,150000,125000,175000,115147.25,97198.5,136010.75,see methodology,Confidence intervals in units are relatively unprincipled due to lack of revenue model. Don't take them too literally. H100e conversion incorporates some uncertainty over average chip specifications. See methodology,Ascend 910C,Joshua You,2026-01-28 17:14:46+00:00,Ascend 910C,700,105000000,87500000.0,122500000,20000,20000,3000000000
+Q1 2025 - Trainium2,Amazon,2025-01-01,2025-03-31,,210000,180000,250000,137842.0,118150.0,164098.0,,Estimates generated on: 10-14-2026 14:34,Trainium2,Joshua You,2026-10-14 19:31:24+00:00,Trainium2,500,105000000,90000000.0,125000000,4000,4000,840000000
+2025 Q1 - Siyuan 590,Cambricon,2025-01-01,2025-03-31,,"
+"Q5-P01","a handoff proposal","Q5","proposed values for the model parameter fold.prob (Q5 handoff, US fold (`fold.*`))","fold.prob","0.45","0.2","0.45","0.8","probability","","","","US fold (`fold.*`)","C","How the evidence is combined: The base rates carry weight 0.7. They come from Kaplan–Meier estimates over dated, verified episodes (n = 12–24, grade A/B for the dates). Structured judgement carries weight 0.3: markets, forecasters, and official and lobbying signals (R3). Judgement gets the smaller weight for three reasons. No market or forecast prices MATCH, a fold, or servicing. The relevant Metaculus questions have 12–18 forecasters and the Manifold ones 4–7 bettors. Official signals are negotiating positions. Judgement still gets some weight because the base rates contain no statute of this kind. `fold.prob` derivation: Base rate, central 0.48. Retaliation or deal-linked episodes, ever-fold: 0.67, 0.56 (dedup), 0.56 (strict) and 0.47 (dedup strict). Mean 0.565. Chip and SME controls: 0.47 and 0.33 (strict). Mean 0.40. MATCH is a chip-tool control under retaliation, so the two families are averaged: (0.565 + 0.40) / 2 = 0.48. Variant range 0.33–0.67. The 90% bootstrap for the retaliation group is 0.42–0.92. Judgement, central 0.35 (range 0.1–0.7). Metaculus gives 9.9% that a 2026 US–China AI agreement includes export-control concessions, and 43.7% that the US tightens before 2027 (re-read 15 Oct 2026). USTR Greer (25 Sep 2026) put national-security export controls ""off the table"" in trade talks. Polymarket's chip-relief-at-summit market peaked at 0.72 and resolved NO. Against these: China accounts for 30–34% of AMAT, Lam, KLA and TEL revenue, and 54 LD-2 filings named MATCH in Q1–Q2 2026. Bipartisan sponsorship raises the oversight cost of a fold: 11 cosponsors including Schumer (Q5-V-002), and a 36–8 committee vote. Weighted. Central: 0.7 × 0.48 + 0.3 × 0.35 = 0.44. Low: 0.7 × 0.33 + 0.3 × 0.1 = 0.26, widened to 0.2. High: 0.7 × 0.67 + 0.3 × 0.7 = 0.68, widened to 0.8 so that the bootstrap top is not excluded.","Q5-R1-001;Q5-R1-002;Q5-R1-003;Q5-R1-004;Q5-R1-007;Q5-R1-008;Q5-R1-009;Q5-R1-010;Q5-R1-011;Q5-R1-012;Q5-R1-013;Q5-R1-014;Q5-R1-015;Q5-R1-016;Q5-R1-017;Q5-R1-018;Q5-R1-019;Q5-R1-020;Q5-R1-025;Q5-R1-030;Q5-R1-032;Q5-R1-035;Q5-R1-038;Q5-R1-039;Q5-R1-042;Q5-R1-043;Q5-R1-049;Q5-R1-050;Q5-R1-051;Q5-R3-001;Q5-R3-012;Q5-R3-013;Q5-R3-023;Q5-R3-024;Q5-R3-025;Q5-R3-026;Q5-R3-027;Q5-R3-030;Q5-R3-034;Q5-V-002","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P02","a handoff proposal","Q5","proposed values for the model parameter fold.prob.HSUB (Q5 handoff, US fold (`fold.*`))","fold.prob.HSUB","0.5","0.25","0.5","0.85","probability","","","","US fold (`fold.*`)","C","fold.prob, Proposed: 0.2 / 0.45 / 0.8 (House substitute: 0.25 / 0.5 / 0.85); Grade C. `fold.prob` derivation: House substitute. Raised by 0.05 because lawful servicing discretion makes some softening cheap.","Q5-R1-001;Q5-R1-002;Q5-R1-003;Q5-R1-004;Q5-R1-007;Q5-R1-008;Q5-R1-009;Q5-R1-010;Q5-R1-011;Q5-R1-012;Q5-R1-013;Q5-R1-014;Q5-R1-015;Q5-R1-016;Q5-R1-017;Q5-R1-018;Q5-R1-019;Q5-R1-020;Q5-R1-025;Q5-R1-030;Q5-R1-032;Q5-R1-035;Q5-R1-038;Q5-R1-039;Q5-R1-042;Q5-R1-043;Q5-R1-049;Q5-R1-050;Q5-R1-051;Q5-R2-029;Q5-R2-030;Q5-R3-001;Q5-R3-012;Q5-R3-013;Q5-R3-023;Q5-R3-024;Q5-R3-025;Q5-R3-026;Q5-R3-027;Q5-R3-030;Q5-R3-034;Q5-V-002","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P04","a handoff proposal","Q5","proposed values for the model parameter fold.q_fast (Q5 handoff, US fold (`fold.*`))","fold.q_fast","0.4","0.15","0.4","0.75","quarters","","","","US fold (`fold.*`)","B","fold.q: Mixture: Tri(0.15, 0.4, 0.75) with weight `w_fast`, else Tri(0.75, 1.5, 4). Fast mode: the record's folds given that they happened, 18–53 days in the retaliation group and 1–122 in all US episodes. timing_survival.md: Fast mode, from the record: Tri(0.15, 0.4, 0.75). Fold times among the episodes that folded: US, retaliation or deal-linked: 18, 21, 23, 35, 36, 39, 44, 53 days (0.20–0.58 quarters). All US: 1 to 122 days (0.01–1.34 quarters).","Q5-R1-001;Q5-R1-002;Q5-R1-003;Q5-R1-004;Q5-R1-007;Q5-R1-008;Q5-R1-009;Q5-R1-010;Q5-R1-012;Q5-R1-013;Q5-R1-014;Q5-R1-015;Q5-R1-016;Q5-R1-017;Q5-R1-018;Q5-R1-019;Q5-R1-020;Q5-R1-021;Q5-R1-022;Q5-R1-023;Q5-R1-024;Q5-R1-025;Q5-R1-026;Q5-R1-029;Q5-R1-030;Q5-R1-035;Q5-R1-038;Q5-R1-039;Q5-R1-043","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P05","a handoff proposal","Q5","proposed values for the model parameter fold.q_slow (Q5 handoff, US fold (`fold.*`))","fold.q_slow","1.5","0.75","1.5","4","quarters","","","","US fold (`fold.*`)","C","fold.q: Mixture: Tri(0.15, 0.4, 0.75) with weight `w_fast`, else Tri(0.75, 1.5, 4). Slow mode: licence-practice drift and rule rewrites under a statute, which the record never observed (judgement). timing_survival.md, ""Why a statute could still slow a fold (judgement, grade C)"": Under MATCH the executive loses the record's usual currency, which is suspending the newest rule. R2 finds no waiver of the controls in any text. Only certification deadlines can be extended: by 90 days in S. 4281, SA 6691 and H.R. 8170, and by 60 days in the House substitute. What is left: licence approvals; generous equivalence findings for allies; slow or minimal rulemaking (no text provides a remedy for a missed date); open non-enforcement, TikTok-style. The first and last can be fast. Licence-practice drift and rule rewrites are slow, and the record has no observation of them. China may also value a non-suspendable statute's ""concession"" less, which lengthens bargaining. Nothing in the record measures these effects. They enter the proposed distribution as a slow mode whose weight is judgement.","","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P06","a handoff proposal","Q5","proposed values for the model parameter fold.q_fast_share.S4281 (Q5 handoff, US fold (`fold.*`))","fold.q_fast_share.S4281","0.5","","0.5","","share","","","","US fold (`fold.*`)","C","fold.q: `w_fast` = 0.5 for S. 4281 and H.R. 8170, 0.6 for SA 6691, 0.7 for the House substitute. timing_survival.md: The weights follow how much fast relief each text allows lawfully: S. 4281 and H.R. 8170: fast relief needs non-enforcement. SA 6691: the presumption of denial is rebuttable. House substitute: servicing licensing is discretionary.","Q5-R2-006;Q5-R2-007","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P07","a handoff proposal","Q5","proposed values for the model parameter fold.q_fast_share.HR8170 (Q5 handoff, US fold (`fold.*`))","fold.q_fast_share.HR8170","0.5","","0.5","","share","","","","US fold (`fold.*`)","C","fold.q: `w_fast` = 0.5 for S. 4281 and H.R. 8170, 0.6 for SA 6691, 0.7 for the House substitute. timing_survival.md: The weights follow how much fast relief each text allows lawfully: S. 4281 and H.R. 8170: fast relief needs non-enforcement.","Q5-R2-042;Q5-R2-043","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P08","a handoff proposal","Q5","proposed values for the model parameter fold.q_fast_share.SA6691 (Q5 handoff, US fold (`fold.*`))","fold.q_fast_share.SA6691","0.6","","0.6","","share","","","","US fold (`fold.*`)","C","fold.q: `w_fast` = 0.5 for S. 4281 and H.R. 8170, 0.6 for SA 6691, 0.7 for the House substitute. timing_survival.md: The weights follow how much fast relief each text allows lawfully: SA 6691: the presumption of denial is rebuttable.","Q5-R2-019;Q5-R2-020","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P09","a handoff proposal","Q5","proposed values for the model parameter fold.q_fast_share.HSUB (Q5 handoff, US fold (`fold.*`))","fold.q_fast_share.HSUB","0.7","","0.7","","share","","","","US fold (`fold.*`)","C","fold.q: `w_fast` = 0.5 for S. 4281 and H.R. 8170, 0.6 for SA 6691, 0.7 for the House substitute. timing_survival.md: The weights follow how much fast relief each text allows lawfully: House substitute: servicing licensing is discretionary.","Q5-R2-029;Q5-R2-030","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P11","a handoff proposal","Q5","proposed values for the model parameter fold.relief_goods.S4281 (Q5 handoff, US fold (`fold.*`))","fold.relief_goods.S4281","0.25","0.05","0.25","0.7","share","","","","US fold (`fold.*`)","C","S. 4281 and H.R. 8170: 0.05 / 0.25 / 0.7. Cap from `legal_ceiling.csv` on the ""goods: US-origin"" row: lawful / aggressive-lawful / including non-enforcement. The central is min(record central 0.6, the ceiling's central). The old high of 1.0 needs new legislation in every text.","Q5-R2-006;Q5-R2-008;Q5-R2-009;Q5-R2-013;Q5-R2-051;Q5-R2-053","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P12","a handoff proposal","Q5","proposed values for the model parameter fold.relief_goods.HR8170 (Q5 handoff, US fold (`fold.*`))","fold.relief_goods.HR8170","0.25","0.05","0.25","0.7","share","","","","US fold (`fold.*`)","C","S. 4281 and H.R. 8170: 0.05 / 0.25 / 0.7. Cap from `legal_ceiling.csv` on the ""goods: US-origin"" row: lawful / aggressive-lawful / including non-enforcement. The central is min(record central 0.6, the ceiling's central). The old high of 1.0 needs new legislation in every text.","Q5-R2-043;Q5-R2-044;Q5-R2-046;Q5-R2-047;Q5-R2-048;Q5-R2-050","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P13","a handoff proposal","Q5","proposed values for the model parameter fold.relief_goods.SA6691 (Q5 handoff, US fold (`fold.*`))","fold.relief_goods.SA6691","0.35","0.05","0.35","0.75","share","","","","US fold (`fold.*`)","C","SA 6691: 0.05 / 0.35 / 0.75. Cap from `legal_ceiling.csv` on the ""goods: US-origin"" row: lawful / aggressive-lawful / including non-enforcement. The central is min(record central 0.6, the ceiling's central). The old high of 1.0 needs new legislation in every text.","Q5-R2-018;Q5-R2-019;Q5-R2-021;Q5-R2-022;Q5-R2-023;Q5-R2-025","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P14","a handoff proposal","Q5","proposed values for the model parameter fold.relief_goods.HSUB (Q5 handoff, US fold (`fold.*`))","fold.relief_goods.HSUB","0.3","0.05","0.3","0.75","share","","","","US fold (`fold.*`)","C","House substitute: 0.05 / 0.3 / 0.75. Cap from `legal_ceiling.csv` on the ""goods: US-origin"" row: lawful / aggressive-lawful / including non-enforcement. The central is min(record central 0.6, the ceiling's central). The old high of 1.0 needs new legislation in every text.","Q5-R2-030;Q5-R2-032;Q5-R2-036;Q5-R2-038;Q5-R2-039;Q5-R2-040","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P16","a handoff proposal","Q5","proposed values for the model parameter fold.relief_service.S4281 (Q5 handoff, US fold (`fold.*`))","fold.relief_service.S4281","0.2","0.05","0.2","0.8","share","","","","US fold (`fold.*`)","C","S. 4281 and H.R. 8170: 0.05 / 0.2 / 0.8. S. 4281 sec. 3(g)(7) and 3(c)(3)(B) fix a ""policy of denying"" (Q5-R2-006, -007). Most US servicing is already gone in the baseline, so this row matters less than the Dutch rows.","Q5-R2-006;Q5-R2-007;Q5-R2-011;Q5-R2-012","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P17","a handoff proposal","Q5","proposed values for the model parameter fold.relief_service.HR8170 (Q5 handoff, US fold (`fold.*`))","fold.relief_service.HR8170","0.2","0.05","0.2","0.8","share","","","","US fold (`fold.*`)","C","S. 4281 and H.R. 8170: 0.05 / 0.2 / 0.8. Most US servicing is already gone in the baseline, so this row matters less than the Dutch rows.","Q5-R2-042;Q5-R2-043;Q5-R2-049","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P18","a handoff proposal","Q5","proposed values for the model parameter fold.relief_service.SA6691 (Q5 handoff, US fold (`fold.*`))","fold.relief_service.SA6691","0.45","0.2","0.45","0.85","share","","","","US fold (`fold.*`)","C","SA 6691: 0.2 / 0.45 / 0.85. SA 6691 has a rebuttable presumption (Q5-R2-019, -020). Most US servicing is already gone in the baseline, so this row matters less than the Dutch rows.","Q5-R2-019;Q5-R2-020;Q5-R2-026","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P19","a handoff proposal","Q5","proposed values for the model parameter fold.relief_service.HSUB (Q5 handoff, US fold (`fold.*`))","fold.relief_service.HSUB","0.7","0.3","0.7","0.95","share","","","","US fold (`fold.*`)","B","House substitute: 0.3 / 0.7 / 0.95; grade: House substitute B. The House substitute 3(f)(3)(B) and 6(6) require a licence only, with no stated policy (Q5-R2-029, -030), and Reuters reports this was deliberate (Q5-R2-066). Most US servicing is already gone in the baseline, so this row matters less than the Dutch rows.","Q5-R2-029;Q5-R2-030;Q5-R2-066","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P22","a handoff proposal","Q5","proposed values for the model parameter fold.cert_extra_q.S4281 (Q5 handoff, US fold (`fold.*`))","fold.cert_extra_q.S4281","1","0","1","4","quarters","","","","US fold (`fold.*`)","C","S. 4281: 0 / 1 / 4. Central: one lawful waiver. That is 90 days in S. 4281, SA 6691 and H.R. 8170 (Q5-R2-004, -017, -044) and 60 days in the House substitute (Q5-R2-031). High: the allied-item regulations carry no date in S. 4281 and H.R. 8170, and no text gives a remedy for a missed date (R2).","Q5-R2-003;Q5-R2-004","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q5-P23","a handoff proposal","Q5","proposed values for the model parameter fold.cert_extra_q.HSUB (Q5 handoff, US fold (`fold.*`))","fold.cert_extra_q.HSUB","0.66","0","0.66","4","quarters","","","","US fold (`fold.*`)","C","House substitute: 0 / 0.66 / 4. Central: one lawful waiver. That is ... 60 days in the House substitute (Q5-R2-031). High: the allied-item regulations carry no date in S. 4281 and H.R. 8170, and no text gives a remedy for a missed date (R2).","Q5-R2-031","T-3a994e298d","research/Q5/model_handoff.md, section US fold (`fold.*`)","","","","","",""
+"Q6-1-002","cited by a handoff proposal","Q6","rented_contract / rented","Chips Tencent would access under a 5-year Oracle lease across multiple SE Asia data centres; signed (reported), not yet delivered","100000","","100000.0","","chips","2026-09-30 (report); 5-year term","Tencent has reportedly signed its largest overseas leasing deal with U.S. cloud provider Oracle, gaining access to about 100,000 advanced AI chips. The five-year agreement spans multiple Oracle data centers in Southeast Asia and is estimated to be worth about $7 billion, with roughly 30% paid upfront.","","para 1","C","$7bn/100k chips/5 yr = $70k per chip over the term = $14k/chip-yr; 30% upfront = ~$2.1bn. If B200-class (2.527 H100e) = 0.25M H100e; if Hopper-class 0.1M.","","S-813041d237","Tencent Reportedly Signs $7B Deal to Lease 100,000 AI Chips From Oracle in Southeast Asia (TrendForce)","https://www.trendforce.com/news/2026/10/01/news-tencent-reportedly-signs-7b-deal-to-lease-100000-ai-chips-from-oracle-in-southeast-asia/","raw/sources/S-813041d237","build/source_text/S-813041d237-e9764178d9-v3.txt","exact","archived source (live capture)","a 
+                                DataTrack
+                             
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ About TrendForce News 
+ TrendForce News operates independently from our research team, curating key semiconductor and tech updates to support timely, informed decisions. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ News 
+ 
+ 
+ 
+ 
+ 
+ 
+ [News] Tencent Reportedly Signs $7B Deal to Lease 100,000 AI Chips From Oracle in Southeast Asia 
+ 
+ 
+ 2026-10-01 
+ 
+ Semiconductors 
+ 
+ 
+                    editor                 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ Tencent is turning to overseas cloud infrastructure to secure access to advanced AI computing capacity unavailable in China. According to  Reuters , citing  Financial Times , Tencent has reportedly signed its largest overseas leasing deal with U.S. cloud provider Oracle, gaining access to about 100,000 advanced AI chips. The five-year agreement spans multiple Oracle data centers in Southeast Asia and is estimated to be worth about $7 billion, with roughly 30% paid upfront. 
+ While Chinese technology companies are restricted from directly purchasing advanced AI chips, U.S. rules do not currently prohibit them from leasing computing capacity overseas, giving them access to advanced NVIDIA chips that are generally unavailable in China,  Investing.com  notes. 
+ The deal comes as Tencent ramps up its AI infrastructure spending. According to  the company , Q2 capital expenditure jumped 176% YoY to RMB 52.8 billion, while free cash flow turned negative at RMB 13.8 billion amid large AI-related prepayments. 
+ Meanwhile, Tencent is working to strengthen its AI models and products as it competes with other leading Chinese AI developers. The company has also been expand"
+"Q6-1-018","cited by a handoff proposal","Q6","rented_growth / rented","FT (Nov 2025) via Reuters: Alibaba and ByteDance training 'newest large language models' in SE Asian data centres; 'steady increase in training in offshore locations' after Apr 2025 H20 restriction; Chinese firms rely on lease agreements for overseas data centres owned and operated by non-Chinese entities; DeepSeek an exception (trained domestically)","","","","","qualitative","2025-11-27","Chinese companies rely on lease agreements for overseas data centres owned and operated by non-Chinese entities","","paras 2-4","C","","","S-ed4547a24c","China's tech giants move AI model training overseas to access Nvidia chips, FT reports (Reuters via Yahoo Finance)","https://finance.yahoo.com/news/chinas-tech-giants-move-ai-052307498.html","raw/sources/S-ed4547a24c","build/source_text/S-ed4547a24c-1b665d80a0-v3.txt","exact","archived source (live capture)","s) -Top Chinese firms are training their  artificial intelligence  models abroad to ​access  Nvidia 's chips and avoid U.S.‌ measures aimed at curbing their progress in advanced technology, ‌Financial Times reported on Thursday.     Alibaba and ByteDance are among the tech firms training their newest large language models in Southeast Asian data centres, the report said,⁠ citing two people ‌with direct knowledge of the matter.               Reuters could not immediately verify the report. Nvidia ‍declined to comment on the report.     According to the report, there has been a steady increase in training in offshore locations ​after U.S. moved to restrict sales ‌of the H20 chip in April.     Chinese companies rely on lease agreements for overseas data centres owned and operated by non-Chinese entities, the newspaper said, noting that DeepSeek, which gathered a large stock ⁠of Nvidia chips before the ​US export bans, was an ​exception with its model being trained domestically.     Deepseek is also collaborating with domestic chip manufacturers led ‍by Huawei, ⁠to optimise and develop the next generation of Chinese AI chips, FT added.     Alibaba, ByteDance,⁠ DeepSeek and Huawei did not respond to requests for comment.     ‌(Reporting by Shivani Tanna in Bengaluru;‌ Editing by Rashmi Aich)               View Comments          Terms     and  Privacy Policy        Privacy Dashboard           More Info             Recommended Stories                                                            "
+"Q7-A-058","cited by a handoff proposal","Q7","throughput / GLOBAL / Cu ECP plating system for TSV: ACM Ultra ECP 3d (300mm)","Maximum configuration per system, 300mm: up to 8 plating chambers, up to 3 load ports, up to 2 cleaning chambers, up to 2 pre-wet chambers (no wafers/hour stated)","8","1.0","8.0","8.0","plating chambers per tool (max)","2026-10-15","System for 300mm wafers Up to 3 load ports Up to 8 plating chambers Up to 2 cleaning chambers Up to 2 pre-wet chambers","","","A","","","S-5f5a070a8e","Plating System - Ultra ECP 3d (ACM Research product page)","https://www.acmr.com/electrochemical-plating/ultra-ecp-3d/","raw/sources/S-5f5a070a8e","build/source_text/S-5f5a070a8e-7bcd8f3c31-v3.txt","exact","archived source (live capture)","red with ACM’s exclusive Multi-Anode Partial Plating function, which allows the deposition of the copper metal layer on via structures of 3D TSVs and 2.5D interposers, and is compatible with aspect ratios of 10:1 and beyond. ACM has numerous patents, awarded and pending, in many areas of plating technology—such as vacuum pre-wet, multizone anodes for superior uniformity control, rubber-seal plating chucks for superior sealing, partial pulse plating for pattern structure filling, etc. Main Benefits Partial pulse plating technology Independent module design Compatible with high aspect ratio via High throughput and uptime Lower cost of consumables of cost of operation Features & Specifications System for 300mm wafers Up to 3 load ports Up to 8 plating chambers Up to 2 cleaning chambers Up to 2 pre-wet chambers Plating uniformity: WIWNU < 3% WTWNU < 2% Contact Us Looking for spare parts and customer support for your ACM Research Systems? Let’s Connect © 2026 ACM Research, Inc.. All rights reserved |  Privacy Policy  |  Terms of Use         Industries IC and Compound Semi Manufacturing Semiconductor Manufacturing Compound Semi Manufacturing Wafer-Level Packaging Panel Level Packaging Wafer Manufacturing and Reclaim Tools & Processes Wet Processing Electrochemical Plating Thermal Deposition Processing Track Plasma Enhanced CVD Stress-free Polishing Customer Support Contact Support Company Careers Blogs and Articles Senior Management Board of Directors ESG Reports Tech Papers Investors News and Event"
+"Q7-A-111","cited by a handoff proposal","Q7","throughput / GLOBAL / Fine-pitch Cu-Cu die-to-wafer thermal compression bonding (two-stage: tack then batch anneal), research demonstrator","Demonstrated D2W Cu-Cu TCB throughput: aggregate bonding time ~11.5 s/die for a 2,500-die wafer, i.e. >300 units/hour; paper claims potential up to 1,100 UPH. Die tack step: 10 s/die at 120 C. Research demonstrator, not a production tool, not HBM TC-NCF","","300.0","","1100.0","UPH (dies per hour)","2023","throughput of > 300 units-per-hour (UPH), with the potential to increase the throughput to 1100 UPH","","Abstract and Section II","C","","","S-e6f827a516","A High Throughput Two-Stage Die-to-Wafer Thermal Compression Bonding Scheme for Heterogeneous Integration (Sahoo, Ren, Iyer, UCLA; IEEE ECTC 2023, 10195559)","https://par.nsf.gov/servlets/purl/10546051","raw/sources/S-e6f827a516","build/source_text/S-e6f827a516-686ea68930-v3.txt","exact","research agent's saved excerpt","$+LJK7KURXJKSXW7ZR6WDJH'LHWR:DIHU
+7KHUPDO&RPSUHVVLRQ%RQGLQJ6FKHPHIRU
++HWHURJHQHRXV,QWHJUDWLRQ
+.UXWLNHVK6DKRR
+8QLYHUVLW\RI&DOLIRUQLD/RV$QJHOHV
+/RV$QJHOHV86$
+NUXWLNHVK#XFODHGX
++DR[LDQJ5HQ
+8QLYHUVLW\RI&DOLIRUQLD/RV$QJHOHV
+/RV$QJHOHV86$
+KDR[LDQJUHQ#XFODHGX
+6XEUDPDQLDQ6,\HU
+8QLYHUVLW\RI&DOLIRUQLD/RV$QJHOHV
+/RV$QJHOHV86$
+VVL\HU#XFODHGX
+
+$EVWUDFW²,Q WKLV ZRUN ZH GHPRQVWUDWH IRU WKH ILUVW WLPH D
+WZRVWDJHKLJKWKURXJKSXWILQHSLWFKGLHWRZDIHU&RSSHU&RSSHU
+&XWKHUPDOFRPSUHVVLRQERQGLQJ7&%WHFKQLTXHZKLFKKDVD
+WKURXJKSXWRI!XQLWVSHUKRXU83+ZLWKWKHSRWHQWLDOWR 
+LQFUHDVH WKH WKURXJKSXW WR  83+ :H KDYH RSWLPL]HG WKH
+ERQGLQJ IRU KLJK WKURXJKSXW KLJK RYHUOD\ DFFXUDF\ DQG ORZ
+FRQWDFWUHVLVWDQFHZLWKDGLHWRVXEVWUDWHEXPSSLWFKRI P
+H[WHQGLEOHWRaPSLWFK7KHDYHUDJHVKHDUIRUFHSHU[PP 
+GLH DIWHU KLJK WKURXJKSXW 7&% LV !  1 7KH DYHUDJH VSHFLILF
+FRQWDFW UHVLVWDQFH RI WKH &X&X"

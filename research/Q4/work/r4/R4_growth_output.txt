@@ -1,0 +1,70 @@
+
+Mix-weighted H100e per chip shipped (units, H100e from Epoch rows, R4-047):
+  Huawei 2024: 450k units, 180k H100e -> 0.400 per chip (centre 2024.5)
+  Huawei 2025: 800k units, 528k H100e -> 0.660 per chip (centre 2025.5)
+  Huawei 2026: 566k units, 407k H100e -> 0.719 per chip (centre 2026.25)
+  Nvidia all 2022: 835k units, 290k H100e -> 0.347 per chip (centre 2022.5)
+  Nvidia all 2023: 1294k units, 1098k H100e -> 0.849 per chip (centre 2023.5)
+  Nvidia all 2024: 3838k units, 3329k H100e -> 0.867 per chip (centre 2024.5)
+  Nvidia all 2025: 4458k units, 8920k H100e -> 2.001 per chip (centre 2025.5)
+  Nvidia all 2026: 3387k units, 8515k H100e -> 2.514 per chip (centre 2026.375)
+  Nvidia China-spec 2022: 28k units, 9k H100e -> 0.315 per chip (centre 2022.5)
+  Nvidia China-spec 2023: 209k units, 145k H100e -> 0.694 per chip (centre 2023.5)
+  Nvidia China-spec 2024: 958k units, 143k H100e -> 0.149 per chip (centre 2024.5)
+  Nvidia China-spec 2025: 531k units, 79k H100e -> 0.149 per chip (centre 2025.5)
+
+Measured effective performance (R4-012, R4-013, R4-015, R4-040, R4-041):
+  CloudMatrix-Infer decode per NPU / SGLang H100 per GPU = 0.895
+  prefill default = 0.899; perfect-EPLB = 0.902
+  peak 8-bit ratio 910C/H100 = 0.760 -> measured/peak = 1.18x
+  Pangu Ultra 52% on 8,192 NPU (910B-class, BF16 peak 313-400, central 336): effective 163/175/208 TFLOPS per NPU vs Llama-3 H100 425 -> ratio 0.38/0.41/0.49
+  Pangu Ultra MoE 30% on 6K NPU: effective 94/101/120 TFLOPS per NPU vs Llama-3 H100 425 -> ratio 0.22/0.24/0.28
+  vs reported 60% of H100 inference (DeepSeek via TrendForce, R4-024, grade D): CloudMatrix self-measure 0.89
+  Atlas 900 A3 SuperPoD 300 PFLOPS/384 = 781 TFLOPS per package (precision unstated, R4-005)
+
+Growth steps (compound rate per quarter):
+  Nvidia generation step             | dense BF16/FP16 per GPU                              | Tesla V100 SXM2            -> A100 80GB SXM                | q=11.00 ratio=  2.50 rate=   8.7%
+  Nvidia generation step             | dense BF16/FP16 per GPU                              | A100 80GB SXM              -> H100 SXM 80GB                | q=10.00 ratio=  3.17 rate=  12.2%
+  Nvidia generation step             | dense BF16/FP16 per GPU                              | H100 SXM 80GB              -> B200 (HGX, per GPU)          | q= 7.00 ratio=  2.27 rate=  12.5%
+  Nvidia generation step             | dense BF16/FP16 per GPU                              | B200 (HGX, per GPU)        -> Rubin (Vera Rubin NVL72, per | q= 7.00 ratio=  1.78 rate=   8.6%
+  Nvidia generation step             | max 8-bit dense per GPU (FP8; INT8 for A100)         | A100 80GB SXM              -> H100 SXM 80GB                | q=10.00 ratio=  3.17 rate=  12.2%
+  Nvidia generation step             | max 8-bit dense per GPU (FP8; INT8 for A100)         | H100 SXM 80GB              -> B200 (HGX, per GPU)          | q= 7.00 ratio=  2.27 rate=  12.4%
+  Nvidia generation step             | max 8-bit dense per GPU (FP8; INT8 for A100)         | B200 (HGX, per GPU)        -> Rubin (Vera Rubin NVL72, per | q= 7.00 ratio=  3.89 rate=  21.4%
+  Nvidia generation step             | max 8-bit, Epoch rating for B200 (5,000)             | H100 SXM                   -> B200 (Epoch 5,000)           | q= 7.00 ratio=  2.53 rate=  14.2%
+  Nvidia long run                    | dense BF16/FP16 per GPU                              | Tesla V100                 -> Rubin                        | q=35.00 ratio= 32.00 rate=  10.4%
+  Nvidia measured                    | MLPerf Training per-accelerator, max over workloads  | A100                       -> H100 SXM                     | q=10.00 ratio=  3.10 rate=  12.0%
+  Nvidia measured                    | MLPerf Training v5.0 Llama 3.1 405B @512 GPUs (inver | H100/Hopper                -> Blackwell                    | q= 7.00 ratio=  2.22 rate=  12.1%
+  Ascend history                     | dense BF16/FP16 per package                          | 910 (2019, 256)            -> 910B (central 336)           | q=18.50 ratio=  1.31 rate=   1.5%
+  Ascend history                     | dense BF16/FP16 per package                          | 910B (336)                 -> 910C (752)                   | q= 4.00 ratio=  2.24 rate=  22.3%
+  Ascend history                     | dense BF16/FP16 per package: 910B low (280) to 910C  | 910B (280)                 -> 910C (800)                   | q= 4.00 ratio=  2.86 rate=  30.0%
+  Ascend history                     | dense BF16/FP16 per package: 910B high (400) to 910C | 910B (400)                 -> 910C (750)                   | q= 4.00 ratio=  1.88 rate=  17.0%
+  Ascend history                     | dense BF16/FP16 PER DIE (910C = 2 dies)              | 910B (336, 1 die)          -> 910C (376 per die)           | q= 4.00 ratio=  1.12 rate=   2.9%
+  Ascend history                     | 8-bit dense (INT8) per package = Epoch H100e         | 910B (0.34)                -> 910C (0.77)                  | q= 4.00 ratio=  2.27 rate=  22.7%
+  Ascend history                     | dense BF16 per package                               | 910C (752)                 -> 950DT/PR (486)               | q= 3.50 ratio=  0.65 rate= -11.7%
+  Ascend history                     | max 8-bit dense per package (INT8 910C -> FP8 950PR) | 910C (1504 INT8)           -> 950PR (1000 FP8)             | q= 3.50 ratio=  0.67 rate= -11.0%
+  Ascend history                     | per package, any format Huawei markets (910C FP16 75 | 910C                       -> 950PR                        | q= 3.50 ratio=  2.66 rate=  32.2%
+  Ascend roadmap (HC2025 dates)      | FP8 per chip                                         | 950PR (Q1 2026)            -> 960 (Q4 2027)                | q= 7.00 ratio=  2.00 rate=  10.4%
+  Ascend roadmap (HC2025 dates)      | FP8 per chip                                         | 960 (Q4 2027)              -> 970 (Q4 2028)                | q= 4.00 ratio=  2.00 rate=  18.9%
+  Ascend roadmap (HC2025 dates)      | FP8 per chip                                         | 950PR (Q1 2026)            -> 970 (Q4 2028)                | q=11.00 ratio=  4.00 rate=  13.4%
+  Ascend roadmap (HC2026 dates)      | FP8 per chip                                         | 950PR (Q1 2026)            -> 960DT (Q1 2027)              | q= 4.00 ratio=  2.00 rate=  18.9%
+  Ascend roadmap (HC2026 dates)      | FP8 per chip                                         | 960DT (Q1 2027)            -> 970 (Q4 2028)                | q= 7.00 ratio=  2.00 rate=  10.4%
+  Ascend roadmap (HC2026 dates)      | FP8 per chip, if 'doubling' holds to 980             | 950PR (Q1 2026)            -> 980 (Q4 2029, 8 PF assumed)  | q=15.00 ratio=  8.00 rate=  14.9%
+  Ascend roadmap (Epoch FP4)         | FP4 per chip                                         | 950 (2 PF, Q1 2026)        -> 970 (14 PF, Q4 2028)         | q=11.00 ratio=  7.00 rate=  19.4%
+  Ascend roadmap (Epoch FP4)         | FP4 per chip                                         | 950 (2 PF, Q1 2026)        -> 980 (28 PF, Q4 2029)         | q=15.00 ratio= 14.00 rate=  19.2%
+  Ascend roadmap (Epoch FP4)         | FP4 per chip                                         | 950DT (2 PF, Q4 2026)      -> 980 (28 PF, Q4 2029)         | q=12.00 ratio= 14.00 rate=  24.6%
+  Ascend roadmap (Epoch FP4)         | FP4 per chip                                         | 950PR (2 PF, Epoch volume  -> 980 (28 PF, mid-2029)        | q=12.00 ratio= 14.00 rate=  24.6%
+  Ascend 910B to roadmap             | max 8-bit per package (H100e)                        | 910B (0.34, 2024 vol.)     -> 960DT (1.01, Q1 2027)        | q=10.50 ratio=  2.97 rate=  10.9%
+  Ascend 910B to roadmap             | max 8-bit per package (H100e)                        | 910B (0.34, 2024 vol.)     -> 970 (2.02, Q4 2028)          | q=17.50 ratio=  5.95 rate=  10.7%
+  Ascend 910B to roadmap             | max 8-bit per package (H100e)                        | 910C (0.76, 2025 vol.)     -> 970 (2.02, Q4 2028)          | q=13.50 ratio=  2.66 rate=   7.5%
+  Mix-weighted H100e per chip shippe | Huawei (Epoch rows)                                  | Huawei 2024                -> Huawei 2025                  | q= 4.00 ratio=  1.65 rate=  13.3%
+  Mix-weighted H100e per chip shippe | Huawei (Epoch rows)                                  | Huawei 2025                -> Huawei 2026                  | q= 3.00 ratio=  1.09 rate=   2.9%
+  Mix-weighted H100e per chip shippe | Nvidia all (Epoch rows)                              | Nvidia all 2022            -> Nvidia all 2023              | q= 4.00 ratio=  2.45 rate=  25.1%
+  Mix-weighted H100e per chip shippe | Nvidia all (Epoch rows)                              | Nvidia all 2023            -> Nvidia all 2024              | q= 4.00 ratio=  1.02 rate=   0.5%
+  Mix-weighted H100e per chip shippe | Nvidia all (Epoch rows)                              | Nvidia all 2024            -> Nvidia all 2025              | q= 4.00 ratio=  2.31 rate=  23.3%
+  Mix-weighted H100e per chip shippe | Nvidia all (Epoch rows)                              | Nvidia all 2025            -> Nvidia all 2026              | q= 3.50 ratio=  1.26 rate=   6.7%
+  Mix-weighted H100e per chip shippe | Nvidia China-spec (Epoch rows)                       | Nvidia China-spec 2022     -> Nvidia China-spec 2023       | q= 4.00 ratio=  2.20 rate=  21.8%
+  Mix-weighted H100e per chip shippe | Nvidia China-spec (Epoch rows)                       | Nvidia China-spec 2023     -> Nvidia China-spec 2024       | q= 4.00 ratio=  0.21 rate= -31.9%
+  Mix-weighted H100e per chip shippe | Nvidia China-spec (Epoch rows)                       | Nvidia China-spec 2024     -> Nvidia China-spec 2025       | q= 4.00 ratio=  1.00 rate=   0.0%
+  Mix-weighted H100e per chip shippe | Nvidia all (Epoch rows)                              | Nvidia all 2022            -> Nvidia all 2025              | q=12.00 ratio=  5.77 rate=  15.7%
+  Mix-weighted H100e per chip shippe | Huawei 2025 with Bernstein 350k/350k split           | Huawei 2024                -> Huawei 2025 (Bernstein split | q= 4.00 ratio=  1.39 rate=   8.5%
+  Mix-weighted H100e per chip shippe | Huawei 2025 with SemiAnalysis 152k/653k split        | Huawei 2024                -> Huawei 2025 (SemiAnalysis sp | q= 4.00 ratio=  1.72 rate=  14.6%

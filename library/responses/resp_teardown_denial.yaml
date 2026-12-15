@@ -1,0 +1,11 @@
+# D-RS-INT-A3-03: teardown under denial (D362, model.teardown: denial; lithowar's tdn_* cells). A service-cut
+# fade scenario's scanners are torn down for parts too, not only a bricked fleet's: the brick.teardown rows (rate_mult, lag_cut_q,
+# already_captured) applied per draw, scaled by the service cut's depth on the group. As a config flag it applies to the combo's
+# baseline and shocked runs alike; it acts only where a service cut exists. The certification readings are resp_teardown_denial_f / _s.
+id: resp_teardown_denial
+kind: response
+label: "Teardown under denial: service-cut scanners torn down for parts (main D362)"
+status: example
+sources: [D-RS-INT-A3-03, brick.teardown.rate_mult, brick.teardown.lag_cut_q, brick.teardown.already_captured]
+hits: {}
+model_flags: {teardown: denial}

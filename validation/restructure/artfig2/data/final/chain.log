@@ -1,0 +1,164 @@
+=== a2a4a7 18:36:21
+seed 1 (27 s)
+seed 2 (31 s)
+seed 3 (35 s)
+seed 4 (39 s)
+seed 5 (43 s)
+done 43
+=== a2a4a7 done 18:37:06
+=== a23 18:37:06
+parity 0
+seed 1 pkg_none median 8.45 (4 s)
+seed 1 usonly_none median 1.78 (4 s)
+seed 1 pkg_mix median 1.71 (5 s)
+seed 1 usonly_mix median 0.90 (5 s)
+seed 2 pkg_none median 8.31 (6 s)
+seed 2 usonly_none median 1.80 (7 s)
+seed 2 pkg_mix median 1.71 (7 s)
+seed 2 usonly_mix median 0.89 (7 s)
+seed 3 pkg_none median 8.45 (9 s)
+seed 3 usonly_none median 1.84 (9 s)
+seed 3 pkg_mix median 1.67 (9 s)
+seed 3 usonly_mix median 0.89 (10 s)
+seed 4 pkg_none median 8.66 (11 s)
+seed 4 usonly_none median 1.80 (12 s)
+seed 4 pkg_mix median 1.69 (12 s)
+seed 4 usonly_mix median 0.89 (12 s)
+seed 5 pkg_none median 8.39 (14 s)
+seed 5 usonly_none median 1.76 (14 s)
+seed 5 pkg_mix median 1.65 (14 s)
+seed 5 usonly_mix median 0.87 (15 s)
+done 15
+=== a23 done 18:37:22
+=== a27 18:37:22
+parity 0
+seed 1 goods median 1.90 (4 s)
+seed 1 goods_parts median 4.51 (4 s)
+seed 1 all median 7.42 (4 s)
+seed 1 all_svcpod median 10.65 (4 s)
+seed 2 goods median 1.97 (6 s)
+seed 2 goods_parts median 4.50 (6 s)
+seed 2 all median 7.34 (6 s)
+seed 2 all_svcpod median 10.65 (6 s)
+seed 3 goods median 1.92 (8 s)
+seed 3 goods_parts median 4.46 (8 s)
+seed 3 all median 7.35 (8 s)
+seed 3 all_svcpod median 10.64 (8 s)
+seed 4 goods median 1.93 (10 s)
+seed 4 goods_parts median 4.68 (10 s)
+seed 4 all median 7.61 (10 s)
+seed 4 all_svcpod median 10.86 (10 s)
+seed 5 goods median 1.96 (12 s)
+seed 5 goods_parts median 4.47 (12 s)
+seed 5 all median 7.41 (12 s)
+seed 5 all_svcpod median 10.65 (12 s)
+done 12
+=== a27 done 18:37:35
+=== a23t 18:37:35
+seed 1 (4 s)
+seed 2 (5 s)
+seed 3 (7 s)
+seed 4 (8 s)
+seed 5 (10 s)
+done 10
+=== a23t done 18:37:45
+=== fill 18:37:45
+seed 1 none
+seed 1 floor
+seed 1 mix
+seed 1 full
+seed 2 none
+seed 2 floor
+seed 2 mix
+seed 2 full
+seed 3 none
+seed 3 floor
+seed 3 mix
+seed 3 full
+seed 4 none
+seed 4 floor
+seed 4 mix
+seed 4 full
+seed 5 none
+seed 5 floor
+seed 5 mix
+seed 5 full
+done 22
+=== fill done 18:38:08
+=== a56 18:38:08
+headline 11s
+fade_all 17s
+fade_none 24s
+parts_dry 31s
+done {'parity_chip_rate_max_abs_diff_seed1': 0.0, 'parity_chip_rate_max_abs_diff_seed2': 0.0, 'parity_chip_rate_max_abs_diff_seed3': 0.0, 'parity_chip_rate_max_abs_diff_seed4': 0.0, 'parity_chip_rate_max_abs_diff_seed5': 0.0, 'cut_quarter_counts': {'2027Q3': 2484, '2027Q4': 2542, '2028Q1': 2535, '2028Q2': 2439}, 'policy': 'ndaa_fy27_final', 'seeds': [1, 2, 3, 4, 5], 'n_per_seed': 2000, 'n': 10000, 'states': {'headline': {}, 'fade_all': {'fade_form': 'reach', 'cal_reach_F': 'all', 'cal_reach_O': 'all'}, 'fade_none': {'fade_form': 'reach', 'cal_reach_F': 'none', 'cal_reach_O': 'none'}, 'parts_dry': {'fade_form': 'reach', 'parts_supply': 'dry'}}, 'decision': 'D-RS-ARTFIG2-01', 'git_head': 'c076997f', 'seconds': 31}
+=== a56 done 18:38:39
+=== a16 18:38:39
+base run 9s  y p05/p50/p95 [ 2.96  8.43 15.57]
+variance shares 56s
+voi 194s
+pinned etch.headroom 205s
+pinned scenario.cut_effectiveness.part 216s
+pinned ndaa10323.service_denial 227s
+pinned scenario.cut_start_q 239s
+pinned litho.resist.delta_q 249s
+pinned sample.china_soften.factor 260s
+pinned litho.light_src.delta_q 269s
+pinned etch.sic_ring.alpha 279s
+pinned svc.scanner.diagnostics.recal 289s
+pinned hbm_metro.service_loss 299s
+pinned etch.esc.delta_q 309s
+pinned hbm_tsv.service_loss 319s
+pinned litho.resist.alpha 329s
+pinned hbm_metro.sensor_module.r_keep 339s
+pinned hbm_thin.wheel_blade.alpha 349s
+pinned service.etch.cover_growth_q 359s
+pinned fade.discrete.process.fix_inhouse 369s
+pinned svc.scanner.handling.recal 378s
+pinned takeover.local_cover 387s
+pinned litho.beta 396s
+pinned track.delta_tool_q 405s
+pinned etch.rf_gen.r_keep 414s
+pinned litho.stage_optics.r_keep 423s
+pinned svc.etch.software.recal 432s
+pinned litho.alpha_tool 442s
+pinned hbm_tsv.delta_tool_q 451s
+pinned litho.gen_spares.r_keep 460s
+pinned service.hbm.cover 469s
+pinned hbm_depo.depo_kit.alpha 478s
+pinned etch.rf_gen.alpha 487s
+pinned etch.delta_tool_q 496s
+pinned takeover.re_spares_ramp_q 508s
+pinned svc.scanner.immersion.recal 518s
+pinned litho.light_src.r_keep 528s
+pinned service.hbm.cover_growth_q 537s
+pinned litho.resist.dom_share_end 547s
+pinned takeover.re_spares_lag_q 556s
+pinned track.alpha_tool 565s
+pinned hbm_metro.alpha_tool 576s
+pinned svc.scanner.sensors.recal 585s
+pinned service.scanner.cover_max 594s
+pinned svc.scanner.lens.recal 603s
+pinned etch.rf_gen.delta_q 613s
+pinned hbm_thin.wheel_blade.delta_q 622s
+pinned hbm_depo.delta_tool_q 631s
+pinned svc.scanner.calibration.recal 640s
+pinned svc.scanner.bandwidth.recal 649s
+pinned hbm_metro.sensor_module.alpha 658s
+pinned etch.alpha_tool 667s
+pinned litho.delta_tool_q 676s
+pinned litho.gen_spares.delta_q 685s
+pinned svc.etch.rf.recal 694s
+pinned litho.light_src.alpha 703s
+pinned hbm_thin.service_loss 712s
+pinned etch.esc.r_keep 721s
+pinned litho.dom_jp_part.r_keep 730s
+pinned etch.service_loss 739s
+pinned hbm_bond.delta_tool_q 748s
+pinned hbm_bond.bond_head.delta_q 757s
+pinned scenario.cut_effectiveness.service 766s
+pinned scenario.cut_effectiveness.tool 775s
+pinned hbm.headroom 784s
+pinned conv.chip_growth_q 793s
+done 793
+=== a16 done 18:51:52
+ALLDONE

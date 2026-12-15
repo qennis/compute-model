@@ -1,0 +1,397 @@
+diff --git a/model/bchina.py b/model/bchina.py
+index e6112b3..9a6748b 100644
+--- a/model/bchina.py
++++ b/model/bchina.py
+@@ -808,6 +808,14 @@ class _Cuts:
+             self._memo[key] = svc_reach.factors(self.p, self.cfg, lever)
+         return self._memo[key]
+ 
++    def floor_on(self, kind, lever):
++        """china.simulate's floor_on: model.imposed_leak_floor (block LU) reaches this kind of this lever."""
++        return f"leak_floor:{lever}" in self.c_A and (kind == "tool" or self.c_A.get(f"leak_floor_cover:{lever}") == "all")
++
++    def floored(self, through, lever, imposed, run):
++        """china.simulate's floored: what gets through is at least the floor row x (1 - run) in the imposed steps."""
++        return np.maximum(through, np.where(imposed, self.val(self.c_A[f"leak_floor:{lever}"]) * (1.0 - run), 0.0))
++
+     def bite(self, kind, lever=None):
+         key = ("bite", kind, lever)
+         if key in self._memo:
+@@ -823,9 +831,22 @@ class _Cuts:
+             since = np.where(r, np.maximum(0, np.cumsum(r, axis=1) - 1), np.maximum(0, np.cumsum(on, axis=1) - 1)) * dt
+             leak = np.where(imp | r, li, lm)
+             how = ally_leak_class(self.cfg, c_A, kind, lever)
++            step = self.cfg["model"].get("leak_runoff", "exponential") == "step"
++
++            def run():      # china.simulate's run: the window's share of the step, or the exponential run-off
++                if step:
++                    dw = c_A[f"leak_window_q:{lever}"] if f"leak_window_q:{lever}" in c_A else c_A.get("leak_window_q")
++                    return np.clip((self.val(dw, np.inf) - since) / dt, 0.0, 1.0)
++                dq = c_A[f"leak_decay_q:{lever}"] if f"leak_decay_q:{lever}" in c_A else c_A.get("leak_decay_q")
++                return np.exp(-since / _max(self.val(dq, 1e9), EPS))
+             if how is not None:     # china.simulate's ally_leak_scope (MT2, FE7-3)
+                 res = (1.0 if how == "none" else self.bite0(kind)) * np.ones((N, T)) * self.relief_of(kind, lever)
+-            elif self.cfg["model"].get("leak_runoff", "exponential") == "step":       # china.simulate's leak_runoff (D-HC-13)
++                if self.floor_on(kind, lever):      # imposed_leak_floor_cover all (block LU): from the lever's start, no window
++                    res = (1 - self.floored(1 - (1.0 if how == "none" else self.bite0(kind)) * np.ones((N, T)), lever, imp | r, 0.0)) * self.relief_of(kind, lever)
++            elif self.floor_on(kind, lever):        # model.imposed_leak_floor (block LU)
++                ru = run()
++                res = (1 - self.floored(leak * ru, lever, imp | r, ru)) * self.relief_of(kind, lever)
++            elif step:       # china.simulate's leak_runoff (D-HC-13)
+                 dw = c_A[f"leak_window_q:{lever}"] if f"leak_window_q:{lever}" in c_A else c_A.get("leak_window_q")   # None: no run-off
+                 res = (1 - leak * np.clip((self.val(dw, np.inf) - since) / dt, 0.0, 1.0)) * self.relief_of(kind, lever)
+             else:
+diff --git a/model/cert.py b/model/cert.py
+index 728ca92..2faafdc 100644
+--- a/model/cert.py
++++ b/model/cert.py
+@@ -44,6 +44,23 @@ a mirror scenario with Japan's lever on and no JPX key of its own gets JPX with
+ Japan's certification route, timing, leakage, folds and easing. companion (variant resist_companion, the rule before): resist only in
+ the companion scenarios that set JPX themselves.
+ 
++model.leak_rows (block LU, notes 023/024; Quinn's request): value (default) or units, the basis on which the rows read from the Dutch
++1980i licensing record (China-reported Dutch-origin lithography imports after the licence requirement of 7 Sep 2024) are set. units
++reads <row>.leak_units in place of each such row: C-A's own NL row (ally.leakage_ca.NL, which KR and SG follow) and the C-B floor
++row below. Japan's C-A row is not from that record and is read as it is.
++
++model.imposed_leak_floor (block LU, notes 024 and 073; the review's ADJ-06, imposed_leak_floor): off (default) or on. on: on the C-B
++route (imposed:L set by this switch), the case where the ally licenses case by case under the US-required rule, as the Netherlands has
++licensed the 1980i since September 2024: once the grandfather window has run off, the share of the lever's cut that still reaches
++China does not fall below the lever's floor row (china.simulate's floored: at least floor x (1 - the window's share of the step), in
++the imposed steps; inside the window the imposed leak governs as before). Rows (FLOOR_ROWS): NL ally.leak_floor_cb.NL (the 1980i
++record), JP ally.leak_floor_cb.JP (Japan's own record, as ally.leakage_ca.JP), KR and SG a copy of NL's (as CA_LEAK). JPX (resist)
++gets no floor: under ally_leak_scope part it is a part and takes the class row. imposed_leak_floor_scope: all (default) every lever
++above, NL the Dutch lever only. imposed_leak_floor_cover: tools (default), the floor reaches tool deliveries only (parts and servicing
++keep their class rows under ally_leak_scope part); all, parts and servicing too, floored from the lever's start (they have no window
++under that scope): Dutch-style licensing of everything (B17-031-g1), the C-B analogue of C-A's own row. off: no key is set, so every
++number is as before.
++
+ `allied_layer(cfg, ally, c_A)` is the interface the servicing reach (block SVC) reads to pick its allied-tool column.
+ """
+ from __future__ import annotations
+@@ -63,6 +80,9 @@ RULE_Q_TEXT = {"SA6691": {"C-B-fast": "cert.rule_q.fast.SA6691", "C-B-partial":
+ APA_TEXT = {"SA6691": "t.apa_overlay.SA6691"}
+ CA_LEAK = {"NL": "ally.leakage_ca.NL", "JP": "ally.leakage_ca.JP", "KR": "ally.leakage_ca.NL", "SG": "ally.leakage_ca.NL",
+            "JPX": "ally.leakage_ca.JP"}   # C-A own
++FLOOR_ROWS = {"NL": "ally.leak_floor_cb.NL", "JP": "ally.leak_floor_cb.JP", "KR": "ally.leak_floor_cb.NL",
++              "SG": "ally.leak_floor_cb.NL"}     # model.imposed_leak_floor (block LU): KR and SG copy NL's row, as CA_LEAK does
++UNITS_ROWS = ("ally.leakage_ca.NL", "ally.leak_floor_cb.NL")   # model.leak_rows units: the 1980i record's rows, read as <row>.leak_units
+ LAYER = {"C-A": "C-A", "C-B-fast": "C-B", "C-B-slow": "C-B", "C-B-partial": "C-B", "C-none": "C-none", LEGACY: LEGACY}
+ 
+ 
+@@ -118,6 +138,46 @@ def ca_layer(cfg) -> str:
+     return s
+ 
+ 
++def leak_rows(cfg) -> str:
++    """model.leak_rows: value (default) or units (block LU)."""
++    s = cfg["model"].get("leak_rows", "value")
++    if s not in ("value", "units"):
++        raise ValueError(f"model.leak_rows: unknown setting {s!r} (value or units)")
++    return s
++
++
++def row_of(cfg, row: str) -> str:
++    """A row as model.leak_rows reads it: <row>.leak_units under units for the rows set on the 1980i record, else the row."""
++    return f"{row}.leak_units" if row in UNITS_ROWS and leak_rows(cfg) == "units" else row
++
++
++def floor_setting(cfg) -> str:
++    """model.imposed_leak_floor as a string (YAML reads a bare off / on as a boolean)."""
++    s = cfg["model"].get("imposed_leak_floor", "off")
++    return ("on" if s else "off") if isinstance(s, bool) else s
++
++
++def leak_floor(cfg, lever) -> str | None:
++    """model.imposed_leak_floor (block LU): the floor row a C-B lever reads, or None (off, outside the scope, or no row: JPX)."""
++    s = floor_setting(cfg)
++    if s not in ("off", "on"):
++        raise ValueError(f"model.imposed_leak_floor: unknown setting {s!r} (off or on)")
++    scope = cfg["model"].get("imposed_leak_floor_scope", "all")
++    if scope not in ("all", "NL"):
++        raise ValueError(f"model.imposed_leak_floor_scope: unknown setting {scope!r} (all or NL)")
++    if s == "off" or lever not in FLOOR_ROWS or (scope == "NL" and lever != "NL"):
++        return None
++    return row_of(cfg, FLOOR_ROWS[lever])
++
++
++def floor_cover(cfg) -> str:
++    """model.imposed_leak_floor_cover: tools (default) or all (block LU)."""
++    s = cfg["model"].get("imposed_leak_floor_cover", "tools")
++    if s not in ("tools", "all"):
++        raise ValueError(f"model.imposed_leak_floor_cover: unknown setting {s!r} (tools or all)")
++    return s
++
++
+ def _switched(c_A, lever):
+     fixed = [x for x in str(c_A.get("cert_fixed", "")).split(",") if x]
+     return bool(c_A.get(lever)) and f"leak:{lever}" in c_A and not c_A.get(f"imposed:{lever}") and lever not in fixed
+@@ -171,7 +231,7 @@ def apply(c_A, cfg):
+             for k in (f"reimpose_q:{L}", f"reimpose_u:{L}", f"reimpose_prob:{L}"):
+                 out.pop(k, None)
+             if ca_layer(cfg) == "own":      # case-by-case licensing kept: C-A's own leakage, no run-off
+-                out[f"leak:{L}"] = CA_LEAK[L]
++                out[f"leak:{L}"] = row_of(cfg, CA_LEAK[L])
+                 out[f"leak_decay_q:{L}"] = None
+                 out[f"leak_window_q:{L}"] = None     # model.leak_runoff step (hill-climb D-HC-13): no window either
+         if s == "C-none":
+@@ -179,6 +239,10 @@ def apply(c_A, cfg):
+         elif s != "C-A":
+             out[f"imposed:{L}"] = True
+             out[f"lag:{L}"] = rule_rows(cfg, s)
++            if leak_floor(cfg, L) is not None:      # model.imposed_leak_floor on (block LU): case-by-case licensing after the window
++                out[f"leak_floor:{L}"] = leak_floor(cfg, L)
++                if floor_cover(cfg) == "all":
++                    out[f"leak_floor_cover:{L}"] = "all"
+             if s == "C-B-partial" and f"ease_q:{L}" not in out:
+                 out[f"ease_q:{L}"] = f"{rule_rows(cfg, s)}+cert.modify_q"
+                 out[f"ease_goods:{L}"] = "cert.modify_relief"
+diff --git a/model/china.py b/model/china.py
+index e9781c2..05fd070 100644
+--- a/model/china.py
++++ b/model/china.py
+@@ -1553,6 +1553,15 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
+         if lever not in reach_f:
+             reach_f[lever] = svc_reach.factors(p, cfg, lever)
+         return reach_f[lever]
++    def floor_on(kind, lever):
++        # model.imposed_leak_floor (block LU; model/cert.py): whether the lever carries a floor that reaches this kind (tools always;
++        # parts and servicing too under imposed_leak_floor_cover all). No key (the default): never.
++        return f"leak_floor:{lever}" in c_A and (kind == "tool" or c_A.get(f"leak_floor_cover:{lever}") == "all")
++    def floored(through, lever, imposed, run):
++        # the floor phases in as the start leakage runs off (run: the grandfather window's share of the step, or the exponential
++        # run-off): what still gets through is at least the floor row x (1 - run), in the imposed steps; inside the window the
++        # imposed leak governs as before.
++        return np.maximum(through, np.where(imposed, val(c_A[f"leak_floor:{lever}"]) * (1.0 - run), 0.0))
+     def bite(kind, lever=None):
+         if f"leak:{lever}" in c_A:
+             # Phase 5 (A5): imposed controls are a leakage too, drawn higher: leak + leak_extra x (1 - leak), with the same run-off.
+@@ -1572,12 +1581,26 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
+             # leak_window_q:<lever> / leak_decay_q:<lever> (hill-climb D-HC-02, model/cert.py: C-A's own rows) in place of the
+             # scenario's leak_window_q / leak_decay_q; None (or no key): no run-off
+             how = ally_leak_class(cfg, c_A, kind, lever)
++            step = cfg["model"].get("leak_runoff", "exponential") == "step"
++            def run():          # the share of the start leakage still running: the window's share of the step, or exp(-t / decay)
++                if step:
++                    dw = c_A[f"leak_window_q:{lever}"] if f"leak_window_q:{lever}" in c_A else c_A.get("leak_window_q")
++                    return np.clip((val(dw, np.inf) - since) / dt, 0.0, 1.0)
++                dq = c_A[f"leak_decay_q:{lever}"] if f"leak_decay_q:{lever}" in c_A else c_A.get("leak_decay_q")
++                return np.exp(-since / max(val(dq, 1e9), EPS))
+             if how is not None:
+                 # ally_leak_scope (hill-climb MT2, FE7-3): the lever's leak row and its window are a tool-delivery episode (the 2023
+                 # Dutch grandfather window). service: servicing bites in full from the lever's start; class: parts and servicing at
+                 # the US lever's class rows (bite0 under leak_scope class). The 3(c)(3) or own-law reach factor below, as before.
+                 res = (1.0 if how == "none" else bite0(kind)) * np.ones(T) * relief_of(kind, lever)
+-            elif cfg["model"].get("leak_runoff", "exponential") == "step":
++                if floor_on(kind, lever):
++                    # imposed_leak_floor_cover all (block LU): parts and servicing licensed case by case as well, floored from the
++                    # lever's start (they have no grandfather window under this scope), as C-A's own row covers goods and servicing
++                    res = (1 - floored(1 - (1.0 if how == "none" else bite0(kind)) * np.ones(T), lever, imp | r, 0.0)) * relief_of(kind, lever)
++            elif floor_on(kind, lever):
++                ru = run()
++                res = (1 - floored(leak * ru, lever, imp | r, ru)) * relief_of(kind, lever)
++            elif step:
+                 dw = c_A[f"leak_window_q:{lever}"] if f"leak_window_q:{lever}" in c_A else c_A.get("leak_window_q")
+                 res = (1 - leak * np.clip((val(dw, np.inf) - since) / dt, 0.0, 1.0)) * relief_of(kind, lever)
+             else:
+diff --git a/model/core.py b/model/core.py
+index 0934abb..5ecf6fe 100644
+--- a/model/core.py
++++ b/model/core.py
+@@ -330,6 +330,10 @@ def tied_rows(cfg):
+     # quantile (one uniform, comonotone), so a narrower list never names more in any draw (its range lies below: 0.3 | 0.5 | 0.7 against
+     # 0.6 | 0.8 | 0.95)
+     twins["west.named_share.narrow"] = "west.named_share"
++    # block LU (model/cert.py, model.leak_rows): each .leak_units twin shares its value row's quantile (one uniform, comonotone), so the
++    # variant's per-draw differences are at a common quantile and the units row never exceeds the value row where its range lies below
++    twins["ally.leakage_ca.NL.leak_units"] = "ally.leakage_ca.NL"
++    twins["ally.leak_floor_cb.NL.leak_units"] = "ally.leak_floor_cb.NL"
+     g = cfg.get("tc_depth_groups")
+     if not g or (cfg.get("model") or {}).get("tc_depth_draw", "fold") != "comonotonic":
+         return twins
+@@ -1129,6 +1133,20 @@ def unread_rows(cfg: dict, params: Iterable[str]) -> dict[str, str]:
+         out["ally.leakage.decay_q"] = "model.leak_runoff: step reads ally.leakage.window_q (the grandfather window) in its place"
+     else:
+         out["ally.leakage.window_q"] = "model.leak_runoff: exponential reads ally.leakage.decay_q"
++    # block LU (model/cert.py): the 1980i record's rows on the value basis (default) or as <row>.leak_units under model.leak_rows units;
++    # the C-B floor rows are read only under model.imposed_leak_floor on (NL's and its twin; JP's only under scope all)
++    units = m.get("leak_rows", "value") == "units"
++    floor = m.get("imposed_leak_floor", "off") not in ("off", False)
++    for row in ("ally.leakage_ca.NL", "ally.leak_floor_cb.NL"):
++        if units:
++            out[row] = f"model.leak_rows: units reads {row}.leak_units in its place"
++        else:
++            out[f"{row}.leak_units"] = f"model.leak_rows: value reads {row} (the value basis of the 1980i record)"
++    if not floor:
++        for row in ("ally.leak_floor_cb.NL", "ally.leak_floor_cb.NL.leak_units", "ally.leak_floor_cb.JP"):
++            out[row] = "model.imposed_leak_floor: off sets no floor after the window on the C-B route"
++    elif m.get("imposed_leak_floor_scope", "all") == "NL":
++        out["ally.leak_floor_cb.JP"] = "model.imposed_leak_floor_scope: NL floors the Dutch lever only"
+     # FIX-085 (review ADJ-52): sorted by row name; `params` is a set, so the insertion order above follows the hash seed
+     return {k: out[k] for k in sorted(out) if k in params}
+ 
+diff --git a/model/sides.py b/model/sides.py
+index bd99618..ba23c48 100644
+--- a/model/sides.py
++++ b/model/sides.py
+@@ -44,7 +44,7 @@ CHINA_ONLY = (
+     "china_pre_cut", "chip_growth_cut", "chip_imports", "compliant", "compliant_stock0", "consumable_cover", "coupling", "curve_ai", "curve_hbm", "curve_rest", "demand_response", "drift_combine", "drift_corr",
+     "eta_mode", "fleet_split", "foreign_fix", "front_end_split", "fu_threshold", "growth_basis", "growth_phase", "hbm_backend_pre_cut", "hbm_beta", "hbm_headroom", "hbm_import_pace",
+     "hbm_kr_sg", "hbm_vendors", "idle_kinds", "idle_pool", "idle_tools", "import_cut", "import_qual", "import_qual_scope", "import_rate",
+-    "import_shape", "imposed_service_row", "japan_items", "kappa_mode", "kr_sg_scenarios", "late_cert", "leak_runoff", "leak_scope", "leaky_cuts", "licensed_cap",
++    "import_shape", "imposed_leak_floor", "imposed_leak_floor_cover", "imposed_leak_floor_scope", "imposed_service_row", "japan_items", "kappa_mode", "kr_sg_scenarios", "late_cert", "leak_rows", "leak_runoff", "leak_scope", "leaky_cuts", "licensed_cap",
+     "licensed_cap_rise", "licensed_lift", "licensed_state", "litho_uptime_floor", "measures", "mem_basis", "mem_value", "memory_tiers", "near_need", "near_split", "nonfab", "nonfab_growth", "overlay_mode",
+     "power_stock", "process_node_x", "pullforward", "realloc_hbm_yield", "rent_fu_bound", "rented_rule", "rented_runoff", "rented_termination", "rented_wind_shape", "repair_mode", "resist",
+     "resist_reach", "response_cap", "rest_headroom", "retire_mode", "rf_ramp", "scanner_table", "service_fade", "service_local", "service_mode", "service_reach",
+diff --git a/tests/test_leak_floor.py b/tests/test_leak_floor.py
+new file mode 100644
+index 0000000..d284683
+--- /dev/null
++++ b/tests/test_leak_floor.py
+@@ -0,0 +1,146 @@
++"""Block LU (notes 023/024/027/072/073): model.leak_rows (value | units), model.imposed_leak_floor (off | on), its scope (all | NL) and
++cover (tools | all), and the comonotone .leak_units twins.
++
++Bars: (1) the defaults are bit-identical to the code before (no key is set, so no number moves: checked on the cert switch and on a
++small ensemble with the settings written out at their defaults; the 40-draw replication snapshot is the repo's own check);
++(2) the floor held at 0 is bit-identical to the floor off (max(x, 0) = x); (3) the switch's keys: C-B routes get leak_floor:<L> only
++when on, Japan reads its own row, KR and SG copy NL's, JPX gets none; C-A's own row reads <row>.leak_units under units for NL, KR and
++SG and not for JP; (4) the batch code equals the per-draw code bit for bit with the floor on (tools and all kinds, units, scope NL,
++exponential run-off, C-B-partial)."""
++import copy
++from pathlib import Path
++
++import numpy as np
++import pandas as pd
++import pytest
++import yaml
++
++from model import batch, cert, phase2
++from model.core import PARAM_COLUMNS, apply_overrides, load_params, make_grid, sample, sampling_args, tied_rows, unread_rows
++from model.scenarios import variant_cfg
++
++ROOT = Path(__file__).resolve().parents[1]
++ROWS = {"ally.leakage_ca.NL.leak_units": ("0.75", "0.8", "1.0"), "ally.leak_floor_cb.NL": ("0.85", "0.92", "1.0"),
++        "ally.leak_floor_cb.NL.leak_units": ("0.75", "0.8", "1.0"), "ally.leak_floor_cb.JP": ("0.2", "0.9", "1.0")}
++MIRROR = {"US": 1, "NL": 1, "JP": 1, "KR": 1, "SG": 1, "JPX": 1, "leak:NL": "ally.leakage.NL", "leak:JP": "ally.leakage.JP",
++          "leak:KR": "ally.leakage.KR", "leak:SG": "ally.leakage.KR", "leak:JPX": "ally.leakage.JP"}
++FLOORS = lambda out: {k: v for k, v in out.items() if k.startswith("leak_floor")}
++
++
++def _cfg(**model):
++    return {"model": {"cert_scenario": {"NL": "C-B-fast", "JP": "C-B-fast", "rest": "as_NL"}, "resist": "companion", **model}}
++
++
++def test_defaults_set_no_key():
++    for m in ({}, {"leak_rows": "value"}, {"imposed_leak_floor": "off"}, {"imposed_leak_floor": False},
++              {"imposed_leak_floor_cover": "all"}):
++        assert not FLOORS(cert.apply(dict(MIRROR), _cfg(**m)))
++    ca = cert.apply(dict(MIRROR), _cfg(cert_scenario="C-A", ca_layer="own"))
++    assert ca["leak:NL"] == "ally.leakage_ca.NL" and ca["leak:JP"] == "ally.leakage_ca.JP"
++
++
++def test_floor_keys_on_cb_only():
++    on = cert.apply(dict(MIRROR), _cfg(imposed_leak_floor="on"))
++    assert FLOORS(on) == {"leak_floor:NL": "ally.leak_floor_cb.NL", "leak_floor:JP": "ally.leak_floor_cb.JP",
++                          "leak_floor:KR": "ally.leak_floor_cb.NL", "leak_floor:SG": "ally.leak_floor_cb.NL"}     # no JPX
++    units = cert.apply(dict(MIRROR), _cfg(imposed_leak_floor=True, leak_rows="units"))
++    assert units["leak_floor:NL"] == units["leak_floor:KR"] == "ally.leak_floor_cb.NL.leak_units"
++    assert units["leak_floor:JP"] == "ally.leak_floor_cb.JP"
++    nl = cert.apply(dict(MIRROR), _cfg(imposed_leak_floor="on", imposed_leak_floor_scope="NL"))
++    assert list(FLOORS(nl)) == ["leak_floor:NL"]
++    allk = cert.apply(dict(MIRROR), _cfg(imposed_leak_floor="on", imposed_leak_floor_cover="all"))
++    assert {k for k in allk if k.startswith("leak_floor_cover:")} == {f"leak_floor_cover:{L}" for L in ("NL", "JP", "KR", "SG")}
++    for s in ("C-A", "C-none"):
++        assert not FLOORS(cert.apply(dict(MIRROR), _cfg(cert_scenario=s, imposed_leak_floor="on", ca_layer="own"))), s
++    for bad in ({"imposed_leak_floor": "sometimes"}, {"imposed_leak_floor": "on", "imposed_leak_floor_cover": "parts"},
++                {"imposed_leak_floor": "on", "imposed_leak_floor_scope": "JP"}, {"imposed_leak_floor": "on", "leak_rows": "tonnes"}):
++        with pytest.raises(ValueError):
++            cert.apply(dict(MIRROR), _cfg(**bad))
++
++
++def test_units_reads_ca_rows():
++    ca = cert.apply(dict(MIRROR), _cfg(cert_scenario="C-A", ca_layer="own", leak_rows="units"))
++    assert ca["leak:NL"] == ca["leak:KR"] == ca["leak:SG"] == "ally.leakage_ca.NL.leak_units"
++    assert ca["leak:JP"] == "ally.leakage_ca.JP"
++
++
++def test_unread_rows_and_ties():
++    names = list(ROWS) + ["ally.leakage_ca.NL"]
++    assert set(unread_rows({"model": {}}, names)) == {"ally.leakage_ca.NL.leak_units", "ally.leak_floor_cb.NL",
++                                                      "ally.leak_floor_cb.NL.leak_units", "ally.leak_floor_cb.JP"}
++    assert set(unread_rows({"model": {"imposed_leak_floor": "on", "leak_rows": "units"}}, names)) == {"ally.leakage_ca.NL", "ally.leak_floor_cb.NL"}
++    assert set(unread_rows({"model": {"imposed_leak_floor": "on", "imposed_leak_floor_scope": "NL"}}, names)) == \
++        {"ally.leakage_ca.NL.leak_units", "ally.leak_floor_cb.NL.leak_units", "ally.leak_floor_cb.JP"}
++    t = tied_rows({"model": {}})
++    assert t["ally.leakage_ca.NL.leak_units"] == "ally.leakage_ca.NL" and t["ally.leak_floor_cb.NL.leak_units"] == "ally.leak_floor_cb.NL"
++
++
++def _setup():
++    cfg = variant_cfg(yaml.safe_load(open(ROOT / "configs" / "toy.yaml")), "default")
++    cfg["stochastic"]["common"]["ally"]["up"] = list(cfg["stochastic"]["common"]["ally"]["up"]) + ["ally.leak_floor_cb.*"]
++    table0 = apply_overrides(load_params(ROOT / cfg["params_dir"]), cfg.get("overrides"))
++    return cfg, table0, make_grid(cfg["horizon"])
++
++
++def _table(table, floor=None):
++    new = [dict(param=k, block="leak_units", value_low=v[0], value_central=v[1], value_high=v[2], unit="share", placeholder="y",
++                ledger_id="", note="") for k, v in ROWS.items() if k not in table.index]
++    t = pd.concat([table, pd.DataFrame(new, columns=PARAM_COLUMNS).set_index("param")]) if new else table
++    return t if floor is None else apply_overrides(t, {r: floor for r in ("ally.leak_floor_cb.NL", "ally.leak_floor_cb.JP")})
++
++
++def _article(cfg, **extra):
++    c = copy.deepcopy(cfg)
++    c["model"].update(cfg["variants"]["ndaa_text_measures"], measures=[], **extra)
++    return c
++
++
++def _run(table, cfg, grid, extra):
++    c = _article(cfg, **extra)
++    pc = dict(c["phase6"]); pc["report"] = {"gap": [["M", "R0"], ["M-mix", "R0"]]}
++    c = dict(c, phase2=pc, stochastic=dict(c["stochastic"], draws=8))
++    _, _, stack, _ = phase2.ensemble(table, c, grid)
++    return {k: v["delay_china_installed"] for k, v in stack.items()}
++
++
++def test_units_twin_never_above_value():
++    cfg, table0, _ = _setup()
++    table = _table(table0)
++    names, X = sample(table, 400, 1, *sampling_args(cfg))
++    col = {k: j for j, k in enumerate(names)}
++    P = batch.values_batch(table, names, X)
++    for twin, row in (("ally.leakage_ca.NL.leak_units", "ally.leakage_ca.NL"), ("ally.leak_floor_cb.NL.leak_units", "ally.leak_floor_cb.NL")):
++        a, b = X[:, col[twin]], X[:, col[row]]
++        assert np.array_equal(np.argsort(a, kind="stable"), np.argsort(b, kind="stable")), twin     # one quantile: comonotone
++        assert (np.asarray(P[twin]) <= np.asarray(P[row]) + 1e-12).all(), twin
++
++
++@pytest.mark.slow
++def test_bars_small_ensemble():
++    cfg, table0, grid = _setup()
++    table = _table(table0)
++    base = _run(table0, cfg, grid, {})
++    same = _run(table, cfg, grid, {"leak_rows": "value", "imposed_leak_floor": "off"})      # bar 1 (new rows on their own streams)
++    zero = _run(_table(table0, 0), cfg, grid, {"imposed_leak_floor": "on", "imposed_leak_floor_cover": "all"})     # bar 2
++    on = _run(table, cfg, grid, {"imposed_leak_floor": "on"})
++    for k in base:
++        assert np.array_equal(base[k], same[k]) and np.array_equal(base[k], zero[k]), k
++    assert any(not np.array_equal(base[k], on[k]) for k in base)      # the floor is read
++
++
++@pytest.mark.parametrize("extra", [{"imposed_leak_floor": "on"},
++                                   {"imposed_leak_floor": "on", "imposed_leak_floor_cover": "all"},
++                                   {"imposed_leak_floor": "on", "leak_rows": "units", "imposed_leak_floor_scope": "NL"},
++                                   {"imposed_leak_floor": "on", "leak_runoff": "exponential", "imposed_leak_floor_cover": "all"},
++                                   {"imposed_leak_floor": "on", "cert_scenario": {"NL": "C-B-partial", "JP": "C-B-slow", "rest": "as_NL"}}])
++def test_batch_equals_per_draw(extra):
++    """bar 4: bchina (batch) against china (per draw), bit for bit, with the floor on (test_batch_china's _check)."""
++    from tests.test_batch_china import _check
++    cfg, table0, grid = _setup()
++    table = _table(table0)
++    c = dict(_article(cfg, **extra))
++    c["phase2"] = c["phase6"]
++    names, X = sample(table, 4, 17, *sampling_args(c))
++    P = batch.values_batch(table, names, X)
++    bad = _check(c, grid, P, ["M", "M-mix", "M-full"])
++    assert not bad, "\n".join(bad[:20])

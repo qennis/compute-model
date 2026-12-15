@@ -1,0 +1,11 @@
+# D-RS-INT-A3-03: resp_teardown_denial under the certification reading C-B-fast (fast: SA 6691's statutory timing for the (c)(3) rules), as lithowar's tdn_f.
+# The cert reading overrides the policy text's cert_scenario (as the lithowar items layer it); combine it only with a policy whose
+# own reading it is meant to replace.
+id: resp_teardown_denial_f
+kind: response
+label: "Teardown under denial, certification C-B-fast (lithowar tdn_f)"
+status: example
+base: resp_teardown_denial
+sources: [D-RS-INT-A3-03, D-HC-49]
+hits: {}
+model_flags: {cert_scenario: {NL: C-B-fast, JP: C-B-fast, rest: as_NL}}

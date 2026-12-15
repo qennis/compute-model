@@ -1,0 +1,7 @@
+this tree: done
+restructure/integration 62f36498: done
+                  run                                                flags  pairs  series  bytes_identical  draws this_tree                        reference        verdict
+default (chain pairs)                                                   {}     11     330              330   1000  62f36498 restructure/integration 62f36498 byte-identical
+             takeover                             {"fleet_takeover": true}      4     120              120   1000  62f36498 restructure/integration 62f36498 byte-identical
+ takeover_unlock_only  {"fleet_takeover": true, "takeover_legs": "unlock"}      4     120              120   1000  62f36498 restructure/integration 62f36498 byte-identical
+   takeover_norealloc {"fleet_takeover": true, "takeover_realloc": "none"}      4     120              120   1000  62f36498 restructure/integration 62f36498 byte-identical

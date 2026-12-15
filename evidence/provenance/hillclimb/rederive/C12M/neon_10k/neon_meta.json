@@ -1,0 +1,25 @@
+{
+ "commit": "de4a328fe702b9a3d62389ab7e6c75143eab069f",
+ "runner_sha256": "5fc59245883b01df9fd1c48c1de27eeedbacc7d6ced6402350ad21f666be3b4e",
+ "prereg_sha256": "88696be909190b75256e323e05f61e58ca10c4e9523d8e6ae286c5e82cfcf099",
+ "draws": 10000,
+ "outcome": "c",
+ "wall_s": 78.9,
+ "depths": {
+  "H": [
+   "0.25",
+   "0.30",
+   "0.45"
+  ],
+  "R": [
+   "0.45",
+   "0.55",
+   "0.70"
+  ]
+ },
+ "bars": {
+  "median": 0.25,
+  "tail": 1.0,
+  "share": 0.1
+ }
+}

@@ -1,0 +1,8 @@
+param_id,via,failed_row,classification,resolution,value_change
+west_core.sales.2022,PX1-P-211-g1 (depends_on),PX1-P-027,genuine (central 43151 only; D-RS-VER-04a 2),no reach in fact: PX1-P-027 dropped from PX1-P-211-g1's depends_on (PX1-P-211-g1-v1; no B300 rows before 2025-04),none
+west_core.sales.2023,PX1-P-212-g1 (depends_on),PX1-P-027,genuine (central 43151 only; D-RS-VER-04a 2),no reach in fact: PX1-P-027 dropped from PX1-P-212-g1's depends_on (PX1-P-212-g1-v1; no B300 rows before 2025-04),none
+west_core.sales.2024,PX1-P-213-g1 (depends_on),PX1-P-027,genuine (central 43151 only; D-RS-VER-04a 2),no reach in fact: PX1-P-027 dropped from PX1-P-213-g1's depends_on (PX1-P-213-g1-v1; no B300 rows before 2025-04),none
+west_core.sales.2025,PX1-P-214-g1 (depends_on),PX1-P-027,genuine (central 43151 only),PX1-P-214-g1-v1 depends on PX1-P-027-d (43151 as a derived geometric mean of the verified 38k-49k interval PX1-P-027-v1),none
+west_core.sales.2026,direct and PX1-P-215..218-g1,PX1-P-009; PX1-P-027; PX1-P-203-g1; PX1-P-206,"PX1-P-009 artefact (declared band); PX1-P-027 genuine central; PX1-P-203-g1, PX1-P-206 genuine (not read by the formula)",PX1-P-009 verified; -215..218-g1-v1 depend on PX1-P-027-d; PX1-P-203-g1 and PX1-P-206 moved to context_ids,none
+west_core.sales.2027,direct (b3) and PX1-P-235,PX1-P-009; PX1-P-027,PX1-P-009 artefact; PX1-P-027 genuine central,b3 reads PX1-P-027-d; PX1-P-235-v1 depends on PX1-P-027-d,none
+conv.output_mh100e_q,CONVOUT-D-003 (depends_on),CONVOUT-CTS-MIC-001,artefact (the range dash in '1.13M (780k–1.50M)' read as a sign; D-RS-VER-04 3a),CONVOUT-CTS-MIC-001 verified,none

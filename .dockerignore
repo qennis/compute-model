@@ -1,0 +1,34 @@
+# The build context is the repository as a fresh clone has it: what .gitignore keeps out stays out (about 1.4 GB is sent,
+# not 25 GB). .git stays in: make check's secret scan reads every object in the git database.
+# Agents' state: .claude/worktrees holds whole checkouts (about 7 GB each)
+.claude/
+# Environments and caches
+**/.venv/
+.venv-uv/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.hypothesis/
+**/.snakemake/
+**/.DS_Store
+.caffeinate.pid
+# Secrets (the secret scan in the container therefore has no key values to look for)
+**/.env
+**/*apikey.txt
+# Built files and the raw layer's local payloads (their manifests are committed)
+build/
+evidence/match.duckdb
+evidence/match.duckdb.wal
+trade_data/raw/
+trade_data/clean/
+validation/results/*.parquet
+# Runs: the pipeline's local files and the per-draw files. The phase 2-4 robustness draws (p2_, p4_; 6.3 GB) are tracked, but
+# make check does not read them; the canonical run's tracked files (tests/snapshots/canonical_run_hashes.json) all stay in.
+runs/*/outputs/
+runs/*/.complete
+runs/*/robustness_draws.csv
+runs/*/p*_robustness_draws.csv
+runs/*/ensemble_draws.csv
+runs/*/stress_removal_draws.csv
+runs/*/regime_maps.csv

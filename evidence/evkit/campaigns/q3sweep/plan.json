@@ -1,0 +1,26 @@
+{
+ "parameter": "capture_sweep.q3_2026",
+ "current": {"capture_sweep.q3_2026": "none: capture and extract only (note 151); no parameter is changed by this campaign"},
+ "narrows_if": "Not applicable: a capture sweep of the latest quarterly reports. Claims are extracted verbatim for later derivations.",
+ "widens_if": "Not applicable.",
+ "queries": [
+  "edgar: NVIDIA 8-K Q3 FY27 press release, CFO commentary, 10-Q",
+  "edgar: Oracle 10-Q FQ1 FY27 and 8-K earnings release",
+  "edgar: Applied Materials 8-K/10-K Q4 FY26",
+  "edgar: Lam Research 10-Q Sep 2026 quarter",
+  "edgar: KLA 10-Q Sep 2026 quarter",
+  "edgar: ASML 6-K Q3 2026",
+  "edgar: TSMC 6-K Q3 2026",
+  "edgar: Alibaba 6-K Sep 2026 quarter",
+  "edgar: Baidu 6-K Q3 2026",
+  "web: SMIC Q3 2026 results HKEXnews",
+  "web: Hua Hong Semiconductor Q3 2026 results HKEXnews",
+  "web: Tencent Q3 2026 results HKEXnews",
+  "web: Cambricon 2026 third quarter report cninfo",
+  "web: Tokyo Electron FY2027 Q2 financial results",
+  "web: TSMC Q3 2026 management report",
+  "web: ASML Q3 2026 financial statements China"
+ ],
+ "source_classes": ["SEC filings (8-K, 10-Q, 6-K)", "HKEXnews announcements", "cninfo / SSE periodic reports", "company IR PDFs and transcripts"],
+ "stop_rule": "Stop when each of the nine targets has its latest-quarter primary document captured, or is recorded as not yet out or refused."
+}

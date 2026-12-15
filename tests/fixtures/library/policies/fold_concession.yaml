@@ -1,0 +1,15 @@
+# Test fixture: the executive folds (configs/toy.yaml phase4 M-fold's concession keys).
+id: fold_concession
+kind: policy
+label: "Executive concession: softer implementation and certification delayed"
+status: stub
+sources: [D-HC-50]
+hits:
+  china:
+    concession_q: fold.q
+    concession_u: fold.u
+    concession_prob: fold.prob
+    relief:goods: fold.relief_goods
+    relief:service: fold.relief_service
+    cert_extra:NL: fold.cert_extra_q
+    cert_extra:JP: fold.cert_extra_q

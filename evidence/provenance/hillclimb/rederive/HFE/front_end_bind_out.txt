@@ -1,0 +1,20 @@
+# front_end_need.py 1000 M (PYTHONPATH=. from the repository root; toy config, seed 11)
+1000 draws, scenario M, 50s
+2027 need share of CXMT DRAM front end p5/50/95/max: [0.039 0.103 0.163 0.239] | front-end groups kept p1/5/50: [0.908 0.961 1.   ] | P(kept < need): 0.0 P(kept*reach < need): 0.0
+2028 need share of CXMT DRAM front end p5/50/95/max: [0.054 0.125 0.216 0.414] | front-end groups kept p1/5/50: [0.248 0.389 0.949] | P(kept < need): 0.0012 P(kept*reach < need): 0.0035
+2029 need share of CXMT DRAM front end p5/50/95/max: [0.079 0.173 0.354 0.854] | front-end groups kept p1/5/50: [0.151 0.218 0.548] | P(kept < need): 0.0278 P(kept*reach < need): 0.0705
+2030 need share of CXMT DRAM front end p5/50/95/max: [0.103 0.223 0.523 1.167] | front-end groups kept p1/5/50: [0.133 0.183 0.356] | P(kept < need): 0.1588 P(kept*reach < need): 0.3093
+
+# front_end_bind.py 1000 <scenario> <k> <reach|alloc>
+baseline k 1.0 share max(alloc, mix.reach) | P(front end binds) by year: [0.0, 0.0, 0.0, 0.009] | mean HBM-chain output kept where it binds: [None, None, 0.946, 0.843]
+M k 1.0 share max(alloc, mix.reach) | P(front end binds) by year: [0.0, 0.0, 0.003, 0.041] | mean HBM-chain output kept where it binds: [None, None, 0.893, 0.804]
+baseline k 1.0 share alloc path only | P(front end binds) by year: [0.282, 0.102, 0.028, 0.022] | mean HBM-chain output kept where it binds: [0.846, 0.875, 0.865, 0.828]
+M k 1.0 share alloc path only | P(front end binds) by year: [0.283, 0.131, 0.071, 0.088] | mean HBM-chain output kept where it binds: [0.845, 0.861, 0.832, 0.795]
+baseline k 2.0 share max(alloc, mix.reach) | P(front end binds) by year: [0.0, 0.0, 0.0, 0.009] | mean HBM-chain output kept where it binds: [None, None, 0.946, 0.843]
+M k 2.0 share max(alloc, mix.reach) | P(front end binds) by year: [0.0, 0.006, 0.13, 0.451] | mean HBM-chain output kept where it binds: [None, 0.689, 0.684, 0.606]
+baseline k 1.0 share max(alloc, mix.reach) | P(front end binds) by year: [0.0, 0.0, 0.0, 0.009] | mean HBM-chain output kept where it binds: [None, None, 0.946, 0.843]
+M-full k 1.0 share max(alloc, mix.reach) | P(front end binds) by year: [0.0, 0.0, 0.0, 0.007] | mean HBM-chain output kept where it binds: [None, None, 0.947, 0.86]
+baseline k 1.0 share alloc path only | P(front end binds) by year: [0.282, 0.102, 0.028, 0.022] | mean HBM-chain output kept where it binds: [0.846, 0.875, 0.865, 0.828]
+M-full k 1.0 share alloc path only | P(front end binds) by year: [0.282, 0.104, 0.024, 0.016] | mean HBM-chain output kept where it binds: [0.846, 0.876, 0.867, 0.839]
+baseline k 2.0 share max(alloc, mix.reach) | P(front end binds) by year: [0.0, 0.0, 0.0, 0.009] | mean HBM-chain output kept where it binds: [None, None, 0.946, 0.843]
+M-full k 2.0 share max(alloc, mix.reach) | P(front end binds) by year: [0.0, 0.0, 0.0, 0.007] | mean HBM-chain output kept where it binds: [None, None, 0.947, 0.86]

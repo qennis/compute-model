@@ -1,0 +1,2 @@
+param_id,unit,low,central,high,formula,inputs
+rc.bt.rb5.depth.kr,share,0.729,0.786,0.828,"{""low"": ""round(1 - dec / base, 3)"", ""central"": ""round(1 - (dec + jan + feb) / (3 * base), 3)"", ""high"": ""round(1 - feb / base, 3)""}","{""base"": [""RT9-076"", ""3912""], ""dec"": [""RT9-076"", ""1062""], ""jan"": [""RT9-076"", ""774""], ""feb"": [""RT9-076"", ""672""]}"

@@ -1,0 +1,527 @@
+# Analysis plan for the MATCH compute-gap model (organizer prompt, step 6). Versioned and frozen by hash.
+#
+# It fixes, for each headline claim, the outcome, the scenario slices, the robustness rule and the reporting thresholds, as
+# they stood in the phase-6 canonical run (runs/20261015-162419, code at 7ff820b). It describes the analysis as it is, not as
+# it might better be: where the reorganisation found something questionable (e.g. the robustness spec set shrank in phase 4),
+# that is a registered past deviation and a question for Quinn, not a silent change here.
+#
+# Changing anything below after freezing is a deviation: add an entry to analysis_plan/deviations.yaml with the date, the reason,
+# whether results were seen first, and the new plan's SHA-256; `python -m pipeline.plan check` (part of `make check`) fails otherwise.
+
+plan_version: 1
+frozen: 2026-10-16
+reference_run: runs/20261015-162419        # the canonical run the plan was written against
+model_commit: 7ff820b
+config: configs/toy.yaml                   # block `phase6`; numbers below that the config also holds must agree (checked)
+
+definitions:
+  outcome_main: relative_installed          # China's delay less the West's, months, on installed compute (model.phase2: delay = t - t' with C0(t') = CS(t))
+  outcomes_beside:                          # reported beside the main outcome, never instead of it
+    - relative_used_trend                   # compute in use, China's use share rising (use_trend; added after an outcome: deviation D088)
+    - relative_used_flat                    # compute in use, flat use share
+    - delay_china_installed                 # China's own delay (the bill's effect on China alone)
+    - relative_installed_all                # the relative delay on the all-chips stock (stock_all) beside the frontier-usable one (Q13, D172)
+    - delay_china_installed_all             # China's own delay on the all-chips stock (Q13, D172)
+  time_axis: quarters since the cut          # cut date drawn (scenario.cut_start_q); claims are read at quarters since the cut, never calendar dates
+  claim_quarters: [4, 8, 12, 16, 20, 24, 28]
+  headline_quarters: [8, 16, 28]
+  months_thresholds: [1, 3, 6, 12, 18, 24, 36]
+  draws: 1000                               # common random numbers: the same draw across pairs, specs and slices (stochastic.seed 1)
+  shares_are_not_probabilities: >-
+    Every share is a fraction of 1,000 draws of a toy model whose ranges are mostly unsourced (709 of 1,133 parameter rows have
+    no supporting evidence); it is reported as a share of draws, never as a probability.
+
+slices:                                     # every headline table is reported at each combination; never averaged over a slice
+  regime: {hold: [M, TC], fold: [M-fold, TCf]}       # truce collapse sustained; truce collapse eased where the executive folds
+  reallocation_policy: [none, mix, floor, full]      # China's reallocation from the rest of its fleet to the AI subfleet
+  setup_p: [low, central, high]                      # p, the chance a set-up is not restored without ASML (0.1 / 0.4 / 0.7); p = 1 is a check (gate_fails)
+  smic_operating_point: [defect, litho]              # SMIC's operating point for the overlay yield curve
+  lead_slice: {setup_p: central, smic_operating_point: defect}   # leads every table; the others beside it
+
+robustness_rule:
+  robust: a claim holds in at least 90% of draws under every spec in `specs`, under every bottleneck rule, at every setup_p and operating-point slice
+  fragile: it holds in under 70% of draws under some spec, or in a majority under one spec and a minority under another
+  in_between: neither
+  # Hill-climb D-HC-11 (block RV, deviation D209): read beside the verdict, which they leave as it is and which leads every report;
+  # model.verdicts, from the same table (ROBUSTNESS_VERDICTS.csv, ROBUSTNESS_FLOORS.csv). None of them is the gate.
+  readings_beside:
+    robust_false: it holds in at most (1 - robust_share) of draws under every spec, bottleneck rule and slice (its negation is robust)
+    conditions: the rule over the specs run under each certification scenario (the cert_* specs as conditions; the default scenario's set is every other spec)
+    binding_specs: for a fragile claim, each spec under which it holds in under fragile_share of draws, lowest share first
+    live_set: the rule without the specs superseded on evidence (validation/robustness/spec_classes.csv, classified mechanically from the deviations)
+    robust_floor: for each size cell, the largest threshold robust and the smallest robust false, in each of the sets above
+    monte_carlo_error: >-
+      (hill-climb block MC, FIX-054, deviation D233) a verdict or reading whose deciding share is within 2 binomial standard errors,
+      sqrt(t (1 - t) / n) at the line t, of its line is marked as within Monte Carlo error at the run's n draws; the verdict is unchanged
+  robust_share: 0.9
+  fragile_share: 0.7
+  bottleneck_rules: [min, ces, yield]       # structural alternatives, reported separately, never weighted
+  # The spec set (configs/toy.yaml phase6.specs). Phase 4 cut the set from 47 to 29 without a logged reason (D110); phase 7 restored
+  # the 30 dropped variants (Quinn's decision 3, D137) and added draws_uniform (decision 6, D138); the phase-7 blocks' variants follow.
+  specs: [default, p_low, p_high, gate_fails, smic_op_litho, drift_common_factor, no_coupling, setup_static, node_x, curve_n3, rest_n16,
+          overlay_linear, late_cert_lagged, no_rest_headroom, hbm_lever, phase5, ai_inflow_fleet, phase3, fleet_whole, fade_single, licensed_ration, licensed_fill,
+          no_surge, no_pullforward, idle_tools, service_local, mechanisms_all,
+          spec_v1, japan_items_p2, power_stock, west_p2, west_slack, memory_hbm_only, eta_stock, no_growth, growth_constant, growth_slip,
+          no_leak, fixed_life, no_pre_cut, service_recover, west_no_soften_cap, west_gate_constant,
+          # phase 7, Quinn's decision 3: the 30 specifications phase 4 dropped without a logged reason (D110), restored
+          nonfab_merged, west_no_nodes, west_inputs_p2, west_no_perf_growth, no_imports, growth_hbm_only, leak_all, retire_constant, service_all_vendors, service_facility,
+          tool_vendors_lever, tool_vendors_hbm, no_west_hardware, west_supply_common, west_supply_own_net, west_no_outbid_short, west_outbid_market, west_outbid_lagged, west_idle_deferred, west_no_ups_alt,
+          west_demand_gate, west_gate_spare_relative, west_stock_common, west_upkeep_darken, west_soften_line, west_sub_sum, west_floor_in_gate, west_design_inside, west_gate_two, west_magnet_stock,
+          # phase 7, Quinn's decision 6: uniform draws (the rule before PERT)
+          draws_uniform,
+          # phase 7, the Q3 handoff: the rules before its structural changes (D143)
+          import_qual_arrival, idle_one_pool, realloc_hbm_yield_off,
+          # phase 8, block STA: the rule before Q5 (D170; Q16's old rule, licensed_cap_fixed, moves no claim's pair: none has a concession)
+          import_qual_all,
+          # phase 7, the Q5 handoff: the rules before its structural changes (D147)
+          fold_timing_single, fold_uncapped, nl_joint_sensitivity,
+          # phase 7, the Q4 and Q6 handoffs: the rules before its structural changes (D158)
+          stock_all, fu_1k, fu_10k, retire_lifetime, stock_even, nonfab_growth_single, licensed_cap_off, rented_rule_none, rented_termination_off, stock_idc_high,
+          # phase 7, the Q7 handoff: the rules before its structural changes (D163)
+          hbm_kr_sg_off, hbm_backend_uncut, process_node_x_rows,
+          # phase 8, block STB: the in-China stock (Q18, beside stock_all, fu_1k, fu_10k) and the rules Q20 and Q21 replaced (D184)
+          stock_in_china, kr_sg_mirror_only, bond_head_kr_sg,
+          # phase 8b, block CERT: every certification scenario other than the default, and phase 8's rule (D195)
+          cert_CA, cert_CBfast, cert_CBpartial, cert_none, cert_legacy,
+          # phase 8b, block SVC: the rule before Q8's servicing reach (D200)
+          service_reach_broad,
+          # hill-climb D-HC-02 (block CA): C-A on the certified mirror rows, the rule before
+          cert_CA_mirror,
+          # hill-climb, block HG: the rule before FIX-050 (hbm.growth_q per tool, on top of fleet growth) (D205)
+          growth_per_tool,
+          # hill-climb, block GR: the rule before etch's own import rate (every pace relative to lithography's) (D213)
+          import_rate_relative,
+          # hill-climb, block RS: the rule before D-HC-13 (allied leakage decays exponentially with ally.leakage.decay_q) (D216)
+          leak_runoff_exponential,
+          # hill-climb, block TS: the rule before the split (one truce-collapse depth, retal.TC.depth, for every input) (D218)
+          tc_depth_shared,
+          # hill-climb, block MG: the rule before the split (west.nd_magnet.china_share drawn as one judgement of the product) (D220)
+          nd_magnet_joint,
+          # hill-climb, block DY: the rule before the split (west.dy_magnet.china_share drawn as one judgement of the product) (D222)
+          dy_magnet_joint,
+          # hill-climb, block SO: the rule before nd_magnet's own supply ratio (west.supply_slack x west.nd_magnet.supply_ratio0) (D225)
+          nd_magnet_supply_common,
+          # hill-climb, block CS: the rule before a part's own stock cover (every pool is stock.cover_months x cover_scale) (D227)
+          consumable_cover_scaled,
+          # hill-climb, block HB: the rule before the HBM chain's own binding headroom (each step at hbm.headroom x its multiplier) (D232)
+          hbm_headroom_common,
+          # hill-climb, block IT: idle_tools at the rule before FIX-060 (the pools not net of the slack at t=0) and with the AI
+          # subfleet's own pool only (D234)
+          idle_tools_gross, idle_tools_net_ai,
+          # hill-climb, block MT: the rules before its defaults (drift rows independent, one leak row for goods, chucks on etch.esc.lever, cells at
+          # the shared depth, West supply at its own growth) and two mechanisms reported beside the headline (chip growth by chain; embodied West perf) (D245)
+          drift_independent, leak_goods, esc_origin_lever, tc_cells_shared, west_supply_absolute, west_perf_embodied, west_perf_fleet,
+          # hill-climb, block MT2 (FE8-3): the drift rows on D238's common severity scheme, and the drift copula at correlation 1
+          drift_common, drift_comonotone,
+          # block MT2 (FE7-3): allied leakage at the rule before (one row and window for tools, parts and servicing) and by class (US class
+          # rows); AR8b M1: FIX-077's rule before
+          ally_leak_all, ally_leak_service, ally_leak_class, retal_depth_increment,
+          # D-HC-49 (Quinn's scenario decisions, 2026-10-27; D253): stockpiling off, the two new surge rules' old forms and the
+          # unbounded group window, resist as a companion (the rules before)
+          no_stockpile, surge_parts_tool, surge_scope_all, surge_window_cut, surge_window_group, resist_companion, resist_facility,
+          # D-HC-50 (block NDA; D255): the NDAA vehicle, SA 6691 sec. 6040, under its statutory timing, limb (A) and no filing
+          vehicle_sa6691, vehicle_sa6691_ca, vehicle_sa6691_none, nda_rest_scope,
+          # block PAP verifier (D256): a set-up event's yield loss as the exponent (the rule before)
+          setup_loss_exponent, ageing_calendar,
+          # FIX-083 (block HBM2): imported HBM in quarters of t=0 output (the rule before)
+          mem_basis_output,
+          # D261 (blocks RASA, BILLS; Dan Kim): the measures that may pass with the bill (alternative worlds, not defaults)
+          rasa_enacted, rasa_bill, measures_all, ndaa_all_measures,
+          # FIX-084: no donor limit on the parts channel (the rule before)
+          parts_room_none,
+          # block CC: no stream for licence-free export-compliant cards (the rule before)
+          compliant_none,
+          # block CGH: chip growth on every chip made whichever chain binds (the rule before)
+          chip_growth_hbm_all,
+          # block DR: no demand-side response to the cut; the starting stock without the 2025-26 compliant cards (the rules before)
+          demand_response_off, compliant_stock0_none,
+          # block SPL: CXMT's DRAM scanners pooled into the logic chain's front end on the G4 curve (the rule before)
+          front_end_pooled,
+          # block TIDY: CXMT's commodity-DRAM tools in the logic chain's near pool (the rule before)
+          near_pooled,
+          # FX11 (AR11 #3): the US cap on the fill state's licensed stream only (the rule before)
+          licensed_cap_fill,
+          # block MEMT: one constant inference value for every capacity-tier chip (the rule before)
+          mem_value_constant,
+          # FX13 (AR13 F3, F4): the delay on the baseline path as it is; the leased share of the FU stock at most 1; the lift re-decided quarterly
+          lag_basis_level, rent_fu_bound_one, licensed_lift_quarterly,
+          # QV (AR13 F2(c); HBL, MEMT): the scanners' uptime floored at the record for eight quarters; the capacity tier on the HBM back end
+          litho_uptime_floor, alt_tier_tsv,
+          # hill-climb OBC (MGR, AR13 F1): outbidding held by the West's recovery limit (the rule before)
+          west_outbid_capped,
+          # block HIP (HBX, ETR): the HBM groups' imports flat at M0_rel x lithography's pace (the rule before)
+          hbm_import_flat,
+          # block RFP (ETR, HIP): etch.rf_gen's domestic share on the endpoint ramp, its slope undrawn (the rule before)
+          rf_ramp_endpoints,
+          # FX16 (FX15's finding): the demand response capped only at the step its chips enter (the rule before)
+          response_cap_step,
+          # block HBC (PRT): the HBM groups' kappa reads the logic scanners' shortfall (the rule before)
+          hbm_beta_logic,
+          # v3 change 1 (D-HC-61, D281): a remote-access rule removes the covered leased pool at once (the rule before)
+          rented_runoff_none,
+          # fix round 1 (ADJ-01, D-HC-74, D299): C-B servicing denied at scenario.service_compliance.imposed, not in full (a live state
+          # beside an unchanged default; the default stays full)
+          cb_service_compliance,
+          # fix round 2 (FIX-086, D-HC-75, D301): the logic chain's reallocation need on the whole AI subfleet s while its near donors
+          # are CXMT-free, near x (1 - h) (the rule before)
+          near_need_pool]
+
+claims:
+  - id: H1
+    name: Headline delay by regime and reallocation policy
+    outcome: relative_installed
+    pairs: [[M, TC], [M-mix, TC], [M-floor, TC], [M-full, TC], [M-fold, TCf], [M-mix-fold, TCf], [M-floor-fold, TCf], [M-full-fold, TCf]]
+    statistic: median and the 5-95% band of the draws
+    quarters: [8, 16, 28]
+    slices: all                             # regime x policy x setup_p x operating point, the lead slice first
+    beside: [relative_used_trend, relative_used_flat, relative_installed_all]
+    report: months to one decimal; the full grid in headline_grid6.csv
+    output: runs/<run>/headline_grid6.csv; database view headline_summary (lead slice, from the draws)
+  - id: H2
+    name: Size claims on the relative delay
+    outcome: relative_installed
+    statement: P(relative delay > X months at q quarters since the cut), as a share of draws
+    pairs: [[M, TC], [M-full, TC], [M-fold, TCf], [M-full-fold, TCf], [M-fold-allies, TCf], [M-NLsolo, TC], [M-full-NLsolo, TC], [M-fold-NLsolo, TCf],
+            [M-JPimposed, R0], [M-NLimposed, R0], [M-noJP, R0], [M-noNL, R0], [M, R0],
+            [M-mix, TC], [M-mix-fold, TCf]]       # D257: the mix pairs, added after registration (AR9b M3)
+    thresholds_months: [1, 3, 6, 12, 18, 24, 36]
+    quarters: [4, 8, 12, 16, 20, 24, 28]
+    verdict: robustness_rule
+    output: ROBUSTNESS.csv (every claim, spec and bottleneck rule); ROBUSTNESS_VERDICTS.csv and ROBUSTNESS_FLOORS.csv (robustness_rule.readings_beside)
+  - id: H3
+    name: China's own delay from the bill alone (no retaliation)
+    outcome: delay_china_installed
+    pairs: [[M, R0], [M-full, R0], [S4281, R0], [M-fold, R0], [M-full-fold, R0]]
+    statistic: median and the 5-95% band
+    quarters: [8, 16, 28]
+    slices: all
+  - id: H4
+    name: Fold by country
+    outcome: change in relative_installed against hold (truce collapse throughout), months
+    combinations: [US fold only, US fold and allies following, the Netherlands alone drawn jointly with the US fold, the Netherlands alone (US holds), Japan alone,
+                   the Netherlands alone then US reimposition (variant only)]
+    conditions: [in the draws where the event happens, all draws]
+    policies: [none, full]
+    quarters: [8, 16, 28]
+    output: fold_by_country6.csv
+  - id: H5
+    name: Cost to the rest of China's fleet
+    outcome: rest output against its own baseline (share), and in USD a year at B16's fab-gate value (66 bn USD; 36-111)
+    regimes: [hold, fold]
+    policies: [none, mix, floor, full]
+    quarters: [8, 16, 28]
+    output: rest_cost6.csv
+  - id: H6
+    name: Where the bill still bites under full priority
+    outcome: share of draws with more than 10% of the AI subfleet's gap unfilled, by tool group
+    output: donor_pool5.csv (lead slice); chain6.csv
+  - id: B1
+    name: SMIC backtest (2023Q4 -> 2025Q4 growth of advanced-line output)
+    observed: {low: 1.3, central: 2.7, high: 5.0, evidence: [B20-007]}   # sourcing/B20.csv smic.adv_growth_2325
+    statistics: [share of draws within 1.3-5, share at or above 2.7, median growth and 5-95% band]
+    variants: [default, no_slack, phase5, p_low, p_high, gate_fails, smic_op_litho]
+    output: runs/<run>/smic_backtest6_scores.csv
+  - id: B2
+    name: YMTC backtest
+    observed: the record shows degradation, not collapse; TrendForce's "out of NAND by 2024" failed
+    statistics: [share of draws predicting collapse, share matching the early shock]
+    output: runs/<run>/ymtc_backtest scores
+  - id: S1
+    name: Sensitivity ranking
+    method: Morris screening (150 trajectories, 4 levels, seed 1), then Sobol total-order indices (Saltelli, 1,024 base samples, seed 1) on the top parameters of every outcome
+    outcomes: model.phase2.outputs(cfg with phase6)          # mean of the delay over phase6.sobol_quarters (8, 16, 24)
+    report: the top 10 parameters by total-order index with their grades
+    output: p6_morris.csv, p6_sobol.csv, narrow_next.csv
+
+decisions:                                  # phase 7, D.1 (deviation D139): what the value of information is computed for (pipeline.validation.voi)
+  claim_assertion:
+    statement: state that S. 4281 delays China's AI compute, relative to the West's, by more than X months at q quarters after the cut
+    outcome: relative_installed
+    pairs: [[M, TC], [M-full, TC], [M-fold, TCf], [M, R0]]
+    quarters: [16]
+    thresholds_months: [1, 3, 6, 12]
+    loss: {false_assertion: 9, missed_assertion: 1}   # assert when P(claim) >= 0.9, the robustness rule's robust_share
+  policy_choice:
+    statement: S. 4281 as written against no bill (relative delay 0); enact if the expected relative delay at q quarters exceeds c months
+    outcome: relative_installed
+    pairs: [[M, TC], [M-full, TC], [M-fold, TCf]]
+    quarters: [16]
+    c_months: [0]
+    value: the relative delay itself (months); the loss of a choice is the expected relative delay it gives up
+    monte_carlo_error: >-
+      (hill-climb block MC, FIX-054, deviation D233) the rule is unchanged; an expected delay within 2 Monte Carlo standard errors
+      (sd / sqrt(n) of the per-draw delays) of c is reported as too close to call at the run's n draws (indifferent at the run's
+      precision), not as a choice; a depth at which the choice changes is reported as within Monte Carlo error where the expected
+      delay at a grid depth beside it is within 2 standard errors of c
+  ranking: >-
+    The decisions are taken together as two compound decisions: the claim assertions (their losses add, in the units above) and the
+    policy choice (months, summed over the pairs). A parameter's value of information is the mean over the two of the share of the
+    compound decision's EVPI that learning the parameter would remove, each counted only above its own permutation noise floor; an
+    EVPPI estimate above its decision's EVPI is capped at it. Only learnable quantities are ranked (not the sampler's copula
+    machinery, the event draws or the scenario slices). The variance share (the first-order index the reorganisation called EVPPI) is
+    reported beside it. Phase 8 (Q96, deviation D186): a member of a copula group named in conditional_on_factor is ranked on its value
+    with the group's common factor held fixed (conditional EVPPI): the value of learning the member and the group's shared component
+    together less the value of learning the shared component alone (additive splines, cross-fitted, on the member, the shared shock
+    sqrt(corr) x the factor's normal score, and the correlation), capped at the decision's EVPI less the shared component's value, and
+    counted above its own permutation noise floor (the member permuted, the shared component kept). The shared component's own value is
+    reported apart as structural. Every other parameter keeps the measure above. Evkit (FIX-047, deviation D201): west_adjust is held
+    fixed too, and a parameter no decision depends on has a value of information of zero: in the run's own draws, under the
+    decisions' pairs, the model never reads it, or moving it to its farther bound changes no decision output.
+  conditional_on_factor: [china_soften, west_adjust, ally, fold]   # phase 8, Q96 (D186); west_adjust: FIX-047 (D201); ally, fold: D-HC-14 (D211); [] is the phase-7 measure
+
+calibration:                                # hill-climb D-HC-16 (debate 3; block CW, deviation D214). Registered before any number below was computed.
+  lead: prior                               # the prior headline leads every table; the calibrated reading is printed beside it, never in its place
+  output: validation/results/headline_calibrated.csv (pipeline.validation.calibrated)
+  episode: ymtc                             # the only episode that constrains (history matching); replayed on the canonical draws (common random numbers)
+  likelihood:                               # per draw, the product of the observables' likelihoods (each at most 1); no implausibility cut
+    year1_loss: exp(-z^2 / 2), z = (year1_loss - 0.10) / sqrt(0.025^2 + 0.03^2)    # the observable's 5-15% range read as a 95% interval, and its stated discrepancy
+    dip: >-
+      graded: exp(-z^2 / 2), z = max(0, 1 - m) / sqrt(0.02^2 + 0.02^2), m the lowest quarterly output over the starting level (1 when output
+      never falls below its start). The record: output never fell below its start (P1S-039). 0.02 of observation (annual figures cannot see a
+      quarterly dip of about 2%, the old binary rule's tolerance) and 0.02 of model discrepancy (the toy's placeholder baseline growth)
+    collapse: subsumed by the graded dip (output below half its start has likelihood under exp(-150))
+  weights: >-
+    factor only: w(f) = expit(a + b f), a fractional logistic fit (quasi-binomial) of the per-draw likelihood on sample.china_soften.factor
+    over the episode's draws; each canonical draw is weighted by w at its own factor. No member is selected and no range changes. Effective
+    sample size (sum w)^2 / sum w^2 is reported with every weighted number; a weighted share's standard error is sqrt(p (1 - p) / ESS).
+  counted_once: >-
+    etch.service_loss's high end (0.6) rests on the YMTC record (D056; B13-003 cites the backtest), and track.service_loss copies it. The
+    episode draws etch.service_loss on its range before that cut (0.05 | 0.3 | 0.95), so the likelihood carries the record once. The
+    canonical draws keep their ranges; the specs under which the headline reads service_loss (the single-multiplier fade) are flagged.
+  per_spec: >-
+    each spec of robustness_rule.specs under each bottleneck rule: the episode replayed with the spec applied to configs/ymtc.yaml (its own
+    variant of that name where it has one, else configs/toy.yaml's) and the bottleneck rule set, on the same draws; the spec's weights come
+    from its own replay (identical to the default's where the replay does not change). A replay that fails takes the default's weights,
+    flagged.
+  reported: >-
+    beside the prior: H1's pairs at 8, 16 and 28 quarters (median and 5-95%) at the lead slice; the claim_assertion shares at 16 quarters
+    against robust_share (0.9) under every spec and bottleneck rule, and their minimum; the effective sample size; the sensitivity below.
+  sensitivity: [dip edge 0.98, dip sd 0.014, dip sd 0.056, no dip (year-1 loss alone), the 3-sigma NROY indicator as history matching runs it,
+                etch.service_loss as drawn (the record counted twice), the smoother as factor deciles]   # reported only; none can lead
+  promotion:
+    rule: the calibrated reading becomes the lead if and only if it scores better than the prior on data not seen at this entry (2026-10-23)
+    data: >-
+      (a) the 2027 forecasts of validation/forecasts.yaml (first resolution 2027-06-15), each by its registered scoring (continuous: CRPS;
+      binary: log score, the Brier score beside), the calibrated forecast being the registered ensemble (validation/forecast_ensembles.csv)
+      weighted draw by draw with the default spec's weights; a forecast with a fixed probability (F6) is not an ensemble and is not scored
+      here; (b) any episode on China's logic or HBM chain whose record is ingested after this entry, replayed on the same draws and scored by
+      its observables (two-sided: CRPS; an event: log score)
+    weights: those this module writes under the likelihood above (default spec); no sensitivity variant is tested
+    informative: >-
+      an item counts only if its prior ensemble moves with the factor: |Spearman correlation| between the item's ensemble and
+      sample.china_soften.factor of at least 0.1 on the same draws (an item the factor does not touch cannot tell the readings apart); the
+      others are reported and count as ties
+    item: calibrated wins when its score is lower than the prior's by more than 1% of the prior's; loses when higher by more than 1%; else a tie
+    verdict: >-
+      promote if and only if at least one informative item is scored, the calibrated reading wins more informative items than it loses, and
+      the mean relative skill 1 - S_calibrated / S_prior over the informative items is above 0
+    ties_and_mixed: >-
+      no informative item scored, as many wins as losses, or a count and a mean skill that disagree: the prior stays the lead. Void
+      forecasts (their condition failed) are not scored
+    when: >-
+      at every resolution, over every item scored so far; the lead follows the cumulative verdict (a later loss can demote). A change of
+      lead is recorded as a new deviation citing validation/results/calibration_promotion.csv; no code changes the lead without it
+
+reporting:
+  quantiles: [0.05, 0.25, 0.5, 0.75, 0.95]
+  delay_units: months
+  never_average: [regime, reallocation_policy, setup_p, smic_operating_point, bottleneck_rule, text of the bill, servicing reading]
+  provenance: every figure and table carries the run id and the git SHA it came from (pipeline.reports.stamp)
+
+retaliation_cost:                           # retaliation build on the Mac mini (branch retal-build; deviation D288; DECISIONS D-HC-70).
+                                            # Registered at S1, before any research row, model run or backtest of this build was made or seen.
+  replaces: >-
+    the side estimates docs/writeup/v3/retaliation_holds/, docs/writeup/v3/us_cost/ and docs/writeup/v3/tonight/v2/ALLYCOST/ (one-off
+    scripts and markdown, car plants only, outside the pipeline). Their sources and reasoning are reused; every number is re-derived.
+    The old retaliation conditions TC, TCf, TCd, R4, R4d (and the never-built R4t/TCt/retal.target of RETALIATION_MAP X2) stay
+    runnable and are not edited; for this purpose TCB takes TC's place and TAI / TAI-n take R4's.
+  cases:
+    TCB:
+      name: truce collapse, broad
+      definition: >-
+        every measure China suspended under the Busan truce returns, each with the legal scope of its own text (S2 block 1 fixes the
+        text, items, destinations and end-use clauses before any pricing): (1) the rare-earth and magnet package (MOFCOM/GAC
+        announcements of Oct 2025, incl. Ann. 61 and 62 of 2025); (2) the gallium, germanium and antimony export ban to the US (MOFCOM
+        Ann. 46 of 2024, suspended by Ann. 72 to 27 Nov 2026); (3) the stricter graphite end-use review; (4) the entity measures
+        (suspended, extended on 9 Nov 2026 to 10 Jan 2027); (5) Nexperia-type export bans from plants in China. No widening of scope
+        beyond the texts; a country a text does not name is reached only through its stated extraterritorial clauses and through
+        trade in goods that embody the input. TCB also withdraws the 2025 general licences, so the magnet and rare-earth licensing of
+        MOFCOM Ann. 18 of 2025 (never suspended by any truce text) bites at its April-June 2025 depth (main's reply 006). The case text
+        and the evidence rows keep the split visible: which parts are legally suspended instruments that return, and which are
+        administrative (general licences withdrawn).
+      baseline_part: >-
+        Ann. 72's suspension of Ann. 46 para. 2 (Ga, Ge, Sb, superhard; the stricter graphite review; US only) lapses on 27 Nov 2026
+        unless renewed. That lapse happens whatever the bill does, so it is computed and reported as its own component (TCB-72) beside
+        TCB, and TCB is also reported without it; outputs keep it separable.
+      countries: [US, JP, NL, KR]
+      held: no deal for the whole horizon (years 1-6); depth as derived in S3, constant except where an instrument's own text
+        phases in; the West's de-risking clocks (west.*.soften_full_q and their twins) run as in the canonical model
+    TAI:
+      name: targeted cut on the AI build-out
+      definition: >-
+        China cuts (a) data-centre inputs: optics and their parts (InP, Ga, Tb; Chinese-owned plants in Thailand and Vietnam), server
+        boards (HDI and high-layer PCB, CCL, T-glass, MLCC, power supplies), power and grid gear (transformers, switchgear, HV cable,
+        gensets, turbine hot-section parts and yttrium), cooling, storage cells; (b) chip inputs: back-end assembly and test in China,
+        legacy chips, Western fab and HBM materials (HF, WF6, neon, yttria and the rest of the old fab line); (c) the toolmakers'
+        own inputs: magnets, rare earths and parts in ASML's, Tokyo Electron's, Applied Materials', Lam's and KLA's tools (wafer
+        stages, linear motors, vacuum pumps, lasers, optics); (d) memory and other chips made in China (SK hynix's and Samsung's own
+        Chinese fabs among them), its own input row and reported separately (Korean firms' own plants; the HBM share made in China is
+        small). Untargeted: any buyer abroad may buy what is still sold, so outbidding works as in the model.
+      channels: >-
+        TAI = TAI-loc + TAI-own, each also reported on its own, and TAI-loc shown alone beside TAI. TAI-loc: export bans from plants
+        in China, whatever their owner (Western-owned plants there are reached). TAI-own: orders to Chinese parents covering their
+        plants abroad (Thailand, Vietnam, Malaysia); there is no precedent for such an order on the record (RT1), and the case says so.
+      countries: [US, JP, NL, KR, TW]       # Taiwan for this case only
+      variant:
+        TAI-n: >-
+          the same inputs with China naming buyers (Ann. 61 Art. 2 style: presumed denial for listed firms and their 50%-owned
+          subsidiaries): the cut lands on the named AI buyers and their suppliers; non-AI buyers keep their supply, so outbidding runs
+          in reverse (AI buyers cannot bid supply away from others; others' supply is not cut). Reported beside TAI, never averaged.
+          The named list is Nvidia, AMD, the five US hyperscalers and their tier-1 server ODMs and module makers, fixed in S3 from the
+          evidence. Why the ODMs: the main AI-board maker's prospectus shows a US AI-infrastructure customer (not named there) at
+          about 4% of sales and two Taiwan-headquartered customers at about 40%, without saying what they buy (RT5, as verified); and
+          whether a list catches boards bought through ODMs depends on whether the instrument reads the invoiced buyer or the end
+          user, which S3 states from the texts (RT1).
+        TAI-n-narrow: >-
+          as TAI-n with only the chip firms and hyperscalers named; beside TAI-n. Both lists are case assumptions: no AI buyer is on
+          any Chinese list today (RT1).
+  outputs:
+    - id: RC1
+      case: TCB
+      name: value added lost by industry and country
+      unit: USD bn at 2025 prices; (a) the loss within year y and (b) cumulative to the end of year y, y in [1, 2, 4, 6]
+      industries: the industries of the latest OECD ICIO release (ISIC Rev. 4; the release and year fixed in S2) for every country; BEA detailed industries beside for the US
+      statistic: median and 25-75% (5-95% beside), 1,000 draws, common random numbers (stochastic.seed 1)
+      headline: direct value added lost, no multiplier
+      beside: [supplier-chain value added (Leontief upstream of the stopped output; a separate line, never added to the headline),
+               price premium paid on the inputs (a transfer, separate line), gross output lost]
+    - id: RC2
+      case: TCB
+      name: the West's AI build-out delay
+      unit: months; delay_west_installed at 4, 8, 16 and 24 quarters since the cut (years 1, 2, 4, 6)
+      pairs: [[M, TCB]]                     # in report.west, never in report.headline (the replicate snapshot stands)
+      statistic: median, 25-75%, 5-95%, share of draws over 1 and over 3 months
+    - id: RC3
+      case: [TAI, TAI-n]
+      name: the West's AI build-out delay (main model, West hardware layer)
+      unit: months; as RC2
+      pairs: [[M, TAI], [M, TAI-n]]
+    - id: RC4
+      case: [TAI, TAI-n]
+      name: dollars for the firms and industries hit
+      unit: USD bn at 2025 prices, years 1, 2, 4, 6, as RC1 (a) and (b); by country (US, JP, NL, KR, TW) and industry; the five
+        toolmakers by firm (lost output, value added)
+      statistic: as RC1
+      beside: [the knock-on to Western fab capacity (share of planned wafer starts not installed, by year), supplier chain, price premium]
+      fab_knock_on: >-
+        the toolmakers' lost output reaches the West's months through the main model, not as a separate add-on: if that needs a new
+        West input (a tool gate on Western fab capacity), it goes behind a flag through the structural bar of decision_rules
+  method:
+    stock_out: >-
+      per input i, country c and week w: missing supply m = depth_i x china_share_ic x (1 - cover_icw), where cover combines
+      rerouting, non-Chinese supply and substitution, each on its own drawn clock (1 - (1 - a)(1 - r)), as in the model's West rows;
+      a stock of S_ic weeks of normal use is drawn down at the missing rate (a partial cut lasts longer on the same stock); S_ic is the
+      chain stock (material maker, part maker, end user) plus government and strategic stockpiles that can be released to users
+      (Japan's JOGMEC, the US National Defense Stockpile, Korea's KOMIR), each a derived row with its own release rule; after
+      stock-out the shortfall is rationed across using industries pro rata to use (default) and an industry's output falls by
+      min(1, k_i x its shortfall share), k_i the input's essentiality (drawn; 0 = fully substitutable at once, 1 = strict
+      complement). Several inputs combine as complements: 1 - prod(1 - f_i). Under TAI-n the shortfall is assigned to the named
+      buyers' use first.
+    rerouting: >-
+      in the headline, as a derived row per input and country (reroute_ic: the share of the Chinese supply cut that still arrives
+      through third countries or embodied in parts made abroad, on its own clock). The 2025 record shows it happened (magnets fitted
+      abroad, motors bought in, gallium and germanium transshipment). Zero rerouting is a sensitivity, reported beside. This changes
+      the old US estimate (retaliation_holds), which had none in its headline.
+    decisive_rows: >-
+      essentiality k_i and the chain stock S_ic decide most of the result. Each is derived from the episode records where they test
+      it (the stock at which lines stopped; the share of output lost per share of supply missing), graded like any row, and given its
+      own tornado entry. A k or S that no record tests says so in its derivation's reason and keeps a judgement range under the range
+      rule.
+    io_spread: >-                           # as amended by D290, D292, D293 and D294 (before any pricing)
+      the split of each input across using industries comes from published end-use data for that material (USGS end-use shares,
+      the IEA, the material studies in the evidence table and block RT10), by country where published and otherwise the world split,
+      flagged and widened under the range rule; the end-use categories are mapped to industries by a script with a cited
+      concordance. No industry is hand-picked: for each input and country every industry within the first 95% of that end-use split is
+      kept, and (D293) every industry a case's text names is kept for that case's inputs whatever its share, its share taken from the
+      case's own evidence or a grade-D range with a tornado entry; the list is fixed in
+      docs/hillclimb/rederive/S3/case_named_industries.csv (SHA-256 505ed7b0f17da8d1ddeb1b954bad848d34bbc211b4ef7b8912d0e426bb481b77; TAI only: TCB's text names
+      none). Where no end-use split exists for an input, the row says so, the input-output split is shown beside it flagged "not the
+      material", and the industry shares take a judgement range (grade D) with their own tornado entries. The input-output tables
+      supply only each using industry's value-added-to-output ratio, the downstream spread and the supplier chain: BEA detailed I-O
+      for the US, the national table where it exists (Japan's MIC 2020), otherwise the ICIO row split by the US detailed pattern,
+      flagged; reference year 2019, 2020 beside. The mapping file and the threshold are fixed at the end of S2, before any pricing.
+    manufactured_inputs: >-                 # D294
+      an input that is its own input-output product row (semiconductors, printed circuit boards and other electronic components, power
+      supplies, transformers, switchgear, cable, generators, turbines, cooling equipment, storage batteries, semiconductor machinery) is
+      split across its users by that row's direct use (BEA detail for the US; the national table where it names the product; otherwise
+      the ICIO row split by the US pattern, flagged), with the 95% threshold on direct use plus D293's named industries. Its downstream
+      spread is the plan's separate step and its supplier chain the separate line. Materials keep the end-use split of D292
+    capital_goods: >-                       # as amended by D292
+      inputs that are capital goods (grid and power gear, cooling, storage cells, tools) are allocated to purchasing industries by the
+      Census ACES 2017 equipment-type split for the US and Japan's 2020 fixed-capital matrix (by good) for Japan, borrowed for the
+      Netherlands, Korea and Taiwan, with the US pattern as a sensitivity; all flagged. Their loss is valued as delayed investment,
+      reported as its own line and never added to lost value added
+    prices: >-                              # D295
+      a table-year value becomes USD at 2025 prices by route A: the country's own deflator in national currency (value added: the
+      manufacturing value-added deflator where published, US BEA, KR and NL OECD, TW from the IMF World Economic Outlook, else the
+      GDP deflator, flagged; gross output: the US output price index for the US, the value-added deflator elsewhere, flagged), then the
+      2025 average exchange rate (Federal Reserve H.10). Route B (the table year's rate, then the US deflator) is a sensitivity
+    value_added: lost gross output x the industry's value-added-to-output ratio from the same table and year; no multiplier in any
+      headline figure
+    supplier_chain: upstream value added lost through the Leontief inverse of the same table, reported as its own line
+    months: >-
+      the main model's West block run under TCB, TAI and TAI-n, registered as phase6.retaliation entries (configs/toy.yaml) in
+      report.west. Structural additions (channel attachment by case key instead of by R4's values; new inputs for back-end, legacy
+      chips, fab gases and the toolmakers' parts; buyer targeting for TAI-n) go behind default-off flags with the rule before as a
+      named variant, each measured on a toy run against its bar below before it is written in.
+    pipeline: one registered Snakemake rule for the dollar model, reading only params/ and the run's outputs and writing generated
+      CSVs; tests for registry, chain, invariants and reproduce-from-params
+  backtests:                                # each replays the dollar step (and, where the model reaches it, the West block) on one episode
+    registration: >-
+      the record of each episode (observable, value, range, grade, evidence ids) is written to an episodes file and its SHA-256 recorded
+      in deviation D287's notes at the end of S2, before the method is run on it. The method is replayed with the episode's own depth,
+      dates, countries and duration, on the same 1,000 draws.
+    episodes:
+      - {id: RB1, episode: 2025 US magnets (MOFCOM Ann. 18 of 2025, Apr-Jul 2025), observable: US value added lost (NAICS 336 and every
+         other industry the mapping keeps)}
+      - {id: RB2, episode: Japan 2025-26 (the heavy-rare-earth and dual-use measures against Japan), observable: Japan value added lost}
+      - {id: RB3, episode: Nexperia / Honda, Oct-Nov 2025, observable: value added lost at the stopped plants (US, JP, MX lines that ship to the US)}
+      - {id: RB4, episode: gallium and germanium 2023-24 (licensing from Aug 2023; US ban Dec 2024), observable: US and JP import
+         volume and price paths, and any recorded output loss}
+      - {id: RB5, episode: graphite 2023 (end-use review from Dec 2023), observable: KR and JP import paths and recorded output loss}
+    out_of_sample: >-
+      a row derived from an episode's record (k_i, S_ic, reroute_ic and the like) is not tested on that episode: each backtest is
+      replayed with the rows re-derived without that episode (leave one episode out), with the same derivation code; where a row
+      rests on that episode alone, it falls back to its judgement range for that replay. Both the leave-one-out replay (the test) and
+      the replay on the full rows (in-sample, a fit check only) are reported, labelled.
+    pass_bar: >-                            # frozen at S1 (main's reply 004): not changed after any record or replay is seen
+      an episode passes if the record's central lies inside the method's 5-95% band and the method's median is within a factor of 3
+      of the record's central (where the central is above 0). Where the record is zero or below a stated ceiling, it passes if at
+      least 25% of draws lie at or below the ceiling. Each result is reported as an over- or under-prediction with its ratio and the
+      record's percentile in the draws. The build passes S5 if at least 4 of 5 episodes pass.
+    kint: >-                                # D297: pre-registered before any replay
+      a second method beside the registered one in every table: industry j's output loss f_j = 1 - prod_i (1 - e_ij x min(1, k_i x
+      sh_ij)), e_ij the share of j's gross output made by detail sub-industries that use input i (manufactured inputs: direct cost share
+      >= rc.kint.tau, 0.0001|0.001|0.01, grade D; materials: mapped by the end-use concordance; definitional mappings and cells where
+      the concordance's columns disagree take e = 1; detail: BEA 2017 for the US, MIC 2020 for Japan, the US pattern within each ICIO
+      industry for NL, KR, TW). The exposure table is fixed: pipeline/retal/spec/kint_exposure.csv. Decision rule: if the registered
+      method fails the 4-of-5 bar and more of its failing episodes over-predict than under-predict, and kint passes the bar, kint
+      becomes the headline; both are printed and the switch disclosed. If both fail, both are reported, with no further tuning
+    on_fail: no row or structure is tuned to the episode; the failure goes to main with a proposed logged fix (a deviation), and the
+      failed result stays in the deliverables beside any fix
+  judgement_share:                          # D294; main's reply 020
+    rule: >-
+      before S8, the share of each TCB and TAI dollar headline's variance that comes from grade-D rows is computed (the variance-share
+      machinery or a grouped Sobol on the dollar step) and reported in FINAL. Where grade-D rows carry more than half of a headline's
+      variance, the headline text says so, not only a footnote
+  decision_rules:
+    - no row is reverted, and no structure is kept or dropped, for the direction it moves a result
+    - a structural change is measured on a toy run (200 draws, seed 1) against a bar set here, before the measurement. It is written
+      in only if (1) off, the model is identical bit for bit (every existing pair, report.headline and the replicate snapshot);
+      (2) on, the invariants hold in every toy draw (a deeper or wider cut never raises the West's compute or lowers the dollar loss);
+      (3) at the centrals it reproduces a hand calculation of the same case within 5%. The size of the effect is reported, not used.
+    - every value enters through evidence/tables/derivations.csv and the range rule (CONVENTIONS.md sec. 2); every research block is
+      verified by a different model (REDERIVE_VERIFY.md) before its rows count; every row change is checked by an independent auditor
+      before S4 uses it
+    - results are reported per case and per variant, never averaged; TCB, TAI and TAI-n are conditions, not forecasts, and shares of
+      draws are not called probabilities

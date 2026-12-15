@@ -1,0 +1,150 @@
+ICIO 2020: 3465 country-industries, 462 final-demand columns; max |Z.1 + F - OUT| / OUT = 8.85e-03; world output 166,488,566 USD mn
+ICIO 2020: max |L F - OUT| / OUT = 7.48e-03
+ICIO 2020 CHN_B07_08: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2020 CHN_C13T15: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2020 CHN_C20: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2020 CHN_C23: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2020 CHN_C24: sum over the world of embodied_final / intermediate sales outside China = 0.999999
+ICIO 2020 CHN_C25: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2020 CHN_C26: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2020 CHN_C27: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2020 CHN_C28: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2020 CHN_C31T33: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2019: 3465 country-industries, 462 final-demand columns; max |Z.1 + F - OUT| / OUT = 1.64e-02; world output 170,744,713 USD mn
+ICIO 2019: max |L F - OUT| / OUT = 6.27e-03
+ICIO 2019 CHN_B07_08: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2019 CHN_C13T15: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2019 CHN_C20: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2019 CHN_C23: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2019 CHN_C24: sum over the world of embodied_final / intermediate sales outside China = 0.999999
+ICIO 2019 CHN_C25: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2019 CHN_C26: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2019 CHN_C27: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2019 CHN_C28: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+ICIO 2019 CHN_C31T33: sum over the world of embodied_final / intermediate sales outside China = 1.000000
+BEA 2017: 402 commodities x 402 industries; total industry output 33,772,568 USD mn; value added (basic prices) 18,916,542; sum of V rows against T018: max rel. gap 7.15e-04
+coverage (industries with a non-zero share, per input, table and country):
+country                             JP   KR   NL   TW   US
+input_id            table    year                         
+antimony            BEA2017  2017    0    0    0    0  414
+                    ICIO2023 2019   98   98   98   98   98
+                             2020   98   98   98   98   98
+ccl                 BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+chips               BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+compound_wafers     BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+cooling             BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+discretes           BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+fluorspar           BEA2017  2017    0    0    0    0  425
+                    ICIO2023 2019  108  108  108  108  108
+                             2020  108  108  108  108  108
+gallium             BEA2017  2017    0    0    0    0  401
+                    ICIO2023 2019   90   90   90   90   90
+                             2020   90   90   90   90   90
+gensets             BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+germanium           BEA2017  2017    0    0    0    0  412
+                    ICIO2023 2019   98   98   98   98   98
+                             2020   98   98   98   98   98
+glass_fabric        BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+graphite_artificial BEA2017  2017    0    0    0    0  427
+                    ICIO2023 2019  108  108  108  108  108
+                             2020  108  108  108  108  108
+graphite_natural    BEA2017  2017    0    0    0    0  427
+                    ICIO2023 2019  108  108  108  108  108
+                             2020  108  108  108  108  108
+hf                  BEA2017  2017    0    0    0    0  425
+                    ICIO2023 2019  108  108  108  108  108
+                             2020  108  108  108  108  108
+hv_cable            BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+indium              BEA2017  2017    0    0    0    0  405
+                    ICIO2023 2019   94   94   94   94   94
+                             2020   94   94   94   94   94
+lasers              BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+magnets             BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+mlcc                BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+neon                BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+optical_modules     BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+optics              BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+pcb                 BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+phosphoric_acid     BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+photoresist         BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+power_supplies      BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+quartzware          BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+re_compounds        BEA2017  2017    0    0    0    0  419
+                    ICIO2023 2019  104  104  104  104  104
+                             2020  104  104  104  104  104
+re_metals           BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+re_yttrium          BEA2017  2017    0    0    0    0  419
+                    ICIO2023 2019  104  104  104  104  104
+                             2020  104  104  104  104  104
+storage_cells       BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+superhard           BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+switchgear          BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+tantalum            BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+tool_parts          BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+transformers        BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+tungsten            BEA2017  2017    0    0    0    0  413
+                    ICIO2023 2019  100  100  100  100  100
+                             2020  100  100  100  100  100
+turbine_parts       BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+vacuum_pumps        BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+wf6                 BEA2017  2017    0    0    0    0  400
+                    ICIO2023 2019   88   88   88   88   88
+                             2020   88   88   88   88   88
+share sums per input x table x country x origin x variant: min 0.999999, max 1.000000 (0 where a row sells nothing to the country)
+all shares finite: True

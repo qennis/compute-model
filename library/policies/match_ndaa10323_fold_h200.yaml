@@ -1,0 +1,18 @@
+# FY27 NDAA Sec. 10323's fold state (match_ndaa10323_fold) with the H200 stock approved / staged for China released (D-RS-FILL237-01, -01c, -01d): in the runs where
+# the US fold is drawn, a one-off licensed stock of h200.hk_stock_m H200 (0.4 | 0.5 | 0.7 M, drawn per run; D-RS-FILL237-01c) lands on the licensed stream evenly over four
+# quarters from the fold's first eased step, at conv.h100e_per_h200 H100e each, IN PLACE of the scheduled licensed flow in those quarters
+# (max of the two: the same inventory, D-RS-FILL237-01d), not on top, and BEFORE the licensed cap (nonfab.licensed.cap, the
+# 50%-of-US limit OVERWATCH keeps): what lands is what the cap lets in. The grid pairs it with retal_tcf (concession_u).
+id: match_ndaa10323_fold_h200
+kind: policy
+label: "FY27 NDAA Sec. 10323 fold, with the H200 stock approved / staged for China (0.4-0.7M) released over four quarters, within the licensed cap"
+status: example
+sources: [D-RS-FILL237-01, D-RS-FILL237-01c, D-RS-FILL237-01d, D-RS-P1NDAA-03, D-RS-FIX237-04]
+base: match_ndaa10323_fold
+field_sources:
+  hits.china.licensed_stock_land_q: D-RS-FILL237-01
+hits:
+  china:
+    licensed_stock: h200.hk_stock_m
+    licensed_stock_per_unit: conv.h100e_per_h200
+    licensed_stock_land_q: 4

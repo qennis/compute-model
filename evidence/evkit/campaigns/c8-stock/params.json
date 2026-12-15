@@ -1,0 +1,12 @@
+{
+ "conv.fu.N_Z0_quarters.T2k": {"definition": "Frontier-usable (FU) AI accelerator stock at 2027Q1 (chips in clusters of at least 2,000 accelerators owned or rented by organisations that train or serve frontier-class models, plus compute rented abroad), in quarters of 2027Q1 China domestic AI chip output (H100e).",
+   "keywords": ["万卡", "千卡", "cluster of [0-9,]+ (GPU|H800|H100|Ascend)", "H100e", "installed base", "frontier", "智算中心", "算力规模", "EFLOPS"]},
+ "conv.N_Z0_quarters": {"definition": "China's AI accelerator stock at 2027Q1 (every chip in China plus compute rented offshore), in quarters of 2027Q1 China domestic AI chip output (H100e).",
+   "keywords": ["H20", "H800", "Ascend", "昇腾", "910[BC]", "data center revenue.{0,80}China", "inventory (provision|charge|write)", "shipments", "smuggl", "H100e", "MI308"]},
+ "conv.fu.share_new.T2k": {"definition": "Share of new China domestic AI accelerator output (Huawei Ascend, Cambricon, Hygon, etc.) that enters clusters of at least 2,000 accelerators owned or rented by organisations training or serving frontier-class models.",
+   "keywords": ["昇腾.{0,40}(集群|万卡)", "Ascend.{0,40}cluster", "寒武纪.{0,40}(客户|集中度)", "Cambricon", "海光", "前五名客户", "CloudMatrix", "SuperPoD", "超节点"]},
+ "stock.cover_months": {"definition": "Months of gross failures (consumption) of fab tool spare parts and consumable parts that Chinese fabs hold in stock (shared pool), at the time of a cut.",
+   "keywords": ["备品备件", "备件", "spare parts", "原材料.{0,40}(库存|存货)", "存货周转", "inventory", "8486\\.?90", "stockpil", "安全库存"]},
+ "nonfab.smuggled.fu_share.T2k": {"definition": "Share of AI accelerators smuggled into China that end up in clusters of at least 2,000 accelerators owned or rented by organisations that train or serve frontier-class models.",
+   "keywords": ["smuggl", "indictment", "diversion", "走私", "H100.{0,80}(China|中国)", "Megaspeed", "Supermicro|Super Micro", "Blackwell.{0,60}(smuggl|China)"]}
+}

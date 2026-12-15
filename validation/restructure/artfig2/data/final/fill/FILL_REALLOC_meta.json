@@ -1,0 +1,19 @@
+{
+ "part": "realloc",
+ "build": "bb59b233",
+ "git_head": "c076997f",
+ "run_id": "artfig2-fill-realloc seeds 1-5 n 10000 (scripts c076997f, model bb59b233, R0, China only)",
+ "n": 10000,
+ "decision": "D-RS-ARTFIG2-07",
+ "checks": {
+  "realloc_none 2028": 0.0,
+  "realloc_none 2030": 0.0,
+  "realloc_floor 2028": 0.0,
+  "realloc_floor 2030": 0.0,
+  "realloc_mix 2028": 0.0,
+  "realloc_mix 2030": 0.0,
+  "realloc_full 2028": 1.5347486840400323e-16,
+  "realloc_full 2030": 0.0
+ },
+ "seconds": 22
+}

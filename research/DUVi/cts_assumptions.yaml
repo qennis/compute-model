@@ -1,0 +1,210 @@
+name: cts_assumptions
+source: Brown and Khan (2026), research/DUVi/assumptions.csv (R1); built by research/DUVi/build_cts_overlay.py
+how_applied: 'model.core.apply_overrides on the parameter table (a list is [low, central, high]: their P10/P50/P90, drawn by our sampler in place
+  of our range; a number fixes the row), model flags merged into configs/toy.yaml''s model block, and the scenario keys in `policy` and in the
+  SERVICE and REALLOC blocks'' policy_theirs / policy_ours. Blocks not at theirs stay at the model as it is.'
+common:
+  lead_slice:
+    setup_p: central
+    smic_op: defect
+  overrides:
+    scenario.cut_start_q: 0.0
+  note_common: Every configuration of the decomposition cuts at 2027Q1 (their ban starts in 2027) and measures from there, so the timing of the
+    cut is not a block.
+policy:
+  name: cts_ban
+  scenario:
+    NL: 1
+    sunset: false
+    eff:NL: 1.0
+  note: 'A China-wide ban on new DUVi exports: the Dutch lever (immersion scanners; litho.tool_lever) at 1, effective at once, no leakage, no
+    certification lag, no sunset. The same in every configuration. Servicing, spares and the reallocation response are the blocks SERVICE and
+    REALLOC.'
+blocks:
+  TOOLS:
+    what: 'The tool-count inputs: installed base, domestic scanners, import pace, allocation to advanced fabs and to AI, and no response of domestic
+      output to the ban (their indigenous path does not depend on imports).'
+    ids:
+    - E01
+    - E02
+    - E03
+    - E04
+    - E17
+    - E18
+    - F08
+    - F09
+    - F14
+    - F16
+    - F17
+    - F18
+    - F19
+    - F20
+    - F23
+    model: {}
+    overrides:
+      litho.N_W0:
+      - 333.0
+      - 356.0
+      - 382.0
+      litho.M0: 22.5
+      litho.A_start: 1.0
+      litho.A_end: 1.0
+      litho.A_scale:
+      - 0.0
+      - 0.9722
+      - 5.317
+      litho.tau_D_rel: 1.0
+      litho.qual_lag_q: 0.0
+      litho.alpha_tool: 0.0
+      fleet.logic.ai_fab_share:
+      - 0.27
+      - 0.38
+      - 0.53
+      fleet.logic.ai_inflow_share: 0.38
+      fleet.logic.ai_divert_q: 0.0
+      fleet.logic.ai_use_share:
+      - 0.05
+      - 0.1
+      - 0.2
+      fleet.logic.ai_use_growth_q:
+      - 0.06765
+      - 0.1085
+      - 0.1472
+    notes:
+    - 'litho.N_W0: 1980i + 2050i + 2100i at 2026Q1 (E01-E03) plus the 2026 imports after the end-of-Q1 measurement (F08); their 1970i and older
+      (E04) are outside the model of AI chips and so outside this count.'
+    - 'litho.M0: the 2024-2025 pace, 90 systems a year (F09, F14): the no-ban path, flat; their Robust and Acceleration paths are other scenarios.'
+    - 'litho.A_start = litho.A_end = 1 and litho.A_scale = the count''s rate: their indigenous path (none before the commercial-equivalence year,
+      then 5, 10, 20 systems and +30/50/100% a year, F16, F17) cannot be written as our start-and-ramp, so it enters as the flat rate that gives
+      the same count of scanners by the end of 2035 (P10/P50/P90 of the Monte Carlo above, divided by 36 quarters). It puts them earlier than
+      they arrive; the count in 2035 is theirs. tau_D_rel 1 and qual_lag_q 0: equivalent to an NXT:1980i and counted on delivery.'
+    - 'litho.alpha_tool 0: no substitution of domestic scanners for lost imports (their indigenous production is independent of the ban).'
+    - 'fleet.logic.*: allocation to advanced fabs (E17; new tools enter at the same share, its central, F18) and to AI (E18); AI-use growth to
+      the 2030 allocation (F19, F20). In our model these shares set who bears a shortfall (they matter only with reallocation); the baseline''s
+      growth in AI output is in the block PERF.'
+  CONV:
+    what: 'The conversion of scanners to chips: wafer capacity, exposures, dies, yields, packaging (Appendix D). Our model is normalised (conv.cap0,
+      d, y_L, h, y_H = 1), so only the starting output in M H100e is a number.'
+    ids:
+    - D01
+    - D03
+    - D04
+    - D06
+    - D08
+    - D09
+    - D11
+    - D12
+    - E19
+    model: {}
+    overrides:
+      conv.output_mh100e_q:
+      - 0.08995
+      - 0.2327
+      - 0.5962
+    notes:
+    - 'conv.output_mh100e_q = AI-allocated tools in 2027 (fleet x advanced share x AI-use share) x their per-tool output in 2027 (28 M H100e a
+      year at the Physical ceiling over the 298-tool stockpile: Table 45, p.114), spread over the four quarters of 2027 at the first-phase growth
+      of the block PERF (so that the fabs'' 2027 total is theirs), P10/P50/P90 of the product. This scales the absolute outcomes in M H100e and
+      cancels from every ratio and every delay: no throughput, yield, dies-per-wafer or exposure input of Appendix D has a counterpart that moves
+      a relative outcome in our model.'
+  COMPL:
+    what: 'Complementary bottlenecks: they assume etch, deposition, metrology, HBM stacking, packaging and power never bind (lithography is the
+      only constraint, p.108); ours has etch, track, five HBM groups and a power margin.'
+    ids:
+    - F01
+    - D13
+    model: {}
+    overrides:
+      etch.headroom: 50.0
+      track.headroom: 50.0
+      hbm.headroom: 50.0
+      conv.P_Z_margin: 100.0
+    notes:
+    - Headrooms of 50 times the litho capacity make lithography the only binding group in every draw.
+  PERF:
+    what: 'Output per fleet tool over time. Theirs: one chip (Ascend 910C) whose throughput converges from SMIC and CXMT levels to mature levels
+      by 2031, one performance factor of 1/3/8% a year, and the Baseline''s rising AI share of advanced capacity. Ours: compute per chip made
+      grows by conv.chip_growth_q a quarter (two phases), chips keep the efficiency of their quarter of making (eta_mode cohort), and HBM capacity
+      per tool grows by hbm.growth_q.'
+    ids:
+    - F03
+    - F04
+    - F05
+    - F19
+    - F20
+    - D06
+    - D09
+    - D11
+    model: {}
+    overrides:
+      conv.chip_growth_q:
+      - 0.1497
+      - 0.2046
+      - 0.2623
+      conv.growth_break_yr: 2031.0
+      conv.growth_late_share:
+      - 0.04064
+      - 0.1441
+      - 0.2748
+      hbm.growth_q: 0.2046
+    notes:
+    - 'Their output per fleet tool rises by (mature / 2026 throughput) x (AI-use share in 2030 / in 2026) to 2031 and by (AI-use share 2035 /
+      2030) x (1 + performance factor)^4 after (Monte Carlo above, on D06, D09, D11, E18, F04, F19, F20). It is written as our two-phase per-quarter
+      growth, break in 2031. Our model puts yield learning, node, design and the AI share of the fleet into the one row conv.chip_growth_q, so
+      convergence, the performance factor and the allocation path cannot be swapped separately: this block is all three.'
+    - 'hbm.growth_q is set to the same growth at its central: their HBM throughput converges with their logic throughput (Table 23).'
+  SERVICE:
+    what: 'Servicing and spares: they model no scanner failures, retirements or servicing losses (p.121); a servicing ban is outside the model.
+      Ours withdraws OEM service and repair of the Dutch-vendor scanners and their spares (the fade of the scanner subsystems), on top of the
+      servicing the Dutch licence and US rules already withdraw.'
+    ids:
+    - F06
+    - H06
+    model:
+      china_pre_cut: none
+    overrides: {}
+    policy_theirs:
+      service:NL: 0.0
+      off:part:stage_optics: true
+      off:part:gen_spares: true
+    policy_ours:
+      service:NL: 1.0
+    notes:
+    - 'At theirs: the ban cuts new scanners only: no service denial, no cut of the Dutch-vendor spares, and no share of the fleet already without
+      service in the baseline.'
+  REALLOC:
+    what: 'Reallocation: in their model the split of tools between AI and other products is a scenario input, not a response to the ban. Ours
+      lets China move tools, parts, servicers and product mix to the AI subfleet after a cut.'
+    ids:
+    - F10
+    - F20
+    - F21
+    model: {}
+    overrides: {}
+    policy_theirs:
+      realloc: none
+    policy_ours:
+      realloc: full
+    notes:
+    - Ours is the full-priority reading (the model reports no reallocation and full priority side by side, never averaged); the 128 configurations
+      with REALLOC at theirs are the decomposition at our no-reallocation headline.
+  NONFAB:
+    what: 'The non-fab streams of compute: licensed imports, smuggled chips, the stockpile of foreign-made dies, rented compute abroad. They count
+      production in China''s fabs only.'
+    ids:
+    - F01
+    model:
+      chip_imports: false
+    overrides: {}
+    notes:
+    - 'chip_imports false: no compute from outside China''s fabs is added to the stock.'
+  STOCK:
+    what: 'What the stock counts: they have no stock (annual production); ours counts the frontier-usable stock (clusters of 2,000 or more cards
+      at organisations that train or serve frontier models), not every chip.'
+    ids:
+    - F03
+    model:
+      stock_def: all
+    overrides: {}
+    notes:
+    - 'stock_def all: every chip counts, as in production totals. Acts on the stock and the delay, not on the flow of chips from the fabs.'

@@ -1,0 +1,18 @@
+# Months model (configs/toy.yaml phase2 R1): a licensing slowdown on the licensed minerals, eased after its acute phase.
+# Phase-2 only: no run of the canonical steps reports it (D-RS-A2-02).
+id: retal_r1
+kind: retaliation
+label: "licensing slowdown on the licensed minerals"
+status: example
+sources: [retal.R1.depth, retal.R1.acute_q, retal.R1.acute_relief, D095, D-RS-A2-01]
+hits:
+  west:
+    dy_magnet: retal.R1.depth
+    gallium: retal.R1.depth
+    germanium: retal.R1.depth
+    tungsten: retal.R1.depth
+    inp: retal.R1.depth
+    faraday: retal.R1.depth
+    cascade: retal.cascade
+    end_q: retal.R1.acute_q
+    relief: retal.R1.acute_relief

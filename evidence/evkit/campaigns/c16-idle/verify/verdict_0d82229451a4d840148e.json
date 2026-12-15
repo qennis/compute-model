@@ -1,0 +1,17 @@
+{
+ "packet_id": "0d82229451a4d840148e",
+ "packet_sha": "0d82229451a4d840148e",
+ "status": "rejected",
+ "grade": "A",
+ "primary": true,
+ "independence_key": "SMIC (中芯国际) 2025 annual report (A-share, cninfo 1225037057), consolidated fixed-asset note",
+ "mapping_expr": "x",
+ "mapped_low": 0.0015,
+ "mapped_high": 0.0015,
+ "matched_independent_copy": false,
+ "source_title": "中芯国际集成电路制造有限公司 2025 annual report (A-share, cninfo 1225037057)",
+ "source_date": "2026-03-27",
+ "better_original": "",
+ "kind": "lower_bound",
+ "notes": "Record checked: the capture's consolidated notes (合并财务报表项目注释), 21. 固定资产 (1) and (2), p.169: machinery gross book value closing balance and the 暂时闲置的固定资产 row (machinery, gross, accumulated depreciation, impairment, carrying value 0) match the quote; elided text read (depreciation and impairment rows only, nothing that changes meaning); arithmetic 444,756 / 287,152,451 = 0.00155 (2025-12-31). The record is a grade-A primary filing and the number is right. Definition fit fails, so rejected as not mapping, not as a bad number. The card's parameter is the share of installed scanners and tracks at China's AI logic fabs (SMIC's advanced fabs and the Huawei-linked fabs) standing idle at t=0 (2027Q1), by tool count. The packet is SMIC's company-wide share of all machinery by gross book value that the accounts classify as temporarily idle. A lower bound needs formally idle tools to be a subset of the parameter's idle tools, and the populations do not nest: (a) the numerator is SMIC-wide, all fabs including the mature-node 8-inch and 12-inch fabs (Tianjin, Shenzhen, Shanghai 8-inch, Beijing mature lines) that are not in the AI-fab set; fully written-down idle machinery is most plausibly old mature-node or 8-inch equipment, so the AI fabs' own formal-idle share can be lower than the company share, even zero; (b) it covers every tool class, so none of the formally idle machinery need be scanners and tracks; (c) the Huawei-linked fabs are outside the record entirely; (d) the weight is historical gross cost, not count (a value share of old cheap tools understates a count share, but this direction only helps once (a)-(b) nest, which they do not); (e) the date is 2025-12-31, not 2027Q1. Going from this ratio to the parameter needs a judgement (the share of formal-idle machinery sitting at AI fabs and in this tool group), not unit-factor arithmetic, so per VERIFIER.md check 2 it is rejected. Its proper use is as context (accounting-idle is small; under-loading of running lines does not enter it), not as a bound. mapping_expr x is recorded only as the claimed reading, not as an accepted mapping."
+}

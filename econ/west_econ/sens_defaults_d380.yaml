@@ -1,0 +1,20 @@
+# D380 sensitivity defaults (C378-50, flag --sens switching_nonchina). Read ONLY under that flag and ONLY for an input whose state
+# block has no "switching_nonchina" entry. Not a headline input.
+#
+# N(t) = min(spare_share x O x R_N(t), G - L): spare_share is the existing, already-qualified non-China supply that can be redirected
+# to this buyer country, as a share of the block's baseline China-origin flow O (t/month); R_N is the engine's ramp (0 at t0, 0.5 at
+# t_half_m, 1 at t_full_m). Keys are matched as substrings of the input name, in file order (first match wins).
+# Every value below is the lead engine agent's judgement (grade D unless stated), set wide on purpose; reasons on each line.
+fallback: {spare_share: 0.0}            # an input not listed gets no switching credit (no sourced spare)
+inputs:
+  magnets:          {spare_share: 0.0, t_half_m: [6, 12], t_full_m: [12, 24]}  # D373c: no spare qualified non-China magnet / Dy-Tb capacity in year 1 (grade C); covers magnets_civil, magnets_defence, magnets_DyTb_SmCo
+  heavy_re_dy_tb:   {spare_share: 0.0, t_half_m: [6, 12], t_full_m: [12, 24]}  # D373c: Lynas heavy-RE separation ~90 t/yr is committed offtake, not spare (grade C)
+  gallium:          {spare_share: 0.0, t_half_m: [6, 12], t_full_m: [12, 24]}  # F3: no spare primary Ga outside China (grade A/C)
+  germanium:        {spare_share: 0.0, t_half_m: [6, 12], t_full_m: [12, 24]}  # F4: Umicore / Teck output already sold (grade A/C)
+  antimony:         {spare_share: [0.1, 0.4], t_half_m: [3, 6], t_full_m: [9, 18]}  # Green Tech (TH) ~8 kt/yr + Campine; a part of that reaches the US block (O ~300-960 t/mo) after qualification; tonnes not sourced (D)
+  graphite:         {spare_share: [0.0, 0.1], t_half_m: [6, 12], t_full_m: [12, 24]}  # plan row: TBD; small non-China anode-grade spare (POSCO Future M, Syrah Vidalia under-used), D
+  yttrium:          {spare_share: [0.0, 0.05], t_half_m: [6, 12], t_full_m: [12, 24]}  # Lynas / Solvay La Rochelle small Y oxide output, mostly committed (D)
+  ann57:            {spare_share: [0.0, 0.05], t_half_m: [6, 12], t_full_m: [12, 24]}  # Ho/Er/Tm/Eu/Yb: near-total China separation; minimal spare (D)
+  diamond_powder:   {spare_share: [0.05, 0.3], t_half_m: [2, 4], t_full_m: [6, 12]}  # US synthetic diamond ~160 Mct (S2 header) and Element Six; spare share of the China flow unsourced (D)
+  ann58_anode:      {spare_share: [0.0, 0.1], t_half_m: [6, 12], t_full_m: [12, 24]}  # KR/JP anode makers' idle lines; qualification 6-12 months (D)
+  testinput:        {spare_share: 0.0}  # SMOKE state

@@ -1,0 +1,318 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B13b-021","read by a derivation","B13b","","litho.service_loss","0.05|0.5|1.0","0.05","0.5","1.0","share of throughput","2026-10-13","","","","C","","","T-f3f3cca0a9","No new evidence on the unserviced state","","","","","",""
+"B13b_subsystems-015.1","read by a derivation","B13b","scanner / software: calibration routines and machine constants after a part swap or major repair","drift_q","0|0.01|0.05","0.0","0.01","0.05","1/quarter","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. FT 2025-12-19 via CTS p.43 (local) and several relays (snippet): Chinese fabs upgraded NXT:1980i tools with bought-in wafer stages, lenses and alignment sensors, 'relying on Chinese vendors for installation and servicing', and 7 nm yields improved","","","","","",""
+"B13b_subsystems-015.2","read by a derivation","B13b","scanner / software: calibration routines and machine constants after a part swap or major repair","china_recal","0.3|0.6|0.9","0.3","0.6","0.9","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. FT 2025-12-19 via CTS p.43 (local) and several relays (snippet): Chinese fabs upgraded NXT:1980i tools with bought-in wafer stages, lenses and alignment sensors, 'relying on Chinese vendors for installation and servicing', and 7 nm yields improved","","","","","",""
+"B13b_subsystems-021.2","read by a derivation","B13b","etch / software, recipes and fault diagnosis","china_recal","0.6|0.85|1.0","0.6","0.85","1.0","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. YMTC chairman 2023 (opened in B13): tools 'paralysed on the shop floor' for lack of parts, yet output grew","","","","","",""
+"B13c-010","read by a derivation","B13c","","svc.scanner.diagnostics.drift_q","0|0.01|0.056","0.0","0.01","0.056","share per quarter","2026-10-14","","","","D","","W2-117;W2-125","T-ad638fe7ed","Q1 row remote diagnostics: ~0.73 escalations/tool-quarter (MTBI ~150 h W2-125, 95% solved locally W2-117, both C) x 0-7 days (D)","","","","","",""
+"B18-004","read by a derivation","B18","","brick.teardown.already_captured","0.4|0.7|0.95","0.4","0.7","0.95","share","2025-12-18","","","","C","","","T-2f961bde30","Reuters 17-18 Dec 2025 via Asia Financial (opened): about 100 engineers reverse-engineer parts from EUV and DUV machines, salvaged older ASML tools bought second-hand, former ASML engineers recruited; XTAL 2015 (computational lithography source code); ASML annual report 2022 (data misappropriation by an employee in China); FT Dec 2025 (third-party upgrades of NXT:1980i)","","","","","",""
+"B18-022","read by a derivation","B18","","fold.prob","0.3|0.6|0.9","0.3","0.6","0.9","probability","2025-11-10","","","","C","","","L-8fed0f6b5e","sourcing/B3_episodes.csv, B3.md section (c), B9b.md section 1.4; Affiliates Rule: Jones Day and Squire Patton Boggs notes (opened)","","sourcing/B3_episodes.csv","","","",""
+"B19-001","read by a derivation","B19","","allyfold.NL.follow_prob","0.15|0.5|0.9","0.15","0.5","0.9","share","2025-11 to 2026-10","","","","C","","","T-068cb6c9a0","B19.md sections 1 and 3; Nexperia (B17 sec. 7, Evertiq 2025-11-19 opened); Sjoerdsma 2026-05-12/06-15 (Aanhangsel 1903, 2251, opened in B17) and 2026-06-24 (NL Times, opened); B17 sec. 4","","","","","",""
+"B19-018","read by a derivation","B19","","allyfold.solo_us_reimpose_lag_q","0.66|1|3","0.66","1.0","3.0","","2026","","","","C","","","T-8ad1ecc01b","B1.md (60-day clause); B17 sec. 4e (US 0% de minimis rule Oct 2023); my reasoning","","","","","",""
+"B21-007","cited by a handoff keep row; read by a derivation","B21","","hbm.depo.share_jp","0.05|0.12|0.3","0.05","0.12","0.3","share of group","2019 to 2026-08","","","","C","","","T-bf3a41341f","customs (Japan 4-14% of CVD/PVD imports); Ebara (plating, CMP), TEL, Kokusai (recall)","","","","","",""
+"B21-017","cited by a handoff keep row; read by a derivation","B21","","hbm.bond.share_jp","0.05|0.15|0.3","0.05","0.15","0.3","share of group","2024-07 to 2025","","","","C","","","T-591efc60aa","Shinkawa, Toray Engineering TC bonders (wallstreetcn/半导体行业观察 2024-07-23, opened, B for vendor list, not China); TEL temporary bond/debond (in params); customs 84864029 JPN 20-27%","","","","","",""
+"B3-001","read by a derivation","B3","","west.soften_full_q","4|20|60","4.0","20.0","60.0","quarters","2026-10-12","","","","B","","","L-3f8353e188","research/recovery_speed.md (20 episodes); B3_episodes.csv adds Japan 2026 (no replacement at 3 quarters; Lynas 0.19 of lost Dy/Tb per quarter), antimony (non-Chinese output fell), Japan-Korea HF (3)","","research/recovery_speed.md","","","",""
+"B3-003","read by a derivation","B3","","west.gallium.soften_full_q","16|28|60","16.0","28.0","60.0","quarters","2026-10-12","","","","A","","","L-3f8353e188","GACC: China exports 911 kg (2025), 600 kg (Jan-Aug 2026); no new non-Chinese primary output at 12 quarters (research/recovery_speed.md A8)","","research/recovery_speed.md","","","",""
+"B4-002","read by a derivation","B4","","west.inp.china_share","0.1|0.4|0.95","0.1","0.4","0.95","share","2026-08-13","","","","B","","","T-d325ab41ba","AXT filings as above; Reuters 2026-06-11 (earlier memo)","","","","","",""
+"B5-014","read by a derivation","B5","","etch.rf_gen.r_keep","0.05|0.5|0.95","0.05","0.5","0.95","share","2026-08","","","","C","","","T-972350fc96","same as etch.esc.r_keep","","","","","",""
+"B9b-021","cited by a handoff proposal; read by a derivation","B9b","","nonfab.smuggled.reach","0.1|0.3|0.6","0.1","0.3","0.6","share","2026-09","","","","C","","","T-0a5beae668","Epoch Malaysia insight (opened): one route, a quarter of the total, fell 80% after a permit rule; documented cases about 20% of the estimated flow (leads)","","","","","",""
+"P1A-038","read by a derivation","pair1_china_tool_parts","Overall equipment localization (芯谋 estimate)","localization","13.6 (2024)","","","","% domestic equipment","2025-04 (FY2024 annual report)","","","","B","","","S-591f610df7","珂玛科技 2024 annual report summary (citing 芯谋研究)","https://static.cninfo.com.cn/finalpage/2025-04-08/1223021331.PDF","raw/sources/S-591f610df7","","","",""
+"P1A-039","read by a derivation","pair1_china_tool_parts","珂玛 ESC/heater/SiC output (domestic ceramic modules)","substitution","Cumulative by end-2024: ESCs >10 produced and delivered (8in and 12in monopolar etch in mass production at 'customer B'; multi-zone heated ESC not yet tested); heaters >700 produced, >600 delivered; SiC kits >18 produced, >12 delivered; integrated-module revenue +810% y/y; semi ceramic parts revenue RMB 691.9M","","","","units; RMB M","2024 FY (pub. 2025-04)","","","","A","","","S-591f610df7","珂玛科技 2024 annual report summary","https://static.cninfo.com.cn/finalpage/2025-04-08/1223021331.PDF","raw/sources/S-591f610df7","","","",""
+"P3S-060","read by a derivation","pair3_us_grid_power","Mexico GOES imports (HS 722511)","share","2024 imports $340M: China $97.8M (>=28.8%, top origin), Japan $78.3M (23%), Russia $5.0M, US $4.6M, Korea $3.4M; ~$151M not attributed on page; Nuevo Leon (Prolec Monterrey region) takes $166M; Jul 2026 monthly imports $26M","","","","USD","2024; Jul 2026","","","","A","","","S-9b868fbcd7","Secretaria de Economia, DataMexico product profile 722511","https://www.economia.gob.mx/datamexico/en/profile/product/flat-rolled-silicon-steel-call-magnetic-silicon-electrical-steel-width-600-mm-grain-oriented","raw/sources/S-9b868fbcd7","","","",""
+"P4S-060","read by a derivation","pair4_us_minerals_components","US imports - static converters/PSUs (HS 850440)","share","2023 US imports of 850440 $17.95B: China 17.8% ($3.19B), Mexico 15.2%, Thailand 10.8%, Vietnam 8.0%, Japan 6.3%, Taiwan 5.4%","","","","US$; %","2023","","","","C","","","S-613a34fffd","TrendEconomy (UN Comtrade): US imports HS 850440","https://trendeconomy.com/data/h2/UnitedStatesOfAmerica/850440","raw/sources/S-613a34fffd","","","",""
+"Q2-CLIFF-001","read by a derivation","Q2","28nm","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-ce197ea289","Q2 yield-curve model output: D50 and beta by node and channel, P10/P50/P90","","research/Q2/curves/cliff.csv","","","",""
+"Q2-CLIFF-002","read by a derivation","Q2","16/14nm","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-ce197ea289","Q2 yield-curve model output: D50 and beta by node and channel, P10/P50/P90","","research/Q2/curves/cliff.csv","","","",""
+"Q2-CLIFF-004","read by a derivation","Q2","SMIC N+2","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-ce197ea289","Q2 yield-curve model output: D50 and beta by node and channel, P10/P50/P90","","research/Q2/curves/cliff.csv","","","",""
+"Q2-CLIFF-005","read by a derivation","Q2","SMIC N+3","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-ce197ea289","Q2 yield-curve model output: D50 and beta by node and channel, P10/P50/P90","","research/Q2/curves/cliff.csv","","","",""
+"Q2-CLIFF-006","read by a derivation","Q2","CXMT G4","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-ce197ea289","Q2 yield-curve model output: D50 and beta by node and channel, P10/P50/P90","","research/Q2/curves/cliff.csv","","","",""
+"Q3-D-020","cited by a handoff keep row","Q3","diversion_in_place / CXMT_HF / all_tools","Two IPO-funded in-place line upgrades at CXMT subsidiary sites (planned, not installed): (1) 存储器晶圆制造量产线技术升级改造 (mass-production line): RMB 7.5bn total, of which equipment purchase+installation RMB 4.666bn; upgrade of etch, thin-film deposition and cleaning steps, 'gradual switch to mid/high-end product process'; 3-year build; facility works, tool move-in, tool commissioning and tool production start in batches by end-2027, completion acceptance by 1H2028. (2) DRAM存储器技术升级 (on the 示范线 demonstration line): RMB 18bn total, equipment RMB 17.4bn; etch, deposition, cleaning upgrade 'to a newer-generation process platform'; equipment purchasing from 2025Q4, tool move-in and commissioning in batches 2026 to end-2027; acceptance by 1H2028. Both at existing sites, no new land. Lithography is not listed among upgraded steps.","3","3.0","3.0","3.0","years project cycle (about 12 quarters; tool-in to production in batches over about 2 years)","2025-12-30 (plan 2025Q3-2028H1)","本项目拟在发行人子公司上进行技术改造，逐步实现向中高端产品生产线工艺技术的切换，包括刻蚀、薄膜沉积、清洗等工艺步骤的技术改造升级 ... 于2027 年底前分批实施厂务改造、机台搬入、机台调试、机台投产等工作，于 2028 年上半年前完成竣工验收。","The project will carry out technical upgrades at the issuer's subsidiary, gradually switching to mid/high-end product line process technology, including upgrades of etch, thin-film deposition and cleaning steps ... by end-2027, in batches: facility works, tool move-in, tool commissioning, tool production; completion acceptance before 1H2028.","Section 7 s.1 (PDF p.268); Annex s.11 募集资金运用具体情况 (PDF pp.363-364)","A","","","S-9145abb0d2","长鑫科技集团股份有限公司 招股说明书(申报稿)","https://pdf.dfcfw.com/pdf/H2_AN202512301811513791_1.pdf?t=1767447526446","raw/sources/S-9145abb0d2","build/source_text/S-9145abb0d2-5ee282a1d2-v3.txt","exact","research agent's saved excerpt"," 
+ 
+ 
+长鑫科技集团股份有限公司 
+CXMT Corporation 
+（安徽省合肥市经济技术开发区空港工业园兴业大道 388 号） 
+首次公开发行股票并在科创板上市 
+招股说明书 
+（申报稿） 
+ 
+ 
+保荐机构（主承销商） 
+  
+北京市朝阳区建国门外大街 1 号国贸大厦 2 座
+27 层及 28 层 北京市朝阳区安立路 66 号 4 号楼 
+科创板投资风险提示： 本次股票发行后拟在科创板上市，该市场具有较高的投资风
+险。科创板公司具有研发投入大、经营风险高、业绩不稳定、退市风险高等特点，
+投资者面临较大的市场风险。投资者应充分了解科创板的投资风险及本公司所披露
+的风险因素，审慎作出投资决定。 
+声明：本公司的发行申请尚需经上海证券交易所和中国证监会履行相应程序。本招
+股说明书（申报稿）不具有据以发行股票的法律效力，仅供预先披露之用。投资者
+应当以正式公告的招股说明书作为投资决定的依据。 
+
+长鑫科技集团股份有限公司            招股说明书 
+1-1-1 
+声明 
+中国证监会、 上海证券交易所对本次发行所作的任何决定或意见， 均不表明其对发
+行人注册申请文件及所披露信息的真实性、 准确性、 完整性作出保证， 也不表明其对发
+行人的盈利能力、 投资价值或者对投资者的收益作出实质性判断或保证。 任何与之相反
+的声明均属虚假不实陈述。 
+根据《证券法》的规定，股票依法发行后，发行人经营与收益的变化，由发行人自
+行负责； 投资者自主判断发行人的投资价值， 自主作出投资决策， 自行承担股票依法发
+行后因发行人经营与收益变化或者股票价格变动引致的投资风险。 
+ 
+长鑫科技集团股份有限公司            招股说明书 
+1-1-2 
+致投资者的声明 
+一、发行人上市的目的 
+（一）增强公司研发创新能力，加快技术迭代和产品布局的完善 
+自设立以来，公司始终专注于 DRAM 产品的研发、设计、生产及销售。DRAM 行
+业技术迭代快， 目前DDR5 和 LPDDR5/5X 等产品正加速渗透下游市场， 技术和产品先
+发优势、持续的研发投入以及高效的技术迭代能力对于公司构建市场竞争力至关重要。
+同时， 集成电路又是典型的人才密集型行业， 吸引、 留住高端人才是行业和公司持续发
+展的先决条件。 本次发行上市一方面能够通过募集资金有效增强公司持续研发投入的能
+力， 另一方面能够提升自身品牌影响力， 吸引全球顶尖人才加入公司， 增强公司研发团
+队技术创新能力。 
+（二）加快公司产能建设和升级，增强公司市场竞争力和盈利能力 
+公司产能规模已位居中国第一、全球第四，但距离 DRAM 行业前三家国际头部厂
+商仍有一定差距， 且产能规模亦远低于国内庞大的市场需求。 随着本次上市募集资金建
+设项目的稳步推进， 公司将加速工艺升级， 从而实现更低的单位成本， 更强的市场竞争
+力及盈利能力，更有效地满足未来全球下游市场旺盛的需求，助力公司在全球 DRAM
+市场中占据更有利的地位。 
+（三）把握广阔的市场成长空间，加快市场拓展并推动产业发展 
+集成电路是支撑经济社会发展的战略性、 基础性和先导性产业， 是引领新一轮科技
+革命和产业变革的关键力量。DRAM 作为集成电路产业发展的战略基础性产品，是数
+字经济时代的核心芯片之一， 也是国家信息基础设施战略安全的重要基石。 我国是全球
+主要 DRAM 消费市场，但本土品牌 DRAM 产品自给率仍较低，未来发展空间广阔。 
+经过多年发展，公司突破了 DRAM 关键核心技术并顺利实现产品自主研发、设计
+和商业化量产，填补了中国大陆 DRAM 产品在全球市场上的长期空白。本次发行上市
+能够有效加速公司产能规模的建设、 工艺技术的升级、 产品布局的完善和产品性能的优
+化， 增强公司对庞大市场需求的供给保障能力， 助力我国信息基础设施建设和新质生产
+长鑫科技集团股份有限公司            招股说明书 
+1-"
+"Q3-D-040","cited by a handoff keep row","Q3","parts / scanner_ArFi","ASML product-page statements on what is new in NXT:2050i vs NXT:1980Di (NXT4 platform, redesigned wafer stage with more powerful motor, new immersion hood, improved PARIS sensor mount, enhanced reticle clamps) and in NXT:2100i vs 2050i (new lens distortion manipulator, 12-colour alignment, new integrated sensor unit): which modules differ between receiver generations","qualitative","","","","","2026-10-15","Built on the future-proof NXT4 platform ... The redesigned wafer stage features a more powerful motor ... The TWINSCAN NXT:2050i features a new immersion hood that reduces water loss","","Key features sections 01-03","A","","","S-4d13794043","ASML TWINSCAN NXT:2050i / NXT:1980Di / NXT:2100i product pages","https://www.asml.com/en/products/duv-lithography-systems/twinscan-nxt2050i","raw/sources/S-4d13794043","build/source_text/S-4d13794043-135924972b-v3.txt","exact","archived source (live capture)","graphy DUV lithography Refurbished systems Metrology & inspection Computational lithography Customer support News Investors Contact us SupplierNet CustomerNet Search Search Home Products DUV lithography TWINSCAN NXT:2050i The TWINSCAN NXT:2050i is a high-productivity, dual-stage immersion lithography tool designed for volume production of 300 mm wafers at advanced nodes. 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9   n m ArF light source ≤   0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 n m Resolution 0 1 2 3 4 5 6 7 8 9 . 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 N A Projection optics 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 Wafers per hour Key features & benefits Built on the future-proof NXT4 platform, our TWINSCAN NXT:2050i pushes overlay limits and offers unparalleled productivity for an immersion lithography system. The TWINSCAN NXT:2050i is where state-of-the-art immersion lithography system design meets advanced lens design with a  numerical aperture (NA)  of 1.35 – the highest in the semiconductor industry right now. This step-and-scan system is a high-productivity, dual-stage tool designed for volume production. By combining high productivity with unprecedented overlay performance, this system addresses multiple patterning requirements, providing a cost-effective solution for the manufacturing of 300 mm wafers at advanced Logic and DRAM nodes. 01. Productivity The TWINSCAN NXT:2050i is raising the game for semiconductor productivity, able to produce 295 wafers per hour. This system is able to deliver 400 to 500 additional wafers per day, by reducing overhead times compared to earlier  TWINSCAN  systems. The redesigned wafer stage features a more powerful motor, able to accelerate faster and perform movements even more accurately. The TWINSCAN NXT:2050i features a new immersion hood that reduces water loss, significantly improving defectivity performance. This translates to improved product yield and higher productivity through fewer slowdowns. 02. Optics This system features a 1.35 NA 193 nm catadioptric projection lens that can achieve production resolutions down to 40 nm (C-quad) and 38 nm (dipole) and an in-line design supporting full 26 x 33 mm field size, 4X reduction and reticle compatibility with existing designs. The lens elements of this system are equipped with manipulators to correct for optical aberrations, enabling maximum productivity for  low-k 1 imaging. The lens fingerprint is now optimized in high-density and can be matched towards EUV. The Parallel ILIAS (PARIS) sensor all"
+"Q3-I-038","cited by a handoff keep row; cited by a handoff proposal","Q3","utilisation / NEW_ALL_SMIC / all_tools","SMIC consolidated monthly capacity (standard logic 8-inch-equivalent wafers), utilisation rate and quarterly capex, 1Q26 and 2Q26; management statement on qualifying newly added capacity","capacity 1,096,500 (2Q26) vs 1,078,250 (1Q26); utilisation 93.7% (2Q26), 93.1% (1Q26), 92.5% (2Q25); capex $1,835.7m (2Q26), $1,562.8m (1Q26)","","","","8-inch-equivalent wafers per month; % ; USD m","2026-06-30","The Company will flexibly allocate existing capacity and accelerate the qualification of newly added capacity to help ease supply constraints across the industry chain.","Same. Monthly capacity increased to 1,096,500 standard logic 8-inch equivalent wafers in 2Q26 from 1,078,250 in 1Q26; utilization rate 93.7% vs 93.1% in 1Q26 and 92.5% in 2Q25 (total wafers out divided by estimated total quarterly capacity); capex $1,835.7m in 2Q26 vs $1,562.8m in 1Q26.","PDF p.2 (outlook), p.5 (Capacity; Shipment and Utilization; Capex Summary)","A","","","S-7ed2672e78","SMIC Reports Unaudited Results for the Three Months Ended June 30, 2026","https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0813/2026081300353.pdf","raw/sources/S-7ed2672e78","build/source_text/S-7ed2672e78-7edd949b73-v3.txt","exact","research agent's saved excerpt","nsibility for the contents of this announcement, make no representation as to its accuracy or 
+completeness and expressly disclaim any liability whatsoever for  any loss howsoever arising from or in 
+reliance upon the whole or any part of the contents of this document. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SEMICONDUCTOR MANUFACTURING INTERNATIONAL CORPORATION 
+中 芯 國 際 集 成 電 路 製 造 有 限 公 司*  
+(Incorporated in the Cayman Islands with limited liability) 
+(STOCK CODE: 00981) 
+ 
+SMIC REPORTS UNAUDITED RESULTS FOR THE THREE MONTHS ENDED JUNE 30, 2026 
+ 
+The consolidated financial information is prepared and presented in acco rdance with International 
+Financial Reporting Standards (“IFRSs”), unless otherwise stated below.  
+ 
+ Revenue was $ 3,005.6 million in 2Q26, compared to $2,505.5 million in 1Q26, and $ 2,209.1 
+million in 2Q25.  
+ 
+ Gross profit was $760.6 million in 2Q26, compared to $503.6 million in 1Q26, and $449.8 million in 
+2Q25.  
+ 
+ Gross margin was 25.3% in 2Q26, compared to 20.1% in 1Q26 and 20.4% in 2Q25. 
+ 
+ 
+Set out below is a copy of the full text of the release by the Company and its subsidiaries (the “Group”) 
+on August 13, 2026, in relation to its unaudited results for the three months ended June 30, 2026. 
+ 
+All currency figures stated in this report are in US Dollars unless stated otherwise.  
+ 
+Shanghai, China –August 13 , 2026 – Semiconductor Manufacturing International Corp oration (SEHK: 
+00981; SSE STAR MARKET: 688981) (“SMIC”, the “Company” or “we”), one of the leading 
+semiconductor foundries in the world, today announced its cons"
+"Q4-2-040","cited by a handoff proposal","Q4","analyst_segment / H100e (mixed fleet) / mixed","Demand-side estimate of H100e needed: inference served 237,000 H100e continuous (installed base ~431,000 at 55% utilisation); dedicated training pool ~128,000 H100e; minimum installed base ~558,000 H100e; scaled to 2.8M H100e at 20% whole-fleet utilisation. Model date mid-2026 (published ChinaTalk, Substack)","128000","","128000.0","","H100e dedicated training pool (modelled)","2026 (published after supply-side post of the previous day)","you get a minimum total installed base of around 558,000 H100e. Scale up to account for chips in reserve, in transit, between runs, or not yet fully online, and you reach 2.8 million at 20% whole-fleet utilization","same","summary paragraph and training section","C","Training: anchor DeepSeek-V3's 2.788M H800-GPU-hours x 1.5 (assumed under-reporting), tiers of labs, = ~298M H100e-hours/year; / 2,336 available hours per chip-year (4 months active/yr at 80%) = ~128,000 H100e. Inference 237k / 0.55 = ~431k. 128k + 431k = ~559k ('around 558,000'). Training share of minimum base = 128/558 = 23%; of the 2.8M headline = 4.6%.","","S-336ef4438f","How Much Compute Does China Have? A Demand-Side Analysis (ChinaTalk)","https://www.chinatalk.media/p/how-much-compute-does-china-have","raw/sources/S-336ef4438f","build/source_text/S-336ef4438f-3bd5daadfd-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ChinaTalk Subscribe Sign in How Much Compute Does China Have? A Demand-Side Analysis deep dive! Nick Corvino Apr 08, 2026 55 7 4 Share Yesterday, my colleague Aqib Zakaria  published  an estimate of China’s supply-side compute capacity. By tallying chip shipments, smuggling reports, domestic production, and estimated Western cloud access, he arrived at  ~2.7 million H100-equivalent GPUs . Today, I’ll try to approach the same question from the demand side. Rather than counting chips, I’m counting workloads to estimate how much compute China’s AI ecosystem needs.  The demand-side approach is less precise than the supply-side (which means much more vibes-based guessing from me), but it offers a cross-check on whether the supply-side figure holds up. The number I landed on is  ~2.8 million H100e , which is nearly identical to Aqib’s estimate — though it’s entirely possible we’re both wrong in ways that happen to equalize. (We importantly did not share our numbers until after they were calculated!) Why does this matter? For one, export controls on advanced chips are only as good as our understanding of what those chips actually enable. If policymakers are debating whether to tighten restrictions on H200s or close cloud compute loopholes, they should probably have a concrete sense of what China’s AI ecosystem actually demands. Looking at demand could further allow us to infer how much compute Chinese companies are renting from Western cloud service providers.  The rest of this piece walks through"
+"Q4-P18","a handoff proposal","Q4","proposed values for the model parameter conv.chip_growth_q (Q4 handoff, 5. Compute growth per chip: `conv.chip_growth_q`)","conv.chip_growth_q","0.1","0.03","0.1","0.2","per quarter","2026-10-15","","","5. Compute growth per chip: `conv.chip_growth_q`","C","The row means compute per chip made (yield, node, design, wafer share). Q4 measures the design part. Per package, Ascend: 0.03 / 0.10 / 0.19 per quarter, grade C. Shipped mix +13%/q (2024->25), +3%/q (2025->26H1) (Q4-4-047). 910B->910C +22%/q per package, but that is two dies. 910C->950 fell ~11%/q per package: 950DT product pages give 0.43-0.49 PF BF16 and 0.80-0.92 PF FP8 per NPU (Q4-4-021/022/023), against the 910C's ~0.78 PF BF16. Roadmap FP8 950->970 +13%/q (Q4-4-003); 960DT pulled forward to 2027Q1 (Q4-4-008). Per die / per wafer, Ascend: 0.00 / 0.05 / 0.09, grade C. 910B->910C per die +2.9%/q; 910C die -> 950 die over 3.5 q +5.6%/q (product-page FP8) to +8.5%/q (keynote FP8), if the 950 is single-die (not published; INT8 vs FP8 not like for like). Nvidia, for comparison: 0.086-0.125 per generation (BF16); 0.12 measured (MLPerf); grade A; Q4-4-016..019, -026, -032, -033, -042. Recommendation: because the MATCH lever binds on wafers, use the per-die design rate plus the yield terms already in the row's note (Goldman 0.05 a quarter to 2030, Morgan Stanley 0.11 to 2027; B9), not package growth. Adding design 0.00 / 0.05 / 0.09 to yield 0.03 / 0.05 / 0.11 gives 0.03 / 0.10 / 0.20, against the current 0.01 / 0.07 / 0.13. The high end double-counts if the fab block already grows yield.","Q4-4-047;Q4-4-021;Q4-4-022;Q4-4-023;Q4-4-003;Q4-4-008;Q4-4-016;Q4-4-017;Q4-4-018;Q4-4-019;Q4-4-026;Q4-4-032;Q4-4-033;Q4-4-042;B9-001;Q2-3-009;Q4-D-005","T-7115a781c8","research/Q4/model_handoff.md, section 5. Compute growth per chip: `conv.chip_growth_q`","","","","","",""
+"Q5-R1-032","cited by a handoff proposal","Q5","non-fold / E18","Trump: most advanced Blackwell chips US-only (""We don't give [the Blackwell] chip to other people""); China may ""deal with Nvidia but not in terms of the most advanced""; first hint of a diminished Blackwell for China 11 Aug 2025","2025-11-02","","","","date (60 Minutes interview; article 4 Nov)","2025-11-04","""The most advanced, we will not let anybody have them other than the United States,” Trump tells 60 Minutes.","","","C","","","S-c081f25905","Trump Bans Nvidia Blackwell AI Chip Exports Beyond the US (Telco Magazine, 4 Nov 2025)","https://telcomagazine.com/news/why-trump-has-barred-china-from-nvidias-blackwell-ai-chips","raw/sources/S-c081f25905","build/source_text/S-c081f25905-5e60c35a00-v3.txt","exact","archived source (live capture)"," President Trump: Anna Moneymaker via Getty Images President Trump confirms Nvidia’s Blackwell AI chips are for US firms only, derailing South Korea deals and tightening controls on China access US President Donald Trump has announced the country will restrict Nvidia’s most advanced  Blackwell chips, to American firms only. This move cuts off China from access and casts serious doubt on South Korea's planned chip deals. The White House decision intensifies the ongoing battle between world powers over AI dominance and semiconductor control. Trump announces the decision in a televised interview on CBS’s 60 Minutes and later repeats his stance while speaking to reporters aboard Air Force One. ""The most advanced, we will not let anybody have them other than the United States,” Trump tells 60 Minutes. He adds: “We don’t give [the Blackwell] chip to other people.” His statement refers to Nvidia’s Blackwell line of chips, currently the most powerful semiconductors designed for AI and machine learning (ML) systems. These chips are crucial for training large AI models and accelerating data processing tasks. Blocking access to this technology reshapes international tech relationships and trade expectations. South Korea’s Nvidia deal faces uncertainty The restriction comes just as Nvidia finalises plans to deliver more than 260,000 Blackwell chips to South Korea. Leading South Korean companies, including Samsung Electronics, are set to receive the semiconductors as part of Nvidia’s broader Asi"
+"Q5-R1-042","cited by a handoff proposal","Q5","non-fold / E25","Commerce sends ""is-informed"" letters to Lam, Applied Materials, KLA halting tool shipments to two Hua Hong fabs (Fab 6 Shanghai, Fab 8a) - reported 28/29 Apr 2026, two weeks before Trump's 13-15 May Beijing state visit; no reversal found by 15 Oct 2026","2026-04-28","","","","date (Reuters report; TrendForce 29 Apr)","2026-04-29","the U.S. Department of Commerce has sent letters to several companies, including Lam Research, Applied Materials, and KLA, notifying them of new restrictions on tools and materials bound for two Hua Hong plants.","","","C","","","S-0bd8252471","U.S. Reportedly Moves to Block Chip Tool Shipments to China No.2 Foundry Hua Hong (TrendForce, citing Reuters, 29 Apr 2026)","https://www.trendforce.com/news/2026/04/29/news-u-s-reportedly-moves-to-block-chip-tool-shipments-to-china-no-2-foundry-hua-hong-as-it-seeks-7nm-after-smic/","raw/sources/S-0bd8252471","build/source_text/S-0bd8252471-6476561540-v3.txt","exact","archived source (live capture)","               DataTrack
+                             
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ About TrendForce News 
+ TrendForce News operates independently from our research team, curating key semiconductor and tech updates to support timely, informed decisions. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ News 
+ 
+ 
+ 
+ 
+ 
+ 
+ [News] U.S. Reportedly Moves to Block Chip Tool Shipments to China No.2 Foundry Hua Hong as It Seeks 7nm After SMIC 
+ 
+ 
+ 2026-04-29 
+ 
+ Semiconductors 
+ 
+ 
+                    editor                 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ The U.S. has reportedly halted shipments of semiconductor equipment to facilities operated by China’s second-largest foundry, Hua Hong. According to  Reuters , citing sources, the U.S. Department of Commerce has sent letters to several companies, including Lam Research, Applied Materials, and KLA, notifying them of new restrictions on tools and materials bound for two Hua Hong plants. U.S. officials believe these facilities may be involved in producing China’s most advanced chips. 
+ Hua Hong Group is reportedly developing advanced chip manufacturing technologies that could be applied to AI chip production, the report notes. The report adds that the Commerce Department’s letters are also intended to block equipment shipments to Hua Hong Group’s Huali. 
+ Currently, SMIC remains the only domestic player capable of producing chips using 7nm. However, Huali reportedly began developing its 7nm process at the Hua Hong Fab 6 facility last year, with support from Huawei-backed SiCarrier. As the report highlights, the company is targeting initial output of several thousand 7nm waf"
+"Q5-R1-049","cited by a handoff keep row; cited by a handoff proposal","Q5","trigger / E06","China announces Ga/Ge export licensing 3 Jul 2023 (effective 1 Aug 2023), widely read as response to US/Japan/NL chip controls; licences from Oct 2023 with no concession","2023-07-03","","","","date","2023-08-01","Licences issued from Oct 2023: the zero months ended by administrative processing, the lower plateau did not end","","","A","","","L-8fed0f6b5e","B3_episodes.csv row ""Gallium and germanium licensing, Ann. 23 of 2023"" and B19 pressure_date (prior work)","file:///mnt/user-data/uploads/MATCH/sourcing/B3_episodes.csv","sourcing/B3_episodes.csv","","not checkable","none",""
+"Q5-R1-050","cited by a handoff keep row; cited by a handoff proposal","Q5","trigger / E07","China graphite licensing (Ann. 39 of 2023) effective 1 Dec 2023; no US or allied concession coincided","2023-12-01","","","","date","2023-12-01","Exporters obtained licences; S&P: fall 'more due to new paperwork requirements than any efforts by China to restrict outflow'","","","B","","","L-8fed0f6b5e","B3_episodes.csv row ""Graphite licensing, Ann. 39 of 2023"" (prior work)","file:///mnt/user-data/uploads/MATCH/sourcing/B3_episodes.csv","sourcing/B3_episodes.csv","","not checkable","none",""
+"Q5-R1-051","cited by a handoff proposal","Q5","trigger / E08","China bans Ga/Ge/Sb/superhard exports to the US 3 Dec 2024 (Ann. 46), day after the 2 Dec 2024 US package; para. 2 suspended 9 Nov 2025 (to 27 Nov 2026) - pressure removed with no US reversal of the Dec 2024 rules","2024-12-03","","","","date","2025-11-09","Busan; MOFCOM Ann. 72 suspends para. 2 only; the military end-user ban and the licensing regime stay","","","A","","","L-8fed0f6b5e","B3_episodes.csv row ""Ban on gallium, germanium, antimony, superhard materials to the US, Ann. 46 of 2024"" (prior work)","file:///mnt/user-data/uploads/MATCH/sourcing/B3_episodes.csv","sourcing/B3_episodes.csv","","not checkable","none",""
+"Q5-R3-040","cited by a handoff keep row","Q5","ally follow / nl-sjoerdsma-match-reuters","Dutch trade minister Sjoerdsma met Lutnick and lawmakers (Washington, Tue 23 Jun 2026): ""cooperation by force ... is undesirable""; US and NL disagree on whether ASML may sell and service some less-advanced equipment to Chinese customers; NL formalised Pax Silica membership (Japan and South Korea already members)","qualitative","","","","n/a","2026-06-24","If the excellent cooperative working relationship with Washington ""becomes cooperation by force ... that is undesirable from our point of view,"" he added.","","paras 1, 3-5","C","","","S-6a2e10af72","Dutch official presses US lawmakers over China chip export bill (Reuters via The Standard)","https://www.thestandard.com.hk/china/article/335449/Dutch-official-presses-US-lawmakers-over-China-chip-export-bill","raw/sources/S-6a2e10af72","build/source_text/S-6a2e10af72-ae63f573a2-v3.txt","exact","archived source (live capture)","e AI semiconductors, in part by setting up mechanisms to coerce allied countries to keep more equipment from China. The U.S. has led a worldwide effort to try to block Beijing from obtaining the most advanced chips and chipmaking tools, fearing it could use them to supercharge its military. Speaking to reporters on Tuesday in Washington, Dutch Trade Minister Sjoerd Sjoerdsma said the U.S. and the Netherlands share common goals over preventing sensitive technology from ending up in dangerous hands. However, ""elements in that Act seem to suggest that the United States might take control over some of these decisions that affect our national security and the way our companies operate,"" he said. If the excellent cooperative working relationship with Washington ""becomes cooperation by force ... that is undesirable from our point of view,"" he added. While the U.S. and Netherlands have agreed to restrict Dutch chip equipment maker ASML ASML.AS from sending China the advanced tools needed to make circuitry for AI chips, the countries disagree on whether ASML should be allowed to sell and service some less-advanced equipment to Chinese customers. Sjoerdsma was also in Washington to sign a declaration formalizing the Netherlands' membership in the Pax Silica group of U.S.-allied countries coordinating AI supply chains. Dutch participation in Pax Silica, led by Jacob Helberg, the U.S. undersecretary of state for economic affairs, is an important win for one of the pillars of U.S. tech diplomacy. The Netherlands has a ""worldwide obligation t"
+"Q6-2-007","cited by a handoff proposal","Q6","licensed_volume / licensed","AMD MI308 revenue to China in AMD fiscal Q4 2025 (quarter ended 27 Dec 2025), plus ~$360M release of reserved MI308 inventory charges","390","","390.0","","USD million (revenue)","quarter ended 2025-12-27","Fourth quarter AMD Instinct MI308 revenue to China was approximately $390 million.","","footnote (1) to GAAP results table","A","Units not disclosed. At ~$12k a chip (Epoch's H20 price; MI308 price unknown) ~32,500 chips, which matches ChinaTalk's 32,500 MI308X 'to date' at Apr 2026 (B9b); at Epoch's 0.33 H100e = ~10,700 H100e. Derivation C.","","S-b2635273a0","AMD Q4 and FY2025 earnings press release (8-K Ex. 99.1)","https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/q42025991.htm","raw/sources/S-b2635273a0","","exact","research agent's saved excerpt",""
+"Q6-2-008","cited by a handoff proposal","Q6","licensed_volume / licensed","AMD guidance for MI308 sales to China in fiscal Q1 2026 (quarter ending 28 Mar 2026)","100","","100.0","","USD million (guided revenue)","Q1 2026 guidance (issued 2026-02-03)","For the first quarter of 2026, AMD expects revenue to be approximately $9.8 billion, plus or minus $300 million, including approximately $100 million of AMD Instinct MI308 sales to China.","","Outlook paragraph","A","At ~$12k/chip about 8,000 chips, ~2,700 H100e (MI308X = 0.33 H100e, B9b). Guidance, not realised.","","S-b2635273a0","AMD Q4 and FY2025 earnings press release (8-K Ex. 99.1)","https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/q42025991.htm","raw/sources/S-b2635273a0","","exact","research agent's saved excerpt",""
+"Q7-B-022","cited by a handoff proposal","Q7","bill_reach / CXMT_HBM_BE / HBM stack as 'advanced-node integrated circuit' (trigger for facility limb (A) in all four texts)","thresholds: >0.20 Gb/mm2 (stack footprint) or >3000 TSVs per die","0.20 / 3000","","","","Gb per mm2 / TSVs per die","2026-10-15","(iii) More than 3000 through-silicon vias per die.","","772.1 definition of Advanced-Node Integrated Circuits","C","Regulation text A; application to HBM stacks and the claim that the bills import this definition are C.","","S-d544e5a9a3","15 CFR 772.1 (eCFR version 2026-01-01)","https://www.ecfr.gov/api/versioner/v1/full/2026-01-01/title-15.xml?part=772&section=772.1","raw/sources/S-d544e5a9a3","","exact","research agent's saved excerpt",""
+"Q7-C-033","cited by a handoff proposal","Q7","readiness / CN_ALL / 12-inch deep-silicon (TSV) ICP etcher","qualitative: repeat orders in WLP/2.5D/MEMS lines; 12-inch 3D-chip TSV etch process 'successfully verified' during FY2025; no unit count","","","","","","2025-12-31","公司 ICP 刻蚀设备类中的 8 英寸和 12 英寸深硅刻蚀设备 Primo TSV 200E、PrimoTSV 300E 在晶圆级先进封装、2.5D 封装和微机电系统芯片生产线等成熟市场继续获得重复订单的同时，在 12 英寸的 3D 芯片的硅通孔刻蚀工艺上得到成功验证","AMEC's 8- and 12-inch deep-silicon etchers Primo TSV 200E and 300E continue to win repeat orders in wafer-level advanced packaging, 2.5D packaging and MEMS lines, and have been successfully verified in the TSV etch process for 12-inch 3D chips.","printed p.43","A","","","S-00dcc8b609","中微公司 2025年年度报告","https://static.cninfo.com.cn/finalpage/2026-03-31/1225062431.PDF","raw/sources/S-00dcc8b609","build/source_text/S-00dcc8b609-be42723cbc-v3.txt","exact","research agent's saved excerpt","中微半导体设备（上海）股份有限公司2025 年年度报告
+1 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+2 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+3 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+4 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+5 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+6 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+7 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+8 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+9 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+10 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+11 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+12 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+13 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+14 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+15 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+16 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+17 / 259
+
+中微半导体设备（上海）股份有限公司2025 年年度报告
+18 / 259
+公司代码：688012 公司简称：中微公司
+中微半导体设备（上海）股份有限公司
+2025 年年度报告
+中微半导体设备（上海）股份有限公司2025 年年度报告
+19 / 259
+重要提示
+(一) 本公司董事会及董事、高级管理人员保证年度报告内容的真实性、准确性、完整性，不存在
+虚假记载、误导性陈述或重大遗漏，并承担个别和连带的法律责任。
+一、公司上市时未盈利且尚未实现盈利
+□是 √否
+二、重大风险提示
+报告期内，不存在对公司生产经营产生实质性影响的特别重大风险。公司已在报告中详细描述可
+能存在的相关风险，敬请查阅第三节管理层讨论与分析“四、风险因素”部分内容。
+三、公司全体董事出席董事会会议。
+四、普华永道中天会计师事务所"
+"Q7-P58","a handoff proposal","Q7","proposed values for the model parameter hbm.pre_cut.US (Q7 handoff, 7. `hbm.pre_cut.US`)","hbm.pre_cut.US","0.7","0.3","0.7","1","share of fleet","2026-10-16","","","7. `hbm.pre_cut.US`","C","Current: 0 | 0.5 | 1. Proposed: 0.3 | 0.7 | 1.0. Grade C. KLA says items and services to Chinese facilities producing advanced DRAM are restricted (Q7-B-114, A). Lam and AMAT state only generic China restrictions (Q7-B-113/115). Under 744.6(c)(2), US-person service at advanced-node CoC-HQ facilities needs a licence (Q7-B-061, A). HBM stacking lines are such facilities (Q7-B-022, C). CXMT is not listed (Q7-B-049). It is unknown whether knowledge is applied at OSATs; that sets the low end.","Q7-B-114;Q7-B-113;Q7-B-115;Q7-B-061;Q7-B-022;Q7-B-049","T-19a745af07","research/Q7/model_handoff.md, section 7. `hbm.pre_cut.US`","","","","","",""
+"Q7-P59","a handoff proposal","Q7","proposed values for the model parameter hbm.pre_cut.JP (Q7 handoff, 7. `hbm.pre_cut.US`)","hbm.pre_cut.JP","0","","0","","share of fleet","2026-10-16","","","7. `hbm.pre_cut.US`","C","Pre-cut for JP, KR, SG and NL tools: Proposed: 0. Grade C (an absence of vendor statements). Non-US servicers are outside 744.6 (Q7-B-061).","Q7-B-061","T-19a745af07","research/Q7/model_handoff.md, section 7. `hbm.pre_cut.US`","","","","","",""
+"Q7-P60","a handoff proposal","Q7","proposed values for the model parameter hbm.pre_cut.KR (Q7 handoff, 7. `hbm.pre_cut.US`)","hbm.pre_cut.KR","0","","0","","share of fleet","2026-10-16","","","7. `hbm.pre_cut.US`","C","Pre-cut for JP, KR, SG and NL tools: Proposed: 0. Grade C (an absence of vendor statements). Non-US servicers are outside 744.6 (Q7-B-061).","Q7-B-061","T-19a745af07","research/Q7/model_handoff.md, section 7. `hbm.pre_cut.US`","","","","","",""
+"Q7-P61","a handoff proposal","Q7","proposed values for the model parameter hbm.pre_cut.SG (Q7 handoff, 7. `hbm.pre_cut.US`)","hbm.pre_cut.SG","0","","0","","share of fleet","2026-10-16","","","7. `hbm.pre_cut.US`","C","Pre-cut for JP, KR, SG and NL tools: Proposed: 0. Grade C (an absence of vendor statements). Non-US servicers are outside 744.6 (Q7-B-061).","Q7-B-061","T-19a745af07","research/Q7/model_handoff.md, section 7. `hbm.pre_cut.US`","","","","","",""
+"Q7-P62","a handoff proposal","Q7","proposed values for the model parameter hbm.pre_cut.NL (Q7 handoff, 7. `hbm.pre_cut.US`)","hbm.pre_cut.NL","0","","0","","share of fleet","2026-10-16","","","7. `hbm.pre_cut.US`","C","Pre-cut for JP, KR, SG and NL tools: Proposed: 0. Grade C (an absence of vendor statements). Non-US servicers are outside 744.6 (Q7-B-061).","Q7-B-061","T-19a745af07","research/Q7/model_handoff.md, section 7. `hbm.pre_cut.US`","","","","","",""

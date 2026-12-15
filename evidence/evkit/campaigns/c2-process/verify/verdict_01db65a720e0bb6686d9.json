@@ -1,0 +1,16 @@
+{
+ "packet_id": "01db65a720e0bb6686d9",
+ "status": "accepted",
+ "grade": "C",
+ "primary": false,
+ "independence_key": "Bernstein, 'China Semiconductors: 2025 WFE competitive dynamics in China' (2026-05-28)",
+ "mapping_expr": "x / (1 - x)",
+ "mapped_low": 0.0638,
+ "mapped_high": 0.0638,
+ "source_title": "晶圆扩产叠加国产替代，设备行业开启三年上行周期 (CLS via TMTPost)",
+ "source_date": "2026-07-05",
+ "better_original": "",
+ "notes": "Quote exact in TMTPost article by 产联社CLS (section 国产化梯度). Context: Bernstein's localisation ladder for China WFE, 2025 (same report gives overall localisation 16% 2024 -> 21% 2025); coater/developer ~6%. Article's own text elsewhere says coater/developer, litho and high-end metrology localisation 'below 10%' and TEL holds 87% of the global track market, consistent. Bernstein report named in the article's source list (2026-05-28) but not openable (paywalled sell-side); no better original. Definition: domestic share s of China's track market (WFE scope, so front-end; basis presumably revenue, not units, and not stated). Parameter is domestic deliveries relative to imports, so A/M = s/(1-s), assuming the non-domestic share is imported (foreign vendors' tracks are made in Japan/Korea): 0.06 -> 0.064. Caveats for the human: year 2025, not the model start year; value not unit basis. Grade C: a news relay of an analyst report, no method stated. Same Bernstein number as packet fe72e51fad504f62a5c5 (gate-failed) - one source.",
+ "packet_sha": "01db65a720e0bb6686d9",
+ "matched_independent_copy": false
+}

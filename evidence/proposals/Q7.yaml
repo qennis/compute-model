@@ -1,0 +1,1871 @@
+# Q7 (China's HBM back end): proposals transcribed from research/Q7/model_handoff.md (revised 2026-10-16), read with
+# research/Q7/SUMMARY.md, tools_by_fab_step.csv, domestic_substitutes.csv (VA_* = the verifier's bands) and reach_matrix.csv.
+# Schema: evidence/proposals/README.md. Conventions of this transcription:
+# - current is the handoff's "now" as it states it; notes give the params/*.csv value wherever it differs or the handoff states none.
+# - kind keep: the handoff says "keep", or its proposed value equals the params row (no value change; the handoff adds evidence).
+#   Where a keep states no numbers or only a central, proposed repeats the params range it keeps (the notes say so), since
+#   [null, x, null] would read as a fixed value. Where the handoff states no grade, grade is null and the notes say so.
+# - Donor reach (section 6): under the model's default hbm_vendors: b21 the model reads realloc.tools.reach.b21.hbm_<g>, not B15's
+#   common realloc.tools.reach.hbm that the handoff compares with; section 6 is transcribed onto the b21 rows (see each note).
+#   There the handoff's "keep 0 | 0.1 | 0.4" for hbm_tsv and hbm_depo is a value change, so those two rows are kind existing.
+# - claims: the ids each row cites (ranges expanded) plus, as each note says, the evidence rows matching a source the row names
+#   without an id (B15, B17, B21, ASSUMPTIONS.md, the SemiAnalysis path, the verifier's bands) and the ids of a section the row
+#   cross-references (0.1, 0.3).
+# - Not transcribed, being "keep" with no new evidence: the hbm_*.headroom multipliers (section 4), hbm_*.service_loss and
+#   service_tau_q (section 7), the mem.* rows and part lifetimes and stocks (section 8). Section 0.3 is a finding with no
+#   proposal; its ids are carried by Q7-P26 (hbm.headroom), which cross-references it.
+
+block: Q7
+handoff: research/Q7/model_handoff.md
+handoff_date: "2026-10-16"
+author: "Q7 Team A verifier (synthesis, research/Q7/LOG.md), revised after the independent check (research/Q7/work/CHECK.md, CHECK_RESPONSE.md)"
+proposals:
+
+# ---------------------------------------------------------------- 0. Structural findings
+
+- id: Q7-P01
+  section: "0.1 Under the bill, the facility layer decides reach (Team B; legal readings are grade C)"
+  param: "(facility layer decides reach)"
+  kind: structural
+  status: adopted
+  reason: >-
+    Carried by model.hbm_kr_sg (default true, only with hbm_vendors b21; variant hbm_kr_sg_off) (Q7-P22): the reach this section
+    finds for non-US tools at covered facilities after the ally trigger is the KR and SG levers on the bonders. Q7's counts are of
+    China's HBM lines (CXMT-owned lines and the China-HQ advanced-node stacking sites, Tongfu Nantong and XMC, which this section
+    places among covered facilities), so the levers act on their whole share of the bonder group. The model cuts tool and part
+    imports country-wide, so the countrywide layer (TSV etch and deposition as floor items) needs no change.
+  current: null
+  proposed: null
+  alternative: null
+  alternative_note: ""
+  distribution: ""
+  unit: ""
+  grade: C
+  method: "legal reading"
+  basis: >-
+    Which facilities are covered: Any CXMT-owned line (Q7-B-018/021). Any China-HQ facility that produces advanced-node ICs.
+    15 CFR 772.1 measures stacked-DRAM density over the stack footprint, and counts assembly as "production"
+    (Q7-B-022/092/093). In the record, the China-HQ HBM stacking sites are Tongfu Nantong (observed; Q7-A-001) and XMC
+    (planned; Q7-A-026). JCET, SJ Semi (has not entered stacking; Q7-A-110) and SwaySure have no stacking evidence, so they
+    are hypothetical cases. What happens at a covered facility: Every "applicable item" is barred. Servicing needs a licence.
+    There is no sufficiency test (Q7-B-017..020). "Applicable item" means anything that is or can be made subject to the EAR:
+    more than 0% US content, or any IC presumptively made with EAR-subject technology. The House texts say "controlled"
+    content, which excludes items licensable only under part 744 (Q7-B-105). When it applies to non-US tools: US-origin tools:
+    unconditional, regulations due in 150 days (240 days in HouseSub). Korean, Japanese, Singaporean and Dutch/Austrian
+    tools: only after the ally trigger. The trigger is either a certification that the ally controls these items itself, or
+    a US extension of jurisdiction (Q7-B-023..026, Q7-B-095). Caveats on this reading: HR8170's joint-venture limb has a
+    broken cross-reference. Reach to OSATs therefore rests on limb A or the undefined "at the direction of" (Q7-B-020).
+    HouseSub's CXMT-entity limb is ambiguous (Q7-B-019). A court could read "production" as fab-only (Q7-B-022). China-made
+    ACM tools are "ambiguous" in three of the four texts (reach_matrix). Countrywide layer (sites that are not covered
+    facilities): TSV etch and TSV deposition are floor items. Other back-end tools fall under one of two open readings, both
+    labelled ambiguous: (a) the existential "already licensed to any destination" floor clause, which would make every
+    EAR-subject tool a floor item in S4281, HR8170 and HouseSub (Q7-B-097; SA6691 has no such clause, Q7-B-010); (b) the
+    sufficiency test (Q7-B-013/014/016).
+  claims: [Q7-B-018, Q7-B-021, Q7-B-022, Q7-B-092, Q7-B-093, Q7-A-001, Q7-A-026, Q7-A-110, Q7-B-017, Q7-B-019, Q7-B-020,
+    Q7-B-105, Q7-B-023, Q7-B-024, Q7-B-025, Q7-B-026, Q7-B-095, Q7-B-097, Q7-B-010, Q7-B-013, Q7-B-014, Q7-B-016]
+  structure: >-
+    Under the bill, the facility layer decides reach: at a covered facility every "applicable item" is barred, servicing
+    needs a licence and there is no sufficiency test; US-origin tools are reached unconditionally, Korean, Japanese,
+    Singaporean and Dutch/Austrian tools only after the ally trigger. At sites that are not covered facilities (the
+    countrywide layer) TSV etch and TSV deposition are floor items; other back-end tools are ambiguous.
+  notes: >-
+    A finding with no model row of its own; the handoff builds section 3's proposal on it (KR and SG levers at covered
+    facilities after the ally trigger, Q7-P22). The ACM caveat points to reach_matrix.csv, whose ACM rows also cite Q7-B-003,
+    Q7-B-061, Q7-B-094, Q7-B-118, Q7-B-119, Q7-B-142 and Q7-B-144 (not added here; the ACM treatment is Q7-P18).
+    reach_matrix.csv grades the legal readings C and the bill texts A. In the model a covered-facility scope exists only for
+    servicing (model.service_scope: facility, a trial; the HBM groups read default.group.covered_share); tool and part
+    imports are cut country-wide.
+
+- id: Q7-P02
+  section: "0.2 Current law (eCFR 13 Oct 2026): non-TSV back-end tools are not parameter-controlled, but they are reachable, depending on the facts"
+  param: "(current controls: two cases)"
+  kind: structural
+  status: adopted
+  reason: >-
+    Carried by model.hbm_backend_pre_cut. chain (default) is case (b), consistent with section 7: hbm.pre_cut.US (Q7-P58) on every
+    HBM group, as before. none (variant hbm_backend_uncut) is case (a), no US content and no knowledge: the bonders and thinners
+    (china.uncut_today) have no share already cut today; the other groups unchanged.
+  current: null
+  proposed: null
+  alternative: null
+  alternative_note: ""
+  distribution: "two cases"
+  unit: ""
+  grade: C
+  method: "legal reading"
+  basis: >-
+    Parameter controls: Only TSV etch (3B001.c.4, Q7-B-035) and reveal etch (3B001.c.3, Q7-B-036) are controlled by
+    parameter. Japan lists TSV etch (Q7-B-054). Thinning sits in 3B991.b.1.k.1, which is AT-only (Q7-B-039). Bonders are
+    3B991.b.3.a/b or EAR99, unresolved (Q7-B-040). Hooks that reach these tools today: (i) The FN5 foreign-direct-product
+    rule (734.9(e)(3), whose product scope includes 3B991) and the zero de minimis rule (734.4(a)(9)). These apply at XMC and
+    SwaySure, both FN5 (Q7-B-046/047), and at China-HQ advanced-node facilities where the exporter has knowledge. The tool
+    must be a direct product of US technology or contain a US-origin Cat 3/4/5 IC (Q7-B-042/043/053; Q7-B-039/040 for
+    thinners and bonders by name). (ii) 744.23(a)(2)(i): any EAR-subject item going to an advanced-node facility (Q7-B-045).
+    (iii) 744.6(c)(2): US persons need a licence to service any item, even one not subject to the EAR, at such a facility
+    (Q7-B-061). How the reach matrix rates current US reach: "Yes" for K&S bonders, KLA/Onto metrology, and AMAT/Lam
+    deposition and ECP. "Ambiguous" for Hanmi/Hanwha/SEMES, ASMPT, Besi, DISCO/Accretech and TEL. No public source states
+    whether non-US tools contain US content. Only K&S self-declares (Q7-B-063). The others' filings are silent (Hanmi
+    Q7-B-069, ASMPT Q7-B-087, Besi Q7-B-076, SUSS Q7-B-074): that shows an absence of statements, not an absence of content.
+    Foreign lists: No back-end entry was found in the Korean (Sept 2026), EU or NL lists, in the sources that were opened
+    (Q7-B-098..104, Q7-B-109, Q7-B-057; C). The Korean annex text was not opened. NL 3B802.c covers patterned-wafer
+    inspection on the front end.
+  claims: [Q7-B-035, Q7-B-036, Q7-B-054, Q7-B-039, Q7-B-040, Q7-B-046, Q7-B-047, Q7-B-042, Q7-B-043, Q7-B-053, Q7-B-045,
+    Q7-B-061, Q7-B-063, Q7-B-069, Q7-B-087, Q7-B-076, Q7-B-074, Q7-B-098, Q7-B-099, Q7-B-100, Q7-B-101, Q7-B-102, Q7-B-103,
+    Q7-B-104, Q7-B-109, Q7-B-057]
+  structure: >-
+    Implication for "current controls" scenarios: Do not hard-code `hbm_bond` and `hbm_thin` as uncut. Use two cases: (a)
+    Fully uncut: no US content, no knowledge. (b) An FN5/advanced-node sub-case. US-content tools at XMC/SwaySure, and
+    US-person service at advanced-node HBM facilities, are already cut. This case is consistent with §7's `hbm.pre_cut.US`.
+  notes: >-
+    The handoff grades it "Grade C; ambiguous." Case (b) ties to Q7-P58 (hbm.pre_cut.US), whose params note limits that row
+    to "the HBM chain's US-lever groups (TSV etch, deposition, metrology) and their parts". Under the default hbm_vendors:
+    b21, a US cut reaches hbm_bond and hbm_thin only through their US shares (hbm.bond.share_us 0 | 0.03 | 0.1,
+    hbm.thin.share_us 0 | 0.02 | 0.1).
+
+# ---------------------------------------------------------------- 1. Installed base at t = 0 (2027Q1)
+
+- id: Q7-P03
+  section: "1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`"
+  param: hbm_bond.N_W0
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P03: hbm_bond.N_W0 takes the handoff's values (6 | 25 | 90).
+  current: [null, 100, null]
+  proposed: [6, 25, 90]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: tools
+  grade: C
+  method: "derivation (N = W × r)"
+  basis: >-
+    All placeholders are currently 100. Each count is N = W × r. W: China's HBM DRAM wafer starts, in units of 10k wafers
+    per month: 1 | 3 | 6. Low (1): below the SemiAnalysis path's 30k at end-2026. That path is one analyst's, and starts from
+    5k at end-2025 (Q7-A-094). Central (3): 30k at end-2026 (Q7-A-094, C). High (6): CGSI's 60k for all Chinese players at
+    end-2026 (Q7-A-046, C). This is a national scope, which matches a national fleet, with Q7-A-043's 50k for CXMT alone.
+    r (bonders per 10k wafers per month): Attaches per 10k wafers = 10k × 575 dies × die yield. Bonders = attaches ÷ (UPH ×
+    600 h). Low: r = 5.6 (yield 35%, 600 UPH) × W 1. Central: r = 8.4 (35%, 400 UPH) × W 3 = 25. The 35% is the
+    HBM-specific front-end yield (Q7-A-095); at 45% (CTS) r = 7.2-10.8. High: r = 14.4 (45%, 300 UPH; UCLA demonstrator
+    >300 UPH, Q7-A-111) × W 6 = 86, rounded to 90. The Tongfu-implied rate is 400-600 attaches/h (Q7-A-007). TC-CUF can
+    exceed 1,000 UPH (Q7-A-115), which would lower r. At 100 UPH (unsourced) the high end would be 259. Tongfu's raw ratio
+    is 16.7 per 10k (Q7-A-053). UPH is the unsourced driver (Q7-A-052, D).
+  claims: [Q7-A-094, Q7-A-046, Q7-A-043, Q7-A-095, Q7-A-111, Q7-A-007, Q7-A-115, Q7-A-053, Q7-A-052]
+  structure: ""
+  notes: >-
+    params: hbm_bond.N_W0 is a fixed placeholder of 100 (no low or high), as the handoff states. Low end 5.6 × 1 = 5.6,
+    given as 6. The 100-UPH figure (259) is a sensitivity, not a fallback. Section 1 adds: "The ratio between groups is the
+    most robust result. On Tongfu's evidence: metro ≫ bond > thin." tools_by_fab_step.csv's derived row also cites Q7-A-085
+    and the bound "Korean imports 2025 at most 40-190 TCB-equivalents (Q7-A-091)". B21's own implied count (B21_tools-007.1,
+    20-100 at CXMT) is not cited.
+
+- id: Q7-P04
+  section: "1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`"
+  param: hbm_thin.N_W0
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P04: hbm_thin.N_W0 takes the handoff's values (1 | 5 | 20).
+  current: [null, 100, null]
+  proposed: [1, 5, 20]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: tools
+  grade: C
+  method: "derivation (N = W × r)"
+  basis: >-
+    All placeholders are currently 100. Each count is N = W × r. W: China's HBM DRAM wafer starts, in units of 10k wafers
+    per month: 1 | 3 | 6. Low (1): below the SemiAnalysis path's 30k at end-2026. That path is one analyst's, and starts from
+    5k at end-2025 (Q7-A-094). Central (3): 30k at end-2026 (Q7-A-094, C). High (6): CGSI's 60k for all Chinese players at
+    end-2026 (Q7-A-046, C). This is a national scope, which matches a national fleet, with Q7-A-043's 50k for CXMT alone.
+    r: r = 0.83 (20 WPH, Accretech, Q7-A-056) / 1.67 (10 WPH) / 3.33 (Tongfu: 1 grinder per 3k wpm, Q7-A-004). Multiplied by
+    W 1 / 3 / 6.
+  claims: [Q7-A-094, Q7-A-046, Q7-A-043, Q7-A-056, Q7-A-004]
+  structure: ""
+  notes: >-
+    params: fixed placeholder 100, as stated. 1 × 0.83, 3 × 1.67 and 6 × 3.33 give 1 | 5 | 20. tools_by_fab_step.csv: one
+    thinning pass per DRAM wafer (plus mold grind) at 600 h/month; Tongfu's sizing implies two grinds and low utilisation; it
+    also cites Q7-A-001. B21's own implied count (B21_tools-005.1, 3-15 grinder-polishers at CXMT) is not cited.
+
+- id: Q7-P05
+  section: "1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`"
+  param: hbm_metro.N_W0
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P05: hbm_metro.N_W0 takes the handoff's values (20 | 90 | 580).
+  current: [null, 100, null]
+  proposed: [20, 90, 580]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: tools
+  grade: {low: C, central: C, high: D}
+  method: "derivation (N = W × r)"
+  basis: >-
+    All placeholders are currently 100. Each count is N = W × r. W: China's HBM DRAM wafer starts, in units of 10k wafers
+    per month: 1 | 3 | 6. Low (1): below the SemiAnalysis path's 30k at end-2026. That path is one analyst's, and starts from
+    5k at end-2025 (Q7-A-094). Central (3): 30k at end-2026 (Q7-A-094, C). High (6): CGSI's 60k for all Chinese players at
+    end-2026 (Q7-A-046, C). This is a national scope, which matches a national fleet, with Q7-A-043's 50k for CXMT alone.
+    r: Tongfu has 29 inspection/metrology tools for 3k = 96.7 per 10k (Q7-A-006, A). Assumed scale economies give 20 / 30 per
+    10k for low / central. Multiplied by W 1 / 3 / 6. TSV-side metrology is excluded.
+  claims: [Q7-A-094, Q7-A-046, Q7-A-043, Q7-A-006]
+  structure: ""
+  notes: >-
+    The handoff's grade is "C (high end D)". r at each end: 20 / 30 / 96.7 per 10k wpm, so 1 × 20, 3 × 30 and 6 × 96.7 = 580.
+    The scale economies are an assumption with no source. params: fixed placeholder 100, as stated. tools_by_fab_step.csv's
+    derived row also cites Q7-A-001 and notes that fixed counts inflate the ratio on a small line. B21's own implied count
+    (B21_tools-008.1, 10-40 at CXMT) is not cited.
+
+- id: Q7-P06
+  section: "1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`"
+  param: hbm_tsv.N_W0
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P06: hbm_tsv.N_W0 takes the handoff's values (2 | 5 | 15).
+  current: [null, 100, null]
+  proposed: [2, 5, 15]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: tools
+  grade: D
+  method: "B21's own 2-10, widened"
+  basis: >-
+    All placeholders are currently 100. Each count is N = W × r. W: China's HBM DRAM wafer starts, in units of 10k wafers
+    per month: 1 | 3 | 6. Low (1): below the SemiAnalysis path's 30k at end-2026. That path is one analyst's, and starts from
+    5k at end-2025 (Q7-A-094). Central (3): 30k at end-2026 (Q7-A-094, C). High (6): CGSI's 60k for all Chinese players at
+    end-2026 (Q7-A-046, C). This is a national scope, which matches a national fleet, with Q7-A-043's 50k for CXMT alone.
+    Row: No sourced TSV-etch WPH (Q7-A-076). This is B21's own 2-10, widened.
+  claims: [Q7-A-094, Q7-A-046, Q7-A-043, Q7-A-076, B21_tools-001.1]
+  structure: ""
+  notes: >-
+    No r is stated at either end (no TSV-etch throughput is sourced). "B21's own 2-10" is evidence row B21_tools-001.1 (CXMT
+    TSV deep-silicon etch, "2-10 implied (not observed)", C), added to claims; B21.md derives it from 10-60k HBM wafers a
+    month at 12-18k wafers/month per 4-chamber etcher. tools_by_fab_step.csv: "high end widened to 15 for 60k at the slow
+    end. Tongfu line has no TSV etcher (TSVs arrive formed)"; it also cites Q7-A-058. params: fixed placeholder 100, as
+    stated.
+
+- id: Q7-P07
+  section: "1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`"
+  param: hbm_depo.N_W0
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P07: hbm_depo.N_W0 takes the handoff's values (3 | 8 | 20).
+  current: [null, 100, null]
+  proposed: [3, 8, 20]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: tools
+  grade: D
+  method: "B21's per-sub-step counts, summed and widened (tools_by_fab_step.csv)"
+  basis: >-
+    All placeholders are currently 100. Each count is N = W × r. W: China's HBM DRAM wafer starts, in units of 10k wafers
+    per month: 1 | 3 | 6. Low (1): below the SemiAnalysis path's 30k at end-2026. That path is one analyst's, and starts from
+    5k at end-2025 (Q7-A-094). Central (3): 30k at end-2026 (Q7-A-094, C). High (6): CGSI's 60k for all Chinese players at
+    end-2026 (Q7-A-046, C). This is a national scope, which matches a national fleet, with Q7-A-043's 50k for CXMT alone.
+    Row: No sourced WPH. ECP takes up to 8 chambers (Q7-A-058, A). B21 gives 2-15 per sub-step.
+  claims: [Q7-A-094, Q7-A-046, Q7-A-043, Q7-A-058, B21_tools-002.1, B21_tools-003.1]
+  structure: ""
+  notes: >-
+    No r is stated at either end. tools_by_fab_step.csv: "liner CVD/ALD, barrier/seed PVD, Cu ECP ... B21 2-15 per group at
+    CXMT; sum of three sub-steps widened to 3-20"; it also cites Q7-A-077. B21's evidence rows do not show 2-15:
+    B21_tools-002.1 (TSV liner/barrier/seed deposition) is "2-10 implied" and B21_tools-003.1 (TSV Cu fill plating) "2-8
+    implied (12-cell tools at 7-14k wafers/month)"; both added to claims for "B21 gives 2-15 per sub-step" (the B21 row with
+    3-15 is B21_tools-005.1, grinder-polishers). Scope: the b21 share rows describe hbm_depo as "TSV liner/seed deposition,
+    Cu fill and CMP"; this count covers liner, barrier/seed and Cu fill only (tools_by_fab_step.csv lists CMP as unmodelled).
+    params: fixed placeholder 100, as stated.
+
+# ---------------------------------------------------------------- 2. Vendor / lever shares
+
+- id: Q7-P08
+  section: "2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)"
+  param: hbm.thin.share_jp
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P08: hbm.thin.share_jp takes the handoff's values (0.7 | 0.85 | 0.95).
+  current: [null, 0.85, null]
+  proposed: [0.7, 0.85, 0.95]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of group
+  grade: C
+  method: "customs value share; mapping to HBM thinners C"
+  basis: >-
+    84861020 grinding imports: 72% JP by value in 2025 (Q7-A-012). That line's tariff text is for boule/wafer manufacture,
+    so its mapping to HBM thinners is C (Q7-A-021). Tongfu names DISCO/TSK as foreign grinder makers (Q7-A-088). Hwatsing
+    holds ≤4.0-7.4% of the China thinning market by value, as an upper bound (Q7-C-102).
+  claims: [Q7-A-012, Q7-A-021, Q7-A-088, Q7-C-102, B21-010]
+  structure: ""
+  notes: >-
+    params (china_phase6.csv, read under the default hbm_vendors: b21): hbm.thin.share_jp 0.6 | 0.85 | 0.97 (B21-010, grade
+    B for the direction). The central agrees with the handoff's 0.85; the proposal narrows both ends (low 0.6 -> 0.7, high
+    0.97 -> 0.95). B21-010 is the B21 row behind the current value ("from B21"), added to claims.
+
+- id: Q7-P09
+  section: "2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)"
+  param: hbm.bond.share_kr
+  kind: new
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P09: new row hbm.bond.share_kr (params/china_phase7_q7.csv), read under model.hbm_kr_sg (default
+    true, only with hbm_vendors b21; variant hbm_kr_sg_off), as the KR share of china.groups.hbm_bond.vendors_kr_sg.
+  current: null
+  proposed: [0.1, 0.4, 0.85]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of group
+  grade: D
+  method: "extremes side by side; central: 'no derivation'"
+  basis: >-
+    KR 0.1 | 0.4 | 0.85. There is no China HBM-line observation. The two extremes sit side by side. KR high: global Hanmi
+    share of HBM TCBs 71-90% (secondary, ASSUMPTIONS.md; not a Q7 claim; not China). KR low: China-observed Korean share of
+    the mixed assembly line 84864029 is 13% of value, or 18% excluding China re-imports (Q7-A-019). Tongfu's planned Korean
+    brands are 4.1% of value (Q7-A-089), and its bonder examples are K&S, ASM and Shinkawa, with no Hanmi (Q7-A-088).
+    Central 0.4: no derivation; it is set below the midpoint because the only China data are low. Hanmi's 2024 China
+    delivery was ≥2 tools to one firm (Q7-A-032), and its CXMT link is disputed (Q7-A-090). If Chinese lines use flux/reflow
+    or TC-CUF (Tongfu, Q7-A-104), the generic flip-chip vendors gain share.
+  claims: [Q7-A-019, Q7-A-089, Q7-A-088, Q7-A-032, Q7-A-090, Q7-A-104, B21-015]
+  structure: >-
+    Add KR and SG levers. They act only at covered facilities, and their timing is set by the ally trigger (§0.1). This
+    turns `hbm_bond` from "never cut" into "cut after the trigger". (Section 3.)
+  notes: >-
+    The handoff's current for the hbm_bond shares is "JP 0.15, US 0.03, rest none": no KR row exists. Under the default
+    hbm_vendors: b21, vendors_b21 for hbm_bond reads only hbm.bond.share_us and share_jp, and Korean tools are on no lever
+    (never cut); the KR lever in params (hbm_bond.tool_lever, bond_head.lever) is read only under hbm_vendors: lever (the
+    hbm_lever variant). ASSUMPTIONS.md's 71-90% ("Hanmi 71–90% of HBM TC bonders; ASMPT second") matches evidence row B21-015
+    (hbm.bond.share_kr 0.2 | 0.45 | 0.75, C: Hana Securities, Hanmi >70% global TC bonder share, 90% for HBM3E; Hanmi 2025
+    results 71.2%), added to claims; B21-015's range is narrower than the handoff's at both ends and is not in params. The
+    handoff's bond centrals (KR 0.4, JP 0.15, SG/NL 0.25, US 0.1, domestic 0.02) sum to 0.92; "remainder unassigned". Revised
+    after work/CHECK.md (H7) from an earlier 0.4 | 0.6 | 0.85.
+
+- id: Q7-P10
+  section: "2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)"
+  param: hbm.bond.share_jp
+  kind: keep
+  status: adopted
+  reason: >-
+    Kept, values unchanged: hbm.bond.share_jp's derivation now links the handoff's evidence for it (Q7-A-019, Q7-A-089, Q7-A-088,
+    Q7-A-032, Q7-A-090, Q7-A-104, B21-017) and says in its reason that the Q7 handoff keeps it.
+  current: [null, 0.15, null]
+  proposed: [0.05, 0.15, 0.3]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of group
+  grade: D
+  method: "judgement (no China HBM-line observation)"
+  basis: >-
+    JP 0.05 | 0.15 | 0.3. There is no China HBM-line observation. The two extremes sit side by side. KR high: global Hanmi
+    share of HBM TCBs 71-90% (secondary, ASSUMPTIONS.md; not a Q7 claim; not China). KR low: China-observed Korean share of
+    the mixed assembly line 84864029 is 13% of value, or 18% excluding China re-imports (Q7-A-019). Tongfu's planned Korean
+    brands are 4.1% of value (Q7-A-089), and its bonder examples are K&S, ASM and Shinkawa, with no Hanmi (Q7-A-088).
+    Central 0.4: no derivation; it is set below the midpoint because the only China data are low. Hanmi's 2024 China
+    delivery was ≥2 tools to one firm (Q7-A-032), and its CXMT link is disputed (Q7-A-090). If Chinese lines use flux/reflow
+    or TC-CUF (Tongfu, Q7-A-104), the generic flip-chip vendors gain share.
+  claims: [Q7-A-019, Q7-A-089, Q7-A-088, Q7-A-032, Q7-A-090, Q7-A-104, B21-017]
+  structure: ""
+  notes: >-
+    The proposal equals params (china_phase6.csv) hbm.bond.share_jp 0.05 | 0.15 | 0.3 (B21-017), so kind keep, although the
+    handoff lists it inside its changed hbm_bond shares row (current "JP 0.15"). Shinkawa (JP) is among Tongfu's bonder
+    examples (Q7-A-088). B21-017 is the B21 row behind the current value ("from B21"), added to claims.
+
+- id: Q7-P11
+  section: "2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)"
+  param: hbm.bond.share_sgnl
+  kind: new
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P11: new row hbm.bond.share_sgnl, read under model.hbm_kr_sg (default true, only with hbm_vendors
+    b21; variant hbm_kr_sg_off), as the SG share: the handoff adds KR and SG levers only, so the whole SG/NL share (ASMPT, Besi;
+    'lever follows exporting site') is put on SG (docs/phase7/deviations/q7.yaml, P7-Q7-01).
+  current: null
+  proposed: [0.05, 0.25, 0.5]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of group
+  grade: D
+  method: "judgement (no China HBM-line observation)"
+  basis: >-
+    SG/NL (ASMPT, Besi; lever follows exporting site) 0.05 | 0.25 | 0.5. There is no China HBM-line observation. The two
+    extremes sit side by side. KR high: global Hanmi share of HBM TCBs 71-90% (secondary, ASSUMPTIONS.md; not a Q7 claim; not
+    China). KR low: China-observed Korean share of the mixed assembly line 84864029 is 13% of value, or 18% excluding China
+    re-imports (Q7-A-019). Tongfu's planned Korean brands are 4.1% of value (Q7-A-089), and its bonder examples are K&S, ASM
+    and Shinkawa, with no Hanmi (Q7-A-088). Central 0.4: no derivation; it is set below the midpoint because the only China
+    data are low. Hanmi's 2024 China delivery was ≥2 tools to one firm (Q7-A-032), and its CXMT link is disputed (Q7-A-090).
+    If Chinese lines use flux/reflow or TC-CUF (Tongfu, Q7-A-104), the generic flip-chip vendors gain share. (Section 2
+    table, SG 11.6%: Besi, ASM. Tongfu files Besi under Singapore; Besi is NL-HQ with Asian and Austrian sites;
+    Q7-A-086/087.)
+  claims: [Q7-A-019, Q7-A-089, Q7-A-088, Q7-A-032, Q7-A-090, Q7-A-104, Q7-A-086, Q7-A-087]
+  structure: >-
+    SG/NL (ASMPT, Besi; lever follows exporting site). Add KR and SG levers. They act only at covered facilities, and their
+    timing is set by the ally trigger (§0.1). (Section 3.)
+  notes: >-
+    Q7-A-086/087 added from section 2's Tongfu brand-country table, which the handoff says supports nothing about HBM lines.
+    No SG lever exists in the model and the HBM groups are on no NL lever; under the default hbm_vendors: b21 these tools are
+    on no lever (never cut). Section 3: "ASMPT is not headquartered in a country of concern (Singapore; Q7-B-089). Its
+    China-made tools are reached directly only via HouseSub." B21's evidence has these vendors in two rows not in params and
+    not cited: hbm.bond.share_sg 0.05 | 0.15 | 0.35 (B21-016, ASMPT) and hbm.bond.share_eu 0.03 | 0.1 | 0.25 (B21-018: EVG,
+    SUSS, Besi; "mostly temporary bond/debond ... and hybrid bonding"). work/CHECK_RESPONSE.md H7: "The SG/NL and US shares
+    are widened."
+
+- id: Q7-P12
+  section: "2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)"
+  param: hbm.bond.share_us
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P12: hbm.bond.share_us takes the handoff's values (0 | 0.1 | 0.3).
+  current: [null, 0.03, null]
+  proposed: [0, 0.1, 0.3]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of group
+  grade: D
+  method: "judgement (no China HBM-line observation)"
+  basis: >-
+    US (K&S) 0 | 0.1 | 0.3. There is no China HBM-line observation. The two extremes sit side by side. KR high: global Hanmi
+    share of HBM TCBs 71-90% (secondary, ASSUMPTIONS.md; not a Q7 claim; not China). KR low: China-observed Korean share of
+    the mixed assembly line 84864029 is 13% of value, or 18% excluding China re-imports (Q7-A-019). Tongfu's planned Korean
+    brands are 4.1% of value (Q7-A-089), and its bonder examples are K&S, ASM and Shinkawa, with no Hanmi (Q7-A-088).
+    Central 0.4: no derivation; it is set below the midpoint because the only China data are low. Hanmi's 2024 China
+    delivery was ≥2 tools to one firm (Q7-A-032), and its CXMT link is disputed (Q7-A-090). If Chinese lines use flux/reflow
+    or TC-CUF (Tongfu, Q7-A-104), the generic flip-chip vendors gain share.
+  claims: [Q7-A-019, Q7-A-089, Q7-A-088, Q7-A-032, Q7-A-090, Q7-A-104, B21-019]
+  structure: ""
+  notes: >-
+    params (china_phase6.csv): hbm.bond.share_us 0 | 0.03 | 0.1 (B21-019: K&S, US-listed, APAMA TCB, Singapore-made;
+    customs 84864029 USA 5-8%); the proposal raises the central to 0.1 and the high end to 0.3. K&S is among Tongfu's bonder
+    examples (Q7-A-088); section 0.2 has K&S as the only vendor that self-declares US content (Q7-B-063). B21-019 is the B21
+    row behind the current value ("from B21"), added to claims.
+
+- id: Q7-P13
+  section: "2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)"
+  param: hbm.bond.share_dom
+  kind: new
+  status: rejected
+  reason: >-
+    Not made a row: the domestic share is 'on no lever', and under hbm_vendors b21 it already sits in the bonder group's uncut
+    remainder (domestic supply itself is A_rel_start, Q7-P28), so no code would read it. The share stays documented here.
+  current: null
+  proposed: [0, 0.02, 0.1]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of group
+  grade: D
+  method: "judgement (no China HBM-line observation)"
+  basis: >-
+    domestic 0 | 0.02 | 0.1; remainder unassigned. There is no China HBM-line observation. The two extremes sit side by side.
+    KR high: global Hanmi share of HBM TCBs 71-90% (secondary, ASSUMPTIONS.md; not a Q7 claim; not China). KR low:
+    China-observed Korean share of the mixed assembly line 84864029 is 13% of value, or 18% excluding China re-imports
+    (Q7-A-019). Tongfu's planned Korean brands are 4.1% of value (Q7-A-089), and its bonder examples are K&S, ASM and
+    Shinkawa, with no Hanmi (Q7-A-088). Central 0.4: no derivation; it is set below the midpoint because the only China data
+    are low. Hanmi's 2024 China delivery was ≥2 tools to one firm (Q7-A-032), and its CXMT link is disputed (Q7-A-090). If
+    Chinese lines use flux/reflow or TC-CUF (Tongfu, Q7-A-104), the generic flip-chip vendors gain share.
+  claims: [Q7-A-019, Q7-A-089, Q7-A-088, Q7-A-032, Q7-A-090, Q7-A-104]
+  structure: ""
+  notes: >-
+    No params row: under the default hbm_vendors: b21 the domestic share is part of the remainder on no lever, which the
+    model does not split. Equal to the handoff's own hbm_bond.A_rel_start (0 | 0.02 | 0.1, Q7-P28: "No domestic TC bonder on
+    any HBM line: Quick is sampling (Q7-C-016)"). B21's evidence row hbm.bond.share_dom 0.03 | 0.12 | 0.35 (B21-020) is not
+    in params and not cited.
+
+- id: Q7-P14
+  section: "2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)"
+  param: hbm.tsv.share_us
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P14: hbm.tsv.share_us takes the handoff's values (0.3 | 0.5 | 0.8).
+  current: [null, 0.5, null]
+  proposed: [0.3, 0.5, 0.8]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of group
+  grade: "C (D for HBM)"
+  method: "judgement (no vendor observed at any Chinese TSV line)"
+  basis: >-
+    US 0.3 | 0.5 | 0.8; JP 0.05 | 0.1 | 0.2; remainder domestic. No vendor is observed at any Chinese TSV line. Domestic
+    deep-Si etch is in production elsewhere (Q7-C-033, Q7-C-011). CXMT's front-end domestic share is 40-50% (Q7-C-077, C).
+    Customs data give the country of shipment (Q7-A-015), not the brand.
+  claims: [Q7-C-033, Q7-C-011, Q7-C-077, Q7-A-015, B21-001]
+  structure: ""
+  notes: >-
+    Grade as the handoff states it. params (china_phase6.csv): hbm.tsv.share_us 0.2 | 0.5 | 0.8 (B21-001); the
+    proposal raises the low end from 0.2 to 0.3, central and high unchanged. "remainder domestic": under the default
+    hbm_vendors: b21 the remainder (0.4 at the centrals) is on no lever; B21's hbm.tsv.share_dom 0.1 | 0.35 | 0.7 (B21-004)
+    is in the evidence, not in params. B21-001 is the B21 row behind the current value ("from B21"), added to claims.
+
+- id: Q7-P15
+  section: "2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)"
+  param: hbm.tsv.share_jp
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P15: hbm.tsv.share_jp takes the handoff's values (0.05 | 0.1 | 0.2).
+  current: [null, 0.1, null]
+  proposed: [0.05, 0.1, 0.2]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of group
+  grade: "C (D for HBM)"
+  method: "judgement (no vendor observed at any Chinese TSV line)"
+  basis: >-
+    US 0.3 | 0.5 | 0.8; JP 0.05 | 0.1 | 0.2; remainder domestic. No vendor is observed at any Chinese TSV line. Domestic
+    deep-Si etch is in production elsewhere (Q7-C-033, Q7-C-011). CXMT's front-end domestic share is 40-50% (Q7-C-077, C).
+    Customs data give the country of shipment (Q7-A-015), not the brand.
+  claims: [Q7-C-033, Q7-C-011, Q7-C-077, Q7-A-015, B21-002]
+  structure: ""
+  notes: >-
+    Grade as the handoff states it. params (china_phase6.csv): hbm.tsv.share_jp 0.02 | 0.1 | 0.3 (B21-002); the
+    proposal narrows both ends (low 0.02 -> 0.05, high 0.3 -> 0.2), central unchanged. B21-002's note says SemiAnalysis
+    (via B14: CXMT "can still procure leading edge equipment for TSV formation" from Japan) "pushes the high end up". B21-002
+    is the B21 row behind the current value ("from B21"), added to claims.
+
+- id: Q7-P16
+  section: "2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)"
+  param: hbm.depo.share_us
+  kind: keep
+  status: adopted
+  reason: >-
+    Kept, values unchanged: hbm.depo.share_us's derivation now links the handoff's evidence for it (Q7-C-120, Q7-C-122, Q7-B-118,
+    Q7-B-144, B21-006) and says in its reason that the Q7 handoff keeps it.
+  current: [null, 0.5, null]
+  proposed: [0.3, 0.5, 0.75]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of group
+  grade: C
+  method: "keep"
+  basis: >-
+    keep; treat ACM Shanghai as domestic with exposure to US parts. ACM is Entity-Listed (Q7-C-120/122, Q7-B-118). Its
+    China-made tools are reached directly only in HouseSub (Q7-B-144).
+  claims: [Q7-C-120, Q7-C-122, Q7-B-118, Q7-B-144, B21-006]
+  structure: ""
+  notes: >-
+    The handoff states "keep" with the central only (current "US 0.5"); proposed repeats the params row it keeps
+    (china_phase6.csv: hbm.depo.share_us 0.3 | 0.5 | 0.75, B21-006). The ACM treatment is Q7-P18. B21-006 is the B21 row behind the current value ("from B21"), added to claims.
+
+- id: Q7-P17
+  section: "2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)"
+  param: hbm.depo.share_jp
+  kind: keep
+  status: adopted
+  reason: >-
+    Kept, values unchanged: hbm.depo.share_jp's derivation now links the handoff's evidence for it (Q7-C-120, Q7-C-122, Q7-B-118,
+    Q7-B-144, B21-007) and says in its reason that the Q7 handoff keeps it.
+  current: [null, 0.12, null]
+  proposed: [0.05, 0.12, 0.3]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of group
+  grade: C
+  method: "keep"
+  basis: >-
+    keep; treat ACM Shanghai as domestic with exposure to US parts. ACM is Entity-Listed (Q7-C-120/122, Q7-B-118). Its
+    China-made tools are reached directly only in HouseSub (Q7-B-144).
+  claims: [Q7-C-120, Q7-C-122, Q7-B-118, Q7-B-144, B21-007]
+  structure: ""
+  notes: >-
+    The handoff states "keep" with the central only (current "JP 0.12"); proposed repeats the params row it keeps
+    (china_phase6.csv: hbm.depo.share_jp 0.05 | 0.12 | 0.3, B21-007). The ACM treatment is Q7-P18. B21-007 is the B21 row behind the current value ("from B21"), added to claims.
+
+- id: Q7-P18
+  section: "2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)"
+  param: "(ACM as domestic with US-parts exposure)"
+  kind: structural
+  status: deferred
+  reason: >-
+    The handoff gives no values for ACM's exposure to US parts (which parts, what share of the deposition group, how a cut would
+    reach them), and a domestic tool's parts sit outside every lever in the model; deferred until there are values.
+  current: null
+  proposed: null
+  alternative: null
+  alternative_note: ""
+  distribution: ""
+  unit: ""
+  grade: C
+  method: "legal reading"
+  basis: >-
+    keep; treat ACM Shanghai as domestic with exposure to US parts. ACM is Entity-Listed (Q7-C-120/122, Q7-B-118). Its
+    China-made tools are reached directly only in HouseSub (Q7-B-144).
+  claims: [Q7-C-120, Q7-C-122, Q7-B-118, Q7-B-144]
+  structure: >-
+    treat ACM Shanghai as domestic with exposure to US parts
+  notes: >-
+    The hbm_depo row of section 2 (grade C). Section 0.1: "China-made ACM tools are "ambiguous" in three of the four texts
+    (reach_matrix)". ACM's Ultra ECP 3d (TSV Cu fill) is in B21's vendor list as "ACM is US-incorporated; Shanghai-made"
+    (B21_tools-003.2); B21's hbm.depo.share_us names AMAT and Lam, not ACM. In the model, a domestic tool sits in the
+    remainder on no lever under hbm_vendors: b21, and the tools on no lever "keep their own part supply" (model/china.py,
+    part_specs), so exposure to US parts needs a structural change. domestic_substitutes.csv (tsv_fill, binding constraint):
+    "Whether ACM counts as domestic supply: ACM Shanghai is Entity-Listed and US-controlled; its EAR-item parts and US-person
+    servicing could be cut."
+
+- id: Q7-P19
+  section: "2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)"
+  param: hbm.metro.share_us
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P19: hbm.metro.share_us takes the handoff's values (0.3 | 0.45 | 0.6).
+  current: [null, 0.45, null]
+  proposed: [0.3, 0.45, 0.6]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of group
+  grade: C
+  method: "judgement"
+  basis: >-
+    US 0.3 | 0.45 | 0.6; JP 0.05 | 0.1 | 0.2; IL 0.1 | 0.2 | 0.3 (on no lever). Tongfu's AOI examples are Camtek and KLA
+    (Q7-A-088). Camtek takes 49% of its revenue from China (Q7-B-066).
+  claims: [Q7-A-088, Q7-B-066, B21-022]
+  structure: ""
+  notes: >-
+    params (china_phase6.csv): hbm.metro.share_us 0.25 | 0.45 | 0.65 (B21-022); the proposal narrows both ends (low 0.25 ->
+    0.3, high 0.65 -> 0.6), central unchanged. B21-022 is the B21 row behind the current value ("from B21"), added to claims.
+
+- id: Q7-P20
+  section: "2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)"
+  param: hbm.metro.share_jp
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P20: hbm.metro.share_jp takes the handoff's values (0.05 | 0.1 | 0.2).
+  current: [null, 0.1, null]
+  proposed: [0.05, 0.1, 0.2]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of group
+  grade: C
+  method: "judgement"
+  basis: >-
+    US 0.3 | 0.45 | 0.6; JP 0.05 | 0.1 | 0.2; IL 0.1 | 0.2 | 0.3 (on no lever). Tongfu's AOI examples are Camtek and KLA
+    (Q7-A-088). Camtek takes 49% of its revenue from China (Q7-B-066).
+  claims: [Q7-A-088, Q7-B-066, B21-024]
+  structure: ""
+  notes: >-
+    params (china_phase6.csv): hbm.metro.share_jp 0.03 | 0.1 | 0.25 (B21-024); the proposal narrows both ends (low 0.03 ->
+    0.05, high 0.25 -> 0.2), central unchanged. B21-024 is the B21 row behind the current value ("from B21"), added to claims.
+
+- id: Q7-P21
+  section: "2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)"
+  param: hbm.metro.share_il
+  kind: new
+  status: rejected
+  reason: >-
+    Not made a row: the Israeli metrology share is 'on no lever', and under hbm_vendors b21 it already sits in hbm_metro's uncut
+    remainder, so no code would read it. The share stays documented here.
+  current: null
+  proposed: [0.1, 0.2, 0.3]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of group
+  grade: C
+  method: "judgement"
+  basis: >-
+    US 0.3 | 0.45 | 0.6; JP 0.05 | 0.1 | 0.2; IL 0.1 | 0.2 | 0.3 (on no lever). Tongfu's AOI examples are Camtek and KLA
+    (Q7-A-088). Camtek takes 49% of its revenue from China (Q7-B-066).
+  claims: [Q7-A-088, Q7-B-066]
+  structure: ""
+  notes: >-
+    "On no lever": under the default hbm_vendors: b21, vendors_b21 for hbm_metro reads only share_us and share_jp and the
+    rest of the group is on no lever, so an IL row splits that remainder without changing what is cut. B21's evidence row
+    hbm.metro.share_il 0.1 | 0.25 | 0.45 (B21-023, grade B: Camtek 20-F, 49% of revenue from China) is not in params and not
+    cited; the handoff's range is lower at the central and high end. reach_matrix.csv rates Camtek/Nova "ambiguous" under
+    current US rules.
+
+# ---------------------------------------------------------------- 3. A KR/SG lever at covered facilities
+
+- id: Q7-P22
+  section: "3. A KR/SG lever at covered facilities"
+  param: "(KR and SG levers at covered facilities after the ally trigger)"
+  kind: structural
+  status: adopted
+  reason: >-
+    Carried by model.hbm_kr_sg (default true, only with hbm_vendors b21; variant hbm_kr_sg_off): the bonders' vendors gain KR and SG
+    (hbm.bond.share_kr, hbm.bond.share_sgnl; china.groups.hbm_bond.vendors_kr_sg); phase6.allied.M, and every scenario based on it
+    (marked hbm_kr_sg), cuts KR and SG as it cuts NL and JP (lever 1, lags ally.cert_q.KR and .SG, leakage ally.leakage.KR for both,
+    the same decay, deadline and imposition keys); the bond head follows the KR and SG bonders (follow_kr_sg). Without the flag, or
+    under hbm_lever (kept), the keys are dropped and the bonders are never cut, as before.
+  current: null
+  proposed: null
+  alternative: null
+  alternative_note: ""
+  distribution: ""
+  unit: ""
+  grade: null
+  method: "legal reading"
+  basis: >-
+    Proposal. Add KR and SG levers. They act only at covered facilities, and their timing is set by the ally trigger (§0.1).
+    This turns `hbm_bond` from "never cut" into "cut after the trigger". Three things that weaken it: (a) The KR share in §2
+    is grade D. (b) Korea's own lists show no bonder entry in the sources opened (C). (c) There is no public evidence of US
+    content in Korean tools. The US-extension route therefore rests on the IC limb or on the "can be made subject" chapeau.
+    Servicing, in each claim's own words: DISCO HI-TEC CHINA does "sales and maintenance" (Q7-B-121). Tokyo Electron
+    (Shanghai) provides maintenance for "some products" (Q7-B-129). ASMPT's PRC entities are trading and manufacturing
+    companies; their service role is not stated (Q7-B-111). SUSS has one Shanghai entity whose function is not described
+    (Q7-B-116). Besi's China headcount is not split out (Q7-B-123). K&S Suzhou is a manufacturing, technology and
+    shared-support centre. K&S is US-incorporated, so its staff may be US persons (Q7-B-130). Hanmi supports customers
+    through local subsidiaries in other countries, local agents and 16 partner firms, and has no China entity (Q7-B-110).
+    Dispatched engineers are a single-source inference from the SK hynix withdrawal (Q7-B-127, C). Other vendors: ASMPT is
+    not headquartered in a country of concern (Singapore; Q7-B-089). Its China-made tools are reached directly only via
+    HouseSub. Keep the `hbm_lever` variant.
+  claims: [Q7-B-121, Q7-B-129, Q7-B-111, Q7-B-116, Q7-B-123, Q7-B-130, Q7-B-110, Q7-B-127, Q7-B-089, Q7-B-023, Q7-B-024,
+    Q7-B-025, Q7-B-026, Q7-B-095]
+  structure: >-
+    Add KR and SG levers. They act only at covered facilities, and their timing is set by the ally trigger (§0.1). This
+    turns `hbm_bond` from "never cut" into "cut after the trigger". New rows: `ally.cert_q.KR` and `ally.cert_q.SG`, in the
+    same form as NL and JP; `ally.leakage.KR`. Keep the `hbm_lever` variant.
+  notes: >-
+    No grade is stated for the proposal as a whole (the KR share is D, the leakage row D, the list finding C). Q7-B-023..026
+    and Q7-B-095 are section 0.1's ally-trigger evidence, added because the timing is "set by the ally trigger (§0.1)";
+    weakness (b) restates section 0.2's list finding (Q7-B-098..104, Q7-B-109), not added. In the model today: the default
+    hbm_vendors: b21 puts Korean and Singaporean bonders on no lever (never cut); a KR lever exists only as
+    hbm_bond.tool_lever and bond_head.lever under hbm_vendors: lever (the hbm_lever variant) and in the diagnostic scenario
+    A3+KR; there is no SG lever, and a covered-facility scope exists only for servicing (service_scope: facility, a trial).
+    The new rows are Q7-P23 to Q7-P25; the KR and SG/NL bond shares are Q7-P09 and Q7-P11; the KR and SG pre-cuts Q7-P60
+    and Q7-P61.
+
+- id: Q7-P23
+  section: "3. A KR/SG lever at covered facilities"
+  param: ally.cert_q.KR
+  kind: new
+  status: adopted
+  reason: >-
+    New row ally.cert_q.KR: a copy of ally.cert_q (copy_parameter, with its evidence B17-036/037/038), 'the same form as NL and JP',
+    which share that row; in stochastic.common.ally up; read as lag:KR in the scenarios marked hbm_kr_sg.
+  current: null
+  proposed: null
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: quarters
+  grade: null
+  method: "not stated (in the same form as NL and JP)"
+  basis: >-
+    New rows: `ally.cert_q.KR` and `ally.cert_q.SG`, in the same form as NL and JP. (Section 3 proposal: their timing is set
+    by the ally trigger (§0.1).) Section 0.1: Korean, Japanese, Singaporean and Dutch/Austrian tools: only after the ally
+    trigger. The trigger is either a certification that the ally controls these items itself, or a US extension of
+    jurisdiction (Q7-B-023..026, Q7-B-095).
+  claims: [Q7-B-023, Q7-B-024, Q7-B-025, Q7-B-026, Q7-B-095]
+  structure: >-
+    Add KR and SG levers. They act only at covered facilities, and their timing is set by the ally trigger (§0.1).
+    `ally.cert_q.KR` and `ally.cert_q.SG`, in the same form as NL and JP.
+  notes: >-
+    No value and no grade are stated. The model has no per-country cert_q rows for NL and JP: one shared ally.cert_q (0 | 1 | 4
+    quarters, china_fleet.csv) is read as both lag:NL and lag:JP (configs/toy.yaml); it is graded A with no evidence row
+    (REORG_STATUS.md; docs/reorg/FIX_LOG.md). "The same form" may therefore mean reading the shared ally.cert_q for KR or a
+    separate KR row. B17's certification lags (B17-036 all 1.3 | 3.6 | 4.9, B17-037 NL, B17-038 JP) are not cited by the
+    handoff. Q7-B-023..026 and Q7-B-095 are section 0.1's ally-trigger evidence.
+
+- id: Q7-P24
+  section: "3. A KR/SG lever at covered facilities"
+  param: ally.cert_q.SG
+  kind: new
+  status: adopted
+  reason: >-
+    New row ally.cert_q.SG: a copy of ally.cert_q (copy_parameter, with its evidence B17-036/037/038), 'the same form as NL and JP',
+    which share that row; in stochastic.common.ally up; read as lag:SG in the scenarios marked hbm_kr_sg.
+  current: null
+  proposed: null
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: quarters
+  grade: null
+  method: "not stated (in the same form as NL and JP)"
+  basis: >-
+    New rows: `ally.cert_q.KR` and `ally.cert_q.SG`, in the same form as NL and JP. (Section 3 proposal: their timing is set
+    by the ally trigger (§0.1).) Section 0.1: Korean, Japanese, Singaporean and Dutch/Austrian tools: only after the ally
+    trigger. The trigger is either a certification that the ally controls these items itself, or a US extension of
+    jurisdiction (Q7-B-023..026, Q7-B-095).
+  claims: [Q7-B-023, Q7-B-024, Q7-B-025, Q7-B-026, Q7-B-095]
+  structure: >-
+    Add KR and SG levers. They act only at covered facilities, and their timing is set by the ally trigger (§0.1).
+    `ally.cert_q.KR` and `ally.cert_q.SG`, in the same form as NL and JP.
+  notes: >-
+    No value and no grade are stated; as Q7-P23 ("the same form as NL and JP" is one shared ally.cert_q, 0 | 1 | 4 quarters, read as
+    lag:NL and lag:JP). The handoff proposes no SG leakage row (only ally.leakage.KR, Q7-P25), so an SG lever would have
+    timing but no leakage of its own. Q7-B-023..026 and Q7-B-095 are section 0.1's ally-trigger evidence.
+
+- id: Q7-P25
+  section: "3. A KR/SG lever at covered facilities"
+  param: ally.leakage.KR
+  kind: new
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P25: new row ally.leakage.KR, in stochastic.common.ally up, read as leak:KR and, with no SG row
+    proposed, as leak:SG (the handoff's reason for its value, no B17 precedent for enforcing the EAR against non-US firms, holds for
+    Singapore).
+  current: null
+  proposed: [0.45, 0.7, 0.9]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share
+  grade: D
+  method: "between the B17 reference points"
+  basis: >-
+    `ally.leakage.KR` = 0.45 | 0.7 | 0.9 (grade D). The B17 reference points are 0.45 (the run-off under a ban) and
+    0.88-0.9 (case-by-case licensing). The central sits between them because enforcing the EAR extraterritorially against
+    non-US firms has no precedent in B17. (This corrects an earlier 0.4 central, which was below both reference points.)
+  claims: [B17-027, B17-029, B17-030]
+  structure: >-
+    Add KR and SG levers. They act only at covered facilities, and their timing is set by the ally trigger (§0.1).
+  notes: >-
+    B17 is named without ids: 0.45 under a ban is B17-027 (ally.leakage.NL.ban_4q 0.2 | 0.45 | 0.75, C); 0.88-0.9 under
+    case-by-case licensing is B17-029 (licence_4q 0.85 | 0.88 | 1.0, A) and B17-030 (licence_8q 0.86 | 0.92 | 1.0, A; B17.md:
+    "about 0.9 at 4 quarters and 0.9 at 8"); all three added to claims. The model's rows in the same family: ally.leakage.NL
+    0.1 | 0.45 | 0.9, ally.leakage.JP 0.2 | 0.6 | 1.0, run-off ally.leakage.decay_q. "An earlier 0.4 central" is the
+    handoff's own earlier draft (work/CHECK.md L22), not a model value.
+
+# ---------------------------------------------------------------- 4. hbm.headroom, step multipliers, growth
+
+- id: Q7-P26
+  section: "4. `hbm.headroom`, step multipliers, growth"
+  param: hbm.headroom
+  kind: keep
+  status: adopted
+  reason: >-
+    Kept, values unchanged: hbm.headroom's derivation now links the handoff's evidence for it (Q7-A-055, Q7-A-092, Q7-A-095,
+    Q7-A-001, Q7-A-100, Q7-A-098, Q7-A-081, Q7-A-094, Q7-A-054) and says in its reason that the Q7 handoff keeps it.
+  current: [0.15, 0.6, 1.6]
+  proposed: [0.15, 0.6, 1.6]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: ratio
+  grade: C
+  method: "keep"
+  basis: >-
+    Current: 0.15 | 0.6 | 1.6. Proposed: keep. Grade C. Bearing on the level: The HBM share of CXMT's DRAM wafers is shown
+    side by side, by story: 1.9% (end-2025), 8.6% (end-2026) and 13.1% (end-2027) on the SemiAnalysis path; 14% (TechNews
+    50k/350k); 20% (MK 60k/300k, D) (Q7-A-055). Yields are 21-25% (Q7-A-092/095). Tongfu has a ~3k wpm line (Q7-A-001). Two
+    unlinked Shanghai items: a 2024 plan for a Pudong plant with an "estimated" 30k/month and an investment floor (Q7-A-100);
+    a Reuters "existing" facility, with no capacity (Q7-A-098). None of this measures headroom. HBM scarcity in Chinese
+    AI-chip prices (Q7-A-081) is not attributed to front end or back end, so it is not used here. The variable that looks
+    binding (DRAM-wafer allocation and front-end yield) is not one of the five back-end tool groups (§0.3, C).
+  claims: [Q7-A-055, Q7-A-092, Q7-A-095, Q7-A-001, Q7-A-100, Q7-A-098, Q7-A-081, Q7-A-094, Q7-A-054]
+  structure: ""
+  notes: >-
+    params: 0.15 | 0.6 | 1.6, as stated. Q7-A-081 is cited only to say it is not used. Q7-A-094 and Q7-A-054 are added from
+    section 0.3 ("What binds CXMT's HBM output is not measured"), which the row cross-references: both yield stories put
+    most of the loss at front-end die acceptance (Q7-A-095, Q7-A-092); wafer allocation to HBM grows under government
+    pressure (Q7-A-094); stacking capacity is poorly documented (Q7-A-054, D) and HBM UPH is unsourced. Not transcribed: the
+    hbm_*.headroom multipliers (current 0.6 | 1 | 1.8 each; "keep", grade D: "No source says which step is tightest").
+
+- id: Q7-P27
+  section: "4. `hbm.headroom`, step multipliers, growth"
+  param: hbm.growth_q
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P27: hbm.growth_q takes the handoff's values (0 | 0.16 | 0.22). The proposal, not the handoff's
+    alternative (keep 0.12 with a note).
+  current: [0, 0.12, 0.22]
+  proposed: [0, 0.16, 0.22]
+  alternative: [0, 0.12, 0.22]
+  alternative_note: "or keep 0.12 with a note that the source path implies 0.16"
+  distribution: range
+  unit: per quarter
+  grade: C
+  method: "derivation from the SemiAnalysis path"
+  basis: >-
+    Current: 0 | 0.12 | 0.22. Proposed: 0 | 0.16 | 0.22 (central changed), or keep 0.12 with a note that the source path
+    implies 0.16. Grade C. On the SemiAnalysis path: (55/30)^(1/4) − 1 = 0.164 and (100/55)^(1/4) − 1 = 0.161 per quarter
+    for 2027-28. The 2027-28 points assume government pressure. The 2026 step, (30/5)^(1/4) − 1 = 0.565, is a ramp from a
+    small base. It falls before t = 0 and is not used.
+  claims: [Q7-A-094]
+  structure: ""
+  notes: >-
+    params: 0 | 0.12 | 0.22, as stated (used only with model.baseline_growth). "The SemiAnalysis path" carries no id in this
+    row; elsewhere the handoff cites it as Q7-A-094 (5k / 30k / 55k / 100k wafer starts a month at end-2025 / 2026 / 2027 /
+    2028), added to claims. Q7-A-037 (Epoch's relay of the same path, holding the 2028 point) is not cited here. The params
+    note already records the lead: "CXMT HBM wafer starts 30k/month 2026, 55k 2027, 100k 2028 = 0.16 a quarter" (Epoch AI
+    citing SemiAnalysis, secondary). Section 1 calls the path "one analyst's".
+
+# ---------------------------------------------------------------- 5. Domestic substitution
+
+- id: Q7-P28
+  section: "5. Domestic substitution"
+  param: hbm_bond.A_rel_start
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P28: hbm_bond.A_rel_start takes the handoff's values (0 | 0.02 | 0.1).
+  current: null
+  proposed: [0, 0.02, 0.1]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: multiple of baseline tool imports
+  grade: C
+  method: "A = s / (1 − s), s the domestic share of new tools"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share
+    of new tools. No domestic TC bonder on any HBM line: Quick is sampling (Q7-C-016). PrecixioNext claims volume production
+    for CoWoS/EMIB, not HBM (Q7-C-086, C). China lost bonding-tool share (Q7-C-072). Lags 6-24+ months (Q7-C-107), a
+    front-end deposition analogue.
+  claims: [Q7-C-016, Q7-C-086, Q7-C-072, Q7-C-107, Q7-C-080, Q7-C-134, Q7-C-109]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 0.03333 | 0.1 | 0.3; the proposal lowers all three ends. B21's own proposal,
+    hbm_bond.A_rel_start 0.02 | 0.1 | 0.3 (B21-041), is not cited. Q7-C-080, Q7-C-134, Q7-C-109 and Q7-C-107 are section
+    5's "Context for these rows" (policy: new capacity at least 50% domestic, one Reuters report; YMTC's ~45% "adoption
+    rate", base unstated; Hwatsing's CMP share 1% to 13% by revenue in 2018-20, before the cut-off; the Piotech lags are for
+    front-end deposition and are applied with caution), on every section-5 row.
+
+- id: Q7-P29
+  section: "5. Domestic substitution"
+  param: hbm_bond.A_rel_end
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P29: hbm_bond.A_rel_end takes the handoff's values (0.05 | 0.3 | 1.0).
+  current: null
+  proposed: [0.05, 0.3, 1.0]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: multiple of baseline tool imports
+  grade: C
+  method: "A = s / (1 − s), s the domestic share of new tools"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share
+    of new tools. No domestic TC bonder on any HBM line: Quick is sampling (Q7-C-016). PrecixioNext claims volume production
+    for CoWoS/EMIB, not HBM (Q7-C-086, C). China lost bonding-tool share (Q7-C-072). Lags 6-24+ months (Q7-C-107), a
+    front-end deposition analogue.
+  claims: [Q7-C-016, Q7-C-086, Q7-C-072, Q7-C-107, Q7-C-080, Q7-C-134, Q7-C-109]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 0.1 | 0.3 | 0.9; the proposal widens both ends (low 0.1 -> 0.05, high 0.9 ->
+    1.0), central unchanged. The handoff does not bold its A_rel_end cells (the other four cells of each row are bold), but
+    four of the five differ from params and none appears in the parameter history, so they are transcribed as proposals.
+    Section-5 context ids as Q7-P28.
+
+- id: Q7-P30
+  section: "5. Domestic substitution"
+  param: hbm_bond.alpha_tool
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P30: hbm_bond.alpha_tool takes the handoff's values (0.3 | 0.6 | 0.9).
+  current: null
+  proposed: [0.3, 0.6, 0.9]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share
+  grade: C
+  method: "verifier's bands (domestic_substitutes.csv VA_y4)"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). No domestic TC bonder on any HBM line: Quick is
+    sampling (Q7-C-016). PrecixioNext claims volume production for CoWoS/EMIB, not HBM (Q7-C-086, C). China lost
+    bonding-tool share (Q7-C-072). Lags 6-24+ months (Q7-C-107), a front-end deposition analogue.
+  claims: [Q7-C-016, Q7-C-086, Q7-C-072, Q7-C-107, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-017, Q7-C-132, Q7-C-090, Q7-C-130,
+    Q7-C-131]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 0 | 0.3 | 1.0; the proposal raises the low end and central and lowers the high
+    end. The band equals domestic_substitutes.csv's VA_y4 band (+4 years) for die_bond (TC/TC-NCF), as work/CHECK.md
+    confirms for every alpha_tool row; that row's projection_claim_ids (Q7-C-016, Q7-C-017, Q7-C-086, Q7-C-132, Q7-C-090,
+    Q7-C-130, Q7-C-131, Q7-C-072, Q7-C-107, Q7-C-134) are added to claims. The hybrid D2W band is 0.4 | 0.75 | 1.0.
+    Section-5 context ids as Q7-P28.
+
+- id: Q7-P31
+  section: "5. Domestic substitution"
+  param: hbm_bond.delta_tool_q
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P31: hbm_bond.delta_tool_q takes the handoff's values (4 | 8 | 16).
+  current: null
+  proposed: [4, 8, 16]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: quarters
+  grade: C
+  method: "analogue (Piotech front-end deposition lags, Q7-C-107)"
+  basis: >-
+    No domestic TC bonder on any HBM line: Quick is sampling (Q7-C-016). PrecixioNext claims volume production for
+    CoWoS/EMIB, not HBM (Q7-C-086, C). China lost bonding-tool share (Q7-C-072). Lags 6-24+ months (Q7-C-107), a front-end
+    deposition analogue.
+  claims: [Q7-C-016, Q7-C-086, Q7-C-072, Q7-C-107, Q7-C-080, Q7-C-134, Q7-C-109]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 2 | 6 | 16; the proposal raises the low end and central. "The Piotech lags
+    (Q7-C-107) are for front-end deposition and are applied here with caution." Section-5 context ids as Q7-P28.
+
+- id: Q7-P32
+  section: "5. Domestic substitution"
+  param: hbm_bond.qual_lag_q
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P32: hbm_bond.qual_lag_q takes the handoff's values (2 | 6 | 10).
+  current: null
+  proposed: [2, 6, 10]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: quarters
+  grade: C
+  method: "analogue (Piotech front-end deposition lags, Q7-C-107)"
+  basis: >-
+    No domestic TC bonder on any HBM line: Quick is sampling (Q7-C-016). PrecixioNext claims volume production for
+    CoWoS/EMIB, not HBM (Q7-C-086, C). China lost bonding-tool share (Q7-C-072). Lags 6-24+ months (Q7-C-107), a front-end
+    deposition analogue.
+  claims: [Q7-C-016, Q7-C-086, Q7-C-072, Q7-C-107, Q7-C-080, Q7-C-134, Q7-C-109]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 1 | 4 | 12; the proposal raises the low end and central and lowers the high
+    end. "The Piotech lags (Q7-C-107) are for front-end deposition and are applied here with caution." Section-5 context ids
+    as Q7-P28.
+
+- id: Q7-P33
+  section: "5. Domestic substitution"
+  param: hbm_thin.A_rel_start
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P33: hbm_thin.A_rel_start takes the handoff's values (0.03 | 0.05 | 0.08).
+  current: null
+  proposed: [0.03, 0.05, 0.08]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: multiple of baseline tool imports
+  grade: C
+  method: "A = s / (1 − s), s the domestic share of new tools"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share
+    of new tools. 0.03 | 0.05 | 0.08: s = Hwatsing's 4.0-7.4% upper bound for its whole grinding/dicing line in China
+    (Q7-C-102), not a share at HBM lines. GH300 shipped its first unit in H1-26 (Q7-C-023); first-unit acceptance takes 9-21
+    months (Q7-C-022). Hwatsing says its thinning delivery capacity "no longer supports existing orders": about 72/yr
+    against 39 on order plus >60 intended (Q7-C-096, A). That limits early `alpha_tool`.
+  claims: [Q7-C-102, Q7-C-023, Q7-C-022, Q7-C-096, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 0.03333 | 0.1 | 0.3; the proposal lowers the central and high end (and the low
+    end, 0.0333 -> 0.03). s = 0.074 gives A = 0.08. B21's own proposal, hbm_thin.A_rel_start 0.01 | 0.05 | 0.2 (B21-040), is
+    not cited. work/CHECK_RESPONSE.md M20 (partly fixed) set s to the 4.0-7.4% upper bound. Section-5 context ids as Q7-P28.
+
+- id: Q7-P34
+  section: "5. Domestic substitution"
+  param: hbm_thin.A_rel_end
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P34: hbm_thin.A_rel_end takes the handoff's values (0.1 | 0.4 | 1.5).
+  current: null
+  proposed: [0.1, 0.4, 1.5]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: multiple of baseline tool imports
+  grade: C
+  method: "A = s / (1 − s), s the domestic share of new tools"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share
+    of new tools. GH300 shipped its first unit in H1-26 (Q7-C-023); first-unit acceptance takes 9-21 months (Q7-C-022).
+    Hwatsing says its thinning delivery capacity "no longer supports existing orders": about 72/yr against 39 on order plus
+    >60 intended (Q7-C-096, A). That limits early `alpha_tool`.
+  claims: [Q7-C-023, Q7-C-022, Q7-C-096, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 0.1 | 0.3 | 0.9; the proposal raises the central and high end. Unbolded in
+    the handoff, as every A_rel_end cell (see Q7-P29). Section-5 context ids as Q7-P28.
+
+- id: Q7-P35
+  section: "5. Domestic substitution"
+  param: hbm_thin.alpha_tool
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P35: hbm_thin.alpha_tool takes the handoff's values (0.6 | 0.85 | 1.0).
+  current: null
+  proposed: [0.6, 0.85, 1.0]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share
+  grade: C
+  method: "verifier's bands (domestic_substitutes.csv VA_y4)"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). GH300 shipped its first unit in H1-26
+    (Q7-C-023); first-unit acceptance takes 9-21 months (Q7-C-022). Hwatsing says its thinning delivery capacity "no longer
+    supports existing orders": about 72/yr against 39 on order plus >60 intended (Q7-C-096, A). That limits early
+    `alpha_tool`.
+  claims: [Q7-C-023, Q7-C-022, Q7-C-096, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107, Q7-C-097, Q7-C-098, Q7-C-099, Q7-C-102,
+    Q7-C-043]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 0 | 0.3 | 1.0; the proposal raises the low end and central. The band equals
+    domestic_substitutes.csv's VA_y4 band for thinning; that row's projection_claim_ids (Q7-C-096, Q7-C-097, Q7-C-098,
+    Q7-C-099, Q7-C-102, Q7-C-022, Q7-C-023, Q7-C-043) are added to claims. The basis says the delivery shortfall "limits
+    early alpha_tool", while the band is the +4-year one. Section-5 context ids as Q7-P28.
+
+- id: Q7-P36
+  section: "5. Domestic substitution"
+  param: hbm_thin.delta_tool_q
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P36: hbm_thin.delta_tool_q takes the handoff's values (3 | 6 | 12).
+  current: null
+  proposed: [3, 6, 12]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: quarters
+  grade: C
+  method: "analogue (Piotech front-end deposition lags, Q7-C-107)"
+  basis: >-
+    GH300 shipped its first unit in H1-26 (Q7-C-023); first-unit acceptance takes 9-21 months (Q7-C-022). Hwatsing says its
+    thinning delivery capacity "no longer supports existing orders": about 72/yr against 39 on order plus >60 intended
+    (Q7-C-096, A). That limits early `alpha_tool`.
+  claims: [Q7-C-023, Q7-C-022, Q7-C-096, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 2 | 6 | 16; the proposal narrows both ends (low 2 -> 3, high 16 -> 12),
+    central unchanged. Section-5 context ids as Q7-P28.
+
+- id: Q7-P37
+  section: "5. Domestic substitution"
+  param: hbm_thin.qual_lag_q
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P37: hbm_thin.qual_lag_q takes the handoff's values (2 | 6 | 10).
+  current: null
+  proposed: [2, 6, 10]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: quarters
+  grade: C
+  method: "analogue (Piotech front-end deposition lags, Q7-C-107)"
+  basis: >-
+    GH300 shipped its first unit in H1-26 (Q7-C-023); first-unit acceptance takes 9-21 months (Q7-C-022). Hwatsing says its
+    thinning delivery capacity "no longer supports existing orders": about 72/yr against 39 on order plus >60 intended
+    (Q7-C-096, A). That limits early `alpha_tool`.
+  claims: [Q7-C-023, Q7-C-022, Q7-C-096, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 1 | 4 | 12; the proposal raises the low end and central and lowers the high
+    end. Section-5 context ids as Q7-P28.
+
+- id: Q7-P38
+  section: "5. Domestic substitution"
+  param: hbm_tsv.A_rel_start
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P38: hbm_tsv.A_rel_start takes the handoff's values (0.1 | 0.4 | 1.0).
+  current: null
+  proposed: [0.1, 0.4, 1.0]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: multiple of baseline tool imports
+  grade: C
+  method: "A = s / (1 − s), s the domestic share of new tools"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share
+    of new tools. Tools are in production elsewhere (Q7-C-033, Q7-C-011). National etch share is 31% (Q7-C-082, C). There is
+    no HBM/CXMT qualification. AMEC stocks overseas parts (Q7-C-119).
+  claims: [Q7-C-033, Q7-C-011, Q7-C-082, Q7-C-119, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 0.06667 | 0.2 | 0.6; the proposal raises all three ends. B21's own proposal,
+    hbm_tsv.A_rel_start 0.1 | 0.35 | 1.0 (B21-039), is not cited. Section-5 context ids as Q7-P28.
+
+- id: Q7-P39
+  section: "5. Domestic substitution"
+  param: hbm_tsv.A_rel_end
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P39: hbm_tsv.A_rel_end takes the handoff's values (0.3 | 1.0 | 3.0).
+  current: null
+  proposed: [0.3, 1.0, 3.0]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: multiple of baseline tool imports
+  grade: C
+  method: "A = s / (1 − s), s the domestic share of new tools"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share
+    of new tools. Tools are in production elsewhere (Q7-C-033, Q7-C-011). National etch share is 31% (Q7-C-082, C). There is
+    no HBM/CXMT qualification. AMEC stocks overseas parts (Q7-C-119).
+  claims: [Q7-C-033, Q7-C-011, Q7-C-082, Q7-C-119, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 0.1667 | 0.5 | 1.5; the proposal doubles the central and high end (0.5 -> 1.0,
+    1.5 -> 3.0) and raises the low end. Unbolded in the handoff, as every A_rel_end cell (see Q7-P29). Section-5 context ids
+    as Q7-P28.
+
+- id: Q7-P40
+  section: "5. Domestic substitution"
+  param: hbm_tsv.alpha_tool
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P40: hbm_tsv.alpha_tool takes the handoff's values (0.6 | 0.9 | 1.0).
+  current: null
+  proposed: [0.6, 0.9, 1.0]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share
+  grade: C
+  method: "verifier's bands (domestic_substitutes.csv VA_y4)"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). Tools are in production elsewhere (Q7-C-033,
+    Q7-C-011). National etch share is 31% (Q7-C-082, C). There is no HBM/CXMT qualification. AMEC stocks overseas parts
+    (Q7-C-119).
+  claims: [Q7-C-033, Q7-C-011, Q7-C-082, Q7-C-119, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107, Q7-C-095, Q7-C-118, Q7-C-125]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 0 | 0.3 | 1.0; the proposal raises the low end and central. The band equals
+    domestic_substitutes.csv's VA_y4 band for tsv_etch; that row's projection_claim_ids (Q7-C-033, Q7-C-011, Q7-C-095,
+    Q7-C-118, Q7-C-119, Q7-C-125, Q7-C-107, Q7-C-134) are added to claims. Section-5 context ids as Q7-P28.
+
+- id: Q7-P41
+  section: "5. Domestic substitution"
+  param: hbm_tsv.delta_tool_q
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P41: hbm_tsv.delta_tool_q takes the handoff's values (2 | 4 | 10).
+  current: null
+  proposed: [2, 4, 10]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: quarters
+  grade: C
+  method: "analogue (Piotech front-end deposition lags, Q7-C-107)"
+  basis: >-
+    Tools are in production elsewhere (Q7-C-033, Q7-C-011). National etch share is 31% (Q7-C-082, C). There is no HBM/CXMT
+    qualification. AMEC stocks overseas parts (Q7-C-119).
+  claims: [Q7-C-033, Q7-C-011, Q7-C-082, Q7-C-119, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 3 | 6 | 10; the proposal lowers the low end and central. Section-5 context ids
+    as Q7-P28.
+
+- id: Q7-P42
+  section: "5. Domestic substitution"
+  param: hbm_tsv.qual_lag_q
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P42: hbm_tsv.qual_lag_q takes the handoff's values (1 | 3 | 8).
+  current: null
+  proposed: [1, 3, 8]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: quarters
+  grade: C
+  method: "analogue (Piotech front-end deposition lags, Q7-C-107)"
+  basis: >-
+    Tools are in production elsewhere (Q7-C-033, Q7-C-011). National etch share is 31% (Q7-C-082, C). There is no HBM/CXMT
+    qualification. AMEC stocks overseas parts (Q7-C-119).
+  claims: [Q7-C-033, Q7-C-011, Q7-C-082, Q7-C-119, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 1 | 4 | 8; the proposal lowers the central from 4 to 3. Section-5 context ids
+    as Q7-P28.
+
+- id: Q7-P43
+  section: "5. Domestic substitution"
+  param: hbm_depo.A_rel_start
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P43: hbm_depo.A_rel_start takes the handoff's values (0.1 | 0.35 | 0.8).
+  current: null
+  proposed: [0.1, 0.35, 0.8]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: multiple of baseline tool imports
+  grade: C
+  method: "A = s / (1 − s), s the domestic share of new tools"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share
+    of new tools. Q7-C-009, Q7-C-001, Q7-C-034, Q7-C-120. National deposition share is 27% (Q7-C-082).
+  claims: [Q7-C-009, Q7-C-001, Q7-C-034, Q7-C-120, Q7-C-082, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 0.06667 | 0.2 | 0.6; the proposal raises all three ends. Section-5 context ids
+    as Q7-P28.
+
+- id: Q7-P44
+  section: "5. Domestic substitution"
+  param: hbm_depo.A_rel_end
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P44: hbm_depo.A_rel_end takes the handoff's values (0.3 | 1.0 | 3.0).
+  current: null
+  proposed: [0.3, 1.0, 3.0]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: multiple of baseline tool imports
+  grade: C
+  method: "A = s / (1 − s), s the domestic share of new tools"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share
+    of new tools. Q7-C-009, Q7-C-001, Q7-C-034, Q7-C-120. National deposition share is 27% (Q7-C-082).
+  claims: [Q7-C-009, Q7-C-001, Q7-C-034, Q7-C-120, Q7-C-082, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 0.1667 | 0.5 | 1.5; the proposal doubles the central and high end (0.5 -> 1.0,
+    1.5 -> 3.0) and raises the low end. Unbolded in the handoff, as every A_rel_end cell (see Q7-P29). Section-5 context ids
+    as Q7-P28.
+
+- id: Q7-P45
+  section: "5. Domestic substitution"
+  param: hbm_depo.alpha_tool
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P45: hbm_depo.alpha_tool takes the handoff's values (0.6 | 0.9 | 1.0).
+  current: null
+  proposed: [0.6, 0.9, 1.0]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share
+  grade: C
+  method: "verifier's bands (domestic_substitutes.csv VA_y4)"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). Q7-C-009, Q7-C-001, Q7-C-034, Q7-C-120. National
+    deposition share is 27% (Q7-C-082).
+  claims: [Q7-C-009, Q7-C-001, Q7-C-034, Q7-C-120, Q7-C-082, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107, Q7-C-012, Q7-C-127,
+    Q7-C-041, Q7-C-071]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 0 | 0.3 | 1.0; the proposal raises the low end and central. The band equals
+    domestic_substitutes.csv's VA_y4 band for tsv_liner and tsv_barrier_seed; those rows' projection_claim_ids (Q7-C-009,
+    Q7-C-012, Q7-C-001, Q7-C-127, Q7-C-041, Q7-C-107, Q7-C-071) are added to claims. The tsv_fill band is 0.6 | 0.95 | 1.0.
+    Section-5 context ids as Q7-P28.
+
+- id: Q7-P46
+  section: "5. Domestic substitution"
+  param: hbm_depo.delta_tool_q
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P46: hbm_depo.delta_tool_q takes the handoff's values (2 | 5 | 10).
+  current: null
+  proposed: [2, 5, 10]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: quarters
+  grade: C
+  method: "analogue (Piotech front-end deposition lags, Q7-C-107)"
+  basis: >-
+    Q7-C-009, Q7-C-001, Q7-C-034, Q7-C-120. National deposition share is 27% (Q7-C-082).
+  claims: [Q7-C-009, Q7-C-001, Q7-C-034, Q7-C-120, Q7-C-082, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 3 | 6 | 10; the proposal lowers the low end and central. Section-5 context ids
+    as Q7-P28.
+
+- id: Q7-P47
+  section: "5. Domestic substitution"
+  param: hbm_depo.qual_lag_q
+  kind: keep
+  status: adopted
+  reason: >-
+    Kept, values unchanged: hbm_depo.qual_lag_q's derivation now links the handoff's evidence for it (Q7-C-009, Q7-C-001, Q7-C-034,
+    Q7-C-120, Q7-C-082, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107) and says in its reason that the Q7 handoff keeps it.
+  current: null
+  proposed: [1, 4, 8]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: quarters
+  grade: C
+  method: "analogue (Piotech front-end deposition lags, Q7-C-107)"
+  basis: >-
+    Q7-C-009, Q7-C-001, Q7-C-034, Q7-C-120. National deposition share is 27% (Q7-C-082).
+  claims: [Q7-C-009, Q7-C-001, Q7-C-034, Q7-C-120, Q7-C-082, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. The proposal equals params (1 | 4 | 8), so kind keep, although the handoff bolds the
+    cell as a proposal. Section-5 context ids as Q7-P28.
+
+- id: Q7-P48
+  section: "5. Domestic substitution"
+  param: hbm_metro.A_rel_start
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P48: hbm_metro.A_rel_start takes the handoff's values (0.05 | 0.1 | 0.2).
+  current: null
+  proposed: [0.05, 0.1, 0.2]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: multiple of baseline tool imports
+  grade: C
+  method: "A = s / (1 − s), s the domestic share of new tools"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share
+    of new tools. Q7-C-113 (A), Q7-C-085 (B), Q7-C-047.
+  claims: [Q7-C-113, Q7-C-085, Q7-C-047, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 0.03333 | 0.1 | 0.3; the proposal narrows both ends (low 0.0333 -> 0.05, high
+    0.3 -> 0.2), central unchanged. B21's own proposal, hbm_metro.A_rel_start 0.03 | 0.1 | 0.3 (B21-042), is not cited.
+    Section-5 context ids as Q7-P28.
+
+- id: Q7-P49
+  section: "5. Domestic substitution"
+  param: hbm_metro.A_rel_end
+  kind: keep
+  status: adopted
+  reason: >-
+    Kept, values unchanged: hbm_metro.A_rel_end's derivation now links the handoff's evidence for it (Q7-C-113, Q7-C-085, Q7-C-047,
+    Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107) and says in its reason that the Q7 handoff keeps it.
+  current: null
+  proposed: [0.1, 0.3, 0.9]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: multiple of baseline tool imports
+  grade: C
+  method: "A = s / (1 − s), s the domestic share of new tools"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share
+    of new tools. Q7-C-113 (A), Q7-C-085 (B), Q7-C-047.
+  claims: [Q7-C-113, Q7-C-085, Q7-C-047, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. The proposal equals params (0.1 | 0.3 | 0.9), so kind keep; unbolded in the handoff,
+    as every A_rel_end cell (see Q7-P29). Section-5 context ids as Q7-P28.
+
+- id: Q7-P50
+  section: "5. Domestic substitution"
+  param: hbm_metro.alpha_tool
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P50: hbm_metro.alpha_tool takes the handoff's values (0.35 | 0.6 | 0.85).
+  current: null
+  proposed: [0.35, 0.6, 0.85]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share
+  grade: C
+  method: "verifier's bands (domestic_substitutes.csv VA_y4)"
+  basis: >-
+    The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). Q7-C-113 (A), Q7-C-085 (B), Q7-C-047.
+  claims: [Q7-C-113, Q7-C-085, Q7-C-047, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107, Q7-C-048, Q7-C-050, Q7-C-055]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 0 | 0.2 | 1.0; the proposal raises the low end and central and lowers the high
+    end. The band equals domestic_substitutes.csv's VA_y4 band for metrology/inspection; that row's projection_claim_ids
+    (Q7-C-047, Q7-C-048, Q7-C-050, Q7-C-113, Q7-C-085, Q7-C-055) are added to claims. Section-5 context ids as Q7-P28.
+
+- id: Q7-P51
+  section: "5. Domestic substitution"
+  param: hbm_metro.delta_tool_q
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P51: hbm_metro.delta_tool_q takes the handoff's values (4 | 8 | 16).
+  current: null
+  proposed: [4, 8, 16]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: quarters
+  grade: C
+  method: "analogue (Piotech front-end deposition lags, Q7-C-107)"
+  basis: >-
+    Q7-C-113 (A), Q7-C-085 (B), Q7-C-047.
+  claims: [Q7-C-113, Q7-C-085, Q7-C-047, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 2 | 6 | 16; the proposal raises the low end and central. Section-5 context ids
+    as Q7-P28.
+
+- id: Q7-P52
+  section: "5. Domestic substitution"
+  param: hbm_metro.qual_lag_q
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P52: hbm_metro.qual_lag_q takes the handoff's values (2 | 6 | 12).
+  current: null
+  proposed: [2, 6, 12]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: quarters
+  grade: C
+  method: "analogue (Piotech front-end deposition lags, Q7-C-107)"
+  basis: >-
+    Q7-C-113 (A), Q7-C-085 (B), Q7-C-047.
+  claims: [Q7-C-113, Q7-C-085, Q7-C-047, Q7-C-080, Q7-C-134, Q7-C-109, Q7-C-107]
+  structure: ""
+  notes: >-
+    Section 5 has no current column. params: 1 | 4 | 12; the proposal raises the low end and central. Section-5 context ids
+    as Q7-P28.
+
+# ---------------------------------------------------------------- 6. Donor reach
+
+- id: Q7-P53
+  section: "6. Donor reach (B15: common HBM 0 | 0.1 | 0.4)"
+  param: realloc.tools.reach.b21.hbm_bond
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P53: realloc.tools.reach.b21.hbm_bond takes the handoff's values (0 | 0.15 | 0.5).
+  current: [0, 0.1, 0.4]
+  proposed: [0, 0.15, 0.5]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of the donor pool
+  grade: C
+  method: "judgement"
+  basis: >-
+    On flux/reflow or TC-CUF flows (Q7-A-104), generic placers could donate. China imports ~4,000 units a year on the mixed
+    line 84864029 (Q7-A-019). TC-NCF lines cannot use them.
+  claims: [Q7-A-104, Q7-A-019, B15-035]
+  structure: ""
+  notes: >-
+    The handoff compares with B15's common realloc.tools.reach.hbm 0 | 0.1 | 0.4 (B15-035, realloc.no_donor.hbm_backend,
+    added to claims). Under the model's default hbm_vendors: b21 the model reads realloc.tools.reach.b21.hbm_bond instead
+    (model/china.py get_r), so the proposal is transcribed onto that row. Its live value is 0 | 0.1 | 0.3 (B21-034, not
+    cited by the handoff): against it the proposal raises the central to 0.15 and the high end to 0.5. The handoff speaks of
+    tools only; the parts row realloc.parts.reach.b21.hbm_bond (0 | 0.1 | 0.3) is not addressed.
+
+- id: Q7-P54
+  section: "6. Donor reach (B15: common HBM 0 | 0.1 | 0.4)"
+  param: realloc.tools.reach.b21.hbm_thin
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P54: realloc.tools.reach.b21.hbm_thin takes the handoff's values (0.05 | 0.2 | 0.5).
+  current: [0, 0.1, 0.4]
+  proposed: [0.05, 0.2, 0.5]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of the donor pool
+  grade: C
+  method: "judgement"
+  basis: >-
+    Grinders are common at OSATs. The ~500 a year imported on 84861020 (Q7-A-012) map to HBM thinners only at C, because the
+    line's text covers boule/wafer grinding.
+  claims: [Q7-A-012, B15-035]
+  structure: ""
+  notes: >-
+    The handoff compares with B15's common realloc.tools.reach.hbm 0 | 0.1 | 0.4 (B15-035, added to claims) and presents
+    this as a rise. Under the default hbm_vendors: b21 the model reads realloc.tools.reach.b21.hbm_thin, live 0.15 | 0.5 |
+    0.9 (B21-032: "the largest donor pool of the five groups", hundreds to thousands of DISCO/Accretech grinders); against it
+    the proposal lowers all three ends (0.15 -> 0.05, 0.5 -> 0.2, 0.9 -> 0.5). The parts row realloc.parts.reach.b21.hbm_thin
+    (0.2 | 0.5 | 0.9) is not addressed.
+
+- id: Q7-P55
+  section: "6. Donor reach (B15: common HBM 0 | 0.1 | 0.4)"
+  param: realloc.tools.reach.b21.hbm_metro
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P55: realloc.tools.reach.b21.hbm_metro takes the handoff's values (0.05 | 0.2 | 0.5).
+  current: [0, 0.1, 0.4]
+  proposed: [0.05, 0.2, 0.5]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of the donor pool
+  grade: C
+  method: "judgement"
+  basis: >-
+    Tongfu's metrology is mostly generic AOI and X-ray (Q7-A-006).
+  claims: [Q7-A-006, B15-035]
+  structure: ""
+  notes: >-
+    The handoff compares with B15's common realloc.tools.reach.hbm 0 | 0.1 | 0.4 (B15-035, added to claims) and presents
+    this as a rise. Under the default hbm_vendors: b21 the model reads realloc.tools.reach.b21.hbm_metro, live 0.1 | 0.35 |
+    0.6 (B21-037); against it the proposal lowers all three ends (0.1 -> 0.05, 0.35 -> 0.2, 0.6 -> 0.5). The parts row
+    realloc.parts.reach.b21.hbm_metro (0.05 | 0.3 | 0.6) is not addressed.
+
+- id: Q7-P56
+  section: "6. Donor reach (B15: common HBM 0 | 0.1 | 0.4)"
+  param: realloc.tools.reach.b21.hbm_tsv
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P56: realloc.tools.reach.b21.hbm_tsv takes the handoff's values (0 | 0.1 | 0.4). Read on B21's row,
+    which the model reads under hbm_vendors b21, so the handoff's 'keep' lowers it.
+  current: [0, 0.1, 0.4]
+  proposed: [0, 0.1, 0.4]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of the donor pool
+  grade: C
+  method: "keep (B15's common value)"
+  basis: >-
+    `hbm_tsv`, `hbm_depo`: keep 0 | 0.1 | 0.4. Q7-C-033, Q7-C-009.
+  claims: [Q7-C-033, Q7-C-009, B15-035]
+  structure: ""
+  notes: >-
+    The handoff's word is "keep": it keeps B15's common realloc.tools.reach.hbm 0 | 0.1 | 0.4 (B15-035, added to claims).
+    Under the default hbm_vendors: b21 the model reads realloc.tools.reach.b21.hbm_tsv, live 0.05 | 0.3 | 0.65 (B21-028),
+    so transcribed onto that row the handoff's numbers are a change (0.05 -> 0, 0.3 -> 0.1, 0.65 -> 0.4), hence kind
+    existing, like the other three groups of section 6 (Q7-P53 to Q7-P55). Read instead as "leave the model unchanged",
+    the live row would stay at 0.05 | 0.3 | 0.65. The parts row realloc.parts.reach.b21.hbm_tsv (0.05 | 0.3 | 0.6) is not
+    addressed.
+
+- id: Q7-P57
+  section: "6. Donor reach (B15: common HBM 0 | 0.1 | 0.4)"
+  param: realloc.tools.reach.b21.hbm_depo
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P57: realloc.tools.reach.b21.hbm_depo takes the handoff's values (0 | 0.1 | 0.4). Read on B21's
+    row, which the model reads under hbm_vendors b21, so the handoff's 'keep' lowers it.
+  current: [0, 0.1, 0.4]
+  proposed: [0, 0.1, 0.4]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of the donor pool
+  grade: C
+  method: "keep (B15's common value)"
+  basis: >-
+    `hbm_tsv`, `hbm_depo`: keep 0 | 0.1 | 0.4. Q7-C-033, Q7-C-009.
+  claims: [Q7-C-033, Q7-C-009, B15-035]
+  structure: ""
+  notes: >-
+    The handoff's word is "keep": it keeps B15's common realloc.tools.reach.hbm 0 | 0.1 | 0.4 (B15-035, added to claims).
+    Under the default hbm_vendors: b21 the model reads realloc.tools.reach.b21.hbm_depo, live 0.05 | 0.25 | 0.55 (B21-030),
+    so transcribed onto that row the handoff's numbers are a change (0.05 -> 0, 0.25 -> 0.1, 0.55 -> 0.4), hence kind
+    existing, like the other three groups of section 6 (Q7-P53 to Q7-P55). Read instead as "leave the model unchanged",
+    the live row would stay at 0.05 | 0.25 | 0.55. The parts row realloc.parts.reach.b21.hbm_depo (0.05 | 0.3 | 0.6) is not
+    addressed.
+
+# ---------------------------------------------------------------- 7. hbm.pre_cut.US
+
+- id: Q7-P58
+  section: "7. `hbm.pre_cut.US`"
+  param: hbm.pre_cut.US
+  kind: existing
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P58: hbm.pre_cut.US takes the handoff's values (0.3 | 0.7 | 1.0).
+  current: [0, 0.5, 1]
+  proposed: [0.3, 0.7, 1.0]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of fleet
+  grade: C
+  method: "judgement (vendor statements and 744.6)"
+  basis: >-
+    Current: 0 | 0.5 | 1. Proposed: 0.3 | 0.7 | 1.0. Grade C. KLA says items and services to Chinese facilities producing
+    advanced DRAM are restricted (Q7-B-114, A). Lam and AMAT state only generic China restrictions (Q7-B-113/115). Under
+    744.6(c)(2), US-person service at advanced-node CoC-HQ facilities needs a licence (Q7-B-061, A). HBM stacking lines are
+    such facilities (Q7-B-022, C). CXMT is not listed (Q7-B-049). It is unknown whether knowledge is applied at OSATs; that
+    sets the low end.
+  claims: [Q7-B-114, Q7-B-113, Q7-B-115, Q7-B-061, Q7-B-022, Q7-B-049]
+  structure: ""
+  notes: >-
+    params: 0 | 0.5 | 1, as stated; the proposal raises the low end and central. Read only with model.china_pre_cut (default
+    service); per its params note the row covers "the HBM chain's US-lever groups (TSV etch, deposition, metrology) and
+    their parts". Section 0.2's case (b) "is consistent with §7's hbm.pre_cut.US" (Q7-P02).
+
+- id: Q7-P59
+  section: "7. `hbm.pre_cut.US`"
+  param: hbm.pre_cut.JP
+  kind: new
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P59: new row hbm.pre_cut.JP, fixed at 0, read under model.china_pre_cut as before (no row was read
+    as 0, so nothing changes).
+  current: null
+  proposed: [null, 0, null]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of fleet
+  grade: C
+  method: "judgement (an absence of vendor statements)"
+  basis: >-
+    Pre-cut for JP, KR, SG and NL tools: Proposed: 0. Grade C (an absence of vendor statements). Non-US servicers are
+    outside 744.6 (Q7-B-061).
+  claims: [Q7-B-061]
+  structure: ""
+  notes: >-
+    No params row; the model reads <chain>.pre_cut.<LEVER> with a default of 0 when the row is absent (model/china.py,
+    p.get(f"{chain}.pre_cut.{lever}", 0.0)), so a fixed 0 for the JP lever reproduces what the model does now. Same form as
+    logic.pre_cut.NL (fixed 0; B17-041). Regraded C after work/CHECK.md (M13).
+
+- id: Q7-P60
+  section: "7. `hbm.pre_cut.US`"
+  param: hbm.pre_cut.KR
+  kind: new
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P60: new row hbm.pre_cut.KR, fixed at 0, read under model.china_pre_cut as before (no row was read
+    as 0, so nothing changes).
+  current: null
+  proposed: [null, 0, null]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of fleet
+  grade: C
+  method: "judgement (an absence of vendor statements)"
+  basis: >-
+    Pre-cut for JP, KR, SG and NL tools: Proposed: 0. Grade C (an absence of vendor statements). Non-US servicers are
+    outside 744.6 (Q7-B-061).
+  claims: [Q7-B-061]
+  structure: >-
+    Add KR and SG levers. They act only at covered facilities, and their timing is set by the ally trigger (§0.1). (Section
+    3.)
+  notes: >-
+    No params row and, under the default hbm_vendors: b21, no KR lever on the HBM chain (section 3, Q7-P22); the model's
+    default for an absent pre_cut row is 0. Regraded C after work/CHECK.md (M13).
+
+- id: Q7-P61
+  section: "7. `hbm.pre_cut.US`"
+  param: hbm.pre_cut.SG
+  kind: new
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P61: new row hbm.pre_cut.SG, fixed at 0, read under model.china_pre_cut as before (no row was read
+    as 0, so nothing changes).
+  current: null
+  proposed: [null, 0, null]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of fleet
+  grade: C
+  method: "judgement (an absence of vendor statements)"
+  basis: >-
+    Pre-cut for JP, KR, SG and NL tools: Proposed: 0. Grade C (an absence of vendor statements). Non-US servicers are
+    outside 744.6 (Q7-B-061).
+  claims: [Q7-B-061]
+  structure: >-
+    Add KR and SG levers. They act only at covered facilities, and their timing is set by the ally trigger (§0.1). (Section
+    3.)
+  notes: >-
+    No params row and no SG lever in the model (section 3, Q7-P22); the model's default for an absent pre_cut row is 0.
+    Regraded C after work/CHECK.md (M13).
+
+- id: Q7-P62
+  section: "7. `hbm.pre_cut.US`"
+  param: hbm.pre_cut.NL
+  kind: new
+  status: adopted
+  reason: >-
+    Derivation adopt_claim on Q7-P62: new row hbm.pre_cut.NL, fixed at 0, read under model.china_pre_cut as before (no row was read
+    as 0, so nothing changes).
+  current: null
+  proposed: [null, 0, null]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of fleet
+  grade: C
+  method: "judgement (an absence of vendor statements)"
+  basis: >-
+    Pre-cut for JP, KR, SG and NL tools: Proposed: 0. Grade C (an absence of vendor statements). Non-US servicers are
+    outside 744.6 (Q7-B-061).
+  claims: [Q7-B-061]
+  structure: ""
+  notes: >-
+    No params row; no HBM group is on the NL lever today (Besi would be, through the SG/NL bond share whose lever "follows
+    exporting site", Q7-P11). The model's default for an absent pre_cut row is 0. Same form as logic.pre_cut.NL (fixed 0;
+    B17-041). Regraded C after work/CHECK.md (M13).
+
+# ---------------------------------------------------------------- 8. Rows to leave unchanged
+
+- id: Q7-P63
+  section: "8. Rows to leave unchanged"
+  param: hbm_bond.M0_rel
+  kind: keep
+  status: adopted
+  reason: >-
+    Kept, values unchanged: hbm_bond.M0_rel's derivation now links the handoff's evidence for it (Q7-A-091) and says in its reason
+    that the Q7 handoff keeps it.
+  current: null
+  proposed: [0.3, 1, 2]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: ratio
+  grade: null
+  method: "keep"
+  basis: >-
+    `M0_rel`. The only new datum is a bound: Korean TCB-equivalents into China in 2025 were at most 40-190 (Q7-A-091).
+  claims: [Q7-A-091]
+  structure: ""
+  notes: >-
+    The handoff names `M0_rel` without a group and states no values ("leave unchanged") and no grade; proposed repeats the
+    params row it keeps. The datum (Korean-origin TC-bonder-class imports, an upper bound with adequacy unknown) bears on die
+    bonders, so it is transcribed onto hbm_bond.M0_rel (params 0.3 | 1 | 2: "Baseline tool imports as a multiple of litho's
+    import rate"); the other four hbm_*.M0_rel rows (0.3 | 1 | 2 each) are kept with no new evidence.
+
+- id: Q7-P64
+  section: "8. Rows to leave unchanged"
+  param: fleet.hbm.ai_fab_share
+  kind: keep
+  status: adopted
+  reason: >-
+    Kept, values unchanged: fleet.hbm.ai_fab_share's derivation now links the handoff's evidence for it (Q7-A-037) and says in its
+    reason that the Q7 handoff keeps it. The handoff writes 0.5 | 0.85 | 1.0, the row's range before phase 5 widened its low end to
+    0.15; read as a keep, the handoff's word. Q3-P03 links other evidence to the same row.
+  current: [0.5, 0.85, 1.0]
+  proposed: [0.5, 0.85, 1.0]
+  alternative: null
+  alternative_note: ""
+  distribution: range
+  unit: share of fleet
+  grade: null
+  method: "judgement"
+  basis: >-
+    The AI-subfleet share. The identified lines' customers are unnamed (Tongfu, XMC). Epoch models Huawei taking 75% of CXMT
+    HBM (Q7-A-037, C). Keep 0.5 | 0.85 | 1.0 as a judgement.
+  claims: [Q7-A-037]
+  structure: ""
+  notes: >-
+    The handoff states no grade for the row. Disagrees with params: fleet.hbm.ai_fab_share is 0.15 | 0.85 | 1 since phase 5 cycle 0 (2026-10-14, the A2 range rule:
+    "range was 0.5|0.85|1.0 ... widened, central kept"). The handoff's 0.5 | 0.85 | 1.0 is the earlier range, still in
+    ASSUMPTIONS.md ("HBM back end 0.5 | 0.85 | 1.0 (B14, grade C)"); taken literally it would narrow the live low end from
+    0.15 to 0.5. The row is identified by those numbers; the evidence (unnamed customers; Huawei's share of CXMT HBM output,
+    75% in 2026 falling to 65% in 2028 per Q7-A-037) bears as much on fleet.hbm.ai_use_share (0.05 | 0.95 | 1).

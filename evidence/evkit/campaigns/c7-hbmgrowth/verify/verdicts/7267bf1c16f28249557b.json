@@ -1,0 +1,17 @@
+{
+ "packet_id": "7267bf1c16f28249557b",
+ "packet_sha": "7267bf1c16f28249557b",
+ "status": "accepted",
+ "grade": "C",
+ "primary": false,
+ "mapping_expr": "x",
+ "mapped_low": null,
+ "mapped_high": 0.279,
+ "matched_independent_copy": false,
+ "kind": "upper_bound",
+ "notes": "hbm.growth_q (model/china.py, growth_basis total, FIX-050; configs/toy.yaml): the HBM chain's total capacity growth a quarter, which the model itself reads as CXMT's HBM wafer starts (Q7-A-094), applied as (1+g)^t from the run start 2027Q1; under growth_phase two (default) it is the rate up to conv.growth_break_yr, after which the rate is g x conv.growth_late_share (a share that flattens growth, i.e. <= 1). Bernoulli: with r = x2/x1 over n quarters, (1+g)^n >= 1+ng gives g <= (r-1)/n and (1+g)^-n >= 1-ng gives g >= (1-1/r)/n; formula and inputs checked against the quote; mapping is the identity (increasing). Quote exact in capture C-4b62ebeb413b78aa (free part of a paid Tech Fund post, 16 Mar 2026), a verbatim block quote from a CGS International (CGSI) broker note on Hanmi Semiconductor: Chinese HBM players start mass shipment in 2H26F; monthly HBM TSV capacity 60k by end-2026F and 127k by end-2027F (unit not stated, presumably wafers a month; the ratio is unitless). Context: a forecast used to model Hanmi's China bonder sales. Population all Chinese HBM makers (closer to the chain's total than a CXMT-only path); stage back-end TSV, not front-end wafer starts, so it fits 'the chain's total capacity' as well as or better than the wafer path, but differs from the model's CXMT wafer-start reading. Grade C: a newsletter relay of a broker note whose method is not stated; the CGSI note itself was not found openable (searched; none). Independent of SemiAnalysis and Morgan Stanley. 2027 (60 -> 127, n=4): g <= 67/60/4 = 0.279, compound 0.206. Same break-year caveat as the SemiAnalysis 2027 upper bound (holds if 2027 is before conv.growth_break_yr).",
+ "independence_key": "CGS International broker note on Hanmi Semiconductor (c. Mar 2026), relayed by Tech Fund newsletter",
+ "source_title": "HBM/Die Bonding Semicap Outlook (Tech Fund, quoting CGS International)",
+ "source_date": "2026-03-16",
+ "better_original": ""
+}

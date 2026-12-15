@@ -1,0 +1,5 @@
+param_id,before,after,status,why
+scenario.cut_effectiveness.tool,0.2|0.85|1,0.2|0.8|1,applied,move central
+ally.leakage.JP,0.2|0.9|1.0,0.2|0.9|1.0,applied,keep
+nonfab.smuggled.growth_q_near,-0.1|-0.02|0.06,-0.1|-0.02|0.14,applied,widen
+nonfab.smuggled.growth_q_late,-0.12|-0.02|0.08,-0.12|-0.02|0.08,applied,re-base

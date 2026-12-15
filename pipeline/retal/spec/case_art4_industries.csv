@@ -1,0 +1,8 @@
+table,industry,reason
+BEA2017_detail,334413,"semiconductors and related devices (the advanced fabs; an upper bound: the row also holds legacy fabs, no split on record)"
+BEA2017_detail,333242,semiconductor machinery (the toolmakers)
+JP2020_basic,321101,"integrated circuits (advanced fabs and memory; an upper bound, as 334413)"
+JP2020_basic,321102,"semiconductor devices (an upper bound, as 334413)"
+JP2020_basic,301701,semiconductor machinery (the toolmakers)
+ICIO2023,C26,"computer, electronic and optical products, at the US pattern (n = C26's end-use share x 334413's share of the US C26 gross output; US_PATTERN)"
+ICIO2023,C28,"machinery n.e.c., at the US pattern (n = C28's end-use share x 333242's share of the US C28 gross output; US_PATTERN)"

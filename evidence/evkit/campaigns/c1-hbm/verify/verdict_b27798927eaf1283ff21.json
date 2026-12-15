@@ -1,0 +1,16 @@
+{
+ "packet_id": "b27798927eaf1283ff21",
+ "status": "rejected",
+ "grade": "B",
+ "primary": false,
+ "independence_key": "Hwatsing (华海清科) reply to SSE inquiry letter on its 2026 private placement (Shanghai IC equipment R&D and manufacturing base project)",
+ "source_title": "关于华海清科股份有限公司向特定对象发行股票申请文件的审核问询函的回复",
+ "source_date": "2026-06-26",
+ "notes": "Quote found on printed p.48 (PDF p.49) of the filing; the wording matches (gate fuzzy 99%). Context: sales-volume basis of a fundraising project's revenue model: 3-year construction, 3-year ramp, T+4 50%, T+5 80%, T+6 onward 100% of planned output of 150 tools a year (30 thinners, 30 CMP, 90 implanters). It is a planning assumption in a filing, not an outcome. Definition fit fails: hbm_thin.A_ramp_q is quarters from 2027Q1 until China's domestic thinner deliveries to HBM lines, as a ratio to imported thinner deliveries, stop rising. The packet's 24 quarters is counted from an unstated project start T, covers one plant of one maker, thinners for all uses (not HBM lines), and is output, not a ratio to imports. Converting it to quarters from 2027Q1 needs the calendar date of T and a judgement that one plant's ramp sets the national ratio's plateau; not unit-factor arithmetic. Grade B: primary filing, but capped by the gate's fuzzy-quote flag and the quantity is a projection; primary false accordingly.",
+ "packet_sha": "b27798927eaf1283ff21",
+ "mapping_expr": "",
+ "mapped_low": null,
+ "mapped_high": null,
+ "matched_independent_copy": false,
+ "better_original": ""
+}

@@ -1,0 +1,56 @@
+file,status
+trade_data/clean/census_us_imports.csv,reproduced byte for byte
+trade_data/clean/census_us_imports.parquet,reproduced (same values; parquet metadata differs)
+trade_data/clean/comext_nl_de_to_cn.csv,reproduced byte for byte
+trade_data/clean/comext_nl_de_to_cn.parquet,reproduced (same values; parquet metadata differs)
+trade_data/clean/comtrade_final_us_transformers.csv,reproduced byte for byte
+trade_data/clean/comtrade_tl.csv,reproduced byte for byte
+trade_data/clean/comtrade_tl.parquet,reproduced (same values; parquet metadata differs)
+trade_data/clean/estat_japan.csv,reproduced byte for byte
+trade_data/clean/estat_japan.parquet,reproduced (same values; parquet metadata differs)
+trade_data/clean/gacc.csv,reproduced byte for byte
+trade_data/clean/gacc.parquet,reproduced (same values; parquet metadata differs)
+trade_data/clean/gacc_vs_comtrade_2024.csv,reproduced byte for byte
+trade_data/clean/us_hts10_desc.csv,reproduced byte for byte
+trade_data/out/A1_gacc_china_imports_monthly_usd_m.csv,reproduced byte for byte
+trade_data/out/A1_stockpile_monthly.csv,reproduced byte for byte
+trade_data/out/A1_stockpile_test.csv,reproduced byte for byte
+trade_data/out/A1_stockpiling.png,rebuilt; binary differs (charts embed metadata)
+trade_data/out/A2_origin_shares.csv,reproduced byte for byte
+trade_data/out/A3_gacc_litho_from_NL_monthly.csv,reproduced byte for byte
+trade_data/out/A3_litho_NL_mirror.csv,reproduced byte for byte
+trade_data/out/A3_litho_china_reported.csv,reproduced byte for byte
+trade_data/out/A3_litho_from_NL.csv,reproduced byte for byte
+trade_data/out/A3_litho_from_NL_monthly.csv,reproduced byte for byte
+trade_data/out/A4_370710_japan_china_quarterly.csv,reproduced byte for byte
+trade_data/out/A4_gacc_photoresist_from_japan_monthly.csv,reproduced byte for byte
+trade_data/out/A4_korea_benchmark.csv,reproduced byte for byte
+trade_data/out/A4_photoresist_china_from_japan_annual.csv,reproduced byte for byte
+trade_data/out/A4_photoresist_japan_china_monthly.csv,reproduced byte for byte
+trade_data/out/B1_us_transformers.csv,reproduced byte for byte
+trade_data/out/B2_us_850440_china_share.csv,reproduced byte for byte
+trade_data/out/B3_census_liion_monthly.csv,reproduced byte for byte
+trade_data/out/B3_census_liion_quarterly.csv,reproduced byte for byte
+trade_data/out/B3_liion_share.png,rebuilt; binary differs (charts embed metadata)
+trade_data/out/B3_us_liion_monthly.csv,reproduced byte for byte
+trade_data/out/B4_mexico_722511.csv,reproduced byte for byte
+trade_data/out/B4_mexico_722519.csv,reproduced byte for byte
+trade_data/out/B4_mexico_722611.csv,reproduced byte for byte
+trade_data/out/C1_census_ndfeb_tonnes_monthly.csv,reproduced byte for byte
+trade_data/out/C1_gacc_china_magnet_exports_monthly.csv,reproduced byte for byte
+trade_data/out/C1_magnets.png,rebuilt; binary differs (charts embed metadata)
+trade_data/out/C1_magnets_tonnes.png,rebuilt; binary differs (charts embed metadata)
+trade_data/out/C1_us_magnets_from_china_monthly.csv,reproduced byte for byte
+trade_data/out/C2_us_811292.csv,reproduced byte for byte
+trade_data/out/C2_us_8112921000.csv,reproduced byte for byte
+trade_data/out/C2_us_811299.csv,reproduced byte for byte
+trade_data/out/C2_us_8112991000.csv,reproduced byte for byte
+trade_data/out/C3_us_china_share.csv,reproduced byte for byte
+trade_data/out/C4_subtier.csv,reproduced byte for byte
+trade_data/out/C5_estat_japan_from_china_monthly_tonnes.csv,reproduced byte for byte
+trade_data/out/C5_japan_ree_from_china_monthly_tonnes.csv,reproduced byte for byte
+trade_data/out/ledger_updates.csv,"not rebuilt (processed-only, or its step failed)"
+trade_data/out/mirror_di.csv,reproduced byte for byte
+trade_data/out/mirror_monthly.csv,reproduced byte for byte
+trade_data/out/mirror_pairs.png,rebuilt; binary differs (charts embed metadata)
+trade_data/out/tables.md,reproduced byte for byte

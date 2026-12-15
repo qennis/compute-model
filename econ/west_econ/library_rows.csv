@@ -1,0 +1,5 @@
+row,value,unit,source,note
+we.contract.Tc0,0,months,D-RS-A2-03,"allocation stage-1 period T_c = 0 (waterfall_v2 TC_VARIANTS Tc0; SPEC_v2 2): market allocation from the first month after stock-out"
+we.contract.Tc3,3,months,D-RS-A2-03,"T_c = 3 (Tc3): contracts / pro rata in the first 3 months after stock-out, market allocation after"
+we.contract.Tcinf,inf,months,D-RS-A2-03,"T_c = infinity (Tcinf): pro rata throughout"
+we.pair.seed_next,1,seed shift,D-RS-A2-04,"D438-z9a: a triggered (paired) entry's per-draw values at draw (s, i) are its engine run's draw i of seed (s mod 5) + 1"

@@ -1,0 +1,152 @@
+param_id,name,block,unit,method,function,evidence_ids,evppi,args
+service.local_cover,service.local_cover,china_fleet,share of tools,judgement,pipeline.derivations.methods:judgement,B18-017-c1;W3-067,0.02420060410659819,"{""value_low"": ""0"", ""value_central"": ""0.3"", ""value_high"": ""0.7""}"
+svc.tsv.profile.recal,svc.tsv.profile.recal,china_fleet,share,bounding,pipeline.derivations.methods:widened_range,B13b_subsystems-022.2-c1,0.015090864326751885,"{""value_low"": ""0.2"", ""value_central"": ""0.8"", ""value_high"": ""1"", ""columns"": [""low"", ""value"", ""high""]}"
+service.hbm.cover_growth_q,service.hbm.cover_growth_q,china_fleet,per quarter,judgement,pipeline.derivations.methods:judgement,B13b-005,0.015073237025422848,"{""value_low"": ""0"", ""value_central"": ""0.03"", ""value_high"": ""0.1""}"
+service.hbm.cover,service.hbm.cover,china_fleet,share of tools,transformation,pipeline.derivations.methods:adopt_claim,B13b-003-c1,0.01412896575027145,{}
+service.scanner.cover,service.scanner.cover,china_fleet,share of tools,transformation,pipeline.derivations.methods:adopt_claim,B13b-001-c1,0.011690590133507817,{}
+service.scanner.cover_max,service.scanner.cover_max,china_fleet,share of tools,transformation,pipeline.derivations.methods:adopt_range,B13b-006,0.011518038051281265,{}
+service.local_lag_q,service.local_lag_q,china_fleet,quarters,transformation,pipeline.derivations.methods:adopt_range,B18-018,0.010682568530164804,{}
+svc.severity.process,svc.severity.process,china_fleet,multiple,judgement,pipeline.derivations.methods:judgement,B13c-027-c1,0.009256528149284349,"{""value_low"": ""0"", ""value_central"": ""1"", ""value_high"": ""3.3""}"
+svc.severity.scanner,svc.severity.scanner,china_fleet,multiple,judgement,pipeline.derivations.methods:judgement,B13c-025,0.009177981753635822,"{""value_low"": ""0"", ""value_central"": ""1"", ""value_high"": ""3.3""}"
+service.scanner.cover_growth_q,service.scanner.cover_growth_q,china_fleet,per quarter,transformation,pipeline.derivations.methods:adopt_range,B13b-004,0.002888072162733124,"{""display"": [""0"", ""0.04"", ""0.15""]}"
+realloc.tools.derate,realloc.tools.derate,china_fleet,ratio,bounding,pipeline.derivations.methods:covers_evidence,B15-021;B15-024,0.0,"{""value_low"": ""0.1"", ""value_central"": ""0.9"", ""value_high"": ""1"", ""covers"": {""B15-021"": [0.7, 0.95, 1.0], ""B15-024"": [0.5, 0.85, 1.0]}}"
+fleet.logic.ai_use_share,fleet.logic.ai_use_share,china_fleet,share,bounding,pipeline.derivations.methods:widened_range,B14-005;B14_fabs-002.5-c1;B14_fabs-003.5-c1,0.0,"{""value_low"": ""0.05"", ""value_central"": ""0.1"", ""value_high"": ""0.33""}"
+realloc.intensity,realloc.intensity,china_fleet,share,bounding,pipeline.derivations.methods:widened_range,B15-028,0.0,"{""value_low"": ""0"", ""value_central"": ""0.5"", ""value_high"": ""1""}"
+conv.power_lag_q,conv.power_lag_q,china_conversion,quarters,bounding,pipeline.derivations.methods:widened_range,B7-003,0.0,"{""value_low"": ""0"", ""value_central"": ""4"", ""value_high"": ""10""}"
+idle.warehoused.share,idle.warehoused.share,phase7_q3,share of fleet,bounding,pipeline.derivations.methods:range_of_values,Q3-I-008;Q3-I-017;EVK32-Q3-D-053;Q3-I-001;Q3-I-002;Q3-I-003;Q3-I-004;Q3-I-005;Q3-I-006;Q3-I-007,0.0,"{""value_low"": ""0"", ""value_central"": ""0"", ""value_high"": ""0.1"", ""measures"": [""Q3-I-008"", ""Q3-I-017""]}"
+svc.tsv.profile.node_x,svc.tsv.profile.node_x,china_fleet,multiple,bounding,pipeline.derivations.methods:covers_evidence,B13b_subsystems-022.4-c1,0.0,"{""value_low"": ""1.0"", ""value_central"": ""1.0"", ""value_high"": ""2.0"", ""covers"": {""B13b_subsystems-022.4-c1"": [1.0, 2]}}"
+nonfab.x_unit_mh100e,nonfab.x_unit_mh100e,phase7_q4q6,M H100e per quarter,definitional constant,pipeline.derivations.methods:definitional_constant,Q4-D-006,0.0,"{""factors"": [0.3]}"
+conv.yield_floor,conv.yield_floor,china_conversion,share of output,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0"", ""value_central"": ""0.3"", ""value_high"": ""0.6""}"
+conv.eta_Z0,conv.eta_Z0,china_conversion,compute/unit power,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": """", ""value_central"": ""1"", ""value_high"": """"}"
+smic.litho.headroom,smic.litho.headroom,smic_backtest,ratio,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""1.3"", ""value_central"": ""1.8"", ""value_high"": ""2.3""}"
+conv.old_power_x,conv.old_power_x,china_conversion,multiple,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""1"", ""value_central"": ""2"", ""value_high"": ""3.3""}"
+smic.jp_eff,smic.jp_eff,smic_backtest,share,judgement,pipeline.derivations.methods:judgement,B17-032,0.0,"{""value_low"": ""0"", ""value_central"": ""0.1"", ""value_high"": ""0.8""}"
+conv.rent_share,conv.rent_share,china_conversion,share,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0"", ""value_central"": ""0.4"", ""value_high"": ""0.8""}"
+conv.rent_stock0,conv.rent_stock0,china_conversion,share,judgement,pipeline.derivations.methods:judgement,EVK32-Q6-1-028,0.0,"{""value_low"": ""0"", ""value_central"": ""0.2"", ""value_high"": ""0.5""}"
+conv.chip_growth_tool_share,conv.chip_growth_tool_share,china_conversion,share,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0"", ""value_central"": ""0.5"", ""value_high"": ""1""}"
+smic.nl_eff,smic.nl_eff,smic_backtest,share,judgement,pipeline.derivations.methods:judgement,B17-029;B17-030,0.0,"{""value_low"": ""0"", ""value_central"": ""0.1"", ""value_high"": ""0.2""}"
+fleet.logic.ai_inflow_share,fleet.logic.ai_inflow_share,china_fleet,share,judgement,pipeline.derivations.methods:judgement,Q3-I-108-c1;B20-011,0.0,"{""value_low"": ""0.11"", ""value_central"": ""0.22"", ""value_high"": ""0.35""}"
+conv.cap0,conv.cap0,china_conversion,wafers/quarter,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": """", ""value_central"": ""1"", ""value_high"": """"}"
+conv.keep_share,conv.keep_share,china_conversion,share,judgement,pipeline.derivations.methods:judgement,Q4-3-028;Q4-3-029;Q4-3-037;Q4-3-033;Q4-3-041;Q4-3-024;Q4-3-030;Q4-D-004,0.0,"{""value_low"": ""0"", ""value_central"": ""0.25"", ""value_high"": ""0.6""}"
+idle.hbm.share,idle.hbm.share,china_fleet,share of fleet,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0"", ""value_central"": ""0"", ""value_high"": ""0.1""}"
+idle.logic.share,idle.logic.share,china_fleet,share of fleet,judgement,pipeline.derivations.methods:judgement,Q3-I-038;Q3-I-040;Q3-I-036;Q3-D-016;Q3-D-072;Q3-I-041-c1;Q3-I-028;EVK32-Q3-I-035;B14-025;B20-006;B20_inflow-009.1,0.0,"{""value_low"": ""0"", ""value_central"": ""0.2"", ""value_high"": ""0.55""}"
+nonfab.licensed.u,nonfab.licensed.u,china_conversion,quantile,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0"", ""value_central"": ""0.5"", ""value_high"": ""1""}"
+ymtc.us_share,ymtc.us_share,ymtc_backtest,share of fleet,judgement,pipeline.derivations.methods:judgement,P1S-039;B12-028,0.0,"{""value_low"": ""0.4"", ""value_central"": ""0.6"", ""value_high"": ""0.8""}"
+stock.dedicated_months,stock.dedicated_months,china_conversion,months of non-poolable failures,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0"", ""value_central"": ""0"", ""value_high"": ""6""}"
+conv.ces_sigma,conv.ces_sigma,china_conversion,elasticity,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0.05"", ""value_central"": ""0.3"", ""value_high"": ""0.8""}"
+nonfab.rented.rule_u,nonfab.rented.rule_u,phase7_q4q6,quantile,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0"", ""value_central"": ""0.5"", ""value_high"": ""1""}"
+service.hbm.cover_max,service.hbm.cover_max,china_fleet,share of tools,judgement,pipeline.derivations.methods:judgement,B13b-003-c1,0.0,"{""value_low"": """", ""value_central"": ""1"", ""value_high"": """"}"
+nonfab.rented.rule_enact_q,nonfab.rented.rule_enact_q,phase7_q4q6,quarters after 2027Q1,judgement,pipeline.derivations.methods:judgement,Q6-P07;Q6-P08,0.0,"{""value_low"": ""0"", ""value_central"": ""2"", ""value_high"": ""4""}"
+conv.rho,conv.rho,china_conversion,per quarter,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0.01"", ""value_central"": ""0.03"", ""value_high"": ""0.083""}"
+conv.gamma,conv.gamma,china_conversion,-,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0"", ""value_central"": ""0.3"", ""value_high"": ""0.6""}"
+conv.life_max_q,conv.life_max_q,china_conversion,quarters,judgement,pipeline.derivations.methods:judgement,Q4-3-006-c2,0.0,"{""value_low"": ""35"", ""value_central"": ""40"", ""value_high"": ""60""}"
+conv.p_Z,conv.p_Z,china_conversion,compute/chip,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": """", ""value_central"": ""1"", ""value_high"": """"}"
+conv.y_H,conv.y_H,china_conversion,yield,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": """", ""value_central"": ""1"", ""value_high"": """"}"
+fleet.logic.ai_fab_share,fleet.logic.ai_fab_share,china_fleet,share of fleet,judgement,pipeline.derivations.methods:judgement,B14-002;B14-003-c1;B14_fabs-020.1;C4-P01,0.0,"{""value_low"": ""0.18"", ""value_central"": ""0.33"", ""value_high"": ""0.53""}"
+conv.h,conv.h,china_conversion,HBM units/chip,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": """", ""value_central"": ""1"", ""value_high"": """"}"
+conv.y_L,conv.y_L,china_conversion,yield,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": """", ""value_central"": ""1"", ""value_high"": """"}"
+fleet.logic.ai_use_growth_q,fleet.logic.ai_use_growth_q,china_fleet,per quarter,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0"", ""value_central"": ""0.04"", ""value_high"": ""0.1""}"
+fleet.hbm.ai_fab_share,fleet.hbm.ai_fab_share,china_fleet,share of fleet,judgement,pipeline.derivations.methods:judgement,Q3-D-071;Q3-D-074;Q3-D-075-c1;Q3-D-023-c1;Q7-A-037,0.0,"{""value_low"": ""0.15"", ""value_central"": ""0.85"", ""value_high"": ""1""}"
+fleet.hbm.ai_use_share,fleet.hbm.ai_use_share,china_fleet,share,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0.05"", ""value_central"": ""0.95"", ""value_high"": ""1""}"
+fleet.hbm.ai_use_growth_q,fleet.hbm.ai_use_growth_q,china_fleet,per quarter,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0"", ""value_central"": ""0"", ""value_high"": ""0.03""}"
+fleet.pre_cut_conc,fleet.pre_cut_conc,china_fleet,share,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0"", ""value_central"": ""0.7"", ""value_high"": ""1""}"
+realloc.mix.reach,realloc.mix.reach,china_fleet,share of the donor pool,judgement,pipeline.derivations.methods:judgement,Q3-D-008;Q3-D-029;Q3-D-004,0.0,"{""value_low"": ""0.3"", ""value_central"": ""0.8"", ""value_high"": ""1.0""}"
+conv.d,conv.d,china_conversion,dies/wafer,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": """", ""value_central"": ""1"", ""value_high"": """"}"
+realloc.tools.lag_q,realloc.tools.lag_q,china_fleet,quarters,judgement,pipeline.derivations.methods:judgement,EVK32-Q3-I-065-c1;Q3-D-087-c1;Q3-D-092;Q3-D-093-c1;Q3-D-091;Q3-I-095,0.0,"{""value_low"": ""1"", ""value_central"": ""3"", ""value_high"": ""8""}"
+realloc.mix.ceiling,realloc.mix.ceiling,china_fleet,share of the gap,judgement,pipeline.derivations.methods:judgement,Q3-D-008;Q3-D-029;Q3-D-004,0.0,"{""value_low"": ""0"", ""value_central"": ""1"", ""value_high"": ""1""}"
+realloc.parts.reach,realloc.parts.reach,china_fleet,share of the donor pool,judgement,pipeline.derivations.methods:judgement,Q3-D-039;Q3-D-040;Q3-D-018-c1;Q3-D-019;Q3-D-049,0.0,"{""value_low"": ""0.3"", ""value_central"": ""0.7"", ""value_high"": ""1""}"
+realloc.tools.ramp_q,realloc.tools.ramp_q,china_fleet,quarters,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""1"", ""value_central"": ""4"", ""value_high"": ""10""}"
+realloc.parts.ramp_q,realloc.parts.ramp_q,china_fleet,quarters,judgement,pipeline.derivations.methods:judgement,Q3-D-039;Q3-D-040;Q3-D-018-c1;Q3-D-019;Q3-D-049,0.0,"{""value_low"": ""0"", ""value_central"": ""2"", ""value_high"": ""4""}"
+realloc.parts.ceiling,realloc.parts.ceiling,china_fleet,share of the gap,judgement,pipeline.derivations.methods:judgement,Q3-D-039;Q3-D-040;Q3-D-018-c1;Q3-D-019;Q3-D-049,0.0,"{""value_low"": ""0.3"", ""value_central"": ""1"", ""value_high"": ""1""}"
+realloc.tools.ceiling,realloc.tools.ceiling,china_fleet,share of the gap,judgement,pipeline.derivations.methods:judgement,"",0.0,"{""value_low"": ""0.3"", ""value_central"": ""1"", ""value_high"": ""1""}"
+realloc.service.ramp_q,realloc.service.ramp_q,china_fleet,quarters,judgement,pipeline.derivations.methods:judgement,Q3-D-088,0.0,"{""value_low"": ""0"", ""value_central"": ""2"", ""value_high"": ""4""}"
+realloc.consumables.ramp_q,realloc.consumables.ramp_q,china_fleet,quarters,judgement,pipeline.derivations.methods:judgement,Q3-D-085-c1;Q3-D-086,0.0,"{""value_low"": ""0"", ""value_central"": ""1"", ""value_high"": ""2""}"
+realloc.consumables.ceiling,realloc.consumables.ceiling,china_fleet,share of the gap,judgement,pipeline.derivations.methods:judgement,EVK32-Q3-D-032,0.0,"{""value_low"": ""0"", ""value_central"": ""1"", ""value_high"": ""1""}"
+realloc.tools.reach.hbm,realloc.tools.reach.hbm,china_fleet,share of the donor pool,transformation,pipeline.derivations.methods:adopt_claim,B15-035-c1,0.0,{}
+conv.use_share,conv.use_share,china_conversion,share,transformation,pipeline.derivations.methods:adopt_claim,B13-008-c1,0.0,{}
+realloc.parts.lag_q,realloc.parts.lag_q,china_fleet,quarters,transformation,pipeline.derivations.methods:adopt_range,B15-011,0.0,{}
+realloc.consumables.reach,realloc.consumables.reach,china_fleet,share of the donor pool,transformation,pipeline.derivations.methods:adopt_range,B15-026,0.0,{}
+realloc.consumables.lag_q,realloc.consumables.lag_q,china_fleet,quarters,transformation,pipeline.derivations.methods:adopt_claim,B15-027-c1,0.0,{}
+realloc.tools.reach,realloc.tools.reach,china_fleet,share of the donor pool,transformation,pipeline.derivations.methods:adopt_range,B15-016,0.0,"{""display"": [""0"", ""0.6"", ""0.86""]}"
+realloc.service.reach,realloc.service.reach,china_fleet,share of the donor pool,transformation,pipeline.derivations.methods:adopt_range,B15-014,0.0,"{""display"": [""0"", ""0.6"", ""1.0""]}"
+realloc.service.lag_q,realloc.service.lag_q,china_fleet,quarters,transformation,pipeline.derivations.methods:adopt_claim,B15-015-c1,0.0,{}
+realloc.parts.reach.etch,realloc.parts.reach.etch,china_fleet,share of the donor pool,transformation,pipeline.derivations.methods:adopt_claim,B15-010-c1,0.0,{}
+realloc.tools.reach.etch,realloc.tools.reach.etch,china_fleet,share of the donor pool,transformation,pipeline.derivations.methods:adopt_range,B15-018,0.0,{}
+realloc.tools.lag_q.etch,realloc.tools.lag_q.etch,china_fleet,quarters,transformation,pipeline.derivations.methods:adopt_claim,Q3-P31,0.0,{}
+realloc.parts.reach.hbm,realloc.parts.reach.hbm,china_fleet,share of the donor pool,transformation,pipeline.derivations.methods:adopt_claim,B15-035-c1,0.0,{}
+realloc.parts.yield,realloc.parts.yield,china_fleet,share,transformation,pipeline.derivations.methods:adopt_range,B15-012,0.0,{}
+stock.cover_months,stock.cover_months,china_conversion,months of gross failures,transformation,pipeline.derivations.methods:adopt_claim,B12-079-c1;P1A-018;B13-019;B5-017-c1,0.0,{}
+realloc.rest_floor,realloc.rest_floor,china_fleet,share of baseline output,transformation,pipeline.derivations.methods:adopt_range,B15-030,0.0,{}
+realloc.mix.lag_q,realloc.mix.lag_q,china_fleet,quarters,transformation,pipeline.derivations.methods:widen_only_union,Q3-P12,0.0,"{""prior"": [""0"", ""1"", ""4""], ""ends"": [""low"", ""high""]}"
+fleet.etch.ai_fab_share,fleet.etch.ai_fab_share,china_fleet,share of fleet,transformation,pipeline.derivations.methods:adopt_claim,Q3-P02,0.0,{}
+nonfab.rented.reach,nonfab.rented.reach,china_conversion,share,transformation,pipeline.derivations.methods:widen_only_union,Q6-P05,0.0,"{""prior"": [""0"", ""0.4"", ""0.7""], ""ends"": [""low"", ""high""]}"
+nonfab.rented.growth_q,nonfab.rented.growth_q,china_conversion,per quarter,transformation,pipeline.derivations.methods:adopt_range,B9b-008,0.0,{}
+nonfab.rented.share,nonfab.rented.share,china_conversion,x fab output per quarter at 2027Q1,transformation,pipeline.derivations.methods:widen_only_union,Q6-P01,0.0,"{""prior"": [""0.17"", ""0.42"", ""1""], ""ends"": [""low"", ""high""]}"
+nonfab.stockpile.end_yr,nonfab.stockpile.end_yr,china_conversion,year,transformation,pipeline.derivations.methods:adopt_range,B9b-006,0.0,{}
+nonfab.stockpile.share,nonfab.stockpile.share,china_conversion,x fab output per quarter at 2027Q1,transformation,pipeline.derivations.methods:adopt_claim,B9b-005-c1,0.0,{}
+nonfab.smuggled.reach,nonfab.smuggled.reach,china_conversion,share,transformation,pipeline.derivations.methods:widen_only_union,Q6-P21,0.0,"{""prior"": [""0.1"", ""0.3"", ""0.6""], ""ends"": [""low"", ""high""]}"
+nonfab.smuggled.growth_q,nonfab.smuggled.growth_q,china_conversion,per quarter,transformation,pipeline.derivations.methods:adopt_range,B9b-004,0.0,{}
+svc.tsv.profile.drift_q,svc.tsv.profile.drift_q,china_fleet,share per quarter,transformation,pipeline.derivations.methods:adopt_claim,B13c-014-c1,0.0,{}
+nonfab.smuggled.share,nonfab.smuggled.share,china_conversion,x fab output per quarter at 2027Q1,transformation,pipeline.derivations.methods:widen_only_union,Q6-P17,0.0,"{""prior"": [""0.12"", ""0.33"", ""0.85""], ""ends"": [""low"", ""high""]}"
+nonfab.licensed.reach,nonfab.licensed.reach,china_conversion,share,transformation,pipeline.derivations.methods:adopt_range,B9b-020;B9b-013;Q6-2-010-c1,0.0,"{""format"": ""g""}"
+nonfab.licensed.growth_q,nonfab.licensed.growth_q,china_conversion,per quarter,transformation,pipeline.derivations.methods:adopt_claim,B9b-002-c1,0.0,{}
+nonfab.licensed.fill_prob,nonfab.licensed.fill_prob,china_conversion,probability,transformation,pipeline.derivations.methods:widen_only_union,Q6-P10,0.0,"{""prior"": [""0.05"", ""0.3"", ""0.7""], ""ends"": [""low"", ""high""]}"
+nonfab.licensed.share_ration,nonfab.licensed.share_ration,china_conversion,x fab output per quarter at 2027Q1,transformation,pipeline.derivations.methods:widen_only_union,Q6-P11,0.0,"{""prior"": [""0.01"", ""0.07"", ""0.15""], ""ends"": [""high""]}"
+nonfab.licensed.share_fill,nonfab.licensed.share_fill,china_conversion,x fab output per quarter at 2027Q1,transformation,pipeline.derivations.methods:adopt_claim,Q6-P12,0.0,{}
+nonfab.licensed.share,nonfab.licensed.share,china_conversion,x fab output per quarter at 2027Q1,transformation,pipeline.derivations.methods:widen_only_union,Q6-P09,0.0,"{""prior"": [""0.01"", ""0.07"", ""0.75""], ""ends"": [""high""]}"
+idle.etch.share,idle.etch.share,china_fleet,share of fleet,transformation,pipeline.derivations.methods:widen_only_union,Q3-P09,0.0,"{""prior"": [""0"", ""0.05"", ""0.25""], ""ends"": [""low"", ""high""]}"
+conv.use_share_end_yr,conv.use_share_end_yr,china_conversion,year,transformation,pipeline.derivations.methods:adopt_values,B9-012,0.0,"{""value_low"": """", ""value_central"": ""2030"", ""value_high"": """", ""from"": {""B9-012"": [2030]}}"
+conv.use_share_end,conv.use_share_end,china_conversion,share,transformation,pipeline.derivations.methods:adopt_range,B9-012,0.0,{}
+conv.growth_break_yr,conv.growth_break_yr,china_conversion,year,transformation,pipeline.derivations.methods:adopt_range,B9-002,0.0,{}
+svc.tsv.profile.dev,svc.tsv.profile.dev,china_fleet,multiple,transformation,pipeline.derivations.methods:computed,B13c-026-c1;B13c-025,0.0,"{""value_low"": ""0.5"", ""value_central"": ""1"", ""value_high"": ""1.5"", ""inputs"": {""w"": [""B13c-026-c1"", 0.5]}, ""formula"": {""low"": ""1 - w"", ""central"": ""1"", ""high"": ""1 + w""}}"
+svc.gate.coupling_q,svc.gate.coupling_q,china_fleet,per quarter,transformation,pipeline.derivations.methods:adopt_range,B13c-028,0.0,{}
+conv.growth_late_share,conv.growth_late_share,china_conversion,share,transformation,pipeline.derivations.methods:adopt_range,B9-003,0.0,{}
+fleet.logic.ai_divert_q,fleet.logic.ai_divert_q,china_fleet,tools/quarter,transformation,pipeline.derivations.methods:adopt_range,B20-012,0.0,{}
+fleet.logic.ai_hbm_share,fleet.logic.ai_hbm_share,china_fleet,share,transformation,pipeline.derivations.methods:widen_only_union,Q3-P04,0.0,"{""prior"": [""0.3"", ""0.45"", ""0.65""], ""ends"": [""low"", ""high""]}"
+fleet.rest.headroom,fleet.rest.headroom,china_fleet,share,transformation,pipeline.derivations.methods:headroom_from_utilisation,Q3-I-038;Q3-I-040,0.0,"{""utilisation"": {""Q3-I-038"": [92.5, 93.1, 93.7], ""Q3-I-040"": [95.8, 95.7]}, ""round"": 4}"
+conv.idle_usable,conv.idle_usable,china_conversion,share,transformation,pipeline.derivations.methods:adopt_range,B13-009,0.0,{}
+realloc.mix.ramp_q,realloc.mix.ramp_q,china_fleet,quarters,transformation,pipeline.derivations.methods:widen_only_union,Q3-P13,0.0,"{""prior"": [""0"", ""2"", ""6""], ""ends"": [""low"", ""high""]}"
+conv.chip_growth_q,conv.chip_growth_q,china_conversion,per quarter,transformation,pipeline.derivations.methods:widen_only_union,Q4-P18;B9-001-c1,0.0,"{""prior"": [""0.01"", ""0.07"", ""0.13""], ""ends"": [""low"", ""high""]}"
+conv.stock_growth_q,conv.stock_growth_q,china_conversion,per quarter,transformation,pipeline.derivations.methods:widen_only_union,Q4-P12,0.0,"{""prior"": [""0"", ""0.15"", ""0.3""], ""ends"": [""low"", ""high""]}"
+conv.fu.N_Z0_quarters.T1k,conv.fu.N_Z0_quarters.T1k,phase7_q4q6,quarters of t=0 output,transformation,pipeline.derivations.methods:adopt_claim,Q4-P05,0.0,{}
+conv.fu.N_Z0_quarters.T2k,conv.fu.N_Z0_quarters.T2k,phase7_q4q6,quarters of t=0 output,transformation,pipeline.derivations.methods:adopt_claim,Q4-P04,0.0,{}
+conv.fu.N_Z0_quarters.T10k,conv.fu.N_Z0_quarters.T10k,phase7_q4q6,quarters of t=0 output,transformation,pipeline.derivations.methods:adopt_claim,Q4-P06,0.0,{}
+conv.fu.share_new.T1k,conv.fu.share_new.T1k,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P08,0.0,{}
+conv.fu.share_new.T2k,conv.fu.share_new.T2k,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P09,0.0,{}
+conv.fu.share_new.T10k,conv.fu.share_new.T10k,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P10,0.0,{}
+conv.idc_extra,conv.idc_extra,phase7_q4q6,M H100e,transformation,pipeline.derivations.methods:adopt_claim,Q4-P11,0.0,{}
+conv.rho_phys,conv.rho_phys,phase7_q4q6,per quarter,transformation,pipeline.derivations.methods:adopt_claim,Q4-P13,0.0,{}
+conv.life_econ_q,conv.life_econ_q,phase7_q4q6,quarters,transformation,pipeline.derivations.methods:adopt_claim,Q4-P14,0.0,{}
+conv.fu.use_share,conv.fu.use_share,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P19,0.0,{}
+conv.use_share_scattered,conv.use_share_scattered,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P20;B13-008-c1,0.0,{}
+conv.fu.idle_usable,conv.fu.idle_usable,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P21,0.0,{}
+conv.scattered_usable,conv.scattered_usable,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P22,0.0,{}
+conv.fu.use_share_end,conv.fu.use_share_end,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P23,0.0,{}
+nonfab.licensed.fu_share.T1k,nonfab.licensed.fu_share.T1k,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P24,0.0,{}
+nonfab.licensed.fu_share.T2k,nonfab.licensed.fu_share.T2k,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P25,0.0,{}
+nonfab.licensed.fu_share.T10k,nonfab.licensed.fu_share.T10k,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P26,0.0,{}
+nonfab.smuggled.fu_share.T1k,nonfab.smuggled.fu_share.T1k,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P27,0.0,{}
+nonfab.smuggled.fu_share.T2k,nonfab.smuggled.fu_share.T2k,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P28,0.0,{}
+nonfab.smuggled.fu_share.T10k,nonfab.smuggled.fu_share.T10k,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P29,0.0,{}
+nonfab.rented.fu_share,nonfab.rented.fu_share,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q4-P30,0.0,{}
+nonfab.rented.growth_q_near,nonfab.rented.growth_q_near,phase7_q4q6,per quarter,transformation,pipeline.derivations.methods:adopt_claim,Q6-P03,0.0,{}
+nonfab.rented.growth_q_late,nonfab.rented.growth_q_late,phase7_q4q6,per quarter,transformation,pipeline.derivations.methods:adopt_claim,Q6-P04,0.0,{}
+nonfab.rented.rule_reach,nonfab.rented.rule_reach,phase7_q4q6,share,transformation,pipeline.derivations.methods:adopt_claim,Q6-P06,0.0,{}
+nonfab.rented.rule_prob,nonfab.rented.rule_prob,phase7_q4q6,probability,transformation,pipeline.derivations.methods:adopt_claim,Q6-P07,0.0,{}
+nonfab.rented.cut_lag_q,nonfab.rented.cut_lag_q,phase7_q4q6,quarters,transformation,pipeline.derivations.methods:adopt_claim,Q6-P08,0.0,{}
+nonfab.licensed.cap,nonfab.licensed.cap,phase7_q4q6,M H100e,transformation,pipeline.derivations.methods:adopt_claim,Q6-P13;B9b-001-c1,0.0,{}
+nonfab.licensed.growth_q_ration,nonfab.licensed.growth_q_ration,phase7_q4q6,per quarter,transformation,pipeline.derivations.methods:adopt_claim,Q6-P15,0.0,{}
+nonfab.smuggled.growth_q_near,nonfab.smuggled.growth_q_near,phase7_q4q6,per quarter,transformation,pipeline.derivations.methods:adopt_claim,Q6-P19,0.0,{}
+nonfab.smuggled.growth_q_late,nonfab.smuggled.growth_q_late,phase7_q4q6,per quarter,transformation,pipeline.derivations.methods:adopt_claim,Q6-P20,0.0,{}
+nonfab.rented.termination_yr,nonfab.rented.termination_yr,phase7_q4q6,share per year,transformation,pipeline.derivations.methods:adopt_claim,Q6-P25,0.0,{}
+conv.output_mh100e_q,conv.output_mh100e_q,phase7_q4q6,M H100e per quarter,transformation,pipeline.derivations.methods:adopt_claim,Q4-D-006,0.0,"{""suffix"": ""M""}"
+conv.import_growth_q,conv.import_growth_q,china_conversion,per quarter,transformation,pipeline.derivations.methods:census_rule,B9-005;B9b-018-c1,0.0,"{""value_low"": ""-0.065"", ""value_central"": ""0"", ""value_high"": ""0.12"", ""before"": [""-0.06"", ""0"", ""0.12""], ""corrected"": [""B9b-018-c1""], ""points"": [2]}"
+conv.import_share,conv.import_share,china_conversion,multiple of baseline chip output,transformation,pipeline.derivations.methods:adopt_range,B9-004;B9b-017-c1,0.0,{}
+conv.P_Z_margin,conv.P_Z_margin,china_conversion,share,transformation,pipeline.derivations.methods:adopt_range,B7-001,0.0,{}
+fleet.import_qual_lag_q,fleet.import_qual_lag_q,phase7_q3,quarters,transformation,pipeline.derivations.methods:adopt_claim,Q3-P39,0.0,"{""central"": ""midpoint""}"
+conv.N_Z0_quarters,conv.N_Z0_quarters,china_conversion,quarters of t=0 output,transformation,pipeline.derivations.methods:widen_only_union,Q4-P02,0.0,"{""prior"": [""5"", ""12"", ""40""], ""ends"": [""low"", ""high""]}"
+realloc.mix.lag_q.hbm,realloc.mix.lag_q.hbm,phase7_q3,quarters,transformation,pipeline.derivations.methods:adopt_claim,Q3-P16,0.0,{}
+realloc.mix.ramp_q.hbm,realloc.mix.ramp_q.hbm,phase7_q3,quarters,transformation,pipeline.derivations.methods:adopt_claim,Q3-P17,0.0,{}
+realloc.mix.yield.hbm,realloc.mix.yield.hbm,phase7_q3,share of throughput,transformation,pipeline.derivations.methods:adopt_claim,Q3-P18,0.0,"{""central"": ""midpoint""}"
+conv.N_Z0_quarters.in_china,conv.N_Z0_quarters.in_china,phase8_stb,quarters of t=0 output,transformation,pipeline.derivations.methods:adopt_claim,Q4-P03,0.0,{}
+conv.fu.N_Z0_quarters.T2k.in_china,conv.fu.N_Z0_quarters.T2k.in_china,phase8_stb,quarters of t=0 output,transformation,pipeline.derivations.methods:adopt_claim,Q4-P07,0.0,{}

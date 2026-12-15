@@ -1,0 +1,73 @@
+figure,rule,result,note
+A2,A3 no Draft,pass,frame() asserts no 'draft' in title and subtitle
+A2,A3 title <= 70 characters,pass,57 characters: Sec. 10323 does most of the work in the FY27 NDAA package
+A2,A3 subtitle only what the plot doesn't say,pass,results and run counts moved to the caption; <= 3 lines
+A2,"A3 axis units, >= 2 tick labels",pass,"finish() check_axes passed at render (categorical axes carry text labels, no ticks)"
+A2,"A3 range outline (dashed, 0.6, darker)",pass,whiskers via whisker() (dashed outline)
+A2,A3 logo top right on the title baseline; watermark on,pass,"artstyle from artfig 50e2dbc0 (logo_right, watermark)"
+A2,"A3 sources/date/build in caption, not plot",pass,frame(source='') ; caption carries the dated sentence and build
+A2,A3 plain words for states,pass,no retal_* / realloc_* / parts dry / headline tokens in the figure text
+A2,named states range only,pass,"pass: provisions alone + package, median + 5-95 (not Class U)"
+A2,5-95 per-run,pass,"5th-95th percentile over 10,000 runs, per-run statistics"
+A2,data rows,pass,"14 rows in A2_data.csv; source: A2_keys.csv delay_csa10301_2028 (artfig2-a2a4a7 seeds 1-5 n 10000 (scripts b8cae029, model; A2_keys.csv delay_csa10301_2030 (artfig2-a2a4a7 seeds 1-5 n 10000 (scripts b8cae029, model; A2_keys.csv delay_match10323_2028 (artfig2-a2a4a7 seeds 1-5 n 10000 (scripts b8cae029, mod; A2_keys.csv delay_match1"
+A2,build,pass,cc616859 (cells bit-identical at fabf1bc8)
+A4,A3 no Draft,pass,frame() asserts no 'draft' in title and subtitle
+A4,A3 title <= 70 characters,pass,"67 characters: Under the package, lithography limits China's chip output from 2028"
+A4,A3 subtitle only what the plot doesn't say,pass,results and run counts moved to the caption; <= 3 lines
+A4,"A3 axis units, >= 2 tick labels",pass,"finish() check_axes passed at render (categorical axes carry text labels, no ticks)"
+A4,"A3 range outline (dashed, 0.6, darker)",pass,"stacked shares (fill_between, outlined by finish())"
+A4,A3 logo top right on the title baseline; watermark on,pass,"artstyle from artfig 50e2dbc0 (logo_right, watermark)"
+A4,"A3 sources/date/build in caption, not plot",pass,frame(source='') ; caption carries the dated sentence and build
+A4,A3 plain words for states,pass,no retal_* / realloc_* / parts dry / headline tokens in the figure text
+A4,named states range only,"n/a (shares of runs, labelled 'not a probability')","n/a (shares of runs, labelled 'not a probability')"
+A4,5-95 per-run,pass,"5th-95th percentile over 10,000 runs, per-run statistics"
+A4,data rows,pass,"96 rows in A4_data.csv; source: A4_bind_by_quarter.csv (artfig2-a2a4a7 seeds 1-5 n 10000 (scripts b8cae029, model cc616859"
+A4,build,pass,cc616859 (cells bit-identical at fabf1bc8)
+A7,A3 no Draft,pass,frame() asserts no 'draft' in title and subtitle
+A7,A3 title <= 70 characters,pass,"70 characters: Under the package, the HBM chain limits China's chip output less often"
+A7,A3 subtitle only what the plot doesn't say,pass,results and run counts moved to the caption; <= 3 lines
+A7,"A3 axis units, >= 2 tick labels",pass,"finish() check_axes passed at render (categorical axes carry text labels, no ticks)"
+A7,"A3 range outline (dashed, 0.6, darker)",pass,range bars via range_bar() (dashed outline)
+A7,A3 logo top right on the title baseline; watermark on,pass,"artstyle from artfig 50e2dbc0 (logo_right, watermark)"
+A7,"A3 sources/date/build in caption, not plot",pass,frame(source='') ; caption carries the dated sentence and build
+A7,A3 plain words for states,pass,no retal_* / realloc_* / parts dry / headline tokens in the figure text
+A7,named states range only,n/a (shares of runs; per-run lift with 5-95),n/a (shares of runs; per-run lift with 5-95)
+A7,5-95 per-run,pass,"5th-95th percentile over 10,000 runs, per-run statistics"
+A7,data rows,pass,"34 rows in A7_data.csv; source: A4_A7_keys.csv (artfig2-a2a4a7 seeds 1-5 n 10000 (scripts b8cae029, model cc616859, R0, Ch; A4_bind_by_quarter.csv (artfig2-a2a4a7 seeds 1-5 n 10000 (scripts b8cae029, model cc616859"
+A7,build,pass,cc616859 (cells bit-identical at fabf1bc8)
+A23,A3 no Draft,pass,frame() asserts no 'draft' in title and subtitle
+A23,A3 title <= 70 characters,pass,"63 characters: Without the allies' levers, the package loses most of its delay"
+A23,A3 subtitle only what the plot doesn't say,pass,results and run counts moved to the caption; <= 3 lines
+A23,"A3 axis units, >= 2 tick labels",pass,"finish() check_axes passed at render (categorical axes carry text labels, no ticks)"
+A23,"A3 range outline (dashed, 0.6, darker)",pass,band via band() (dashed outline)
+A23,A3 logo top right on the title baseline; watermark on,pass,"artstyle from artfig 50e2dbc0 (logo_right, watermark)"
+A23,"A3 sources/date/build in caption, not plot",pass,frame(source='') ; caption carries the dated sentence and build
+A23,A3 plain words for states,pass,no retal_* / realloc_* / parts dry / headline tokens in the figure text
+A23,named states range only,pass,pass: no named state; per-run difference with median + 5-95
+A23,5-95 per-run,pass,"5th-95th percentile over 10,000 runs, per-run statistics"
+A23,data rows,pass,"51 rows in A23_data.csv; source: A23T_series.csv (artfig2-a23t seeds 1-5 n 10000 (model fabf1bc8, ndaa_fy27_final, realloc "
+A23,build,pass,fabf1bc8
+A27,A3 no Draft,pass,frame() asserts no 'draft' in title and subtitle
+A27,A3 title <= 70 characters,pass,"65 characters: Under Sec. 10323, parts and servicing triple what tools alone buy"
+A27,A3 subtitle only what the plot doesn't say,pass,results and run counts moved to the caption; <= 3 lines
+A27,"A3 axis units, >= 2 tick labels",pass,"finish() check_axes passed at render (categorical axes carry text labels, no ticks)"
+A27,"A3 range outline (dashed, 0.6, darker)",pass,whiskers via whisker()
+A27,A3 logo top right on the title baseline; watermark on,pass,"artstyle from artfig 50e2dbc0 (logo_right, watermark)"
+A27,"A3 sources/date/build in caption, not plot",pass,frame(source='') ; caption carries the dated sentence and build
+A27,A3 plain words for states,pass,no retal_* / realloc_* / parts dry / headline tokens in the figure text
+A27,named states range only,pass,pass: Sec. 10323 layers (median + 5-95); presumption-of-denial labelled plainly
+A27,5-95 per-run,pass,"5th-95th percentile over 10,000 runs, per-run statistics"
+A27,data rows,pass,"7 rows in A27_data.csv; source: A27_keys.csv (artfig2-a27 seeds 1-5 n 10000 (scripts b8cae029, model cc616859, match_ndaa1"
+A27,build,pass,cc616859 (cells bit-identical at fabf1bc8)
+A10,A3 no Draft,pass,frame() asserts no 'draft' in title and subtitle
+A10,A3 title <= 70 characters,pass,69 characters: Moving tools to AI chips costs China a few $bn of other output a year
+A10,A3 subtitle only what the plot doesn't say,pass,results and run counts moved to the caption; <= 3 lines
+A10,"A3 axis units, >= 2 tick labels",pass,"finish() check_axes passed at render (categorical axes carry text labels, no ticks)"
+A10,"A3 range outline (dashed, 0.6, darker)",pass,range bars via range_bar()
+A10,A3 logo top right on the title baseline; watermark on,pass,"artstyle from artfig 50e2dbc0 (logo_right, watermark)"
+A10,"A3 sources/date/build in caption, not plot",pass,frame(source='') ; caption carries the dated sentence and build
+A10,A3 plain words for states,pass,no retal_* / realloc_* / parts dry / headline tokens in the figure text
+A10,named states range only,pass,pass: reallocation states shown as ranges only (no medians)
+A10,5-95 per-run,pass,"5th-95th percentile over 10,000 runs, per-run statistics"
+A10,data rows,pass,8 rows in A10_data.csv; source: GRID.csv ndaa_fy27_final+retal_tc china usd diff fade_loss rest_fleet 2028 (grid-20261209-; GRID.csv ndaa_fy27_final+retal_tc china usd diff fade_loss rest_fleet 2030 (grid-20261209-; GRID.csv ndaa_fy27_final+retal_tc+realloc_floor china usd diff realloc_cost 2028 (grid-202; GRID.csv ndaa_fy27_final
+A10,build,pass,fabf1bc8

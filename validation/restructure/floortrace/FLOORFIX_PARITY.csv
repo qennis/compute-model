@@ -1,0 +1,25 @@
+draws,key,engine,max_rel_diff
+lead,chip_rate,numpy vs china.simulate,0.0
+lead,chip_rate,jit vs china.simulate,0.0
+lead,chip_rate,jit vs numpy,0.0
+lead,N_Z,numpy vs china.simulate,0.0
+lead,N_Z,jit vs china.simulate,0.0
+lead,N_Z,jit vs numpy,0.0
+lead,made,numpy vs china.simulate,0.0
+lead,made,jit vs china.simulate,0.0
+lead,made,jit vs numpy,0.0
+lead,rest,numpy vs china.simulate,0.0
+lead,rest,jit vs china.simulate,0.0
+lead,rest,jit vs numpy,0.0
+hard,chip_rate,numpy vs china.simulate,0.0
+hard,chip_rate,jit vs china.simulate,0.0
+hard,chip_rate,jit vs numpy,0.0
+hard,N_Z,numpy vs china.simulate,0.0
+hard,N_Z,jit vs china.simulate,0.0
+hard,N_Z,jit vs numpy,0.0
+hard,made,numpy vs china.simulate,0.0
+hard,made,jit vs china.simulate,0.0
+hard,made,jit vs numpy,0.0
+hard,rest,numpy vs china.simulate,0.0
+hard,rest,jit vs china.simulate,0.0
+hard,rest,jit vs numpy,0.0

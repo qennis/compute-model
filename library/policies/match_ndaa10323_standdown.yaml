@@ -1,0 +1,33 @@
+# FY27 NDAA Sec. 10323, named exit state "stand-down" (D-RS-P1NDAA-03, debate ii): (g)(1), pp. 3880-3881, Commerce refrains from /
+# terminates / modifies the allied servicing controls where the ally covers "substantial aspects". Servicing only (goods 0 by the
+# text), drawn per draw with pre-registered odds (one shared draw: one executive decision). (g)(2) reimposition is not modelled.
+id: match_ndaa10323_standdown
+kind: policy
+label: "FY27 NDAA Sec. 10323 with the allied stand-down drawn (servicing only, pre-registered odds)"
+status: example
+sources: [D-RS-P1NDAA-03]
+base: match_ndaa10323
+field_sources:
+  hits.china: D-RS-P1NDAA-03
+hits:
+  china:
+    ease_q:NL: ndaa10323.waiver_q+ndaa10323.standdown_q
+    ease_u:NL: ndaa10323.standdown_u
+    ease_prob:NL: ndaa10323.standdown_prob.NL
+    ease_goods:NL: 0
+    ease_service:NL: ndaa10323.standdown_relief
+    ease_q:JP: ndaa10323.waiver_q+ndaa10323.standdown_q
+    ease_u:JP: ndaa10323.standdown_u
+    ease_prob:JP: ndaa10323.standdown_prob.JP
+    ease_goods:JP: 0
+    ease_service:JP: ndaa10323.standdown_relief
+    ease_q:KR: ndaa10323.waiver_q+ndaa10323.standdown_q
+    ease_u:KR: ndaa10323.standdown_u
+    ease_prob:KR: ndaa10323.standdown_prob.KR
+    ease_goods:KR: 0
+    ease_service:KR: ndaa10323.standdown_relief
+    ease_q:SG: ndaa10323.waiver_q+ndaa10323.standdown_q
+    ease_u:SG: ndaa10323.standdown_u
+    ease_prob:SG: ndaa10323.standdown_prob.KR
+    ease_goods:SG: 0
+    ease_service:SG: ndaa10323.standdown_relief

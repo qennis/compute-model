@@ -1,0 +1,46 @@
+family,metric,from,to,from_value,to_value,from_date_decimal_year,to_date_decimal_year,quarters,ratio,rate_per_quarter_compound,log_rate_per_quarter,cand_ids,note
+Nvidia generation step,dense BF16/FP16 per GPU,Tesla V100 SXM2,A100 80GB SXM,125,312,2018.125,2020.875,11.0,2.496,0.0867,0.0832,R4-032; R4-001; R4-016; R4-036,"volume dates for V100, A100, Rubin are assumptions (see chip table)"
+Nvidia generation step,dense BF16/FP16 per GPU,A100 80GB SXM,H100 SXM 80GB,312,989,2020.875,2023.375,10.0,3.17,0.1223,0.1154,R4-001; R4-016; R4-036; R4-001; R4-017; R4-036,"volume dates for V100, A100, Rubin are assumptions (see chip table)"
+Nvidia generation step,dense BF16/FP16 per GPU,H100 SXM 80GB,"B200 (HGX, per GPU)",989,2250,2023.375,2025.125,7.0,2.275,0.1246,0.1174,R4-001; R4-017; R4-036; R4-001; R4-019; R4-034; R4-036,"volume dates for V100, A100, Rubin are assumptions (see chip table)"
+Nvidia generation step,dense BF16/FP16 per GPU,"B200 (HGX, per GPU)","Rubin (Vera Rubin NVL72, per GPU)",2250,4000,2025.125,2026.875,7.0,1.778,0.0857,0.0822,R4-001; R4-019; R4-034; R4-036; R4-001; R4-033,"volume dates for V100, A100, Rubin are assumptions (see chip table)"
+Nvidia generation step,max 8-bit dense per GPU (FP8; INT8 for A100),A100 80GB SXM,H100 SXM 80GB,624,1979,2020.875,2023.375,10.0,3.171,0.1223,0.1154,R4-001; R4-016; R4-036; R4-001; R4-017; R4-036,
+Nvidia generation step,max 8-bit dense per GPU (FP8; INT8 for A100),H100 SXM 80GB,"B200 (HGX, per GPU)",1979,4500,2023.375,2025.125,7.0,2.274,0.1245,0.1174,R4-001; R4-017; R4-036; R4-001; R4-019; R4-034; R4-036,
+Nvidia generation step,max 8-bit dense per GPU (FP8; INT8 for A100),"B200 (HGX, per GPU)","Rubin (Vera Rubin NVL72, per GPU)",4500,17500,2025.125,2026.875,7.0,3.889,0.2141,0.194,R4-001; R4-019; R4-034; R4-036; R4-001; R4-033,
+Nvidia generation step,"max 8-bit, Epoch rating for B200 (5,000)",H100 SXM,"B200 (Epoch 5,000)",1979,5000,2023.375,2025.125,7.0,2.527,0.1416,0.1324,R4-001,"Epoch counts GB200-rated 5,000 TOPS"
+Nvidia long run,dense BF16/FP16 per GPU,Tesla V100,Rubin,125,4000,2018.125,2026.875,35.0,32.0,0.1041,0.099,R4-032; R4-033,32x over ~35 quarters
+Nvidia measured,"MLPerf Training per-accelerator, max over workloads (A100 v2.1 -> H100 v3.0)",A100,H100 SXM,1.0,3.1,2020.875,2023.375,10.0,3.1,0.1198,0.1131,R4-042,"dates = volume dates of the chips (A100 assumed 2020Q4), not the MLPerf rounds; includes <=17% software gain"
+Nvidia measured,MLPerf Training v5.0 Llama 3.1 405B @512 GPUs (inverse of time),H100/Hopper,Blackwell,1.0,2.2224791477413492,2023.375,2025.125,7.0,2.222,0.1209,0.1141,R4-026,"dates = volume dates of H100 and B200, not the MLPerf rounds"
+Ascend history,dense BF16/FP16 per package,"910 (2019, 256)",910B (central 336),256,336,2019.875,2024.5,18.5,1.312,0.0148,0.0147,R4-020; R4-028; R4-031,910 never at volume: date = launch
+Ascend history,dense BF16/FP16 per package,910B (336),910C (752),336,752,2024.5,2025.5,4.0,2.238,0.2231,0.2014,R4-028; R4-029; R4-030,"package-level; 910C = 2 dies + 8 HBM stacks, so per-die/per-wafer growth ~0 (see per-die step)"
+Ascend history,dense BF16/FP16 per package: 910B low (280) to 910C high (800),910B (280),910C (800),280,800,2024.5,2025.5,4.0,2.857,0.3001,0.2625,R4-028,upper envelope of spec ranges
+Ascend history,dense BF16/FP16 per package: 910B high (400) to 910C low (750),910B (400),910C (750),400,750,2024.5,2025.5,4.0,1.875,0.1702,0.1572,R4-031; R4-030,lower envelope
+Ascend history,dense BF16/FP16 PER DIE (910C = 2 dies),"910B (336, 1 die)",910C (376 per die),336,376,2024.5,2025.5,4.0,1.119,0.0285,0.0281,R4-029; R4-028,closest to 'per litho input'; assumes 910B die = 910C die (not verified in a source)
+Ascend history,8-bit dense (INT8) per package = Epoch H100e,910B (0.34),910C (0.77),0.34,0.77,2024.5,2025.5,4.0,2.265,0.2267,0.2044,R4-001; R4-035,same as Epoch timelines ratio
+Ascend history,dense BF16 per package,910C (752),950DT/PR (486),752,486,2025.5,2026.375,3.5,0.646,-0.1173,-0.1247,R4-022; R4-023; R4-029,BF16 per package FALLS; 950 is a low-precision part
+Ascend history,max 8-bit dense per package (INT8 910C -> FP8 950PR),910C (1504 INT8),950PR (1000 FP8),1504,1000,2025.5,2026.375,3.5,0.665,-0.1101,-0.1166,R4-029; R4-003; R4-001,Epoch H100e 0.77 -> 0.505; falls unless 950 also runs INT8 at ~2x FP8 (unpublished)
+Ascend history,"per package, any format Huawei markets (910C FP16 752 -> 950PR FP4 2000)",910C,950PR,752,2000,2025.5,2026.375,3.5,2.66,0.3224,0.2795,R4-029; R4-003,NOT like for like (FP4 vs FP16); shown to bound what a headline-format comparison gives
+Ascend roadmap (HC2025 dates),FP8 per chip,950PR (Q1 2026),960 (Q4 2027),1000,2000,2026.125,2027.875,7.0,2.0,0.1041,0.099,R4-003,
+Ascend roadmap (HC2025 dates),FP8 per chip,960 (Q4 2027),970 (Q4 2028),2000,4000,2027.875,2028.875,4.0,2.0,0.1892,0.1733,R4-003,
+Ascend roadmap (HC2025 dates),FP8 per chip,950PR (Q1 2026),970 (Q4 2028),1000,4000,2026.125,2028.875,11.0,4.0,0.1343,0.126,R4-003,
+Ascend roadmap (HC2026 dates),FP8 per chip,950PR (Q1 2026),960DT (Q1 2027),1000,2000,2026.125,2027.125,4.0,2.0,0.1892,0.1733,R4-039; R4-003,960DT pulled forward 3 quarters
+Ascend roadmap (HC2026 dates),FP8 per chip,960DT (Q1 2027),970 (Q4 2028),2000,4000,2027.125,2028.875,7.0,2.0,0.1041,0.099,R4-039; R4-003,970 quarter assumed Q4 2028
+Ascend roadmap (HC2026 dates),"FP8 per chip, if 'doubling' holds to 980",950PR (Q1 2026),"980 (Q4 2029, 8 PF assumed)",1000,8000,2026.125,2029.875,15.0,8.0,0.1487,0.1386,R4-039,"980 FP8 is my extrapolation, not a Huawei number"
+Ascend roadmap (Epoch FP4),FP4 per chip,"950 (2 PF, Q1 2026)","970 (14 PF, Q4 2028)",2000,14000,2026.125,2028.875,11.0,7.0,0.1935,0.1769,R4-010,Epoch Sep 2026 revision
+Ascend roadmap (Epoch FP4),FP4 per chip,"950 (2 PF, Q1 2026)","980 (28 PF, Q4 2029)",2000,28000,2026.125,2029.875,15.0,14.0,0.1924,0.1759,R4-010,start 950PR Q1 2026
+Ascend roadmap (Epoch FP4),FP4 per chip,"950DT (2 PF, Q4 2026)","980 (28 PF, Q4 2029)",2000,28000,2026.875,2029.875,12.0,14.0,0.246,0.2199,R4-010,start 950DT Q4 2026: reproduces conv.chip_growth_q note's ~0.25
+Ascend roadmap (Epoch FP4),FP4 per chip,"950PR (2 PF, Epoch volume Q2 2026)","980 (28 PF, mid-2029)",2000,28000,2026.375,2029.375,12.0,14.0,0.246,0.2199,R4-010; R4-035,alternative dates
+Ascend 910B to roadmap,max 8-bit per package (H100e),"910B (0.34, 2024 vol.)","960DT (1.01, Q1 2027)",0.34,1.010611419909045,2024.5,2027.125,10.5,2.972,0.1093,0.1037,R4-028; R4-039,
+Ascend 910B to roadmap,max 8-bit per package (H100e),"910B (0.34, 2024 vol.)","970 (2.02, Q4 2028)",0.34,2.02122283981809,2024.5,2028.875,17.5,5.945,0.1072,0.1019,R4-028; R4-003,
+Ascend 910B to roadmap,max 8-bit per package (H100e),"910C (0.76, 2025 vol.)","970 (2.02, Q4 2028)",0.76,2.02122283981809,2025.5,2028.875,13.5,2.66,0.0751,0.0725,R4-029; R4-003,
+Mix-weighted H100e per chip shipped,Huawei (Epoch rows),Huawei 2024,Huawei 2025,0.4,0.66,2024.5,2025.5,4.0,1.65,0.1334,0.1252,R4-047; R4-035; R4-036,
+Mix-weighted H100e per chip shipped,Huawei (Epoch rows),Huawei 2025,Huawei 2026,0.66,0.719,2025.5,2026.25,3.0,1.089,0.029,0.0285,R4-047; R4-035; R4-036,
+Mix-weighted H100e per chip shipped,Nvidia all (Epoch rows),Nvidia all 2022,Nvidia all 2023,0.347,0.849,2022.5,2023.5,4.0,2.447,0.2507,0.2237,R4-047; R4-035; R4-036,
+Mix-weighted H100e per chip shipped,Nvidia all (Epoch rows),Nvidia all 2023,Nvidia all 2024,0.849,0.867,2023.5,2024.5,4.0,1.021,0.0053,0.0052,R4-047; R4-035; R4-036,
+Mix-weighted H100e per chip shipped,Nvidia all (Epoch rows),Nvidia all 2024,Nvidia all 2025,0.867,2.001,2024.5,2025.5,4.0,2.308,0.2326,0.2091,R4-047; R4-035; R4-036,
+Mix-weighted H100e per chip shipped,Nvidia all (Epoch rows),Nvidia all 2025,Nvidia all 2026,2.001,2.514,2025.5,2026.375,3.5,1.256,0.0674,0.0652,R4-047; R4-035; R4-036,
+Mix-weighted H100e per chip shipped,Nvidia China-spec (Epoch rows),Nvidia China-spec 2022,Nvidia China-spec 2023,0.315,0.694,2022.5,2023.5,4.0,2.203,0.2183,0.1975,R4-047; R4-035; R4-036,
+Mix-weighted H100e per chip shipped,Nvidia China-spec (Epoch rows),Nvidia China-spec 2023,Nvidia China-spec 2024,0.694,0.149,2023.5,2024.5,4.0,0.215,-0.3193,-0.3846,R4-047; R4-035; R4-036,
+Mix-weighted H100e per chip shipped,Nvidia China-spec (Epoch rows),Nvidia China-spec 2024,Nvidia China-spec 2025,0.149,0.149,2024.5,2025.5,4.0,1.0,0.0,0.0,R4-047; R4-035; R4-036,
+Mix-weighted H100e per chip shipped,Nvidia all (Epoch rows),Nvidia all 2022,Nvidia all 2025,0.347,2.001,2022.5,2025.5,12.0,5.767,0.1572,0.146,R4-047,mix shift A100->H100->Blackwell
+Mix-weighted H100e per chip shipped,Huawei 2025 with Bernstein 350k/350k split,Huawei 2024,Huawei 2025 (Bernstein split),0.4,0.555,2024.5,2025.5,4.0,1.387,0.0853,0.0819,R4-047; R4-028,sensitivity to unit split
+Mix-weighted H100e per chip shipped,Huawei 2025 with SemiAnalysis 152k/653k split,Huawei 2024,Huawei 2025 (SemiAnalysis split),0.4,0.689,2024.5,2025.5,4.0,1.722,0.1456,0.1359,R4-047; R4-028,sensitivity to unit split

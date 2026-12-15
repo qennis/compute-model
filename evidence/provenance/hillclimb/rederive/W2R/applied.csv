@@ -1,0 +1,33 @@
+param_id,before,after,status,why
+west.tungsten.sub_cover,0|0.5|1,0|0.1|1,applied,amend
+west.inp.sub_cover,0|0.5|1,0|0.2|1,applied,amend
+west.inp.sub_end_yr,2028|2029|2033,2028|2030|2033,applied,amend
+west.hf.sub_cover,0|0.5|1,0|0.05|1,applied,amend
+west.wf6.sub_cover,0|0.3|1,0|0|1,applied,amend
+west.neon.sub_cover,0|0.3|1,0|0.05|1,applied,amend
+west.optics_module.sub_cover,0|0.5|1,0|0.03|1,applied,amend
+west.optics_module.sub_cover.v4,0|0.2|1,0|0.03|1,applied,amend
+west.ai_board.sub_cover,0|0.3|1,0|0.05|1,applied,amend
+west.electronics.sub_cover,0|0.5|1,0|0.05|1,applied,amend
+west.tungsten.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,keep
+west.hf.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,keep
+west.neon.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,keep
+west.optics_module.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,keep
+west.electronics.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,keep
+west.wf6.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,keep
+west.tungsten.reroute_lag_q,,,not applied: no such parameter,
+west.tungsten.reroute_q,,,not applied: no such parameter,
+west.inp.reroute_lag_q,,,not applied: no such parameter,
+west.inp.reroute_q,,,not applied: no such parameter,
+west.hf.reroute_lag_q,,,not applied: no such parameter,
+west.hf.reroute_q,,,not applied: no such parameter,
+west.wf6.reroute_lag_q,,,not applied: no such parameter,
+west.wf6.reroute_q,,,not applied: no such parameter,
+west.neon.reroute_lag_q,,,not applied: no such parameter,
+west.neon.reroute_q,,,not applied: no such parameter,
+west.electronics.reroute_lag_q,,,not applied: no such parameter,
+west.electronics.reroute_q,,,not applied: no such parameter,
+west.ai_board.reroute_lag_q,,,not applied: no such parameter,
+west.ai_board.reroute_q,,,not applied: no such parameter,
+west.optics_module.reroute_lag_q,,,not applied: no such parameter,
+west.optics_module.reroute_q,,,not applied: no such parameter,

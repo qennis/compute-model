@@ -1,0 +1,13 @@
+# phase 2-3 text, variant: the House substitute with controls lapsing at the five-year sunset
+id: text_housesub_lapse
+kind: policy
+label: House substitute, controls lapse at the five-year sunset (variant)
+status: example
+sources:
+- D093
+base: text_housesub
+hits:
+  china:
+    sunset: true
+note: 'Migrated from configs/toy.yaml phase2.allied[''HouseSub-lapse''] (lane A1, D-RS-A1-01). phase 2-3 text, variant: the House substitute
+  with controls lapsing at the five-year sunset.'

@@ -1,0 +1,31 @@
+{
+ "queries": 45,
+ "unplanned_queries": 7,
+ "results": 463,
+ "seen": 361,
+ "captured": 82,
+ "packets": 8,
+ "packets_passed": 8,
+ "by_direction": {
+  "confirms": 1,
+  "widens": 4,
+  "shifts": 3
+ },
+ "queries_per_packet": 5.62,
+ "direction_seen": {
+  "shifts": 7,
+  "confirms": 14,
+  "none": 10,
+  "widens": 5,
+  "unclear": 15
+ },
+ "widen_filed_vs_seen": 0.8,
+ "preregistered": "yes",
+ "zero_hit_queries_by_param": {
+  "west.nd_magnet.china_share": 3,
+  "west.src_flex_lag_q": 1,
+  "west.nd_magnet.soften_full_q": 1,
+  "west.battery.stock_months": 1
+ },
+ "notes": 21
+}

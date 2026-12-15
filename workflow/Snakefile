@@ -1,0 +1,575 @@
+"""The MATCH pipeline: from the raw layer to the report in one command (organizer prompt, step 4).
+
+    make reproduce        # = snakemake -s workflow/Snakefile --scheduler greedy --rerun-triggers mtime --cores all --resources mem_mb=12000
+    make reproduce CORES=4 MEM_MB=10000     # fewer cores and less memory (Makefile); every job uses the cores it declares
+
+Stages (each rule's output is its proof of completion; a failing check stops everything downstream):
+  checks     secret scan; the raw layer against its manifests; the parameters regenerated from their derivations, byte for byte;
+             the analysis plan against its frozen hash; the registered forecasts against the model
+  evidence   the parameters table; the quote re-check against the archived sources
+  model      the canonical run in runs/<RUN_ID>, where RUN_ID is a hash of everything the model reads (code, config, parameters,
+             their grades, lockfile), so a run is redone exactly when one of them changes; the file-by-file comparison with the
+             reference run (stops on an unexplained difference); per-draw Parquet; registration in evidence/tables/runs.csv
+  backtests  SMIC (runs/<SMIC_ID>, compared with the reference backtest); the four episodes, calibration, held-out scores; prior
+             predictive checks; reconciliation; EVPPI and the gap list
+  database   evidence/match.duckdb (views over the tables and the per-draw outputs), data dictionary, assumption register
+  documents  docs/MODEL_CARD.md, docs/DECISION_BRIEF.md and docs/report/report.html (Quarto); every number in them is read from
+             the database or the run's own files
+
+A cold `make reproduce` takes about 10 minutes on ten cores (586 s, 2026-10-22, M2 Pro on mains power; the model ~8 minutes,
+the value of information running beside it; docs/perf/SUMMARY.md). It was 4 h 40 min before the performance work (docs/perf). A run folder that already holds files when its run starts (in a fresh clone, the committed copy of the run) is moved to
+build/replaced_runs/ first, so the run starts empty and `git status runs/` then shows any file that did not come out the same; the
+`.complete` markers are local (gitignored), so a fresh clone redoes the runs rather than taking the committed copies as done.
+"""
+import hashlib
+import platform
+import shutil
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(workflow.basedir).parent
+workdir: str(ROOT)
+configfile: str(ROOT / "workflow" / "config.yaml")
+
+PY = sys.executable          # the environment Snakemake runs in (make reproduce: the uv environment)
+BIN = str(Path(sys.executable).parent)
+
+
+def content_id(prefix, patterns):
+    """A run id from the content of the files a run reads: the same inputs give the same folder, any change a new one."""
+    h = hashlib.sha256()
+    for pat in patterns:
+        for f in sorted(ROOT.glob(pat)):
+            h.update(f.relative_to(ROOT).as_posix().encode() + b"\0" + f.read_bytes())
+    return f"{prefix}-{h.hexdigest()[:12]}"
+
+
+def set_aside(folder):
+    """Move a run folder that already holds files to build/replaced_runs/<name>-<time>, so that the run starts in an empty folder."""
+    d = ROOT / folder
+    if d.is_dir() and any(not f.name.startswith(".") for f in d.iterdir()):
+        dest = ROOT / "build" / "replaced_runs" / f"{d.name}-{time.strftime('%Y%m%d-%H%M%S')}"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.move(str(d), str(dest))       # FIX-016: a rename fails across file systems (a container's image layers)
+        print(f"{folder} held files: moved to {dest.relative_to(ROOT)}")
+
+
+MODEL_INPUTS = ["model/*.py", "configs/toy.yaml", "params/*.csv", "evidence/tables/parameter_grades.csv", "uv.lock"]
+RUN_ID = content_id("p6", MODEL_INPUTS)
+SMIC_ID = content_id("smic6", ["model/*.py", "configs/smic.yaml", "params/*.csv", "params_smic/*.csv", "uv.lock", "pipeline/validation/smic_backtest.py"])
+RUN = f"runs/{RUN_ID}"
+# The slices' gate (build of 2026-10-29 under load): the greedy scheduler holds no cores for a waiting job, so when the checks rerun
+# (an evidence edit), the one-core jobs that became ready with the slices took each core as it freed and the three-core slices
+# waited 156 s. The long jobs off the critical path (the backtests, replays, quote and secret checks, the inert check) therefore wait
+# for the slices (`ancient`: an order, never a reason to rerun), and start beside the model's second job on the core it leaves.
+SLICES_GATE = ancient(f"{RUN}/.p6.complete")
+EPISODES = ["smic", "ymtc", "gallium", "magnets"]
+
+
+def files(*patterns):
+    """The repository files matching the patterns, as rule inputs (sorted; a pattern with no match adds nothing)."""
+    return sorted(dict.fromkeys(str(f.relative_to(ROOT)) for pat in patterns for f in ROOT.glob(pat)))
+
+
+# FIX-066 (AR5): what the episode replays read beside the parameters (their configs, their own parameter folders, the model code,
+# the observables): a change to any of them reruns the episodes, history_weighted and the held-out scores under mtime triggers
+REPLAY_INPUTS = files("configs/toy.yaml", "configs/smic.yaml", "configs/ymtc.yaml", "params_smic/*.csv", "params_ymtc/*.csv", "model/*.py",
+                      "pipeline/validation/episodes.py")
+YMTC_REGISTERED = "validation/results/ymtc_y24_scores_registered.csv"   # FIX-065: block YM's scoring as registered (c8e04da); fixed, no rule
+CANONICAL_CMD = f"python -m model.run --steps {config['canonical_steps']} --run-id {RUN_ID}"
+
+
+# ---- threads and memory (docs/perf/PLAN_2026-10-29.md, item 3) ---------------------------------------------------------------
+# Every job uses the cores it declares: a pool's size is the rule's {threads} (the model through MATCH_WORKERS, which model.bseries
+# reads before the config's morris.workers, so the config, the run id and the run's config.yaml do not change; the others through
+# --workers {threads}). No result depends on the number of workers (model/bseries.py's docstring; the pipeline's pools return their
+# tasks in order, each task seeded by itself). Three sizes, each overridable on the command line (--config threads_model=3 ...;
+# workflow/config.yaml stays as it is):
+#   SMALL  the small pools beside the model (the quote check, the SMIC backtest, the episodes, the prior predictive): 1 at --cores 4 or
+#          fewer, else 2 (threads_small)
+#   MODEL  the model's two jobs: the cores the small jobs leave (threads_model), at most what the memory budget holds (below)
+#   POOL   the value of information, the variance shares and the calibration: half the cores (threads_pool); they run after the model's
+#          second job, or beside it where the cores allow, two at once at --cores 4
+# Memory (Snakemake resource mem_mb, MB; the Makefile's --resources mem_mb=MEM_MB is the budget, so jobs whose sum would swap the
+# machine do not overlap; a job over the budget runs alone). Estimates as base + per worker, from the 2026-10-28/29 runs (robustness
+# workers ~1.9 GB each; the p6robust parent's peak 7-10 GB, after its pool; the slices ~6.7 GB over ten processes); without a budget
+# (plain snakemake) they schedule nothing. A rule added later sets threads and resources the same way: no_effect (voi's inert check on
+# the batch engine: a model pool) `threads: POOL`, `resources: mem_mb=mem("pool")`, MATCH_WORKERS={threads} before its command;
+# ymtc_replays (calibrated's batched replays) `threads: POOL`, `resources: mem_mb=mem("pool")`, `--workers {threads}` (or
+# MATCH_WORKERS={threads} if it runs on bseries' pools).
+CORES = workflow.cores
+MEM_BUDGET = workflow.global_resources.get("mem_mb")       # None without --resources mem_mb=...
+MEM = {  # rule kind: (base MB, MB per worker)
+    "slices": (1000, 700),
+    "model": (2000, 1100),       # the pool's phase (robustness workers 0.97 GB RSS since perf-robust; PERF_LOG); max() with the parent below
+    "model_parent": (5600, 0),   # p6robust's Parquet write, after the pool has closed (5.1 GB measured, PERF_LOG; was 9000 before perf-robust)
+    "pool": (1500, 500),
+    "export": (6000, 0),         # robustness_outputs: the robustness draws to Parquet
+    "slices_export": (2000, 0),  # run_outputs
+    "reports": (1500, 0),        # the documents that read the robustness draws
+    "voi_shard": (1200, 0),      # one voi shard (and voi's merge): one process, the lead slice's draws read filtered; 1.0 GB max RSS
+}
+
+
+def fits(threads, kind):
+    """threads, cut to what the memory budget holds for a job of this kind (at least 1)."""
+    base, per = MEM[kind]
+    if MEM_BUDGET is None or not per:
+        return max(1, threads)
+    return max(1, min(threads, (MEM_BUDGET - base) // per))
+
+
+def mem(kind):
+    """A rule's mem_mb: a callable of its threads (Snakemake caps it at the budget)."""
+    if kind == "model":
+        return lambda wildcards, threads: max(MEM["model_parent"][0], MEM["model"][0] + MEM["model"][1] * threads)
+    return lambda wildcards, threads: MEM[kind][0] + MEM[kind][1] * threads
+
+
+SMALL = int(config.get("threads_small") or (1 if CORES <= 4 else 2))
+MODEL = int(config.get("threads_model") or fits(max(1, CORES - SMALL), "model"))
+SLICES = int(config.get("threads_model") or fits(max(1, CORES - SMALL), "slices"))
+POOL = int(config.get("threads_pool") or max(1, CORES // 2))
+VOI_SHARDS = int(config.get("voi_shards") or 8)      # voi's fits in this many one-core jobs (item 3; --config voi_shards=K)
+COMPARE = "--report-only" if config.get("compare_mode") == "report" else ""
+
+
+rule all:
+    input:
+        "build/checks/secrets.ok", "build/raw_verified.ok", "build/checks/params.ok", "build/checks/plan.ok", "build/checks/forecasts.ok",
+        f"validation/reproduction/{RUN_ID}.md", f"build/registered/{RUN_ID}", f"validation/reproduction/{SMIC_ID}.md", f"build/registered/{SMIC_ID}",
+        "validation/results/history_matching.csv", "validation/results/headline_calibrated.csv", "validation/results/prior_predictive.csv",
+        "validation/results/reconciliation.csv", "validation/results/worth_learning.csv", "validation/audit/results.csv",
+        "evidence/match.duckdb", "docs/ASSUMPTION_REGISTER.md", "docs/DATA_DICTIONARY.md", "docs/MODEL_CARD.md", "docs/DECISION_BRIEF.md", "docs/GAP_LIST.md", "docs/report/report.html",
+        "docs/phase8/REALLOCATION.md", "validation/results/elicitation_targets.csv", "docs/elicitation/questionnaire_for_experts.md",
+        "validation/results/retal/v1/MANIFEST.csv", "validation/results/retal/v2/MANIFEST.csv",
+        "validation/results/retal/variance/v1/variance_share.csv", "validation/results/retal/variance/v2/variance_share.csv"
+
+
+# ---- checks -------------------------------------------------------------------------------------------------------------
+
+rule secret_scan:
+    input: SLICES_GATE
+    output: touch("build/checks/secrets.ok")
+    shell: "{PY} -m pipeline.audit.secret_scan --history"
+
+rule verify_raw:
+    input: "raw/manifests/sources.csv", "raw/manifests/trade.csv", "raw/manifests/legacy.csv", "raw/bills/MANIFEST.csv"
+    output: "build/raw_verified.ok"
+    shell: "{PY} -m pipeline.raw.verify"
+
+rule derive_params:
+    input: "evidence/tables/derivations.csv", "evidence/tables/evidence.csv", "evidence/tables/parameter_rows.csv"
+    output: touch("build/checks/params.ok"), "build/derivations_evaluated.csv", "build/param_table_version.txt"
+    priority: 100                # the model run waits for it (critical path)
+    shell: "{PY} -m pipeline.derivations.generate --check"
+
+rule plan_check:
+    input: "analysis_plan/analysis_plan.yaml", "analysis_plan/frozen.json", "analysis_plan/deviations.yaml"
+    output: touch("build/checks/plan.ok")
+    priority: 100                # the model run waits for it (critical path)
+    shell: "{PY} -m pipeline.plan check"
+
+rule forecasts_check:
+    input: "validation/forecasts.yaml", "validation/forecasts.frozen.json", "build/checks/params.ok"
+    output: touch("build/checks/forecasts.ok")
+    shell: "{PY} -m pipeline.validation.forecasts --check"
+
+
+# ---- evidence -----------------------------------------------------------------------------------------------------------
+
+rule parameters_table:
+    input: "build/checks/params.ok", "evidence/tables/parameter_history.csv"
+    output: "build/parameters.csv"
+    shell: "{PY} -m pipeline.evidence.parameters_table"
+
+rule quote_check:
+    input: "evidence/tables/evidence.csv", "raw/manifests/sources.csv", "build/raw_verified.ok", ancient("build/checks/plan.ok"), SLICES_GATE
+    output: "build/quote_checks.csv"
+    threads: SMALL     # runs beside the model run; its texts are cached by content
+    shell: "{PY} -m pipeline.evidence.quote_check --workers {threads}"
+
+
+# ---- model --------------------------------------------------------------------------------------------------------------
+
+# The run folder is named by content (RUN_ID), so the checks it waits for are `ancient`: their time stamps never make it rerun.
+# Scheduling (docs/perf): the model run starts as soon as its inputs exist (priority) and leaves SMALL cores, so the checks
+# and the small backtests run beside it instead of holding it back or waiting for it; it uses the cores it declares (MATCH_WORKERS,
+# before the config's morris.workers; PLAN_2026-10-29 item 3). The backtests and validation ensembles take SMALL workers each (their
+# results do not depend on the number).
+# Two jobs, one run: the slices (p6), then the rest (audit, p6robust, p6sens) into the same folder
+# (model.run --continue: the same config and parameters, byte for byte). The run's outputs are those of the one command CANONICAL_CMD;
+# what reads only the slices (the Parquet export of the slices, the variance shares, the value of information, the calibration) starts
+# while the rest of the run is made.
+# The first job is the slices alone (the range audit, which nothing downstream of the slices reads, goes to the second job).
+# Its start (PLAN_2026-10-29 item 3): the checks it waits for (plan_check, derive_params) have its priority, and the small jobs that would
+# otherwise start at time zero (quote_check, ymtc_replays, ymtc_y24, episodes, smic_backtest, prior_predictive) wait for the plan check
+# too (`ancient`: a gate, never a reason to rerun). They become ready with the model run, which the greedy scheduler takes first; before,
+# they took the cores while the plan check ran and the model waited about 78 s for three free cores (build of 2026-10-29).
+_CANON = config["canonical_steps"].split(",")
+CANON_FIRST, CANON_REST = "p6", ",".join(s for s in _CANON if s != "p6")
+
+rule canonical_slices:
+    input: ancient("build/checks/params.ok"), ancient("build/checks/plan.ok")
+    output: f"{RUN}/.p6.complete"
+    log: f"build/logs/{RUN_ID}.p6.log"
+    threads: SLICES
+    resources: mem_mb=mem("slices")
+    priority: 100
+    run:
+        set_aside(RUN)
+        shell("MATCH_WORKERS={threads} {PY} -m model.run --steps {CANON_FIRST} --run-id {RUN_ID} > {log} 2>&1 && touch {output}")
+
+rule canonical_run:
+    input: f"{RUN}/.p6.complete"
+    output: f"{RUN}/.complete"
+    log: f"build/logs/{RUN_ID}.log"
+    threads: MODEL
+    resources: mem_mb=mem("model")
+    priority: 100
+    shell: "MATCH_WORKERS={threads} {PY} -m model.run --steps {CANON_REST} --run-id {RUN_ID} --continue > {log} 2>&1 && touch {output}"
+
+rule reproduction:
+    input: f"{RUN}/.complete"
+    output: f"validation/reproduction/{RUN_ID}.md", f"validation/reproduction/{RUN_ID}.csv"
+    shell: "{PY} -m pipeline.runs.compare {RUN} --reference {config[reference_run]} --out validation/reproduction/{RUN_ID} {COMPARE}"
+
+rule run_outputs:
+    input: f"{RUN}/.p6.complete"
+    output: f"{RUN}/outputs/draws.parquet", f"{RUN}/outputs/draw_parameters.parquet", f"{RUN}/outputs/draw_info.parquet"
+    resources: mem_mb=mem("slices_export")
+    priority: 100                # voi's shards wait for it (critical path)
+    shell: "{PY} -m pipeline.runs.outputs {RUN} --part slices"
+
+rule robustness_outputs:
+    input: f"{RUN}/.complete"
+    output: f"{RUN}/outputs/robustness_draws.parquet"
+    resources: mem_mb=mem("export")
+    shell: "{PY} -m pipeline.runs.outputs {RUN} --part robustness"
+
+rule register_run:
+    input: f"validation/reproduction/{RUN_ID}.md", f"{RUN}/outputs/draws.parquet", f"{RUN}/outputs/robustness_draws.parquet"
+    output: touch(f"build/registered/{RUN_ID}")
+    params: notes=lambda w: f"made by workflow/Snakefile; compared with {config['reference_run']} in validation/reproduction/{RUN_ID}.md"
+    shell: "{PY} -m pipeline.runs.register add {RUN} --if-new --role 'canonical (pipeline)' --command '{CANONICAL_CMD}' --notes '{params.notes}'"
+
+
+# ---- replication (phase 7, E.1 and E.2) -----------------------------------------------------------------------------------
+# The headline step on the canonical sample's first replication_draws draws (draws are prefix-consistent: draw i is the canonical
+# run's draw i), on this platform; compared with the canonical run's committed per-draw table (pipeline.runs.replication) and
+# registered. `make replication`. The run id names the draw count and the platform, so runs made on two platforms do not collide.
+REP_DRAWS = config["replication_draws"]
+REP_ID = f"p6r{REP_DRAWS}-{platform.system().lower()}-{platform.machine().lower()}-{RUN_ID.split('-', 1)[1]}"
+REP_CMD = f"python -m model.run --steps p6 --set stochastic.draws={REP_DRAWS} --run-id {REP_ID}"
+
+rule replication_run:
+    input: ancient("build/checks/params.ok"), ancient("build/checks/plan.ok")
+    output: f"runs/{REP_ID}/.complete"
+    log: f"build/logs/{REP_ID}.log"
+    threads: fits(CORES, "slices")
+    resources: mem_mb=mem("slices")
+    run:
+        set_aside(f"runs/{REP_ID}")
+        shell("MATCH_WORKERS={threads} {PY} -m model.run --steps p6 --set stochastic.draws={REP_DRAWS} --run-id {REP_ID} > {log} 2>&1 && touch {output}")
+
+rule replication_compare:
+    input: f"runs/{REP_ID}/.complete"
+    output: f"validation/replication/{REP_ID}.md", f"validation/replication/{REP_ID}.csv"
+    shell: "{PY} -m pipeline.runs.replication runs/{REP_ID} --canonical {RUN} --out validation/replication/{REP_ID}"
+
+rule register_replication:
+    input: f"validation/replication/{REP_ID}.md"
+    output: touch(f"build/registered/{REP_ID}")
+    params: notes=lambda w: f"reduced-draw replication ({REP_DRAWS} draws) on {platform.system()} {platform.machine()}; compared with {RUN} in validation/replication/{REP_ID}.md"
+    shell: "{PY} -m pipeline.runs.register add runs/{REP_ID} --if-new --role 'replication (reduced draws)' --command '{REP_CMD}' --notes '{params.notes}'"
+
+
+# ---- backtests and validation -------------------------------------------------------------------------------------------
+
+rule smic_backtest:
+    input: ancient("build/checks/params.ok"), ancient("build/checks/plan.ok"), SLICES_GATE
+    output: f"runs/{SMIC_ID}/smic_backtest6_draws.csv", f"runs/{SMIC_ID}/smic_backtest6_scores.csv", touch(f"runs/{SMIC_ID}/.complete")
+    threads: SMALL
+    shell: "{PY} -m pipeline.validation.smic_backtest runs/{SMIC_ID} --workers {threads}"
+
+rule smic_reproduction:
+    input: f"runs/{SMIC_ID}/smic_backtest6_scores.csv", f"runs/{SMIC_ID}/.complete"
+    output: f"validation/reproduction/{SMIC_ID}.md"
+    shell: "{PY} -m pipeline.runs.compare runs/{SMIC_ID} --reference {config[reference_backtest]} --out validation/reproduction/{SMIC_ID} {COMPARE}"
+
+rule register_smic:
+    input: f"validation/reproduction/{SMIC_ID}.md"
+    output: touch(f"build/registered/{SMIC_ID}")
+    params: notes=lambda w: f"made by workflow/Snakefile; compared with {config['reference_backtest']} in validation/reproduction/{SMIC_ID}.md"
+    shell: "{PY} -m pipeline.runs.register add runs/{SMIC_ID} --if-new --role 'backtest (pipeline)' "
+           "--command 'python -m pipeline.validation.smic_backtest runs/{SMIC_ID}' --also pipeline/validation/smic_backtest.py --notes '{params.notes}'"
+
+rule episodes:
+    input: "build/checks/params.ok", REPLAY_INPUTS, ancient("build/checks/plan.ok"), SLICES_GATE
+    output: expand("validation/results/episode_{name}.parquet", name=EPISODES), expand("validation/results/episode_{name}_draws.parquet", name=EPISODES)
+    threads: SMALL
+    shell: "{PY} -m pipeline.validation.episodes --draws {config[validation_draws]} --workers {threads}"
+
+rule calibrate:
+    input: rules.episodes.output, f"{RUN}/outputs/draws.parquet"
+    output: "validation/results/history_matching.csv", "validation/results/heldout_scores.csv", "validation/results/headline_under_calibration.csv",
+            "validation/results/constrained_parameters.csv"
+    shell: "{PY} -m pipeline.validation.calibrate --run {RUN}"
+
+# The YMTC episode replayed under every robustness spec and bottleneck rule (D-HC-16, D214; perf plan 2026-10-29, item 2): on the batch
+# engine, China block only; it needs no run, so it starts at time zero and the rule calibrated reads it back.
+rule ymtc_replays:
+    input: "build/checks/params.ok", REPLAY_INPUTS, "analysis_plan/analysis_plan.yaml", "pipeline/validation/calibrated.py", ancient("build/checks/plan.ok"),
+           SLICES_GATE
+    output: "validation/results/calibration_ymtc_replays.parquet"
+    threads: POOL
+    resources: mem_mb=mem("pool")
+    shell: "{PY} -m pipeline.validation.calibrated --replays-only --workers {threads}"
+
+# Hill-climb D-HC-16 (D214): the calibrated reading beside the prior (the YMTC likelihood on the china_soften factor, graded dip, per spec);
+# the promotion test on the 2027 forecasts. The prior leads; nothing here changes the lead (analysis_plan.yaml calibration).
+rule calibrated:
+    input: rules.calibrate.output, rules.ymtc_replays.output, f"{RUN}/outputs/draws.parquet", f"{RUN}/outputs/draw_parameters.parquet",
+           f"{RUN}/outputs/robustness_draws.parquet", "analysis_plan/analysis_plan.yaml", "validation/forecasts.yaml", "validation/forecast_ensembles.csv",
+           "pipeline/validation/calibrated.py"
+    output: "validation/results/headline_calibrated.csv", "validation/results/calibration_weights.csv", "validation/results/calibration_promotion.csv"
+    threads: SMALL               # the replays are their own rule (ymtc_replays); what is left is light
+    shell: "{PY} -m pipeline.validation.calibrated --run {RUN} --replays {rules.ymtc_replays.output} --workers {threads}"
+
+# Hill-climb block RP (FIX-063; SB.md section 4): the canonical headline weighted by both histories' likelihoods (SMIC growth; YMTC
+# year 1 and years 2-4), first 300 draws of the canonical stream, one process. Secondary, results seen: the reports label it so.
+rule history_weighted:
+    input: f"{RUN}/outputs/draws.parquet", "build/checks/params.ok", REPLAY_INPUTS, "pipeline/validation/history_weighted.py",
+           "pipeline/validation/calibrated.py"
+    output: "validation/results/history_weighted.csv"
+    shell: "{PY} -m pipeline.validation.history_weighted --run {RUN} --draws 300"
+
+# Hill-climb block SD (FIX-071; SB.md section 4): how much of the headline rests on the OEM service fade and parts depletion (no fade;
+# the parts the histories exercise off; both), on the first 300 draws of the canonical stream, one process; the default must reproduce
+# the run's draws. Diagnosis, results seen; the file's `run` column is FIX-070's switch for SB's sentences in the brief and card.
+rule sb_decomposition:
+    input: f"{RUN}/outputs/draws.parquet", "build/checks/params.ok", "configs/toy.yaml", files("params/*.csv", "model/*.py"),
+           "pipeline/validation/sb_decomposition.py", "pipeline/validation/history_weighted.py"
+    output: "validation/results/sb_decomposition.csv"
+    shell: "{PY} -m pipeline.validation.sb_decomposition --run {RUN} --draws 300"
+
+# FX13 (review AR13 F2, F6): what sets the high tail of the no-reprioritisation and full-priority rows (the scanners' parts beside the
+# fade; the HBM back-end groups), on the run's own top tenth of draws re-run from its config, parameters and draw parameters (each
+# must reproduce the run's value). Diagnosis, results seen; read by one sentence each in the brief.
+rule tail_split:
+    input: f"{RUN}/outputs/draws.parquet", f"{RUN}/outputs/draw_parameters.parquet", files("model/*.py"), "pipeline/validation/tail_split.py"
+    output: "validation/results/tail_split.csv"
+    shell: "{PY} -m pipeline.validation.tail_split --run {RUN}"
+
+# Hill-climb block LD (FIX-074; RP3 M4): the headline by lever (the US lever, the Dutch layer with KR and SG, the Japanese layer; each
+# alone, in pairs and together, by model.cert_scenario and the allied text's US key) on the first 300 draws of the canonical stream, one
+# process; the default must reproduce the run's draws. Diagnosis, results seen; read by one sentence in the brief's and card's section 2.
+rule lever_decomposition:
+    input: f"{RUN}/outputs/draws.parquet", "build/checks/params.ok", "configs/toy.yaml", files("params/*.csv", "model/*.py"),
+           "pipeline/validation/lever_decomposition.py", "pipeline/validation/sb_decomposition.py", "pipeline/validation/history_weighted.py"
+    output: "validation/results/lever_decomposition.csv"
+    shell: "{PY} -m pipeline.validation.lever_decomposition --run {RUN} --draws 300"
+
+# Hill-climb block FX7 (FIX-066; D236; analysis_plan/prereg/YMTC_Y24.md): YMTC years 2-4, the held-out test, re-scored on the replay as
+# it stands (first 300 draws, one process). The scoring as registered stays in YMTC_REGISTERED, which no rule writes (FIX-065).
+rule ymtc_y24:
+    input: "build/checks/params.ok", REPLAY_INPUTS, "pipeline/validation/ymtc_y24.py", "pipeline/validation/calibrate.py", YMTC_REGISTERED,
+           ancient("build/checks/plan.ok"), SLICES_GATE
+    output: "validation/results/ymtc_y24_scores.csv", "validation/results/ymtc_y24_params.csv", "validation/results/ymtc_y24_draws.parquet"
+    shell: "{PY} -m pipeline.validation.ymtc_y24 --draws 300"
+
+rule prior_predictive:
+    input: "build/checks/params.ok", ancient("build/checks/plan.ok"), SLICES_GATE
+    output: "validation/results/prior_predictive.csv", "validation/results/prior_predictive_baseline.parquet"
+    threads: SMALL
+    shell: "{PY} -m pipeline.validation.prior_predictive --draws {config[validation_draws]} --workers {threads}"
+
+# The import-response backtest (hill-climb, D202/D207; analysis_plan/prereg/IMPORT_BACKTEST.md). Its inputs are the clean customs
+# tables, which are gitignored (trade_data/scripts rebuild them from raw/trade): the rule is not in `all`, so a fresh clone without
+# them still reproduces; `snakemake validation/results/import_backtest_cells.csv` runs it where they exist.
+rule import_backtest:
+    input: monthly="trade_data/clean/comtrade_tl.csv", gacc="trade_data/clean/gacc.csv", draws=f"{RUN}/outputs/draw_parameters.parquet",
+           code="pipeline/validation/import_backtest.py", prereg="analysis_plan/prereg/IMPORT_BACKTEST.md"
+    output: "validation/results/import_backtest_cells.csv", "validation/results/import_backtest_verdicts.csv",
+            "validation/results/import_backtest_secondary.csv", "validation/results/import_backtest_series.csv"
+    shell: "{PY} -m pipeline.validation.import_backtest validation/results --monthly {input.monthly} --gacc {input.gacc} "
+           "--annual {input.monthly} --run-draws {input.draws}"
+
+rule reconcile:
+    input: "validation/results/prior_predictive_baseline.parquet", "validation/results/episode_smic.parquet", "build/parameters.csv"
+    output: "validation/results/reconciliation.csv"
+    shell: "{PY} -m pipeline.validation.reconcile"
+
+rule variance_share:
+    input: f"{RUN}/outputs/draws.parquet", "build/parameters.csv", "build/derivations_evaluated.csv"
+    output: "validation/results/variance_share.csv", "validation/results/variance_share_detail.csv", "validation/results/variance_share_groups.csv"
+    threads: POOL                # its pool's size (declared, so the scheduler counts every worker)
+    resources: mem_mb=mem("pool")
+    # one thread for the linear algebra too (Apple Accelerate threads on its own): byte-identical results run to run
+    shell: "OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 {PY} -m pipeline.validation.evppi --run {RUN} --workers {threads}"
+
+# FIX-047's rows no decision depends on (pipeline.validation.reads): the lead configuration on the run's own first 50 draws, in the
+# batch engine; it reads only the config, the parameters, the model code and the plan, so it runs at time zero, not after the model
+# (docs/perf/PLAN_2026-10-29.md, item 1). voi reads the file instead of computing it.
+rule no_effect:
+    input: ancient("build/checks/params.ok"), ancient("build/checks/plan.ok"), "configs/toy.yaml", "analysis_plan/analysis_plan.yaml",
+           files("params/*.csv", "model/*.py"), "uv.lock", "pipeline/validation/reads.py", "pipeline/validation/voi.py", SLICES_GATE
+    output: "build/no_effect.json"
+    threads: SMALL              # one batch process (about 0.7 GB)
+    shell: "{PY} -m pipeline.validation.reads --out {output} --workers {threads}"
+
+# The value of information in two jobs: its computation reads only the slices' export, so it does not wait for the variance
+# shares; only the ranking (worth_learning.csv, which shows the variance share beside each parameter) does. `--stage all` is both at once.
+# Its fits (about 1,800 CPU-s at 1,000 draws) are VOI_SHARDS one-core jobs (PLAN_2026-10-29 item 3: a deterministic partition of the
+# independent fit tasks, pipeline.validation.voi.fit_tasks), so they take whatever cores are free beside the model's second job and all
+# of them after it; the rule voi writes every output from their results without fitting, the same bytes as one job with a pool.
+rule voi_shard:
+    input: f"{RUN}/outputs/draws.parquet", f"{RUN}/outputs/draw_parameters.parquet", "analysis_plan/analysis_plan.yaml"
+    output: f"build/voi_shards/shard_{{i}}_of_{VOI_SHARDS}.pkl"
+    wildcard_constraints: i=r"\d+"
+    threads: 1
+    resources: mem_mb=mem("voi_shard")
+    priority: 90                 # after the model's jobs, before the jobs off the critical path
+    shell: "OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 {PY} -m pipeline.validation.voi --run {RUN} --stage compute --shard {wildcards.i}/{VOI_SHARDS}"
+
+rule voi:
+    input: f"{RUN}/outputs/draws.parquet", "build/parameters.csv", "build/derivations_evaluated.csv", "analysis_plan/analysis_plan.yaml",
+           "evidence/tables/open_questions.csv", "evidence/tables/interview_targets.csv", "build/no_effect.json",
+           expand("build/voi_shards/shard_{i}_of_{k}.pkl", i=range(1, VOI_SHARDS + 1), k=VOI_SHARDS)
+    output: "validation/results/voi_decisions.csv", "validation/results/voi_groups.csv", "validation/results/voi_structural.csv",
+            "validation/results/open_questions_by_voi.csv", "validation/results/interview_targets_by_voi.csv",
+            "validation/results/voi_conditional.csv", "validation/results/voi_groups_conditional.csv",     # phase 8: Q96, section 4.5
+            "build/voi_rank_inputs.pkl"
+    resources: mem_mb=mem("voi_shard")
+    priority: 90
+    shell: "OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 {PY} -m pipeline.validation.voi --run {RUN} --stage compute --no-effect build/no_effect.json "
+           "--from-shards {VOI_SHARDS} --workers {threads}"
+
+rule worth_learning:
+    input: "build/voi_rank_inputs.pkl", "validation/results/variance_share.csv", "build/parameters.csv", "build/derivations_evaluated.csv"
+    output: "validation/results/worth_learning.csv"
+    shell: "OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 {PY} -m pipeline.validation.voi --stage rank"
+
+rule elicitation_targets:   # phase 8, Q96: the questionnaire's selection rule on the current ranking
+    input: "validation/results/worth_learning.csv", "validation/elicitation/questionnaire.yaml"
+    output: "validation/results/elicitation_targets.csv"
+    shell: "{PY} -m pipeline.validation.elicitation_targets"
+
+rule elicitation_package:   # the experts' copy of the questionnaire, its answer sheet and the key (never sent)
+    input: "validation/elicitation/questionnaire.yaml"
+    output: "docs/elicitation/questionnaire_for_experts.md", "docs/elicitation/answer_sheet.csv", "validation/elicitation/question_key.csv",
+            "docs/elicitation/questionnaire_for_experts_west.md", "docs/elicitation/answer_sheet_west.csv",
+            "validation/elicitation/question_key_west.csv"   # the West module (D-HC-03)
+    shell: "{PY} -m pipeline.validation.elicitation_package build"
+
+rule score_forecasts:
+    input: "validation/forecasts.yaml", "validation/forecast_ensembles.csv", "build/checks/forecasts.ok"
+    output: "validation/results/forecast_scores.csv"
+    shell: "{PY} -m pipeline.validation.score_forecasts"
+
+rule audit_score:
+    input: "validation/audit/sample.csv", "validation/audit/verdicts.csv"
+    output: "validation/audit/results.csv"
+    shell: "{PY} -m pipeline.validation.audit_sample score"
+
+rule census_score:          # phase 7, C.1: every load-bearing row checked by a fresh checker (validation/census/verdicts_NN.csv)
+    input: "validation/census/rows.csv", sorted(str(p.relative_to(ROOT)) for p in (ROOT / "validation" / "census").glob("verdicts_*.csv"))
+    output: "validation/census/results.csv"
+    shell: "{PY} -m pipeline.validation.census score"
+
+rule audit7_score:          # phase 7, C.2: the fresh stratified audit of the rest
+    input: "validation/audit_phase7/sample.csv", sorted(str(p.relative_to(ROOT)) for p in (ROOT / "validation" / "audit_phase7").glob("verdicts_*.csv") if p.name != "verdicts_template.csv")
+    output: "validation/audit_phase7/results.csv"
+    shell: "{PY} -m pipeline.validation.audit_sample score --dir validation/audit_phase7"
+
+
+# ---- the retaliation build's dollar step (D323) -------------------------------------------------------------------------
+# pipeline.retal.dollar on params_retal/: every case of spec/cases.yaml (and D325's TAI-dc), both methods (kint, registered since D327,
+# and registered_old) and both correction sets (new: D326 routing and D328 scoped rationing; old: the rules before) side by side, 1,000 draws,
+# seed 1, under each version: v1 (the registered method) and v2 (the S5 fixes through the frozen v2 spec's s6_mapping). Every table
+# carries its version, "scenario estimates, bounded but not validated by backtest" and the rerouting note; v1 and v2 are written side
+# by side. It reads neither params/ nor the model's runs.
+
+RETAL_INPUTS = files("params_retal/*.csv", "pipeline/retal/*.py", "pipeline/retal/spec/*")
+
+rule retal_dollar:
+    # params.ok as a plain input, not ancient(): with ancient(), when derive_params had to run, Snakemake scheduled derive_params and
+    # dropped this job from the DAG (reproduced on a copy of this file, Snakemake 9.15: only derive_params listed, the two MANIFESTs
+    # never built). A plain input reruns the step when the parameters are re-derived, which is what it reads (params_retal/).
+    input: RETAL_INPUTS, "build/checks/params.ok"
+    output: "validation/results/retal/{version}/MANIFEST.csv"
+    wildcard_constraints: version="v1|v2"
+    threads: SMALL
+    shell: "MATCH_WORKERS={threads} {PY} -m pipeline.retal.dollar --version {wildcards.version} --method kint registered_old "
+           "--correction new old --draws 1000 --seed 1 --out validation/results/retal/{wildcards.version}"
+
+rule retal_variance:
+    # the judgement share and the rows that carry the dollar variance (plan judgement_share; pipeline.retal.variance), per version,
+    # from the dollar step's own draws; single-threaded linear algebra for byte-identical results
+    input: "validation/results/retal/{version}/MANIFEST.csv", "pipeline/retal/variance.py"
+    output: "validation/results/retal/variance/{version}/variance_share.csv", "validation/results/retal/variance/{version}/MANIFEST.csv"
+    wildcard_constraints: version="v1|v2"
+    threads: 1
+    shell: "OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MATCH_WORKERS=1 {PY} -m pipeline.retal.variance --version {wildcards.version}"
+
+
+# ---- database and documents ---------------------------------------------------------------------------------------------
+
+rule build_db:
+    input: "build/parameters.csv", "build/quote_checks.csv", f"build/registered/{RUN_ID}", f"build/registered/{SMIC_ID}", "evidence/tables/runs.csv",
+           "evidence/tables/evidence.csv", "evidence/tables/sources.csv", "evidence/tables/derivations.csv",
+           # the results build_db loads (FIX-004): it must not run while they are being rewritten
+           rules.calibrate.output, rules.calibrated.output, rules.prior_predictive.output, rules.reconcile.output, rules.variance_share.output, rules.voi.output, rules.worth_learning.output, rules.score_forecasts.output,
+           rules.elicitation_targets.output,
+           "validation/audit/results.csv", "validation/census/results.csv", "validation/audit_phase7/results.csv",
+           f"validation/reproduction/{RUN_ID}.csv", f"validation/reproduction/{SMIC_ID}.md"
+    output: "evidence/match.duckdb"
+    shell: "{PY} -m pipeline.evidence.build_db"
+
+rule dictionary:
+    input: "evidence/match.duckdb"
+    output: "evidence/dictionary.yaml", "docs/DATA_DICTIONARY.md"
+    shell: "{PY} -m pipeline.evidence.dictionary"
+
+rule assumption_register:
+    input: "evidence/match.duckdb", "validation/results/worth_learning.csv"
+    output: "docs/ASSUMPTION_REGISTER.md", "docs/assumption_register.csv"
+    shell: "{PY} -m pipeline.reports.assumption_register"
+
+rule gap_list:
+    input: "evidence/match.duckdb", "validation/results/worth_learning.csv", "docs/phase7/nearest_evidence.csv", "validation/audit/results.csv"
+    output: "docs/GAP_LIST.md", "docs/gap_list.csv"
+    shell: "{PY} -m pipeline.reports.gap_list"
+
+rule reallocation_report:   # phase 8, section 4.5
+    input: "evidence/match.duckdb", "validation/results/worth_learning.csv", "validation/results/voi_groups_conditional.csv",
+           "validation/results/voi_conditional.csv", "docs/phase8/reallocation_brief_inputs.yaml", "evidence/tables/open_questions.csv"
+    output: "docs/phase8/REALLOCATION.md", "docs/phase8/reallocation_channels.csv"
+    shell: "{PY} -m pipeline.reports.reallocation"
+
+rule model_card:
+    input: "evidence/match.duckdb", "validation/results/worth_learning.csv", "validation/audit/results.csv", f"validation/reproduction/{SMIC_ID}.md",
+           "validation/robustness/spec_classes.csv", "validation/results/history_weighted.csv", "validation/results/ymtc_y24_scores.csv", YMTC_REGISTERED,
+           "validation/results/sb_decomposition.csv", "validation/results/lever_decomposition.csv"
+    output: "docs/MODEL_CARD.md"
+    resources: mem_mb=mem("reports")
+    shell: "MATCH_RUN_ID={RUN_ID} MATCH_SMIC_ID={SMIC_ID} {PY} -m pipeline.reports.model_card"
+
+rule decision_brief:        # block DB (D-HC-11 point 4, D-HC-12): one page from the canonical run's own outputs
+    input: f"build/registered/{RUN_ID}", f"build/registered/{SMIC_ID}", "validation/results/worth_learning.csv",
+           "validation/results/voi_decisions.csv", "validation/results/open_questions_by_voi.csv", "validation/results/elicitation_targets.csv",
+           "validation/results/history_matching.csv", "validation/results/prior_predictive.csv", "validation/results/reconciliation.csv",
+           "validation/audit/results.csv", "validation/robustness/spec_classes.csv", "docs/gap_list.csv",
+           "validation/results/history_weighted.csv", "validation/results/ymtc_y24_scores.csv", YMTC_REGISTERED,
+           "validation/results/sb_decomposition.csv", "validation/results/lever_decomposition.csv", "validation/results/tail_split.csv"
+    output: "docs/DECISION_BRIEF.md"
+    resources: mem_mb=mem("reports")
+    shell: "MATCH_RUN_ID={RUN_ID} MATCH_SMIC_ID={SMIC_ID} {PY} -m pipeline.reports.decision_brief"
+
+rule report:
+    input: "evidence/match.duckdb", "docs/report/report.qmd", "validation/results/worth_learning.csv", "validation/results/history_matching.csv",
+           "validation/audit/results.csv", f"validation/reproduction/{RUN_ID}.md", f"validation/reproduction/{SMIC_ID}.md",
+           "validation/robustness/spec_classes.csv"
+    output: "docs/report/report.html"
+    shell: "PATH={BIN}:$PATH MATCH_RUN_ID={RUN_ID} MATCH_SMIC_ID={SMIC_ID} QUARTO_PYTHON={PY} {BIN}/quarto render docs/report/report.qmd --to html"

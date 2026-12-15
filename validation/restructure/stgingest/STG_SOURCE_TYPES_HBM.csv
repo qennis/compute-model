@@ -1,0 +1,10 @@
+source_type,rows,mapped_to,status
+,6,,existing label
+company investor presentation,1,IR presentation,mapped
+exchange filing (monthly revenue),2,company filing (exchange announcement),mapped
+financial news,2,news,mapped
+news report of TWSE material information,1,news relaying company announcement,mapped
+news report of earnings call,1,news (relays company call),mapped
+official customs statistics (API JSON),8,customs statistics,mapped
+official statistics via UN Comtrade,1,official statistics,mapped
+regulatory filing (annual report),1,annual report,mapped

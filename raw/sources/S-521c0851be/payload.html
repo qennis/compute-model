@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="ctx"/>
+    <meta name="_csrf" content="8f57864b-12e0-4674-bb46-337fea42ac4c"/>
+    <meta name="_csrf_header" content="X-CSRF-TOKEN"/>
+    <link rel="stylesheet" type="text/css" href="/res/css/app.css"/>
+    <link rel="stylesheet" type="text/css" href="/res/css/font-awesome.css"/>
+    <link rel="stylesheet" type="text/css" href="/res/css/suneditor.min.css"/>
+
+    
+    <title>전략물자(이중용도) | YESTRADE</title>
+    
+    
+</head>
+<body>
+<div>
+    <div class="main-wrap">
+        
+    <a href="#main-content"
+       class="visually-hidden-focusable skip-link">본문 바로가기</a>
+
+        
+    <div class="container">
+        
+        
+        <div class="navbar top-bar">
+            <a class="navbar-brand" href="/">
+                <img src="/res/images/logo/logo.png" class="me-3 logo-img" alt="전략물자관리시스템"/>
+            </a>
+            <div>
+                <div class="d-flex justify-content-end ms-auto rel-org-link-wrap">
+                    <a href="https://www.motie.go.kr/" class="rel-org-link" target="_blank" rel="noopener"
+                       aria-label="산업통상부, 새 창 열기">
+                        산업통상부
+                        <span class="visually-hidden">새 창 열기</span>
+                    </a>
+                    <a href="https://www.kosti.or.kr/main" class="rel-org-link" target="_blank" rel="noopener"
+                       aria-label="무역안보관리원, 새 창 열기">
+                        무역안보관리원
+                        <span class="visually-hidden">새 창 열기</span>
+                    </a>
+                </div>
+                <ul class="nav justify-content-end ms-auto">
+                    
+                    <li class="nav-item d-flex align-items-center">
+                        <a href="/" class="btn btn-link nav-link">
+                            <i class="fa-solid fa-arrow-right-from-bracket me-1"></i>
+                            로그인
+                        </a>
+                    </li>
+                    <!-- 로그인 후 세션 타이머 -->
+                    
+                    
+                    
+                    
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+        
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+
+            <button aria-controls="mainNavBar" aria-expanded="false" aria-label="Toggle navigation"
+                    class="navbar-toggler" data-bs-target="#mainNavBar" data-bs-toggle="collapse" type="button">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-center main-navbar" id="mainNavBar">
+                <ul class="navbar-nav me-auto main-menu-list">
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="/judgements">판정 신청</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="/export-permissions/guide">허가 신청</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="/system-guidance">제도 안내</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="/cp">자율준수무역거래자</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="/user/boards/69/posts">알림/정보마당</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="/usage-guidance">이용 안내</a>
+                    </li>
+                </ul>
+
+                <ul class="navbar-nav mobile-nav d-none">
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="/judgements">판정 신청</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="/export-permissions/guide">허가 신청</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="/system-guidance">제도 안내</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="/cp">자율준수무역거래자</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="/user/boards/69/posts">알림/정보마당</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="/usage-guidance">이용 안내</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+        <div class="container py-4">
+            
+                <div class="row mt-1 g-4">
+                    <aside class="col-12 col-lg-2">
+                        <aside class="apply-sidebar">
+    <nav class="sidebar-nav">
+        <div class="sidebar-header">
+            <h1>알림/정보마당</h1>
+            <img class="sidebar-header-image" src="/res/images/menu_img.svg" alt="">
+        </div>
+
+        <!-- 로그인 시 숨길 메뉴: 회원가입, 아이디/비밀번호 찾기 -->
+        <div class="sidebar-section-wrapper">
+            
+
+            
+                <div class="sidebar-section-wrapper">
+                    <a href="/user/boards/65/posts"
+                       class="text-decoration-none text-reset flex-grow-1 d-block"
+                       aria-label="CP공지사항 페이지로 이동">
+                        <div class="sidebar-section-title d-flex justify-content-between align-items-center collapsed">
+                            <div>CP공지사항</div>
+                            <span class="toggle-icon"></span>
+                        </div>
+                    </a>
+                </div>
+            
+        </div>
+        <div class="sidebar-section-wrapper">
+            
+
+            
+                <div class="sidebar-section-wrapper">
+                    <a href="/user/boards/69/posts"
+                       class="text-decoration-none text-reset flex-grow-1 d-block"
+                       aria-label="공지사항 페이지로 이동">
+                        <div class="sidebar-section-title d-flex justify-content-between align-items-center collapsed">
+                            <div>공지사항</div>
+                            <span class="toggle-icon"></span>
+                        </div>
+                    </a>
+                </div>
+            
+        </div>
+        <div class="sidebar-section-wrapper">
+            
+
+            
+                <div class="sidebar-section-wrapper">
+                    <a href="/user/boards/63/posts"
+                       class="text-decoration-none text-reset flex-grow-1 d-block"
+                       aria-label="국내외 소식 페이지로 이동">
+                        <div class="sidebar-section-title d-flex justify-content-between align-items-center collapsed">
+                            <div>국내외 소식</div>
+                            <span class="toggle-icon"></span>
+                        </div>
+                    </a>
+                </div>
+            
+        </div>
+        <div class="sidebar-section-wrapper">
+            
+
+            
+                <div class="sidebar-section-wrapper">
+                    <a href="/user/boards/67/posts"
+                       class="text-decoration-none text-reset flex-grow-1 d-block"
+                       aria-label="동향자료 페이지로 이동">
+                        <div class="sidebar-section-title d-flex justify-content-between align-items-center collapsed">
+                            <div>동향자료</div>
+                            <span class="toggle-icon"></span>
+                        </div>
+                    </a>
+                </div>
+            
+        </div>
+        <div class="sidebar-section-wrapper">
+            
+
+            
+                <div class="sidebar-section-wrapper">
+                    <a href="/user/boards/70/posts"
+                       class="text-decoration-none text-reset flex-grow-1 d-block"
+                       aria-label="민원서식 페이지로 이동">
+                        <div class="sidebar-section-title d-flex justify-content-between align-items-center collapsed">
+                            <div>민원서식</div>
+                            <span class="toggle-icon"></span>
+                        </div>
+                    </a>
+                </div>
+            
+        </div>
+        <div class="sidebar-section-wrapper">
+            
+
+            
+                <div class="sidebar-section-wrapper">
+                    <a href="/hsk-control-search"
+                       class="text-decoration-none text-reset flex-grow-1 d-block"
+                       aria-label="전략물자(이중용도) 페이지로 이동">
+                        <div class="sidebar-section-title d-flex justify-content-between align-items-center collapsed  one-depth-menu-active fw-semibold">
+                            <div>전략물자(이중용도)</div>
+                            <span class="toggle-icon"></span>
+                        </div>
+                    </a>
+                </div>
+            
+        </div>
+        <div class="sidebar-section-wrapper">
+            
+
+            
+                <div class="sidebar-section-wrapper">
+                    <a href="/user/boards/62/posts"
+                       class="text-decoration-none text-reset flex-grow-1 d-block"
+                       aria-label="알기쉬운 전략물자 페이지로 이동">
+                        <div class="sidebar-section-title d-flex justify-content-between align-items-center collapsed">
+                            <div>알기쉬운 전략물자</div>
+                            <span class="toggle-icon"></span>
+                        </div>
+                    </a>
+                </div>
+            
+        </div>
+        <div class="sidebar-section-wrapper">
+            
+
+            
+                <div class="sidebar-section-wrapper">
+                    <a href="/user/boards/56/posts"
+                       class="text-decoration-none text-reset flex-grow-1 d-block"
+                       aria-label="홍보자료 페이지로 이동">
+                        <div class="sidebar-section-title d-flex justify-content-between align-items-center collapsed">
+                            <div>홍보자료</div>
+                            <span class="toggle-icon"></span>
+                        </div>
+                    </a>
+                </div>
+            
+        </div>
+    </nav>
+</aside>
+                    </aside>
+
+                    <main id="main-content" tabindex="-1" class="col-12 col-lg-10" >
+                        
+  <div>
+    <div class="mb-3">
+        <div><div>
+    <nav class="common-breadcrumb" aria-label="breadcrumb">
+        <div class="breadcrumb mb-3 align-items-center d-flex flex-wrap">
+            <!-- 홈 아이콘 -->
+            <a href="/" class="breadcrumb-item me-2 d-inline-flex align-items-center">
+                <img src="/res/images/icons/breadcrumb/home.svg" alt="홈으로 이동"/>
+            </a>
+
+            <!-- 화살표 아이콘 -->
+            <img class="me-2"
+                 src="/res/images/icons/breadcrumb/arrow.svg"
+                 alt=""/>
+            <!-- 브레드크럼 메뉴 루프 -->
+            <span class="d-flex align-items-center">
+                <!-- 현재 페이지 -->
+                
+
+                <!-- 링크 or 단순 텍스트 -->
+                
+                    
+                    
+                        <a class="breadcrumb-item text-decoration-none" href="/admin" aria-label="홈 페이지 링크">홈</a>
+                    
+
+                    <!-- 화살표 아이콘 (마지막 전까지만 표시) -->
+                    <img class="mx-2"
+                         src="/res/images/icons/breadcrumb/arrow.svg"
+                         alt=""/>
+                
+            </span><span class="d-flex align-items-center">
+                <!-- 현재 페이지 -->
+                
+
+                <!-- 링크 or 단순 텍스트 -->
+                
+                    
+                        <span class="breadcrumb-item">알림/정보마당</span>
+                    
+                    
+
+                    <!-- 화살표 아이콘 (마지막 전까지만 표시) -->
+                    <img class="mx-2"
+                         src="/res/images/icons/breadcrumb/arrow.svg"
+                         alt=""/>
+                
+            </span><span class="d-flex align-items-center">
+                <!-- 현재 페이지 -->
+                
+                    <span class="breadcrumb-item active" aria-current="page">전략물자(이중용도)</span>
+                
+
+                <!-- 링크 or 단순 텍스트 -->
+                
+            </span>
+        </div>
+    </nav>
+</div></div>
+    </div>
+    <div class="app-page-title-wrapper">
+        <div>
+            <h1 class="page-title mb-0">전략물자(이중용도)</h1>
+            
+        </div>
+        
+    </div>
+</div>
+
+                        
+  <form method="get" id="hskControlSearchForm">
+    <div>
+        <div class="card mb-2 fs-p-12px" style="--bs-card-border-color: #EBF0F4">
+            <div class="card-body d-flex gx-1 gy-1 align-items-center">
+                <div class="me-4">
+                    <label for="hskControlSearchInput" class="form-label fw-bold mb-0">검색어 입력</label>
+                </div>
+                <div class="col-auto me-1">
+                    <label for="hskControlSearchType" class="visually-hidden">검색 조건 선택</label>
+                    <select class="form-select form-select-sm" id="hskControlSearchType" name="searchType">
+                        <option value="hskCd">품목분류(HS)</option>
+                        <option value="hskEngNm">HSK영문명</option>
+                        <option value="cntrlNo">통제번호</option>
+                    </select>
+                </div>
+                <div class="flex-grow-1 col-auto me-3 ">
+                    <label for="hskControlSearchInput" class="visually-hidden">검색어</label>
+                    <input type="text" id="hskControlSearchInput" name="searchKeyword"
+                           class="form-control text-tertiary-600 fs-p-12px" placeholder="검색어">
+                </div>
+                <div>
+                    <button type="submit" class="btn btn-primary fs-p-12px">
+                        <i class="fas fa-search me-1"></i>
+                        검색하기
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="alert alert-danger">본 정보는 HSK 연계표 정보로써 전략물자 해당 가능성이 높은 HS 번호의 품목군과 관련 통제번호의 정보를 제공하는 것임에 유의하시기 바랍니다.</div>
+</div>
+  </form>
+  <div class="d-flex justify-content-start align-items-center mt-4 mb-2">
+    <div id="post-summary-user"><span>총</span>
+      <span class="text-primary-700" id="total-count">0</span><span>개 / 현재페이지</span>
+      <span class="text-primary-700">[<span id="page-num">1</span><span>/</span><span id="total-pages">1</span><span>]</span></span>
+    </div>
+  </div>
+  <div class="table">
+    <table class="table user-table board-post-table">
+      <caption class="visually-hidden">전략물자(이중용도) 표</caption>
+      <colgroup>
+        <col style="width: 12%">
+        <col>
+        <col>
+        <col style="width: 12%">
+      </colgroup>
+      <thead class="table-light">
+      <tr>
+        <th>품목분류(HS)</th>
+        <th>HSK품목명</th>
+        <th>HSK영문명</th>
+        <th>통제번호</th>
+      </tr>
+      </thead>
+      <tbody id="hsk-control-list-tbody">
+      <tr>
+        <td colspan="5" class="text-center text-muted py-4">불러오는 중...</td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
+  <div id="pagination-block" class="mt-5"></div>
+  <div class="modal fade" id="hskDetailModal" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">전략물자 상세정보</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <table class="table">
+          <caption class="visually-hidden">전략물자 상세정보</caption>
+          <tr>
+            <th>HSK 코드</th>
+            <td id="modal-hskCd"></td>
+          </tr>
+          <tr>
+            <th>품목명</th>
+            <td id="modal-hskNm"></td>
+          </tr>
+          <tr>
+            <th>통제번호</th>
+            <td id="modal-cntrlNo"></td>
+          </tr>
+          <tr>
+            <th>국문 설명</th>
+            <td id="modal-koexpl"></td>
+          </tr>
+          <tr>
+            <th>영문 설명</th>
+            <td id="modal-enexpl"></td>
+          </tr>
+        </table>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+                    </main>
+                </div>
+            
+        </div>
+        <div class="container-fluid ps-0 pe-0">
+            <footer class="site-footer">
+    <div class="container">
+        <div class="footer-main">
+            <div class="d-flex justify-content-between align-items-center">
+                <img src="/res/images/logo/logo.png" style="position: relative; top: 10px;" class="img-fluid logo-img" alt="전략물자관리시스템"/>
+                <a title="새창" href="http://www.wa.or.kr/board/list.asp?BoardID=0006" target="_blank" rel="noopener noreferrer">
+                    <img src="/res/images/web-vulnerability-certification-mark.png" style="width:120px; height:84px;"
+                         class="wa" alt="(사)한국장애인단체총연합회 한국정보접근성인증평가원 웹 접근성 우수사이트 인증마크(WA인증마크)">
+                </a>
+            </div>
+            <p class="">
+                <span class="fw-bold me-2">산업통상부</span>
+                <span class="">세종시 한누리대로 402 12동, 13동 산업통상부</span>
+            </p>
+            <p class="">
+                <span class="fw-bold me-2">무역안보관리원</span>
+                <span class="">서울특별시 강남구 영동대로 511 (삼성동) 무역센터 트레이드타워 16층 무역안보관리원</span>
+            </p>
+
+            <p class="">
+                <span class="fw-bold me-2">대표전화</span>
+                <span class="">02-6000-6400</span>
+            </p>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-links">
+                <a href="/policy/privacy" class="footer-link highlight">개인정보처리방침</a>
+                <a href="/policy/terms" class="footer-link">이용약관</a>
+                <a href="/policy/email" class="footer-link">이메일무단수집거부</a>
+                <a href="/policy/copyright" class="footer-link">저작권 정책</a>
+                <a href="/policy/newsletter" class="footer-link">뉴스레터</a>
+            </div>
+            <div class="">
+                Copyright © MINISTRY OF TRADE, INDUSTRY. All Rights Reserved.
+            </div>
+        </div>
+    </div>
+</footer>
+        </div>
+    </div>
+</div>
+
+    <script src="/res/js/common/csrf-interceptor.js"></script>
+    <script>
+        const judgeRootPath = "\/judgements";
+    </script>
+    <!--  라이브러리  -->
+    <script src="/res/js/ext/bootstrap-5.3.6/bootstrap.bundle.js"></script>
+    <script src="/res/js/ext/suneditor/ko.js"></script>
+    <script src="/res/js/ext/suneditor/suneditor.min.js"></script>
+
+    <!--  프로젝트 js  -->
+    <script src="/res/js/app.js"></script>
+    <script src="/res/js/spinner.js"></script>
+    <script src="/res/js/common/uuid-util.js"></script>
+    <script src="/res/js/util/string-util.js"></script>
+    <script src="/res/js/util/input-util.js"></script>
+    <script src="/res/js/util/validation-util.js"></script>
+    <script src="/res/js/common/date-util.js"></script>
+    <script src="/res/js/common/file-util.js"></script>
+    <script src="/res/js/judgement/education-popup.js"></script>
+
+    <script src="/res/js/common/pagination.js"></script>
+    <script src="/res/js/common/alert-toast.js"></script>
+    <script src="/res/js/admin/layout/manual-submit-mode.js"></script>
+    <script src="/res/js/common/confirm-modal.js"></script>
+    <script src="/res/js/common/session-manager.js"></script>
+
+
+
+    <script src="/res/js/ext/dayjs.min.js"></script>
+
+    <script>
+        <!-- Bootstrap Tooltip 초기화  -->
+        document.addEventListener("DOMContentLoaded", function () {
+            const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+            tooltipTriggerList.map(function (tooltipTriggerEl) {
+                return new bootstrap.Tooltip(tooltipTriggerEl)
+            })
+
+            // 본문바로가기 클릭 시 포커스 이동 처리 (운용 가능한 요소로 이동)
+            document.querySelectorAll('.skip-link').forEach(function(link) {
+                link.addEventListener('click', function(e) {
+                    let offsetPosition;
+                    let elementPosition;
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const target = document.getElementById(targetId);
+                    if (target) {
+                        const headerOffset = 80;
+                        // 운용 가능한 요소 선택자
+                        const focusable = target.querySelector('a[href], button:not([disabled]), input:not([disabled]):not([type="hidden"]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])');
+                        if (focusable) {
+                            focusable.focus();
+                            elementPosition = focusable.getBoundingClientRect().top;
+                            offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                            window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+                        } else {
+                            elementPosition = target.getBoundingClientRect().top;
+                            offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                            window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+                        }
+                    }
+                });
+            });
+
+            const loginButton = document.getElementById('loginButton');
+            if (loginButton) {
+                loginButton.addEventListener('click', (e) => {
+                    const wrapper = document.getElementById('main-login-wrap');
+                    const input = document.getElementById('login-id');
+
+                    if (wrapper) {
+                        wrapper.scrollIntoView({behavior: 'smooth', block: 'center'});
+                    }
+
+                    if (input) {
+                        setTimeout(() => { input.focus(); }, 300);
+                    }
+                })
+            }
+        });
+
+        window.APP_CONTEXT = /**/ '';
+    </script>
+
+<div id="spinnerOverlay" class="spinner-overlay">
+    <div class="cv-spinner">
+        <span class="spinner"></span>
+    </div>
+</div>
+
+  <script src="/res/js/hsk-control-search/hsk-control-search-manager.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        new HskControlSearchManager();
+    });
+  </script>
+
+
+    <script src="/res/js/common/share-util.js"></script>
+    <script>
+        new ShareUtil();
+    </script>
+
+</body>
+</html>

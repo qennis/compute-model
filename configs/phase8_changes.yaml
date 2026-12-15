@@ -1,0 +1,89 @@
+# The parameter rows each phase-8 change moves (the paired chain of effects from the phase-7 canonical run p6-2c20f5afd7eb;
+# docs/prompts/TOY_MODEL_PHASE8.md section 4.2). A row moved by more than one change is listed under the first in the chain's order
+# (census rule, range rule, then the design answers); blocks STA and STB's structure changes follow, and its values there are the final ones (docs/phase8/readings/EV.md).
+changes:
+  census rule:
+  - conv.import_growth_q
+  - hbm_bond.service_tau_q
+  - hbm_depo.service_tau_q
+  - hbm_metro.service_tau_q
+  - hbm_thin.service_tau_q
+  - hbm_tsv.N_W0
+  - hbm_tsv.service_tau_q
+  - litho.light_src.us_share
+  - west.germanium.china_share
+  - west.optics_module.soften_full_q
+  range rule:
+  - concession.q
+  - conv.N_Z0_quarters
+  - conv.chip_growth_q
+  - conv.stock_growth_q
+  - fleet.logic.ai_hbm_share
+  - fold.prob
+  - hbm.metro.share_jp
+  - hbm.metro.share_us
+  - hbm.pre_cut.US
+  - hbm.thin.share_jp
+  - hbm.tsv.share_jp
+  - hbm.tsv.share_us
+  - hbm_bond.A_rel_start
+  - hbm_bond.alpha_tool
+  - hbm_bond.delta_tool_q
+  - hbm_bond.qual_lag_q
+  - hbm_depo.A_rel_end
+  - hbm_depo.A_rel_start
+  - hbm_depo.alpha_tool
+  - hbm_metro.A_rel_start
+  - hbm_metro.alpha_tool
+  - hbm_metro.delta_tool_q
+  - hbm_metro.qual_lag_q
+  - hbm_thin.A_rel_start
+  - hbm_thin.alpha_tool
+  - hbm_thin.delta_tool_q
+  - hbm_thin.qual_lag_q
+  - hbm_tsv.A_rel_end
+  - hbm_tsv.A_rel_start
+  - hbm_tsv.alpha_tool
+  - idle.etch.share
+  - nonfab.licensed.fill_prob
+  - nonfab.licensed.share
+  - nonfab.licensed.share_ration
+  - nonfab.rented.reach
+  - nonfab.rented.share
+  - nonfab.smuggled.reach
+  - nonfab.smuggled.share
+  - realloc.mix.lag_q
+  - realloc.mix.ramp_q
+  Q2:
+  - ally.cert_q
+  - ally.cert_q.KR
+  - ally.cert_q.SG
+  Q7:
+  - etch.headroom
+  Q9:
+  - concession.relief_goods.HR8170
+  - concession.relief_goods.HSUB
+  - concession.relief_goods.SA6691
+  - fold.prob.HSUB
+  - fold.relief_goods.HSUB
+  - fold.relief_goods.SA6691
+  # Block STA (Q100, Q5, Q16, Q13): structure steps; only Q16 adds a row.
+  Q100: []
+  Q5: []
+  Q16:
+  - concession.cap_rise
+  Q13: []
+  # Block STB. Q18: new rows, read only under the variant stock_in_china (no default changes). Q19, Q20, Q21: structure only (their
+  # steps change flags: integer_tools, kr_sg_scenarios, bond_head_vendors; old settings in the variant stb_old), no parameter row.
+  Q18:
+  - conv.N_Z0_quarters.in_china
+  - conv.fu.N_Z0_quarters.T2k.in_china
+  Q19: []
+  Q20: []
+  Q21: []
+  # D-HC-E1-01 (restructure lane E1, 2026-12-04): service.local_cover 0|0.3|0.7 -> 0|0.3|0.9 and service.local_lag_q 1|3|8 -> 0|3|8
+  # (widen only, expert interview XLG-001-q1, XLG-004-q1, grade C). Value changes only; both rows are read only under the variant
+  # service_local, so no default-model step moves. Claimed by the chain's last step, as later value changes are.
+  D-HC-E1-01 values:
+  - service.local_cover
+  - service.local_lag_q

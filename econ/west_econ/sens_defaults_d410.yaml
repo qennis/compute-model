@@ -1,0 +1,19 @@
+# D410 sensitivity defaults (C378-60, flag --sens third_country_components). Read ONLY under that flag. Not a headline input.
+#
+# The indirect cut through magnet-bearing components that US lines import from third-country makers (MX / JP / KR / DE / IN / VN /
+# TH / TW) whose own Chinese magnet supply is cut. Per draw (one draw for the economy, shared by every listed block):
+#   indirect = magnet_bearing_share x china_dependence x maker_cut      (D410b; D410 also multiplied by import_share)
+# for months 0 .. months_m - 1 after the cut (0 after). The term is added to each user's cut share of its magnet input in the loss
+# step (after the allocation of the block's own shortfall), capped so the total cut share is <= 1. It is not a tonnage, does not
+# enter the physical balance (G, L, A, stocks, Short) or the stock-out clock, and is not reallocated between users.
+#
+# Values: D409a (evidence ~/match_data/retal_v2_inputs/notes/retal_v2/D409/SHARE_D409.csv, EVIDENCE_D409.csv) and D391a (3) for the
+# cut. Ranged values with a central are drawn PERT (min, mode = the central, max); maker_cut, a range with no central, uniform.
+# D410a / D410b: EVIDENCE_D409.csv row 2 defines 0.11 as "import share x RE-PM share by subheading", i.e. the magnet-bearing share
+# already includes the import share (SHARE_D409.csv TOTAL row: 0.442 x 0.25 = 0.11). D410 multiplied by import_share again (counted
+# twice; results in retal_v2_runs/d410/); D410b dropped that factor.
+blocks: [US.magnets_civil, US.magnets_defence, US.magnets_DyTb_SmCo]   # the US magnet blocks (D409a's shares are US shares)
+magnet_bearing_share: {dist: pert, min: 0.06, mode: 0.11, max: 0.18}   # D409a (2), grade D: RE-magnet-bearing third-country imports / US use, 0.110 (0.056-0.183), excl. HDD
+china_dependence:     {dist: pert, min: 0.67, mode: 0.72, max: 0.84}   # D409a (3), grade C: China's share of the makers' 850511 imports
+maker_cut: [0.60, 0.89]                                                 # D391a (3), grade A: exports to MX/JP/KR/DE/IN at 0.11-0.40 of baseline
+months_m: 2                                                             # D391a (3): for 2 months (months 0-1 of the state's timeline)

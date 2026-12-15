@@ -1,0 +1,16 @@
+{
+ "packet_id": "299471cadf01b86b1a16",
+ "status": "rejected",
+ "grade": "C",
+ "primary": false,
+ "independence_key": "Greene Tweed white paper WP-US-SSY-001 (2024), anonymous customer case",
+ "mapping_expr": "x",
+ "mapped_low": 5.14,
+ "mapped_high": 5.14,
+ "source_title": "Best Practices for Protecting & Extending the Life of Electrostatic Chucks in Plasma Applications",
+ "source_date": "2024-07-01",
+ "better_original": "",
+ "notes": "Rejected: 'up to 45,000 hours' is the vendor's best case for its own upgraded seal, an upper figure on RF hours, while dividing by 8,760 h gives a floor on calendar life; the two cut in opposite directions, so 5.14 years is neither a floor nor a ceiling nor a mean of ESC calendar life. It also describes ESCs fitted with an aftermarket FFKM seal at one fab, not the fleet's ESCs. Same document as packet 5dd7d6869295db7d2240 (one source).",
+ "packet_sha": "299471cadf01b86b1a16",
+ "matched_independent_copy": false
+}

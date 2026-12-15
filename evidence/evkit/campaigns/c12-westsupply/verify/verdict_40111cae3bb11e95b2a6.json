@@ -1,0 +1,17 @@
+{
+ "packet_id": "40111cae3bb11e95b2a6",
+ "status": "rejected",
+ "grade": "C",
+ "primary": false,
+ "independence_key": "unnamed industry estimates relayed by Skillings Mining Review 14 Sep 2026",
+ "mapping_expr": "x",
+ "mapped_low": 0.023,
+ "mapped_high": 0.023,
+ "source_title": "Skillings Mining Review, 'Rare earths supply chain 2026: magnet capacity reaches 300,000 tonnes'",
+ "source_date": "2026-09-14",
+ "kind": "attainable",
+ "notes": "Quote exact (html:main); arithmetic checks: (450000-380000)/380000/8 = 0.0230. Context: 380 kt is an 'estimated' installed Chinese capacity for 2025 and 450 kt is a forward path ('rising toward ... by 2027'); the article itself says its 2026 figure is a straight-line interpolation, not a forecast, and its headline says 'capacity reaches 300,000 tonnes', so the piece is internally loose. Grade C: trade press relaying unnamed estimates with no method. Definition fit fails on two counts and the mapping needs judgement, not unit factors: (1) period - the card is per-quarter capacity growth FROM t=0 (2027Q1); this is an average rate over 2025-2027, entirely before t=0, and carrying it past 2027 is an extrapolation; (2) population - China's total sintered capacity (most of which serves China's own demand, 57% of magnet-REE demand per the same article) is not the supply capacity available to Western buyers; the 94% IEA figure is a production share, not a share of capacity available to the West. Not an observed instance either (an estimated/planned path), so 'attainable' does not fit. Rejected; a re-file would need a source on capacity growth after 2027 for supply reaching Western buyers.",
+ "packet_sha": "40111cae3bb11e95b2a6",
+ "better_original": "",
+ "matched_independent_copy": false
+}

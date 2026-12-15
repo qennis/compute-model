@@ -1,0 +1,398 @@
+param_id,review,relation,evidence_ids,values,outcome
+conv.use_share_end,step 3,adopted,B9-012,,applied: transformation
+nonfab.stockpile.end_yr,step 3,adopted,B9b-006,,applied: transformation
+fleet.etch.ai_fab_share,step 3,adopted,B14-018,,applied: transformation
+realloc.consumables.reach,step 3,adopted,B15-026,,applied: transformation
+realloc.tools.reach,step 3,adopted,B15-016,,applied: transformation
+realloc.service.reach,step 3,adopted,B15-014,,applied: transformation
+realloc.parts.reach.etch,step 3,adopted,B15-010,,applied: transformation
+realloc.tools.reach.etch,step 3,adopted,B15-018,,applied: transformation
+realloc.parts.yield,step 3,adopted,B15-012,,applied: transformation
+realloc.parts.reach.hbm,step 3,adopted,B15-035,,applied: transformation
+realloc.tools.reach.hbm,step 3,adopted,B15-035,,applied: transformation
+service.scanner.cover,step 3,adopted,B13b-001,,applied: transformation
+service.scanner.cover_growth_q,step 3,adopted,B13b-004,,applied: transformation
+service.scanner.cover_max,step 3,adopted,B13b-006,,applied: transformation
+service.etch.cover_growth_q,step 3,adopted,B13b-005,,applied: transformation
+service.hbm.cover,step 3,adopted,B13b-003,,applied: transformation
+service.local_lag_q,step 3,adopted,B18-018,,applied: transformation
+fold.q,step 3,adopted,B18-023,,applied: transformation
+fold.relief_goods,step 3,adopted,B18-024,,applied: transformation
+import.pullforward_share,step 3,adopted,B18-013,,applied: transformation
+allyfold.reimpose_prob,step 3,adopted,B19-017,,applied: transformation
+allyfold.reimpose_lag_q,step 3,adopted,B19-018,,applied: transformation
+fleet.logic.ai_divert_q,step 3,adopted,B20-012,,applied: transformation
+mem.import_stock_q,step 3,adopted,B6-007,,applied: transformation
+mem.import_flow,step 3,adopted,B6-009,,applied: transformation
+mem.alt_inference_value,step 3,adopted,B6-015,,applied: transformation
+mem.alt_training_value,step 3,adopted,B6-016,,applied: transformation
+mem.inference_share,step 3,adopted,B6-017,,applied: transformation
+mem.inference_share_end,step 3,adopted,B6-019,,applied: transformation
+mem.alt_b_ramp_q,step 3,adopted,B6-014,,applied: transformation
+realloc.tools.reach.b21.hbm_tsv,step 3,adopted,B21-028,,applied: transformation
+realloc.tools.reach.b21.hbm_depo,step 3,adopted,B21-030,,applied: transformation
+realloc.tools.reach.b21.hbm_thin,step 3,adopted,B21-032,,applied: transformation
+realloc.tools.reach.b21.hbm_bond,step 3,adopted,B21-034,,applied: transformation
+realloc.tools.reach.b21.hbm_metro,step 3,adopted,B21-037,,applied: transformation
+realloc.parts.reach.b21.hbm_tsv,step 3,adopted,B21-029,,applied: transformation
+realloc.parts.reach.b21.hbm_depo,step 3,adopted,B21-031,,applied: transformation
+realloc.parts.reach.b21.hbm_thin,step 3,adopted,B21-033,,applied: transformation
+realloc.parts.reach.b21.hbm_bond,step 3,adopted,B21-036,,applied: transformation
+realloc.parts.reach.b21.hbm_metro,step 3,adopted,B21-038,,applied: transformation
+concession.licensed_add,step 3,adopted,B9b-009,,applied: transformation
+concession.retal_relief,step 3,adopted,B3-026,,applied: transformation
+retal.R1.acute_q,step 3,adopted,B3-012,,applied: transformation
+west.perf_growth_q,step 3,adopted,B9-010,,applied: transformation
+node.JP.dy_magnet.share,step 3,adopted,B11-001,,applied: transformation
+node.JP.dy_magnet.upstream,step 3,adopted,B11-005,,applied: transformation
+node.EU.dy_magnet.upstream,step 3,adopted,B11-025,,applied: transformation
+node.JP.gallium.upstream,step 3,adopted,B11-012,,applied: transformation
+node.EU.gallium.upstream,step 3,adopted,B11-024,,applied: transformation
+node.JP.inp.upstream,step 3,adopted,B11-015,,applied: transformation
+node.JP.faraday.upstream,step 3,adopted,B11-016,,applied: transformation
+node.KR.battery.upstream,step 3,adopted,B10-058,,applied: transformation
+west.dy_magnet.japan_share,step 3,adopted,B3-019,,applied: transformation
+west.gallium.japan_share,step 3,adopted,B3-020,,applied: transformation
+node.JP.gallium.share,step 3,adopted,B3-020,,applied: transformation
+fleet.logic.ai_use_share,step 3,widened,B14-005,,applied: bounding
+retal.TC.depth,step 3,widened,B3-009,,applied: bounding
+service.hbm.cover_growth_q,step 3,informed,B13b-005,,applied: informed (judgement kept)
+west.optics_module.soften_full_q,step 3,informed,B10-007,,applied: informed (judgement kept)
+west.nd_magnet.stock_months,step 3,informed,B2-006,,applied: informed (judgement kept)
+west.nd_magnet.design_out,step 3,informed,B2-007,,applied: informed (judgement kept)
+west.nd_magnet.design_lag_q,step 3,informed,B2-008,,applied: informed (judgement kept)
+west.nd_magnet.soften_full_q,step 3,informed,B3-002,,applied: informed (judgement kept)
+svc.scanner.light_source.recal,step 3,b13b,B13b_subsystems-001.2,,applied: bounding
+svc.scanner.light_source.drift_q,step 3,b13b,B13b_subsystems-001.1,,applied: transformation
+svc.scanner.bandwidth.recal,step 3,b13b,B13b_subsystems-002.2,,applied: transformation
+svc.scanner.bandwidth.drift_q,step 3,b13b,B13b_subsystems-002.1,,left as transformation (not a judgement)
+svc.scanner.lens.recal,step 3,b13b,B13b_subsystems-004.2,,applied: informed (judgement kept)
+svc.scanner.lens.drift_q,step 3,b13b,B13b_subsystems-004.1,,applied: informed (judgement kept)
+svc.scanner.stages.recal,step 3,b13b,B13b_subsystems-007.2,,applied: informed (judgement kept)
+svc.scanner.stages.drift_q,step 3,b13b,B13b_subsystems-007.1,,applied: informed (judgement kept)
+svc.scanner.sensors.recal,step 3,b13b,B13b_subsystems-010.2,,applied: bounding
+svc.scanner.sensors.drift_q,step 3,b13b,B13b_subsystems-010.1,,left as transformation (not a judgement)
+svc.scanner.immersion.recal,step 3,b13b,B13b_subsystems-012.2,,applied: bounding
+svc.scanner.immersion.drift_q,step 3,b13b,B13b_subsystems-012.1,,left as transformation (not a judgement)
+svc.scanner.handling.recal,step 3,b13b,B13b_subsystems-013.2,,applied: bounding
+svc.scanner.handling.drift_q,step 3,b13b,B13b_subsystems-013.1,,left as transformation (not a judgement)
+svc.scanner.calibration.recal,step 3,b13b,B13b_subsystems-015.2,,left as transformation (not a judgement)
+svc.scanner.calibration.drift_q,step 3,b13b,B13b_subsystems-015.1,,applied: informed (judgement kept)
+svc.scanner.diagnostics.recal,step 3,b13b,B13b_subsystems-018.2,,applied: transformation
+svc.scanner.diagnostics.drift_q,step 3,b13b,B13b_subsystems-018.1,,applied: transformation
+svc.etch.chamber.recal,step 3,b13b,B13b_subsystems-019.2,,applied: bounding
+svc.etch.chamber.drift_q,step 3,b13b,B13b_subsystems-019.1,,left as transformation (not a judgement)
+svc.etch.rf.recal,step 3,b13b,B13b_subsystems-020.2,,applied: bounding
+svc.etch.rf.drift_q,step 3,b13b,B13b_subsystems-020.1,,left as transformation (not a judgement)
+svc.etch.software.recal,step 3,b13b,B13b_subsystems-021.2,,applied: bounding
+svc.etch.software.drift_q,step 3,b13b,B13b_subsystems-021.1,,left as transformation (not a judgement)
+svc.tsv.profile.recal,step 3,b13b,B13b_subsystems-022.2,,applied: bounding
+svc.tsv.profile.drift_q,step 3,b13b,B13b_subsystems-022.1,,left as transformation (not a judgement)
+svc.bond.alignment.recal,step 3,b13b,B13b_subsystems-023.2,,applied: bounding
+svc.bond.alignment.drift_q,step 3,b13b,B13b_subsystems-023.1,,left as transformation (not a judgement)
+svc.hbm_other.process.recal,step 3,b13b,B13b_subsystems-024.2,,applied: bounding
+svc.hbm_other.process.drift_q,step 3,b13b,B13b_subsystems-024.1,,left as transformation (not a judgement)
+conv.use_share_end_yr,phase 7 B.4,adopted,B9-012,|2030|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RFL, D-HC-41; docs/hillclimb/rederive/FL/applied.csv), which supersedes the link"
+etch.tool_lever,phase 7 B.4,adopted,B12-028,|US|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+etch.esc.lever,phase 7 B.4,adopted,B12-068;P1A-007,|JP|,"held: linked here first; QA's quote pass then corrected its evidence (quotes, grades and notes, values unchanged) and the census rule carried the correction into the derivation (B12-068-g1, P1A-007-q1; D-HC-46), which supersedes the link"
+etch.rf_gen.lever,phase 7 B.4,adopted,P1A-010,|US|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+litho_cn.vintage.2016,phase 7 B.4,adopted,B14-009,|32|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho_cn.vintage.2019,phase 7 B.4,adopted,B14-010,|8|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho_cn.vintage.2020,phase 7 B.4,adopted,B14-011,|15|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho_cn.vintage.2021,phase 7 B.4,adopted,B14-012,|16|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho_cn.vintage.2022,phase 7 B.4,adopted,B14-013,|21|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho_cn.vintage.2023,phase 7 B.4,adopted,B14-014,|56|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho_cn.vintage.2024,phase 7 B.4,adopted,B14-015,|90|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho_cn.vintage.2025,phase 7 B.4,adopted,B14-016,|94|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+hbm_bond.tool_lever,phase 7 B.4,adopted,B12-053;B21-015,|KR|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+hbm_depo.tool_lever,phase 7 B.4,adopted,B21-006,|US|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+hbm_metro.tool_lever,phase 7 B.4,adopted,B21-022;B21-023,|US|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+hbm_thin.tool_lever,phase 7 B.4,adopted,B12-052;B21-010,|JP|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+hbm_thin.wheel_blade.lever,phase 7 B.4,adopted,B12-075,|JP|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+hbm_tsv.tool_lever,phase 7 B.4,adopted,B21-001,|US|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+mem.alt_b_start_yr,phase 7 B.4,adopted,B6-013,2029|2032|2040,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+litho.tool_lever,phase 7 B.4,adopted,B17-004;P2S-001,|NL|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.light_src.lever_us,phase 7 B.4,adopted,B17-050;P2A-052,|US|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.light_src.lever_jp,phase 7 B.4,adopted,B17-050;P2A-052,|JP|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.dom_jp_part.lever,phase 7 B.4,adopted,P2A-016;P2A-040,|JP|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+track.tool_lever,phase 7 B.4,adopted,B12-041,|JP|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.resist.dom_share0,phase 7 B.4,adopted,B12-060;B12-063,0.005|0.01|0.04,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RRST, D-HC-41; docs/hillclimb/rederive/RST/applied.csv), which supersedes the link"
+svc.scanner_q1.setup.lambda_q,phase 7 B.4,adopted,Q1-DRIFT-015;W1-130;W1-212,0.1|0.2|0.3,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.setup.yield_loss,phase 7 B.4,adopted,Q1-DRIFT-015,0|0.2|0.8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RPAP, D-HC-41; docs/hillclimb/rederive/PAP/applied.csv), which supersedes the link"
+svc.scanner_q1.setup.hours,phase 7 B.4,adopted,Q1-DRIFT-015;W1-127;W4-023,0|160|500,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RPAP, D-HC-41; docs/hillclimb/rederive/PAP/applied.csv), which supersedes the link"
+scenario.substitute_lag_q,phase 7 B.4,adopted,TEXT_DIFF-003.5,|1|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RSC, D-HC-41; docs/hillclimb/rederive/SC/applied.csv), which supersedes the link"
+west.battery.lever,phase 7 B.4,adopted,P3S-019;P3S-016,|Z|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.yttrium.lever,phase 7 B.4,adopted,P4A-003,|Z|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.optics_module.dc_share,phase 7 B.4,adopted,B11-052,0.4|0.7|0.85,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.hf.design_out,phase 7 B.4,adopted,B10-129;B10-128,|0|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.nd_magnet.design_lag_q,phase 7 B.4,adopted,B10-038;B2-008,2|6|16,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+conv.power_lag_q,phase 7 B.4,widened,B7-003,0|4|10,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RFL, D-HC-41; docs/hillclimb/rederive/FL/applied.csv), which supersedes the link"
+etch.esc.mean_yr,phase 7 B.4,widened,P1A-049,0.8333|1.5|2.7,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RCN2, D-HC-41; docs/hillclimb/rederive/CN2/applied.csv), which supersedes the link"
+service.etch.cover,phase 7 B.4,widened,B13b-002,0.2|0.8|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+svc.scanner.stages.recal,phase 7 B.4,widened,B13b_subsystems-007.2;B13b_subsystems-008.2;B13b_subsystems-009.2,0.28|0.72|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.tsv.profile.node_x,phase 7 B.4,widened,B13b_subsystems-022.4,1.0|1.0|2.0,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RFL, D-HC-41; docs/hillclimb/rederive/FL/applied.csv), which supersedes the link"
+svc.hbm_other.process.node_x,phase 7 B.4,widened,B13b_subsystems-024.4,1.0|1.0|2.0,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+node.JP.tungsten.upstream,phase 7 B.4,widened,B11-013;B18-031,0.3|0.85|0.95,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWFI, D-HC-41; docs/hillclimb/rederive/WFI/applied.csv), which supersedes the link"
+west.hf.stock_months,phase 7 B.4,widened,B10-123,1|2|6,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RRT6, D-HC-41; docs/hillclimb/rederive/RT6/applied.csv), which supersedes the link"
+west.nd_magnet.stock_months,phase 7 B.4,widened,B10-033;B2-006,1|2.5|12,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RNDM, D-HC-41; docs/hillclimb/rederive/NDM/applied.csv), which supersedes the link"
+west.nd_magnet.resp_lag_q,phase 7 B.4,widened,B10-036,1|8|16,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.nd_magnet.design_out,phase 7 B.4,widened,B10-039;B2-007,0|0.7|0.95,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+etch.rf_gen.dom_share0,phase 7 B.4,bounding,P1A-010,0|0.01|0.12,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+etch.us_vendor_share,phase 7 B.4,bounding,B12-028,0.5|0.62|0.8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+etch.sic_ring.jp_share,phase 7 B.4,bounding,B12-070,0.1|0.35|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+realloc.tools.derate,phase 7 B.4,bounding,B15-021;B15-024,0.1|0.9|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RFL, D-HC-41; docs/hillclimb/rederive/FL/applied.csv), which supersedes the link"
+ally.leakage.JP,phase 7 B.4,bounding,B17-032;B17-033,0.2|0.9|1.0,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RTT, D-HC-41; docs/hillclimb/rederive/TT/applied.csv), which supersedes the link"
+ally.leakage.decay_q,phase 7 B.4,bounding,B17-034,0.5|2|20,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RSC, D-HC-41; docs/hillclimb/rederive/SC/applied.csv), which supersedes the link"
+litho.M0,phase 7 B.4,bounding,B14-017;P2S-002;P2S-003;B14-016,8|16|30,"held: linked here first; QA's quote pass then corrected its evidence (quotes, grades and notes, values unchanged) and the census rule carried the correction into the derivation (B14-016-q1-g1, B14-017-q1-g1, P2S-002-q1-g1, P2S-003-q1-g1; D-HC-46), which supersedes the link"
+litho.resist.jp_share,phase 7 B.4,bounding,B12-060;B12-061,0.5|0.7|0.9,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RRST, D-HC-41; docs/hillclimb/rederive/RST/applied.csv), which supersedes the link"
+scenario.sunset_q,phase 7 B.4,bounding,TEXT_DIFF-003.6;TEXT_DIFF-004.6;P1S-026,16|17|20,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RSC, D-HC-41; docs/hillclimb/rederive/SC/applied.csv), which supersedes the link"
+scenario.waiver_q,phase 7 B.4,bounding,TEXT_DIFF-001.5;TEXT_DIFF-004.5;TEXT_DIFF-002.5,0|0|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RSC, D-HC-41; docs/hillclimb/rederive/SC/applied.csv), which supersedes the link"
+node.stock_q,phase 7 B.4,bounding,B18-028;B11-009;B11-014,1.5|3.5|8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+node.soften_ceiling,phase 7 B.4,bounding,B11-033;B11-034,0|0.5|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.transformer.china_share,phase 7 B.4,bounding,P3S-001;P3S-047;TD-010,0.01|0.035|0.1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RRT3, D-HC-41; docs/hillclimb/rederive/RT3/applied.csv), which supersedes the link"
+west.battery.stock_months,phase 7 B.4,bounding,P3S-063;P3S-065,1|2.5|12,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.battery.sub_end_yr,phase 7 B.4,bounding,P3S-067;P3S-064,2028|2029|2033,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.electronics.stock_months,phase 7 B.4,bounding,B10-069;B10-094;B17-069;P4S-042,0.5|2|6,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.electronics.sub_cover,phase 7 B.4,bounding,B10-073;B10-083;B10-091;B10-098;P4S-028;P4S-065,0|0.05|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RW2R, D-HC-41; docs/hillclimb/rederive/W2R/applied.csv), which supersedes the link"
+west.transformer.dc_share,phase 7 B.4,bounding,B11-051,0.05|0.15|0.4,applied: bounding (covers_evidence)
+west.dy_magnet.dc_share,phase 7 B.4,bounding,B11-047;P4S-063,0.001|0.005|0.1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.dy_magnet.resp_lag_q,phase 7 B.4,bounding,B11-029;B11-028,1|3|16,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.battery.dc_share,phase 7 B.4,bounding,B11-049,0.02|0.12|0.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.gallium.dc_share,phase 7 B.4,bounding,B11-048,0.02|0.1|0.3,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.tungsten.design_lag_q,phase 7 B.4,bounding,B10-143,4|8|20,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.yttrium.pre_cut,phase 7 B.4,bounding,P4S-011;P4S-013,0.3|0.45|0.95,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.use_share,phase 7 B.4,bounding,B9-013,0.6|0.95|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.faraday.japan_share,phase 7 B.4,bounding,B3-023,0.3|0.6|0.9,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.slack.priority,phase 7 B.4,bounding,B11-044;B11-045,0|0.5|0.95,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+node.JP.faraday.share,phase 7 B.4,bounding,B3-023,0.3|0.6|0.9,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+node.SEA.electronics.upstream,phase 7 B.4,bounding,B11-026;B10-076,0.3|0.55|0.8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.optics_module.china_share,phase 7 B.4,bounding,B10-001;B10-002,0.3|0.55|0.7,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RRT5, D-HC-41; docs/hillclimb/rederive/RT5/applied.csv), which supersedes the link"
+west.optics_module.design_lag_q,phase 7 B.4,bounding,B10-009,4|8|20,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.hf.resp_lag_q,phase 7 B.4,bounding,B10-126,2|6|12,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.hf.soften_full_q,phase 7 B.4,bounding,B10-126;B10-125,2|8|16,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.nd_magnet.dc_share,phase 7 B.4,bounding,B11-047;P4S-063,0.002|0.01|0.1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+svc.scanner.lens.drift_q,phase 7 B.4,adopted,B13b_subsystems-003.1;B13b_subsystems-004.1;B13b_subsystems-005.1;B13b_subsystems-006.1,0|0.025|0.11,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.stages.drift_q,phase 7 B.4,adopted,B13b_subsystems-007.1;B13b_subsystems-008.1;B13b_subsystems-009.1,0|0.025|0.1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.calibration.drift_q,phase 7 B.4,adopted,B13b_subsystems-015.1;B13b_subsystems-016.1;B13b_subsystems-017.1,0|0.025|0.12,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.lens.recal,phase 7 B.4,widened,B13b_subsystems-003.2;B13b_subsystems-004.2;B13b_subsystems-005.2;B13b_subsystems-006.2;B13c-017,0.31|0.62|0.93,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+track.A_ramp_q,phase 7 B.4,adopted,B12-042,4|12|32,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.resist.cover_scale,phase 7 B.4,adopted,B12-062;B12-079,0.15|0.33|0.75,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RRST, D-HC-41; docs/hillclimb/rederive/RST/applied.csv), which supersedes the link"
+retal.R1.acute_relief,phase 7 B.4,adopted,B3-007;B3-008,0|0.4|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RSC, D-HC-41; docs/hillclimb/rederive/SC/applied.csv), which supersedes the link"
+svc.scanner.light_source.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.bandwidth.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.lens.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.stages.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.sensors.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.immersion.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.handling.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.calibration.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.diagnostics.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.etch.chamber.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+svc.etch.rf.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+svc.etch.software.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+svc.tsv.profile.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RFL, D-HC-41; docs/hillclimb/rederive/FL/applied.csv), which supersedes the link"
+svc.bond.alignment.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+svc.hbm_other.process.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+svc.scanner_q1.light_source.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.bandwidth.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.dose.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.lens_ageing.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.lens_heating_up.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.lens_heating.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.welle_up.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.welle.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.grid.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.table.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.clamp.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.reticle.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.level.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.alignment.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.immersion_up.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.immersion.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.handling.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.setup_up.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.setup.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.matching_up.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.matching.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner_q1.diagnostics.dev,phase 7 B.4,adopted,B13c-026;B13c-025,0.5|1|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+conv.rent_stock0,phase 7 B.4,informed,Q6-1-028,0|0.2|0.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RRENTF, D-HC-41; docs/hillclimb/rederive/RENTF/applied.csv), which supersedes the link"
+etch.M0_rel,phase 7 B.4,informed,B20-004,0.3|1|2,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+etch.sic_ring.lever,phase 7 B.4,informed,P1S-053;B12-070,|JP|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+etch.sic_ring.dom_share0,phase 7 B.4,informed,B12-071;P1S-060,0|0.02|0.1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+etch.esc.r,phase 7 B.4,informed,P1A-049;P1S-008,0|0.7|0.9,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+etch.esc.dom_share_end,phase 7 B.4,informed,P1A-039;P1A-008,0|0.1|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+etch.rf_gen.mean_yr,phase 7 B.4,informed,P1A-057,1|3|6,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+service.etch.cover_max,phase 7 B.4,informed,B13b-002;B13b-005,|1|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+service.hbm.cover_growth_q,phase 7 B.4,informed,B13b-005,0|0.03|0.1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RFL, D-HC-41; docs/hillclimb/rederive/FL/applied.csv), which supersedes the link"
+service.hbm.cover_max,phase 7 B.4,informed,B13b-003,|1|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RFL, D-HC-41; docs/hillclimb/rederive/FL/applied.csv), which supersedes the link"
+service.local_cover,phase 7 B.4,informed,B18-017;W3-067,0|0.3|0.9,"held: linked here first; the census then corrected its evidence and C.1 carried the correction into the derivation (B18-017-c1; validation/census/parameter_effects.csv), which supersedes the link"
+litho_cn.vintage.2026,phase 7 B.4,informed,B14-017,|58|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.severity.scanner,phase 7 B.4,informed,B13c-025,0|1|3.3,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RMK, D-HC-41; docs/hillclimb/rederive/MK/applied.csv), which supersedes the link"
+svc.severity.process,phase 7 B.4,informed,B13c-027,0|1|3.3,"held: linked here first; the census then corrected its evidence and C.1 carried the correction into the derivation (B13c-027-c1; validation/census/parameter_effects.csv), which supersedes the link"
+hbm_tsv.chamber_kit.mean_yr,phase 7 B.4,informed,P1A-049,0.8333|1.5|2.7,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+hbm_tsv.chamber_kit.r,phase 7 B.4,informed,P1A-049,0|0.5|0.9,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+hbm_tsv.service_loss,phase 7 B.4,informed,B13-003;B5-003,0.05|0.3|0.95,"held: linked here first; the census then corrected its evidence and C.1 carried the correction into the derivation (B13-003-c1, B5-003-c1; validation/census/parameter_effects.csv), which supersedes the link"
+hbm_depo.service_loss,phase 7 B.4,informed,B13-003;B5-003,0.05|0.3|0.95,"held: linked here first; the census then corrected its evidence and C.1 carried the correction into the derivation (B13-003-c1, B5-003-c1; validation/census/parameter_effects.csv), which supersedes the link"
+hbm_tsv.service_tau_q,phase 7 B.4,informed,B13-004;B5-004;B13-002;B5-002,1|11|80,"held: linked here first; the census then corrected its evidence and C.1 carried the correction into the derivation (B13-002-c1; validation/census/parameter_effects.csv), which supersedes the link"
+hbm_depo.service_tau_q,phase 7 B.4,informed,B13-004;B5-004;B13-002;B5-002,1|11|80,"held: linked here first; the census then corrected its evidence and C.1 carried the correction into the derivation (B13-002-c1; validation/census/parameter_effects.csv), which supersedes the link"
+hbm_bond.service_tau_q,phase 7 B.4,informed,B13-004;B5-004;B13-002;B5-002,1|11|80,"held: linked here first; the census then corrected its evidence and C.1 carried the correction into the derivation (B13-002-c1; validation/census/parameter_effects.csv), which supersedes the link"
+hbm_thin.service_tau_q,phase 7 B.4,informed,B13-004;B5-004;B13-002;B5-002,1|11|80,"held: linked here first; the census then corrected its evidence and C.1 carried the correction into the derivation (B13-002-c1; validation/census/parameter_effects.csv), which supersedes the link"
+hbm_metro.service_tau_q,phase 7 B.4,informed,B13-004;B5-004;B13-002;B5-002,1|11|80,"held: linked here first; the census then corrected its evidence and C.1 carried the correction into the derivation (B13-002-c1; validation/census/parameter_effects.csv), which supersedes the link"
+hbm_depo.us_vendor_share,phase 7 B.4,informed,B12-006;B12-007;B21-006;B21-007,0.8|0.87|0.95,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+mem.alt_share_max,phase 7 B.4,informed,B6-011;B6-010,0.3|1|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHBL, D-HC-41; docs/hillclimb/rederive/HBL/applied.csv), which supersedes the link"
+litho.N_W0,phase 7 B.4,informed,B17-023;P2S-001;B14-017,325|390|445,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.light_src.r,phase 7 B.4,informed,P2S-068;P2S-021,0|0.3|0.95,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.light_src.dom_share_end,phase 7 B.4,informed,P2A-033,0|0|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.stage_optics.lever,phase 7 B.4,informed,B17-049;B17-051,|NL|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.gen_spares.lever,phase 7 B.4,informed,B17-055;B17-056;B17-057,|NL|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.alpha_tool,phase 7 B.4,informed,P2A-016;P2A-040,0|0.05|0.3,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.vintage.2026,phase 7 B.4,informed,TRADE-A3-008;B14-017,|47|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.dom_jp_part.fleet_share,phase 7 B.4,informed,P2A-016;P2A-040,0|0.5|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.covered_share,phase 7 B.4,informed,P2S-001;B14-006,0.3|0.8|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+track.service_loss,phase 7 B.4,informed,B13-003;B5-003;B12-039;B12-082,0.05|0.3|0.6,"held: linked here first; the census then corrected its evidence and C.1 carried the correction into the derivation (B13-003-c1, B5-003-c1; validation/census/parameter_effects.csv), which supersedes the link"
+track.service_tau_q,phase 7 B.4,informed,B13-004;B5-004,1|11|20,applied: informed (judgement kept)
+litho.resist.lever,phase 7 B.4,informed,B12-084,|JPX|,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RRT19, D-HC-41; docs/hillclimb/rederive/RT19/applied.csv), which supersedes the link"
+litho.resist.delta_q,phase 7 B.4,informed,B12-063,4|10|36,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RRST, D-HC-41; docs/hillclimb/rederive/RST/applied.csv), which supersedes the link"
+litho.resist.dom_end_yr,phase 7 B.4,informed,B12-063,2029|2031|2036,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RRST, D-HC-41; docs/hillclimb/rederive/RST/applied.csv), which supersedes the link"
+scenario.cut_start_q,phase 7 B.4,informed,TEXT_DIFF-001.5;TEXT_DIFF-003.5,-0.49|2|5.49,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RSC, D-HC-41; docs/hillclimb/rederive/SC/applied.csv), which supersedes the link"
+scenario.service_denial,phase 7 B.4,informed,P2S-048;TEXT_DIFF-003.1,0|0.5|1,"held: linked here first; QA's quote pass then corrected its evidence (quotes, grades and notes, values unchanged) and the census rule carried the correction into the derivation (P2S-048-g1, TEXT_DIFF-003.1-q1; D-HC-46), which supersedes the link"
+scenario.service_denial.presumption,phase 7 B.4,informed,TEXT_DIFF-002.1,0.5|0.9|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RSC, D-HC-41; docs/hillclimb/rederive/SC/applied.csv), which supersedes the link"
+scenario.impose_lag_q,phase 7 B.4,informed,TEXT_DIFF-001.5;TEXT_DIFF-004.5,0|1|6,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RSC, D-HC-41; docs/hillclimb/rederive/SC/applied.csv), which supersedes the link"
+node.soften_full_q,phase 7 B.4,informed,B11-031;B11-032;B11-033,12|28|40,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.battery.sub_cover,phase 7 B.4,informed,P3S-066;P3S-067;P3A-018;P3S-054;P3A-055,0|0.55|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.goes.sub_cover,phase 7 B.4,informed,P3S-028;P3S-026,0|0.5|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.dy_magnet.sub_cover,phase 7 B.4,informed,P4S-062;B11-034,0|0.5|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.electronics.china_share,phase 7 B.4,informed,P4S-057;P4S-059;P4S-060;TD-019;TD-012;B10-068,0.15|0.45|0.8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RRT5, D-HC-41; docs/hillclimb/rederive/RT5/applied.csv), which supersedes the link"
+west.src.gas.share,phase 7 B.4,informed,P3A-020,0.1|0.3|0.6,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.pv.china_share,phase 7 B.4,informed,B10-109,0.01|0.5|0.9,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.inp.supply_growth,phase 7 B.4,informed,P4A-018,0.03|0.08|0.15,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.gallium.sub_cover,phase 7 B.4,informed,P4A-009;P4A-048;B11-031;B11-030,0|0.5|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.faraday.china_share,phase 7 B.4,informed,P4S-050;B11-016,0|0.6|0.95,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.faraday.pre_cut,phase 7 B.4,informed,P4S-013;P4S-011,0|0.4|0.9,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.faraday.reroute,phase 7 B.4,informed,P4S-020;P4A-040;P4A-060;P4S-051,0|0.2|0.8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.goes.supply_own,phase 7 B.4,informed,P3A-027;P3S-026;P3S-040,0.65|0.9|1.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.battery.supply_own,phase 7 B.4,informed,P3S-067,0.8|1.5|3,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.electronics.supply_own,phase 7 B.4,informed,P4S-042,0.45|0.7|1.2,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.electronics.spare_china,phase 7 B.4,informed,P4S-030;P4S-032;P4S-031,0|0.3|0.8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.electronics.reroute,phase 7 B.4,informed,TD-020,0|0.4|0.8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.idle_usable,phase 7 B.4,informed,B13-009,0|0.3|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.transformer.stock_own,phase 7 B.4,informed,P3S-010;P3A-013,0|0.5|3,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.gate_late_share,phase 7 B.4,informed,B9-003,0|0.2|1,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+node.EU.dy_magnet.share,phase 7 B.4,informed,B10-041;P4A-061,0.05|0.15|0.3,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+node.JP.germanium.upstream,phase 7 B.4,informed,B11-018,0.1|0.3|0.75,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.optics_module.stock_months,phase 7 B.4,informed,B10-004,1|2|4,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.optics_module.soften_full_q,phase 7 B.4,informed,B10-007,8|12|20,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.nd_magnet.china_share,phase 7 B.4,informed,B10-032,0.05|0.35|0.8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+west.nd_magnet.soften_full_q,phase 7 B.4,informed,B3-002;B3-001,6|28|60,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RMGR, D-HC-41; docs/hillclimb/rederive/MGR/applied.csv), which supersedes the link"
+ymtc.us_share,phase 7 B.4,informed,P1S-039;B12-028,0.4|0.6|0.8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RFL, D-HC-41; docs/hillclimb/rederive/FL/applied.csv), which supersedes the link"
+svc.scanner.bandwidth.node_x,phase 7 B.4,adopted,B13b_subsystems-002.4;B13b-016;B13c-020,1.5|3.0|7.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.lens.node_x,phase 7 B.4,adopted,B13b_subsystems-003.4;B13b_subsystems-004.4;B13b_subsystems-005.4;B13b_subsystems-006.4;B13b_subsystems-003.1;B13b_subsystems-004.1;B13b_subsystems-005.1;B13b_subsystems-006.1;B13b-016;B13c-021,1.7|3.4|8.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.stages.node_x,phase 7 B.4,adopted,B13b_subsystems-007.4;B13b_subsystems-008.4;B13b_subsystems-009.4;B13b_subsystems-007.1;B13b_subsystems-008.1;B13b_subsystems-009.1;B13b-016;B13c-022,1.7|3.4|8.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.sensors.node_x,phase 7 B.4,adopted,B13b_subsystems-010.4;B13b_subsystems-011.4;B13b_subsystems-010.1;B13b_subsystems-011.1;B13b-016;B13c-023,1.8|3.5|8.8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.scanner.calibration.node_x,phase 7 B.4,adopted,B13b_subsystems-015.4;B13b_subsystems-016.4;B13b_subsystems-017.4;B13b_subsystems-015.1;B13b_subsystems-016.1;B13b_subsystems-017.1;B13b-016;B13c-024,2.3|4.6|11.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+svc.etch.chamber.node_x,phase 7 B.4,adopted,B13b_subsystems-019.4;B13b-016,1.2|2.5|6.2,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+svc.bond.alignment.node_x,phase 7 B.4,adopted,B13b_subsystems-023.4;B13b-016,1.0|1.5|3.8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+smic.jp_eff,phase 7 B.4,adopted,B17-032,0|0.1|0.8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RFL, D-HC-41; docs/hillclimb/rederive/FL/applied.csv), which supersedes the link"
+etch.A_ramp_q,phase 7 B.4,bounding,Q7-C-084;Q7-C-082,4|10|16,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+etch.qual_lag_q,phase 7 B.4,bounding,Q3-I-052,0.67|3|8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+etch.sic_ring.mean_yr,phase 7 B.4,bounding,P1A-017,0.03333|0.06|0.108,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+surge.window_q,phase 7 B.4,bounding,TEXT_DIFF-001.5;P1S-026,0.5|2|4,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RSTK, D-HC-41; docs/hillclimb/rederive/STK/applied.csv), which supersedes the link"
+hbm_thin.wheel_blade.cover_scale,phase 7 B.4,widened,B12-076,0.1|1|3,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RHB, D-HC-41; docs/hillclimb/rederive/HB/applied.csv), which supersedes the link"
+litho.A_start,phase 7 B.4,widened,P2A-015;P2S-017;P2S-020,0.5|1.25|3,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.A_end,phase 7 B.4,widened,P2A-015;P2S-017,2|5|12,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+west.outbid_lag_q,phase 7 B.4,bounding,P3A-013;P4S-042,0|4|12,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+etch.A_rel_start,phase 7 B.4,bounding,P1A-038;Q7-C-082,0.15|0.5|1.2,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RCN2, D-HC-41; docs/hillclimb/rederive/CN2/applied.csv), which supersedes the link"
+etch.A_rel_end,phase 7 B.4,bounding,Q7-C-084;Q7-C-082;P1S-049,0.3|1.0|2.5,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+etch.delta_tool_q,phase 7 B.4,bounding,Q3-I-080,3|6|10,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RET, D-HC-41; docs/hillclimb/rederive/ET/applied.csv), which supersedes the link"
+litho.tau_D_rel,phase 7 B.4,bounding,P2S-019;P2A-016;Q3-D-051,0.1|0.4|0.65,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.qual_lag_q,phase 7 B.4,bounding,P2A-017;P2S-019,3|6|12,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+litho.delta_tool_q,phase 7 B.4,bounding,P2S-019;P2A-017,6|12|20,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+track.A_rel_start,phase 7 B.4,widened,B12-041,0.03|0.09|0.2,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RLI, D-HC-41; docs/hillclimb/rederive/LI/applied.csv), which supersedes the link"
+west.transformer.supply_growth,phase 7 B.4,widened,TD-010,0.02|0.05|0.07,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.goes.china_share,phase 7 B.4,bounding,TD-014;TD-010;P3S-060;P3S-042;P3S-001,0.05|0.16|0.35,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.transformer.resp_lag_q,phase 7 B.4,bounding,P3A-060;P3A-010;P3S-031,4|8|20,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+west.transformer.supply_own,phase 7 B.4,bounding,P3S-011;P3A-012;P3A-013,0.65|0.85|1.05,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWP, D-HC-41; docs/hillclimb/rederive/WP/applied.csv), which supersedes the link"
+node.EU.gallium.share,phase 7 B.4,bounding,TD-018,0.1|0.3|0.6,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+node.KR.battery.share,phase 7 B.4,bounding,P3A-016;P3A-055,0.3|0.6|0.8,"held: linked here first; the corpus re-derivation then reviewed the derivation (block RWM, D-HC-41; docs/hillclimb/rederive/WM/applied.csv), which supersedes the link"
+idle.hbm.share,phase 7 B.4,bounding,Q3-I-035,0|0|0.1,"not applied: scope differs: Q3-I-035 (A) says CXMT as a whole had no significant idle fixed assets; that does not bound the idle share of the HBM back end, and an A-grade bounding would overstate it"
+west.tungsten.japan_share,phase 7 B.4,widened,B3-021;B10-140;B18-027,0.2|0.5|0.8,"not applied: denominator differs: B3-021 is Japan's share of world high-end WF6 (0.25), the row its share of supply to Western fabs, which B18-027 (0.5 of the non-Chinese supply) and Korea's 80% from Japan put higher; a fix candidate like node.JP.tungsten.share"
+west.inp.japan_share,phase 7 B.4,widened,B3-022,0.2|0.5|0.8,"not applied: denominator differs: B3-022 is Japan's share of world InP substrates (AXT's China-made output included), the row its share of supply to the West; a fix candidate like node.JP.inp.share"
+west.germanium.sub_cover,phase 7 B.4,informed,P4A-048;P4A-009,0|0.5|1,"held: FIX-010 (docs/reorg/FIX_LOG.md): its citations corrected to its own material, which supersedes the informed link"
+smic.nl_eff,phase 7 B.4,informed,B17-029;B17-030,0|0.1|0.2,"held: FIX-011 (docs/reorg/FIX_LOG.md): widened to contain the A-grade evidence, which supersedes the informed link"
+west.optics_module.design_out,phase 7 B.4,informed,B10-010;B10-009,0|0|0.5,"held: FIX-013 (docs/reorg/FIX_LOG.md): widened to cover B10-010 (bounding), which supersedes the informed link"
+west.hf.china_share,phase 7 B.4,informed,B10-119;B10-118;B10-122;B10-120,0.48|0.8|0.95,"held: FIX-011 (docs/reorg/FIX_LOG.md): widened to contain Korea's measured 0.48 (bounding), which supersedes the informed link"
+node.JP.hf.upstream,phase 7 B.4,informed,B10-118,0.75|0.95|1,"held: FIX-011 (docs/reorg/FIX_LOG.md): widened to contain B10-118's 0.75 (bounding), which supersedes the informed link"
+conv.rho,phase 7 B.4,bounding,Q4-P14;Q4-P13,0.01|0.03|0.083,"held: proposed in evidence/tables/proposals.csv (Q4-P15), which B.1 acts on"
+conv.N_Z0_quarters,phase 7 B.4,bounding,Q4-P02;Q4-P03,5|14.2|40,"held: proposed in evidence/tables/proposals.csv (Q4-P02), which B.1 acts on"
+conv.keep_share,phase 7 B.4,informed,Q4-3-006;Q4-3-026;Q4-D-004,0|0.25|0.6,"held: proposed in evidence/tables/proposals.csv (Q4-P16), which B.1 acts on"
+conv.life_max_q,phase 7 B.4,bounding,Q4-3-006;Q4-3-026;Q4-3-035;Q4-3-020,35|40|60,"held: proposed in evidence/tables/proposals.csv (Q4-P17), which B.1 acts on"
+conv.stock_growth_q,phase 7 B.4,bounding,Q4-P12,0|0.17|0.3,"held: proposed in evidence/tables/proposals.csv (Q4-P12), which B.1 acts on"
+nonfab.rented.reach,phase 7 B.4,bounding,B9b-022;Q6-P05,0|0.05|0.2,"held: proposed in evidence/tables/proposals.csv (Q6-P05), which B.1 acts on"
+etch.headroom,phase 7 B.4,bounding,B14-024;B14-027,0.45|0.75|1.6,held: fix candidate: the central 1.1 is kept above B14-024's 0.75 against the B-grade direction that etch binds at SMIC's advanced lines (headroom below 1); also proposed (Q3-P10)
+fleet.logic.ai_fab_share,phase 7 B.4,widened,B14-001;B14-003,0.18|0.33|0.53,"held: proposed in evidence/tables/proposals.csv (Q3-P01), which B.1 acts on"
+fleet.hbm.ai_fab_share,phase 7 B.4,widened,B14-021,0.15|0.85|1,"held: proposed in evidence/tables/proposals.csv (Q3-P03, Q7-P64), which B.1 acts on"
+realloc.mix.reach,phase 7 B.4,informed,B15-001,0.3|0.8|1.0,"held: proposed in evidence/tables/proposals.csv (Q3-P14), which B.1 acts on"
+realloc.mix.lag_q,phase 7 B.4,bounding,Q3-P12,0|0|4,"held: proposed in evidence/tables/proposals.csv (Q3-P12), which B.1 acts on"
+realloc.mix.ramp_q,phase 7 B.4,widened,Q3-P13,0|2|6,"held: proposed in evidence/tables/proposals.csv (Q3-P13), which B.1 acts on"
+realloc.parts.reach,phase 7 B.4,widened,B15-004,0.3|0.7|1,"held: proposed in evidence/tables/proposals.csv (Q3-P19), which B.1 acts on"
+realloc.tools.lag_q,phase 7 B.4,adopted,B15-019,1|3|8,"held: proposed in evidence/tables/proposals.csv (Q3-P30), which B.1 acts on"
+ally.leakage.NL,phase 7 B.4,widened,B17-027;B17-026,0.6|1|1,"held: fix candidate (a scenario construct): the central 0.45 is the ban-with-grandfather case; the A-grade licensing record (B17-029, 0.88) and servicing (B17-031, 1.0) sit at or above the high"
+ally.cert_q,phase 7 B.4,informed,B17-036;B17-037;B17-038,0|1|4.9,"held: fix candidate: contradicts its A/B evidence; B17-036 and B17-037 (A) and B17-038 (B) put the allied lags at 1.3-4.9 quarters (central 3.6), above the central 1 and the high 4"
+fold.relief_service,phase 7 B.4,adopted,B18-024;Q5-P16;Q5-P19,0.2|0.6|1.0,"held: proposed in evidence/tables/proposals.csv (Q5-P15), which B.1 acts on"
+fold.retal_relief,phase 7 B.4,informed,B3-026,0.3|0.7|1.0,"held: fix candidate: the low 0.3 excludes B3-026 (A, 0|0.6|1): a concession can return none of the flow; concession.retal_relief uses B3-026 as it stands; also proposed (Q5-P20)"
+fold.cert_extra_q,phase 7 B.4,adopted,Q5-P22,0|1|4,"held: proposed in evidence/tables/proposals.csv (Q5-P21), which B.1 acts on"
+nonfab.licensed.fill_prob,phase 7 B.4,informed,Q6-P10,0.03|0.12|0.7,"held: proposed in evidence/tables/proposals.csv (Q6-P10), which B.1 acts on"
+nonfab.licensed.share_ration,phase 7 B.4,informed,Q6-P11;B9b-001;Q6-2-038,0.002|0.03|0.15,"held: proposed in evidence/tables/proposals.csv (Q6-P11), which B.1 acts on"
+nonfab.licensed.share_fill,phase 7 B.4,informed,Q6-P12;B9b-001,0.1|0.4|0.83,"held: proposed in evidence/tables/proposals.csv (Q6-P12), which B.1 acts on"
+concession.licensed_add_ration,phase 7 B.4,informed,Q6-P22;B9b-009,0|0.02|0.07,"held: proposed in evidence/tables/proposals.csv (Q5-P45, Q6-P22), which B.1 acts on"
+concession.licensed_add_fill,phase 7 B.4,informed,B9b-009,0|0.1|0.4,"held: proposed in evidence/tables/proposals.csv (Q5-P46, Q6-P24), which B.1 acts on"
+idle.logic.share,phase 7 B.4,widened,B18-007;B14-029,0|0.2|0.55,"held: proposed in evidence/tables/proposals.csv (Q3-P08), which B.1 acts on"
+allyfold.NL.solo_prob,phase 7 B.4,informed,B19-009,0.02|0.1|0.35,"held: proposed in evidence/tables/proposals.csv (Q5-P29), which B.1 acts on"
+fleet.logic.ai_inflow_share,phase 7 B.4,bounding,B20-011,0.11|0.22|0.35,"held: proposed in evidence/tables/proposals.csv (Q3-P06), which B.1 acts on"
+hbm.headroom,phase 7 B.4,widened,B14-028,0.15|0.6|1.6,"held: proposed in evidence/tables/proposals.csv (Q7-P26), which B.1 acts on"
+hbm_bond.N_W0,phase 7 B.4,informed,Q7-P03,6|25|90,"held: proposed in evidence/tables/proposals.csv (Q7-P03), which B.1 acts on"
+hbm_bond.A_rel_start,phase 7 B.4,informed,Q7-P28;B21-041,0|0.02|0.3,"held: proposed in evidence/tables/proposals.csv (Q7-P28), which B.1 acts on"
+hbm_bond.A_rel_end,phase 7 B.4,informed,Q7-P29,0.05|0.3|1,"held: proposed in evidence/tables/proposals.csv (Q7-P29), which B.1 acts on"
+hbm_bond.alpha_tool,phase 7 B.4,bounding,Q7-P30,0|0.6|1,"held: proposed in evidence/tables/proposals.csv (Q7-P30), which B.1 acts on"
+hbm_bond.delta_tool_q,phase 7 B.4,bounding,Q7-P31,2|8|16,"held: proposed in evidence/tables/proposals.csv (Q7-P31), which B.1 acts on"
+hbm_bond.qual_lag_q,phase 7 B.4,bounding,Q7-P32;B21-043,1|6|12,"held: proposed in evidence/tables/proposals.csv (Q7-P32), which B.1 acts on"
+hbm_depo.N_W0,phase 7 B.4,informed,Q7-P07,3|8|20,"held: proposed in evidence/tables/proposals.csv (Q7-P07), which B.1 acts on"
+hbm_depo.A_rel_start,phase 7 B.4,informed,Q7-P43,0.06667|0.35|0.8,"held: proposed in evidence/tables/proposals.csv (Q7-P43), which B.1 acts on"
+hbm_depo.A_rel_end,phase 7 B.4,informed,Q7-P44,0.1667|1|3,"held: proposed in evidence/tables/proposals.csv (Q7-P44), which B.1 acts on"
+hbm_depo.alpha_tool,phase 7 B.4,bounding,Q7-P45,0|0.9|1,"held: proposed in evidence/tables/proposals.csv (Q7-P45), which B.1 acts on"
+hbm_depo.delta_tool_q,phase 7 B.4,informed,Q7-P46,2|5|10,"held: proposed in evidence/tables/proposals.csv (Q7-P46), which B.1 acts on"
+hbm_depo.qual_lag_q,phase 7 B.4,bounding,Q3-I-052;B21-044,1|4|8,"held: proposed in evidence/tables/proposals.csv (Q7-P47), which B.1 acts on"
+hbm_metro.N_W0,phase 7 B.4,informed,Q7-P05,20|90|580,"held: proposed in evidence/tables/proposals.csv (Q7-P05), which B.1 acts on"
+hbm_metro.A_rel_start,phase 7 B.4,adopted,B21-042;Q7-P48,0.03333|0.1|0.3,"held: proposed in evidence/tables/proposals.csv (Q7-P48), which B.1 acts on"
+hbm_metro.alpha_tool,phase 7 B.4,bounding,Q7-P50;Q7-C-082,0|0.6|1,"held: proposed in evidence/tables/proposals.csv (Q7-P50), which B.1 acts on"
+hbm_metro.delta_tool_q,phase 7 B.4,bounding,Q7-P51,2|8|16,"held: proposed in evidence/tables/proposals.csv (Q7-P51), which B.1 acts on"
+hbm_metro.qual_lag_q,phase 7 B.4,bounding,Q7-P52;B21-043,1|6|12,"held: proposed in evidence/tables/proposals.csv (Q7-P52), which B.1 acts on"
+hbm_thin.N_W0,phase 7 B.4,informed,Q7-P04,1|5|20,"held: proposed in evidence/tables/proposals.csv (Q7-P04), which B.1 acts on"
+hbm_thin.A_rel_start,phase 7 B.4,informed,Q7-P33;B21-040,0.03|0.05|0.3,"held: proposed in evidence/tables/proposals.csv (Q7-P33), which B.1 acts on"
+hbm_thin.A_rel_end,phase 7 B.4,informed,Q7-P34,0.1|0.4|1.5,"held: proposed in evidence/tables/proposals.csv (Q7-P34), which B.1 acts on"
+hbm_thin.alpha_tool,phase 7 B.4,bounding,Q7-P35,0|0.85|1,"held: proposed in evidence/tables/proposals.csv (Q7-P35), which B.1 acts on"
+hbm_thin.delta_tool_q,phase 7 B.4,widened,Q7-P36,2|6|16,"held: proposed in evidence/tables/proposals.csv (Q7-P36), which B.1 acts on"
+hbm_thin.qual_lag_q,phase 7 B.4,bounding,Q7-P37;B21-043,1|6|12,"held: proposed in evidence/tables/proposals.csv (Q7-P37), which B.1 acts on"
+hbm_tsv.N_W0,phase 7 B.4,informed,Q7-P06,1|4|15,"held: proposed in evidence/tables/proposals.csv (Q7-P06), which B.1 acts on"
+hbm_tsv.A_rel_start,phase 7 B.4,informed,Q7-P38;B21-039,0.06667|0.4|1,"held: proposed in evidence/tables/proposals.csv (Q7-P38), which B.1 acts on"
+hbm_tsv.A_rel_end,phase 7 B.4,informed,Q7-P39,0.1667|1|3,"held: proposed in evidence/tables/proposals.csv (Q7-P39), which B.1 acts on"
+hbm_tsv.alpha_tool,phase 7 B.4,bounding,Q7-P40,0|0.9|1,"held: proposed in evidence/tables/proposals.csv (Q7-P40), which B.1 acts on"
+hbm_tsv.delta_tool_q,phase 7 B.4,informed,Q7-P41,2|4|10,"held: proposed in evidence/tables/proposals.csv (Q7-P41), which B.1 acts on"
+hbm_tsv.qual_lag_q,phase 7 B.4,bounding,Q7-P42;B21-044;Q3-I-052,1|3|8,"held: proposed in evidence/tables/proposals.csv (Q7-P42), which B.1 acts on"
+hbm_tsv.us_vendor_share,phase 7 B.4,informed,B21-001;B21-002;B21-005,|1|,"held: fix candidate: fixed at 1, though the row asks for a range once a source gives the HBM lines' vendor mix; B21 is that source and puts the US share near 0.77"
+hbm.pre_cut.US,phase 7 B.4,bounding,Q7-P58;B5-016,0|0.7|1,"held: proposed in evidence/tables/proposals.csv (Q7-P58), which B.1 acts on"
+fleet.logic.ai_hbm_share,phase 7 B.4,bounding,Q3-P04;B14-002;B14-003,0.3|0.5|0.65,"held: proposed in evidence/tables/proposals.csv (Q3-P04), which B.1 acts on"
+allyfold.NL.solo_prob_fold,phase 7 B.4,informed,B19-001;B19-009;B19_episodes-001.3,0.2|0.55|0.9,"held: proposed in evidence/tables/proposals.csv (Q5-P31), which B.1 acts on"
+allyfold.NL.solo_after_us_q,phase 7 B.4,widened,B19_episodes-001.2;B19-003,0.05|0.1|1,"held: proposed in evidence/tables/proposals.csv (Q5-P32), which B.1 acts on"
+scenario.service_denial.aligned,phase 7 B.4,bounding,B17-040;TEXT_DIFF-001.2,0|0.25|1,held: fix candidate (a scenario construct): the central 0.5 sits at B17-040's high; B17-040 (B) records Dutch and Japanese servicing denial of about 0
+concession.q,phase 7 B.4,informed,Q5-P35;B3_episodes-001.6;B3_episodes-003.6;B3_episodes-005.6;B18-023,0.25|1|12,"held: fix candidate: departs from the record; B18-023 (B) dates three concessions within a quarter and Q5-P35 proposes 0.25|1|6, below the low of 1 quarter; also proposed (Q5-P35)"
+concession.relief_goods,phase 7 B.4,informed,Q5-P37;Q5-P40,0|0.3|1,"held: proposed in evidence/tables/proposals.csv (Q5-P36), which B.1 acts on"
+concession.relief_service,phase 7 B.4,informed,Q5-P42;Q5-P43,0|0.3|1,"held: proposed in evidence/tables/proposals.csv (Q5-P41), which B.1 acts on"
+concession.licensed_ramp_q,phase 7 B.4,adopted,B9b-009,|4|,"held: proposed in evidence/tables/proposals.csv (Q5-P47), which B.1 acts on"
+west.battery.china_share,phase 7 B.4,bounding,B10-057;P3S-016;TD-013,0.25|0.45|0.9,held: fix candidate: the central 0.65 is China's share of US import tonnage used as a share of supply; B10-057 (A) gives a direct share of 0.39|0.5|0.69 and the row's own arithmetic 0.45
+west.inp.sub_cover,phase 7 B.4,informed,P4A-018;P4A-009;P4A-048,0|0.2|1,"held: fix candidate: the row cites P4A-009 and P4A-048, gallium and germanium rows; the InP row is P4A-018"
+node.JP.tungsten.share,phase 7 B.4,informed,B18-027;B3-021,0.2|0.5|0.8,"held: fix candidate: defined as Japan's share of the West's non-Chinese supply but copies a world share (B3-021, 0.25); the matching row B18-027 gives 0.5"
+node.JP.inp.share,phase 7 B.4,informed,B3-022,0.2|0.8|1,held: fix candidate: defined as Japan's share of non-Chinese InP substrates but copies the world share (B3-022)
+west.nd_magnet.origin_share,phase 7 B.4,informed,B10-032;TD-017,0.6|0.85|0.95,"held: fix candidate: the central 0.75 and high 0.9 lie below B10-032 (A, 0.67|0.85|0.95) and TD-017 (A, 89% of US sintered-NdFeB imports), which the row cites"
+node.JP.hf.share,phase 7 B.4,widened,B10-130,0.3|0.6|0.9,held: fix candidate: B10-130 is a world share; the row is a share of non-Chinese high-purity HF
+smic.litho.headroom,phase 7 B.4,bounding,B14-026;B14-025,1.3|1.8|2.3,"held: proposed in evidence/tables/proposals.csv (Q3-P11), which B.1 acts on"

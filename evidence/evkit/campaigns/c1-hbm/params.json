@@ -1,0 +1,18 @@
+{
+ "hbm.bond.share_us": {"definition": "Share of China's HBM die-bonding (thermocompression bonder) installed base from US vendors (Kulicke & Soffa), cut with the US lever.",
+   "keywords": ["Kulicke", "K&S", "APAMA", "thermo-?compression bond", "TCB", "Hanmi", "ASMPT", "84864029", "键合机", "热压键合"]},
+ "hbm_tsv.M0_rel": {"definition": "China's HBM TSV-etch tool imports per quarter per installed TSV tool, relative to the same rate for immersion scanners (litho.M0/litho.N_W0): relative fleet growth of HBM TSV etch versus logic lithography.",
+   "keywords": ["TSV", "硅通孔", "HBM capacity", "wafers per month", "CXMT.{0,40}HBM", "长鑫.{0,20}HBM", "Syndion", "深硅刻蚀"]},
+ "hbm_bond.tau_D_rel": {"definition": "Production throughput (good stacks per hour x availability x yield) of a domestic Chinese TC bonder at China's HBM lines relative to a serviced Hanmi/ASMPT-class TC bonder.",
+   "keywords": ["UPH", "placement accuracy", "TC bonder", "热压键合机", "Quick|快克", "PrecixioNext|普莱信", "Hanmi", "bonder throughput"]},
+ "hbm_bond.bond_head.dom_start_yr": {"definition": "First calendar year domestic makers supply qualified bond heads (bonding heads/tools for thermocompression bonders) in volume for imported TC bonders at China's HBM lines.",
+   "keywords": ["bond head", "bonding head", "键合头", "bonding tool", "capillar", "collet"]},
+ "hbm_metro.sensor_module.omega_q": {"definition": "Repair turnaround, in quarters, of the sensor/optical module of Western HBM metrology/inspection tools (KLA, Onto, Camtek) at Chinese fabs: removal to return as a serviceable spare.",
+   "keywords": ["turnaround", "repair (center|centre|depot)", "refurbish", "维修", "Camtek", "Onto Innovation", "KLA.{0,40}(repair|service)"]},
+ "hbm_depo.depo_kit.k": {"definition": "Weibull shape of service life of the deposition/plating wear kit (PVD shields, ECP anodes) of HBM TSV deposition tools; maps to coefficient of variation of replacement intervals.",
+   "keywords": ["process kit", "shield", "anode", "preventive maintenance", "Weibull", "kWh", "ECP|electroplat"]},
+ "hbm_tsv.alpha_tool": {"definition": "Share of lost TSV-etch tool imports (after a cut) replaced by extra domestic tool deliveries.",
+   "keywords": ["AMEC|中微", "Naura|北方华创", "localization|localisation|国产化", "domestic (share|substitution)", "TSV etch", "深硅刻蚀"]},
+ "hbm_thin.A_ramp_q": {"definition": "Quarters from 2027Q1 until domestic wafer thinner (grinder) deliveries to China's HBM lines, as a ratio to imported DISCO-class thinner deliveries, stop rising.",
+   "keywords": ["Hwatsing|华海清科", "减薄", "grinder|grinding", "DISCO", "Versatile", "thinning"]}
+}

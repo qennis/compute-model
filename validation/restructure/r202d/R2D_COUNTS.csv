@@ -1,0 +1,281 @@
+label,measure,category,count
+before,b_treatment_all_rows,document,9449
+before,b_treatment_all_rows,testimony (interested party),7
+before,b_treatment_all_rows,testimony (oem),44
+before,b_treatment_all_rows,"testimony-like, unlisted (refused)",5003
+before,b_treatment_rows_cited_by_derivations,document,5471
+before,b_treatment_rows_cited_by_derivations,testimony (oem),11
+before,b_treatment_rows_cited_by_derivations,"testimony-like, unlisted (refused)",1601
+before,parameter_grade,A,1167
+before,parameter_grade,B,838
+before,parameter_grade,C,2848
+before,parameter_grade,D,2046
+before,parameter_grade,none,558
+before,eligibility,path=b; eligible_b=True; eligible_c=True,1805
+before,eligibility,path=c-context-only (proposed); eligible_b=False; eligible_c=False,150
+before,eligibility,path=none; eligible_b=False; eligible_c=False,5502
+before,evidence_verification_status,added by verifier,12
+before,evidence_verification_status,contested,2
+before,evidence_verification_status,corrected,1552
+before,evidence_verification_status,derived (reproducible from the cited claims or raw data),68
+before,evidence_verification_status,downgraded,83
+before,evidence_verification_status,rejected,55
+before,evidence_verification_status,retracted,3
+before,evidence_verification_status,unverified,7092
+before,evidence_verification_status,upheld,42
+before,evidence_verification_status,verified,5594
+before,proposal_status,adopted,200
+before,proposal_status,deferred,13
+before,proposal_status,rejected,5
+before,proposal_range_rule_alone,allowed,75
+before,proposal_range_rule_alone,allowed,2
+before,proposal_range_rule_alone,narrows or moves the central on C/D evidence,4
+before,proposal_range_rule_alone,no values proposed,80
+before,proposal_range_rule_alone,placeholder replaced (no evidence behind the old values); narrows or moves the central on C/D evidence,57
+before,derivation_function,adopt_claim,3297
+before,derivation_function,adopt_range,64
+before,derivation_function,adopt_values,21
+before,derivation_function,calendar_shift,14
+before,derivation_function,census_rule,11
+before,derivation_function,complement_reversed,3
+before,derivation_function,computed,713
+before,derivation_function,copy_parameter,5
+before,derivation_function,covers_evidence,180
+before,derivation_function,definitional_constant,3
+before,derivation_function,judgement,2663
+before,derivation_function,range_of_values,178
+before,derivation_function,scenario_definition,18
+before,derivation_function,shifted_parameter,1
+before,derivation_function,smic_inflow,1
+before,derivation_function,stated_rule,197
+before,derivation_function,table_columns,23
+before,derivation_function,table_value,12
+before,derivation_function,widen_only_union,35
+before,derivation_function,widened_range,18
+after,b_treatment_all_rows,document,8210
+after,b_treatment_all_rows,testimony (interested party),7
+after,b_treatment_all_rows,testimony (oem),44
+after,b_treatment_all_rows,"testimony, no class (refused)",1405
+after,b_treatment_all_rows,"testimony-like, unlisted (refused)",4837
+after,b_treatment_rows_cited_by_derivations,document,5031
+after,b_treatment_rows_cited_by_derivations,testimony (oem),11
+after,b_treatment_rows_cited_by_derivations,"testimony, no class (refused)",502
+after,b_treatment_rows_cited_by_derivations,"testimony-like, unlisted (refused)",1539
+after,parameter_grade,A,1167
+after,parameter_grade,B,838
+after,parameter_grade,C,2848
+after,parameter_grade,D,2046
+after,parameter_grade,none,558
+after,eligibility,path=b; eligible_b=True; eligible_c=True,1805
+after,eligibility,path=c-context-only (proposed); eligible_b=False; eligible_c=False,150
+after,eligibility,path=none; eligible_b=False; eligible_c=False,5502
+after,evidence_verification_status,added by verifier,12
+after,evidence_verification_status,contested,2
+after,evidence_verification_status,corrected,1552
+after,evidence_verification_status,derived (reproducible from the cited claims or raw data),68
+after,evidence_verification_status,downgraded,83
+after,evidence_verification_status,rejected,55
+after,evidence_verification_status,retracted,3
+after,evidence_verification_status,unverified,7092
+after,evidence_verification_status,upheld,42
+after,evidence_verification_status,verified,5594
+after,proposal_status,adopted,200
+after,proposal_status,deferred,13
+after,proposal_status,rejected,5
+after,proposal_range_rule_alone,allowed,75
+after,proposal_range_rule_alone,allowed,2
+after,proposal_range_rule_alone,narrows or moves the central on C/D evidence,4
+after,proposal_range_rule_alone,no values proposed,80
+after,proposal_range_rule_alone,placeholder replaced (no evidence behind the old values); narrows or moves the central on C/D evidence,57
+after,derivation_function,adopt_claim,3297
+after,derivation_function,adopt_range,64
+after,derivation_function,adopt_values,21
+after,derivation_function,calendar_shift,14
+after,derivation_function,census_rule,11
+after,derivation_function,complement_reversed,3
+after,derivation_function,computed,713
+after,derivation_function,copy_parameter,5
+after,derivation_function,covers_evidence,180
+after,derivation_function,definitional_constant,3
+after,derivation_function,judgement,2663
+after,derivation_function,range_of_values,178
+after,derivation_function,scenario_definition,18
+after,derivation_function,shifted_parameter,1
+after,derivation_function,smic_inflow,1
+after,derivation_function,stated_rule,197
+after,derivation_function,table_columns,23
+after,derivation_function,table_value,12
+after,derivation_function,widen_only_union,35
+after,derivation_function,widened_range,18
+after_b,b_treatment_all_rows,document,8193
+after_b,b_treatment_all_rows,testimony (analyst),17
+after_b,b_treatment_all_rows,testimony (interested party),7
+after_b,b_treatment_all_rows,testimony (oem),44
+after_b,b_treatment_all_rows,"testimony, no class (refused)",1437
+after_b,b_treatment_all_rows,"testimony-like, unlisted (refused)",4805
+after_b,b_treatment_rows_cited_by_derivations,document,5017
+after_b,b_treatment_rows_cited_by_derivations,testimony (analyst),17
+after_b,b_treatment_rows_cited_by_derivations,testimony (oem),11
+after_b,b_treatment_rows_cited_by_derivations,"testimony, no class (refused)",511
+after_b,b_treatment_rows_cited_by_derivations,"testimony-like, unlisted (refused)",1527
+after_b,parameter_grade,A,1167
+after_b,parameter_grade,B,838
+after_b,parameter_grade,C,2848
+after_b,parameter_grade,D,2046
+after_b,parameter_grade,none,558
+after_b,eligibility,path=b; eligible_b=True; eligible_c=True,1805
+after_b,eligibility,path=c-context-only (proposed); eligible_b=False; eligible_c=False,150
+after_b,eligibility,path=none; eligible_b=False; eligible_c=False,5502
+after_b,evidence_verification_status,added by verifier,12
+after_b,evidence_verification_status,contested,2
+after_b,evidence_verification_status,corrected,1552
+after_b,evidence_verification_status,derived (reproducible from the cited claims or raw data),68
+after_b,evidence_verification_status,downgraded,83
+after_b,evidence_verification_status,rejected,55
+after_b,evidence_verification_status,retracted,3
+after_b,evidence_verification_status,unverified,7092
+after_b,evidence_verification_status,upheld,42
+after_b,evidence_verification_status,verified,5594
+after_b,proposal_status,adopted,200
+after_b,proposal_status,deferred,13
+after_b,proposal_status,rejected,5
+after_b,proposal_range_rule_alone,allowed,75
+after_b,proposal_range_rule_alone,allowed,2
+after_b,proposal_range_rule_alone,narrows or moves the central on C/D evidence,4
+after_b,proposal_range_rule_alone,no values proposed,80
+after_b,proposal_range_rule_alone,placeholder replaced (no evidence behind the old values); narrows or moves the central on C/D evidence,57
+after_b,derivation_function,adopt_claim,3297
+after_b,derivation_function,adopt_range,64
+after_b,derivation_function,adopt_values,21
+after_b,derivation_function,calendar_shift,14
+after_b,derivation_function,census_rule,11
+after_b,derivation_function,complement_reversed,3
+after_b,derivation_function,computed,713
+after_b,derivation_function,copy_parameter,5
+after_b,derivation_function,covers_evidence,180
+after_b,derivation_function,definitional_constant,3
+after_b,derivation_function,judgement,2663
+after_b,derivation_function,range_of_values,178
+after_b,derivation_function,scenario_definition,18
+after_b,derivation_function,shifted_parameter,1
+after_b,derivation_function,smic_inflow,1
+after_b,derivation_function,stated_rule,197
+after_b,derivation_function,table_columns,23
+after_b,derivation_function,table_value,12
+after_b,derivation_function,widen_only_union,35
+after_b,derivation_function,widened_range,18
+after_e,b_treatment_all_rows,document,8192
+after_e,b_treatment_all_rows,testimony (analyst),18
+after_e,b_treatment_all_rows,testimony (interested party),7
+after_e,b_treatment_all_rows,testimony (oem),44
+after_e,b_treatment_all_rows,"testimony, no class (refused)",1437
+after_e,b_treatment_all_rows,"testimony-like, unlisted (refused)",4805
+after_e,b_treatment_rows_cited_by_derivations,document,5016
+after_e,b_treatment_rows_cited_by_derivations,testimony (analyst),18
+after_e,b_treatment_rows_cited_by_derivations,testimony (oem),11
+after_e,b_treatment_rows_cited_by_derivations,"testimony, no class (refused)",511
+after_e,b_treatment_rows_cited_by_derivations,"testimony-like, unlisted (refused)",1527
+after_e,parameter_grade,A,1167
+after_e,parameter_grade,B,838
+after_e,parameter_grade,C,2848
+after_e,parameter_grade,D,2046
+after_e,parameter_grade,none,558
+after_e,eligibility,path=b; eligible_b=True; eligible_c=True,1805
+after_e,eligibility,path=c-context-only (proposed); eligible_b=False; eligible_c=False,150
+after_e,eligibility,path=none; eligible_b=False; eligible_c=False,5502
+after_e,evidence_verification_status,added by verifier,12
+after_e,evidence_verification_status,contested,2
+after_e,evidence_verification_status,corrected,1552
+after_e,evidence_verification_status,derived (reproducible from the cited claims or raw data),68
+after_e,evidence_verification_status,downgraded,83
+after_e,evidence_verification_status,rejected,55
+after_e,evidence_verification_status,retracted,3
+after_e,evidence_verification_status,unverified,7092
+after_e,evidence_verification_status,upheld,42
+after_e,evidence_verification_status,verified,5594
+after_e,proposal_status,adopted,200
+after_e,proposal_status,deferred,13
+after_e,proposal_status,rejected,5
+after_e,proposal_range_rule_alone,allowed,75
+after_e,proposal_range_rule_alone,allowed,2
+after_e,proposal_range_rule_alone,narrows or moves the central on C/D evidence,4
+after_e,proposal_range_rule_alone,no values proposed,80
+after_e,proposal_range_rule_alone,placeholder replaced (no evidence behind the old values); narrows or moves the central on C/D evidence,57
+after_e,derivation_function,adopt_claim,3297
+after_e,derivation_function,adopt_range,64
+after_e,derivation_function,adopt_values,21
+after_e,derivation_function,calendar_shift,14
+after_e,derivation_function,census_rule,11
+after_e,derivation_function,complement_reversed,3
+after_e,derivation_function,computed,713
+after_e,derivation_function,copy_parameter,5
+after_e,derivation_function,covers_evidence,180
+after_e,derivation_function,definitional_constant,3
+after_e,derivation_function,judgement,2663
+after_e,derivation_function,range_of_values,178
+after_e,derivation_function,scenario_definition,18
+after_e,derivation_function,shifted_parameter,1
+after_e,derivation_function,smic_inflow,1
+after_e,derivation_function,stated_rule,197
+after_e,derivation_function,table_columns,23
+after_e,derivation_function,table_value,12
+after_e,derivation_function,widen_only_union,35
+after_e,derivation_function,widened_range,18
+after_h,b_treatment_all_rows,document,8191
+after_h,b_treatment_all_rows,testimony (analyst),18
+after_h,b_treatment_all_rows,testimony (interested party),8
+after_h,b_treatment_all_rows,testimony (oem),44
+after_h,b_treatment_all_rows,"testimony, no class (refused)",1437
+after_h,b_treatment_all_rows,"testimony-like, unlisted (refused)",4805
+after_h,b_treatment_rows_cited_by_derivations,document,5015
+after_h,b_treatment_rows_cited_by_derivations,testimony (analyst),18
+after_h,b_treatment_rows_cited_by_derivations,testimony (interested party),1
+after_h,b_treatment_rows_cited_by_derivations,testimony (oem),11
+after_h,b_treatment_rows_cited_by_derivations,"testimony, no class (refused)",511
+after_h,b_treatment_rows_cited_by_derivations,"testimony-like, unlisted (refused)",1527
+after_h,parameter_grade,A,1167
+after_h,parameter_grade,B,838
+after_h,parameter_grade,C,2848
+after_h,parameter_grade,D,2046
+after_h,parameter_grade,none,558
+after_h,eligibility,path=b; eligible_b=True; eligible_c=True,1805
+after_h,eligibility,path=c-context-only (proposed); eligible_b=False; eligible_c=False,150
+after_h,eligibility,path=none; eligible_b=False; eligible_c=False,5502
+after_h,evidence_verification_status,added by verifier,12
+after_h,evidence_verification_status,contested,2
+after_h,evidence_verification_status,corrected,1552
+after_h,evidence_verification_status,derived (reproducible from the cited claims or raw data),68
+after_h,evidence_verification_status,downgraded,83
+after_h,evidence_verification_status,rejected,55
+after_h,evidence_verification_status,retracted,3
+after_h,evidence_verification_status,unverified,7092
+after_h,evidence_verification_status,upheld,42
+after_h,evidence_verification_status,verified,5594
+after_h,proposal_status,adopted,200
+after_h,proposal_status,deferred,13
+after_h,proposal_status,rejected,5
+after_h,proposal_range_rule_alone,allowed,75
+after_h,proposal_range_rule_alone,allowed,2
+after_h,proposal_range_rule_alone,narrows or moves the central on C/D evidence,4
+after_h,proposal_range_rule_alone,no values proposed,80
+after_h,proposal_range_rule_alone,placeholder replaced (no evidence behind the old values); narrows or moves the central on C/D evidence,57
+after_h,derivation_function,adopt_claim,3297
+after_h,derivation_function,adopt_range,64
+after_h,derivation_function,adopt_values,21
+after_h,derivation_function,calendar_shift,14
+after_h,derivation_function,census_rule,11
+after_h,derivation_function,complement_reversed,3
+after_h,derivation_function,computed,713
+after_h,derivation_function,copy_parameter,5
+after_h,derivation_function,covers_evidence,180
+after_h,derivation_function,definitional_constant,3
+after_h,derivation_function,judgement,2663
+after_h,derivation_function,range_of_values,178
+after_h,derivation_function,scenario_definition,18
+after_h,derivation_function,shifted_parameter,1
+after_h,derivation_function,smic_inflow,1
+after_h,derivation_function,stated_rule,197
+after_h,derivation_function,table_columns,23
+after_h,derivation_function,table_value,12
+after_h,derivation_function,widen_only_union,35
+after_h,derivation_function,widened_range,18

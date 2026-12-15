@@ -1,0 +1,239 @@
+# Q1, DUV immersion scanners without OEM service: the proposals that are NOT yet in the model (phase 7, step A.1), in the schema of
+# evidence/proposals/README.md.
+# Q1 has no model_handoff.md. Its proposals are in research/Q1/SUMMARY.md, section 5, and research/Q1/bracket.md; both point to
+# research/Q1/drift_estimates.csv for the per-row values, so the rows' own proposals (column change_vs_b13b) are read too. `section`
+# names the file before the heading (drift_estimates.csv has no headings, so its row is named). Ids follow SUMMARY.md section 5,
+# then bracket.md, then drift_estimates.csv.
+# Checked against the phase-6 model: RUNLOG.md from "## Phase 6 (2026-10-15)" to the end of "### Cycle 1", configs/toy.yaml,
+# params/china_phase6.csv, model/china.py. What is already in the model is under already_in_model, with where it is.
+# Structural rows, and rows that give a direction but no number, carry null values. Where the handoff states no grade letter, grade is
+# null and the notes say so. Grades are the handoff's words (e.g. "C/D"); pipeline.evidence.proposals takes the weakest letter.
+
+block: Q1
+handoff: research/Q1/SUMMARY.md
+handoff_date: 2026-10-14
+author: Q1 verifiers (research/Q1/SUMMARY.md, bracket.md, drift_estimates.csv)
+proposals:
+  - id: Q1-P01
+    section: "SUMMARY.md, 5. How the model's subsystem table should change (for the user to apply)"
+    param: svc.scanner_q1.loop_stop.overlay_mult
+    kind: new
+    current: null
+    proposed: [1.1, null, 2.1]
+    alternative: null
+    alternative_note: ""
+    distribution: "step, then uncorrected drift"
+    unit: multiple of the loop-on overlay
+    grade: C/D
+    method: derived (size proxy)
+    basis: >-
+      SUMMARY.md: "Split brick into two regimes. Add regime (iii-a), where the loop software stops: a step of 1.1–2.1× in overlay,
+      C/D." bracket.md, 4. Three regimes, row "(iii-a) ASML loop software (BaseLiner/GridMapper) stops, embedded control runs":
+      "Loop-removed drift returns over weeks (W1-120, W1-169, W1-158; reasoning, D). Size proxy: PM-only vs loop control on serviced
+      2010–11 XT tools, +0.5–2.9 nm, 1.1–2.1× loop-on (W1-182, W1-189; C)"; rate form "step, then uncorrected drift"; AI subfleet
+      "1.1–2.1× a 2.5 nm matched spec (W1-144, W1-145) is 2.75–5.1 nm; whether that exceeds critical multipatterning budgets is not
+      shown (D)"; mature fleet "Small against ~10 nm (W1-188), then slow fade".
+    claims: [W1-120, W1-169, W1-158, W1-182, W1-189, W1-144, W1-145, W1-188]
+    structure: >-
+      "Split brick into two regimes. Add regime (iii-a), where the loop software stops" (drift_estimates.csv: "new row (B13b folds
+      this into brick)"; "Model as a step of unknown size on the AI subfleet; slow fade elsewhere."). SUMMARY.md: "Report the model's
+      results conditional on p (and on regime iii-a), not averaged over them."
+    notes: >-
+      Not in the model: ASSUMPTIONS.md, "Not modelled (new)", lists Q1's regime (iii-a); no flag, scenario key or row exists, so the
+      results cannot be reported conditional on it. The values are the overlay multiple over the loop-on value; Q1 states no central
+      and says "model values not estimated" (drift_estimates.csv row 'software: stability loop (BaseLiner/GridMapper) stopped',
+      evidence row Q1-DRIFT-020, grade "C (physical, XT tools); D as an NXT loop-off step"). The same proxy in nm: +0.5 to 2.9 nm
+      (physical_low, physical_high). W1-192 is in that row's claim_ids but marked "not used", so it is left out of claims. Whether
+      the loop software stops at all (licence gating of BaseLiner/GridMapper) is unknown and an interview question (SUMMARY.md
+      section 4, question 2). The param name is the transcription's.
+    status: deferred
+    reason: 'Deferred: Q1 is not among the handoffs Quinn''s decision 10 adopts (Q3-Q7). Regime (iii-a), the loop software stopping, is a new structure with no flag, scenario key or row in the model; reporting results conditional on it needs that structure first.'
+  - id: Q1-P02
+    section: "SUMMARY.md, 5. How the model's subsystem table should change (for the user to apply)"
+    param: brick.possible
+    kind: existing
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: probability
+    grade: D
+    method: absence of evidence
+    basis: >-
+      SUMMARY.md: "Keep (iii-b), embedded lockout, with a low `brick.possible`, since no mechanism was found." bracket.md, 4. Three
+      regimes, row "(iii-b) Embedded lockout (brick)": "No mechanism found. The PAS licence is paid-up and revocable only on default
+      (W4-005); time-based licences are traceable only to computational lithography (W1-201, W1-202); "no kill switch" (W2-175, C,
+      EUV)". drift_estimates.csv, row 'software: licence and time-limited options', change_vs_b13b: "keep 0; evidence argues for a low
+      brick.possible"; derivation: "No time-limited scanner licence or remote disable found; PAS licence paid-up, revocable only on
+      default (W4-005, A, old platform); time-based licences traceable only to computational lithography (W1-201, W1-202); ASML says
+      no kill switch (W2-175, C, EUV context). The 0 rests on absence of evidence (D)."
+    claims: [W4-005, W1-201, W1-202, W2-175]
+    structure: ""
+    notes: >-
+      Q1 states no value, only the direction: "a low brick.possible". The model's row is 0 | 0.2 | 0.6 (params/china_fleet.csv, block scenario;
+      params/scenario.csv has no brick row), adopted in phase 4 from B18-001 (Bloomberg 2024, anonymous sources on EUV tools at TSMC;
+      grade C in the evidence database) and unchanged since, so the lowering is not in the model. Regime (iii-b) itself is in the model
+      as the brick scenario (see already_in_model). The grade D is that of Q1's licence row (Q1-DRIFT-019).
+    status: deferred
+    reason: 'Deferred: Q1 is not among the handoffs decision 10 adopts (Q3-Q7), and Q1 gives a direction only ("a low brick.possible"), no value; the row keeps its phase-4 values.'
+  - id: Q1-P03
+    section: "bracket.md, 1b. Dependency coupling"
+    param: "(the set-up event row and the coupling term overlap: (ii) + coupling as the upper reading, not the central one)"
+    kind: structural
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: null
+    unit: null
+    grade: null
+    method: reasoning
+    basis: >-
+      "Overlap. Coupling (slow loss of fab-made secondaries between events), the event row's p·v (OEM primaries unavailable at each
+      interruption) and regime (iii-a) (loop software stops) price loss of the same reference chain. Where r is driven by failure to
+      re-anchor after events, it overlaps the event row, so (ii) + coupling is an upper reading, not a central one (reasoning)."
+    claims: []
+    structure: >-
+      "(ii) + coupling is an upper reading, not a central one."
+    notes: >-
+      The model's default stacks both at central values (model.setup_mode: event and model.coupling: true; RUNLOG.md lines 2064 and
+      2068), with no allowance for the overlap; the variant no_coupling drops the coupling. bracket.md says the same of the
+      netting the model uses (RUNLOG.md line 2064, "Netted by each row's own correction"): "Netting may double count mitigation if r
+      already reflects the fab's ability to re-make references." bracket.md, 3. Reconciliation, per quarter, central, net / gross:
+      "AI subfleet, (i)+(ii)" 0.061 / 0.171; "AI subfleet, (i)+(ii) + coupling at year 2" 0.086 (0.14 if gross coupling is added to
+      net direct) / 0.25. No values. bracket.md gives no grade letter, only "(reasoning)" (drift_estimates.csv grades its own
+      reasoning D: "all REASONING, D").
+    status: deferred
+    reason: 'Deferred: Q1 is not among the handoffs decision 10 adopts (Q3-Q7). The overlap of the set-up event row and the coupling term is a structural reading with no value; the variant no_coupling already gives the reading without the coupling.'
+  - id: Q1-P04
+    section: "bracket.md, 1b. Dependency coupling"
+    param: "(common-mode drift of a fleet anchored to fab-made references: a loss in absolute matching, not in in-fab overlay)"
+    kind: structural
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: null
+    unit: null
+    grade: null
+    method: reasoning
+    basis: >-
+      "One coupling is structural. A fab-made reference is anchored to a fab reference tool (W1-191), so a fleet that loses the OEM
+      primaries (W1-211, W1-213) drifts in common mode. That largely cancels in layer-to-layer overlay inside one fab, but not in
+      absolute matching or against tools outside the anchored set (reasoning). This argues against high r for the in-fab overlay
+      part."
+    claims: [W1-191, W1-211, W1-213]
+    structure: >-
+      The fleet "drifts in common mode", which "largely cancels in layer-to-layer overlay inside one fab, but not in absolute matching
+      or against tools outside the anchored set".
+    notes: >-
+      bracket.md names the mechanism and gives no term or value; ASSUMPTIONS.md, "Not modelled (new)", lists "an absolute matching
+      penalty for a fleet that drifts in common mode". The model's coupling (U·r·t, r 0 | 0.02 | 0.05, Q1's own values) treats the
+      five loop rows alike, with no split between in-fab overlay and absolute matching. No grade letter, only "(reasoning)", as
+      Q1-P03.
+    status: deferred
+    reason: 'Deferred: Q1 is not among the handoffs decision 10 adopts (Q3-Q7). A matching penalty for a fleet drifting in common mode is named, with no term or value (ASSUMPTIONS.md lists it as not modelled).'
+  - id: Q1-P05
+    section: "drift_estimates.csv, row 'immersion hood and water' (change_vs_b13b)"
+    param: svc.scanner.immersion.recal
+    kind: existing
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: D
+    method: reasoning
+    basis: >-
+      change_vs_b13b: "keep drift; evidence supports raising china_recal". Derivation: "Detection (a) and most cleaning/inspection are
+      fab-run (b) at NXT-class fabs (W1-098, W1-116, W1-230, W1-237, W1-238); off-line porous-member clean and coatings need OEM parts
+      (W1-117, W1-091). No interval. REASONING: drift kept; the evidence argues for raising china_recal rather than changing drift."
+    claims: [W1-098, W1-116, W1-230, W1-237, W1-238, W1-117, W1-091]
+    structure: ""
+    notes: >-
+      Direction only (up); no value. Not in SUMMARY.md section 5, which says only "Unchanged: the remaining rows"; it is Q1's per-row
+      table. The model's row is 0.2 | 0.8 | 1 (B13b_subsystems-012.2 0.5 | 0.8 | 1.0, widened in phase 5, central kept; grade C in the
+      evidence database); Q1's immersion_up (uptime) and immersion (focus) rows read it through their alias scanner.immersion
+      (china.subsystems.scanner_q1; RUNLOG.md line 2063). The grade D is the row's (Q1-DRIFT-013); the cited claims are A.
+    status: deferred
+    reason: 'Deferred: Q1 is not among the handoffs decision 10 adopts (Q3-Q7), and Q1 gives a direction only (up), no value.'
+  - id: Q1-P06
+    section: "drift_estimates.csv, row 'software: updates and new options' (change_vs_b13b)"
+    param: svc.scanner_q1.updates.drift_q
+    kind: new
+    current: [0, 0, 0.01]
+    proposed: [0, 0, 0.01]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share per quarter
+    grade: D
+    method: assumption (B13b's values, kept)
+    basis: >-
+      change_vs_b13b: "keep" (b13b_value "0/0/0.01 (yield)"). Derivation: "Updates do not degrade a tool; fabs avoid upgrades because
+      they shift calibration state (W1-086, A). Brake on node progress, not fade. The A source supports the direction (no
+      degradation); the 0/0/0.01 values are B13b assumptions (D)." SUMMARY.md section 5: "Unchanged: the remaining rows."
+    claims: [W1-086]
+    structure: ""
+    notes: >-
+      Yield 0 | 0 | 0.01 a quarter, uptime 0 | 0 | 0 (Q1-DRIFT-017). Phase 6 left the row out of china.subsystems.scanner_q1 ("central
+      0; Q1: 'a brake on node progress, not fade'", RUNLOG.md line 2060; ASSUMPTIONS.md, "Not modelled (new)"). Phase 4-5's
+      calibration row (svc.scanner.calibration.drift_q 0 | 0.025 | 0.12) summed it with B13b's calibration and matching rows
+      (B13b_subsystems-017.1), so dropping it is new in phase 6. A new row needs a channel, and Q2's subsystem-to-channel map gives
+      none for it. The param name is the transcription's.
+    status: deferred
+    reason: 'Deferred: Q1 is not among the handoffs decision 10 adopts (Q3-Q7). Phase 6 left the row out on Q1''s own reading ("a brake on node progress, not fade"); adopting it needs a node-progress channel the model lacks.'
+  - id: Q1-P07
+    section: "drift_estimates.csv, row 'software: remote diagnostics and escalation' (change_vs_b13b)"
+    param: "(remote diagnostics as a step that learning removes, not a cumulative drift)"
+    kind: structural
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: null
+    unit: null
+    grade: D
+    method: not stated
+    basis: >-
+      change_vs_b13b: "keep central, widen high 0.04 -> 0.056; reframe as step + learning". Derivation: "1) All interrupts ~15/quarter
+      (MTBI ~150 h, W2-125, undefined metric). 2) 95% of customer problems solved locally (W2-117, C; per problem, not per interrupt)
+      -> 2184/150 x 5% = ~0.73 escalations/tool-quarter (upper; applies a per-problem share to interrupts). 3) ASSUMPTION (D): extra
+      downtime per unescalated fault 0-7 d (wafer-stage root cause >10 h for an ASML specialist, W2-167, C). 4) 0; 0.3x72/2184 =
+      0.010; 0.73x168/2184 = 0.056. 5) Better modelled as a step that learning removes than as cumulative drift."
+    claims: [W2-125, W2-117, W2-167]
+    structure: >-
+      "reframe as step + learning": "Better modelled as a step that learning removes than as cumulative drift."
+    notes: >-
+      Only the widened high is in the model: svc.scanner_q1.diagnostics.drift_q 0 | 0.01 | 0.056 is an uptime row that accumulates
+      like the others (exp(−d·t), model/china.py). The model's learning shape (model.service_shape: recover) acts only on the
+      single-multiplier fade, never on subsystem rows. Not in SUMMARY.md section 5, which gives only the widened high. Q1 gives no
+      learning rate. The grade D is the row's (Q1-DRIFT-018).
+    status: deferred
+    reason: 'Deferred: Q1 is not among the handoffs decision 10 adopts (Q3-Q7). Recasting remote diagnostics as a step that learning removes is a structural change with no values.'
+
+already_in_model:
+  - proposal: "Recast the set-up calibration row as event-driven, loss = λ × per-event loss × p (gross central 0.015 uptime + 0.04 yield, high about 0.17), with p replacing its china_recal"
+    where: "model.setup_mode: event and model.setup_p (low | central | high; one = variant gate_fails), china.setup; rows svc.scanner_q1.setup.lambda_q 0.1 | 0.2 | 0.3, .yield_loss 0 | 0.2 | 0.33, .hours 0 | 160 | 500, .hours_q 2184, .p_low 0.1, .p_central 0.4, .p_high 0.7, .p_one 1; static rows svc.scanner_q1.setup_up.drift_q 0 | 0.015 | 0.069 and .setup.drift_q 0 | 0.04 | 0.1 (variant setup_static); RUNLOG.md lines 2067-2070, 2080, 2137"
+  - proposal: "Add a coupling term U·r·t on the loop-dependent rows (grid, lens ageing, reticle stage, alignment, level), U 0.3 / 0.5 / 1 and r 0 / 0.02 / 0.05 (bracket.md 1b), netted by the rows' own china_recal"
+    where: "model.coupling: true (variant no_coupling), china.coupling; rows svc.scanner_q1.coupling.U 0.3 | 0.5 | 1 and .r 0 | 0.02 | 0.05, U split by the rows' centrals; RUNLOG.md line 2064"
+  - proposal: "Keep regime (iii-b), embedded lockout, as the brick"
+    where: "scenario key brick (the Mb* scenarios), china.groups.litho brick: true, brick.* rows in params/china_fleet.csv; ASSUMPTIONS.md 'Brick'. The low brick.possible is not in the model (Q1-P02)"
+  - proposal: "Narrowed light-source uptime: high 0.04 → ~0.018, central 0.01 → 0.005"
+    where: "svc.scanner_q1.light_source.drift_q 0 | 0.005 | 0.0175 (uptime) under model.scanner_table: q1; RUNLOG.md line 2060"
+  - proposal: "Narrowed lens heating: yield high 0.03 → 0.02 (drift_estimates.csv also: central 0.005 → 0.002, add uptime 0/0.001/0.005)"
+    where: "svc.scanner_q1.lens_heating.drift_q 0 | 0.002 | 0.02 (focus) and svc.scanner_q1.lens_heating_up.drift_q 0 | 0.001 | 0.005 (uptime); RUNLOG.md line 2060"
+  - proposal: "Raised the wafer-table low end, 0 → 0.002, on measured burl wear"
+    where: "svc.scanner_q1.table.drift_q 0.002 | 0.01 | 0.045 (split between overlay and focus); RUNLOG.md line 2060"
+  - proposal: "Widened the remote-diagnostics high, 0.04 → ~0.056"
+    where: "svc.scanner_q1.diagnostics.drift_q 0 | 0.01 | 0.056 (uptime); RUNLOG.md line 2060. The reframing as step + learning is not in the model (Q1-P07)"
+  - proposal: "Unchanged: the remaining rows (with drift_estimates.csv's additions: the clamp-ancillaries row, and the uptime/yield halves of the WELLE, immersion, set-up and matching rows)"
+    where: "china.subsystems.scanner_q1 and rows svc.scanner_q1.<sub>.drift_q in params/china_phase6.csv, gross, at Q1's values (derivations from Q1-DRIFT-001..016 and Q1-DRIFT-018), each reading its B13b row's recal through an alias; RUNLOG.md lines 2060, 2063. Except the 'software: updates' row (Q1-P06) and the licence row, which is the brick"
+  - proposal: "Regrade most rates from C to D"
+    where: "every svc.scanner_q1.<sub>.drift_q is grade D in the evidence database (evidence/tables/parameter_grades.csv). B13b's svc.scanner.lens, .stages and .calibration.drift_q are still C; they are read only by the variants phase5 and gate_fails_p5 and by the YMTC and light-source backtest configs, which keep B13b's table (RUNLOG.md line 2091)"
+  - proposal: "Report the model's results conditional on p, not averaged over them"
+    where: "model.setup_p; configs/toy.yaml phase6.slices {p: [low, central, high], smic_op: [defect, litho]}; model/p6out.py writes slice_p-<p>_op-<op>/ and headline_grid6.csv; RUNLOG.md lines 2070, 2090, 2130, 2198-2211. The conditioning on regime (iii-a) is not in the model (Q1-P01)"
+  - proposal: "The uptime part is not node-scaled (bracket.md, 4. Three regimes: 'uptime 0.015·p, not scaled')"
+    where: "model.yield_map: curves translates only the overlay, focus and cd channels; uptime rows are not translated (RUNLOG.md line 2074; ASSUMPTIONS.md, 'Yield curves (R1)')"

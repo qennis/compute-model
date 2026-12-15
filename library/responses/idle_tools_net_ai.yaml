@@ -1,0 +1,9 @@
+# D-RS-A3-02: idle tools with the AI subfleet's own net pool only; the same fabs' other lines only under a reallocation
+# policy, through the mix channel (model.idle_pool net_ai; D234). Today: the p6robust spec / variant `idle_tools_net_ai`.
+id: idle_tools_net_ai
+kind: response
+label: "Idle tools, the AI subfleet's own net pool only (net_ai)"
+status: example
+base: idle_tools
+sources: [D234]
+model_flags: {idle_pool: net_ai}

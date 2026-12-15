@@ -1,0 +1,11 @@
+# D-RS-INT-A3-03: the lithowar Aishengna case: a local vendor absorbs ASML China's
+# staff (service_local, D-RS-A3-05) and tears down denied scanners for parts (resp_teardown_denial, main D362). Composed of the two:
+# base resp_teardown_denial plus service_local's flag. The certification readings are resp_aishengna_f / _s.
+id: resp_aishengna
+kind: response
+label: "Aishengna: local service + teardown under denial (lithowar aish)"
+status: example
+base: resp_teardown_denial
+sources: [D-RS-INT-A3-03, D-RS-A3-05, service.local_cover, service.local_lag_q]
+hits: {}
+model_flags: {service_local: true}

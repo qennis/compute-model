@@ -1,0 +1,177 @@
+param_id,method,n_cited_in_force,n_fail,all_cited_fail,failing_ids,reasons
+conv.rent_stock0,judgement,11,1,False,RT18-034,(c) value 583837 not among the quote's numbers under any declared scale
+etch.headroom,judgement,16,5,False,B14-024;B14-025;B14_fabs-001.1-g1;B14_fabs-001.2-g1;PT-P-107,(b) no quote; (c) value 0.75/0.45/1.15 not among the quote's numbers under any declared scale | (b) no quote; (c) value 0.65/0.4/1.1 not among the quote's numbers under any declared scale | (b) no quote; (c) value 31/25/36 not among the quote's numbers under any declared scale | (b) no quote; (c) value 60 not among the quote's numbers under any declared scale | (c) value 30000/50000 not among the quote's numbers under any declared scale
+etch.sic_ring.dom_share0,judgement,4,1,False,P1S-060,(b) no quote
+etch.esc.mean_yr,bounding,2,1,False,P1A-049,(b) no quote
+etch.esc.r,judgement,2,1,False,P1A-049,(b) no quote
+etch.esc.omega_q,judgement,1,1,True,P1A-049,(b) no quote
+etch.esc.pi,judgement,6,1,False,P1A-049,(b) no quote
+etch.rf_gen.delta_q,judgement,7,1,False,P1S-006,(b) no quote
+etch.esc.r_keep,transformation,5,1,False,P1A-049,(b) no quote
+fleet.logic.ai_fab_share,judgement,11,1,False,PT-P-107,(c) value 30000/50000 not among the quote's numbers under any declared scale
+fleet.logic.ai_use_share,judgement,20,2,False,B14_fabs-001.5-g1;PT-P-107,(b) no quote; (c) value 0.1/0.05/0.33 not among the quote's numbers under any declared scale | (c) value 30000/50000 not among the quote's numbers under any declared scale
+fleet.logic.ai_use_growth_q,judgement,31,1,False,B14_fabs-001.5-g1,(b) no quote; (c) value 0.1/0.05/0.33 not among the quote's numbers under any declared scale
+realloc.parts.lag_q,judgement,7,1,False,B15-011,(b) no quote; (c) value 1/0/2 not among the quote's numbers under any declared scale
+realloc.service.reach,judgement,1,1,True,B15-014,(b) no quote; (c) value 0.6/0/1 not among the quote's numbers under any declared scale
+realloc.tools.reach.etch,judgement,1,1,True,B15-018,(b) no quote; (c) value 0.3/0.05/0.7 not among the quote's numbers under any declared scale
+realloc.tools.derate,bounding,2,1,False,B15-024,(b) no quote; (c) value 0.85/0.5/1 not among the quote's numbers under any declared scale
+realloc.rest_floor,judgement,1,1,True,B15-030,(b) no quote; (c) value 0.6/0.3/0.9 not among the quote's numbers under any declared scale
+realloc.intensity,bounding,1,1,True,B15-028,(b) no quote; (c) value 0.5/0.1/0.95 not among the quote's numbers under any declared scale
+svc.scanner.light_source.recal,bounding,5,1,False,DRIFT-005,"(b) FAIL: quote found at 39, the locator states page(s) [6]"
+svc.scanner.bandwidth.recal,transformation,5,1,False,DRIFT-005,"(b) FAIL: quote found at 39, the locator states page(s) [6]"
+svc.scanner.sensors.recal,bounding,5,1,False,DRIFT-005,"(b) FAIL: quote found at 39, the locator states page(s) [6]"
+svc.scanner.immersion.recal,bounding,6,1,False,DRIFT-005,"(b) FAIL: quote found at 39, the locator states page(s) [6]"
+svc.scanner.handling.recal,bounding,5,1,False,DRIFT-005,"(b) FAIL: quote found at 39, the locator states page(s) [6]"
+svc.scanner.calibration.recal,transformation,6,1,False,DRIFT-005,"(b) FAIL: quote found at 39, the locator states page(s) [6]"
+svc.scanner.diagnostics.recal,transformation,5,1,False,DRIFT-005,"(b) FAIL: quote found at 39, the locator states page(s) [6]"
+svc.etch.software.drift_q,transformation,4,1,False,DRIFT-012,(b) quote fuzzy
+svc.etch.software.recal,bounding,7,1,False,DRIFT-005,"(b) FAIL: quote found at 39, the locator states page(s) [6]"
+svc.tsv.profile.recal,bounding,6,1,False,DRIFT-005,"(b) FAIL: quote found at 39, the locator states page(s) [6]"
+svc.bond.alignment.drift_q,transformation,4,1,False,DRIFT-012,(b) quote fuzzy
+svc.bond.alignment.recal,bounding,6,1,False,DRIFT-005,"(b) FAIL: quote found at 39, the locator states page(s) [6]"
+svc.hbm_other.process.drift_q,transformation,4,1,False,DRIFT-012,(b) quote fuzzy
+svc.hbm_other.process.recal,bounding,7,1,False,DRIFT-005,"(b) FAIL: quote found at 39, the locator states page(s) [6]"
+ally.leakage.NL,transformation,7,1,False,B17-027,(b) no quote; (c) value 0.45/0.2/0.75 not among the quote's numbers under any declared scale
+ally.leakage.JP,bounding,7,1,False,B17-032,(b) no quote; (c) value 0.9/0.2/1 not among the quote's numbers under any declared scale
+nonfab.licensed.share_fill,judgement,5,1,False,PX3-NF-012,(c) value 0 not among the quote's numbers under any declared scale
+idle.logic.share,judgement,13,1,False,B14-025,(b) no quote; (c) value 0.65/0.4/1.1 not among the quote's numbers under any declared scale
+litho_cn.vintage.2021,transformation,10,1,False,PX2-SC-SCOPE-1,"(b) FAIL: quote found at 16, the locator states page(s) [15]"
+litho_cn.vintage.2022,transformation,11,1,False,PX2-SC-SCOPE-1,"(b) FAIL: quote found at 16, the locator states page(s) [15]"
+litho_cn.vintage.2023,transformation,12,1,False,PX2-SC-SCOPE-1,"(b) FAIL: quote found at 16, the locator states page(s) [15]"
+litho_cn.vintage.2024,transformation,11,1,False,PX2-SC-SCOPE-1,"(b) FAIL: quote found at 16, the locator states page(s) [15]"
+ally.imposed_extra.JP,judgement,7,1,False,RT19-018,(c) value 25 not among the quote's numbers under any declared scale
+hbm_bond.tool_lever,transformation,2,1,False,B12-053,(b) no quote; (c) value 0.13/0.05/0.25 not among the quote's numbers under any declared scale
+hbm_depo.alpha_tool,transformation,5,3,False,RHB-010;RHB-011;RHB-012,"(b) quote fuzzy | (b) quote fuzzy | (b) FAIL: quote found at 276/56/57, the locator states page(s) [55]"
+hbm_depo.delta_tool_q,transformation,8,3,False,RHB-010;RHB-011;RHB-012,"(b) quote fuzzy | (b) quote fuzzy | (b) FAIL: quote found at 276/56/57, the locator states page(s) [55]"
+hbm_depo.depo_kit.mean_yr,judgement,8,2,False,P1A-049;P1S-019,(b) no quote | (b) no quote
+hbm_thin.wheel_blade.delta_q,judgement,12,1,False,RHB-008,(b) quote fuzzy
+hbm_tsv.chamber_kit.mean_yr,judgement,1,1,True,P1A-049,(b) no quote
+hbm_tsv.tau_D_rel,judgement,7,2,False,RHBX-001;RHBX-003,(b) quote fuzzy | (b) quote fuzzy
+hbm_tsv.chamber_kit.r,judgement,1,1,True,P1A-049,(b) no quote
+hbm_tsv.chamber_kit.r_keep,judgement,11,1,False,P1A-049,(b) no quote
+mem.import_stock_q,judgement,14,1,False,RHBM2-012,(c) value 0 not among the quote's numbers under any declared scale
+litho.N_W0,judgement,28,1,False,PX2-SC-SCOPE-1,"(b) FAIL: quote found at 16, the locator states page(s) [15]"
+litho.gen_spares.lever,judgement,4,1,False,PT-P-113,(c) value 1 not among the quote's numbers under any declared scale
+litho.resist.lever,judgement,21,7,False,RT19-003;RT19-011;RT19-012;RT19-013;RT19-014;RT19-015;RT19-016,"(c) value 1/15 not among the quote's numbers under any declared scale | (b) FAIL: quote found at 5, the locator states page(s) [4] | (b) FAIL: quote found at 21, the locator states page(s) [20] | (b) FAIL: quote found at 21, the locator states page(s) [20] | (b) FAIL: quote found at 24, the locator states page(s) [23] | (b) FAIL: quote found at 22, the locator states page(s) [21] | (b) FAIL: quote found at 22, the locator states page(s) [21]"
+scenario.service_denial.imposed,judgement,43,1,False,AL-US-09,(c) value 0.93/0.8/0.98 not among the quote's numbers under any declared scale
+west.goes.sub_cover,judgement,6,2,False,P3S-028;P3S-059,(b) no quote | (b) no quote
+west.goes.sub_end_yr,judgement,8,2,False,P3S-028;P3S-059,(b) no quote | (b) no quote
+west.dy_magnet.stock_months,transformation,2,1,False,P4S-007,(b) no quote
+west.electronics.sub_cover,judgement,4,1,False,P4S-029,(b) no quote
+west.gallium.alpha,bounding,12,1,False,RWM-007,(c) value 100000 not among the quote's numbers under any declared scale
+west.faraday.sub_cover,judgement,3,1,False,RWM-029,(b) quote not found
+west.faraday.alpha,judgement,6,1,False,RWM-029,(b) quote not found
+west.faraday.resp_lag_q,judgement,13,1,False,RWM-029,(b) quote not found
+west.faraday.design_out,judgement,2,1,False,RWM-029,(b) quote not found
+node.JP.faraday.share,bounding,2,1,False,RWM-029,(b) quote not found
+west.hf.sub_end_yr,judgement,1,1,True,RWM-023,(c) value 200000 not among the quote's numbers under any declared scale
+west.hf.alpha,judgement,7,1,False,RWM-023,(c) value 200000 not among the quote's numbers under any declared scale
+west.hf.resp_lag_q,bounding,3,1,False,RWM-023,(c) value 200000 not among the quote's numbers under any declared scale
+west.nd_magnet.stock_months,judgement,8,1,False,P4S-007,(b) no quote
+smic.jp_eff,judgement,1,1,True,B17-032,(b) no quote; (c) value 0.9/0.2/1 not among the quote's numbers under any declared scale
+hbm.bond.share_kr,transformation,22,1,False,RHB-019,"(b) FAIL: quote found at 17/19, the locator states page(s) [16]"
+ally.leakage.KR,transformation,8,1,False,B17-027,(b) no quote; (c) value 0.45/0.2/0.75 not among the quote's numbers under any declared scale
+nonfab.rented.growth_q_near,judgement,25,1,False,RT18-034,(c) value 583837 not among the quote's numbers under any declared scale
+nonfab.rented.rule_reach,judgement,25,1,False,PX3-NF-011,(c) value 2 not among the quote's numbers under any declared scale
+conv.output_mh100e_q,judgement,37,6,False,RHBM2-012;CONVOUT-EPR-001;CONVOUT-EPR-003;CONVOUT-EHUB-001;CONVOUT-EHUB-002;CONVOUT-CTS-MIC-001,"(c) value 0 not among the quote's numbers under any declared scale | (a) the row states sha256 2da2d6138c80, not the copy's 4e469a7c0b98 | (a) the row states sha256 2da2d6138c80, not the copy's 4e469a7c0b98; (b) quote not found | (a) the row states sha256 4c48ae69a393, not the copy's d73f0a772be9 | (a) the row states sha256 4c48ae69a393, not the copy's d73f0a772be9; (c) value 12398/11100/13800 not among the quote's n | (c) value 1.13e+06/780000/1.5e+06 not among the quote's numbers under any declared scale"
+NL.service_reach_if_NL_adopts_denial,judgement,5,1,False,Q8-R3-039,(b) quote too thin (an ellipsis fragment is shorter than 12 characters)
+ally.leakage_ca.NL,bounding,42,2,False,RT19-018;RT19-031,(c) value 25 not among the quote's numbers under any declared scale | (c) value 9 not among the quote's numbers under any declared scale
+ally.leakage_ca.JP,bounding,4,1,False,B17-032,(b) no quote; (c) value 0.9/0.2/1 not among the quote's numbers under any declared scale
+litho.covered_share.SA6691,judgement,22,3,False,B14_fabs-001.1-g1;B14_fabs-007.1-g1;B14_fabs-016.1-g1,(b) no quote; (c) value 31/25/36 not among the quote's numbers under any declared scale | (b) no quote; (c) value 17/10/27 not among the quote's numbers under any declared scale | (b) no quote; (c) value 5/0/10 not among the quote's numbers under any declared scale
+etch.covered_share.SA6691,judgement,4,1,False,B14_fabs-001.1-g1,(b) no quote; (c) value 31/25/36 not among the quote's numbers under any declared scale
+svc.drift_combine,judgement,13,2,False,RLB-002;RLB-003,(b) quote not found | (b) quote not found
+etch.rf_gen.dom_pace,judgement,15,4,False,P1S-003;P1S-005;P1S-007;P1A-011,(b) no quote | (b) no quote | (b) no quote | (b) no quote
+nonfab.rented.runoff_now,judgement,6,1,False,PX3-NF-011,(c) value 2 not among the quote's numbers under any declared scale
+nonfab.rented.runoff_gf_prob,judgement,39,1,False,PX3-NF-011,(c) value 2 not among the quote's numbers under any declared scale
+nonfab.rented.wind_q,judgement,22,1,False,RT16-026,(c) value 90 not among the quote's numbers under any declared scale
+scenario.service_compliance.imposed,judgement,43,1,False,AL-US-09,(c) value 0.93/0.8/0.98 not among the quote's numbers under any declared scale
+west.ai_board.sub_cover,judgement,10,1,False,P4S-029,(b) no quote
+rc.stock.magnet.us,judgement,9,1,False,P4S-007,(b) no quote
+rc.stock.yttrium.jp,judgement,5,1,False,V3G-FAB-F25,(c) value -0.74 not among the quote's numbers under any declared scale
+rc.share.wf6.us,judgement,8,1,False,NFG-017,(c) value 9500/9000/10000 not among the quote's numbers under any declared scale
+rc.share.wf6.jp,judgement,8,1,False,NFG-017,(c) value 9500/9000/10000 not among the quote's numbers under any declared scale
+rc.share.wf6.nl,judgement,8,1,False,NFG-017,(c) value 9500/9000/10000 not among the quote's numbers under any declared scale
+rc.share.wf6.kr,judgement,8,1,False,NFG-017,(c) value 9500/9000/10000 not among the quote's numbers under any declared scale
+rc.share.wf6.tw,judgement,8,1,False,NFG-017,(c) value 9500/9000/10000 not among the quote's numbers under any declared scale
+west.neon.china_share,judgement,31,3,False,NFG-010;NFG-003;NFG-023,(c) value 25/20/30 not among the quote's numbers under any declared scale | (c) value 10 not among the quote's numbers under any declared scale | (c) value 5 not among the quote's numbers under any declared scale
+west.neon.sub_cover,judgement,9,2,False,NFG-010;NFG-024,(c) value 25/20/30 not among the quote's numbers under any declared scale | (c) value 4/3/5 not among the quote's numbers under any declared scale
+west.wf6.china_share,judgement,8,1,False,NFG-017,(c) value 9500/9000/10000 not among the quote's numbers under any declared scale
+rc.pline.graphite_synthetic.eaf.us,transformation,2,1,False,D336R-001,"(b) FAIL: quote found at 10/11/6, the locator states page(s) [8, 9]"
+rc.pline.graphite_synthetic.eaf.jp,judgement,2,2,True,D336R-002;D336R-007,"(b) FAIL: quote found at 10/11/6, the locator states page(s) [8, 9] | (b) FAIL: quote found at 10/11/6, the locator states page(s) [8, 9]"
+rc.pline.graphite_synthetic.eaf.kr,judgement,2,2,True,D336R-003;D336R-008,"(b) FAIL: quote found at 10/11/6, the locator states page(s) [8, 9] | (b) FAIL: quote found at 10/11/6, the locator states page(s) [8, 9]"
+rc.pline.graphite_synthetic.eaf.tw,judgement,2,2,True,D336R-004;D336R-009,"(b) FAIL: quote found at 10/11/6, the locator states page(s) [8, 9] | (b) FAIL: quote found at 10/11/6, the locator states page(s) [8, 9]"
+rc.pline.graphite_synthetic.eaf.nl,judgement,2,2,True,D336R-005;D336R-010,"(b) FAIL: quote found at 10/11/6, the locator states page(s) [8, 9] | (b) FAIL: quote found at 10/11/6, the locator states page(s) [8, 9]"
+ally.leak_floor_cb.JP,bounding,4,1,False,B17-032,(b) no quote; (c) value 0.9/0.2/1 not among the quote's numbers under any declared scale
+etch.dom_imp.US,judgement,27,3,False,P1A-053;P1S-055;DTP-017,(b) no quote | (b) no quote | (b) quote too thin (a fragment is only numbers: include the words that say what they measure)
+etch.dom_imp.JP,judgement,24,3,False,P1A-053;P1S-055;P1A-037,(b) no quote | (b) no quote | (b) no quote
+hbm_tsv.dom_imp.US,judgement,16,3,False,P1A-053;P1S-055;DTP-030,(b) no quote | (b) no quote | (b) quote fuzzy
+hbm_tsv.dom_imp.JP,judgement,25,4,False,P1A-053;P1S-055;P1A-037;DTP-030,(b) no quote | (b) no quote | (b) no quote | (b) quote fuzzy
+hbm_depo.dom_imp.US,judgement,18,4,False,P1A-053;P1S-055;P1S-007;P1A-011,(b) no quote | (b) no quote | (b) no quote | (b) no quote
+hbm_depo.dom_imp.JP,judgement,26,3,False,P1A-053;P1S-055;P1A-037,(b) no quote | (b) no quote | (b) no quote
+hbm_bond.dom_imp.US,judgement,13,2,False,P1A-053;P1S-055,(b) no quote | (b) no quote
+hbm_bond.dom_imp.JP,judgement,15,2,False,P1A-053;P1S-055,(b) no quote | (b) no quote
+hbm_thin.dom_imp.US,judgement,13,2,False,P1A-053;P1S-055,(b) no quote | (b) no quote
+hbm_thin.dom_imp.JP,judgement,15,2,False,P1A-053;P1S-055,(b) no quote | (b) no quote
+hbm_metro.dom_imp.US,judgement,12,2,False,P1A-053;P1S-055,(b) no quote | (b) no quote
+hbm_metro.dom_imp.JP,judgement,13,2,False,P1A-053;P1S-055,(b) no quote | (b) no quote
+track.dom_imp.US,judgement,14,2,False,P1A-053;P1S-055,(b) no quote | (b) no quote
+track.dom_imp.JP,judgement,16,2,False,P1A-053;P1S-055,(b) no quote | (b) no quote
+litho.dom_imp.US,judgement,12,2,False,P1A-053;P1S-055,(b) no quote | (b) no quote
+litho.dom_imp.JP,judgement,15,2,False,P1A-053;P1S-055,(b) no quote | (b) no quote
+dom_imp.stock_q,judgement,13,4,False,DTP-011;DTP-013;DTP-016;DTP-017,(b) quote fuzzy | (b) quote too thin (a fragment is only numbers: include the words that say what they measure) | (b) quote too thin (a fragment is only numbers: include the words that say what they measure) | (b) quote too thin (a fragment is only numbers: include the words that say what they measure)
+dom_imp.loc_q,judgement,14,3,False,P1A-011;P1S-018;P1A-037,(b) no quote | (b) no quote | (b) no quote
+west_core.sales.2022,transformation,9,1,False,PX1-P-020,(c) value 0.97/0.95/0.99 not among the quote's numbers under any declared scale
+west_core.sales.2023,transformation,10,1,False,PX1-P-020,(c) value 0.97/0.95/0.99 not among the quote's numbers under any declared scale
+west_core.sales.2024,transformation,9,1,False,PX1-P-020,(c) value 0.97/0.95/0.99 not among the quote's numbers under any declared scale
+west_core.sales.2025,transformation,9,1,False,PX1-P-020,(c) value 0.97/0.95/0.99 not among the quote's numbers under any declared scale
+west_core.sales.2026,transformation,28,5,False,PX1-P-009;PX1-P-020;PX1-P-203-g1;PX1-P-206;PX1-P-223,(c) value 130/126.1/133.9 not among the quote's numbers under any declared scale | (c) value 0.97/0.95/0.99 not among the quote's numbers under any declared scale | (c) value 2e+07 not among the quote's numbers under any declared scale | (c) value 500 not among the quote's numbers under any declared scale | (c) value 0.675/0.65/0.7 not among the quote's numbers under any declared scale
+west_core.sales.2027,transformation,34,5,False,PX1-P-009;PX1-P-020;PX1-P-027;PX1-P-223;PX1-P-227,(c) value 130/126.1/133.9 not among the quote's numbers under any declared scale | (c) value 0.97/0.95/0.99 not among the quote's numbers under any declared scale | (c) value 43151/38000/49000 not among the quote's numbers under any declared scale | (c) value 0.675/0.65/0.7 not among the quote's numbers under any declared scale | (c) value 0.715/0.71/0.72 not among the quote's numbers under any declared scale
+west_core.install_lag_q,judgement,6,1,False,PT-P-011,(c) value 1/0.4/1 not among the quote's numbers under any declared scale
+west_core.hbm_spare,judgement,2,1,False,USC1-SUPPLY-009,(c) value 2 not among the quote's numbers under any declared scale
+west_core.gw0.us,bounding,13,1,False,PT-P-014,"(b) FAIL: quote found at 2025/9, the locator states page(s) [7]"
+levels.stock0_share.domestic,judgement,50,3,False,D1E-CTS-026;D1E-IFP-001;D1E-EPO-001,(c) value 180000/70000/450000 not among the quote's numbers under any declared scale | (c) value 1.729e+06/1.4e+06/2.2e+06 not among the quote's numbers under any declared scale | (c) value 660000/290000/1.6e+06 not among the quote's numbers under any declared scale
+levels.stock0_share.smuggled,judgement,50,3,False,D1E-CTS-026;D1E-IFP-001;D1E-EPO-001,(c) value 180000/70000/450000 not among the quote's numbers under any declared scale | (c) value 1.729e+06/1.4e+06/2.2e+06 not among the quote's numbers under any declared scale | (c) value 660000/290000/1.6e+06 not among the quote's numbers under any declared scale
+levels.stock0_share.licensed,judgement,50,3,False,D1E-CTS-026;D1E-IFP-001;D1E-EPO-001,(c) value 180000/70000/450000 not among the quote's numbers under any declared scale | (c) value 1.729e+06/1.4e+06/2.2e+06 not among the quote's numbers under any declared scale | (c) value 660000/290000/1.6e+06 not among the quote's numbers under any declared scale
+west.v2s.magnet.cover_months,judgement,4,1,False,P4S-007,(b) no quote
+west.v2s.faraday.cover_months,judgement,2,1,False,P4S-007,(b) no quote
+west.v2s.dy_magnet.soften_full_q,transformation,3,1,False,P4S-014,(b) no quote
+west.v2s.nd_magnet.soften_full_q,transformation,3,1,False,P4S-014,(b) no quote
+west.v2s.faraday.soften_full_q,transformation,3,1,False,P4S-014,(b) no quote
+repl.buy.west.2025,transformation,4,1,False,RC-032,(c) value 37000 not among the quote's numbers under any declared scale
+repl.buy.west.2026,transformation,4,2,False,RC-032;RC-033,(c) value 37000 not among the quote's numbers under any declared scale | (c) value 43000 not among the quote's numbers under any declared scale
+repl.buy.west.2027,transformation,5,2,False,RC-032;RC-033,(c) value 37000 not among the quote's numbers under any declared scale | (c) value 43000 not among the quote's numbers under any declared scale
+repl.buy.china.2024,transformation,4,1,False,RC-034-g1,(c) value 20000 not among the quote's numbers under any declared scale
+repl.buy.china.2025,transformation,5,1,False,RC-034-g1,(c) value 20000 not among the quote's numbers under any declared scale
+repl.buy.china.2026,transformation,5,1,False,RC-034-g1,(c) value 20000 not among the quote's numbers under any declared scale
+repl.buy.china.2027,transformation,6,1,False,RC-034-g1,(c) value 20000 not among the quote's numbers under any declared scale
+econ.cn.fin_rate,judgement,3,2,False,CEB4-012;CEB4-014-c1,(b) quote fuzzy | (b) quote fuzzy
+econ.cn.idle_depr_rate_yr,judgement,3,1,False,CEB4-010-c1,(b) quote fuzzy
+tm.asml.w.litho,transformation,4,1,False,B17-021,(b) no quote; (c) value 0.45/0.26/0.7 not among the quote's numbers under any declared scale
+tm.tel.china_rev,transformation,3,1,False,B3-J-018,(c) value 0.32/0.3/0.34 not among the quote's numbers under any declared scale
+tm.tel.sys_rev,transformation,2,1,False,B3-J-010,(b) quote not found
+tm.tel.w.track,transformation,2,2,True,B3-J-015;B3-J-012,(b) quote too thin (a fragment is only numbers: include the words that say what they measure) | (b) quote too thin (a fragment is only numbers: include the words that say what they measure)
+tm.tel.w.etch,transformation,2,2,True,B3-J-016;B3-J-013,(b) quote too thin (a fragment is only numbers: include the words that say what they measure) | (b) quote too thin (a fragment is only numbers: include the words that say what they measure)
+tm.screen.sys_rev,transformation,1,1,True,B3-J-027,(b) quote meaning differs (n:2.0 is not in the aligned passage)
+tm.screen.w.track,transformation,1,1,True,B3-J-033,(b) quote not found; (c) value 0.05 not among the quote's numbers under any declared scale
+tm.kokusai.svc_share,transformation,3,1,False,B3-J-044,"(b) FAIL: quote found at 17/18, the locator states page(s) [21]"
+tm.asmi.china_rev,judgement,4,4,True,B3-E-045;B3-E-046;B3-E-041;B3-E-042,(b) quote meaning differs (word change: revenue -> true home for talent capacit is not in the aligned passage) | (b) quote not found; (c) value 0.25/0.2/0.29 not among the quote's numbers under any declared scale | (b) quote not found | (b) quote not found
+tm.asmi.sys_rev,transformation,1,1,True,B3-E-041,(b) quote not found
+tm.amat.svc_china_rel,judgement,3,1,False,B3-W-009,(c) value 0.5 not among the quote's numbers under any declared scale
+tm.lam.svc_china_rel,judgement,3,1,False,B3-W-009,(c) value 0.5 not among the quote's numbers under any declared scale
+tm.kla.svc_china_rel,judgement,3,1,False,B3-W-009,(c) value 0.5 not among the quote's numbers under any declared scale
+tm.tel.svc_china_rel,judgement,3,1,False,B3-W-009,(c) value 0.5 not among the quote's numbers under any declared scale
+tm.screen.svc_china_rel,judgement,3,1,False,B3-W-009,(c) value 0.5 not among the quote's numbers under any declared scale
+tm.kokusai.svc_china_rel,judgement,3,1,False,B3-W-009,(c) value 0.5 not among the quote's numbers under any declared scale
+tm.asmi.svc_china_rel,judgement,3,1,False,B3-W-009,(c) value 0.5 not among the quote's numbers under any declared scale
+tm.asml.china_rev,transformation,4,1,False,B3-L-008,(c) value 44500/44000/45000 not among the quote's numbers under any declared scale
+tm.asml.displace_bl,judgement,7,1,False,B3-W-026,(b) quote meaning differs (word change: customer -> customers so that is not in the aligned passage)
+tm.tel.svc_share,transformation,4,1,False,B3-J-009,(b) quote not found
+tm.screen.svc_share,transformation,3,2,False,B3-J-028;B3-J-027,(b) quote meaning differs (n:2.0 is not in the aligned passage) | (b) quote meaning differs (n:2.0 is not in the aligned passage)
+tm.screen.backlog_years,transformation,3,1,False,B3-J-027,(b) quote meaning differs (n:2.0 is not in the aligned passage)
+tm.asmi.svc_share,transformation,3,2,False,B3-E-042;B3-E-041,(b) quote not found | (b) quote not found
+tm.asmi.backlog_years,transformation,3,2,False,B3-E-048;B3-E-041,(b) quote not found | (b) quote not found
+tm.asmi.displace_bl,judgement,2,1,False,B3-E-050,(b) quote not found
+tm.svc_parts_share,judgement,2,1,False,B3-J-009,(b) quote not found
+svc.scanner_q1.reach_O.none,scenario definition,4,1,False,FADE-212-35-c1,"(a) the row states sha256 663faca75e71, not the copy's c4eec8c6a78d"
+svc.scanner_q1.reach_O.half,scenario definition,1,1,True,FADE-212-42-c1,"(a) the row states sha256 c0d1b1af4a39, not the copy's e86cdfe90b84"
+svc.scanner_q1.repair_down,transformation,4,2,False,FADE-213-24-c1;FADE-209-01-f1,"(a) the row states sha256 67dbf4861b0c, not the copy's e4c18bd78364 | (c) value 70/90 not among the quote's numbers under any declared scale"

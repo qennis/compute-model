@@ -1,0 +1,62 @@
+{
+  "parameter": "hbm_thin.wheel_blade.dom_share_end,etch.sic_ring.dom_share_end,hbm_thin.tau_D_rel",
+  "current": {
+    "hbm_thin.wheel_blade.dom_share_end": "0 | 0 | 1 share",
+    "etch.sic_ring.dom_share_end": "0 | 0.5 | 1 share",
+    "hbm_thin.tau_D_rel": "0.2 | 0.5 | 1 ratio"
+  },
+  "narrows_if": "dom_share_end (both parts) is the domestic share of China's consumption of the part at the end of the baseline ramp (dom_end_yr, central 2031). Records that would narrow: (a) a dated statement in a filing (cninfo annual report, prospectus, IPO inquiry reply, investor-relations record) or an industry body of the domestic makers' share of China's semiconductor thinning-wheel/dicing-blade market, or of China's SiC etch focus-ring market, at a recent date (2024-2026), which bounds the share near the start of the ramp and, with a stated growth path, its end; (b) a company's or government plan's share target for about 2030 (a target bounds what insiders expect, a forecast not an observation); (c) domestic capacity (pieces per year) beside China's total consumption of the same part in one source. A current share is a lower-side anchor for the end share only if the ramp is rising; it is filed as attainable for the date it states and the verifier decides the mapping. Point margin 0.5 for both dom_share_end parameters: a share observed or targeted around 2025-2030 is a proxy for the share at dom_end_yr, which may be years later and is a baseline (no-cut) quantity. tau_D_rel: a record of the rated throughput (wafers/hour, UPH) of a domestic HBM-class thinning grinder or dicing saw (Hwatsing 华海清科, 迈为, 光力科技/ADT, 沈阳和研) compared with a DISCO tool in the same source (a prospectus or inquiry reply comparison table), or a statement that a domestic tool's throughput is X% of the imported one; point margin 0.25 for tau_D_rel because a spec-sheet throughput ratio of named comparable tools is close to the defined quantity but rated, not field, throughput. Throughputs of two tools in separate sources are notes (the ratio would need two sources).",
+  "widens_if": "dom_share_end: evidence that domestic wheels/blades or SiC rings already have a large share (above 0.5) or credible near-complete localisation targets (high end of 1 confirmed; central 0 contradicted), or that no domestic product is qualified for HBM thinning or 12-inch advanced etch and makers expect none (central near 0 for wheels confirmed, SiC central 0.5 contradicted). For SiC rings: domestic makers (珂玛科技, 富创精密, 臻宝, 先导) stating qualified supply to NAURA/AMEC tools and leading fabs with rising share; or statements that the high-end CVD-SiC ring market is held by CoorsTek/Tokai Carbon with domestic share in single digits. tau_D_rel: a domestic tool with throughput equal to or above DISCO's (high end 1 or above) or well below 0.2 (e.g. a domestic grinder handling far fewer wafers per hour, or needing extra passes for HBM-thin wafers); or records showing that domestic thinning tools are not used for HBM at all (the parameter then rests on a construct).",
+  "queries": [
+    "corpus: 划片刀",
+    "corpus: 减薄砂轮|背减砂轮",
+    "corpus: dicing blade|grinding wheel",
+    "corpus: 聚焦环|focus ring",
+    "corpus: 碳化硅.{0,6}环|SiC.{0,10}ring",
+    "corpus: 珂玛|富创精密|臻宝",
+    "corpus: 减薄机|研磨机|划片机",
+    "corpus: UPH|片/小时|wafers per hour",
+    "corpus: 华海清科",
+    "data: 6804",
+    "data: focus ring|SiC ring",
+    "cninfo: 光力科技 划片刀",
+    "cninfo: 三超新材 半导体",
+    "cninfo: 国机精工 减薄砂轮",
+    "cninfo: 珂玛科技 碳化硅",
+    "cninfo: 富创精密 碳化硅",
+    "cninfo: 华海清科 减薄",
+    "cninfo: 和研科技",
+    "cninfo: 迈为股份 减薄",
+    "cninfo: 先导 碳化硅 环",
+    "cninfo: 中微公司 聚焦环",
+    "cninfo: 北方华创 零部件 国产化",
+    "web: 划片刀 国产化率",
+    "web: 减薄砂轮 国产化率",
+    "web: 沈阳和研 划片刀 市场占有率",
+    "web: 苏州赛尔科技 划片刀",
+    "web: 三超新材 减薄砂轮 长鑫",
+    "web: 碳化硅 聚焦环 国产化率",
+    "web: 碳化硅 聚焦环 国产 珂玛科技",
+    "web: 臻宝科技 碳化硅环",
+    "web: CVD SiC focus ring China domestic share",
+    "web: 华海清科 减薄机 产能 片/小时 DISCO",
+    "web: 减薄机 国产 HBM 验证",
+    "web: 光力科技 划片机 UPH DISCO 对比",
+    "web: 迈为 研磨机 HBM 减薄",
+    "openalex: SiC focus ring etch",
+    "wayback: hwatsing.com 减薄"
+  ],
+  "source_classes": [
+    "Chinese exchange filings on cninfo/SSE/SZSE: annual reports, prospectuses (招股说明书), IPO and refinancing inquiry replies (问询函回复), investor-relations records (投资者关系活动记录表) of 光力科技, 三超新材, 国机精工, 华海清科, 迈为股份, 珂玛科技, 富创精密, 中微公司, 北方华创, and of unlisted makers' IPO files (和研科技, 臻宝, 赛尔)",
+    "company product pages and spec sheets for thinning grinders and dicing saws (DISCO, Hwatsing, GL Tech/ADT, 和研) giving UPH",
+    "industry bodies and analyst reports (SEMI, 中国电子专用设备工业协会, broker notes) as relays",
+    "government plans (localisation targets) and procurement notices",
+    "the project's corpus and prior research tables"
+  ],
+  "stop_rule": "Stop after 60 queries in total, or after 12 consecutive queries with no new source.",
+  "point_margins": {
+    "hbm_thin.wheel_blade.dom_share_end": 0.5,
+    "etch.sic_ring.dom_share_end": 0.5,
+    "hbm_thin.tau_D_rel": 0.25
+  }
+}

@@ -1,0 +1,74 @@
+# C0 (Ann. 2024 No. 46 item 2 returning on 27 Jan 2027), state S1, dial "tolerated". D368 method; inputs from
+# notes/retal_v2/C0/trade/CENSUS_SUMMARY.md (US Census, Jan 2021 - Sep 2026), C0/usgs_repro/REPORT.md (tau, elasticities),
+# FIRMS/ (stocks, qualification), LIT corrected syntheses (leakage, substitution, stocks). Units: tonnes / month; VA in BEA-table
+# USD mn per month (rc.go x rc.vago / 12). Criticality classification hashed with this file (SPEC 2): Leontief only where a sourced
+# qualification time exists AND no qualified non-China supplier with spare capacity: Ge -> IR optics only (LightPath 12-18 months;
+# Ge leakage 0.08 suggests no spare).
+countries:
+  US:
+    gallium:
+      switching_nonchina: {spare_share: 1, t_half_m: [15, 15], t_full_m: [18, 18], cap_q: [0, 0, 0, 0.004, 0.007, 0.01, 0.013, 0.016]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [435000, 2500000]   # D381 (3): the S0q / S4 range (Census UV p10 low, Argus top); grade C
+      baseline_use: [1.4, 1.8]            # US Ga consumption about 19 t/yr (MCS 2026), metal basis
+      buyer_classes:
+        direct: {O: [0, 0], reach: [0.8, 1.0], approval: [0.0, 0.3], delay_m: [2, 3]}   # D378 C378-52: China's own record (GACC) to the US, 0 in 2025-26
+        via_third: {O: {dist: pert, min: 0.0, mode: 0.077, max: 1.275}, reach: [0, 0], approval: [0.0, 0.3], delay_m: [2, 3]}   # D378 C378-52: US Census China-origin flow arriving via third countries; reach 0 when tolerated (destination ban). Before: China-origin 2026: Jan-Sep mean 0.26 t/mo, Apr-Aug 0.47
+      leakage: {plateau: [0.6, 1.0], third_bound: [1.0, 2.5], t_half_m: [1, 5], t_full_m: [3, 10]}      # refined Ga from CA / JP / DE (feedstock channel, tolerated)
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}      # A = 0 for Ga in year 1 (SPEC 1.4)
+      stocks:
+        transit_m: [0.5, 1.5]
+        front_load: [1.0, 1.5]
+        classes:
+          thin: {weight: 0.35625, cover_m: [0.5, 1.2]}
+          lean: {weight: 0.59375, cover_m: [0.5, 1.5]}
+          stocked: {weight: 0.05, cover_m: [6, 12]}
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}
+      users:
+        semis_334413: {use_share: 1.0, value_per_unit: 1, cost_share: 0.01, tau: 0.07, va_month: 5201}
+      price_branch: {Q_annual: 76, eS: 0.40, eD: -0.50, PM_musd: 116.7, k_musd_per_pp: 32.4}
+    germanium:
+      switching_nonchina: {spare_share: 1, t_half_m: [9, 9], t_full_m: [9, 9], cap_q: [0.116, 0.233, 0.349, 0.466, 0.582, 0.699, 0.815, 0.932]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [2500000, 11000000]   # D381 (3): the S0q / S4 range (Argus top); grade C
+      baseline_use: [1.2, 1.6]            # US net imports 17 t (2025); consumption unreported
+      buyer_classes:
+        direct: {O: [0, 0], reach: [0.8, 1.0], approval: [0.0, 0.3], delay_m: [2, 3]}   # D378 C378-52: China's own record (GACC) to the US, 0 in 2025-26
+        via_third: {O: {dist: pert, min: 0.0, mode: 0.048, max: 0.354}, reach: [0, 0], approval: [0.0, 0.3], delay_m: [2, 3]}   # D378 C378-52: US Census China-origin flow arriving via third countries; reach 0 when tolerated (destination ban). Before: China-origin 2026: Jan-Sep mean 0.09 t/mo, Jun-Aug 0.25
+      leakage: {plateau: [0.05, 0.33], third_bound: [0.1, 0.3], t_half_m: [1, 5], t_full_m: [3, 10]}     # Ge row 0.08 (0.05-0.5), grade C
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}   # grade D outside rare earths
+      stocks:
+        transit_m: [0.5, 1.5]
+        front_load: [1.0, 1.0]
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}
+          stocked: {weight: 0, cover_m: [6, 12]}
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}
+      users:
+        ir_334511: {use_share: 0.33, value_per_unit: 10, cost_share: 0.02, tau: 0.069, va_month: 4228, critical: false, qual_m: 12}   # D368a: SPEC 2 condition 2 not shown; Leontief only in --bound all_leontief
+        fibre_335920: {use_share: 0.45, value_per_unit: 2, cost_share: 0.05, tau: 0.2294, va_month: 419}
+        semis_334413: {use_share: 0.19, value_per_unit: 5, cost_share: 0.01, tau: 0.018, va_month: 5201}
+        optics_333314: {use_share: 0.03, value_per_unit: 8, cost_share: 0.02, tau: 0.024, va_month: 238}
+      price_branch: {Q_annual: 69, eS: 0.50, eD: -0.29, PM_musd: 43.8, k_musd_per_pp: 48.2}
+    antimony:
+      switching_nonchina: {spare_share: 0.461, t_half_m: [15, 15], t_full_m: [24, 24], cap_q: [0.135, 0.166, 0.197, 0.228, 0.259, 0.29, 0.32, 0.461]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [17000, 60000]   # D368c: MCS 2026, Census 2026 oxide (verify_d368); grade A/B
+      baseline_use: [2000, 3000]          # t/mo; 2025 apparent consumption 45 kt incl. stock-building
+      buyer_classes:
+        direct: {O: [0, 0], reach: [0.8, 1.0], approval: [0.0, 0.3], delay_m: [2, 3]}   # D378 C378-52: China's own record (GACC) to the US, 0 in 2025-26
+        via_third: {O: {dist: pert, min: 15.0, mode: 33.8, max: 70.2}, reach: [0, 0], approval: [0.0, 0.3], delay_m: [2, 3]}   # D378 C378-52: US Census China-origin flow arriving via third countries; reach 0 when tolerated (destination ban). Before: China-origin 1-4.6% of 1-2.1 kt
+        china_owned_hub: {O: {dist: pert, min: 184, mode: 303, max: 869}, reach: [0, 0], approval: 0, delay_m: 0}            # S1b (ii): untouched when tolerated
+      leakage: {plateau: [0.3, 0.6], third_bound: [500, 1500], t_half_m: [1, 5], t_full_m: [3, 10]}
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}
+      stocks:
+        transit_m: [0.5, 1.5]
+        front_load: [1.0, 2.0]          # 2025 oxide stock-build 1.4 -> 3.3 kt/mo
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}
+          stocked: {weight: 0, cover_m: [6, 12]}
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}
+      users:
+        ammo_33299A: {use_share: 0.20, value_per_unit: 10, cost_share: 0.05, tau: 0.179, va_month: 672}
+        resins_325211: {use_share: 0.35, value_per_unit: 2, cost_share: 0.03, tau: 0.144, va_month: 2416}
+        other_uses: {use_share: 0.45, value_per_unit: 1, cost_share: 0.03, tau: 0.03, va_month: 7494}
+      price_branch: {Q_annual: 115000, eS: 0.27, eD: -0.12, PM_musd: 217.8, k_musd_per_pp: 7.0}

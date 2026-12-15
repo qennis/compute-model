@@ -1,0 +1,23 @@
+{
+ "source_id": "S-1acf5e931b",
+ "url": "https://www.ecfr.gov/current/title-15/section-740.10",
+ "url_normalized": "https://www.ecfr.gov/current/title-15/section-740.10",
+ "retrieved_at": "2026-10-22T15:50:45Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-740/section-740.10",
+ "redirects": [
+  "https://www.ecfr.gov/current/title-15/section-740.10"
+ ],
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 111591,
+ "sha256": "fe8b238b18fbc627b07c6d5d691bc7ad99858f7a55ea52126723720cf702a8ea",
+ "payload": "raw/sources/S-1acf5e931b/payload.html",
+ "warc": "raw/sources/S-1acf5e931b/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "",
+ "wayback_timestamp": "",
+ "wayback_status": "",
+ "wayback_lookup": "failed: JSONDecodeError"
+}

@@ -1,0 +1,17 @@
+param_id,status,why
+west.tungsten.reroute_lag_q,registered,0|1|2
+west.tungsten.reroute_q,registered,1|2|6
+west.inp.reroute_lag_q,registered,0|1|3
+west.inp.reroute_q,registered,1|2|6
+west.hf.reroute_lag_q,registered,0|1|3
+west.hf.reroute_q,registered,1|2|6
+west.wf6.reroute_lag_q,registered,0|1|3
+west.wf6.reroute_q,registered,1|2|6
+west.neon.reroute_lag_q,registered,0|1|3
+west.neon.reroute_q,registered,1|2|6
+west.electronics.reroute_lag_q,registered,0|1|2
+west.electronics.reroute_q,registered,1|2|8
+west.ai_board.reroute_lag_q,registered,1|2|4
+west.ai_board.reroute_q,registered,2|4|8
+west.optics_module.reroute_lag_q,registered,0|1|2
+west.optics_module.reroute_q,registered,1|2|6

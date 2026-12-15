@@ -1,0 +1,24 @@
+{
+ "source_id": "S-90a0a9f04c",
+ "url": "https://www.linkedin.com/company/asml/people/?facetGeoRegion=102890883&keywords=eindhoven",
+ "url_normalized": "https://www.linkedin.com/company/asml/people/?facetGeoRegion=102890883&keywords=eindhoven",
+ "retrieved_at": "2026-10-16T04:02:30Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fasml%2Fpeople%2F%3FfacetGeoRegion%3D102890883%26keywords%3Deindhoven",
+ "redirects": [
+  "https://www.linkedin.com/company/asml/people/?facetGeoRegion=102890883&keywords=eindhoven"
+ ],
+ "content_type": "text/html",
+ "bytes": 431644,
+ "sha256": "efb29af73974e94aff02ce33682961a7963b6a404eea9448c9e9884f693a2bf9",
+ "payload": "raw/sources/S-90a0a9f04c/payload.html",
+ "warc": "raw/sources/S-90a0a9f04c/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "",
+ "wayback_timestamp": "",
+ "wayback_status": "",
+ "wayback_lookup": "ok",
+ "cdx_lookup": "ok, no capture with status 200"
+}

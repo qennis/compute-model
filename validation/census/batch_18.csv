@@ -1,0 +1,1372 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B13b-004","read by a derivation","B13b","","service.domestic_capacity_growth_q.litho","0.0|0.04|0.15","0.0","0.04","0.15","","2026-10-13","","","","C","","","","Own reasoning from ASML's China staff (rows below) and default.group.service_learn_q (2/8/20)","","","","","",""
+"B13b-005","read by a derivation","B13b","","service.domestic_capacity_growth_q.etch","0.0|0.03|0.1","0.0","0.03","0.1","","2026-10-13","","","","C","","","","Own reasoning; SMIC 2025 incident recovered in about two quarters (B13, grade B)","","","","","",""
+"B13c-007","read by a derivation","B13c","","svc.scanner.handling.drift_q","0|0.003|0.015","0.0","0.003","0.015","share per quarter","2026-10-14","","","","D","","","T-9763023e1b","Q1 row wafer and reticle handling","","","","","",""
+"B13c-008","read by a derivation","B13c","","svc.scanner.calibration.drift_q","0|0.07|0.239","0.0","0.07","0.239","share per quarter","2026-10-14","","","","D","","W1-127;W1-129;W1-130;W1-212","T-ae1f6986f0","Q1 rows 'set-up calibration after major interruption (event-driven)' (U 0.015 + Y 0.04; highs 0.069 + 0.10), fleet matching (0.0075 + 0.0075; highs 0.03 each), updates (0/0/0.01). Gate: W1-130, W1-212 (A); +160 h per table swap under OEM service W1-127 (A); grid jump ~5 nm W1-129 (A); lambda, hours, v, p all D","","","","","",""
+"B15-011","read by a derivation","B15","","realloc.parts.lag_q","0|1|2","0.0","1.0","2.0","quarters","2025-03-07","","","","C","","","S-c058a26155","https://www.csis.org/analysis/deepseek-huawei-export-controls-and-future-us-china-ai-race; own reasoning","https://www.csis.org/analysis/deepseek-huawei-export-controls-and-future-us-china-ai-race","raw/sources/S-c058a26155","build/source_text/S-c058a26155-b347459be6-v3.txt","","",""
+"B15-014","read by a derivation","B15","","realloc.service.reachable_share","0.0|0.6|1.0","0.0","0.6","1.0","","2025-12-18","","","","C","","","S-185db35197","https://www.chinastrategy.org/2025/12/18/china-boosts-ai-chip-output-by-upgrading-older-asml-machines/ (FT mirror); B5 and B13 (Qingdao Jiading, Beijing BNE, CETC 45); https://www.csis.org/analysis/deepseek-huawei-export-controls-and-future-us-china-ai-race","https://www.chinastrategy.org/2025/12/18/china-boosts-ai-chip-output-by-upgrading-older-asml-machines/","raw/sources/S-185db35197","","","",""
+"B15-015","read by a derivation","B15","","realloc.service.lag_q","0|1|3","0.0","1.0","3.0","quarters","2026-10-13","","","","C","","","S-185db35197","Own reasoning; https://www.chinastrategy.org/2025/12/18/china-boosts-ai-chip-output-by-upgrading-older-asml-machines/ (FT mirror)","https://www.chinastrategy.org/2025/12/18/china-boosts-ai-chip-output-by-upgrading-older-asml-machines/","raw/sources/S-185db35197","","","",""
+"B15-018","read by a derivation","B15","","realloc.tools.reachable_share.etch","0.05|0.3|0.7","0.05","0.3","0.7","","2025-03-07","","","","C","","","S-c058a26155","https://www.csis.org/analysis/deepseek-huawei-export-controls-and-future-us-china-ai-race","https://www.csis.org/analysis/deepseek-huawei-export-controls-and-future-us-china-ai-race","raw/sources/S-c058a26155","build/source_text/S-c058a26155-b347459be6-v3.txt","","",""
+"B15-020","read by a derivation","B15","","realloc.tools.lag_q.etch","1|2|4","1.0","2.0","4.0","quarters","2025-03-07","","","","C","","","S-c058a26155","https://www.csis.org/analysis/deepseek-huawei-export-controls-and-future-us-china-ai-race","https://www.csis.org/analysis/deepseek-huawei-export-controls-and-future-us-china-ai-race","raw/sources/S-c058a26155","build/source_text/S-c058a26155-b347459be6-v3.txt","","",""
+"B19-009","read by a derivation","B19","","allyfold.NL.solo_prob","0.05|0.25|0.6","0.05","0.25","0.6","share","2010-2026","","","","C","","","T-5bd164c50b","Nexperia (B17 sec. 7; B19 sec. 1); Dutch 2023-24 SME controls held without targeted retaliation (B17 sec. 3); B3_episodes.csv base rates","","","","","",""
+"B2-004","read by a derivation","B2","","west.dy_magnet.pre_cut","0|0.1|0.5","0.0","0.1","0.5","share","2026-10-12","","","","A","","","T-10ef097b27","US Census HTS-10 8505.11.0070 imports from China (API pulled 2026-10-12): Jan-Aug 2026 at 0.94 of 2024 monthly average in tonnes and 0.99 in value; Jan-Jul 0.87 of Jan-Jul 2024; Chinese customs via Silverado 0.84","","","","","",""
+"B21-019","cited by a handoff proposal; read by a derivation","B21","","hbm.bond.share_us","0|0.03|0.1","0.0","0.03","0.1","share of group","2023-2025","","","","C","","","T-067a272120","K&S (US-listed, APAMA TCB, Singapore-made); customs 84864029 USA 5-8%","","","","","",""
+"B21-034","read by a derivation","B21","","realloc.tools.reach.hbm_bond","0|0.1|0.3","0.0","0.1","0.3","","2026-07","","","","C","","","","own reasoning; Hana (B): CXMT works with Tongfu on HBM since 2024; TC-NCF die-stacking bonders exist only at HBM lines (CXMT, XMC/Huawei consortium, Tongfu); OSAT TCB tools for flip-chip are a different configuration","","","","","",""
+"B4-006","read by a derivation","B4","","west.gallium.reroute","0|0.4|1.0","0.0","0.4","1.0","share","2026-08","","","","A","","","T-bf46d8a5f8","US Census 8112.92.1000 in trade_data/out (C2); USGS MCS 2026","","","","","",""
+"B5-008","read by a derivation","B5","","default.group.service_learn_q","2|8|20","2.0","8.0","20.0","quarters","2025-12","","","","B","","","T-713fef451e","SMIC 2025 (2 quarters); YMTC (4-8 quarters); CXMT prospectus (parts prices back to 2022 level in about 10 quarters)","","","","","",""
+"B6-009","read by a derivation","B6","","mem.import.leak_share","0|0.05|0.15","0.0","0.05","0.15","","2026-09-04","","","","C","","","T-d38710ece9","Epoch AI (opened): about 78k 950DT (96 GB) on smuggled HBM in 2026, from Samsung distributors' excess revenue at $15/GB","","","","","",""
+"P1S-049","read by a derivation","pair1_china_tool_parts","YMTC process migration to domestic tools","natural_experiment","Domestic suppliers (AMEC, Naura, Piotech) increasingly handle major process steps; YMTC still relies on key ASML and Lam tools; 'latest 3D NAND chips made with Chinese equipment have increased defects and lower yields'","","","","qualitative","2024-09-18","","","","B","","","S-92e4f1a3f8","TechNode citing Bloomberg/TechInsights teardown","https://technode.com/2024/09/20/ymtc-advances-homegrown-chipmaking-technology/","raw/sources/S-92e4f1a3f8","","","",""
+"P3S-047","read by a derivation","pair3_us_grid_power","MV switchgear/control panels >1 kV (HS 853720)","share","US imports $940M (2023, +84% YoY): Mexico 25%, Korea 18.1%, Canada 16.4%, Germany 11.7%, Switzerland 6.2%, China 6.5%","","","","% of value","2023","","","","B","","","S-9e44a32236","TrendEconomy (Comtrade-derived), US imports 853720","https://trendeconomy.com/data/h2/UnitedStatesOfAmerica/853720","raw/sources/S-9e44a32236","","","",""
+"P4A-048","read by a derivation","pair4_us_minerals_components","Germanium/antimony/gallium - Teck Trail (Canada)","substitution","Canada Growth Fund up to C$400M (part of up to C$850M program) 'could potentially double' Trail's Ge and Sb capacity and add new Ga capacity; Canada gets offtake rights; volumes/timeline undisclosed","","","","multiple","2026-07-08","","","","B","","","S-fd323b5b52","Teck to receive up to $400m Canadian investment for germanium, gallium, antimony scale-up (Mining Weekly)","https://www.miningweekly.com/article/teck-to-receive-up-to-400m-canadian-investment-for-germanium-gallium-antimony-scale-up-2026-07-08","raw/sources/S-fd323b5b52","","","",""
+"P4S-057","read by a derivation","pair4_us_minerals_components","PCBs - China-located share of global output","share","Taiwanese-owned PCB output ~62% made in mainland China, ~35% in Taiwan (2024, TPCA). Combined with mainland-owned makers' 34.9% (2024) / 37.6% (2025) share, nearly all China-made: China-located output >= ~0.35 + 0.30x0.62 ~= 53-56% of global PCB value (calc; excludes Japanese/Korean China plants, so a lower bound on that axis)","","","","%","2024-09","","","","B","","","S-34e052f013","AI、衛星、車用發展,台商 PCB 今年產值重返 8,000 億元 (TechNews, citing TPCA)","https://cdn.technews.tw/2024/09/18/taiwan-pcb-output-value-taiwan/","raw/sources/S-34e052f013","","","",""
+"P4S-065","read by a derivation","pair4_us_minerals_components","AI-server PCBs - Gold Circuit (金像電) location","substitution","GCE expanding four sites at once: Taiwan capacity ~+50% YoY in 2H26; Suzhou Plant 2 and Thailand Plant 2 contribute from 2H27; Changshu also expanding; Thai capacity could rise 5-6x; 2026 capex NT$19B; Jan-Aug 2026 revenue NT$64.1B (+71%)","","","","%; NT$","2026-09-23","","","","B","","","S-626e74d1c0","金像電 (Money Weekly)","https://www.moneyweekly.com.tw/_Article?AID=250910","raw/sources/S-626e74d1c0","","","",""
+"Q3-D-012","cited by a handoff keep row","Q3","product_mix / CXMT_HF","CXMT IPO prospectus (July 2026) use of proceeds: 29.5bn yuan across 3 named projects (13bn DRAM technology upgrade, 9bn next-gen DRAM research, 7.5bn wafer line upgrades), no dedicated HBM project; remaining ~28bn yuan working capital. Output reported booked through end-2027 (Dell, HP, Lenovo, Apple ahead of smaller buyers); five-year >$7bn server DRAM deal with ByteDance (July 2026) and $3bn Tencent deal (June 2026); server products 8.4% of revenue 2024 -> 26.5% 2025","0 yuan named for HBM of 29.5bn","","","","yuan","2026-07","The filing contains no dedicated HBM project and no disclosed funding commitment to a near-term HBM expansion, and CXMT hasn't broken down where the remaining roughly 28 billion yuan goes beyond describing it as working capital.","same","article body","C","","","S-1bb4f45106","CXMT posts blistering 466% leap in Shanghai IPO - bulk of spending to be focused on DRAM production, no HBM in sight","https://www.tomshardware.com/tech-industry/cxmt-closes-up-466-percent-in-shanghai-debut-with-no-hbm-project-in-its-ipo-prospectus","raw/sources/S-1bb4f45106","build/source_text/S-1bb4f45106-61b2307d70-v3.txt","exact","archived source (live capture)","illion) in Asia's largest IPO of 2026, and its prospectus assigns the bulk of the named project spending to wafer lines and process upgrades for DRAM it already produces, with nothing earmarked for high-bandwidth memory. Go deeper with TH Premium: Memory   
+ 
+ 
+ (Image credit: SK Hynix) AI data centers are swallowing the world's memory and storage supply The future of DRAM: From DDR5 to future ICs High-bandwidth memory roadmap Here's why HBM is coming for your PC's RAM The prospectus splits 29.5 billion yuan across three projects: 13 billion yuan for DRAM technology upgrades, 9 billion yuan for next-generation DRAM research, and 7.5 billion yuan for memory wafer manufacturing line upgrades. The filing contains no dedicated HBM project and no disclosed funding commitment to a near-term HBM expansion, and CXMT hasn't broken down where the remaining roughly 28 billion yuan goes beyond describing it as working capital. Conventional DRAM yields more than three times the bits per wafer that HBM does, and  SemiAnalysis  models CXMT's 8-high HBM3 yield at around 25%. Its cost per bit on DDR5 runs more than 30% above Samsung, SK hynix, and Micron. CXMT will add around 85,000 wafer starts per month of DRAM capacity this year, against 60,000 at SK hynix, 30,000 at Micron, and 15,000 at Samsung, per SemiAnalysis estimates. Latest Videos From Tom's Hardware Watch full video here:  That puts the company on course for roughly 350,000 wafer starts per month by the end of 2026,  within 25,000 of Micron's total  on Citrini Research's model, before a  Shanghai fab two to three times the size of its Hefei headquarters  r"
+"Q3-D-013","cited by a handoff proposal","Q3","product_mix / CXMT_HF","Wafer trade ratio and yield for CXMT HBM: conventional DRAM yields more than 3x the bits per wafer of HBM; SemiAnalysis models CXMT 8-high HBM3 yield ~25%",">3 (bits per wafer, DRAM : HBM); HBM3 yield 25%","","","","ratio; share","2026-07","Conventional DRAM yields more than three times the bits per wafer that HBM does, and SemiAnalysis models CXMT's 8-high HBM3 yield at around 25%.","same","article body","C","","","S-1bb4f45106","CXMT posts blistering 466% leap in Shanghai IPO","https://www.tomshardware.com/tech-industry/cxmt-closes-up-466-percent-in-shanghai-debut-with-no-hbm-project-in-its-ipo-prospectus","raw/sources/S-1bb4f45106","build/source_text/S-1bb4f45106-61b2307d70-v3.txt","normalised","archived source (live capture)","
+ 
+     
+ 
+ 
+PC Components
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+View PC Components
+ 
+ 
+ 
+ 
+Memory  
+ 
+ 
+ 
+ 
+ 
+ 
+RAM
+ 
+ 
+ 
+ 
+DRAM
+ 
+ 
+ 
+ 
+DDR5
+ 
+ 
+   
+ 
+ 
+Storage  
+ 
+ 
+ 
+ 
+ 
+ 
+View Storage
+ 
+ 
+ 
+ 
+HDDs
+ 
+ 
+ 
+ 
+SSDs
+ 
+ 
+   
+ 
+ 
+Cooling  
+ 
+ 
+ 
+ 
+ 
+ 
+View Cooling
+ 
+ 
+ 
+ 
+Air Cooling
+ 
+ 
+ 
+ 
+Liquid Cooling
+ 
+ 
+ 
+ 
+Thermal Paste
+ 
+ 
+   
+ 
+ 
+Networking  
+ 
+ 
+ 
+ 
+ 
+ 
+View Networking
+ 
+ 
+ 
+ 
+Routers
+ 
+ 
+   
+ 
+ 
+Motherboards
+ 
+ 
+ 
+ 
+Overclocking
+ 
+ 
+ 
+ 
+PC Cases
+ 
+ 
+ 
+ 
+PC Building
+ 
+ 
+ 
+ 
+Power Supplies
+ 
+     
+ 
+ 
+News
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+View News
+ 
+ 
+ 
+ 
+Tech Industry News  
+ 
+ 
+ 
+ 
+ 
+ 
+View Tech Industry News
+ 
+ 
+ 
+ 
+CPU News
+ 
+ 
+ 
+ 
+GPU News
+ 
+ 
+ 
+ 
+Chips Act
+ 
+ 
+ 
+ 
+Semiconductors
+ 
+ 
+ 
+ 
+Cybersecurity
+ 
+ 
+ 
+ 
+Supercomputers
+ 
+ 
+ 
+ 
+Quantum Computing
+ 
+ 
+   
+ 
+ 
+Company News  
+ 
+ 
+ 
+ 
+ 
+ 
+AMD
+ 
+ 
+ 
+ 
+Intel
+ 
+ 
+ 
+ 
+Nvidia
+ 
+ 
+ 
+ 
+Microsoft
+ 
+ 
+ 
+ 
+TSMC
+ 
+ 
+ 
+ 
+IBM
+ 
+ 
+ 
+ 
+ASML
+ 
+ 
+   
+ 
+ 
+Newsletter
+ 
+     
+ 
+ 
+Laptops
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+View Laptops
+ 
+ 
+ 
+ 
+Gaming Laptops
+ 
+ 
+ 
+ 
+Ultrabooks
+ 
+ 
+ 
+ 
+Processors  
+ 
+ 
+ 
+ 
+ 
+ 
+Intel Lunar Lake
+ 
+ 
+ 
+ 
+Intel Panther Lake
+ 
+ 
+ 
+ 
+AMD Strix Point
+ 
+ 
+ 
+ 
+AMD Gorgon Point
+ 
+ 
+ 
+ 
+Qualcomm Snapdragon X
+ 
+ 
+ 
+ 
+Qualcomm Snapdragon X2
+ 
+ 
+   
+ 
+ 
+Laptop Brands  
+ 
+ 
+ 
+ 
+ 
+ 
+Apple
+ 
+ 
+ 
+ 
+Asus
+ 
+ 
+ 
+ 
+HP
+ 
+ 
+ 
+ 
+Lenovo
+ 
+ 
+ 
+ 
+Microsoft
+ 
+ 
+ 
+ 
+MSI
+ 
+ 
+ 
+ 
+Razer
+ 
+ 
+       
+ 
+ 
+Desktops
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+View Desktops
+ 
+ 
+ 
+ 
+PC Building  
+ 
+ 
+ 
+ 
+ 
+ 
+View PC Building
+ 
+ 
+ 
+ 
+PC Cases
+ 
+ 
+   
+ 
+ 
+Gaming PCs
+ 
+ 
+ 
+ 
+Monitors  
+ 
+ 
+ 
+ 
+ 
+ 
+View Monitors
+ 
+ 
+ 
+ 
+Gaming Monitors
+ 
+ 
+   
+ 
+ 
+Peripherals  
+ 
+ 
+ 
+ 
+ 
+ 
+View P"
+"Q3-D-039","cited by a handoff keep row","Q3","parts / scanner_ArFi","OEM statement that all NXT:1970Ci can be field-upgraded to NXT:1980Di performance and that ASML provides an upgrade path for earlier NXT models: OEM upgrade kits on one platform, which is evidence that NXT:19x0 tools share a platform; it is not evidence that installed modules can be swapped between tools without OEM kits or calibration","qualitative","","","","","2015-09-29","All TWINSCAN NXT:1970Ci systems can be upgraded in the field to the performance level of an NXT:1980Di. ASML also provides an upgrade path for previous TWINSCAN NXT models to further extend chipmakers' capital investment.","","para 4","A","","","S-4df56c339e","ASML ships new TWINSCAN NXT immersion lithography platform (press release, EEJournal reprint)","https://www.eejournal.com/industry_news/2015092905/","raw/sources/S-4df56c339e","build/source_text/S-4df56c339e-c488ea5bc0-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ASML ships new TWINSCAN NXT immersion lithography platform, delivering improved performance for volume production at next-generation process nodes – EEJournal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to content 
+ 
+ 
+ 
+ 📧  Subscribe to the EE Journal Daily Newsletter! 
+ Search 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Feature Articles Fish Fry Latest News Chalk Talks 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ News 
+ 
+ ASML ships new TWINSCAN NXT immersion lithography platform, delivering improved performance for volume production at next-generation process nodes 
+ 
+ September 29, 2015 
+ 
+ 
+ Semiconductor 
+ 
+ VELDHOVEN, the Netherlands, 29 September 2015 – ASML Holding NV (ASML) today announced the first shipment of its new TWINSCAN™ NXT:1980Di immersion lithography system to support increasingly demanding multiple-patterning performance requirements. Demonstrating 1.2 nanometer (nm) dedicated chuck overlay and better than 10 nm focus uniformity, the NXT"
+"Q3-D-053","cited by a handoff proposal","Q3","whole_tools / SMIC_SN / etch_unspecified","Stockpiled US-built etch, deposition and inspection/metrology tools moved from SiEn (SIEN), Pensun (PST) and Huawei Dongguan (HW_DG) to SMIC SN2. No tool count given. Sale negotiated 2024Q4, completed 2025Q1; 'installed at SMIC SN2 or on-site awaiting installation' as of Mar 2025. Donors had never used some of it (stockpile, 'buy everything you can, while you can'). Consequence stated: SN2 target 50k 7nm wpm by end-2025; SN2 equipment bottleneck eliminated, facility size the new bottleneck.","1-2","1.0","","2.0","quarters from negotiation start to completion (sale negotiated Q4 2024, completed Q1 2025); install timing after delivery not given","2025-03","This sale was negotiated in Q4 of 2024 and completed in Q1 of 2025. The sources are under the impression that all of the desired equipment is currently either installed at SMIC SN2 or on-site awaiting installation.","(English original)","section on SMIC equipment bottleneck (web page, ~75% of text)","C","","","S-c058a26155","DeepSeek, Huawei, Export Controls, and the Future of the U.S.-China AI Race (CSIS, G. Allen)","https://www.csis.org/analysis/deepseek-huawei-export-controls-and-future-us-china-ai-race","raw/sources/S-c058a26155","build/source_text/S-c058a26155-b347459be6-v3.txt","exact","archived source (live capture)","ffiliation with Huawei. Government officials told CSIS that in such circumstances, the equipment can often be sold under a no-license required status. According to the sources, SiEn and Pensun, however, did not have sufficient customers providing demand for using all of the equipment they had purchased, and so some of it was never used operationally in their fabs. They purchased the equipment as a stockpiling move in anticipation of future export controls. The source described this as a “buy everything you can, while you can” strategy. The SMIC SN2 facility needed the equipment. Since SiEn and Pensun were not making economically productive use of the equipment, they were amenable to a sale. This sale was negotiated in Q4 of 2024 and completed in Q1 of 2025. The sources are under the impression that all of the desired equipment is currently either installed at SMIC SN2 or on-site awaiting installation. As a result of the successful in-country equipment transfer, SMIC expects to achieve 50,000 7 nm WPM by the end of 2025. If all of this capacity was devoted to manufacturing Ascend AI chips (which is unlikely), that would imply the production of millions of Ascend 910C chips annually. This equipment will eliminate the near-term U.S. equipment bottleneck facing SMIC for SN2 7 nm production. SMIC’s new 7 nm production bottleneck is the overall size of the facility. Prior public statements from SMIC indicated that the SN1 and SN2 facilities combined have a maximum capacity of 85,000 WPM and that SMIC intended to split production evenly between the two facilities, implying SMIC was targeting ~4"
+"Q3-I-044","cited by a handoff proposal","Q3","idle_warehoused / SIEN / etch_unspecified","Qualitative: etch, deposition and inspection/metrology tools bought by SiEn (Qingdao) and Pensun (Shenzhen; also Huawei Dongguan fab per same source) without enough customer demand, 'some of it never used operationally', then sold to SMIC SN2 (deal negotiated Q4 2024, completed Q1 2025). No count.","qualitative","","","","","2024-Q4 to 2025-Q1","SiEn and Pensun, however, did not have sufficient customers providing demand for using all of the equipment they had purchased, and so some of it was never used operationally in their fabs. They purchased the equipment as a stockpiling move in anticipation of future export controls.","Same (English).","section on SMIC 7nm capacity / equipment bottleneck","C","","","S-c058a26155","DeepSeek, Huawei, Export Controls, and the Future of the U.S.-China AI Race (CSIS, G. Allen)","https://www.csis.org/analysis/deepseek-huawei-export-controls-and-future-us-china-ai-race","raw/sources/S-c058a26155","build/source_text/S-c058a26155-b347459be6-v3.txt","exact","archived source (live capture)","e Chinese government. Industry sources told CSIS that SiEn, Pensun, and Huawei’s fab in Dongguan all were able to legally acquire the needed etching, deposition, and inspection/metrology equipment that SMIC needs for two reasons: (1) the equipment was not restricted on a country-wide basis to all of China and (2) the equipment was restricted on an end-use and end-user basis, but SiEn and Pensun told U.S. firms that it would exclusively be used for producing chips less advanced than 14 nm. These firms also denied any affiliation with Huawei. Government officials told CSIS that in such circumstances, the equipment can often be sold under a no-license required status. According to the sources, SiEn and Pensun, however, did not have sufficient customers providing demand for using all of the equipment they had purchased, and so some of it was never used operationally in their fabs. They purchased the equipment as a stockpiling move in anticipation of future export controls. The source described this as a “buy everything you can, while you can” strategy. The SMIC SN2 facility needed the equipment. Since SiEn and Pensun were not making economically productive use of the equipment, they were amenable to a sale. This sale was negotiated in Q4 of 2024 and completed in Q1 of 2025. The sources are under the impression that all of the desired equipment is currently either installed at SMIC SN2 or on-site awaiting installation. As a result of the successful in-country equipment transfer, SMIC expects to achieve 50,000 7 nm WPM by the end of 2025. If all of this capacity was devoted to manufacturing Ascend AI chips (which is unlikely), that would imply the production of"
+"Q3-I-048","cited by a handoff proposal","Q3","idle_unqualified / SMIC_SN / all_tools","Receiving side of the SiEn/Pensun/Huawei-Dongguan transfer: as of CSIS publication (Mar 2025) 'all of the desired equipment' bought from them was either installed at SMIC SN2 or on site awaiting installation (kinds 1-2 at SN2, no count); SMIC expected 50k 7nm wpm by end-2025.","qualitative","","","","","2025-03","The sources are under the impression that all of the desired equipment is currently either installed at SMIC SN2 or on-site awaiting installation. As a result of the successful in-country equipment transfer, SMIC expects to achieve 50,000 7 nm WPM by the end of 2025.","(English)","section on SMIC SN2 equipment","C","","","S-c058a26155","DeepSeek, Huawei, Export Controls, and the Future of the U.S.-China AI Race (CSIS, G. Allen)","https://www.csis.org/analysis/deepseek-huawei-export-controls-and-future-us-china-ai-race","raw/sources/S-c058a26155","build/source_text/S-c058a26155-b347459be6-v3.txt","exact","archived source (live capture)","circumstances, the equipment can often be sold under a no-license required status. According to the sources, SiEn and Pensun, however, did not have sufficient customers providing demand for using all of the equipment they had purchased, and so some of it was never used operationally in their fabs. They purchased the equipment as a stockpiling move in anticipation of future export controls. The source described this as a “buy everything you can, while you can” strategy. The SMIC SN2 facility needed the equipment. Since SiEn and Pensun were not making economically productive use of the equipment, they were amenable to a sale. This sale was negotiated in Q4 of 2024 and completed in Q1 of 2025. The sources are under the impression that all of the desired equipment is currently either installed at SMIC SN2 or on-site awaiting installation. As a result of the successful in-country equipment transfer, SMIC expects to achieve 50,000 7 nm WPM by the end of 2025. If all of this capacity was devoted to manufacturing Ascend AI chips (which is unlikely), that would imply the production of millions of Ascend 910C chips annually. This equipment will eliminate the near-term U.S. equipment bottleneck facing SMIC for SN2 7 nm production. SMIC’s new 7 nm production bottleneck is the overall size of the facility. Prior public statements from SMIC indicated that the SN1 and SN2 facilities combined have a maximum capacity of 85,000 WPM and that SMIC intended to split production evenly between the two facilities, implying SMIC was targeting ~42,500 WPM of lithography capacity at SN2. Sources told CSIS that SMIC was targeting 50,000 WPM of 7 nm specifically by th"
+"Q3-I-079","cited by a handoff proposal","Q3","idle_unqualified / NEW_OEM_GLOBAL / all_tools","Implied average residence time of tools in the shipped-awaiting-acceptance plus finished-goods stock = year-end inventory (tools) / tools sold in the year (acceptance flow), by domestic vendor, 2024-2025","2025: AMEC 9.8 months; Piotech 18.8; Hwatsing 9.3; Mattson 3.9; Kingsemi 8.7; Skyverse 10.6. 2024: AMEC 9.2; Piotech 20.7; Hwatsing 15.2; Mattson 4.8; Kingsemi 5.5","3.9","","20.7","months (derived, upper bound on ship-to-acceptance)","2024-12-31, 2025-12-31","库存主要为发出商品 (Piotech); 库存量主要为发出商品 (Mattson)","inventory is mainly shipped goods (Piotech, Mattson)","derived from AR tables: Piotech p.58, AMEC p.65, Hwatsing p.38, Mattson p.33, Kingsemi p.34, Skyverse p.45-46","C","Little's-law style ratio: months = 12 x inventory / sales (sales = tools accepted in the year). 2025: AMEC 12x1010/1240 = 9.8; Piotech 12x391/250 = 18.8; Hwatsing 12x324/418 = 9.3; Mattson 12x110/336 = 3.9; Kingsemi 12x199/274 = 8.7; Skyverse 12x324/367 = 10.6. 2024: AMEC 12x739/969 = 9.2; Piotech 12x325/188 = 20.7; Hwatsing 12x340/268 = 15.2; Mattson 12x136/342 = 4.8; Kingsemi 12x141/309 = 5.5 (2024 inputs back-computed from 2025 stated growth rates except AMEC, Kingsemi, Mattson as noted in their candidates).","","S-82ee8b4fd8","Annual-report 产销量情况分析表 of six vendors (see I1-122, 123, 124, 125, 126, 127)","https://static.cninfo.com.cn/finalpage/2026-04-28/1225222226.PDF","raw/sources/S-82ee8b4fd8","build/source_text/S-82ee8b4fd8-91fd9520a4-v3.txt","mismatch","archived source (live capture)","874.95 4,154,829,374.34 34.00 59.04 77.61 减少6.90个百分点
+主营业务分地区情况
+分地区 营业收入 营业成本 毛利率（%） 营业收入比上年增减（%） 营业成本比上年增减（%） 毛利率比上年增减（%）
+中国大陆 6,296,441,410.36 4,154,829,374.34 34.01 59.06 77.61 减少6.90个百分点
+主营业务分销售模式情况
+销售模式 营业收入 营业成本 毛利率（%） 营业收入比上年增减（%） 营业成本比上年增减（%） 毛利率比上年增减（%）
+直销模式 6,296,441,410.36 4,154,829,374.34 34.01 59.06 77.61减少6.90个百分点
+主营业务分行业、分产品、分地区、分销售模式情况的说明
+报告期内，公司积极把握半导体芯片技术迭代升级与国产替代的发展机遇，产品竞争力持续
+提升。公司应用于先进存储、先进逻辑领域的先进工艺设备进入规模化量产，并实现收入转化。
+2025 年度公司实现主营业务收入629,644.14 万元，同比增长59.06%。
+报告期内，公司收入来源于中国大陆地区，销售模式全部为直销。
+(2). 产销量情况分析表
+√适用 □不适用
+主要产品 单位 生产量 销售量 库存量
+生产量比上
+年增减
+（%）
+销售量比上
+年增减
+（%）
+库存量比上
+年增减
+（%）
+拓荆科技股份有限公司2025 年年度报告
+58/ 277
+半导体专用设备 台 316 250 391 -7.60 32.98 20.31
+产销量情况说明
+2025 年公司销售量同比增长，库存主要为发出商品。
+(3). 重大采购合同、重大销售合同的履行情况
+□适用 √不适用
+(4). 成本分析表
+单位：元 币种：人民币
+分行业情况
+分行业 成本构成项目 本期金额
+本期占
+总成本
+比例
+(%)
+上年同期金额
+上年同
+期占总
+成本比
+例(%)
+本期金额
+较上年同
+期变动比
+例(%)
+情况
+说明
+半导体设备行
+业
+直接材料 3,960,019,549.49 95.31 2,255,549,976.21 96.42 75.57
+直接人工 62,710,430.36 1.51 42,977,196.30 1.84 45.92
+制造费用 132,099,394.49 3.18 40,734,142.14 1.74 224.30
+分产品情况
+分产品 成本构成项目 本期金额
+本期占
+总成本
+比例
+(%)
+上年同期金额
+上年同
+期占总
+成本比
+例(%)
+本期金额
+较上年同
+期变动比
+例(%)
+情况
+说明
+半导体专用设
+备
+直接材料 3,960,019,549.49 95.31 2,255,549,976.21 96.42 75.57
+直接人工 62,710,430.36 1.51 42,977,196.30 1.84 45.92
+制造费用 132,099,394.49 3.18 40,734,142.14 1.74 224.30
+成本分析其他情况说明
+无
+(5). 报告期主要子公司股权变动导致合并范围变化
+□适用 √不适用
+(6). 公司报告期内业务、产品或服务发生重大变化或调整有关情况
+□适用 √不适用
+(7). 主要销售客户及主要供应商情况
+属于同一控制人控制的客户或供应商视为同一客户或供应商合并列示，受同一国有资产管理机构
+实际控制的除外。
+下列客户及供应商信息按照同一控"
+"Q3-I-107","cited by a handoff proposal","Q3","reconciliation / NEW_ALL_CN / all_tools","Share of Chinese-owned fab equipment value located at AI-relevant fabs (proxy for etch/deposition located share; no tool counts exist): CXMT gross machinery + SMIC advanced share of SMIC machinery + Huawei-linked fabs, over the sum of Chinese-owned producers' machinery (listed companies verified; YMTC, Huali, others and the SN share assumed).","0.33","0.26","0.33","0.43","share of equipment value","2025-12","(derivation)","","work/scripts/VI_fleet_split.py section D","C","FX 7.15. AI = 31.6 (CXMT) + 40.81 x 0.25/0.35/0.45 (SN share, ASSUMPTION) + 1/4/10 (Huawei-linked, ASSUMPTION); denominator adds Hua Hong 9.63, Nexchip 5.1, YMTC 25/20/15, Huali 12/9/6, others 40/30/20 (ASSUMPTIONS, paired to bound the share) -> 0.26 / 0.33 / 0.43.","Q3-I-025;Q3-I-034;Q3-I-037;Q3-I-042;Q3-I-103","T-8c153be29d","Derived (VI_fleet_split.py section D)","see depends_on","","","not checkable","none",""
+"Q4-2-010","cited by a handoff proposal","Q4","cluster_size / NVIDIA Ampere (A100-class; model not named in the excerpt read) / licensed","GPUs used for a 175B-parameter training run in MegaScale paper (2024); production cluster described as 'more than 10,000 GPUs'","12288","10000.0","12288.0","12288.0","GPUs","2023-2024 (paper Feb 2024)","MegaScale achieves 55.2% Model FLOPs Utilization (MFU) when training a 175B LLM model on 12,288 GPUs","same","Abstract","A","","","S-d7ab64e4e8","MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs (arXiv 2402.15627)","https://arxiv.org/html/2402.15627","raw/sources/S-d7ab64e4e8","build/source_text/S-d7ab64e4e8-35f2036769-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Report GitHub Issue 
+ × 
+ 
+ 
+ Title: 
+ 
+ Content selection saved. Describe the issue below: 
+ Description: 
+ 
+ 
+ 
+ Submit without GitHub 
+ Submit in GitHub 
+ 
+ 
+ 
+ 
+ arXiv is now an independent nonprofit! 
+ Learn more 
+ × 
+ 
+ 
+ 
+ 
+ Back to arXiv 
+ 
+ 
+ 
+ 
+ Why HTML? 
+ 
+ 
+ 
+ 
+ Report Issue 
+ 
+ 
+ 
+ 
+ 
+ 
+ Back to Abstract 
+ 
+ 
+ 
+ 
+ 
+ 
+ Download PDF 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Abstract 
+ 1  Introduction 
+ 2  Background 
+ 3  Efficient Training at Scale 
+ 
+ 3.1  Algorithmic Optimizations 
+ 3.2  Communication Overlapping in 3D Parallelism 
+ 3.3  Efficient Operators 
+ 3.4  Data Pipeline 
+ 3.5  Collective Communication Group Initialization 
+ 3.6  Network Performance Tuning 
+ 
+ 4  Fault Toler"
+"Q4-4-033","cited by a handoff proposal","Q4","nvidia_spec / NVIDIA Rubin GPU (Vera Rubin NVL72) / n/a","Per-GPU dense specs from the NVL72 page (footnote 3 'Dense specification'; footnote 2 NVFP4 inference 'Sparse')","FP16/BF16 4 PFLOPS dense; FP8/FP6 17.5 PFLOPS dense; NVFP4 training 35 PFLOPS dense (inference 50 sparse); 288 GB HBM4 at 19.2 TB/s; NVLink 3 TB/s per GPU","","","","PFLOPS per GPU","announced; Rubin shipping H2 2026","FP8/FP6 Training³ 1,260 PFLOPS 35 PFLOPS 17.5 PFLOPS FP16/BF16³ 288 PFLOPS 8 PFLOPS 4 PFLOPS ... 3. Dense specification.","same; per-GPU column is the third (72 GPUs | 2-GPU superchip | 1 GPU). GPU memory 288 GB HBM4, 19.2 TB/s; NVLink 3 TB/s","Specifications table","A","H100e = 17,500/1,979 = 8.84 (matches Epoch 8.843). BF16 4.0 PF vs H100 0.989 = 4.04x; vs B200 2.25 = 1.78x.","","S-6abac002e3","NVIDIA Vera Rubin NVL72 product page","https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/","raw/sources/S-6abac002e3","build/source_text/S-6abac002e3-c3a1dc6ed2-v3.txt","normalised","archived source (live capture)",", and BlueField™-4 DPUs. It scales up intelligence in a rack-scale platform with the NVIDIA NVLink™ 6 switch and scales out with  NVIDIA Quantum-X800 InfiniBand  and Spectrum-X™ Ethernet to power the AI industrial revolution at scale. When deployed with NVIDIA Groq 3 LPX racks, Vera Rubin NVL72 delivers a new class of inference performance for trillion-parameter models and million-token contexts. 
+ Vera Rubin NVL72 is built on the third-generation  NVIDIA MGX™ NVL72 rack  design, offering a seamless transition from prior generations. It delivers AI training with one-fourth the GPUs and AI inference at one-tenth the cost per million tokens versus NVIDIA Blackwell. Featuring cable‑free modular tray designs and support from over 80 MGX ecosystem partners, the rack-scale AI supercomputer delivers world‑class performance with rapid deployment. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+        NVIDIA Vera Rubin Ramps Into Full Production to Power Agentic AI Factories Worldwide
+     
+ 
+ The NVIDIA Vera Rubin is ramping into full production, with Taiwan’s top server makers and global supply chain leaders manufacturing at scale and shipping Vera Rubin-based systems, powering AI labs, cloud providers, and hyperscalers to build tomorrow’s intelligence. 
+ 
+ 
+ Read the Press Release
+        
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+        Japan Government, Industrial Leaders and NVIDIA Launch the World’s First National AI Infrastructure
+     
+ 
+ NVIDIA is working with Noetra Corp. to launch an NVIDIA Vera Rubin AI factory with 13,750 NVIDIA Vera CPUs and 27,500 NVIDIA Rubin GPUs for national physical AI. 
+ 
+ 
+ Read the Press Release
+        
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+            
+                Performance
+          
+           
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+            
+                Massive Efficiency Gains in AI Inference and Training
+          
+           
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ LLM inference performance subject to change. Cost per 1 million tokens based on Kimi-K2-Thinking model using 32K/8K ISL/OSL comparing NVIDIA GB200 NVL72 and NVIDIA Vera Rubin NVL72.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+            
+                Driving Down Inference Costs
+          
+           
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NVIDIA Vera"
+"Q6-1-037","cited by a handoff proposal","Q6","rented_cluster / rented","Tencent executives (2Q26 call, via DCD/FT): compute intended first for 'training bigger and better Hunyuan models', then inference, later bare-metal/MaaS rental; FCF excl. 'prepayments for compute procurement' RMB 37.6bn vs reported -RMB 13.8bn (gap ~RMB 51bn, ~$7-8bn, all compute prepayments not only Oracle)","51400","","51400.0","","RMB million (derived gap: 37.6bn - (-13.8bn))","2026-08 (2Q26 call); report 2026-10-01","executives made it clear that the current intention for that compute is for ""training bigger and better Hunyuan models,"" followed by inferencing workloads and later to rent out as bare metal or via Model-as-a-Service offerings.","","paras 3-7","B","Prepayment gap = RMB 37.6bn - (-13.8bn) = RMB 51.4bn = ~$7.7bn at 6.7; Tencent 2Q26 capex RMB 52.8bn (+176% YoY, press release Q6R1-031 note). The Oracle upfront 30% x $7bn = $2.1bn is only ~27% of the gap.","","S-e9b3d5caf5","Tencent signs on for 100,000 GPUs via Oracle - report (DCD, relaying FT and Tencent 2Q26 call)","https://www.datacenterdynamics.com/en/news/tencent-signs-on-for-100000-gpus-via-oracle-report/","raw/sources/S-e9b3d5caf5","build/source_text/S-e9b3d5caf5-41649f0b6c-v3.txt","exact","archived source (live capture)"," was ""reflecting large AI infrastructure capex and AI-related prepayments,"" and that ""excluding the prepayments for compute procurement, free cash flow would have been RMB 37.6bn ($5.61bn),"" making the difference in the realm of $7-8bn. Tencent president Martin Lau said: ""We're comfortable in making significant investments in AI because not only is there a substantial upside potential, there is also clear downside protection. The AI investments we're making are mostly in AI infrastructure, and in the worst case, which we do not believe would happen, we can choose to rent that infrastructure out at cost recovery or even better prices via Tencent Cloud if needed."" While that is a possibility, executives made it clear that the current intention for that compute is for ""training bigger and better Hunyuan models,"" followed by inferencing workloads and later to rent out as bare metal or via Model-as-a-Service offerings. This is consistent with the company's previously stated strategy, with Tencent saying that it had focused on developing its internal services. In May 2026, Tencent CSO James Mitchell said: ""Looking through the rest of this year, as the supply of China-designed GPUs progressively ramps up, we'll be remedying that situation; we will be making more capacity available in Tencent Cloud, and consequently driving up Tencent Cloud's rate of expansion. That's where the trade-off has been made: we have been consciously late to monetize the AI opportunity through Tencent Cloud because we've been simultaneously supporting a number of AI initiatives internally."" 
+ 
+ 
+ 
+ 
+ 
+ 
+ More in Cloud & Hyperscale "
+"Q6-1-038","cited by a handoff proposal","Q6","provider_policy / rented","ByteDance share of Nscale 2025 sales","75","","75.0","","% of Nscale 2025 revenue ('nearly 75%')","2025","US export rules allow overseas cloud leases like this, according to the FT.","","paras 2-4","C","","","S-0c22ba4293","Tencent leases 100,000 AI chips from Oracle in a $7bn deal, FT reports (TNW)","https://thenextweb.com/news/tencent-oracle-100000-ai-chips-7bn-lease-ft","raw/sources/S-0c22ba4293","build/source_text/S-0c22ba4293-c1f78f698c-v3.txt","exact","archived source (live capture)","ent chips it cannot get at home, from data centres in South-East Asia. AI spending already pushed Tencent’s cash flow negative this year. 
+ 
+ October 2, 2026 - 1:09 pm 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Credit: Tencent 
+ 
+ 
+ 
+ 
+ 
+ 
+ Tencent has signed a five-year lease to use about 100,000 advanced AI chips from Oracle. People familiar with the matter told the  Financial Times  about the deal. The chips, which are not available in China, sit in several Oracle data centres in South-East Asia. 
+ The deal, signed this year, is worth about $7bn, and Tencent is paying about 30% upfront, Zijing Wu reported. It is the Chinese company’s largest overseas lease deal with a US cloud provider. US export rules allow overseas cloud leases like this, according to the FT. TNW has not independently verified the report. 
+ Chinese tech groups have rented compute abroad before. ByteDance brought in nearly 75% of  Nscale’s 2025 sales , the UK cloud firm’s filings showed. 
+ Tencent’s AI bill 
+ Tencent’s cash flow turned negative in the second quarter, at RMB 13.8bn ($2.06bn). According to the FT, it was the first negative figure in more than a decade. Chief financial officer John Lo put it down to heavy AI infrastructure spending and prepayments for compute,  DatacenterDynamics  reported. 
+ “We’re comfortable in making significant investments in AI because not only is there a substantial upside potential, there is also clear downside protection,” Tencent president"
+"Q6-2-040","cited by a handoff proposal","Q6","projection / licensed","Probability that the US licence cap fills (rather than Beijing rationing) during 2027, with the evidence for each gate; and long-run range to 2034 in absolute H100e per year","0.12","0.03","0.12","0.3","probability of fill state (near term, to 2027)","2026-10-15","We are effectively foreclosed from competing in China's data center computing/compute market (Nvidia 10-K, via Q6R2-034)","","n/a","D","[verifier-corrected] P(fill) = P(US licences stay valid, ~0.75) x P(Beijing lifts per-order gate by 2027, ~0.2) = 0.15; G3 not multiplied (it is a cause of G2). Judgement, D.","","T-f41e8684a0","Own synthesis of Q6R2-001, 003, 012, 013, 019, 021, 023, 024, 026, 027, 029, 031, 033, 034, 036","derived: see derivation (inputs are opened sources listed)","","","mismatch","research agent's saved excerpt",""
+"Q6-V-003","cited by a handoff proposal","Q6","rented_growth / rented","Tencent CSO statement (May 2026) linking more Tencent Cloud capacity to the ramp of China-designed GPUs","","","","","qualitative","2026-05","as the supply of China-designed GPUs progressively ramps up, we'll be remedying that situation; we will be making more capacity available in Tencent Cloud","","","C","","Q6-1-037","S-e9b3d5caf5","DCD, Tencent signs on for 100,000 GPUs via Oracle - report","https://www.datacenterdynamics.com/en/news/tencent-signs-on-for-100000-gpus-via-oracle-report/","raw/sources/S-e9b3d5caf5","build/source_text/S-e9b3d5caf5-41649f0b6c-v3.txt","exact","archived source (live capture)","king are mostly in AI infrastructure, and in the worst case, which we do not believe would happen, we can choose to rent that infrastructure out at cost recovery or even better prices via Tencent Cloud if needed."" While that is a possibility, executives made it clear that the current intention for that compute is for ""training bigger and better Hunyuan models,"" followed by inferencing workloads and later to rent out as bare metal or via Model-as-a-Service offerings. This is consistent with the company's previously stated strategy, with Tencent saying that it had focused on developing its internal services. In May 2026, Tencent CSO James Mitchell said: ""Looking through the rest of this year, as the supply of China-designed GPUs progressively ramps up, we'll be remedying that situation; we will be making more capacity available in Tencent Cloud, and consequently driving up Tencent Cloud's rate of expansion. That's where the trade-off has been made: we have been consciously late to monetize the AI opportunity through Tencent Cloud because we've been simultaneously supporting a number of AI initiatives internally."" 
+ 
+ 
+ 
+ 
+ 
+ 
+ More in Cloud & Hyperscale 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Network the cloud 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 22 Apr 2026 
+ 
+ 
+ 
+ 
+ UK's Competition Appeal Tribunal rules $2.8bn lawsuit against Microsoft can go to trial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 15 Sep 2026 
+ 
+ 
+ 
+ 
+ Polarise to lease capacity from CRA in Prague, Czechia 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ More in AI & Analytics 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ A software-defined modular power architecture "
+"Q7-A-043","cited by a handoff proposal","Q7","capacity / CXMT_HBM_BE / HBM capacity in DRAM wafers/month (2026 projection, as reported Aug 2025)","CXMT HBM capacity in 2026 projected at 50,000 wafers/month, about 20-25% of Samsung's and SK hynix's 2026 HBM capacity (market sources, reported Aug 2025)","50000","50000.0","50000.0","50000.0","wafers/month (HBM capacity, basis unclear: DRAM wafers into HBM)","2026 (projection made 2025-08)","長鑫存儲2026年HBM產能將達每月5萬片晶圓，約三星和SK海力士2026年HBM產能20%~25%。","CXMT's 2026 HBM capacity will reach 50,000 wafers per month, about 20-25% of Samsung's and SK hynix's 2026 HBM capacity.","para 2","C","","","S-801b6bd342","TechNews 科技新報, 長鑫存儲積極擴大 HBM 產線，滿足中國無法取得國外產品需求","https://finance.technews.tw/2025/08/14/cxmt-actively-expands-hbm-production-line/","raw/sources/S-801b6bd342","build/source_text/S-801b6bd342-edb9861b02-v3.txt","exact","archived source (live capture)","5 年 08 月 14 日 10:10   | 
+                                
+                         分類 
+ 
+ 中國觀察 
+																														, 										 半導體 
+																														, 										 記憶體 
+ 
+  |  edit 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                                            Loading...
+                                         
+ 
+ 
+ 
+ Now Translating . . . 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 外媒報導，受美國制裁影響，中國難取得 AI 用高頻寬記憶體 (HBM)，使 AI 發展也受阻。一度停滯的長鑫存儲科技 (CXMT) 大規模設備投資也因此已經重啟。重啟原因，是長鑫存儲計劃引進大量新設備擴大產能，量產最新 DRAM DDR5，並在此基礎上開發 HBM3 高頻寬記憶體產品。 
+ 
+ 
+ 
+ 
+ 報導引用市場消息，長鑫存儲第三季開始下訂設備，於安徽省合肥市生產基地建立產線。長鑫存儲最初告知設備供應商，年初開始訂購新設備大幅提升產能。但受DDR4停產及美國可能有更嚴格出口禁令影響，新設備延後進廠。長鑫存儲2026年HBM產能將達每月5萬片晶圓，約三星和SK海力士2026年HBM產能20%~25%。2025年第一季，長鑫儲存占據全球DRAM市場約6%。 
+ 美國半導體法規限制，中國難從輝達和AMD等公司取得AI晶片，故加速技術獨立。問題在美國政府管制AI晶片組成關鍵零件高頻寬記憶體（HBM）。英國金融時報報導，中國國務院副總理何立峰與美國財政部長Scott Bessent貿易談判，中方要求放寬HBM出口限制。 
+ 長鑫存儲加緊推動HBM國產化。長鑫存儲已完成HBM2開發，加速HBM3量產，2024年開始大規模投資設施。長鑫存儲已停止生產DDR4 DRAM，改成現有DDR4設備升級至DDR5產線。美國正考慮將長鑫存儲列入出口限制實體清單，進口設備引進也延期。 
+ 中國HBM短缺加劇，長鑫存儲似乎急著引進新設備，香港南華早報報導，HBM短缺可能阻礙AI競爭力，儘管中國兩家最大記憶體公司長鑫存儲和長江存儲取得進展，但產能和技術成熟度仍落後國外公司。 
+ 市場預測，中國短期難於HBM市場占主導地位。中國研發中HBM不僅型號較老，且堆疊DRAM據稱也落後國內企業兩三年前量產的10奈米級1a製程。三星和SK海力士正在用10奈米級1b製程DRAM生產HBM，比長鑫存儲領先一兩代。市場人士指出，長鑫存儲HBM商業化和進入市場還需要相當長時間，對2026年HBM市場影響有限。 
+ (首圖來源： 長鑫存儲 ) 
+ 
+ 
+ 
+ 
+ 
+ 文章看完覺得有幫助，何不給我們一個鼓勵 
+ 
+ 
+ 請我們喝杯咖啡 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 想請我們喝幾杯咖啡？ 
+ 
+ 
+ 
+ 每杯咖啡 65 元 
+ 
+ 
+ 
+ 
+ x 
+ 1 
+ 
+ 
+ 
+ x 
+ 3 
+ 
+ 
+ 
+ x 
+ 5 
+ 
+ "
+"Q7-C-001","cited by a handoff keep row; cited by a handoff proposal","Q7","domestic_product / CN_ALL / PE-ALD VS-300T (SiO2/SiN/SiCO; TSV isolation layer)","qualitative: VS-300T PE-ALD 'continues to win multiple customer orders and ship'; 'verification at customers progressing smoothly'; 'can be applied to ... advanced-packaging TSV isolation layers'; PE-ALD used in memory/logic gap-fill, spacer, liner","","","","","","2025-12-31","基于具有业界领先坪效比和最低拥有成本（COO）的平台 VS-300T 开发的 PE-ALD 设备持续获得多台客户订单并出货，在客户端验证进展顺利，该设备可应用于先进逻辑芯片和存储芯片中的双重/多重曝光图形转移，以及先进封装 TSV 隔离层等","The PE-ALD tool built on the VS-300T platform keeps receiving multi-unit customer orders and shipping, customer verification is progressing smoothly, and the tool can be used for double/multiple patterning in advanced logic and memory and for advanced-packaging TSV isolation layers.","pdf p39","A","","","S-82ee8b4fd8","拓荆科技股份有限公司 2025年年度报告","https://static.cninfo.com.cn/finalpage/2026-04-28/1225222226.PDF","raw/sources/S-82ee8b4fd8","build/source_text/S-82ee8b4fd8-91fd9520a4-v3.txt","exact","research agent's saved excerpt","拓荆科技股份有限公司2025 年年度报告
+公司代码：688072 公司简称：拓荆科技
+拓荆科技股份有限公司
+2025 年年度报告
+
+拓荆科技股份有限公司2025 年年度报告
+1/ 277
+重要提示
+一、本公司董事会及董事、高级管理人员保证年度报告内容的真实性、准确性、完整性，不存在
+虚假记载、误导性陈述或重大遗漏，并承担个别和连带的法律责任。
+二、公司上市时未盈利且尚未实现盈利
+□是 √否
+三、重大风险提示
+报告期内，不存在对公司生产经营产生实质性影响的重大风险。公司已在报告中详细描述可
+能存在的相关风险，敬请查阅“第三节管理层讨论与分析”之“四、风险因素”部分内容。
+四、公司全体董事出席董事会会议
+五、天健会计师事务所（特殊普通合伙）为本公司出具了标准无保留意见的审计报告。
+六、公司负责人刘静、主管会计工作负责人杨小强及会计机构负责人（会计主管人员）杨小强声
+明：保证年度报告中财务报告的真实、准确、完整。
+七、董事会决议通过的本报告期利润分配预案或公积金转增股本预案
+公司2025年度向特定对象发行A股股票申请已获得中国证监会出具的《关于同意拓荆科技股
+份有限公司向特定对象发行股票注册的批复》（证监许可〔2026〕913号）（以下简称“批复文件
+”），公司董事会将按照中国证监会批复文件和相关法律法规的要求以及公司股东会的授权，在
+规定期限内办理本次向特定对象发行股票的相关事项，并及时履行信息披露义务。
+根据《证券发行与承销管理办法》的相关规定：“上市公司发行证券，存在利润分配方案、
+公积金转增股本方案尚未提交股东会表决或者虽经股东会表决通过但未实施的，应当在方案实施
+后发行”。
+为确保2025年向特定对象发行A股股票相关工作顺利推进，避免利润分配与发行时间产生冲
+突，公司拟延迟审议2025年度利润分配方案。待发行完成后，公司将尽快按照法律法规与《拓荆
+科技股份有限公司章程》等规定，履行2025年度利润分配方案的审议并落实。
+母公司存在未弥补亏损
+□适用 √不适用
+八、是否存在公司治理特殊安排等重要事项
+□适用 √不适用
+拓荆科技股份有限公司2025 年年度报告
+2/ 277
+九、前瞻性陈述的风险声明
+√适用 □不适用
+本报告所涉及的公司未来计划、发展战略等前瞻性陈述，不构成公司对投资者的实质承诺，
+请投资者注意投资风险。
+十、是否存在被控股股东及其他关联方非经营性占用资金情况
+否
+十一、 是否存在违反规定决策程序对外提供担保的情况
+否
+十二、 是否存在半数以上董事无法保证公司所披露年度报告的真实性、准确性和完整性
+否
+十三、 其他"
+"Q7-C-047","cited by a handoff keep row; cited by a handoff proposal","Q7","readiness / CN_ALL / wafer flatness metrology (GINKGO IFM-P300) and X-ray TSV Cu-fill void metrology","Status as of 2026-04-28: wafer-flatness tool and TSV Cu-fill-void tool have SHIPPED to 'domestic leading customers' for in-line validation (no unit count; customer unnamed; not stated as HBM-specific in this answer); high-aspect-ratio etch X-ray tool already in use at a domestic advanced memory customer's line","","","","","","2026-04-28","晶圆平整度量测设备、硅通孔铜填充空隙量测设备也已经出货到国内头部客户开展产线验证","The wafer flatness metrology tool and the TSV copper-fill void metrology tool have also been shipped to leading domestic customers for in-line validation","p.2, Q2","A","","","S-567face9f7","深圳中科飞测科技股份有限公司 投资者关系活动记录表 2026-002","https://pdf.dfcfw.com/pdf/H22_AN202604301821827340_1.pdf","raw/sources/S-567face9f7","build/source_text/S-567face9f7-1dac22f5ac-v3.txt","exact","research agent's saved excerpt","证券代码：688361                                 证券简称：中科飞测 
+深圳中科飞测科技股份有限公司投资者关系活动记录表 
+                                                   编号：2026-002 
+投资者关系活动
+类别 
+☑特定对象调研        □分析师会议 
+□媒体采访            □业绩说明会 
+□新闻发布会          □路演活动 
+□现场参观  
+☑其他 （电话会议） 
+参与单位名称 详见附件 1《与会单位名单》 
+时间 2026年 4月 28日 20：00 
+地点 中科飞测办公室 
+上市公司接待人
+员姓名 
+陈 鲁 董事长、总经理 
+古凯男 董事会秘书 
+周凡女 财务总监 
+投资者关系活动
+主要内容介绍 
+一、主要内容介绍 
+公司就中科飞测 2025 年度及 2026 年一季度经营情况进行了介
+绍。  
+二、互动问答 
+1、关于 2025年及 2026年一季度收入和订单构成情况。 
+答： 
+2025年及 2026年一季度，公司收入及订单结构整体正在发生积
+极变化： 
+（1）产品结构方面，暗场纳米图形晶圆缺陷检测设备持续通过
+多家国内头部逻辑、 存储客户验证并实现销售， 成为2025年以及 2026
+年一季度收入的重要增长引擎，并且在 2026 年一季度的新增订单中
+占比快速提升，其他系列产品订单占比有不同程度稀释。 
+（2）客户类型方面，2025年公司收入及订单构成与往年基本一
+致，以前道制程客户为主，其中存储客户的订单占比稳步提升，先进
+封装业务以 HBM、2.5D/3D 封装为主。2026 年一季度，受 2025 年
+HBM、 2.5D/3D封装订单拉动，先进封装收入占比阶段性超过30%，
+结合在手订单结构，后续客户构成将回归正常，前道制程的收入占比
+逐步回升。 
+（3）工艺节点方面，2025年先进制程收入占比超过 60%，在订
+单结构中先进制程占比超过了 70%， 未来先进制程的收入和订单贡献
+有望进一步增长。 
+ 
+2、关于明暗场设备验证以及新产品研发进展。 
+答： 
+公司明暗场设备及电子束、 X 光等新产品研发均取得积极的阶
+段性成果，具体来看： 
+（1）暗场设备已在多家国内头部逻辑、存储客户产线完成验证
+并实现批量销售。基于该系列设备在国内绝对领先优势，以及国内头
+部客户对国产量检测设备的迫切需求， "
+"Q7-C-048","cited by a handoff proposal","Q7","qualification / CN_ALL / dark-field/unpatterned/patterned defect inspection, 3D profile, overlay, dielectric film thickness metrology (HBM, 2.5D/3D packaging)","Company claim (2026-04-28): its volume-production tools cover 'all' metrology/inspection needs of leading domestic customers in HBM and 2.5D/3D packaging; 400+ units shipped company-wide in 2025 (all segments, not HBM-specific)","","","","","","2026-04-28","在 HBM、2.5D/3D 封装领域，公司的量产设备已经覆盖了国内头部客户对于量检测的全部需求","In HBM and 2.5D/3D packaging, the company's volume-production tools already cover all of the domestic leading customers' metrology and inspection needs","p.2-3, Q3","A","","","S-567face9f7","深圳中科飞测科技股份有限公司 投资者关系活动记录表 2026-002","https://pdf.dfcfw.com/pdf/H22_AN202604301821827340_1.pdf","raw/sources/S-567face9f7","build/source_text/S-567face9f7-1dac22f5ac-v3.txt","exact","research agent's saved excerpt","证券代码：688361                                 证券简称：中科飞测 
+深圳中科飞测科技股份有限公司投资者关系活动记录表 
+                                                   编号：2026-002 
+投资者关系活动
+类别 
+☑特定对象调研        □分析师会议 
+□媒体采访            □业绩说明会 
+□新闻发布会          □路演活动 
+□现场参观  
+☑其他 （电话会议） 
+参与单位名称 详见附件 1《与会单位名单》 
+时间 2026年 4月 28日 20：00 
+地点 中科飞测办公室 
+上市公司接待人
+员姓名 
+陈 鲁 董事长、总经理 
+古凯男 董事会秘书 
+周凡女 财务总监 
+投资者关系活动
+主要内容介绍 
+一、主要内容介绍 
+公司就中科飞测 2025 年度及 2026 年一季度经营情况进行了介
+绍。  
+二、互动问答 
+1、关于 2025年及 2026年一季度收入和订单构成情况。 
+答： 
+2025年及 2026年一季度，公司收入及订单结构整体正在发生积
+极变化： 
+（1）产品结构方面，暗场纳米图形晶圆缺陷检测设备持续通过
+多家国内头部逻辑、 存储客户验证并实现销售， 成为2025年以及 2026
+年一季度收入的重要增长引擎，并且在 2026 年一季度的新增订单中
+占比快速提升，其他系列产品订单占比有不同程度稀释。 
+（2）客户类型方面，2025年公司收入及订单构成与往年基本一
+致，以前道制程客户为主，其中存储客户的订单占比稳步提升，先进
+封装业务以 HBM、2.5D/3D 封装为主。2026 年一季度，受 2025 年
+HBM、 2.5D/3D封装订单拉动，先进封装收入占比阶段性超过30%，
+结合在手订单结构，后续客户构成将回归正常，前道制程的收入占比
+逐步回升。 
+（3）工艺节点方面，2025年先进制程收入占比超过 60%，在订
+单结构中先进制程占比超过了 70%， 未来先进制程的收入和订单贡献
+有望进一步增长。 
+ 
+2、关于明暗场设备验证以及新产品研发进展。 
+答： 
+公司明暗场设备及电子束、 X 光等新产品研发均取得积极的阶
+段性成果，具体来看： 
+（1）暗场"
+"Q7-C-050","cited by a handoff proposal","Q7","ramp_rate / CN_ALL / metrology/inspection (all)","Qualitative: management says domestic metrology/inspection localisation remains 'very low', particularly at advanced nodes; development to stable volume takes 'at least several years'; customers do not use many suppliers on one line","","","","","","2026-04-28","国内量检测设备国产化率仍然很低，尤其是在先进制程应用领域","The localisation rate of metrology/inspection equipment in China remains very low, especially in advanced-process applications","p.3-4, Q6","A","","","S-567face9f7","深圳中科飞测科技股份有限公司 投资者关系活动记录表 2026-002","https://pdf.dfcfw.com/pdf/H22_AN202604301821827340_1.pdf","raw/sources/S-567face9f7","build/source_text/S-567face9f7-1dac22f5ac-v3.txt","exact","research agent's saved excerpt","证券代码：688361                                 证券简称：中科飞测 
+深圳中科飞测科技股份有限公司投资者关系活动记录表 
+                                                   编号：2026-002 
+投资者关系活动
+类别 
+☑特定对象调研        □分析师会议 
+□媒体采访            □业绩说明会 
+□新闻发布会          □路演活动 
+□现场参观  
+☑其他 （电话会议） 
+参与单位名称 详见附件 1《与会单位名单》 
+时间 2026年 4月 28日 20：00 
+地点 中科飞测办公室 
+上市公司接待人
+员姓名 
+陈 鲁 董事长、总经理 
+古凯男 董事会秘书 
+周凡女 财务总监 
+投资者关系活动
+主要内容介绍 
+一、主要内容介绍 
+公司就中科飞测 2025 年度及 2026 年一季度经营情况进行了介
+绍。  
+二、互动问答 
+1、关于 2025年及 2026年一季度收入和订单构成情况。 
+答： 
+2025年及 2026年一季度，公司收入及订单结构整体正在发生积
+极变化： 
+（1）产品结构方面，暗场纳米图形晶圆缺陷检测设备持续通过
+多家国内头部逻辑、 存储客户验证并实现销售， 成为2025年以及 2026
+年一季度收入的重要增长引擎，并且在 2026 年一季度的新增订单中
+占比快速提升，其他系列产品订单占比有不同程度稀释。 
+（2）客户类型方面，2025年公司收入及订单构成与往年基本一
+致，以前道制程客户为主，其中存储客户的订单占比稳步提升，先进
+封装业务以 HBM、2.5D/3D 封装为主。2026 年一季度，受 2025 年
+HBM、 2.5D/3D封装订单拉动，先进封装收入占比阶段性超过30%，
+结合在手订单结构，后续客户构成将回归正常，前道制程的收入占比
+逐步回升。 
+（3）工艺节点方面，2025年先进制程收入占比超过 60%，在订
+单结构中先进制程占比超过了 70%， 未来先进制程的收入和订单"
+"Q7-P03","a handoff proposal","Q7","proposed values for the model parameter hbm_bond.N_W0 (Q7 handoff, 1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`)","hbm_bond.N_W0","25","6","25","90","tools","2026-10-16","","","1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`","C","All placeholders are currently 100. Each count is N = W × r. W: China's HBM DRAM wafer starts, in units of 10k wafers per month: 1 | 3 | 6. Low (1): below the SemiAnalysis path's 30k at end-2026. That path is one analyst's, and starts from 5k at end-2025 (Q7-A-094). Central (3): 30k at end-2026 (Q7-A-094, C). High (6): CGSI's 60k for all Chinese players at end-2026 (Q7-A-046, C). This is a national scope, which matches a national fleet, with Q7-A-043's 50k for CXMT alone. r (bonders per 10k wafers per month): Attaches per 10k wafers = 10k × 575 dies × die yield. Bonders = attaches ÷ (UPH × 600 h). Low: r = 5.6 (yield 35%, 600 UPH) × W 1. Central: r = 8.4 (35%, 400 UPH) × W 3 = 25. The 35% is the HBM-specific front-end yield (Q7-A-095); at 45% (CTS) r = 7.2-10.8. High: r = 14.4 (45%, 300 UPH; UCLA demonstrator >300 UPH, Q7-A-111) × W 6 = 86, rounded to 90. The Tongfu-implied rate is 400-600 attaches/h (Q7-A-007). TC-CUF can exceed 1,000 UPH (Q7-A-115), which would lower r. At 100 UPH (unsourced) the high end would be 259. Tongfu's raw ratio is 16.7 per 10k (Q7-A-053). UPH is the unsourced driver (Q7-A-052, D).","Q7-A-094;Q7-A-046;Q7-A-043;Q7-A-095;Q7-A-111;Q7-A-007;Q7-A-115;Q7-A-053;Q7-A-052","T-9864c42851","research/Q7/model_handoff.md, section 1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`","","","","","",""
+"Q7-P04","a handoff proposal","Q7","proposed values for the model parameter hbm_thin.N_W0 (Q7 handoff, 1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`)","hbm_thin.N_W0","5","1","5","20","tools","2026-10-16","","","1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`","C","All placeholders are currently 100. Each count is N = W × r. W: China's HBM DRAM wafer starts, in units of 10k wafers per month: 1 | 3 | 6. Low (1): below the SemiAnalysis path's 30k at end-2026. That path is one analyst's, and starts from 5k at end-2025 (Q7-A-094). Central (3): 30k at end-2026 (Q7-A-094, C). High (6): CGSI's 60k for all Chinese players at end-2026 (Q7-A-046, C). This is a national scope, which matches a national fleet, with Q7-A-043's 50k for CXMT alone. r: r = 0.83 (20 WPH, Accretech, Q7-A-056) / 1.67 (10 WPH) / 3.33 (Tongfu: 1 grinder per 3k wpm, Q7-A-004). Multiplied by W 1 / 3 / 6.","Q7-A-094;Q7-A-046;Q7-A-043;Q7-A-056;Q7-A-004","T-9864c42851","research/Q7/model_handoff.md, section 1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`","","","","","",""
+"Q7-P05","a handoff proposal","Q7","proposed values for the model parameter hbm_metro.N_W0 (Q7 handoff, 1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`)","hbm_metro.N_W0","90","20","90","580","tools","2026-10-16","","","1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`","D","All placeholders are currently 100. Each count is N = W × r. W: China's HBM DRAM wafer starts, in units of 10k wafers per month: 1 | 3 | 6. Low (1): below the SemiAnalysis path's 30k at end-2026. That path is one analyst's, and starts from 5k at end-2025 (Q7-A-094). Central (3): 30k at end-2026 (Q7-A-094, C). High (6): CGSI's 60k for all Chinese players at end-2026 (Q7-A-046, C). This is a national scope, which matches a national fleet, with Q7-A-043's 50k for CXMT alone. r: Tongfu has 29 inspection/metrology tools for 3k = 96.7 per 10k (Q7-A-006, A). Assumed scale economies give 20 / 30 per 10k for low / central. Multiplied by W 1 / 3 / 6. TSV-side metrology is excluded.","Q7-A-094;Q7-A-046;Q7-A-043;Q7-A-006","T-9864c42851","research/Q7/model_handoff.md, section 1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`","","","","","",""
+"Q7-P06","a handoff proposal","Q7","proposed values for the model parameter hbm_tsv.N_W0 (Q7 handoff, 1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`)","hbm_tsv.N_W0","5","2","5","15","tools","2026-10-16","","","1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`","D","All placeholders are currently 100. Each count is N = W × r. W: China's HBM DRAM wafer starts, in units of 10k wafers per month: 1 | 3 | 6. Low (1): below the SemiAnalysis path's 30k at end-2026. That path is one analyst's, and starts from 5k at end-2025 (Q7-A-094). Central (3): 30k at end-2026 (Q7-A-094, C). High (6): CGSI's 60k for all Chinese players at end-2026 (Q7-A-046, C). This is a national scope, which matches a national fleet, with Q7-A-043's 50k for CXMT alone. Row: No sourced TSV-etch WPH (Q7-A-076). This is B21's own 2-10, widened.","Q7-A-094;Q7-A-046;Q7-A-043;Q7-A-076;B21_tools-001.1","T-9864c42851","research/Q7/model_handoff.md, section 1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`","","","","","",""
+"Q7-P07","a handoff proposal","Q7","proposed values for the model parameter hbm_depo.N_W0 (Q7 handoff, 1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`)","hbm_depo.N_W0","8","3","8","20","tools","2026-10-16","","","1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`","D","All placeholders are currently 100. Each count is N = W × r. W: China's HBM DRAM wafer starts, in units of 10k wafers per month: 1 | 3 | 6. Low (1): below the SemiAnalysis path's 30k at end-2026. That path is one analyst's, and starts from 5k at end-2025 (Q7-A-094). Central (3): 30k at end-2026 (Q7-A-094, C). High (6): CGSI's 60k for all Chinese players at end-2026 (Q7-A-046, C). This is a national scope, which matches a national fleet, with Q7-A-043's 50k for CXMT alone. Row: No sourced WPH. ECP takes up to 8 chambers (Q7-A-058, A). B21 gives 2-15 per sub-step.","Q7-A-094;Q7-A-046;Q7-A-043;Q7-A-058;B21_tools-002.1;B21_tools-003.1","T-9864c42851","research/Q7/model_handoff.md, section 1. Installed base at t = 0 (2027Q1): `hbm_*.N_W0`","","","","","",""
+"W1-144","cited by a handoff proposal","Q1","whole tool","NXT:1980Di spec: single-machine and matched-machine overlay; grid-related improvements","<=1.6 nm single-machine (dedicated chuck) full-wafer overlay; <=2.5 nm matched-machine (to reference wafer)","1.6","","2.5","nm","undated; retrieved 2026-10-14 (launched 2015)","a ≤ 2.5 nm matched-machine (to reference wafer) full-wafer-coverage overlay,","","product page, overlay paragraph","A","","","S-c15f5b9f4e","ASML TWINSCAN NXT:1980Di product page","https://www.asml.com/products/duv-lithography-systems/twinscan-nxt1980di","raw/sources/S-c15f5b9f4e","build/source_text/S-c15f5b9f4e-5b2a9e78fe-v3.txt","exact","archived source (live capture)","a 1.35 NA 193 nm catadioptric projection lens that can achieve production resolutions down to 40 nm (C-quad) and 38 nm (dipole) and an in-line design supporting full 26 x 33 mm field size, 4X reduction and reticle compatibility with existing designs.   Lens elements are equipped with manipulators to correct for optical aberrations, thus enabling maximum productivity for low-k1 applications. The FlexRay Prepared Illuminator allows maximum flexibility by extending the range of conventional and off-axis illumination to enable advanced pupil shaping for low-k1 imaging. 03. Imaging performance The NXT:1980Di can achieve a ≤ 1.6 nm single-machine (dedicated chuck) full-wafer-coverage overlay, and a ≤ 2.5 nm matched-machine (to reference wafer) full-wafer-coverage overlay, thanks to improved wafer table flatness and wafer load grid, as well as improvements to the grid setup and layout-dependent grid calibration. These improvements also allow for better focus control.   The system’s Parallel ILIAS (PARIS) sensor allows customers to make parallel measurements of optical aberrations throughout the projection slit, which enables more accurate alignment, improved reticle heating correction and on-the-fly lens heating correction.   Finally, the SpotLess 2 Wafer Table Cleaning System automatically cleans excessive focus spots caused by particles on the exposure chuck without the intervention of an operator. Related content Technology Learn about the technology behin"

@@ -1,0 +1,155 @@
+# Phase 8b's numbered items (docs/prompts/TOY_MODEL_PHASE8B_Q8.md) and their status; PHASE8B_STATUS.md is generated from this file
+# (python -m pipeline.reports.phase8b_status). Statuses filled from the blocks' readings (docs/phase8b/readings/) and reports; the lead
+# completes the rest after the canonical run (section 6).
+items:
+- id: General
+  title: CONVENTIONS.md binding; caffeinate detached; small named commits with make check passing at each; the final status lists every numbered item
+  status: done
+  note: >-
+    Followed by every block (evidence through the ingest script; parameters through derivations; structural changes as deviations
+    D191, D194-D200; FIX-044 and FIX-046 logged before their effect; commits in small named steps with the checks passing). caffeinate
+    held the machine awake throughout; make check passed on main before the canonical run (d4aba13) and on the final commit; the canonical
+    run and the chain are registered.
+- id: '1.1'
+  title: Ingest research/Q8/claims.csv (239 rows) as collection Q8, the verifier's grades and corrections kept (Japanese statutory points capped at C), each claim's reading label carried
+  status: done
+  note: >-
+    239 rows through pipeline.evidence.ingest --collection Q8 (pipeline/evidence/q8_claims.py converts Q8's schema), 0 errors; the
+    verifier's grades and corrections applied (verification_log.csv in verifier_notes); each row's notes open with its reading label
+    (215 plain text / 17 interpretation / 7 contested) and the full input row is kept in legacy_fields (docs/phase8b/readings/EV8B.md;
+    D191).
+- id: '1.2'
+  title: Every Q8-derived value grade C judgement unless a Q8 row gives an A/B basis; any weighting across scenarios grade D, out of the central estimate
+  status: done
+  note: >-
+    Every value EV8B, CERT and SVC set from Q8 is a judgement (grade C); fold.cert_extra_q none -> C; no weighting across scenarios
+    enters any value (certification and the BIS response are reported switches, never drawn); the grade-D rows are placeholders and
+    research targets (cert.modify_q, cert.modify_relief, the eleven reach.w.* weights).
+- id: '1.3'
+  title: Tag every parameter or switch added or moved with its counsel question(s); write docs/phase8b/COUNSEL_MAP.csv
+  status: done
+  note: >-
+    counsel_q tags in every phase-8b derivation's notes (52 rows); docs/phase8b/COUNSEL_MAP.csv maps Q1-Q12 to the parameters and
+    switches each would move and the direction under each reading (EV8B; CERT's and SVC's rows completed at their merges).
+- id: '2.1'
+  title: Map the existing certification machinery first; say which Q8 scenario the current default corresponds to
+  status: done
+  note: >-
+    docs/phase8b/readings/CERT.md, section 2.1: phase 8's rule is C-A with a C-B backstop at the deadline (none of the five exactly).
+- id: '2.2'
+  title: The switch model.cert_scenario per ally (C-A, C-B-fast, C-B-slow, C-B-partial, C-none), through the existing machinery; the 3(c)(1) US-tool layer on in all five
+  status: done
+  note: >-
+    model/cert.py, in both implementations; legacy (variant cert_legacy) is phase 8's rule; C-B-partial's (e)(1) modification the one
+    structural addition (D194).
+- id: '2.3'
+  title: A switch for the rest of the allies (KR and SG), default as NL
+  status: done
+  note: cert_scenario's rest (as_NL by default) covers every allied lever besides NL and JP (D194).
+- id: '2.4'
+  title: The headline tables report every certification scenario side by side for the S4281 pair, C-B-fast and C-A marked as bounding, C-none too; the scenario never drawn; one default stated, no headline silently on it
+  status: done
+  note: >-
+    phase6.cert_report: headline_table5.csv and headline_grid6.csv carry the columns cert and cert_bounding; the other scenarios in the
+    robustness set (D195). Default C-B-fast for every ally, a reporting convenience (CERT.md, section 2.4).
+- id: '2.5'
+  title: Phase 8 question 1 (KR and SG imposed leakage) as two settings; report the difference; keep phase 8's default; ask Quinn again with its size
+  status: done
+  note: >-
+    model.kr_sg_imposed equal (default) | jp_copy (variant kr_sg_imposed_jp; D196); the difference on a 200-draw check is 0.0 months at
+    the median; asked again (docs/phase8b/questions/CERT.yaml).
+- id: '3.1'
+  title: 'Servicing categories (rows): US persons; US natural persons at A:5 firms; non-US staff of US firms; Dutch and Japanese staff of ASML and TEL; Chinese staff of foreign toolmakers'' China subsidiaries; Chinese third-party servicers; remote and software servicing; servicers at grandfathered foreign-owned fabs'
+  status: done
+  note: >-
+    model/reach.py (D198): two sets by tool origin; the grandfathered fabs have no weight (the model's fleets are the Chinese-owned
+    fleet), said in docs/phase8b/readings/SVC.md.
+- id: '3.2'
+  title: 'Legal layers (columns): current EAR; the bill on US-produced tools (3(c)(1), on in every scenario); the bill on allied tools (3(c)(3), C-B only); allied tools in C-A and C-none'
+  status: done
+  note: Columns cur, us, cb, ca; the allied column follows the legal layer the certification switch carries into the scenario keys (SVC.md).
+- id: '3.3'
+  title: Each cell a PERT draw on Q8's low / central / high, grade C
+  status: done
+  note: >-
+    19 reach cells (params/china_phase8b_svc.csv); drawn by the project's sampling rule (PERT where the central is off the midpoint,
+    uniform where on it: wider, consistent with wide grade C).
+- id: '3.4'
+  title: NL.service_reach_if_NL_adopts_denial (0.3 / 0.5 / 0.7) and JP.service_reach_if_JP_acts (0.2 / 0.4 / 0.6), grade C
+  status: done
+  note: Both rows added; read where the ally's own law applies (C-A); KR and SG read NL's.
+- id: '3.5'
+  title: Headcount weights from the servicing-market parameters if they give them; otherwise grade-D placeholders with wide ranges, research targets, listed in the status; no invented precision
+  status: done
+  note: >-
+    The servicing-market rows give no shares by servicer: eleven reach.w.* grade-D placeholders (0.05 / 0.2 / 0.6, A:5 US nationals
+    0 / 0.02 / 0.1, China-subsidiary staff 0.1 / 0.4 / 0.8), research targets RT-SVC-01 to -11 (below).
+- id: '3.6'
+  title: Couple reach to the BIS response (R-direct, R-component, R-slow, R-modify) as a reported switch beside the certification switch, never drawn; report the coherent combinations and say which are incoherent and why
+  status: done
+  note: >-
+    model.bis_response (D199), default unspecified (the lead's decision); R-component maps the 3(c)(3) cells onto the low end, R-direct
+    the high end; model.reach.combinations lists coherent, ignored and incoherent pairs (SVC.md). The headline across the combinations:
+    item 6.3.
+- id: '3.7'
+  title: Plug the effective reach into the servicing channel wherever the model applies Q5's reach; document every place it enters
+  status: done
+  note: The servicing bite of the cut machinery, per-draw and batch; every place listed in SVC.md ("Where the reach enters"); Q5's rule the variant service_reach_broad (D200).
+- id: '4'
+  title: 'The timing rows (t.us_rule 4.9 / 6 / 12; t.cert 4.9 / 5.5 / 7.9; t.allied_rule 4.9 / 9 / 24, a lag of 0 / 1.3 / 6.3 q after day 150; t.NL_measure 3 / 7 / 18; t.JP_measure 4 / 6 / 12; an APA overlay +0 / +0 / +1); fold.cert_extra_q kept; each mapped onto the timing machinery, saying which scenario reads a new one'
+  status: done
+  note: >-
+    params/china_phase8b_q8.csv, in quarters (EV8B, D191); the mapping in docs/phase8b/readings/CERT.md section 4 (D197): t.allied_rule
+    and t.apa_overlay read by the C-B scenarios (cert.rule_q.fast / .slow its two readings' parts); t.NL_measure and t.JP_measure lie
+    inside ally.cert_q (the union is ally.cert_q itself, C-A's lag); t.us_rule and t.cert read by no scenario (the cut is dated in
+    calendar quarters); surge.window_q 0.5 / 2 / 4 (the lead's decision).
+- id: '5.1'
+  title: New parameter, no prior - Q8's low / central / high as given
+  status: done
+  note: Every new Q8 row (timing, reach cells, splits) takes Q8's values (EV8B.md, SVC.md).
+- id: '5.2'
+  title: A range spanning two contested readings keeps the full span, never narrowed to one reading
+  status: done
+  note: e.g. t.allied_rule 0 / 1.3 / 6.3 kept whole (its two readings' parts are CERT's scenario rows, not a narrowing); t.apa_overlay.
+- id: '5.3'
+  title: An existing parameter takes the widen-only union; Q8's central the mode only where the existing central has no stronger support
+  status: done
+  note: >-
+    surge.window_q 0.5 / 2 / 4 (union with t.us_rule, Q8's central); ally.cert_q kept (the union is itself; B17's central stronger);
+    scenario.waiver_q and scenario.impose_lag_q kept as the old rule's rows.
+- id: '5.4'
+  title: 'Q5''s legal_ceiling.csv: the verdicts as superseding rows through the census-correction rule (rows 2 and 6 superseded; row 3 as to reach; row 1''s APA claim contested, implemented as the overlay; confirmed rows keep their values with Q8''s ids added)'
+  status: done
+  note: Q8-LC-01 to -06 (evidence/phase8b/q8_legal_ceiling.csv); four derivations repointed, values unchanged (EV8B.md, section 5.4; D191).
+- id: '6.1'
+  title: 'A paired chain from p6-66109b1a0114, one step each for the Q8 evidence and regrade, the certification switch at its default, the servicing reach, the timing rows, the Q5 supersessions'
+  status: done
+  note: >-
+    p8bchain-20261022-1530-all (registered, role "phase 8b chain of effects", 100 s): steps phase 8 -> Q8 evidence -> certification ->
+    servicing reach -> timing -> Q5 supersessions -> FIX-046 on 1,000 draws; its first step reproduces p6-66109b1a0114 (7.1e-15 months),
+    its last the new canonical run (3.6e-14); nothing unattributed. The servicing reach moves the headline most (installed compute, fade +
+    hold, no reallocation: -7.5 months at 16 q, -17.2 at 28 q), the certification next (-2.0 / -1.9); timing, the Q8 evidence and the Q5
+    supersessions about 0; FIX-046 +0.03 to +0.05. docs/phase8b/CHAIN_OF_EFFECTS.md.
+- id: '6.2'
+  title: A new canonical run, registered, on the hill-climbed pipeline; its wall time reported
+  status: done
+  note: >-
+    p6-8b51de7f305a (make reproduce at ed5b9b2's inputs; registered canonical, evidence/tables/run_roles.csv row 6). Wall time 1,051 s
+    (17.5 min; 31 of 31 steps), against 586 s for phase 8's pipeline: the two new steps take 5.1 min (p8bheadline 0.9, p8bcounsel 4.1, its
+    21 readings run one after another) and the robustness set, which now holds both blocks' specs, 7.2 min.
+- id: '6.3'
+  title: 'Headline: phase 8''s tables for the S4281 pair across the five certification scenarios and the BIS-response coupling, stock_all beside the frontier-usable outcome; the robustness verdicts'
+  status: done
+  note: >-
+    model.p8bout.headline on p6-8b51de7f305a (cert_headline8b.csv, cert_headline8b_combinations.csv); the tables below, every certification
+    scenario and coherent BIS response side by side, the all-chips stock beside the frontier-usable one, and the robustness verdicts.
+- id: '6.4'
+  title: 'Value of information of the new reach, weight and timing parameters (conditional EVPPI as phase 8 set it up), ranked by counsel question: for each of Q1-Q12, how far the headline moves between its readings'
+  status: done
+  note: >-
+    On p6-8b51de7f305a: (a) each question's tagged parameters in worth_learning.csv (pipeline.validation.voi, run by make reproduce);
+    (b) the spread between readings (counsel_spread8b.csv): Q8 and Q5 first (about 9 months at 16 q), then Q7, Q10, Q9, Q12; Q3 about 0.
+- id: '6.5'
+  title: PHASE8B_STATUS.md, generated, listing every numbered item, plus questions for Quinn (genuine judgement calls only)
+  status: done
+  note: pipeline/reports/phase8b_status.py; two questions for Quinn (KR and SG imposed leakage; the C-A scenario's ally layer), two decided during the phase.

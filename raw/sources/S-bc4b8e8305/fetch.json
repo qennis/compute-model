@@ -1,0 +1,24 @@
+{
+ "source_id": "S-bc4b8e8305",
+ "url": "https://www.linkedin.com/company/huawei/people/?keywords=ASML",
+ "url_normalized": "https://www.linkedin.com/company/huawei/people/?keywords=ASML",
+ "retrieved_at": "2026-10-16T04:24:56Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fhuawei%2Fpeople%2F%3Fkeywords%3DASML",
+ "redirects": [
+  "https://www.linkedin.com/company/huawei/people/?keywords=ASML"
+ ],
+ "content_type": "text/html",
+ "bytes": 428417,
+ "sha256": "164044d99e6b812aef65d582c1677ef5781e826f15e504249d9bdd55a0ebaac5",
+ "payload": "raw/sources/S-bc4b8e8305/payload.html",
+ "warc": "raw/sources/S-bc4b8e8305/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "",
+ "wayback_timestamp": "",
+ "wayback_status": "",
+ "wayback_lookup": "ok",
+ "cdx_lookup": "ok, no capture with status 200"
+}

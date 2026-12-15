@@ -1,0 +1,24 @@
+{
+ "source_id": "S-956cf1de7a",
+ "url": "https://www.bidcenter.com.cn/news-318865016-17.html",
+ "url_normalized": "https://www.bidcenter.com.cn/news-318865016-17.html",
+ "retrieved_at": "2026-10-16T04:18:29Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://shuju.bidcenter.com.cn/HumanMachineVerification.shtml?url=https://www.bidcenter.com.cn/news-318865016-17.html",
+ "redirects": [
+  "https://www.bidcenter.com.cn/news-318865016-17.html"
+ ],
+ "content_type": "text/html",
+ "bytes": 255,
+ "sha256": "b6b4cbc7017e09d7c5d3fd9b4c866422ccfdc6575ca9676c3b10efeb67c91f58",
+ "payload": "raw/sources/S-956cf1de7a/payload.html",
+ "warc": "raw/sources/S-956cf1de7a/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "",
+ "wayback_timestamp": "",
+ "wayback_status": "",
+ "wayback_lookup": "failed: JSONDecodeError",
+ "cdx_lookup": "ok, no capture with status 200"
+}

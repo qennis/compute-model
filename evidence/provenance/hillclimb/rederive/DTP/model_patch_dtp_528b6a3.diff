@@ -1,0 +1,393 @@
+diff --git a/configs/toy.yaml b/configs/toy.yaml
+index bd19743..95164fe 100644
+--- a/configs/toy.yaml
++++ b/configs/toy.yaml
+@@ -267,6 +267,14 @@ model:
+   # their tool vendors' shares (follow_vendors), so the b21 remainder keeps its own supply on no lever. false (default, the rule before):
+   # one part on every tool of the group, on its own lever.
+   hbm_parts_vendor: false
++  # FIX-100 (DTP_PREREG.md; read only under dom_tool_parts lever): whose cut starts the stock and localisation clock. lever (default): each
++  # lever's own first cut step (an allied lever that starts later gets its full stock period after its own start); scenario (the rule
++  # before): the scenario's cut start for every lever.
++  dom_kit_clock: lever
++  # D335 / D335b (DTP_PREREG.md; main's 085, 099): true builds the D etch tools' Japanese chuck esc_d (china.parts, the part D339's
++  # dom_n0_tied builds: params etch.esc, lever JP, fleet share etch.dom_esc.jp_share), without dom_n0_tied's US RF part: the upkeep of
++  # installed domestic etch tools, the later deliveries and, under dom_n0 share, the domestic stock. false (default): not built.
++  dom_tool_upkeep: false
+   # The AI subfleet's share already without a lever's service (hill-climb block MT2, review FE7-8). conc (default, the rule since phase 4):
+   # the fleet's share <chain>.pre_cut.<lever> concentrated at the AI fabs by fleet.pre_cut_conc. row (variant pre_cut_ai_row): the AI
+   # subfleet's own row <chain>.pre_cut_ai.<lever> (advanced-node fabs, which the rules in force name), the rest from the fleet's share.
+@@ -925,6 +933,9 @@ variants:
+   dom_n0_tied: {dom_n0: share, dom_n0_tied: true}        # D339 (DOMW, sub-variant (b)): as dom_n0, the D etch tools carrying US RF and JP chucks
+   hbm_parts_vendor: {hbm_parts_vendor: true}             # D339 (DOMW): wheel_blade and metro_module follow their tool vendors' shares
+   dom_tool_parts: {dom_tool_parts: lever}                # hill-climb MT2 (FE6-2): domestic tools carry the US lever's cut on their imported subsystems (needs the rows)
++  dom_kit_clock_scenario: {dom_tool_parts: lever, dom_kit_clock: scenario}   # FIX-100: the rule before (every lever's clock from the scenario's cut start)
++  dom_tool_upkeep: {dom_tool_upkeep: true}                                     # D335: domestic etch tools' Japanese chucks (upkeep alone)
++  dom_tool_parts_upkeep: {dom_tool_parts: lever, dom_tool_upkeep: true}        # D335: deliveries plus upkeep (the second reported state)
+   pre_cut_ai_row: {pre_cut_ai: row}                      # hill-climb MT2 (FE7-8): the AI subfleet's own pre_cut row (needs <chain>.pre_cut_ai.<lever>)
+   partial_convex: {partial_cut: convex}
+   partial_convex_service: {partial_cut: service}
+@@ -1350,7 +1361,9 @@ china:
+     # electrostatic chucks (JP; RCN2-010, B: under 10% domestic), as D-vintage parts on the shares etch.dom_rf.us_share and
+     # etch.dom_esc.jp_share of the D tools, with the Western parts' wear, repair and pool rows (etch.rf_gen, etch.esc).
+     - {name: rf_gen_d, group: etch, vintage: D, slot: rf_gen, params: etch.rf_gen, lever_name: US, fleet_share: etch.dom_rf.us_share, flag: dom_n0_tied}
+-    - {name: esc_d, group: etch, vintage: D, slot: esc, params: etch.esc, lever_name: JP, fleet_share: etch.dom_esc.jp_share, flag: dom_n0_tied}
++    # D335b: the same chuck part is the upkeep variant's (model.dom_tool_upkeep), on every D etch tool: the deliveries, and the dom_n0
++    # stock when dom_n0 share is on; one part under either flag (china.active reads a list as any).
++    - {name: esc_d, group: etch, vintage: D, slot: esc, params: etch.esc, lever_name: JP, fleet_share: etch.dom_esc.jp_share, flag: [dom_n0_tied, dom_tool_upkeep]}
+ 
+ west:
+   inputs: [transformer, goes, dy_magnet, battery]
+diff --git a/model/bchina.py b/model/bchina.py
+index b40904e..1cd06a3 100644
+--- a/model/bchina.py
++++ b/model/bchina.py
+@@ -80,6 +80,7 @@ from .china import (  # noqa: F401
+     covered_share,
+     dom_kit,
+     dom_n0_share,
++    first_on,
+     dom_pace_on,
+     dom_pace_share,
+     drift_weight,
+@@ -1078,7 +1079,8 @@ def _groups(p, cfg, grid, X, c_A, N, memo=None):
+             a_tool = _where(bricked, _min(1.0, a_tool * teardown[1]), a_tool)
+             d_tool = _where(bricked, _max(0.0, d_tool - teardown[2]), d_tool)
+         deliveries = a0 + a_tool * _lagged(np.maximum(lost, 0.0), _isteps(grid, d_tool), N, T)
+-        deliveries = deliveries * dom_kit(p, cfg, g, lambda L: cut(L, f"part:dom_{name}", "part"), np.arange(T) * grid.dt_q, np.asarray(first) * grid.dt_q)   # china's dom_tool_parts (MT2)  # noqa: B023
++        deliveries = deliveries * dom_kit(p, cfg, g, lambda L: cut(L, f"part:dom_{name}", "part"), np.arange(T) * grid.dt_q, np.asarray(first) * grid.dt_q,
++                                          lambda L: first_on(X.win(L), grid.dt_q))   # china's dom_tool_parts (MT2); FIX-100: each lever's own start  # noqa: B023
+         fade = np.ones(T)
+         covered = service_cover(p, cfg, g, gc)          # china._groups (service_scope)
+ 
+diff --git a/model/china.py b/model/china.py
+index 26eec8e..7a8685f 100644
+--- a/model/china.py
++++ b/model/china.py
+@@ -348,7 +348,10 @@ def active(cfg):
+     photoresist, and gives SiC rings a Japanese share)."""
+     if cfg.get("_active"):
+         return cfg
+-    on = lambda e: bool(cfg["model"].get(e["flag"])) if "flag" in e else not cfg["model"].get(e["unless"]) if "unless" in e else True
++    # D335b: a `flag` may be a list, read when ANY of its settings is set (esc_d, the D etch tools' Japanese chuck, under
++    # dom_n0_tied or dom_tool_upkeep: one part, never two)
++    flag = lambda f: any(bool(cfg["model"].get(x)) for x in f) if isinstance(f, list) else bool(cfg["model"].get(f))
++    on = lambda e: flag(e["flag"]) if "flag" in e else not cfg["model"].get(e["unless"]) if "unless" in e else True
+     china = dict(cfg["china"], groups={k: v for k, v in cfg["china"]["groups"].items() if on(v)}, parts=[pc for pc in cfg["china"]["parts"] if on(pc)])
+     return dict(cfg, china=china, _active=True)
+ 
+@@ -542,24 +545,36 @@ def pre_cut_ai(p, cfg, chain, lever, conc_value):
+ DOM_KIT_LEVERS = ("US", "JP", "NL", "KR")
+ 
+ 
+-def dom_kit(p, cfg, g, cut_part, quarters, first_q):
++def dom_kit(p, cfg, g, cut_part, quarters, first_q, lever_start=None):
+     """model.dom_tool_parts (hill-climb block MT2, review FE6-2/9): the share of a group's domestic tool deliveries that the cuts on the
+     domestic toolmakers' own imported subsystems leave. Chinese toolmakers are covered facilities under S. 4281 3(g)(9)(B)(iv), so
+     each lever's part cut reaches them (cut_part(lever): its part cut by step, leakage included). The makers' filings (CN2:
+-    RCN2-018 to -026, RET-008): RF power and plasma sources 88-100% US, gate valves and robots mostly Japanese, MFCs US/JP.
+-    lever: the product over levers L with a row <g>.dom_imp.<L> of 1 - <g>.dom_imp.<L> x cut_part(L) x w(t) (a tool needs every
+-    critical subsystem), where w is 0 while the makers' stocks last (dom_imp.stock_q quarters since the cut) and then falls
++    RCN2-018 to -026, RET-008) name US RF power and plasma sources (pre-2022 data), Japanese gate valves and robots, US/JP MFCs.
++    lever: the product over levers L with a row <g>.dom_imp.<L> of 1 - <g>.dom_imp.<L> x cut_part(L) x w_L(t) (a tool needs every
++    critical subsystem), where w_L is 0 while the makers' stocks last (dom_imp.stock_q quarters since the lever's cut) and then falls
+     linearly to 0 over dom_imp.loc_q quarters as they localise or reroute. none (default, the rule before): 1, domestic deliveries
+-    untouched by the bill; a group with no row: 1. Works on one draw (floats) or a batch (rows (N,), first_q (N, 1))."""
++    untouched by the bill; a group with no row: 1. Works on one draw (floats) or a batch (rows (N,), first_q (N, 1)).
++    model.dom_kit_clock (FIX-100, DTP_PREREG.md; read only under dom_tool_parts lever): lever (default), each lever's clock starts at
++    that lever's own first cut step, lever_start(L) in quarters (the first step its window win(L) is on; +inf where it never is),
++    so an allied lever that starts later gets its full stock period after its own start; scenario (the rule before), every lever's
++    clock starts at the scenario's cut start first_q."""
+     rows = [L for L in DOM_KIT_LEVERS if f"{g}.dom_imp.{L}" in p]
+     if cfg["model"].get("dom_tool_parts", "none") != "lever" or not rows:
+         return 1.0
++    clock = cfg["model"].get("dom_kit_clock", "lever")
++    if clock not in ("lever", "scenario"):
++        raise ValueError(f"model.dom_kit_clock: unknown setting {clock!r} (lever or scenario)")
+     col = lambda v: np.asarray(v, dtype=float).reshape(-1, 1) if np.ndim(v) == 1 else v
+-    since = np.asarray(quarters) - col(first_q)
+     sq, lq = col(p["dom_imp.stock_q"]), col(p["dom_imp.loc_q"])
+-    w = (since >= sq) * np.clip(1.0 - (since - sq) / np.maximum(lq, EPS), 0.0, 1.0)
++    clock_of = lambda start: (lambda since: (since >= sq) * np.clip(1.0 - (since - sq) / np.maximum(lq, EPS), 0.0, 1.0))(
++        np.asarray(quarters) - col(start))
++    w0 = None
+     out = 1.0
+     for L in rows:
++        if clock == "scenario" or lever_start is None:
++            w = w0 = clock_of(first_q) if w0 is None else w0
++        else:
++            w = clock_of(lever_start(L))
+         out = out * (1.0 - col(p[f"{g}.dom_imp.{L}"]) * cut_part(L) * w)
+     return out
+ 
+@@ -571,12 +586,20 @@ def dom_n0_share(p, cfg, g):
+     same per-tool throughput tau_W, the domestic stock d n0 / tau_D_rel tools at tau_D, so capacity at t=0 (headroom x litho capacity)
+     and the capacity-equivalent fleet (the base of fleet_growth) are unchanged; the import pace stays on the acquired fleet N_W0.
+     The two config-only switches of the block are read through `active` (entries with `flag:`): dom_n0_tied (sub-variant (b): the D
+-    etch tools' rf_gen_d and esc_d parts) and hbm_parts_vendor (wheel_blade and metro_module with follow_vendors)."""
++    etch tools' rf_gen_d and esc_d parts; esc_d also under dom_tool_upkeep, D335b) and hbm_parts_vendor (wheel_blade and
++    metro_module with follow_vendors)."""
+     if cfg["model"].get("dom_n0", "none") != "share" or f"{g}.dom_n0_share" not in p:
+         return 0.0
+     return p[f"{g}.dom_n0_share"]
+ 
+ 
++def first_on(on, dt_q):
++    """FIX-100: the first step at which a boolean window is on, in quarters (+inf where it never is); one draw (T,) or a batch (N, T)."""
++    on = np.asarray(on, dtype=bool)
++    i = np.argmax(on, axis=-1).astype(float)
++    return np.where(on.any(axis=-1), i * dt_q, np.inf)
++
++
+ LN2 = math.log(2.0)
+ 
+ 
+@@ -856,7 +879,7 @@ def surge_at(lost, first, p, cfg, grid):
+     return at, p["t.us_rule"] + (at - first) * grid.dt_q
+ 
+ 
+-def _groups(p, cfg, grid, cut, new=lambda chain, lever, kind: 1.0, c_A=None, first=0):
++def _groups(p, cfg, grid, cut, new=lambda chain, lever, kind: 1.0, c_A=None, first=0, lever_start=None):
+     """Per-group constants and tool flows. `cut(lever)` is the cut fraction by step; `new` is the share of it not already
+     in force (china_pre_cut)."""
+     quarters = np.arange(grid.n) * grid.dt_q
+@@ -964,7 +987,7 @@ def _groups(p, cfg, grid, cut, new=lambda chain, lever, kind: 1.0, c_A=None, fir
+         if teardown:
+             a_tool, d_tool = min(1.0, a_tool * teardown[0]), max(0.0, d_tool - teardown[1])
+         deliveries = a0 + a_tool * lagged(np.maximum(lost, 0.0), grid.steps(d_tool))
+-        deliveries = deliveries * dom_kit(p, cfg, g, lambda L: cut(L, f"part:dom_{name}", "part"), quarters, first * grid.dt_q)  # noqa: B023
++        deliveries = deliveries * dom_kit(p, cfg, g, lambda L: cut(L, f"part:dom_{name}", "part"), quarters, first * grid.dt_q, lever_start)  # noqa: B023
+         # foreign_fix (flag, phase 4): the import-year profile of the Chinese-owned fleet (<vintage>_cn rows), in place of customs
+         # weights that include the foreign-owned fabs, which S. 4281 exempts and litho.N_W0 already leaves out.
+         vint = gc["vintage"] + ("_cn" if cfg["model"].get("foreign_fix") and any(k.startswith(f"{gc['vintage']}_cn.vintage.") for k in p) else "")
+@@ -1675,7 +1698,7 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
+     pre_kinds = {"none": (), "service": ("service",), "installed": ("service", "part"),
+                  "all": ("service", "part", "tool")}[cfg["model"].get("china_pre_cut", "none")]
+     new = lambda chain, lever, kind: 1.0 - p.get(f"{chain}.pre_cut.{lever}", 0.0) if kind in pre_kinds else 1.0
+-    groups = _groups(p, cfg, grid, cut, new, c_A, first)
++    groups = _groups(p, cfg, grid, cut, new, c_A, first, lambda L: float(first_on(win(L), grid.dt_q)))   # FIX-100: each lever's own start
+     parts = _parts(p, cfg, grid, groups, cut, base, new, first)
+     # fleet_split (flag, phase 4): AI chips come from the AI subfleet, not the whole fleet. Parts, failures and tool counts are still
+     # tracked for the whole fleet (one pool); what a scenario decides is who bears a shortfall. At the even spread (policy none)
+diff --git a/tests/test_dom_kit_clock.py b/tests/test_dom_kit_clock.py
+new file mode 100644
+index 0000000..fa8156f
+--- /dev/null
++++ b/tests/test_dom_kit_clock.py
+@@ -0,0 +1,122 @@
++"""FIX-100 (DTP_PREREG.md; main's 085; DTP_VERIFY sec. 4): under model.dom_tool_parts lever each lever's stock and localisation clock
++starts at that lever's own first cut step (model.dom_kit_clock lever, default), not the scenario's cut start (scenario, the rule
++before). Bars: a constructed JP lever starting later gets its full stock period after its own start (checked to the step, against the
++rule before); with dom_tool_parts none the clock setting reads nothing; the US lever (no lag) is unchanged; batch equals per draw."""
++import copy
++from pathlib import Path
++
++import numpy as np
++import pandas as pd
++import pytest
++import yaml
++
++from model import batch, phase2
++from model.china import dom_kit, first_on
++from model.core import PARAM_COLUMNS, apply_overrides, load_params, make_grid, sample, sampling_args
++from model.scenarios import variant_cfg
++
++ROOT = Path(__file__).resolve().parents[1]
++# the DTP rows (evidence/provenance/hillclimb/rederive/DTP/harvest_dtp.csv), added where params/ lacks them
++DTP = {"etch.dom_imp.US": ("0", "0.1", "0.35"), "etch.dom_imp.JP": ("0.1", "0.5", "0.9"), "hbm_tsv.dom_imp.US": ("0", "0.05", "0.25"),
++       "hbm_tsv.dom_imp.JP": ("0.1", "0.5", "0.9"), "hbm_depo.dom_imp.US": ("0", "0.05", "0.25"), "hbm_depo.dom_imp.JP": ("0.1", "0.5", "0.9"),
++       "hbm_bond.dom_imp.US": ("0", "0.05", "0.25"), "hbm_bond.dom_imp.JP": ("0", "0.3", "0.8"), "hbm_thin.dom_imp.US": ("0", "0.02", "0.15"),
++       "hbm_thin.dom_imp.JP": ("0.05", "0.25", "0.6"), "hbm_metro.dom_imp.US": ("0", "0.02", "0.15"), "hbm_metro.dom_imp.JP": ("0", "0.2", "0.6"),
++       "track.dom_imp.US": ("0", "0.02", "0.15"), "track.dom_imp.JP": ("0.05", "0.25", "0.6"), "litho.dom_imp.US": ("0", "0.02", "0.15"),
++       "litho.dom_imp.JP": ("0", "0.5", "1"), "dom_imp.stock_q": ("1.0", "2.0", "4.0"), "dom_imp.loc_q": ("2", "8", "20")}
++
++
++def with_rows(table, rows=DTP, hold=None):
++    new = [dict(param=k, block="dom_tool_parts", value_low=v[0], value_central=v[1], value_high=v[2], unit="share", placeholder="y",
++                ledger_id="", note="") for k, v in rows.items() if k not in table.index]
++    t = pd.concat([table, pd.DataFrame(new, columns=PARAM_COLUMNS).set_index("param")]) if new else table
++    return apply_overrides(t, hold) if hold else t
++
++
++def _cfg(**m):
++    return {"model": {"dom_tool_parts": "lever", **m}}
++
++
++def test_first_on():
++    assert first_on(np.array([0, 0, 1, 1, 0], bool), 1.0) == 2.0
++    assert first_on(np.zeros(4, bool), 1.0) == np.inf
++    assert np.array_equal(first_on(np.array([[0, 1, 1], [0, 0, 0], [1, 1, 1]], bool), 0.5), [0.5, np.inf, 0.0])
++
++
++def test_jp_lever_full_stock_after_its_own_start():
++    """bar 3: lag:JP 4 quarters, stock_q 2, loc_q 8, only a JP row of 1, JP's part cut 1 from its own start (first + 4)."""
++    q = np.arange(24.0)
++    first = 2.0
++    p = {"g.dom_imp.JP": 1.0, "dom_imp.stock_q": 2.0, "dom_imp.loc_q": 8.0}
++    cut = lambda L: (q >= first + 4).astype(float)
++    new = dom_kit(p, _cfg(), "g", cut, q, first, lambda L: first + 4)
++    old = dom_kit(p, _cfg(dom_kit_clock="scenario"), "g", cut, q, first, lambda L: first + 4)
++    assert (new[q <= first + 4 + 2 - 1] == 1.0).all()            # stocks last 2 quarters after JP's own start
++    assert new[q == first + 6][0] == 0.0
++    assert np.allclose(new[(q >= first + 6) & (q <= first + 14)], np.arange(9) / 8)     # linear back to 1 over loc_q
++    assert (new[q >= first + 14] == 1.0).all()
++    # the rule before: the clock ran from the scenario's start, so JP's cut met no stock at all and was already localising
++    assert old[q == first + 4][0] == pytest.approx(1 - 0.75) and old[q == first + 2][0] == 1.0     # cut 0 before JP's start
++    assert (old[q >= first + 10] == 1.0).all()
++
++
++def test_never_on_lever_and_missing_start():
++    q = np.arange(10.0)
++    p = {"g.dom_imp.JP": 1.0, "dom_imp.stock_q": 0.0, "dom_imp.loc_q": 4.0}
++    assert np.array_equal(dom_kit(p, _cfg(), "g", lambda L: np.zeros(10), q, 2.0, lambda L: np.inf), np.ones(10))
++    # no lever_start given (a caller of the rule before): the scenario clock
++    a = dom_kit(p, _cfg(), "g", lambda L: np.ones(10), q, 2.0)
++    b = dom_kit(p, _cfg(dom_kit_clock="scenario"), "g", lambda L: np.ones(10), q, 2.0, lambda L: 5.0)
++    assert np.array_equal(a, b)
++    with pytest.raises(ValueError):
++        dom_kit(p, _cfg(dom_kit_clock="sometimes"), "g", lambda L: np.ones(10), q, 2.0)
++
++
++def _setup():
++    cfg = variant_cfg(yaml.safe_load(open(ROOT / "configs" / "toy.yaml")), "default")
++    table0 = apply_overrides(load_params(ROOT / cfg["params_dir"]), cfg.get("overrides"))
++    return cfg, table0, make_grid(cfg["horizon"])
++
++
++def _run(table, cfg, grid, extra, draws=8):
++    c = copy.deepcopy(cfg)
++    c["model"].update(cfg["variants"]["ndaa_text_measures"], measures=[], **extra)
++    pc = dict(c["phase6"]); pc["report"] = {"gap": [["M", "R0"], ["M-mix", "R0"], ["M-full", "R0"]]}
++    c = dict(c, phase2=pc, stochastic=dict(c["stochastic"], draws=draws))
++    _, _, stack, _ = phase2.ensemble(table, c, grid)
++    return {k: v["delay_china_installed"] for k, v in stack.items()}
++
++
++@pytest.mark.slow
++def test_clock_reads_nothing_when_off_and_us_unchanged():
++    cfg, table0, grid = _setup()
++    table = with_rows(table0)
++    a = _run(table, cfg, grid, {"dom_kit_clock": "lever"})          # dom_tool_parts none: the clock is never read
++    b = _run(table, cfg, grid, {"dom_kit_clock": "scenario"})
++    base = _run(table0, cfg, grid, {})
++    for k in a:
++        assert np.array_equal(a[k], b[k]) and np.array_equal(a[k], base[k]), k
++    us = with_rows(table0, hold={k: 0.0 for k in DTP if k.endswith(".JP")})     # only the US rows: no lag:US on the article basis
++    for s in ({}, {"cert_scenario": {"NL": "C-B-slow", "JP": "C-B-slow", "rest": "as_NL"}}):
++        x = _run(us, cfg, grid, {"dom_tool_parts": "lever", **s})
++        y = _run(us, cfg, grid, {"dom_tool_parts": "lever", "dom_kit_clock": "scenario", **s})
++        for k in x:
++            assert np.array_equal(x[k], y[k]), (k, s)
++
++
++@pytest.mark.parametrize("extra", [{}, {"cert_scenario": {"NL": "C-B-slow", "JP": "C-B-slow", "rest": "as_NL"}},
++                                   {"cert_scenario": {"NL": "C-B-partial", "JP": "C-B-partial", "rest": "as_NL"}},
++                                   {"cert_scenario": {"NL": "C-A", "JP": "C-A", "rest": "as_NL"}, "ca_layer": "own"},
++                                   {"leak_runoff": "exponential"}, {"dom_kit_clock": "scenario"}])
++def test_batch_equals_per_draw(extra):
++    """bar 4: bchina against china, bit for bit, with dom_tool_parts lever and the DTP rows (test_batch_china's _check)."""
++    from tests.test_batch_china import _check
++    cfg, table0, grid = _setup()
++    table = with_rows(table0)
++    c = copy.deepcopy(cfg)
++    c["model"].update(cfg["variants"]["ndaa_text_measures"], measures=[], dom_tool_parts="lever", **extra)
++    c["phase2"] = c["phase6"]
++    names, X = sample(table, 4, 17, *sampling_args(c))
++    P = batch.values_batch(table, names, X)
++    scen = ["M", "M-mix", "M-execlate"]
++    bad = _check(c, grid, P, scen)
++    assert not bad, "\n".join(bad[:20])
+diff --git a/tests/test_dom_tool_upkeep.py b/tests/test_dom_tool_upkeep.py
+new file mode 100644
+index 0000000..a016ebd
+--- /dev/null
++++ b/tests/test_dom_tool_upkeep.py
+@@ -0,0 +1,88 @@
++"""D335 / D335b (DTP_PREREG.md; main's 085 and 099): model.dom_tool_upkeep builds esc_d, the D etch tools' Japanese electrostatic chuck,
++the same part D339's dom_n0_tied builds (params etch.esc, lever JP, fleet share etch.dom_esc.jp_share), without dom_n0_tied's US RF
++part. china.active reads a part's `flag` list as any, so the part is built once under either flag. Bars: off reads nothing; one esc_d
++under both flags; rf_gen_d only under dom_n0_tied; under dom_n0 share the domestic stock carries the part from t=0; the fleet share at
++0 equals off; the JP lever off (C-none) equals off; China's compute never higher; batch equals per draw."""
++import copy
++
++import numpy as np
++import pytest
++import yaml
++
++from model import batch, china, phase2
++from model.china import part_specs
++from model.core import apply_overrides, load_params, make_grid, sample, sampling_args, values
++from model.scenarios import variant_cfg
++
++
++def _setup():
++    cfg = variant_cfg(yaml.safe_load(open("configs/toy.yaml")), "default")
++    table = apply_overrides(load_params(cfg["params_dir"]), cfg.get("overrides"))
++    return cfg, table, make_grid(cfg["horizon"])
++
++
++def _with(cfg, **m):
++    return dict(cfg, model=dict(cfg["model"], **m))
++
++
++def test_one_part_under_either_flag():
++    cfg, table, _ = _setup()
++    p = values(table)
++    names = lambda c: [s["name"] for s in part_specs(p, c)]
++    off = names(cfg)
++    assert "esc_d" not in off and "rf_gen_d" not in off
++    up = names(_with(cfg, dom_tool_upkeep=True))
++    assert up.count("esc_d") == 1 and "rf_gen_d" not in up and [n for n in up if n != "esc_d"] == off
++    both = names(_with(cfg, dom_tool_upkeep=True, dom_n0="share", dom_n0_tied=True))
++    assert both.count("esc_d") == 1 and both.count("rf_gen_d") == 1
++    tied = names(_with(cfg, dom_n0="share", dom_n0_tied=True))
++    assert sorted(tied) == sorted(both)
++
++
++def test_stock_carries_the_part_under_dom_n0():
++    cfg, table, grid = _setup()
++    p = values(table)
++    c = dict(_with(cfg, dom_tool_upkeep=True, dom_n0="share"), phase2=cfg["phase6"])
++    out = china.simulate(p, c, grid)
++    assert out["slots"]["esc_d"][0] > 0                                        # the t=0 domestic stock has its chucks
++    c0 = dict(_with(cfg, dom_tool_upkeep=True), phase2=cfg["phase6"])
++    assert china.simulate(p, c0, grid)["slots"]["esc_d"][0] == 0.0            # no stock without dom_n0
++
++
++def _run(table, cfg, grid, extra, draws=8):
++    c = copy.deepcopy(cfg)
++    c["model"].update(cfg["variants"]["ndaa_text_measures"], measures=[], **extra)
++    pc = dict(c["phase6"]); pc["report"] = {"gap": [["M", "R0"], ["M-mix", "R0"]]}
++    c = dict(c, phase2=pc, stochastic=dict(c["stochastic"], draws=draws))
++    _, _, stack, _ = phase2.ensemble(table, c, grid)
++    return {k: v["delay_china_installed"] for k, v in stack.items()}
++
++
++@pytest.mark.slow
++def test_bars_small_ensemble():
++    cfg, table, grid = _setup()
++    off = _run(table, cfg, grid, {})
++    on = _run(table, cfg, grid, {"dom_tool_upkeep": True})
++    zero = _run(apply_overrides(table, {"etch.dom_esc.jp_share": 0.0}), cfg, grid, {"dom_tool_upkeep": True})
++    none = _run(table, cfg, grid, {"dom_tool_upkeep": True, "cert_scenario": "C-none"})
++    none_off = _run(table, cfg, grid, {"cert_scenario": "C-none"})
++    for k in off:
++        assert np.allclose(zero[k], off[k], rtol=0, atol=1e-9), k
++        assert np.allclose(none[k], none_off[k], rtol=0, atol=1e-9), k
++        assert (on[k] >= off[k] - 1e-9).all(), k
++    assert any((on[k] > off[k] + 1e-6).any() for k in off)
++
++
++@pytest.mark.parametrize("extra", [{"dom_tool_upkeep": True}, {"dom_tool_upkeep": True, "dom_tool_parts": "lever"},
++                                   {"dom_tool_upkeep": True, "dom_n0": "share"},
++                                   {"dom_tool_upkeep": True, "dom_n0": "share", "dom_n0_tied": True}])
++def test_batch_equals_per_draw(extra):
++    from tests.test_batch_china import _check
++    cfg, table, grid = _setup()
++    c = copy.deepcopy(cfg)
++    c["model"].update(cfg["variants"]["ndaa_text_measures"], measures=[], **extra)
++    c["phase2"] = c["phase6"]
++    names, X = sample(table, 4, 17, *sampling_args(c))
++    P = batch.values_batch(table, names, X)
++    bad = _check(c, grid, P, ["M", "M-mix"])
++    assert not bad, "\n".join(bad[:20])

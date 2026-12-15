@@ -1,0 +1,39 @@
+# D393 sensitivity defaults (C378-49, flag --sens restock). Read ONLY under that flag and ONLY for a block whose state entry has no
+# "restock". Not a headline input.
+#
+# share = the share of the stock a buyer class drew before resumption that it rebuilds from China-origin supply (restock demand =
+# share x stock drawn, spread uniformly over period_m months from the resumption month). share_us applies to US buyers, share_other
+# to every other buyer country. Keys are input names and match exactly; an input not listed is unchanged (logged in V2_CHECKS).
+#
+# Evidence (D391 / D391a; files in ~/match_data/retal_v2_inputs/notes/retal_v2/D391/; not yet ingested into evidence.csv, so cited
+# by file and row): EVIDENCE_D391.csv rows "C378-49" and SURGE_METRICS_D391.csv, computed by D391/scripts/surge_metrics.py from
+# the trade panel retal_v2_inputs/notes/retal_v2/TRADE_PANEL/trade_panel.parquet (sha256 c7f2f989de51a0dd...; GACC customs, grade A).
+# Grades: the surge (exports above baseline after licences resumed, as a share of the dip's shortfall) is grade A (customs); its
+# attribution to restocking, rather than trend or re-routing, is grade D (no firm statement found: EVIDENCE_D391.csv last C378-49 row).
+period_m: [6, 10]   # D391a (2): the 2025 world magnet surge was made up mostly by month 8 after the June 2025 resumption; 9 of 12
+                    # months above baseline, peak Nov 2025 (month 5) (SURGE_METRICS_D391.csv REmag_85051110_WLD; grade A, D attribution)
+restock:
+  # rare-earth magnets (NdFeB, HS 85051110). share_other: China's NdFeB exports to the world, Apr-May 2025 dip (min 0.245 of a
+  # 5,053 t/month baseline; shortfall 6,235 t); 12 months after the June resumption excess 5,978 t = 0.959 of the shortfall
+  # unadjusted, 0.53 after trend adjustment (SURGE_METRICS_D391.csv REmag_85051110_WLD; EVIDENCE_D391.csv C378-49 rows 1 and 3;
+  # SUMMARY.csv C378-49). Partner rows JP / KR / DE / IN / MX run 1.3-3.0 raw, not used for the range (re-routing and trend not
+  # removed). share_us: exports to the US, dip to 0.072 of baseline, excess 14 t of a 1,001 t shortfall = 0.014, mean after 0.80x
+  # (SURGE_METRICS_D391.csv REmag_85051110_USA; EVIDENCE_D391.csv C378-49 row 2): 0-0.05. Grade A (surge) / D (restocking).
+  magnets_civil:     {share_us: [0, 0.05], share_other: [0.53, 0.96], grade: "A surge / D attribution", evidence: "SURGE_METRICS_D391.csv REmag_85051110_USA / _WLD"}
+  magnets_defence:   {share_us: [0, 0.05], share_other: [0.53, 0.96], grade: "A surge / D attribution", evidence: "SURGE_METRICS_D391.csv REmag_85051110_USA / _WLD"}
+  magnets:           {share_us: [0, 0.05], share_other: [0.53, 0.96], grade: "A surge / D attribution", evidence: "SURGE_METRICS_D391.csv REmag_85051110_WLD / _USA"}
+  # S2's block is the Dy/Tb-bearing NdFeB and SmCo magnets (a subset of HS 85051110 plus SmCo); the HS 85051110 surge is applied as a
+  # magnet class (judgement: no Dy/Tb-magnet-only series; the Dy/Tb OXIDE rule below is for the raw heavy rare earths)
+  magnets_DyTb_SmCo: {share_us: [0, 0.05], share_other: [0.53, 0.96], grade: "A surge / D attribution", evidence: "SURGE_METRICS_D391.csv REmag_85051110_WLD / _USA"}
+  # heavy rare earths: Dy oxide (28469015) / Tb oxide (28469016) dipped to 0 in Apr-May 2025; 12 months after resumption mean 0.42x /
+  # 0.39x of baseline, net -90 t / -54 t: no surge (SURGE_METRICS_D391.csv Dy_oxide_28469015_WLD, Tb_oxide_28469016_WLD; grade A)
+  heavy_re_dy_tb:    {share_us: 0, share_other: 0, grade: A, evidence: "SURGE_METRICS_D391.csv Dy_oxide_28469015_WLD; Tb_oxide_28469016_WLD"}
+  # Ga / Ge: Aug 2023 controls, dip to 0 Aug-Sep 2023; 12 months after the Oct 2023 resumption mean 0.82x (Ga) / 0.40x (Ge) of
+  # baseline, net -12.9 t / -34.9 t: no surge (SURGE_METRICS_D391.csv Ga_81129290+81129990_WLD, Ge_81129210+81129910_WLD; grade A)
+  gallium:           {share_us: 0, share_other: 0, grade: A, evidence: "SURGE_METRICS_D391.csv Ga_81129290+81129990_WLD"}
+  germanium:         {share_us: 0, share_other: 0, grade: A, evidence: "SURGE_METRICS_D391.csv Ge_81129210+81129910_WLD"}
+  # Sb: US Census imports of Sb oxides from China after the 9 Nov 2025 suspension 35-167 t/month vs ~2,200 t/month before Sep 2024
+  # (~0.05x): no surge (EVIDENCE_D391.csv C378-49 row 7, us_census_imports_from_china.csv; grade A)
+  antimony:          {share_us: 0, share_other: 0, grade: A, evidence: "EVIDENCE_D391.csv C378-49 (US Census Sb oxides 2026)"}
+# Not listed (unchanged under the flag; no restock evidence was searched or found): yttrium, graphite, ann57_HoErTmEuYb,
+# diamond_powder_710510, ann58_anode_lfp.

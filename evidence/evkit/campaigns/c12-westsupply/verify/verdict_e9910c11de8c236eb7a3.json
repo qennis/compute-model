@@ -1,0 +1,17 @@
+{
+ "packet_id": "e9910c11de8c236eb7a3",
+ "status": "rejected",
+ "grade": "C",
+ "primary": false,
+ "independence_key": "unnamed industry estimates relayed by Skillings Mining Review 14 Sep 2026",
+ "mapping_expr": "x",
+ "mapped_low": 1.09,
+ "mapped_high": 1.09,
+ "source_title": "Skillings Mining Review, 'Rare earths supply chain 2026: magnet capacity reaches 300,000 tonnes'",
+ "source_date": "2026-09-14",
+ "kind": "attainable",
+ "notes": "Quote exact; 380000/350000 = 1.086. Both inputs are unnamed estimates ('may have reached'). Definition fit fails: the card's quantity is the West buyers' whole supply capacity (all origins) over the West buyers' baseline demand at 2027Q1. China's capacity over China's own output is a utilisation ratio of one country's industry, not a supply/demand ratio for the Western buyer population: Chinese output serves Chinese domestic demand (about 57% of magnet-REE demand per the same article) as well as exports, and output is neither West demand nor total demand (it nets stock changes and lost sales). Turning it into the card's ratio needs judgement (what share of Chinese capacity is available to the West, what West demand is), not unit factors. Also 2025, not 2027Q1. Rejected.",
+ "packet_sha": "e9910c11de8c236eb7a3",
+ "better_original": "",
+ "matched_independent_copy": false
+}

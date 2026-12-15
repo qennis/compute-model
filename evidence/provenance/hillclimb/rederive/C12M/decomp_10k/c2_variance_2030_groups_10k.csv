@@ -1,0 +1,93 @@
+level,name,share,family,grade,share_given_factor,share_own,n_rows,n_fitted,noise_floor_rows
+factor,sample.west_adjust.factor (+ corr),0.2990,,,,,,,0.0005
+row,west.chip_margin,,other West rows,C,0.0549,0.0469,,,0.0005
+row,west.perf_growth_q,,other West rows,C,0.0564,0.0543,,,0.0005
+row,west.neon.china_share,,"China shares of each input (china_share, origin_share, exposure)",none,0.0460,0.0424,,,0.0005
+row,west.wf6.china_share,,"China shares of each input (china_share, origin_share, exposure)",none,0.0400,0.0372,,,0.0005
+row,west.nd_magnet.exposure,,"China shares of each input (china_share, origin_share, exposure)",C,0.0372,0.0357,,,0.0005
+row,west.hw_life_q,,other West rows,A,0.0207,0.0238,,,0.0005
+row,west.site_gate_ratio,,"supply and gate (supply_ratio0, supply_own, gate, spare)",D,0.0194,0.0158,,,0.0005
+row,west.wf6.sub_cover,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0123,0.2263,,,0.0005
+row,west.neon.sub_cover,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0117,0.2237,,,0.0005
+row,west.neon.reroute,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0101,0.0091,,,0.0005
+row,west.wf6.reroute,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0087,0.0070,,,0.0005
+row,west.nd_magnet.design_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",D,0.0091,0.2121,,,0.0005
+row,west.hw.chips.lead_q,,other West rows,A,0.0076,0.0078,,,0.0005
+row,west.wf6.soften_full_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0057,0.0052,,,0.0005
+row,west.nd_magnet.design_out,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0055,0.1919,,,0.0005
+row,west.neon.soften_full_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0059,0.0056,,,0.0005
+row,west.hf.sub_cover,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0057,0.1880,,,0.0005
+row,west.nd_magnet.stock_months,,stocks (stock_months),C,0.0045,0.0042,,,0.0005
+row,west.neon.sub_end_yr,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0045,0.1843,,,0.0005
+row,west.nd_magnet.sub_cover,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0048,0.1908,,,0.0005
+row,west.wf6.sub_end_yr,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0053,0.1918,,,0.0005
+row,west.hf.resp_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0039,0.1864,,,0.0005
+row,west.hvcable.resp_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0038,0.1796,,,0.0005
+row,west.nd_magnet.sub_end_yr,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0037,0.1788,,,0.0005
+row,west.genset.sub_cover,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",D,0.0031,0.1724,,,0.0005
+row,west.neon.stock_months,,stocks (stock_months),C,0.0033,0.0032,,,0.0005
+row,west.legacy_chips.design_out,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0035,0.1796,,,0.0005
+row,west.optics_module.sub_cover,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0036,0.1797,,,0.0005
+row,west.germanium.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0035,0.1818,,,0.0005
+row,west.yttrium.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0037,0.1790,,,0.0005
+row,west.inp.resp_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0037,0.1750,,,0.0005
+row,west.hf.reroute,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0037,0.0029,,,0.0005
+row,west.neon.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0038,0.1812,,,0.0005
+row,west.gallium.design_out,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0021,0.1714,,,0.0005
+row,west.tungsten.design_out,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0026,0.1715,,,0.0005
+row,west.switchgear.resp_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0028,0.1678,,,0.0005
+row,west.neon.design_out,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0028,0.1755,,,0.0005
+row,west.gallium.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0024,0.1731,,,0.0005
+row,west.optics_module.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0033,0.1766,,,0.0005
+row,west.legacy_chips.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0037,0.1782,,,0.0005
+row,west.legacy_chips.sub_cover,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0030,0.1735,,,0.0005
+row,west.tungsten.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0030,0.1797,,,0.0005
+row,west.wf6.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0027,0.1808,,,0.0005
+row,west.memory.sub_end_yr,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0019,0.1696,,,0.0005
+row,west.dy_magnet.resp_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0025,0.1699,,,0.0005
+row,west.pv.resp_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0025,0.1764,,,0.0005
+row,west.switchgear.sub_cover,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0023,0.1718,,,0.0005
+row,west.switchgear.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0024,0.1748,,,0.0005
+row,west.ai_board.sub_cover,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",D,0.0028,0.1738,,,0.0005
+row,west.backend.resp_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0027,0.1764,,,0.0005
+row,west.wf6.design_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0026,0.1765,,,0.0005
+row,west.optics_parts.design_out,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",D,0.0024,0.1725,,,0.0005
+row,west.hf.design_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",D,0.0023,0.1744,,,0.0005
+row,west.tungsten.design_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0024,0.1647,,,0.0005
+row,west.goes.sub_end_yr,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0022,0.1743,,,0.0005
+row,west.genset.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",D,0.0028,0.1763,,,0.0005
+row,west.gtpart.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",D,0.0021,0.1670,,,0.0005
+row,west.wf6.stock_months,,stocks (stock_months),C,0.0033,0.0024,,,0.0005
+row,west.ai_board.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0029,0.1712,,,0.0005
+row,west.transformer.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0020,0.1726,,,0.0005
+row,west.germanium.design_out,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0020,0.1684,,,0.0005
+row,west.chiller.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",D,0.0027,0.1725,,,0.0005
+row,west.hf.sub_end_yr,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0022,0.1775,,,0.0005
+row,west.gtpart.resp_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0024,0.1723,,,0.0005
+row,west.faraday.resp_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0017,0.1688,,,0.0005
+row,west.pv.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0027,0.1692,,,0.0005
+row,west.electronics.sub_end_yr,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0035,0.1753,,,0.0005
+row,west.backend.design_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0024,0.1735,,,0.0005
+row,west.dy_magnet.alpha,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0022,0.1711,,,0.0005
+row,west.electronics.sub_cover,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",D,0.0020,0.1719,,,0.0005
+row,west.gallium.resp_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0023,0.1690,,,0.0005
+row,west.germanium.sub_cover,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0022,0.1672,,,0.0005
+row,west.dy_magnet.sub_cover,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0018,0.1633,,,0.0005
+row,west.inp.sub_cover,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0019,0.1708,,,0.0005
+row,west.optics_module.design_out,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",D,0.0016,0.1629,,,0.0005
+row,west.transformer.resp_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",B,0.0031,0.1743,,,0.0005
+row,west.ai_board.design_out,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",D,0.0011,0.1649,,,0.0005
+row,west.pv.sub_cover,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",C,0.0011,0.1633,,,0.0005
+row,west.germanium.design_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",none,0.0012,0.1598,,,0.0005
+row,west.optics_module.design_lag_q,,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",D,0.0018,0.1728,,,0.0005
+family,copula factor (west_adjust),,,,0.0000,0.2974,2.0000,2.0000,0.0005
+family,"depth (retal.*: TCB, C1 art. 4, cascade; TAI's depth is fixed at 1)",,,,0.0000,0.0000,13.0000,13.0000,0.0005
+family,dc_share (the AI/data-centre share of each input),,,,0.0000,0.0000,27.0000,27.0000,0.0005
+family,"rerouting and substitution speed (sub_cover, sub_end_yr, design_out, design_lag_q, resp_lag_q, alpha, reroute, soften)",,,,0.0473,0.3883,198.0000,40.0000,0.0005
+family,stocks (stock_months),,,,0.0084,0.0033,32.0000,32.0000,0.0005
+family,the West's outbidding (outbid),,,,0.0000,0.0000,28.0000,28.0000,0.0005
+family,"China shares of each input (china_share, origin_share, exposure)",,,,0.1217,0.1110,32.0000,32.0000,0.0005
+family,"supply and gate (supply_ratio0, supply_own, gate, spare)",,,,0.0169,0.0126,98.0000,40.0000,0.0005
+family,other West rows,,,,0.1395,0.1282,80.0000,40.0000,0.0005
+family,"other rows (China side, sampling)",,,,0.0000,0.0000,746.0000,40.0000,0.0005
+joint,one additive fit on the factor and the top 15 rows of each family (135 rows),0.6811,,,,,,,0.0005

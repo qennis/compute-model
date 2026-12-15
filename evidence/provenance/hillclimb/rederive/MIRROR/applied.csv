@@ -1,0 +1,4 @@
+param_id,before,after,status,why
+scenario.cut_effectiveness.part,0.1|0.5|1,0.1|0.7|1,applied,move central
+scenario.cut_effectiveness,0.2|0.7|1,0.2|0.7|1,applied,keep
+ally.leakage.JP,0.2|0.9|1.0,0.2|0.9|1.0,applied,keep

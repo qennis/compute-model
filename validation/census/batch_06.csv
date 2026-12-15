@@ -1,0 +1,798 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B10-004","read by a derivation","B10","","west.optics_module.stock_months","0.5|1.5|3","0.5","1.5","3.0","months","2026-10-13","","","","C","","","T-487bb5afb3","IEEE ComSoc blog on LightCounting Aug 2026 (in SOURCING_LEADS, opened there): supply trails demand by about 30%; double ordering","","","","","",""
+"B13b_subsystems-018.1","read by a derivation","B13b","scanner / software: remote diagnostics and escalation to the factory","drift_q","0|0.01|0.04","0.0","0.01","0.04","1/quarter","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. ASML recruitment notice 2025-03-27 (opened): 1,900 staff, 16 offices, one training centre and one repair centre in mainland China; Reuters 2024-04-04 (opened in B13): 'Chinese engineers know how to operate their machines, and could be rehired'","","","","","",""
+"B13b_subsystems-018.2","read by a derivation","B13b","scanner / software: remote diagnostics and escalation to the factory","china_recal","0.3|0.6|0.9","0.3","0.6","0.9","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. ASML recruitment notice 2025-03-27 (opened): 1,900 staff, 16 offices, one training centre and one repair centre in mainland China; Reuters 2024-04-04 (opened in B13): 'Chinese engineers know how to operate their machines, and could be rehired'","","","","","",""
+"B19-005","read by a derivation","B19","","allyfold.NL.follow_relief_goods","0.1|0.5|1.0","0.1","0.5","1.0","share","2025-11","","","","C","","","T-a7fadce680","Nexperia (instrument suspended in full, court measures kept); B17 sec. 4b (case-by-case leakage 0.9)","","","","","",""
+"B19-010","read by a derivation","B19","","allyfold.JP.solo_prob","0.02|0.15|0.45","0.02","0.15","0.45","share","2010-2026","","","","C","","","T-7e9b753288","Japan 2025-26 (B19 sec. 2; B3_episodes.csv row 12); Japan 2010; Japan 2023 seafood","","","","","",""
+"B20-002","read by a derivation","B20","","smic.inflow_q","0.4|0.9|2.5","0.4","0.9","2.5","","2023Q1-2025Q4","","","","C","","","T-2320c4ef8f","CTS Appendix E pp. 99-101 and Tables 27, 28, 30, 38 (opened); SemiAnalysis 2023-09-12 (opened); forum ledger via CTS","","","","","",""
+"B21-011","read by a derivation","B21","","hbm.thin.share_us","0|0.02|0.1","0.0","0.02","0.1","share of group","2023-2025","","","","B","","","T-2c3fbe89fb","customs 84861020 USA 0-1%","","","","","",""
+"B21-028","read by a derivation","B21","","realloc.tools.reach.hbm_tsv","0.05|0.3|0.65","0.05","0.3","0.65","","2026","","","","C","","","","own reasoning on: AMEC TSV repeat orders in WLP and 2.5D (A); Naura TSV etcher since 2020; WLCSP (晶方科技) 8- and 12-inch TSV volume lines (Soochow broker summary, C); MEMS DRIE base; SJ Semi TSV interposers are customer-supplied (SJ Semi prospectus via Huaan Securities report, opened, B)","","","","","",""
+"B21-040","read by a derivation","B21","","hbm_thin.A_rel_start","0.01|0.05|0.2","0.01","0.05","0.2","multiple of baseline tool imports","2026-04","","","","C","","","T-6cf1150c13","Hwatsing ~20 units in 4.5 years (B) vs. 500+ imported per year on 84861020 (C mapping); GH300 first unit 2026-04","","","","","",""
+"B7-001","read by a derivation","B7","","conv.P_Z_margin","0|0.4|1.5","0.0","0.4","1.5","share","2026-10-12","","","","B","","","T-f055a6cf39","SemiAnalysis 2026-09-25 (opened); Rystad via AJOT 2026-04-28 (opened); MIIT/NDA/NEA 2026 (primary, china_other.md); own chip-implied MW arithmetic (B7.md)","","","","","",""
+"P1S-039","read by a derivation","pair1_china_tool_parts","YMTC legacy Western tools kept running without OEM service","natural_experiment","Fabs 1-2 (combined 200k wpm, built 'largely on Western equipment') operating ~3.5 yrs after Dec 2022 Entity List; TechInsights: 'complete withdrawal of multinational WFE vendors from servicing tools' left no external support for installation, calibration or maintenance","","","","wpm; qualitative","2026-04-14","","","","B","","","S-e64b7d0b7f","Tom's Hardware citing Reuters 2026-04-14 & UBS; 3dtested citing TechInsights (Choi Jeong-dong, SEMI forum)","https://tomshardware.com/tech-industry/semiconductors/ymtc-planms-two-additional-wuhan-fabs","raw/sources/S-e64b7d0b7f","","","",""
+"P2S-002","read by a derivation","pair2_china_litho_materials","NXT:1980i import pace","flow","~90 (2024) + 89 (2025) NXT:1980i; >$13B spent 2024-25","","","","systems/yr; USD","2025","","","","B","","","S-802a376a89","CTS report; LTN and AI Weekly summaries","https://ec.ltn.com.tw/article/breakingnews/5595415","raw/sources/S-802a376a89","","","",""
+"P3A-020","read by a derivation","pair3_us_grid_power","Gas turbines: GE Vernova","lead_time","Gas backlog + slot reservations 116 GW (53 GW firm + 63 GW SRAs) at Q2 2026, up from 100 GW in Q1 and 83 GW at YE2025; >=125 GW expected by YE2026. Output 20 GW/yr from Q3 2026 -> 24 GW 2028 -> 30 GW 2030. Most 2030 slots sold in 2026; >half of 2031 by YE2026","","","","GW; GW/yr","Q2 2026","","","","A","","","S-2ccc11e2b5","GE Vernova Q2 2026 earnings release (Form 8-K)","https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000147/gevpressrelease2q26.htm","raw/sources/S-2ccc11e2b5","","","",""
+"P4A-009","read by a derivation","pair4_us_minerals_components","Gallium substitution (other non-China)","substitution","Metlen (Greece) 50 t/yr by 2027; Stade (Germany) restart ~40 t/yr by 2027; Padvolar (Kazakhstan) 15 t/yr from H2 2026; total non-China additions ~170 t (~24% of global supply)","","","","t/yr","2026-05","","","","B","","","S-05fea6e20f","Gallium & Germanium: 12 months after export controls (Skillings)","https://skillings.net/gallium-germanium-12-months-after-export-controls-where-is-the-supply","raw/sources/S-05fea6e20f","","","",""
+"P4A-060","read by a derivation","pair4_us_minerals_components","Gallium to Japan (China retaliation natural experiment)","natural_experiment","China gallium exports: Apr 2026 total only 3 kg (vs 4,777 kg Apr 2025, -99.9%); Jan-Apr 2026 16,353 kg (+14% YoY, driven by German purchases); Japan got 42 t in full-year 2025; June 2026: zero Ga, Dy, Tb and Y exports to Japan (Reuters, Chinese customs, via IDN)","","","","kg","2026-07-20","","","","B","","","S-5aeeb1f3dd","China gallium exports collapse in April as restrictions hit Japan supply (Metalnomist, 2026-08); IDNFinancials 2026-07-20 citing Reuters","https://www.metalnomist.com/2026/08/china-gallium-exports-collapse-in-april.html","raw/sources/S-5aeeb1f3dd","","","",""
+"Q2-3-009","cited by a handoff proposal","Q2","SMIC N+2","Morgan Stanley: wafer yield of Ascend 910B at SMIC (current, Sept 2025) and projected 70% by 2027; 78 910B dies or 39 910C dies per wafer assumed","30 (2025); 70 (2027 earliest)","30.0","","70.0","% wafer yield (die yield per wafer as implied; definition not stated)","2025-09-08","Morgan Stanley: The wafer yield of the 910B that SMIC is currently producing is around 30%. ... 摩根士丹利預計，中芯 910B 良率雖可逐步改善，但最快也要到 2027 年才可能達到 70%。","","body","C","","","S-f03ef57e76","Morgan Stanley guts SMIC AI GPU revenue (TechNews Taiwan, relaying Morgan Stanley note via Jukan post of 6 Sept 2025)","https://cdnfinance.technews.tw/2025/09/08/morgan-stanley-guts-smic-ai-gpu/","raw/sources/S-f03ef57e76","build/source_text/S-f03ef57e76-83a2ed55a6-v3.txt","exact","archived source (live capture)","       
+                         分類 
+ 
+ AI 人工智慧 
+																														, 										 中國觀察 
+																														, 										 半導體 
+ 
+  |  edit 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                                            Loading...
+                                         
+ 
+ 
+ 
+ Now Translating . . . 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 根據爆料者 Jukan 引述摩根士丹利報告指出，由於良率持續偏低，中國晶片代工龍頭中芯國際未來 AI GPU 晶片業務的營收展望大幅下修。報告顯示，中芯今年生產的華為 Ascend 系列 AI 晶片良率僅約 30%，使得原本對 2025 至 2027 年的收入預估出現腰斬。 
+ 
+ 
+ 
+ 
+ Morgan Stanley: This year, SMIC will start at 7,000 12-inch wafers per month, increasing to 13,000 next year and 18,000 in 2027 for AI semiconductors. 
+ Morgan Stanley: The wafer yield of the 910B that SMIC is currently producing is around 30%.  pic.twitter.com/jUIgrPmsDM 
+ — Jukan (@Jukanlosreve)  September 6, 2025 
+ 
+目前，中芯每月可生產約 7,000 片晶圓，主要用於華為 Ascend 910B 晶片，並計劃在 2026 年轉向 910C。由於 910C 採用雙晶粒設計，一片 12 吋晶圓可切割出 78 顆 910B 或 39 顆 910C，產能受限更顯突出。摩根士丹利估算，一顆 910B 售價約5 萬人民幣，而 910C 約達人民幣 11 萬人民幣。 
+ 因受限於美國制裁，中芯無法取得 ASML 的 EUV 設備，目前僅能依靠 DUV 透過多重曝光，生產 7 奈米晶片。這種方式大幅增加製程步驟，不僅推升成本，也導致良率難以提升。摩根士丹利預計，中芯 910B 良率雖可逐步改善，但最快也要到 2027 年才可能達到 70%。 
+ 財測數據顯示，摩根士丹利原先預估中芯在 2025 至 2027 年 AI GPU 晶片收入可分別達到 146,107 / 212,023 / 286,567 萬人民幣；但最新修正後僅剩 58,457 / 94,087 / 136,082 萬人民幣，幾乎砍半。 
+ 儘管在先進製程上受到技術限制，中國政府正積極推動相關政策支撐本土半導體發展。其中，「大基金」第三期已向半導體與 AI 晶片領域注資超過 3,440 億人民幣（約新台幣1 兆 4,723 億元）；同時推動「Project Spare Tire」，目標在 2028 年前實現 AI 晶片 70% 國產自給率，這顯示中芯雖面臨技術瓶頸，仍擁有政策與資金的強力支持。 
+ 
+ Morgan Stanley Guts SMIC’s Huawei AI GPU Revenue By More Than 50% Due To Abysmal Yields 
+ 
+ （首圖來源： SMIC ） 
+ 
+ 
+ 
+ 
+ 
+ 文章看完覺得有幫助，何不給我們一個鼓勵 
+ 
+ 
+ 請我們喝杯咖啡 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 想請我們喝幾杯咖啡？ 
+ 
+ 
+ 
+ 每杯咖啡 65 元 
+ 
+ 
+ 
+ 
+ x 
+ 1 
+ 
+ 
+ 
+ x 
+ 3 
+ 
+ 
+ 
+ x 
+ 5 
+ 
+ 
+ 
+ x 
+ 
+ 
+ 
+ 
+ 您的咖啡贊助將是讓我們持續走下去的動力 
+ 
+ 
+ 總金額共新臺幣  0  元 
+ 
+ 《關於請喝咖啡的 Q & A》 
+ 
+ 
+ 
+ 
+ 留給我們的話 
+ 
+ 
+ 
+ 
+ 取消 
+ 確認 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+"
+"Q3-I-037","cited by a handoff proposal","Q3","idle_unqualified / NEW_ALL_SMIC / all_tools","SMIC consolidated construction in progress (CIP: fabs and tools under construction/installation, not yet reclassified to PP&E), gross cost at period end, and CIP transfers to PP&E in the year","CIP 10.89bn (2024-01-01), 12.29bn (2024-12-31), 13.19bn (2025-12-31); CIP additions 7.32bn (2024), 8.10bn (2025); transfers out of CIP 5.92bn (2024), 7.20bn (2025)","","","","USD bn","2023-12-31 to 2025-12-31","As at December 31, 2024 and January 1, 2025 2,009,413 33,838,933 599,257 12,293,207 48,740,810 Additions – 146,813 – 8,097,689 8,244,502 Transfers 122,772 6,991,132 90,316 (7,204,220) – ... As at December 31, 2025 2,132,166 40,814,319 674,761 13,186,676 56,807,922","PP&E note (USD'000): Construction in progress cost 12,293,207 at end-2024; additions 8,097,689 and transfers out (7,204,220) in 2025; 13,186,676 at end-2025. Machinery and equipment cost 33,838,933 at end-2024 and 40,814,319 at end-2025. CIP at 1 Jan 2024: 10,889,732.","PDF p.133, Note 16","A","","","S-4011c2feb3","SMIC Announcement of 2025 Annual Results (2025 Annual Report notes), Note 16 PP&E","https://www.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032601294.pdf","raw/sources/S-4011c2feb3","build/source_text/S-4011c2feb3-4e545842e7-v3.txt","normalised","archived source (live capture)","he subsidiaries to outside of Chinese mainland 
+as of December 31, 2025, therefore the Group did recognise any deferred tax liability for the potential withholding tax 
+in connection with the distributable retained profits of the Groups subsidiaries in Chinese Mainland.
+INCOME TAX RATE
+The Company is incorporated in the Cayman Islands, and not currently subject to taxation. The applicable corporate 
+income tax rates for the Group’s entities located in Chinese Mainland are as follows:
+According to tax laws and regulations of the Peoples Republic of China, the standard corporate income tax rate is 25%. 
+Some subsidiaries of the Company were qualified as high-tech enterprises and were entitled to enjoy the preferential 
+corporate income tax rate of 15% in 2025.
+Pillar Two income taxes
+The Group is within the scope of the Pillar Two model rules. The Group has applied the mandatory exception to recognising 
+and disclosing information about deferred tax assets and liabilities arising from Pillar Two income taxes, and will account 
+for the Pillar Two income taxes as current tax when incurred. Pillar Two legislation has been enacted or substantively 
+enacted in certain jurisdictions in which some subsidiaries of Group operate.
+The Group has performed an assessment of its potential exposure to Pillar Two income taxes based on the 2025 financial 
+information for the constituent entities. By assessing and considering the transitional safe harbour test relief and top-up 
+tax for the tax jurisdictions where the constituent entities of the Group is located in 2025, the Group does not expect 
+a material exposure to Pillar Two income taxes.
+The Group continues to follow Pillar Two legislative developments, as more countries enact the Pillar Two model rules 
+to evaluate the potential future impact on its financial statements.
+SMIC  |  2025 ANNUAL REPORT
+127
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+11. PROFIT FOR THE YEAR
+Profit for the year has been arrived at after charging/(crediting):
+2025 2024
+USD’000 USD’000
+Cost of sales
+Cost of wafers sold 7,000,978 6,165,249
+Cost of others sold 369,222 416,704
+   
+7,370,200 6,581,953
+   
+Recognition/(reversal) of impairment losses
+Addition in allowance on doubtful trade receivables (Note 36) 4,197 363
+Addition/(reversal) in allowance on doubtful other receivables (Note 36) 118 (256)
+Impairment losses recognised on inventories 87,557 74,162
+   
+91,872 74,269
+   
+Depreciation and amortisation
+Depreciation of property, plant and equipment (Note 16) 3,776,721 3,167,628
+Depreciation of right-of-use assets (Note 17) 25,773 41,169
+Amortisation of intangible assets (Note 18) 7,516 14,266
+   
+3,810,010 3,223,063
+   
+Employee benefits expense
+Wages and salaries 751,404 698,343
+State-managed pension 98,234 90,214
+Bonus 247,586 216,491
+Non-monetary benefits 54,451 54,653
+Equity-settled share-based payment expense (Note 35) 28,039 50,506
+   
+1,179,714 1,110,207
+   
+Other expense/(gain)
+Royalties expense 30,759 25,227
+Foreign exchange gain (28,501) (11,261)
+   
+Auditors’ remuneration
+Audit services – annual report related 1,543 1,431
+Audit services – others 248 79
+Non-audit services (1) 82 66
+   
+1,873 1,576
+   
+(1) The non-audit services consist of consultation of ESG report.
+128
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+12. DIRECTORS’ AND CHIEF EXECUTIVES’ EMOLUMENTS
+2025 2024
+USD’000 USD’000
+Salaries, bonus and benefits 5,450 4,322
+State-managed pension 17 20
+Equity-settled share-based payment expense 1,554 1,925
+   
+7,021 6,267
+   
+The Group has no contributions to pension schemes for directors or past directors, except for the state-managed pension 
+for the executive director or the chief executives.
+DIRECTORS’ AND CHIEF EXECUTIVES’ REMUNERATION
+Salaries, bonus 
+and benefits
+State-managed 
+pension
+Total 
+remuneration
+2025 USD’000 USD’000 USD’000
+Executive Director:
+Liu Xunfeng 1,254 10 1,264
+    
+Non-executive Directors:
+Lu Guoqing – – –
+Chen Shanzhi – – –
+Yang Lumin – – –
+Huang Dengshan – – –
+    
+– – –
+    
+Independent non-executive Directors:
+Fan Ren Da Anthony 126 – 126
+Liu Ming – – –
+Wu Hanming – – –
+Chen Xinyuan 129 – 129
+    
+255 – 255
+    
+Co-CEOs:
+Liang Mong Song 1,975 – 1,975
+Zhao Haijun 1,966 7 1,973
+    
+3,941 7 3,948
+    
+5,450 17 5,467
+    
+The bonus is determined on the basis of the basic salary and the performance of the Group and the individual.
+In 2025, no emoluments were paid by the Group to any of the directors or chief executives of the Company as an 
+inducement to join, upon joining the Group, leave the Group or as compensation for loss of office (2024: nil).
+EQUITY-SETTLED SHARE-BASED PAYMENT EXPENSE
+The equity-settled share-based payments granted to directors include stock options, RSUs and restricted shares.
+The directors and chief executives during the year held stock options and RSUs. The related expense for the year ended 
+December 31, 2025 was as follows:
+2025
+USD’000
+  
+Liu Xunfeng 608
+Wu Hanming 42
+Liang Mong Song 449
+Zhao Haijun 455
+[]  
+1,554
+  
+SMIC  |  2025 ANNUAL REPORT
+129
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+13. FIVE HIGHEST PAID EMPLOYEES
+The five highest paid individuals during the year included one (2024: one) executive director and two (2024: two) Co-
+CEOs, details of whose emoluments are set out in Note 12 above. Details of the emoluments of the remaining two 
+(2024: two) highest paid individuals (except directors and Co-CEOs) for the year are as follows:
+2025
+USD’000
+Salaries and benefits 612
+Bonus 1,319
+State-managed pension 21
+Equity-settled share-based payment expense 428
+  
+2,380
+  
+The bonus is determined on the basis of the basic salary and the performance of the Group and the individual.
+In 2025, no emoluments were paid by the Group to any of the five highest paid individuals as an inducement to join, 
+upon joining the Group, leave the Group or as compensation for loss of office (2024: nil).
+The emoluments of the remaining two highest paid individuals (except Directors and Co-CEOs) fell within the following 
+band is as below:
+2025
+Approximately US$1,152,001 to US$1,216,000 1 
+Approximately US$1,216,001 to US$1,280,000 1 
+  
+2 
+  
+14. EARNINGS PER SHARE
+BASIC EARNINGS PER SHARE
+The earnings and weighted average number of ordinary shares used in the calculation of basic earnings per share are 
+as follows:
+(In USD’000, except share  
+and per share data)
+2025 2024
+Earnings used in the calculation of basic earnings per share 685,131 492,748
+Weighted average number of ordinary shares for the purposes of basic 
+earnings per share (share)
+7,988,352,563 7,958,902,288
+   
+Basic earnings per share $0.09 $0.06 
+   
+DILUTED EARNINGS PER SHARE
+The earnings and weighted average number of ordinary shares used in the calculation of diluted earnings per share are 
+as follows:
+(In USD’000, except share  
+and per share data)
+2025 2024
+Earnings used in the calculation of diluted earnings per share 685,131 492,748
+   
+Weighted average number of ordinary shares used in the calculation of 
+basic earnings per share (share)
+7,988,352,563 7,958,902,288
+Adjustments for share incentive plans (share) 20,650,685 25,040,758
+   
+Weighted average number of ordinary shares used in the calculation of 
+diluted earnings per share (share)
+8,009,003,248 7,983,943,046
+   
+Diluted earnings per share $0.09 $0.06 
+   
+During the year ended December 31, 2024, 6,822,292 weighted average outstanding stock options were excluded the 
+computation of diluted earnings per share, because the exercise price was higher than the average market price of the 
+ordinary shares.
+130
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+For the year ended December 31, 2025
+15. DIVIDEND
+The board of director did not recommend the payment of any dividend for the year ended December 31, 2025 (December 
+31, 2024: nil).
+16. PROPERTY, PLANT AND EQUIPMENT
+Buildings
+Machinery 
+and 
+equipment
+Office 
+equipment
+Construction 
+in progress Total
+USD’000 USD’000 USD’000 USD’000 USD’000
+Cost
+As at January 1, 2024 1,510,139 28,638,456 505,185 10,889,732 41,543,512
+Additions – – – 7,321,089 7,321,089
+Transfers 501,074 5,318,480 98,060 (5,917,614) –
+Disposals (1,800) (118,003) (3,988) – (123,791)
+      
+As at December 31, 2024  
+and January 1, 2025
+2,009,413 33,838,933 599,257 12,293,207 48,740,810
+Additions – 146,813 – 8,097,689 8,244,502
+Transfers 122,772 6,991,132 90,316 (7,204,220) –
+Disposals (19) (162,559) (14,812) – (177,390)
+      
+As at December 31, 2025 2,132,166 40,814,319 674,761 13,186,676 56,807,922
+      
+Accumulated depreciation and 
+impairment
+As at January 1, 2024 460,199 16,764,868 365,805 7,679 17,598,551
+Depreciation 75,621 3,005,291 86,716 – 3,167,628
+Disposals (168) (106,245) (3,890) – (110,303)
+Impairment loss written off – (7,103) – – (7,103)
+      
+As at December 31, 2024  
+and January 1, 2025
+535,652 19,656,811 448,631 7,679 20,648,773
+Depreciation 85,234 3,594,709 96,778 – 3,776,721
+Disposals (15) (156,505) (14,808) – (171,328)
+Impairment loss written off – (4,022) – – (4,022)
+      
+As at December 31, 2025 620,871 23,090,993 530,601 7,679 24,250,144
+      
+Net carrying amount
+As at December 31, 2024 1,473,761 14,182,122 150,626 12,285,528 28,092,037
+As at December 31, 20"
+"Q4-2-001","cited by a handoff proposal","Q4","cluster_size / H800 80GB / licensed","H800 GPUs in the cluster used for DeepSeek-V3 pre-training (as of V3 training, 2024 H2); installed/operating for that run, not total DeepSeek fleet","2048","2048.0","2048.0","2048.0","GPUs","2024 (V3 training; report Dec 2024)","training DeepSeek-V3 on each trillion tokens requires only 180K H800 GPU hours, i.e., 3.7 days on our cluster with 2048 H800 GPUs.","same","Sec 1 Introduction / Table 1 text","A","180K GPU-h / 2048 GPUs = 87.9 h = 3.66 d, consistent. Total 2.788M GPU-h.","","S-f5e2b8928f","DeepSeek-V3 Technical Report (arXiv 2412.19437)","https://arxiv.org/html/2412.19437","raw/sources/S-f5e2b8928f","build/source_text/S-f5e2b8928f-7be5ac7941-v3.txt","exact","archived source (live capture)","orms other open-source models and achieves performance comparable to leading closed-source models, including GPT-4o and Claude-3.5-Sonnet, on a series of standard and open-ended benchmarks. 
+ 
+ 
+ 
+ 
+ 
+ Training Costs 
+ Pre-Training 
+ Context Extension 
+ Post-Training 
+ Total 
+ 
+ 
+ 
+ in H800 GPU Hours 
+ 2664K 
+ 119K 
+ 5K 
+ 2788K 
+ 
+ in USD 
+ $5.328M 
+ $0.238M 
+ $0.01M 
+ $5.576M 
+ 
+ 
+ Table 1:  
+Training costs of DeepSeek-V3, assuming the rental price of H800 is $2 per GPU hour.
+ 
+ 
+ 
+ Lastly, we emphasize again the economical training costs of DeepSeek-V3, summarized in Table  1 , achieved through our optimized co-design of algorithms, frameworks, and hardware.
+During the pre-training stage, training DeepSeek-V3 on each trillion tokens requires only 180K H800 GPU hours, i.e., 3.7 days on our cluster with 2048 H800 GPUs.
+Consequently, our pre-training stage is completed in less than two months and costs 2664K GPU hours.
+Combined with 119K GPU hours for the context length extension and 5K GPU hours for post-training, DeepSeek-V3 costs only 2.788M GPU hours for its full training.
+Assuming the rental price of the H800 GPU is $2 per GPU hour, our total training costs amount to only $5.576M.
+Note that the aforementioned costs include only the official training of DeepSeek-V3, excluding the costs associated with prior research and ablation experiments on architectures, algorithms, or data. 
+ 
+ 
+ Our main contribution includes: 
+ 
+ 
+ Architecture: Innovative Load Balancing Strategy and Training Objective 
+ 
+ • 
+ 
+"
+"Q4-4-021","cited by a handoff proposal","Q4","chip_spec / Ascend 950DT (in Atlas 650E server) / domestic","Atlas 650E product-page AI performance for 8x 950DT: mxFP4 12.48, FP8 6.43, FP16/BF16 3.40 PFLOPS per server; memory 8 x 96 GB, 4.0 TB/s","per NPU: 1.56 PFLOPS mxFP4, 0.80 PFLOPS FP8, 0.425 PFLOPS BF16","","","","PFLOPS (server) / 8","page accessed 2026-10-15 (product listed pre-launch/launch of 950DT, Q4 2026)","NPU 8 × 950DT NPU ... 12.48 PFLOPS mxFP4 ; 6.43 PFLOPS mxFP8/FP8/HiF8 ; 3.40 PFLOPS FP16/BF16 ... On-chip Memory 8 × 96 GB total, 4.0 TB/s peak memory bandwidth","","spec table","A","12.48/8 = 1.56; 6.43/8 = 0.804; 3.40/8 = 0.425; BF16 per 950DT = 0.425 PFLOPS vs 910C 0.78-0.80 => 0.53x","","S-8b1695745e","Huawei Ascend (hiascend.com): Atlas 650E AI Server","https://www.hiascend.com/en/hardware/ai-server?tag=310","raw/sources/S-8b1695745e","build/source_text/S-8b1695745e-5029dee976-v3.txt","exact","research agent's saved excerpt","
+ 
+ Atlas 650E 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 华为计算微信公众号 昇腾AI开发者公众号 华为计算微博 华为计算今日头条 Home Products Solutions Developers More SuperPoD Atlas 950 SuperPoD Atlas 850E SuperPoD Server AI Server Atlas 650E Cluster O&M CCAE Industry Applications Internet Telecom Urban Data Center Finance Education Energy Transportation Manufacturing Healthcare Solutions MoE EP Solution Atlas Foundation Model Solution Development Model Training Model Inference Recommendation Development Operator Development Heterogeneous Compute Architecture CANN AI Frameworks MindSpore Ascend for PyTorch TensorFlow Adaptation Application Enablement MindSpeed MindIE MindCluster MindEdge MindSDK Full-Pipeline Development Toolchains MindStudio Development Resources Resource Download Center Image Repository Open-Source Software Model Query Assistant Documentation Documentation Learn Learning Paths Online Courses Documentation Download Atlas 650E More Products Project Consulting AI Server Designed for standard air-cooled data centers, the best choice for efficient & cost-effective AI computing Atlas 650E Atlas 650E The Atlas 650E server, powered by eight 950DT NPUs, delivers up to 12.4 PFLOPS @ mxFP4. It features Huawei’s self-developed on-chip memory with up to 4.0 TB/s R/W bandwidth while supporting 16-NPU full-mesh via UnifiedBus Link 2.0 protocol. Designed for standard air-cool"
+"Q4-D-005","cited by a handoff proposal","Q4","roadmap","Compute growth per chip (Ascend), proposed: per package and per die","per package 0.10; per die 0.04","","","","per quarter","","","","","C","See chip_growth.csv summary rows.","Q4-4-003;Q4-4-006;Q4-4-008;Q4-4-021;Q4-4-022;Q4-4-047","L-eaf4f7cd43","Verifier derivation (chip_growth.csv summary rows)","research/Q4/chip_growth.csv","research/Q4/chip_growth.csv","","","",""
+"Q4-P02","a handoff proposal","Q4","proposed values for the model parameter conv.N_Z0_quarters (Q4 handoff, 2. Starting stock: `conv.N_Z0_quarters`)","conv.N_Z0_quarters","16","9","16","28","quarters of 2027Q1 domestic output","2026-10-15","","","2. Starting stock: `conv.N_Z0_quarters`","D","Reading: all chips, in China + offshore (old definition, all-in). MC P50 (P10-P90) 16.4 (14.0-19.2); envelope 6.1-35; proposed low / central / high 9 / 16 / 28; grade C/D. Stock at 2027Q1 in quarters of 2027Q1 domestic output (0.30 / 0.36 / 0.50M H100e a quarter, Q4-D-006). The MC column is the per-draw ratio (the output draw's median is ~0.38M); the envelope pairs low stock with high output and the reverse. Ranges: P10-P90 are Monte Carlo with independent rows; the ""envelope"" sets every input low or high together. Proposed ranges sit between the two, because the big errors (Epoch's method, IDC vs Epoch, the projection for 2026H2) are correlated. Behind it (Q4-D-001): in-China stock 2.30M H100e at end-2025 (Epoch-tracked vendors alone 1.82M), 2.91M by mid-2026, 4.65M at 2027Q1 (MC P50; central-row sums are ~7% lower because the triangles are right-skewed; 2026H2 is a projection, D). Offshore rented 1.0 / 1.64 / 2.34M at 2027Q1: 1.37M at the four Epoch-tracked sites in Oct 2026 (Q6-D-001) plus 5/12 of a year of Q6's additions, with the low cut to 1.0M because Epoch's tenant tags are only 'likely'/'speculative'. This is an extrapolation (D), and it is about half the FU total at N = 10k. Composition at end-2026: domestic 61%, smuggled 27%, licensed Nvidia 12%.","Q4-D-001;Q4-D-003;Q4-D-006;Q6-D-001","T-3fd3e44e98","research/Q4/model_handoff.md, section 2. Starting stock: `conv.N_Z0_quarters`","","","","","",""
+"Q4-P03","a handoff proposal","Q4","proposed values for the model parameter conv.N_Z0_quarters.in_china (Q4 handoff, 2. Starting stock: `conv.N_Z0_quarters`)","conv.N_Z0_quarters.in_china","12","7","12","22","quarters of 2027Q1 domestic output","2026-10-15","","","2. Starting stock: `conv.N_Z0_quarters`","C","Reading: all chips, in China only. MC P50 (P10-P90) 12.1 (10.3-14.2); envelope 4.1-27; proposed low / central / high 7 / 12 / 22; grade C. Stock at 2027Q1 in quarters of 2027Q1 domestic output (0.30 / 0.36 / 0.50M H100e a quarter, Q4-D-006). The MC column is the per-draw ratio (the output draw's median is ~0.38M); the envelope pairs low stock with high output and the reverse. Behind it (Q4-D-001): in-China stock 2.30M H100e at end-2025 (Epoch-tracked vendors alone 1.82M), 2.91M by mid-2026, 4.65M at 2027Q1 (MC P50; central-row sums are ~7% lower because the triangles are right-skewed; 2026H2 is a projection, D).","Q4-D-001;Q4-D-003;Q4-D-006","T-3fd3e44e98","research/Q4/model_handoff.md, section 2. Starting stock: `conv.N_Z0_quarters`","","","","","",""
+"Q4-P04","a handoff proposal","Q4","proposed values for the model parameter conv.fu.N_Z0_quarters.T2k (Q4 handoff, 2. Starting stock: `conv.N_Z0_quarters`)","conv.fu.N_Z0_quarters.T2k","10","5","10","20","quarters of 2027Q1 domestic output","2026-10-15","","","2. Starting stock: `conv.N_Z0_quarters`","D","Reading: FU incl. offshore, N = 2k (the bold, headline reading). MC P50 (P10-P90) 10.4 (8.7-12.4); envelope 3.4-27; proposed low / central / high 5 / 10 / 20; grade D. Stock at 2027Q1 in quarters of 2027Q1 domestic output (0.30 / 0.36 / 0.50M H100e a quarter, Q4-D-006); the MC column is the per-draw ratio, the envelope pairs low stock with high output and the reverse. Behind it (Q4-D-001): in-China stock 4.65M at 2027Q1 (MC P50). Offshore rented 1.0 / 1.64 / 2.34M at 2027Q1 (Q6-D-001; an extrapolation, D). FU share of the in-China stock (Q4-D-002): 0.60 / 0.50 / 0.30 at N = 1k / 2k / 10k (envelope 0.41-0.79, 0.35-0.70, 0.20-0.45); R2's top-down route gives 0.63 / 0.55 / 0.20. The routes differ in method but share anchors (IDC's internet share, Epoch's sites), so their agreement at 1k and 2k is weaker evidence than two independent sources; at 10k they differ. Pair it with the inflow. If the headline stock is FU, the new chips that enter it must be FU too. [...] The ratio that sets dilution is then N_Z0^FU / fu_share_new: about 20 quarters at N = 2k against 16 on the all-chips reading. Offshore and the hyperscalers' Nvidia fleets are FU-rich, while new domestic output is not. If the model cannot carry the extra row, use N_Z0 = FU stock / FU inflow directly: about 20 (8-40) at N = 2k.","Q4-D-001;Q4-D-002;Q4-D-003;Q4-D-006;Q6-D-001","T-3fd3e44e98","research/Q4/model_handoff.md, section 2. Starting stock: `conv.N_Z0_quarters`","","","","","",""
+"Q4-P05","a handoff proposal","Q4","proposed values for the model parameter conv.fu.N_Z0_quarters.T1k (Q4 handoff, 2. Starting stock: `conv.N_Z0_quarters`)","conv.fu.N_Z0_quarters.T1k","11","6","11","22","quarters of 2027Q1 domestic output","2026-10-15","","","2. Starting stock: `conv.N_Z0_quarters`","D","Reading: FU incl. offshore, N = 1k. MC P50 (P10-P90) 11.5 (9.5-13.6); envelope 3.7-29; proposed low / central / high 6 / 11 / 22; grade D. Stock at 2027Q1 in quarters of 2027Q1 domestic output (0.30 / 0.36 / 0.50M H100e a quarter, Q4-D-006). Behind it (Q4-D-001): in-China stock 4.65M at 2027Q1 (MC P50). Offshore rented 1.0 / 1.64 / 2.34M at 2027Q1 (Q6-D-001; an extrapolation, D). FU share of the in-China stock (Q4-D-002): 0.60 at N = 1k (envelope 0.41-0.79); R2's top-down route gives 0.63. The routes differ in method but share anchors (IDC's internet share, Epoch's sites), so their agreement at 1k and 2k is weaker evidence than two independent sources.","Q4-D-001;Q4-D-002;Q4-D-003;Q4-D-006;Q6-D-001","T-3fd3e44e98","research/Q4/model_handoff.md, section 2. Starting stock: `conv.N_Z0_quarters`","","","","","",""
+"Q4-P06","a handoff proposal","Q4","proposed values for the model parameter conv.fu.N_Z0_quarters.T10k (Q4 handoff, 2. Starting stock: `conv.N_Z0_quarters`)","conv.fu.N_Z0_quarters.T10k","8","4","8","15","quarters of 2027Q1 domestic output","2026-10-15","","","2. Starting stock: `conv.N_Z0_quarters`","D","Reading: FU incl. offshore, N = 10k. MC P50 (P10-P90) 8.0 (6.6-9.7); envelope 2.8-20; proposed low / central / high 4 / 8 / 15; grade D. Stock at 2027Q1 in quarters of 2027Q1 domestic output (0.30 / 0.36 / 0.50M H100e a quarter, Q4-D-006). Behind it (Q4-D-001): in-China stock 4.65M at 2027Q1 (MC P50). Offshore rented 1.0 / 1.64 / 2.34M at 2027Q1 (Q6-D-001). This is an extrapolation (D), and it is about half the FU total at N = 10k. FU share of the in-China stock (Q4-D-002): 0.30 at N = 10k (envelope 0.20-0.45); R2's top-down route gives 0.20; at 10k the routes differ.","Q4-D-001;Q4-D-002;Q4-D-003;Q4-D-006;Q6-D-001","T-3fd3e44e98","research/Q4/model_handoff.md, section 2. Starting stock: `conv.N_Z0_quarters`","","","","","",""
+"Q4-P07","a handoff proposal","Q4","proposed values for the model parameter conv.fu.N_Z0_quarters.T2k.in_china (Q4 handoff, 2. Starting stock: `conv.N_Z0_quarters`)","conv.fu.N_Z0_quarters.T2k.in_china","6","3","6","13","quarters of 2027Q1 domestic output","2026-10-15","","","2. Starting stock: `conv.N_Z0_quarters`","D","Reading: FU in China only, N = 2k. MC P50 (P10-P90) 6.1 (5.0-7.4); envelope 1.4-19; proposed low / central / high 3 / 6 / 13; grade D. Stock at 2027Q1 in quarters of 2027Q1 domestic output (0.30 / 0.36 / 0.50M H100e a quarter, Q4-D-006). Behind it (Q4-D-001): in-China stock 4.65M at 2027Q1 (MC P50). FU share of the in-China stock (Q4-D-002): 0.50 at N = 2k (envelope 0.35-0.70); R2's top-down route gives 0.55.","Q4-D-001;Q4-D-002;Q4-D-003;Q4-D-006","T-3fd3e44e98","research/Q4/model_handoff.md, section 2. Starting stock: `conv.N_Z0_quarters`","","","","","",""
+"Q4-P08","a handoff proposal","Q4","proposed values for the model parameter conv.fu.share_new.T1k (Q4 handoff, 2. Starting stock: `conv.N_Z0_quarters`)","conv.fu.share_new.T1k","0.6","0.4","0.6","0.8","share of new domestic output (H100e)","2026-10-15","","","2. Starting stock: `conv.N_Z0_quarters`","D","Pair it with the inflow. If the headline stock is FU, the new chips that enter it must be FU too. Add `conv.fu_share_new`, the share of new domestic output that lands in FU clusters: N = 1k 0.4 / 0.6 / 0.8; 2k 0.35 / 0.5 / 0.7; 10k 0.26 / 0.35 / 0.5 (grade D; Huawei's stream shares, because domestic output is Huawei-dominated and state-funded centres must buy domestic chips, Q4-3-030). The ratio that sets dilution is then N_Z0^FU / fu_share_new: about 20 quarters at N = 2k against 16 on the all-chips reading. Offshore and the hyperscalers' Nvidia fleets are FU-rich, while new domestic output is not.","Q4-3-030;Q4-2-004;Q4-2-005;Q4-2-006;Q4-2-026;Q4-4-009;Q4-2-043;Q4-2-044;Q4-1-032;Q4-2-036","T-3fd3e44e98","research/Q4/model_handoff.md, section 2. Starting stock: `conv.N_Z0_quarters`","","","","","",""
+"Q4-P09","a handoff proposal","Q4","proposed values for the model parameter conv.fu.share_new.T2k (Q4 handoff, 2. Starting stock: `conv.N_Z0_quarters`)","conv.fu.share_new.T2k","0.5","0.35","0.5","0.7","share of new domestic output (H100e)","2026-10-15","","","2. Starting stock: `conv.N_Z0_quarters`","D","Pair it with the inflow. If the headline stock is FU, the new chips that enter it must be FU too. Add `conv.fu_share_new`, the share of new domestic output that lands in FU clusters: N = 1k 0.4 / 0.6 / 0.8; 2k 0.35 / 0.5 / 0.7; 10k 0.26 / 0.35 / 0.5 (grade D; Huawei's stream shares, because domestic output is Huawei-dominated and state-funded centres must buy domestic chips, Q4-3-030). The ratio that sets dilution is then N_Z0^FU / fu_share_new: about 20 quarters at N = 2k against 16 on the all-chips reading. Offshore and the hyperscalers' Nvidia fleets are FU-rich, while new domestic output is not. If the model cannot carry the extra row, use N_Z0 = FU stock / FU inflow directly: about 20 (8-40) at N = 2k.","Q4-3-030;Q4-2-004;Q4-2-005;Q4-2-006;Q4-2-026;Q4-4-009;Q4-2-043;Q4-2-044;Q4-1-032;Q4-2-036","T-3fd3e44e98","research/Q4/model_handoff.md, section 2. Starting stock: `conv.N_Z0_quarters`","","","","","",""
+"Q4-P10","a handoff proposal","Q4","proposed values for the model parameter conv.fu.share_new.T10k (Q4 handoff, 2. Starting stock: `conv.N_Z0_quarters`)","conv.fu.share_new.T10k","0.35","0.26","0.35","0.5","share of new domestic output (H100e)","2026-10-15","","","2. Starting stock: `conv.N_Z0_quarters`","D","Pair it with the inflow. If the headline stock is FU, the new chips that enter it must be FU too. Add `conv.fu_share_new`, the share of new domestic output that lands in FU clusters: N = 1k 0.4 / 0.6 / 0.8; 2k 0.35 / 0.5 / 0.7; 10k 0.26 / 0.35 / 0.5 (grade D; Huawei's stream shares, because domestic output is Huawei-dominated and state-funded centres must buy domestic chips, Q4-3-030). Offshore and the hyperscalers' Nvidia fleets are FU-rich, while new domestic output is not.","Q4-3-030;Q4-2-004;Q4-2-005;Q4-2-006;Q4-2-026;Q4-4-009;Q4-2-043;Q4-2-044;Q4-1-032;Q4-2-036","T-3fd3e44e98","research/Q4/model_handoff.md, section 2. Starting stock: `conv.N_Z0_quarters`","","","","","",""
+"Q4-P11","a handoff proposal","Q4","proposed values for the model parameter conv.idc_extra (Q4 handoff, 2. Starting stock: `conv.N_Z0_quarters`)","conv.idc_extra","0.5","0.2","0.5","1","M H100e","2026-10-15","","","2. Starting stock: `conv.N_Z0_quarters`","D","Variant `stock_idc_high`: IDC counts ~1.4-1.6 times Epoch's cards into China on a like-for-like basis (Q4-D-007), mostly Nvidia (2.2M cards in 2025 against ~0.8M China-market Nvidia in Epoch). At an assumed 0.15 / 0.36 / 0.73 H100e per excess card, that adds ~0.2 / 0.5 / 1.0M H100e (D) and raises the all-chips N_Z0 by ~1.4 quarters at the central.","Q4-D-007","T-3fd3e44e98","research/Q4/model_handoff.md, section 2. Starting stock: `conv.N_Z0_quarters`","","","","","",""
+"Q4-P12","a handoff proposal","Q4","proposed values for the model parameter conv.stock_growth_q (Q4 handoff, 2. Starting stock: `conv.N_Z0_quarters`)","conv.stock_growth_q","0.17","0.12","0.17","0.24","per quarter","2026-10-15","","","2. Starting stock: `conv.N_Z0_quarters`","C","Age mix (`conv.stock_growth_q`, `stock_age: young`): vintages at end-2026 are 2026 44%, 2025 36%, 2024 15%, 2023 4%, earlier 1% (central). A geometric spread (1+g)^-age fits this at g = 0.19 a quarter (weighted log least squares; g = 0.13-0.18 reproduces the 2026 share within 6 points): propose 0.12 / 0.17 / 0.24, against the current 0.15. Grade C (`work/stock_derivations.txt`, AGE FIT). The even spread overstates old chips several-fold.","Q4-D-001","T-3fd3e44e98","research/Q4/model_handoff.md, section 2. Starting stock: `conv.N_Z0_quarters`","","","","","",""
+"Q5-P48","a handoff proposal","Q5","proposed values for the model parameter fold.q_fast_u (Q5 handoff, Notes for implementation)","fold.q_fast_u","0.5","0","0.5","1","quantile","","","","Notes for implementation","D","1. `fold.q` as a mixture. It needs a new draw: `fold.q_fast_u ~ U(0,1)` against `fold.q_fast_share` (per text), plus `fold.q_fast` and `fold.q_slow`. Severity coupling should act on the share, with `down` meaning more fast folds under heavier retaliation, as the record suggests.","","T-b90c218029","research/Q5/model_handoff.md, section Notes for implementation","","","","","",""
+"Q5-R3-023","cited by a handoff proposal","Q5","revenue exposure / amat-china-share","Applied Materials net revenue from China and share of total, FY2021-FY2025 and 9M FY2026","0.301","0.273","0.301","0.372","share of total revenue, FY2025 (range = FY2021-FY2025)","2025-12-01","Net revenue:United States$3,063 $3,818 $4,006 China8,529 10,117 7,247 Korea5,608 4,493 4,609 Taiwan6,857 4,010 5,670 Japan2,273 2,154 2,075 Europe962 1,443 2,152 Southeast Asia1,076 1,141 758 Total outside United States25,305 23,358 22,511 Consolidated total$28,368 $27,176 $26,517","","Notes to consolidated financial statements, geographic table (FY2025 10-K); FY2023 10-K https://www.sec.gov/Archives/edgar/data/6951/000000695123000041/amat-20231029.htm; Q3 FY26 10-Q https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm","A","China USD m / total USD m: FY2021 7,535/23,063 = 32.7%; FY2022 7,254/25,785 = 28.1%; FY2023 7,247/26,517 = 27.3%; FY2024 10,117/27,176 = 37.2%; FY2025 8,529/28,368 = 30.1%; FY2026 9 months to 26 Jul 2026: China 6,688 = 28% (10-Q states 28%), Q3 FY26 2,506 = 28% vs 35% a year earlier. FY2026 ends ~25 Oct 2026, not yet filed.","","S-52941f4ca1","Applied Materials Form 10-K FY2025 and FY2023; Form 10-Q for quarter ended 26 Jul 2026","https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm","raw/sources/S-52941f4ca1","build/source_text/S-52941f4ca1-7513bd4751-v3.txt","fuzzy","archived source (Wayback copy)","33.4   % 48.7   % Operating expenses: Research, development and engineering 3,042   126   402   3,570   Selling, general and administrative 847   216   705   1,768   Restructuring charges —   —   181   181   Operating income (loss) $ 7,379   $ 1,792   $ ( 882 ) $ 8,289   Operating margin 35.5   % 28.1   % 29.2   % Depreciation and amortization $ 192   $ 26   $ 217   $ 435   Capital expenditures $ 507   $ 57   $ 1,696   $ 2,260   Accounts receivable $ 3,733   $ 1,269   $ 183   $ 5,185   Inventories $ 3,444   $ 2,301   $ 170   $ 5,915   Goodwill $ 2,476   $ 1,032   $ 199   $ 3,707   Semiconductor Systems Applied Global Services Corporate and Other Total   (In millions, except percentages) 2024 Net revenue $ 19,911   $ 6,225   $ 1,040   $ 27,176   Costs of products sold 9,379   4,088   812   14,279   Gross profit $ 10,532   $ 2,137   $ 228   $ 12,897   Gross margin 52.9   % 34.3   % 47.5   % Operating expenses: Research, development and engineering 2,684   114   435   3,233   Selling, general and administrative 867   211   719   1,797   Operating income (loss) $ 6,981   $ 1,812   $ ( 926 ) $ 7,867   Operating margin 35.1   % 29.1   % 28.9   % Depreciation and amortization $ 168   $ 22   $ 202   $ 392   Capital expenditures $ 425   $ 35   $ 730   $ 1,190   Accounts receivable $ 3,816   $ 1,297   $ 121   $ 5,234   Inventories $ 2,988   $ 2,306   $ 127   $ 5,421   Goodwill $ 2,460   $ 1,032   $ 240   $ 3,732   81 Table of Contents APPLIED MATERIALS, INC. NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued) Semiconductor Systems Applied Global Services Corporate and Other Total   (In millions, except percentages) 2023 Net revenue $ 19,698   $ 5,732   $ 1,0"
+"Q6-2-035","cited by a handoff proposal","Q6","licence_decision / licensed","BIS rule effective 15 Jan 2026: H200 and MI325X moved from presumption of denial to case-by-case review for China/Macau; direct exports from the US only; third-party US testing; 25% Section 232 tariff (Proclamation 14 Jan 2026); aggregate cap ~850,000 H200-equivalents = 50% of cumulative US sales (~1.7M); reexports and transfers within China remain presumption of denial","850000","","850000.0","","H200-equivalents (cap, aggregate)","2026-01-15","The BIS rule caps exports at approximately 850,000 H200-equivalent chips, limited to 50% of cumulative U.S. sales of roughly 1.7 million units.","","Sections 1 and 3","C","","","S-2c374ffc2e","The H200 Paradox: Washington Opened China's Biggest AI Chip Deal, Then Congress Moved to Kill It (Introl; citing Federal Register 2026-00789, CNAS)","https://introl.com/blog/bis-h200-china-export-policy-ai-overwatch-act-2026","raw/sources/S-2c374ffc2e","build/source_text/S-2c374ffc2e-c47b46c30e-v3.txt","exact","archived source (live capture)","or advanced AI chips that are being requested for sale to China, Russia, Iran, North Korea, Cuba... Because AI chips are used by our enemies' militaries just as much as they are used by our military."" 22 
+ Section 3: The Numbers That Alarmed Washington 
+ Demand Explosion 
+ Chinese firms ordered over 2 million H200 chips following the December 2025 announcement that H200/MI325X sales would proceed with a 25% fee. 25 26  NVIDIA currently holds approximately 700,000 units available and asked TSMC to ramp production for 2 million H200s across 2026. 26  China granted conditional approval for 400,000 GPUs to ByteDance, Alibaba, and Tencent, representing less than one-fifth of total orders. 1 27 
+ The BIS rule caps exports at approximately 850,000 H200-equivalent chips, limited to 50% of cumulative U.S. sales of roughly 1.7 million units. 28  Combined with AMD MI325X allocations, the cap reaches nearly 900,000 H200-equivalents. 28 
+ Compute Impact Assessment 
+ Think tank analyses paint a stark picture of what those numbers mean for global AI competition: 
+ 
+ 
+ 
+ Analysis Source 
+ Finding 
+ 
+ 
+ 
+ 
+ CFR 
+ Selling 1 million H200s increases China's 2026 domestic AI compute by 250% 29 
+ 
+ 
+ CFR 
+ H200 delivers 6x more power than the best U.S. chip currently available in China 30 
+ 
+ 
+ CFR 
+ Three million annual H200 exports could triple China's aggregate AI computing capacity 30 
+ 
+ 
+ CNAS 
+ Export cap represents 2x China's domestic 2026 production (~390,000 H200-equivalents) 28 
+ 
+ 
+ CNAS 
+ Cap equals 2x the capacity of the worl"
+"Q6-2-036-c1","cited by a handoff proposal","AUD7","licence_decision / licensed","AI OVERWATCH Act (H.R. 6875) advanced by House Foreign Affairs Committee 21 Jan 2026 (42-2-1): 2-year statutory ban on Blackwell-class sales to China, 30-day congressional review of future licences, revocation of existing licences to designated adversaries; as of 22 Feb 2026 it had still to clear the full House and Senate, so no revocation was enacted. Value 0 = number of US-side licence revocations enacted, not the revocation risk, which the pending bill makes non-zero","0","","0","","count","2026-02-22","The House Foreign Affairs Committee advanced the bill on January 21, 2026, with a 42-2-1 vote ... License revocation. The bill revokes existing licenses for AI chip transfers to designated adversaries. ... The AI OVERWATCH Act must clear the full House and Senate before reaching the President's desk.","","Section 2 (Bill Structure and Vote); Looking Ahead","C","","Q6-2-036","S-2c374ffc2e","The H200 Paradox ... (Introl; citing HFAC press release, CNBC, Axios)","https://introl.com/blog/bis-h200-china-export-policy-ai-overwatch-act-2026","raw/sources/S-2c374ffc2e","build/source_text/S-2c374ffc2e-c47b46c30e-v3.txt","","",""
+"Q6-2-037","cited by a handoff proposal","Q6","licensed_volume / licensed","Reported Chinese demand for H200: orders for over 2 million chips (about $14bn pending, ByteDance-led); Nvidia ~700,000 H200 in inventory and asked TSMC to ramp to 2 million for 2026; China 'conditional approval' for 400,000 (<1/5 of orders), as of Feb 2026","2000000","400000.0","2000000.0","2000000.0","H200 chips (orders vs approved)","2026-02","China granted conditional approval for 400,000 GPUs to ByteDance, Alibaba, and Tencent, representing less than one-fifth of total orders.","","Section 3","C","","","S-2c374ffc2e","The H200 Paradox ... (Introl; citing Reuters/CNBC/DCD/Sherwood)","https://introl.com/blog/bis-h200-china-export-policy-ai-overwatch-act-2026","raw/sources/S-2c374ffc2e","build/source_text/S-2c374ffc2e-c47b46c30e-v3.txt","exact","archived source (live capture)","hat could give them an advantage on the battlefield, it requires congressional notification. This bill creates the same congressional oversight for advanced AI chips that are being requested for sale to China, Russia, Iran, North Korea, Cuba... Because AI chips are used by our enemies' militaries just as much as they are used by our military."" 22 
+ Section 3: The Numbers That Alarmed Washington 
+ Demand Explosion 
+ Chinese firms ordered over 2 million H200 chips following the December 2025 announcement that H200/MI325X sales would proceed with a 25% fee. 25 26  NVIDIA currently holds approximately 700,000 units available and asked TSMC to ramp production for 2 million H200s across 2026. 26  China granted conditional approval for 400,000 GPUs to ByteDance, Alibaba, and Tencent, representing less than one-fifth of total orders. 1 27 
+ The BIS rule caps exports at approximately 850,000 H200-equivalent chips, limited to 50% of cumulative U.S. sales of roughly 1.7 million units. 28  Combined with AMD MI325X allocations, the cap reaches nearly 900,000 H200-equivalents. 28 
+ Compute Impact Assessment 
+ Think tank analyses paint a stark picture of what those numbers mean for global AI competition: 
+ 
+ 
+ 
+ Analysis Source 
+ Finding 
+ 
+ 
+ 
+ 
+ CFR 
+ Selling 1 million H200s increases China's 2026 domestic AI compute by 250% 29 
+ 
+ 
+ CFR 
+ H200 delivers 6x more power than the best U.S. chip currently available in China 30 
+ 
+ 
+ CFR 
+ Three million annual H200 exports could triple China's aggregate AI computing capacity 30 
+ "
+"Q6-D-001","cited by a handoff proposal","Q6","rented_growth / rented","Additions to the four Epoch-tracked Malaysian/Indonesian sites with Chinese-tenant tags (DayOne Nusajaya, DayOne Kempas, Bridge MY06, Oracle Batam), 22 Jan to 2 Oct 2026, and annualised rate","1.06","0.74","1.06","1.06","M H100e per year (annualised 2026 rate); 0.735M added in 8.3 months","2026-10-02","","","","C","B300 = 2.5265 H100e (Epoch: (583,836.8-34,400)/217,467). Jan 2026: Nusajaya 34,400+97,870x2.5265 = 281.7k; Kempas 36,179x2.5265 = 91.4k; Batam 15,999x2.527 = 40.4k; Bridge 221.1k; total 634.6k. Oct 2026: 583.8k+480.6k+84.4k+221.1k = 1,369.9k. Added 735.4k in 8.31 months = 1.06M/yr annualised. Low 0.74 = no further additions in Oct-Dec. Epoch units are estimates; tenant tags are 'likely'/'speculative'.","Q6-1-009;Q6-1-010;Q6-V-001;Q6-V-002","S-d743ad0f34","Derivation from Epoch data_centers CSVs","https://epoch.ai/data/data_centers/data_centers.csv","raw/sources/S-d743ad0f34","build/source_text/S-d743ad0f34-f9c89a5345-v3.txt","","",""
+"Q6-V-001","cited by a handoff proposal","Q6","rented_cluster / rented","Epoch-estimated chips at Bridge Data Centres MY06 (Johor): A100 20,513 (2022-12) and 65,857 (2023-05), H100 44,720 (2024-11), B200 61,573 (2025-05); current 221,052 H100e at 243 MW; no 2026 additions recorded","221052","","221052.0","","H100e","2025-05-25 (last chip row); file read 2026-10-15","Bridge Data Centres MY06,221051.54118241536,243,9.205326,ByteDance #likely","","rows 'Bridge Data Centres MY06'","B","","Q6-1-009","S-d743ad0f34","Epoch AI, Data on AI data centers (data_centers.csv, data_centers_chip_quantities.csv)","https://epoch.ai/data/data_centers/data_centers.csv","raw/sources/S-d743ad0f34","build/source_text/S-d743ad0f34-f9c89a5345-v3.txt","exact","archived source (live capture)","ttps://www.wsj.com/tech/ai/coreweave-stock-market-ai-bubble-a3c8c321)
+"",https://docs.google.com/spreadsheets/d/1xIG1Y6Rg3s4ShcmUUgwodjgLphcXRLqMqpDcrXh34jQ/edit?usp=sharingsharing,,B200,B200,,,,United States,""8171 Jim Christal Rd, Denton, TX 76207""
+QTS Richmond 1,242546.7407781708,238,9.015915999999999,,,""- [Richmond 1 factsheet](https://qtsdatacenters.com/data-centers/richmond-1/)
+- [Environmental permit detailing power generation](https://www.deq.virginia.gov/home/showpublisheddocument/25650/638627871515730000)
+"",https://docs.google.com/spreadsheets/d/1tCoNEu-EK4B261RUWGlDO_341hPs9hnwBtkGO2dDOcA/edit?usp=sharing,,,,,,Dominion Energy,United States,""6000 Technology Blvd, Sandston, VA 23150""
+Bridge Data Centres MY06,221051.54118241536,243,9.205326,ByteDance #likely,ByteDance #likely,""- [Bridge Data Centers 2025 article about MY06](https://www.bridgedatacentres.com/bridge-data-centres-and-bca-international-to-partner-to-promote-green-data-centers-globally/)
+- [Drone footage from 2024](https://www.youtube.com/watch?v=n2b0ljMXyEg)
+- [Development authority linking Bytedance](https://www.mida.gov.my/media-release/bridge-data-centres-and-bytedance-celebrate-grand-opening-of-the-first-phase-hyperscale-data-centre-my06-in-johor-malaysia/)
+- [Street view linking second campus MY06-2](https://www.google.com/maps/@1.695402,103.4214409,3a,47.7y,213.04h,92.05t/data=!3m7!1e1!3m5!1sG4O28vWhkgGAlyz3dZ-fdg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fth"
+"Q6-V-002","cited by a handoff proposal","Q6","rented_cluster / rented","Epoch-estimated chips at Oracle Batam (Indonesia): B200 15,999 (2025-05-15), B300 17,397 (2026-04-17); current 84,386 H100e at 72 MW","84386","","84386.0","","H100e","2026-04-17","Oracle Batam,84386.05356240526,72,2.7275039999999997,Oracle #likely,Tencent #speculative","","rows 'Oracle Batam'","C","15,999 x 2.527 + 17,397 x 2.527 = 84.4k (B200 and B300 both 2.527 H100e in Epoch's file).","Q6-1-002","S-d743ad0f34","Epoch AI, Data on AI data centers","https://epoch.ai/data/data_centers/data_centers.csv","raw/sources/S-d743ad0f34","build/source_text/S-d743ad0f34-f9c89a5345-v3.txt","exact","archived source (live capture)","://www.datacenterdynamics.com/en/news/chirisa-secures-200-million-loan-to-fit-out-virginia-data-center-for-coreweave/)
+- [Blue Owl-led JV secures $750m to build out data centers for CoreWeave](https://www.datacenterdynamics.com/en/news/blue-owl-led-jv-secures-750m-to-build-out-data-centers-for-coreweave/)
+- [Chirisa offers former Capital One data center in Virginia to hyperscalers](https://www.datacenterdynamics.com/en/news/chirisa-offers-former-capital-one-data-center-in-virginia-to-hyperscalers/)
+"",https://docs.google.com/spreadsheets/d/1d6BKTzXUVmUCBOjAv2WR8GOHKXodNaD0vrDpE6Zmvms/edit?usp=sharing,,""H100,B200"",""H100,B200"",,,,United States,""1401 Meadowville Technology Parkway, Chester, VA""
+Oracle Batam,84386.05356240526,72,2.7275039999999997,Oracle #likely,Tencent #speculative,""- [DayOne discloses a partnership with """"leading global tech company"""" at their Batam campus](https://www.linkedin.com/posts/digitaltransformation-datacenter-ugcPost-7264614420276744194-aQSa/)
+- [Oracle announces their Batam cloud compute region](https://docs.oracle.com/en-us/iaas/releasenotes/oci/new-region-batam.htm)
+- [Oracle is later reported to be leasing DayOne data centers in Indonesia](https://www.datacenterdynamics.com/en/news/oracle-establishes-cloud-presence-in-indonesia/)
+- [DayOne video stating 72 MW of IT power and NVIDIA partnership, and showing cooling tower fan movement](https://www.linkedin.com/posts/dayonedc-datacenter-batam-ugcPost-7450899048925986816-Wxqu/)
+- [Tencent "
+"Q7-A-081","cited by a handoff keep row","Q7","headroom / CN_ALL / HBM scarcity indicator: Chinese AI accelerator list prices","Reuters (10 Sep 2026): Huawei Ascend 950DT indicated price above RMB 250,000, up 20-50% on quotes two months earlier; 950PR about RMB 60k to above 80k (+~30%) since start of 2026; 910C RMB 90k to above 110k; Cambricon 690 repriced +20-30%; grey-market HBM costs several times the price outside China","20-50","20.0","","50.0","% price increase over ~2 months (Ascend 950DT)","2026-09","The price hikes illustrate how a worldwide shortage of high-bandwidth memory (HBM) is reverberating through China's AI industry as Beijing presses companies to replace Nvidia products with home-grown alternatives.","same (English)","paras 1-3, 'Older Huawei chips also more expensive'","C","","","S-d04ef28a38","Reuters via The Standard (HK), China's AI chipmakers raise prices as high-bandwidth memory shortage bites","https://www.thestandard.com.hk/finance/article/342396/Chinas-AI-chipmakers-raise-prices-as-high-bandwidth-memory-shortage-bites","raw/sources/S-d04ef28a38","build/source_text/S-d04ef28a38-0deb0a3663-v3.txt","exact","archived source (live capture)","(HK$292,295.1), two people said. The increase represents a jump of 20 percent to 50 percent from prices quoted to customers just two months ago, depending on contract terms, they said. Shenzhen-based Huawei has publicly said the 950DT, its most advanced AI chip, will be available in the fourth quarter of 2026. Beijing-based Cambricon has also repriced its next-generation chip, tentatively called the 690, at 20 percent to 30 percent above levels it indicated two months ago, two sources said, without giving an exact figure. Smaller rivals MetaX and Iluvatar CoreX have made similar increases, the sources said. The people declined to be identified because the pricing discussions are not public. The price hikes illustrate how a worldwide shortage of high-bandwidth memory (HBM) is reverberating through China's AI industry as Beijing presses companies to replace Nvidia products with home-grown alternatives. HBM is a crucial component for AI computing, consisting of vertically stacked memory chips that allow processors to access vast amounts of data at high speeds. The advanced HBM market is dominated by South Korea's SK Hynix and Samsung Electronics, and US-based Micron Technology. Since Washington tightened controls on exports of certain advanced HBM products to China in December 2024, Chinese chipmakers have increasingly relied on grey-market channels to secure supplies, the sources said. Such HBM typically costs several times what buyers outside China pay, they said. Because memory accounts for a large share of an AI accelerator's production cost, the higher prices are feeding directly into"
+"Q7-B-115","cited by a handoff proposal","Q7","servicing / CN_ALL / US toolmaker statement on parts and services to China (Applied Materials)","Qualitative statement in AMAT FY2025 10-K (year ended 26 Oct 2025) on US export rules covering parts and services to China","restricted (not quantified)","","","","qualitative","2025-10-26","Over the past several years, the U.S. government announced additional export regulations for U.S. semiconductor technology sold in China, including wafer fabrication equipment and related parts and services, with disparate impact on companies in different jurisdictions, which have limited the market for certain of our products and services, adversely impacted our revenues and increased our exposure to foreign and Chinese domestic competition.","","10-K Item 1A, 'international sales' risk factor","A","","Q7-B-061","S-52941f4ca1","Applied Materials Form 10-K for fiscal year ended October 26, 2025 (Item 1A international sales risk)","https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm","raw/sources/S-52941f4ca1","build/source_text/S-52941f4ca1-7513bd4751-v3.txt","exact","archived source (Wayback copy)","including any retaliatory measures, can negatively impact end-user demand and customer investment in semiconductor equipment, increase our supply chain complexity and our manufacturing costs, decrease margins, reduce the competitiveness of our products, or restrict our ability to sell products, provide services or purchase necessary equipment and supplies, any or all of which could have a material and adverse effect on our business, results of operations, or financial condition. For example, certain international sales depend on our ability to obtain export licenses, and our inability to obtain such licenses has limited and could further limit our markets and negatively impact our business. Over the past several years, the U.S. government announced additional export regulations for U.S. semiconductor technology sold in China, including wafer fabrication equipment and related parts and services, with disparate impact on companies in different jurisdictions, which have limited the market for certain of our products and services, adversely impacted our revenues and increased our exposure to foreign and Chinese domestic competition. The U.S. Department of Commerce expanded export license requirements for U.S. companies that sell certain products or provide certain services to entities in China whose actions or functions are intended to support military end uses, eliminated certain export license exceptions for exports of certain items to China, added certain Chinese companies to its “Entity List,” making those companies subject to additional licensing requirements, and expanded licensing requirements for exports to China of items for use in the development or production of integrated circuits and certain technologies. These regulations require us to obtain additional export licenses to supply certain of our products or"
+"Q7-C-041","cited by a handoff proposal","Q7","qualification / CN_ALL / Low-temperature (50-200 C) ALD/PECVD for advanced-packaging dielectric films (TSV liner/insulator class); iTronix LTP PECVD, low-temp ALD","qualitative: advanced-packaging products 'being validated at customers'; iTronix LTP PECVD classed as 开发实现 (R&D prototype with sample trials, no sales contract); no unit count or order value","","","","","","2026-04-29","先进封装领域：公司相关设备已在客户端进行验证，并与多家潜在客户开展技术交流。","Advanced packaging: the company's relevant equipment is being validated at customers' sites, and technical exchanges are under way with multiple potential customers.","printed p.14 (stage table), p.23","A","","","S-1b2b08a803","江苏微导纳米科技股份有限公司2025年年度报告","https://static.cninfo.com.cn/finalpage/2026-04-29/1225246676.PDF","raw/sources/S-1b2b08a803","build/source_text/S-1b2b08a803-3a2faffdd0-v3.txt","exact","archived source (live capture)","扣除非经常性损益的净利润16,008.14 万元，同
+比下降14.53%。业绩变动主要受以下因素影响：1）光伏设备验收数量减少，导致整体营收小幅
+下降；2）产品结构变动、新建产能导致折旧摊销增加、叠加光伏相关项目计提资产减值损失；3）
+为推进半导体业务的发展并保持在新一代光伏电池技术的领先优势，继续保持高研发投入。
+（一）报告期内经营概况
+1、半导体设备业务高速增长，收入占比由 12.14%提升至 33.49%
+江苏微导纳米科技股份有限公司2025 年年度报告
+23 / 213
+报告期内，半导体设备业务实现重要突破与快速增长，新签订单规模屡创新高，为公司积累
+了充足的订单储备。2025年，公司多款ALD 和CVD 设备获得重点客户验证和量产导入，核心产
+品High‑k、金属化合物、硬掩模等先进工艺设备的量产规模持续扩大，新产品与新技术市场渗透
+率稳步提升。在存储、逻辑芯片、先进封装等各细分类领域，均取得了长足的进步。
+存储领域：公司作为国内ALD 与高端CVD 设备的主要供应商，相关设备已广泛应用于国产
+存储芯片量产产线，相关工艺技术对推动DRAM、3DNAND 等存储芯片技术的迭代与产业化具
+有关键支撑作用。未来，伴随3D 结构层数持续增长以及客户扩产及国产化率的提升，公司有望
+深度受益。
+逻辑芯片领域：公司与国内主流厂商保持着稳定合作关系，多款设备已通过客户严格的技术
+验证，关键指标达到国际先进水平，能够满足国内客户当前技术的需求以及未来技术更迭的需要，
+部分产品已成功导入到多个国产领先厂商产线。随着国内市场对高端国产薄膜沉积设备需求的增
+长，该领域业务有望保持增长态势。
+先进封装领域：公司相关设备已在客户端进行验证，并与多家潜在客户开展技术交流。产品
+采用独特低温控制技术，在保证薄膜高质量沉积的同时，满足先进封装技术低热预算、高晶圆翘
+曲度、厚膜沉积等低温高质量薄膜需求，适配HBM、Chiplet、2.5D/3D 封装等先进封装技术对薄
+膜沉积设备提出的全新技术要求。先进封装技术是提升芯片整体性能的重要路径，市场发展潜力
+巨大。公司作为国内少数具备该领域设备研发与生产能力的企业之一，相关业务预计将获得良好
+的发展机遇。
+2、光伏设备业务保持经营韧性，聚焦前沿技术，构筑长期动能
+报告期内，行业经历全面过剩到结构性修复收缩的调整阶段，但阶段性供需错配矛盾仍未完
+全化解，产业链盈利压力对设备验收节奏形成一定影响，公司光伏设备业务收入及利润贡献较去
+年同期有所回落，对当期整体业绩形成阶段性调整压力。
+长期来看，在全球能源转型的大背景下，光伏作为清洁能源的重要组成部分，终端需求及新
+兴应用场景仍稳步拓展，技术迭代升级对高端设备的需求保持刚性。为满足下游光伏技术迭代及
+海外市场需求，公司一直持续开展前瞻性技术布局并加速出海步伐。
+（二）半导体领域产品的研发和产业化进展
+公司半导体领域产品主要包括iTomic 系列ALD 设备、iTronix 系列CVD 设备。目前，公司
+的ALD 设备已全面覆盖主流薄膜材料与核心工艺，CVD 设备已实现硬掩模等关键工艺突破并持
+续拓展工艺覆盖范围。
+1、ALD 设备的研发和产业化进展
+（1）iTomic HiK 系列 ALD 设备
+该系列作为国内最早成功应用于集成电路制造前道生产线的量产型High-kALD 设备，攻克
+了高端芯片栅氧层工艺壁垒，是公司ALD 设备核心产品之一，历经多次迭代和技术升"
+"Q7-C-043","cited by a handoff proposal","Q7","readiness / CN_ALL / wafer grinder (3230) and grinder-polisher (3330) for ultra-thin wafers","H1 2026 report: grinder 3230 (2 spindles, 3 tables) is 'currently in customer validation'; grinder-polisher 3330 (3 spindles, 4 tables; 12-inch, for DBG/SDBG, 2.5D/3D, chiplet; 'especially suited to memory chips') is in 'R&D prototype functional testing'. No units, orders or thickness/TTV numbers","","","","","","2026-06-30","目前该型号设备已进入研发样机功能测试阶段","this model has entered the R&D prototype functional-testing stage","printed p.15/184","A","","","S-ee0c96641e","光力科技股份有限公司2026年半年度报告全文","https://pdf.dfcfw.com/pdf/H2_AN202608181828115505_1.pdf","raw/sources/S-ee0c96641e","build/source_text/S-ee0c96641e-d28fbb7219-v3.txt","exact","archived source (live capture)","方式，
+具备自动上下料、对焦、校
+准、切割功能。 
+（2）研磨抛光设备 
+晶圆研磨（减薄）工艺作为半导体后道封装的重要工序，是实现集成电路小型化的关键工艺步骤。晶圆减薄可以减
+小芯片封装体积，改善芯片的热扩散效率、电气性能和机械性能，晶圆研磨的质量直接关系到芯片的最终性能和可靠性。
+晶圆在研磨前通常有 700-800 微米厚，晶圆的机械强度会因厚度的减小而降低，晶圆越薄越易破裂或翘曲，在运输和后
+序工艺中碎片率也会随之升高；而减薄后可能只余数百或数十微米，因此研磨减薄必须去除大量材料而不破坏晶圆正面
+的精密电路，同时要保证减薄后晶圆的高质量，因此对设备的稳定性和加工精度要求极高。 
+在研磨减薄设备方面，公司研发生产的全自动晶圆研磨机设备 3230，采用2 轴3 工作台配置，适用晶圆等产品研磨
+（减薄） 。晶圆研磨（减薄）作为封装的关键工序，面临着厚度均匀性、机械损伤、碎片控制等多重挑战，全自动研磨机
+3230 凭借自动化集成、在线闭环控制、多段工艺优化等技术优势，有效解决了上述难题，为晶圆减薄的大规模量产提供
+了可靠保障，目前该型号设备正在客户端验证。 
+公司研发的全自动研磨抛光一体机 3330，采用3 轴4 工作台配置，可以实现晶圆的背面研磨和抛光加工，具有高稳
+定性超薄化加工的能力；近年来，随着电子元器件向更小、更薄发展，晶圆厚度变得越来越薄，在超薄晶圆的研磨减薄
+过程中会出现机械强度降低、翘曲增大等问题，抛光工艺可以有效消除上述各种不良因素、改善加工质量，并进一步提
+高晶圆的抗折强度，从而提高封装可靠性和良率，特别适用于存储芯片、存算一体芯片等先进封装中超薄晶圆的加工，
+目前该型号设备已进入研发样机功能测试阶段。 
+产品名称 产品示意 应用场景 主要特点 
+3230 
+   
+可适用于 6/8/12 英寸硅、碳
+化硅等晶圆的减薄工艺 
+晶圆级 Fan-out 研磨工艺 
+配备公司自主研发的高刚度、高功率
+气浮主轴和气浮工作台，在保证加工
+精度和加工质量的前提下，具有灵活
+的工艺适配能力和较高的加工效率。 
+3330 
+ 
+用于 12 寸先进封装超薄晶圆
+减薄、抛光加工，适配
+SDBG、DBG等工艺；可满足
+2.5D/3D IC、Chiplet等先进
+封装工艺的晶圆背磨、应力
+消除 
+搭载公司自主研发的高刚性、高功
+率、高精度气浮主轴和气浮工作台，
+稳定性强，有效避免晶圆碎裂、翘
+曲、崩边风险，加工损伤低、晶圆抗
+弯强度高。 
+（3）关键耗材-刀片 
+耗材方面，公司的产品有软刀、硬刀、法兰、磨刀板等。公司的软刀类型包括镍刀、树脂刀及金属烧结刀，并可根
+据磨粒尺寸、磨粒密度及粘合剂的不同适用不同的应用场景，可适配国内外市场主流划切机。目前，公司软刀系列产品
+广泛应用于各类封装类型的切割、陶瓷和玻璃等硬质材料的划切；硬刀系列产品可以用于硅晶圆、化合物半导体等材料
+的切割。ADT 在软刀领域具有数十年的技术迭代和应用积累，多年来一直在为包括头部封测企业在内的全球客户提供刀
+片，客户认可度极高；为进一步满足客户对刀片耗材的定制化需求、更快的交付速度和更优的使用成本等要求，公司正
+在快速推动刀片耗材的国内产能爬坡；目前公司国产化硬刀已进入客户端验证。 
+
+光力科技股份有限公司 2026 年半年度报告全文 
+16 
+产品名称 镍刀 树脂刀 金属烧结刀 硬刀 
+产品示意 
+    
+应用场景 
+可用"
+"Q7-C-127","cited by a handoff proposal","Q7","readiness / CN_ALL / PVD seed/barrier for TSV/TGV (Wuxi Shangji, being acquired by Piotech)","Shangji PVD achieves Cu/metal film in TSV/TGV at aspect ratio 15:1 or higher; PVD for memory advanced-packaging metallisation has shipped to customer sites; PVD and etch tools also applicable to 3D-integration TSV steps","15","","15.0","","aspect ratio (x:1), TSV/TGV PVD claim","2026-10-15","无锡尚积自主研发的 PVD 薄膜沉积设备已实现深宽比 15:1 以上 TSV/TGV 的铜金","Wuxi Shangji's in-house PVD thin-film deposition tools have achieved Cu/metal deposition in TSV/TGV at an aspect ratio above 15:1 (sentence continues on next page).","pp.36, 228-229","A","","","S-b4555c8eb6","拓荆科技 发行股份及支付现金购买资产并募集配套资金 预案/报告书(草案)","https://pdf.dfcfw.com/pdf/H2_AN202610151830529597_1.pdf","raw/sources/S-b4555c8eb6","build/source_text/S-b4555c8eb6-22e1fee62a-v3.txt","exact","research agent's saved excerpt","股票代码：688072 股票简称：拓荆科技 上市地点：上海证券交易所
+拓荆科技股份有限公司
+发行股份及支付现金购买资产
+并募集配套资金报告书（草案）
+项目 交易对方
+发行股份及支付现
+金购买资产
+王世宽、夏小军、无锡芯聚管理咨询合伙企业（有限合伙）等
+34 名交易对方
+募集配套资金 不超过35 名符合中国证监会规定的特定投资者
+独立财务顾问
+签署日期：二〇二六年十月
+
+1
+声 明
+本部分所述词语或简称与本报告书“释义”所述词语或简称具有相同含义。
+一、上市公司声明
+本公司及全体董事、高级管理人员保证本报告书及其摘要内容的真实、准确、完
+整，不存在虚假记载、误导性陈述或重大遗漏，并对其真实性、准确性和完整性承担
+相应的法律责任。
+本公司第一大股东国家集成电路基金、董事、高级管理人员承诺：如本次交易因
+本公司/本人涉嫌所提供或披露的信息存在虚假记载、误导性陈述或者重大遗漏，被司
+法机关立案侦查或者被中国证券监督管理委员会立案调查的，在案件调查结论明确以
+前，本公司/本人不转让在上市公司拥有权益的股份，并于收到立案稽查通知的两个交
+易日内将暂停转让的书面申请和股票账户提交上市公司董事会，由董事会代本公司/本
+人向证券交易所和登记结算公司申请锁定；如本公司/本人未在两个交易日内提交锁定
+申请，授权董事会核实后直接向证券交易所和登记结算公司报送本公司/本人的身份信
+息和账户信息并申请锁定；董事会未向证券交易所和登记结算公司报送本公司/本人的
+身份信息和账户信息的，授权证券交易所和登记结算公司直接锁定相关股份。如调查
+结论发现存在违法违规情节，本公司/本人承诺锁定股份自愿用于相关投资者赔偿安排。
+中国证监会、上交所对本次交易所作的任何决定或意见均不代表其对本公司股票
+的价值或投资者收益的实质性判断或保证。
+请全体股东及其他公众投资者认真阅读有关本次交易的全部信息披露文件，做出
+谨慎的投资决策。本公司将根据本次交易进展情况，及时披露相关信息，提请股东及
+其他投资者注意。
+本次交易完成后，本公司经营与收益变化由本公司自行负责；因本次交易引致的
+投资风险，由投资者自行负责。
+投资者在评价本次交易事项时，除本报告书及其摘要内容以及同时披露的相关文
+件外，还应认真考虑本报告书及其摘要披露的各项风险因素。投资者若对本报告书及
+其摘要存在任何疑问，应咨询自己的股票经纪人、律师、会计师或其他专业顾"
+"W1-086","cited by a handoff proposal","Q1","software and calibration","software upgrades alter positioning/calibration state; fabs reluctant to upgrade; old and new software calibrated differently","","","","","","2006-02-14 (priority/filing date)","Because of this reduction in quality of-lots of substrates following a software upgrade, users of lithographic apparatus are reluctant to upgrade their software, potentially effecting their market positions.","","Background","A","","","S-23221a66e2","US7652749B2 Software upgrades in a lithographic apparatus (ASML Netherlands BV; filed 2006-02-14)","https://patents.google.com/patent/US7652749B2/en","raw/sources/S-23221a66e2","build/source_text/S-23221a66e2-ce8a4cf13e-v3.txt","exact","archived source (live capture)","onality that was used for previous layers and the substrate or lot in question may effectively be ruined as the layers are likely to have overlay errors as a result of layers of one type being deposited on layers of a different type. Furthermore, it may be difficult to time the implementation of a new software functionality with the beginning of a lot of substrates on a series of machines, particularly as the machines are often at different points in a lot at any one time. This difficulty is known as a work-in-progress impact. Furthermore, old software-functionality and new software-functionality may have been calibrated slightly differently, which causes the same work-in-progress impact. 
+ Because of this reduction in quality of-lots of substrates following a software upgrade, users of lithographic apparatus are reluctant to upgrade their software, potentially effecting their market positions. 
+ SUMMARY 
+ It is desirable to prevent yield decrease due to work-in-progress impact during software upgrades. 
+ According to a first embodiment of the present invention, there is provided a lithographic apparatus including a projection system configured to project a patterned radiation beam onto a substrate; and a control system configured to control the projection system according to first software-functionality and a second software-functionality, the second software-functionality being a later activation than the first software-functionality, wherein the control system includes a first database configured to contain an activation date/time of the second software-functionality; a second "
+"W1-169","cited by a handoff proposal","Q1","software and calibration","Interval of baseline (monitor-wafer) stability-control updates on a 1.35-NA immersion scanner, vs per-lot production updates","1-2","1.0","","2.0","updates per week","2014","the baseline system control is based on exposing monitor wafers with reticles that contain many test targets, such that with high-density sampling the intrafield and interfield fingerprints for overlay, focus, and CDU can be determined. The monitor wafer flow is running in parallel with the production wafer flow, but the frequency of control updates is lower: typically one or two times a week. On the other hand, the updates of the settings for the production wafers is frequent (once per lot)","","PDF p.4 (Sec. 2, description of Fig. 4 architecture)","A","","","S-7948dfbe48","Mulkens, Hinnen, Kubis, Padiy, Benschop (ASML), Holistic optimization architecture enabling sub-14-nm projection lithography, J. Micro/Nanolith. MEMS MOEMS (2014), art. 011006","https://ris.utwente.nl/ws/files/138921199/011006_1.pdf","raw/sources/S-7948dfbe48","build/source_text/S-7948dfbe48-cd2cea930c-v3.txt","normalised","archived source (live capture)","ns,
+it has been reported that mask three-dimensional (3-D)
+effects impact the process window, and new developments in
+the computational lithography arena is to combine SMO with
+advanced wavefront engineering. Specifically, for FlexWave
+systems, SMO þ FlexWave optimization algorithms have
+been developed, demonstrating significant gain in depth of
+focus for a logic application. 14
+The lithography optimization architecture we built is
+shown in Fig. 4. Next to the scanner we can recognize
+two other main building blocks: optical scatterometry for
+overlay, focus, and CD metrology, and an application server
+for sampling optimization and model-based control.
+As explained by V anOppen et al., 18 the baseline system
+control is based on exposing monitor wafers with reticles
+that contain many test targets, such that with high-density
+sampling the intrafield and interfield fingerprints for overlay,
+focus, and CDU can be determined. The monitor wafer flow
+is running in parallel with the production wafer flow, but the
+frequency of control updates is lower: typically one or two
+times a week. On the other hand, the updates of the settings
+for the production wafers is frequent (once per lot) and is
+based on a more sparse sampling of the imaging and overlay
+fingerprints.
+The second building block of the lithography perfor-
+mance control system is an angle-resolved scatterometer,
+the principle of which is described in Fig. 5.19 This high-
+NA angle-resolved scatterometer for scanner performance
+control combines measurement of overlay, focus, and CD
+in one sensor. In an angle-resolved scatterometer, the metrol-
+ogy signal is observed in the pupil of the metrology objec-
+tive. The targets for overlay and focus are designed such
+that the signal of the first-order diffraction is measured. The
+method of measuring overlay with diffraction-based overlay
+(DBO) is described by Smilde in Ref. 2"

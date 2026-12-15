@@ -1,0 +1,12 @@
+claim_id,verdict,notes
+RHDM-001,accept,"Verified in payload C-d1a7ecf51907ffd7 (p.8-1-35, also p.8-1-21): quote verbatim, translation faithful, issuer statement in an SSE inquiry reply (grade A). Qualitative; no interval."
+RHDM-002,accept,"Verified (p.8-1-21 heading (2)); the same paragraph says metal parts are bought mainly by toolmakers for new-tool assembly, as the notes say."
+RHDM-003,accept,"Verified (p.8-1-35, the comparison with 珂玛科技); the quote spans a line break in the PDF, matched after whitespace folding; translation faithful."
+RHDM-004,accept,"Verified in corpus d2879378 (Skyverse FY2025 annual report, section 3, 1、经营规模快速增长): 205,329.82 万元 = CNY 2,053.2982 million, +48.75%."
+RHDM-005,accept,Verified (十三大系列设备 passage); the same passage: TSV Cu-fill void tool shipped to a leading memory customer line for validation; the high-aspect-ratio X-ray tool past validation at a leading memory customer.
+RHDM-006,amend,"Quote verified ((2) 图形晶圆缺陷检测设备系列). Notes corrected: the 3D AOI is not the only HBM-relevant series past validation; the same report says the 3D topography metrology series (三维形貌量测设备, section (3)) is in volume in wafer-level advanced packaging with most of the domestic market and serves HBM 2.5D/3D RDL and TSV process monitoring (coating, litho, film, plating, etch). Only the flatness and TSV Cu-fill void tools are still in validation."
+RHDM-007,accept,"Verified in corpus 9ef5fd19 (Jingce FY2025 annual report): 131,777.32 万元 = CNY 1,317.7732 million, +71.60%; same passage says front-end over 90% of the semiconductor segment."
+RHDM-008,accept,"Verified in corpus 084553a5 (KLA 10-K FY2026, revenues by region, ship-to, dollars in thousands): China $4,048,358K. Services $3,125,939K = 23% of FY2026 revenue, as the notes say."
+RHDM-009,accept,"Verified in corpus c0a867e5 (Camtek 20-F 2025, Item 3.D): 49% of 2025 revenues to China; Asia Pacific 91%."
+RHDM-010,accept,"Verified in capture C-804b3ffeb3210cf5 (TechNews, 2026-09-09): quote verbatim; 8-layer HBM3 line yield 25-30% per unnamed market sources; grade C and provenance unclear are right."
+RHDM-011,accept,"Verified in corpus 7ab25375 (SJTU 2011 MEng thesis, spare classification chapter): quote verbatim; slow movers quarterly/half-yearly or longer, high value, over-stocked; non-consumables replaced on failure with long mean intervals. Fab-wide, grade C."

@@ -1,0 +1,56 @@
+Separate estimate, NOT a MATCH model output. Months of US AI build-out delay (fab and HBM materials).
+draws 20000, seed 20261112
+TC  holds y2 wf6            median  0.03  [5-95%]  0.00- 0.17  P(>1 month) 0.000
+TC  holds y2 yttria         median  0.06  [5-95%]  0.00- 0.22  P(>1 month) 0.000
+TC  holds y2 magnets_tools  median  0.11  [5-95%]  0.03- 0.29  P(>1 month) 0.000
+TC  holds y2 all            median  0.24  [5-95%]  0.09- 0.52  P(>1 month) 0.000
+TC  holds y2 not_in_model   median  0.19  [5-95%]  0.06- 0.43  P(>1 month) 0.000
+TC  holds y4 wf6            median  0.04  [5-95%]  0.00- 0.19  P(>1 month) 0.000
+TC  holds y4 yttria         median  0.10  [5-95%]  0.02- 0.35  P(>1 month) 0.000
+TC  holds y4 magnets_tools  median  0.25  [5-95%]  0.05- 0.82  P(>1 month) 0.025
+TC  holds y4 all            median  0.45  [5-95%]  0.16- 1.09  P(>1 month) 0.070
+TC  holds y4 not_in_model   median  0.39  [5-95%]  0.13- 1.00  P(>1 month) 0.050
+TC  deal  y2 wf6            median  0.00  [5-95%]  0.00- 0.00  P(>1 month) 0.000
+TC  deal  y2 yttria         median  0.00  [5-95%]  0.00- 0.00  P(>1 month) 0.000
+TC  deal  y2 magnets_tools  median  0.00  [5-95%]  0.00- 0.00  P(>1 month) 0.000
+TC  deal  y2 all            median  0.00  [5-95%]  0.00- 0.00  P(>1 month) 0.000
+TC  deal  y2 not_in_model   median  0.00  [5-95%]  0.00- 0.00  P(>1 month) 0.000
+TC  deal  y4 wf6            median  0.00  [5-95%]  0.00- 0.00  P(>1 month) 0.000
+TC  deal  y4 yttria         median  0.00  [5-95%]  0.00- 0.00  P(>1 month) 0.000
+TC  deal  y4 magnets_tools  median  0.00  [5-95%]  0.00- 0.00  P(>1 month) 0.000
+TC  deal  y4 all            median  0.00  [5-95%]  0.00- 0.00  P(>1 month) 0.000
+TC  deal  y4 not_in_model   median  0.00  [5-95%]  0.00- 0.00  P(>1 month) 0.000
+R4  holds y2 wf6            median  0.36  [5-95%]  0.06- 1.05  P(>1 month) 0.059
+R4  holds y2 hf             median  0.49  [5-95%]  0.16- 1.17  P(>1 month) 0.091
+R4  holds y2 yttria         median  0.27  [5-95%]  0.03- 0.79  P(>1 month) 0.019
+R4  holds y2 neon           median  0.02  [5-95%]  0.00- 0.13  P(>1 month) 0.000
+R4  holds y2 magnets_tools  median  0.39  [5-95%]  0.13- 0.91  P(>1 month) 0.032
+R4  holds y2 all            median  1.63  [5-95%]  0.81- 2.86  P(>1 month) 0.880
+R4  holds y2 not_in_model   median  0.73  [5-95%]  0.30- 1.49  P(>1 month) 0.254
+R4  holds y4 wf6            median  0.41  [5-95%]  0.07- 1.20  P(>1 month) 0.094
+R4  holds y4 hf             median  0.52  [5-95%]  0.17- 1.28  P(>1 month) 0.123
+R4  holds y4 yttria         median  0.46  [5-95%]  0.12- 1.22  P(>1 month) 0.102
+R4  holds y4 neon           median  0.02  [5-95%]  0.00- 0.13  P(>1 month) 0.000
+R4  holds y4 magnets_tools  median  0.88  [5-95%]  0.24- 2.64  P(>1 month) 0.431
+R4  holds y4 all            median  2.49  [5-95%]  1.23- 4.70  P(>1 month) 0.983
+R4  holds y4 not_in_model   median  1.47  [5-95%]  0.59- 3.41  P(>1 month) 0.760
+R4  deal  y2 wf6            median  0.00  [5-95%]  0.00- 0.12  P(>1 month) 0.000
+R4  deal  y2 hf             median  0.08  [5-95%]  0.00- 0.33  P(>1 month) 0.000
+R4  deal  y2 yttria         median  0.00  [5-95%]  0.00- 0.00  P(>1 month) 0.000
+R4  deal  y2 neon           median  0.00  [5-95%]  0.00- 0.03  P(>1 month) 0.000
+R4  deal  y2 magnets_tools  median  0.00  [5-95%]  0.00- 0.00  P(>1 month) 0.000
+R4  deal  y2 all            median  0.09  [5-95%]  0.00- 0.40  P(>1 month) 0.000
+R4  deal  y2 not_in_model   median  0.00  [5-95%]  0.00- 0.04  P(>1 month) 0.000
+R4  deal  y4 wf6            median  0.00  [5-95%]  0.00- 0.12  P(>1 month) 0.000
+R4  deal  y4 hf             median  0.08  [5-95%]  0.00- 0.33  P(>1 month) 0.000
+R4  deal  y4 yttria         median  0.00  [5-95%]  0.00- 0.00  P(>1 month) 0.000
+R4  deal  y4 neon           median  0.00  [5-95%]  0.00- 0.03  P(>1 month) 0.000
+R4  deal  y4 magnets_tools  median  0.00  [5-95%]  0.00- 0.00  P(>1 month) 0.000
+R4  deal  y4 all            median  0.09  [5-95%]  0.00- 0.40  P(>1 month) 0.000
+R4  deal  y4 not_in_model   median  0.00  [5-95%]  0.00- 0.04  P(>1 month) 0.000
+
+WF6 price premium attributable to US AI chips, USD bn a year (separate estimate):
+TC: median 0.053 [5-95%] 0.020-0.119
+R4: median 0.116 [5-95%] 0.048-0.244
+
+Scale: one month of big-four capex = USD 61bn (deferred, not lost).

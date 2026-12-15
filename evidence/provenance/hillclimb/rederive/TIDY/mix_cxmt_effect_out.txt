@@ -1,0 +1,11 @@
+256 draws, seed 5; front_end_split split, near_split pooled; h = fleet.logic.ai_hbm_share: p5 0.375, median 0.491, p95 0.593
+scenario | quarter | China's delay, as is median | no CXMT near median | change: p5 | median | mean | p95 | max | |change| > 0.05 share
+M | 16 | 8.595 | 8.595 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000
+M | 8 | 0.685 | 0.685 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000
+M-mix | 16 | 0.938 | 1.292 | -0.000 | 0.000 | 0.655 | 3.607 | 6.098 | 0.328
+M-mix | 8 | 0.078 | 0.081 | -0.000 | 0.000 | 0.028 | 0.066 | 1.442 | 0.062
+M-full | 16 | 0.005 | 0.005 | 0.000 | 0.000 | 0.016 | 0.000 | 1.720 | 0.016
+M-full | 8 | -0.004 | -0.004 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000
+M relative delay at 16 quarters: as is median 8.199, no CXMT near median 8.199, change median 0.000, p95 0.000
+M-mix relative delay at 16 quarters: as is median 0.727, no CXMT near median 1.099, change median 0.000, p95 3.607
+M-full relative delay at 16 quarters: as is median -0.001, no CXMT near median -0.001, change median 0.000, p95 0.000

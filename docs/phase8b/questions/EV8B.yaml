@@ -1,0 +1,15 @@
+- title: The surge window and the waiver
+  text: >-
+    surge.window_q (0.5 / 2.5 / 3 quarters, China's stockpiling window before the cut) is "150 days plus the 90-day waiver
+    (S. 4281 sec. 3(c))". Q8 finds, on plain text, that the one waiver names only the certification, not the (c)(1) US rules
+    (Q8-R1-019, Q8-R2-044), and puts the US rules in effect at 4.9 / 6 / 12 months (t.us_rule, 1.633 / 2 / 4 quarters). If the
+    window is the time to the US cut, the range rule makes it the union 0.5 / 2 / 4 (Q8's central as the mode: the existing central
+    rests on the waiver reading); if it stands for the allied window (certification plus waiver), it stays 0.5 / 2.5 / 3. EV8B left
+    it unchanged (docs/phase8b/readings/EV8B.md). Which window is it meant to be?
+  status: closed
+  answer: >-
+    Decided by the lead on the evidence (Quinn: "do whatever evidence and logic supports"): the window is the time between passage
+    and the cut that triggers the ordering ahead; the 90-day waiver covers the certification only (Q8), so for the US tool lever the
+    cut comes with the US rule, t.us_rule 1.633 / 2 / 4 quarters. The widen-only union with 0.5 / 2.5 / 3 is 0.5 / 4, with Q8's
+    central 2 as the mode (the old 2.5 assumed the waiver reached the US rules). surge.window_q is now 0.5 / 2 / 4 (a judgement whose values are
+    that union; configs/phase8b_changes.yaml, change "timing").

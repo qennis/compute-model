@@ -1,0 +1,27 @@
+# LOG DUVi-V
+
+- 2026-10-22, pass 1 (R1's work, duvi-r1 at 9ba0635). Read V.md, COMMON.md, DUVi_PROMPT.md and R1.md.
+  - Extracted every PDF page with pdftotext (raw and layout) and read the table pages as images (pp.83, 91, 116).
+  - Checked all 68 rows of assumptions.csv against their pages, and our side against params/, derivations.csv and evidence.csv.
+  - Found where the prompt's 37 comes from (reason text naming CTS).
+  - Re-ran cts_reimpl.py from a scratch copy (byte-identical output) and checked every claim of reproduction.md against it and the PDF.
+  - Checked each audit verdict against its cited evidence rows.
+  - Why: the brief asks for an adversarial check before R2 builds on R1's files.
+  - Wrote verify_r1.py (the checks, re-runnable) and verification_R1.md (the table).
+  - Result: the extraction holds (2 small fixes), the 37 is the reason-text count, the reproduction holds (a new finding on the p.108 headline), and the audit becomes 5 / 7 / 12 (from 7 / 8 / 9).
+- 2026-10-22, pass 2 (R2's work, duvi-r2 at 15fa86a).
+  - Runs:
+    - Checked both comparison runs' registration (hashes, params table, overlay inside config.yaml).
+    - Rebuilt all 256 resolved configs.
+    - Re-ran four configurations and the five probes from R2's committed harness: outputs bit for bit identical.
+  - Shapley: recomputed over all 8! orders (agrees to CSV rounding; efficiency 5e-11).
+  - Report's figures: re-read Table 45's counterparts and checked them against the report's own sum-of-quantiles convention and an independent-components bound.
+  - Overlay: checked against assumptions.csv (d898e32) and the PDF, and checked its CTS dependence.
+  - Why: the brief's pass 2.
+  - Wrote verify_r2.py and verification_R2.md.
+  - Result:
+    - Runs, Shapley values and the report's figures (33 / 93 / 0.355 / 54.8) confirmed.
+    - The absolute comparisons are circular through the unit; the ratio and the delay are not.
+    - R2's residual diagnosis is unsupported: removing the lag moves away from the report; the F_base residual matches the report's own Baseline inconsistency.
+    - "All theirs" keeps three structures of ours (the import pipeline, the idle pool, ai_inflow own); the pipeline's t=0 fill may count late-2026 imports twice.
+    - litho.M0 is set at their value without the flag.

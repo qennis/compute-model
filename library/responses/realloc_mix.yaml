@@ -1,0 +1,9 @@
+# D-RS-A3-01: reallocation response "mix": only the AI fabs' own other products make way (china.realloc_policy, lam 1, far
+# False; the mix channel, D117). Today's names: phase6 M-mix, M-mix-fold, M-mix-NLsolo, ...
+id: realloc_mix
+kind: response
+label: "Reallocation: the AI fabs' other products make way (mix)"
+status: example
+sources: [D107, D117, D-HC-50]
+hits: {}
+model_flags: {realloc: mix}

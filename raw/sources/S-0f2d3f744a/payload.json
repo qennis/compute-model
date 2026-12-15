@@ -1,0 +1,72 @@
+{
+  "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+  "@id": "https://api.census.gov/data/timeseries/asm/industry.json",
+  "@type": "dcat:Catalog",
+  "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+  "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+  "dataset": [
+    {
+      "c_dataset": [
+        "timeseries",
+        "asm",
+        "industry"
+      ],
+      "c_geographyLink": "https://api.census.gov/data/timeseries/asm/industry/geography.json",
+      "c_variablesLink": "https://api.census.gov/data/timeseries/asm/industry/variables.json",
+      "c_tagsLink": "https://api.census.gov/data/timeseries/asm/industry/tags.json",
+      "c_examplesLink": "https://api.census.gov/data/timeseries/asm/industry/examples.json",
+      "c_groupsLink": "https://api.census.gov/data/timeseries/asm/industry/groups.json",
+      "c_sorts_url": "https://api.census.gov/data/timeseries/asm/industry/sorts.json",
+      "c_documentationLink": "http://www.census.gov/developer/",
+      "c_isTimeseries": true,
+      "c_isCube": true,
+      "c_isAvailable": true,
+      "@type": "dcat:Dataset",
+      "title": "Time Series Annual Survey of Manufactures: Statistics for Industry Groups and Industries",
+      "accessLevel": "public",
+      "bureauCode": [
+        "006:07"
+      ],
+      "description": "The Annual Survey of Manufactures (ASM) provides key intercensal measures of manufacturing activity, products, and location for the public and private sectors. The ASM provides the best current measure of current U.S. manufacturing industry outputs, inputs, and operating status, and is the primary basis for updates of the Longitudinal Research Database (LRD). Census Bureau staff and academic researchers with sworn agent status use the LRD for micro data analysis.",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "accessURL": "https://api.census.gov/data/timeseries/asm/industry",
+          "description": "API endpoint",
+          "format": "API",
+          "mediaType": "application/json",
+          "title": "API endpoint"
+        }
+      ],
+      "contactPoint": {
+        "fn": "Economic Census Info",
+        "hasEmail": "mailto:econ.dissemination@census.gov"
+      },
+      "identifier": "http://api.census.gov/data/id/ASMIndustry",
+      "keyword": [
+        "census"
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "modified": "2018-06-29",
+      "programCode": [
+        "006:007"
+      ],
+      "references": [
+        "http://www.census.gov/developers/"
+      ],
+      "spatial": "United States",
+      "publisher": {
+        "@type": "org:Organization",
+        "name": "U.S. Census Bureau",
+        "subOrganizationOf": {
+             "@type": "org:Organization",
+             "name": "U.S. Department Of Commerce",
+             "subOrganizationOf": {
+                 "@type": "org:Organization",
+                 "name": "U.S. Government"
+             }
+         }
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+row,unit,mode,draws,max_abs_dev,max_abs_dev_draw,max_rel_dev,max_rel_dev_draw,central_observable,central_target,central_rel_dev,cap_binds_draws,verdict,tolerance,seed,git
+nonfab.licensed.share_fill,M H100e a quarter at 2027Q1,output,1000,5.55112e-17,75,3.35025e-16,410,0.12,0.12,1.15648e-16,,PASS,1e-09,1,b1412116
+nonfab.licensed.share_ration,M H100e a quarter at 2027Q1,output,1000,1.04083e-17,926,3.9315e-16,926,0.009,0.009,0,,PASS,1e-09,1,b1412116
+nonfab.licensed.share,M H100e a quarter at 2027Q1,output,1000,2.77556e-17,88,4.14991e-16,599,0.009,0.009,0,,PASS,1e-09,1,b1412116
+nonfab.smuggled.share,M H100e a quarter at 2027Q1,output,1000,5.55112e-17,327,3.56178e-16,753,0.09,0.09,0,,PASS,1e-09,1,b1412116
+nonfab.rented.share,M H100e a quarter at 2027Q1,output,1000,1.11022e-16,747,3.76072e-16,747,0.165,0.165,0,,PASS,1e-09,1,b1412116
+nonfab.stockpile.share,M H100e a quarter at 2027Q1,output,1000,2.77556e-17,203,4.12642e-16,676,0.03,0.03,1.15648e-16,,PASS,1e-09,1,b1412116
+nonfab.compliant.share,M H100e a quarter at 2027Q1,output,1000,4.16334e-17,170,3.59383e-16,690,0.075,0.075,0,,PASS,1e-09,1,b1412116
+concession.licensed_add_fill,M H100e a quarter added once ramped,output,1000,8.32667e-17,660,3.50216e-14,495,0.03,0.03,-4.62593e-16,,PASS,1e-09,1,b1412116
+concession.licensed_add_ration,M H100e a quarter added once ramped,output,1000,1.38778e-17,75,8.61e-15,869,0.006,0.006,2.89121e-16,,PASS,1e-09,1,b1412116
+concession.licensed_add,M H100e a quarter added once ramped,output,1000,3.46945e-17,244,3.64082e-14,210,0.006,0.006,2.89121e-16,,PASS,1e-09,1,b1412116
+nonfab.licensed.cap,M H100e cumulative (fill state),output,1000,4.44089e-16,426,5.19337e-16,524,0.85,0.85,0,1001,PASS,1e-09,1,b1412116
+nonfab.licensed.share_fill,M H100e a quarter at 2027Q1,x_unit,1000,0.116105,739,0.628478,162,0.144,0.12,0.2,,rule before (drift shown),1e-09,1,b1412116
+nonfab.licensed.share_ration,M H100e a quarter at 2027Q1,x_unit,1000,0.0209876,643,0.628478,162,0.0108,0.009,0.2,,rule before (drift shown),1e-09,1,b1412116
+nonfab.licensed.share,M H100e a quarter at 2027Q1,x_unit,1000,0.0669064,974,0.628478,162,0.0108,0.009,0.2,,rule before (drift shown),1e-09,1,b1412116
+nonfab.smuggled.share,M H100e a quarter at 2027Q1,x_unit,1000,0.11107,568,0.628478,162,0.108,0.09,0.2,,rule before (drift shown),1e-09,1,b1412116
+nonfab.rented.share,M H100e a quarter at 2027Q1,x_unit,1000,0.205785,974,0.628478,162,0.198,0.165,0.2,,rule before (drift shown),1e-09,1,b1412116
+nonfab.stockpile.share,M H100e a quarter at 2027Q1,x_unit,1000,0.0618658,57,0.628478,162,0.036,0.03,0.2,,rule before (drift shown),1e-09,1,b1412116
+nonfab.compliant.share,M H100e a quarter at 2027Q1,x_unit,1000,0.091354,980,0.628478,162,0.09,0.075,0.2,,rule before (drift shown),1e-09,1,b1412116
+concession.licensed_add_fill,M H100e a quarter added once ramped,x_unit,1000,0.0496232,568,0.628478,162,0.036,0.03,0.2,,rule before (drift shown),1e-09,1,b1412116
+concession.licensed_add_ration,M H100e a quarter added once ramped,x_unit,1000,0.00931276,162,0.628478,162,0.0072,0.006,0.2,,rule before (drift shown),1e-09,1,b1412116
+concession.licensed_add,M H100e a quarter added once ramped,x_unit,1000,0.00938888,419,0.628478,162,0.0072,0.006,0.2,,rule before (drift shown),1e-09,1,b1412116
+nonfab.licensed.cap,M H100e cumulative (fill state),x_unit,1000,0.56023,602,0.628478,162,1.02,0.85,0.2,1001,rule before (drift shown),1e-09,1,b1412116

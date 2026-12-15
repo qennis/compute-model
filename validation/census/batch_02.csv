@@ -1,0 +1,379 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B12-071","read by a derivation","B12","","etch.sic_ring.dom_share0","0|0.05|0.18","0.0","0.05","0.18","share","2022","","","","C","","","T-f1ecb7eb71","Zhicheng reply to SZSE inquiry 2023-11","","","","","",""
+"B12-079","read by a derivation","B12","","stock.cover_months","6|12|24","6.0","12.0","24.0","months of gross failures","2025","","","","A","","","T-a99aeae6e1","B5 (CXMT prospectus)","","","","","",""
+"B13b_subsystems-012.2","read by a derivation","B13b","scanner / immersion hood and water system","china_recal","0.5|0.8|1.0","0.5","0.8","1.0","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. CTS 2026 p.66 (local): the hood 'must eliminate bubbles, escaped droplets, contamination, thermal non-uniformity, and wafer-edge defects'","","","","","",""
+"B13c-024","read by a derivation","B13c","","svc.scanner.calibration.node_x","2.3|8.9|109","2.3","8.9","109.0","multiple","2026-10-14","","","","C","","","T-2b71f5cda2","Q2 node_factor.csv overlay RSS: SMIC N+2 vs 16/14 nm 8.9; vs 28 nm 109 (26-527); CXMT vs 28 nm 4.2","","","","","",""
+"B17-040","read by a derivation","B17","","scenario.service_denial.aligned","0|0|0.5","0.0","0.0","0.5","share","2023-2026","","","","B","","","T-d0866276a6","This note sections 3-4","","","","","",""
+"B21-041","read by a derivation","B21","","hbm_bond.A_rel_start","0.02|0.1|0.3","0.02","0.1","0.3","multiple of baseline tool imports","2026-07","","","","C","","","T-56470737d6","Hana 2026-07 (B): PrecixioNext attempting TC-NCF volume production; no confirmed CXMT adoption","","","","","",""
+"B3-007","read by a derivation","B3","","retal.R1.depth","0.25|0.5|0.8","0.25","0.5","0.8","share","2026-10-12","","","","A","","","T-2f02b4e6b0","Measured: magnets Q2 2025 quarter average -53% (monthly trough -75% world, -93% US; GACC in trade_data/out). Graphite -77% trough, about -60% over the first three months (customs via Bloomberg, extract). Tungsten -30% to -42% sustained (SMM, extract). Gallium -100% for two months, -54% over the following year (gallium project)","","","","","",""
+"B4-012","read by a derivation","B4","","west.germanium.stock_months","1|2|8","1.0","2.0","8.0","months","2026-02","","","","C","","","T-e21b1f9be6","USGS MCS 2026 germanium: FY2025 plan lists 5,000 kg of potential stockpile disposals (opened)","","","","","",""
+"B6-015","read by a derivation","B6","","mem.cap.cover_inference","0.3|0.6|0.85","0.3","0.6","0.85","","2026-06-24","","","","C","","","T-701bb707f9","Huawei keynote (primary, opened): prefill and recommendation have 'lower demand for memory access bandwidth', decode needs HBM; Huawei/China Mobile Hubei UCM test 24 Jun 2026 (opened): TPS +56-372% from KV-cache offload; arXiv 2608.13868 (opened); CXL papers (snippets)","","","","","",""
+"B9-004","read by a derivation","B9","","conv.import_share","0|1.0|4","0.0","1.0","4.0","multiple of baseline chip output","2026","","","","B","","","T-85a80b0f01","nonfab.md; H200 licences up to about 750k chips unshipped (Reuters/TNW/Bloomberg Law snippets)","","","","","",""
+"Q2-OPSWEEP-001","read by a derivation","Q2","SMIC N+2 / 1.75","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-002","read by a derivation","Q2","SMIC N+2 / 2.0","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-003","read by a derivation","Q2","SMIC N+2 / 2.5","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-004","read by a derivation","Q2","SMIC N+2 / 2.75","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-005","read by a derivation","Q2","SMIC N+2 / 3.0","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-006","read by a derivation","Q2","SMIC N+2 / 3.25","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-007","read by a derivation","Q2","SMIC N+2 / 3.5","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-008","read by a derivation","Q2","SMIC N+2 / 3.75","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-009","read by a derivation","Q2","SMIC N+2 / 4.0","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-010","read by a derivation","Q2","SMIC N+2 / 4.25","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-011","read by a derivation","Q2","SMIC N+2 / 4.5","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-012","read by a derivation","Q2","SMIC N+3 / 1.75","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-013","read by a derivation","Q2","SMIC N+3 / 2.0","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-014","read by a derivation","Q2","SMIC N+3 / 2.5","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-015","read by a derivation","Q2","SMIC N+3 / 2.75","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-016","read by a derivation","Q2","SMIC N+3 / 3.0","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-017","read by a derivation","Q2","SMIC N+3 / 3.25","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-018","read by a derivation","Q2","SMIC N+3 / 3.5","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-019","read by a derivation","Q2","SMIC N+3 / 3.75","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-020","read by a derivation","Q2","SMIC N+3 / 4.0","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-021","read by a derivation","Q2","SMIC N+3 / 4.25","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q2-OPSWEEP-022","read by a derivation","Q2","SMIC N+3 / 4.5","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-cc956bba3b","Q2 yield-curve model output: overlay D50 against SMIC's operating point","","research/Q2/curves/operating_point_sweep.csv","","","",""
+"Q3-D-092","cited by a handoff keep row","Q3","whole_tools / all_tools","TI bought Qimonda's 300mm tool set from the Sandston/Henrico, Virginia DRAM fab out of bankruptcy for US$172.5m (offer Aug 2009, court auction 23 Sep 2009, booked in 4Q09 capex) and moved it into the new RFAB in Richardson, Texas (phase I opened 3Q09; tool move-in began at once); TI said on 25 Oct 2010 it 'soon will begin initial shipments' from RFAB. Whole-fab, cross-state transfer by the buyer using its own (new-build) shell; OEM-assisted. Speed: offer/close to first shipments about 14-16 months (5-6 quarters). Share moved: tool count not stated; RFAB phase II then added 'more than 100 new fab tools' (EE Times). DRAM-to-analog mismatch in node: moved tools were older DRAM-generation 300mm tools.","14-16","14.0","","16.0","months from tool purchase (Aug-Sep 2009) to first RFAB shipments (about Nov-Dec 2010)","2010-10","Importantly, we soon will begin initial shipments from RFAB, the world's first 300-millimeter manufacturing facility for analog semiconductors.","(English original)","2010-10-25 release, CEO quote; 2010-01-25 release capex bullet","C","Purchase offer 2009-08-21, auction 2009-09-23, capex in 4Q09; 'soon will begin initial shipments' on 2010-10-25 and EE Times 'initial production due by year's end' (2010-04-27) => first shipments Nov 2010-Jan 2011 => 14-16 months from auction. Exact first-shipment date not found (a TI Jan 2011 release was not located).","","S-48c919f593","TI 8-K news releases 2010-01-25 and 2010-10-25; EE Times 2010-04-27; Richmond BizSense 2009-08-21","https://investor.ti.com/node/8176/html","raw/sources/S-48c919f593","","exact","research agent's saved excerpt",""
+"Q3-I-049","cited by a handoff proposal","Q3","idle_unqualified / NEW_MULTI / all_tools","Average dwell time of capital in construction-in-progress (stock/flow: average CIP balance / annual transfers to fixed assets), a proxy for how long purchased tools sit before being accepted into production (idle kinds 1+2 combined). Nexchip equipment-only CIP: 8.2 / 2.5 / 3.8 months (2020/21/22). CXMT three lines (incl. buildings): 17.2 / 6.5 / 7.2 months (2023/24/25). SMIC consolidated (incl. fab shells): 23.5 / 21.2 months (2024/25). Hua Hong Semiconductor (incl. Fab 9 shell): 18.6 months (2025).","3.8","2.5","3.8","8.2","months (equipment-only CIP, Nexchip 2020-22); building-inclusive figures 6.5-23.5 months are upper bounds","2020-2025","(derivation; inputs quoted in the depends_on verdicts)","","work/scripts/VI_cip_dwell.py -> work/teamI/VI_cip_dwell.csv","C","dwell = ((CIP_open + CIP_close)/2) / transfers_to_fixed_assets_in_year. Nexchip (RMB bn, 在安装设备 only): 2020 (0.403+1.391)/2/1.316 = 0.68 yr; 2021 (1.391+3.329)/2/11.262 = 0.21 yr; 2022 (3.329+1.385)/2/7.463 = 0.32 yr. CXMT Ph1+Ph2+BJ (RMB bn): 2023 (26.37+51.14)/2/27.03 = 1.43 yr; 2024 (51.14+40.67)/2/84.11 = 0.55 yr; 2025 (40.67+21.54)/2/52.02 = 0.60 yr. SMIC (US$bn): 2024 (10.89+12.29)/2/5.92 = 1.96 yr; 2025 (12.29+13.19)/2/7.20 = 1.77 yr. Hua Hong: 2025 (1.89+2.08)/2/1.28 = 1.55 yr. Caveats: steady-state assumption fails in ramp years; CIP mixes kind 1 (awaiting install) and kind 2 (installed, not accepted) and, except Nexchip, buildings; transfers are value-weighted, so scanners dominate.","","T-252473a5e7","Derived from Nexchip STAR prospectus (I2-001), CXMT prospectus and audited statements (I3-001, I3-017), SMIC 2025 annual results (I3-006), Hua Hong 2025 annual report (I3-011)","see depends_on","","","not checkable","none",""
+"Q4-1-032","cited by a handoff proposal","Q4","ascend_output / Ascend 910B and 910C combined / domestic","Huawei deliveries of 910B + 910C planned for 2025: over 800,000 (WSJ, relayed by TrendForce June 2025). A plan, as of mid-2025","800000","800000.0","800000.0","","910B+910C chips, 2025 plan (over)","2025 (reported 2025-06)","Huawei is set to deliver over 800,000 Ascend 910B and 910C chips this year to clients like state telecom firms and ByteDance","","","C","WSJ >800k (plan, mid-2025) vs Epoch 800k (200k 910B + 600k 910C, dataset) vs IDC 812k (shipments, relay): the three numbers agree; Epoch's rows are a synthesis of analyst estimates and likely include this WSJ figure as an input, so these are not three independent confirmations. Bloomberg (Sep 2025, R1-023) implies ~300k 910C in 2025 plus 910B.","","S-20362b6114","TrendForce News relaying WSJ: 'Huawei Advances, but U.S. Reportedly States China's Advanced Chip Output Limited to 200K'","https://www.trendforce.com/news/2025/06/05/news-huawei-advances-but-u-s-reportedly-states-chinas-advanced-chip-output-limited-to-200k-amid-controls/","raw/sources/S-20362b6114","build/source_text/S-20362b6114-de15ca5b53-v3.txt","exact","archived source (live capture)"," make only around 200,000 high-end chips, according to  Bloomberg . 
+ Bloomberg, citing Lutnick, sees this as clear evidence that export curbs are slowing China’s tech progress. Lutnick estimates China can produce only about 200,000 advanced chips, such as those used in AI training or smartphones—far below its actual demand. 
+ China’s ability to produce such chips has been hotly debated, especially since Huawei launched a 7nm chip-powered smartphone in 2023, as noted by Bloomberg.  Wall Street Journal  indicates that Huawei now prepares to test its most advanced AI chip, the Ascend 910D, with samples expected as early as late May. 
+ Interestingly enough, the Wall Street Journal reports that Huawei is set to deliver over 800,000 Ascend 910B and 910C chips this year to clients like state telecom firms and ByteDance—far surpassing Lutnick’s 200,000-chip estimate. 
+ TrendForce: China’s Local Chipmakers May Reach 40% Share 
+ According to  TrendForce , in the face of geopolitical pressure and supply chain restructuring, Chinese chipmakers such as Huawei and Cambricon—and in-house ASIC efforts by major CSPs—are becoming increasingly vital. 
+ Notably, TrendForce observes that in China, the AI server market is adjusting to new US export controls introduced in April 2025, which are expected to reduce the share of imported chips (e.g., from NVIDIA and AMD) from 63% in 2024 to around 42% in 2025. 
+ Meanwhile, domestic Chinese chipmakers—such as Huawei—are projected to boost their market share to 40%, nearly on "
+"Q4-2-046","cited by a handoff proposal","Q4","owner_capex / mixed (not stated) / mixed","China Mobile intelligent-computing total scale 112,700 PFLOPS (FP16) at H1 2026 under its '4+N+31+X' compute infrastructure; in-network resource utilisation 'above 90%'; H1 2026 intelligent-computing services revenue RMB 5.3bn (+130.1% YoY)","112.7","","112.7","","EFLOPS FP16 (112,700 PFLOPS), H1 2026","2026-06-30 (interim results announced 2026-08-13)","中国移动系统构建“4+N+31+X”算力基础设施，智算总规模达112,700PFLOPS（FP16），在网资源使用率超90%。","China Mobile has built a '4+N+31+X' compute infrastructure; total intelligent-computing scale reaches 112,700 PFLOPS (FP16); in-network resource utilisation exceeds 90%.","paragraph 3","B","112,700 PFLOPS = 112.7 EFLOPS. Share of MIIT national intelligent compute at mid-2026 (2,185 EFLOPS, B7): 112.7/2,185 = 5.2%. Revenue check: RMB 5.3bn / 112.7 EFLOPS = RMB 47k per PFLOPS-half-year; at 0.4 PF per card = ~RMB 19k per card-half-year, vs retail rental of RMB 40-80k per month for an 8-card server (SMM, R3-028) = RMB 5-10k per card-month, i.e. RMB 30-60k per card-half-year at full use: revenue is consistent with ~30-60% paid use of owned capacity (derived, C).","","S-8f328c8beb","中国移动公布2026年中期业绩 算力服务增势强劲 (科技日报)","https://www.stdaily.com/web/gdxw/2026-08/14/content_563918.html","raw/sources/S-8f328c8beb","build/source_text/S-8f328c8beb-41f792f36a-v3.txt","exact","archived source (live capture)","              滚动  >
+正文
+                 
+ 
+ 
+ 
+                            中国移动公布2026年中期业绩  算力服务增势强劲
+                         
+ 
+                         2026-08-14 15:06:00
+									 来源: 
+ 
+										科技日报
+									 
+ 点击数： 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 科技日报记者 杨雪 8月13日，中国移动公布中期业绩。2026年上半年，其营运收入达到人民币5,380亿元，同比下降1.1%，同口径实现正增长。其中，主营业务收入达到人民币4,527亿元，同比下降3.1%；其他业务收入为人民币854亿元，同比增长11.2%。算力服务、智能服务收入占主营业务收入比达到22.6%，同比提升2.2个百分点。 中国移动着力构筑算力服务体系坚实底座，坚持做强移动云品牌、做大智算业务规模，上半年算力服务收入达到人民币529亿元，同比增长14.0%。移动云影响力进一步提升，公有云收入规模首次进入国内业界前三。数据中心收入人民币190亿元，同比增长13.2%，其中AIDC（智算中心）收入同比增长486.1%，敏捷交付、算电协同、高阶运维等核心服务能力显著增强。智算服务收入人民币53亿元、增速达130.1%，贡献算力服务收入增量的46.1%。云算应用收入同比增长5.9%，其中移动云盘收入同比增长14.1%。 据悉，中国移动系统构建“4+N+31+X”算力基础设施，智算总规模达112,700PFLOPS（FP16），在网资源使用率超90%。算间平均时延降至12ms以下，同比降低5.5%，三级算力时延圈进一步强化；算网大脑全面落地国家级、枢纽级、区域级算力平台。 中国移动表示，2026年上半年，面对错综复杂的外部环境和诸多压力挑战，公司主动识变应变求变，锚定“世界一流科技服务企业”愿景，深入实施“网络强基 全栈创新”战略，全力做强做优做大通信服务、算力服务、智能服务，各项工作取得积极成效，经营发展彰显韧性。 
+ 
+ 责任编辑：陈可轩 
+ 
+ 
+ 相关稿件： 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 网友评论 
+ 
+ 
+ 
+ 评论 
+ 
+ 最热评论 
+ 
+ 
+ 
+ 没有更多评论了 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+							热点
+						 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+							研究团队在量子声学领域取得重大实验进展
+						 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+							培育新质生产力在行动丨车间矿井变身前沿技术实战试验场
+						 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+							矢志航天映苍穹——追忆中国科学院院士杨嘉墀
+						 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+							敞开式阳极焙烧炉深度节能减排综合技术落地
+						 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+							封面新闻
+						 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+									封面新闻丨第40个教师节，致敬这些良师益友
+								 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+									亮点纷呈  氛围感拉满！2024年国家网络安全宣"
+"Q4-2-047","cited by a handoff proposal","Q4","idle_capacity / mixed","CAICT card-hour reconstruction: 3.8bn card-hours (2025) / 8,760 h = ~434k card-equivalents in the measured pool (H1 2024: 1.7bn / 4,392 h = ~387k); this is ~9-20% of the stock, so the 30-37% utilisation figure applies to a subset pool, not the whole stock","434000","387000.0","434000.0","434000.0","card-equivalents in CAICT measured pool","2025","","","","C","3.8e9 / 8760 = 433,790; H1 2024 1.7e9/4392 = 387,067. Share of stock: 434k / 2.2M H100e (MIIT-implied) = 19.8%; 434k / 3-5M cards = 8.7-14.5%. See work/r2/reconcile_output.txt.","","","","","","","","",""
+"Q4-3-001","cited by a handoff proposal","Q4","physical_failure / H100 80GB (Meta Grand Teton, 16,384 GPUs) / n/a","Unexpected job interruptions in a 54-day pre-training snapshot of Llama 3 405B: 419 (of 466 total incl. 47 planned). GPU-category: Faulty GPU 148, HBM3 72, SRAM 19, system processor 6, thermal 6. Interruptions, not replacements.","0.0227","0.0227","0.0227","0.0259","GPU+HBM3 interruptions per GPU per quarter (low=Faulty GPU+HBM3 only; high=all five GPU-category rows)","2024 H1 (54-day snapshot; dates not stated)","During a 54-day snapshot period of pre-training, we experienced a total of 466 job interruptions.","(English original) Table 5: Faulty GPU 148 (30.1%), GPU HBM3 Memory 72 (17.2%), GPU SRAM Memory 19 (4.5%), GPU System Processor 6, GPU Thermal Interface + Sensor 6; GPU issues 58.7% of unexpected issues.","Table 5","A","(148+72)=220 interruptions / 16,384 GPUs = 0.01343 per GPU in 54 days; x (91.25/54)=1.690 -> 0.0227 per GPU-quarter (=9.1%/yr, matches DCD). All five GPU rows: 251/16384 x 1.690 = 0.0259. Table percentages are as printed (148 is 30.1% of the paper's own denominator, not of 419).","","S-5fc1141a38","The Llama 3 Herd of Models, Sec 3.3.4 and Table 5","https://arxiv.org/html/2407.21783","raw/sources/S-5fc1141a38","build/source_text/S-5fc1141a38-9b908005a5-v3.txt","exact","archived source (live capture)","
+ 
+ 3.3.4  Reliability and Operational Challenges 
+ 
+ The complexity and potential failure scenarios of 16K GPU training surpass those of much larger CPU clusters that we have operated. Moreover, the synchronous nature of training makes it less fault-tolerant—a single GPU failure may require a restart of the entire job. Despite these challenges, for Llama 3, we achieved higher than 90% effective training time while supporting automated cluster maintenance, such as firmware and Linux kernel upgrades  ( Vigraham and Leonhardi, 2024 ) , which resulted in at least one training interruption daily. The effective training time measures the time spent on useful training over the elapsed time. 
+ 
+ 
+ During a 54-day snapshot period of pre-training, we experienced a total of 466 job interruptions. Of these, 47 were planned interruptions due to automated maintenance operations such as firmware upgrades or operator-initiated operations like configuration or dataset updates. The remaining 419 were unexpected interruptions, which are classified in Table  5 .
+Approximately 78% of the unexpected interruptions are attributed to confirmed hardware issues, such as GPU or host component failures, or suspected hardware-related issues like silent data corruption and unplanned individual host maintenance events. GPU issues are the largest category, accounting for 58.7% of all unexpected issues. Despite the large number of failures, significant manual intervention was required only three times dur"
+"Q4-3-006","cited by a handoff keep row; cited by a handoff proposal","Q4","scarcity_keep / NVIDIA P4, P40, V100, T4, A100 (cloud instance families GN6/GN6S, GN8, GN10X/GN10Xp, GN7, GT4) / licensed","Instance families still listed for sale on 2026-04-02: GN6/GN6S (P4), GN8 (P40), GN10X (V100) as '在售'; GN10Xp (V100), GN7 (T4), GT4 (A100) as '主售' (main sale). No retirement notice on the page.","","","","","qualitative: Pascal/Volta families still sold (chips launched 2016-2017, ~38-40 quarters before the page date)","2026-04-02","在售 GI3X NVIDIA T4 ... GN10X NVIDIA V100 ... GN8 NVIDIA P40 广州、上海、北京、成都、重庆、中国香港、硅谷 GN6 GN6S NVIDIA P4","On sale: GI3X (T4), GN10X (V100), GN8 (P40; Guangzhou, Shanghai, Beijing, Chengdu, Chongqing, Hong Kong, Silicon Valley), GN6/GN6S (P4)","计算型实例总览","A","Chip launch: P40 and P4 Sept 2016, V100 June 2017 (NVIDIA public launch dates; NOT opened by me). To 2026-04: P40/P4 9.5 years = 38 quarters; V100 8.8 years = 35 quarters. Instance GA dates are later than chip launch; not found.","","S-c6dc6c6914","腾讯云 GPU 云服务器 计算型实例 (product documentation)","https://cloud.tencent.com/document/product/560/19700","raw/sources/S-c6dc6c6914","build/source_text/S-c6dc6c6914-2f12aafbc0-v3.txt","fuzzy","research agent's saved excerpt",""
+"Q5-R1-013","cited by a handoff proposal","Q5","fold event / E09","Nvidia says US government gave green light to apply for H20 licences; sales to resume (reported 15 Jul 2025; announcement 14 Jul per recall)","2025-07-14","","","","date","2025-07-15","Nvidia says it's getting the green light from the U.S. government to apply for an export license for H20 chips.","","","C","","","S-d27312e70a","Nvidia Just Got Incredible News About China (Motley Fool, 15 Jul 2025)","https://www.fool.com/investing/2025/07/15/nvidia-just-got-incredible-news-about-china-that-c","raw/sources/S-d27312e70a","build/source_text/S-d27312e70a-4f1a735f3d-v3.txt","exact","archived source (live capture)","ns Your Privacy Choices Previous ticker arrow Arrow up S&P 500 7,744.06 +0.3% +25.12 Arrow up DJI 52,177.69 +1.1% +556.21 Arrow up NASDAQ 26,713.03 +0.1% +20.16 Arrow up Bitcoin $81,945.00 +1.3% +$1,085.56 Arrow down SPCX $148.62 -2.3% -$3.54 Arrow down AAPL $342.00 -0.3% -$0.96 Arrow up AMZN $254.76 +0.3% +$0.68 Arrow up GOOG $344.91 +0.4% +$1.26 Arrow down META $736.72 -0.1% -$0.82 Arrow up MSFT $539.44 +1.1% +$5.75 Arrow down NVDA $217.23 -1.8% -$4.07 Arrow down TSLA $362.44 -1.3% -$4.72 Next ticker arrow Nvidia Just Got Incredible News About China That Could Cause The Stock to Skyrocket By   Keithen Drury   –   Jul 15, 2025 at 12:15PM EST + Fool.com on Share Summarize with AI Key Points Nvidia says it's getting the green light from the U.S. government to apply for an export license for H20 chips. The loss of H20 chips put a dent in Nvidia's financials. 
+"
+"Q5-R2-066","cited by a handoff proposal","Q5","legal: licensing policy / HSUB","Reuters: the House substitute dropped the policy of denial for servicing licences (intentional narrowing, not a drafting omission)","n/a","","","","","2026-04-16","It also requires licenses for servicing equipment in covered facilities, another controversial provision for foreign firms, although applications will no longer face a policy of denial.","","para. 11","C","","","S-bcc1cda82b","Reuters via MarketScreener: U.S. lawmakers scale back bill targeting Chinese chipmaking","https://www.marketscreener.com/news/u-s-lawmakers-scale-back-bill-targeting-chinese-chipmaking-ce7e50ddd18ef32d","raw/sources/S-bcc1cda82b","","not checkable","none",""
+"Q6-3-020","cited by a handoff proposal","Q6","seizure / smuggled","total BIS monetary penalties: $16M (2024), $324M (2025), 2026 administrative penalties already double 2025 by mid-July","324","16.0","324.0","648.0","USD million (2025; 2024; 2026 administrative >= 2x of 2025 as of 14 Jul 2026)","2024-2026-07","From 2024 to 2025, the total monetary penalties imposed by BIS increased more than 18-fold, from $16 million in 2024 to $324 million in 2025. And, in 2026, we have already doubled the amount of administrative penalties imposed compared to 2025.","","","A","324/16 = 20x (BIS says 'more than 18-fold'). High 648 = 2 x 324 (my reading of 'doubled the amount of administrative penalties'; may not equal total penalties).","","S-09c237b887","Kessler, As Prepared for Delivery, HFAC 'FY27 BIS Budget: the AI Arms Race and the ICTS Office'","https://docs.house.gov/meetings/FA/FA00/20260714/119444/HHRG-119-FA00-Wstate-KesslerJ-20260714.pdf","raw/sources/S-09c237b887","build/source_text/S-09c237b887-a96f878076-v3.txt","exact","research agent's saved excerpt","***As Prepared for Delivery*** 
+Bureau of Industry and Security 
+Under Secretary of Commerce for Industry and Security Jeffrey I. Kessler 
+House Foreign Affairs Committee 
+“FY27 BIS Budget: the AI  Arms Race and the ICTS Office” 
+July 14, 2026 
+ 
+Chairman Mast, Ranking Member Meeks, and distinguished Members of the House 
+Foreign Affairs Committee, thank you for inviting me to testify on the Fiscal Year (FY) 2027 
+President’s Budget request for the Department of Commerce’s Bureau of Industry and Security 
+(BIS).   
+ 
+BIS’s mission is to safeguard the crown jewels of the American economy: our critical 
+technology and supply chains.  Under the leadership of President Trump and Secretary Lutnick, 
+BIS is fulfilling this mission more strongly than ever.   
+ 
+Consider the enforcement of our export laws.  Before the Trump Administration, 
+penalties for export violations were anemic.  Licenses were being rubber-stamped, even for 
+sensitive technologies and Entity Listed companies. Too many in the business community 
+viewed export controls as a cost of doing business – not a reason to change behavior.   
+ 
+All of that has changed dramatically under this Administration.  From 2024 to 2025, the 
+"
+"Q7-A-087","cited by a handoff proposal","Q7","vendor_mix / TONGFU / Planned equipment for Tongfu's 2026 four-project placement (memory, automotive, wafer-level, HPC/comms packaging): foreign-brand share by value","Planned (not installed) equipment purchases across all four placement projects: foreign-brand equipment RMB 2.397bn = 75.95% of total planned equipment (implied total about RMB 3.16bn). Filing says 'part of key equipment involves foreign brands' and lists countries; no split by tool type or by project.","75.95","","75.95","","% of planned equipment value that is foreign-brand (JP/US/SG/TW/KR)","2026-07 (registration draft of prospectus)","本次募投项目主要境外品牌设备所涉及的国家和地区有日本、美国、新加坡、中国台湾、韩国，对应的募投项目设备金额为 23.97 亿元，占本次募投项目拟购置设备总额的比例为 75.95%","The main foreign-brand equipment in this placement's projects comes from Japan, the US, Singapore, Taiwan and Korea; the corresponding project equipment value is RMB 2.397bn, 75.95% of total planned equipment.","PDF p.7 (prospectus p.1-1-6), risk factor (四); also p.104","A","implied total = 23.97 / 0.7595 = RMB 3.156bn; non-foreign remainder 24.05% (about RMB 0.76bn), which the filing does not label as domestic","","S-68d4396aa4","通富微电子股份有限公司 2026年度向特定对象发行A股股票募集说明书（注册稿）","https://pdf.dfcfw.com/pdf/H2_AN202607031826702614_1.pdf","raw/sources/S-68d4396aa4","build/source_text/S-68d4396aa4-c45b17f1fd-v3.txt","exact","research agent's saved excerpt"," 
+ 
+股票简称：通富微电                                  股票代码：002156 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+通富微电子股份有限公司 
+2026 年度向特定对象发行 A 股股票 
+募集说明书 
+（注册稿） 
+ 
+ 
+ 
+保荐人（主承销商） 
+ 
+（中国（上海）自由贸易试验区商城路 618 号） 
+二〇二六年七月 
+
+通富微电子股份有限公司                                               募集说明书 
+1-1-1 
+声  明 
+本公司及全体董事、 高级管理人员承诺募集说明书及其他信息披露资料不存
+在任何虚假记载、 误导性陈述或重大遗漏， 并对其真实性、 准确性及完整性承担
+相应的法律责任。 
+公司负责人、 主管会计工作负责人及会计机构负责人保证募集说明书中财务
+会计资料真实、准确、完整。 
+中国证监会、 深圳证券交易所对本次发行所作的任何决定或意见， 均不表明
+其对申请文件及所披露信息的真实性、 准确性、 完整性作出保证， 也不表明其对
+发行人的盈利能力、 投资价值或者对投资者的收益作出实质性判断或保证。 任何
+与之相反的声明均属虚假不实陈述。 
+根据《证券法》的规定，证券依法发行后，发行人经营与收益的变化，由发
+行人自行负责。 投资者自主判断发行人的投资价值， 自主作出投资决策， 自行承
+担证券依法发行后因发行人经营与收益变化或者证券价格变动引致的投资风险。 
+本募集说明书是本公司对本次向特定对象发行股票并上市的说明， 任何与之
+相反的声明均属不实陈述。 
+投资者如有任何疑问， 应咨询自己的股票经纪人、 律师、 专业会计师或其他
+专业顾问。 
+通富微电子股份有限公司                                               募集说明书 
+1-1-2 
+重大事项提示 
+公司特别提醒投资者注意下列重大事项或风险因素， 并认真阅读本募集说明
+书相关章节。 
+一、本次向特定对象发行股票情况 
+1、 本次向特定对象发行股票方案已经公司第八届董事会第十六次会议、2026
+年第一次临时股东会审议通过，本次募集资金调整方案已经公司第八届董事会第
+十八次会议审议通过。本次发行方案已经深圳证券交易所审核通过并经中国证监
+会注册。 
+2、本次发行对象为不超过 35 名符合中国证监会规定条件的特定对象， 包括
+证券投资基金管理公司、证券公司、信托公司、财务公司、资产管理公司、保险
+机构投资者、 合格境外机构投资者、 其他境内法人投资者、 自然人或其他合格投
+资者。证券投资基金管理公"
+"Q7-C-077","cited by a handoff proposal","Q7","ramp_rate / CXMT_HF / front-end DRAM wafer fab equipment (CXMT existing lines; generation platforms)","Domestic-equipment share at CXMT: existing lines 40-50% (reported mid-2026, 'industry-chain people'); CXMT's 4th-generation process platform 'once' below 20%, new-generation platform expected above 40%. Basis (count vs value) not stated. Also: CXMT resumed tendering Q2 2026 for 50-60k wpm of new 12-inch capacity, equipment budget RMB 35-43bn","45","40.0","45.0","50.0","% domestic equipment share (existing CXMT lines)","2026-08","产业链人士透露，长鑫科技现有生产线的国产设备占比已达40%至50%","People in the supply chain say domestic equipment already accounts for 40-50% of CXMT's existing production lines","paragraphs 7-8","C","","","S-7c1ce924bf","韩国半导体设备商在华营收跌逾40% 中企设备自给率升破五成 (香港01)","https://global.hk01.com/即时中国/60382475/韩国半导体设备商在华营收跌逾40-中企设备自给率升破五成","raw/sources/S-7c1ce924bf","build/source_text/S-7c1ce924bf-c3cc803e9c-v3.txt","exact","archived source (live capture)","，部分制程设备自给率已达五成以上。 韩媒《Global Economic》报道，根据韩国金融监督院电子公示系统公布的2025年财报数据，周星工程2025年中国市场营收由2024年的3464亿韩元（约19.6亿港元），降至1997亿韩元（约11.3亿港元），同比减少42.3%。比思科同期中国市场营收则由1716亿韩元（约9.7亿港元）降至921亿韩元（约5.2亿港元），跌幅达46.3%。 《Global Economic》指出，两家公司此前受惠于大陆记忆体芯片企业大规模扩产，取得大量设备订单。其中，周星工程2024年超过八成营收来自中国市场，对内地客户依赖程度较高。 长鑫科技（CXMT）。（财联社） 尤金投资证券高级研究员孙仁俊分析，周星工程业绩下滑的一项主要原因，是中国记忆体芯片企业长鑫科技去年出现设备投资空档。不过，另一项更长期的变数，是中国本土半导体设备企业正加快进入芯片生产线。 孙仁俊指出，北方华创、中微公司在沉积设备领域的技术水平正逐步提升。虽然周星工程的原子层沉积设备（ALD）短期内仍难以被完全取代，但双方技术差距正在缩小。 比思科受到的影响则更为明显，其主力产品光刻胶去除设备正受到中国本土企业替代。报道引述《路透社》及IDC数据指出，中国在光刻胶去除及清洗环节的设备自给率目前已达五成左右。 进入2026年后，长鑫科技于第二季重新启动设备招标，全年预计新增5万至6万片12吋晶圆月产能，设备采购规模预计达350亿至430亿元人民币。长鑫三期产线设备安装亦已全面启动，预计今年底投产。 不过，即使中国芯片企业重新进入扩产周期，海外设备商能否重新取得过去的市场份额仍存在变数。产业链人士透露，长鑫科技现有生产线的国产设备占比已达40%至50%，长江存储武汉三期厂的国产设备占比更超过一半。 图为长江存储（YMTC）芯片宣传照。（YMTC） 若按照不同制程环节划分，目前中国在化学机械研磨（CMP）及清洗设备方面的国产化程度最高，刻蚀及薄膜沉积设备亦正快速提升，而量测检测及涂胶显影设备仍有较大的国产替代空间。 报道指出，长鑫科技第四代工艺平台的国产设备占比一度不足两成，但新一代平台预计将突破四成。长江存储武汉三期则在刻蚀、沉积及检测等核心工序进一步提高国产设备使用比例，国产化率超过六成。 相关趋势亦开始影响日本半导体设备企业。《日经亚洲》报道，2025财年东京电子、SCREEN等五家日本主要半导体设备企业在中国市场的销售额合计约1.47万亿日圆，同比减少12%；其中三家前道设备企业对华销售额更下跌约20%。 报道认为，从韩国设备商在华营收大幅下降，到日本设备企业对华销售同步收缩，再到长鑫科技及长江存储持续提高国产设备比例，中国半导体设备国产替代已逐渐由个别制程环节扩展至更多核心工序，海外设备企业未来在中国市场面对的竞争压力可能进一步增加。 台积电断供逼华为另辟战线　升腾950突围：5至10年缩小中美差距 台韩科技宿敌残酷共生　美媒：台湾成韩国“通往美国的走廊” 日本垄断全球90%高端光刻胶市场　为何不敢断供中国？ 半导体 在Google
+追踪《香港01》 01线报 关于我们 01招聘 广告查询 01App 常见问题 联络我们 私隐声明 条款及细则 香港01有限公司版权所有 ©  2026"
+"W1-158","cited by a handoff proposal","Q1","stage metrology (encoders/interferometers)","Stability time scale of encoder position measurement system between recalibrations","position measurement device 'may remain stable for several days or even weeks'","3.0","","21.0","days","2015-06-18 (published; priority 2012-06-15)","the position measurement device may remain stable for several days or even weeks","","Description","C","'several days or even weeks' read as 3-21 days (my reading; not stated numerically). No tolerance stated in the patent. Illustrative implied bound only: if the encoder-related error allowance were the whole NXT:2100i matched overlay budget of 1.3 nm (W1R3-029, upper bound, not a real allocation), 1.3 nm / 21 d = 0.06 nm/day to 1.3 nm / 3 d = 0.43 nm/day. A realistic allocation of the budget to encoder drift would be smaller, so the true bound is lower.","","S-f26403bc8b","US20150168852A1 Positioning system, lithographic apparatus and device manufacturing method (ASML Netherlands BV; granted as US9383659B2)","https://patents.google.com/patent/US20150168852A1/en","raw/sources/S-f26403bc8b","build/source_text/S-f26403bc8b-042fe6539b-v3.txt","exact","archived source (live capture)"," or the  common frame   120  to the reference frame RF. The deformation would e.g. cause the gratings to displace in vertical (Z) direction, resulting in an erroneous position of the substrate relative to the projection system PS. 
+         In a similar manner, particular types of deformation sensors such as strain sensors are susceptible to deformation, resulting in a drift of the output signal. Therefore, such sensors need to be calibrated as well on a regular basis. Typically, the deformation or drifting of the position measurement device may take place at a comparatively large time scale whereas the deformation sensors only remain stable at a comparatively small time scale. For example, the position measurement device may remain stable for several days or even weeks, whereas a drift of the output signal of a strain sensor such as a FBG may need to be calibrated every 5 min or less. 
+         In accordance with an embodiment of the present invention, use is made of this difference in time scale. 
+         In the embodiment as shown, the redundant set of position signals may be used to determine or estimate a deformation of the object table. This can be explained as follows: 
+         Assuming the position measurement device (e.g. an encoder based measurement system as schematically depicted in  FIG. 2 ) which is in a calibrated state. When, in such a calibrated state, a redundant set of position signals is available, this redundant set of signals may re"
+"W4-023","read by a derivation","Q1","whole tool","EOTS (independent PAS 5500/5000/2500 second-source until acquired by ASML 2023): repair/rebuild of modules, average turnaround 3-4 weeks including tool qualification; 8000 parts stocked; core-exchange","3-4","3.0","","4.0","weeks per repair (average, diagnostics to final tool qualification)","2026 (accessed 2026-10-14; post-acquisition site)","Repairs average 3-4 weeks for diagnostics, repairs, bench tests, and final tool qualification.","","page body paragraphs 2-3","C","","","S-2fe8eec2bd","Parts - EO Technical Solutions","https://eotechnical.com/parts/","raw/sources/S-2fe8eec2bd","build/source_text/S-2fe8eec2bd-0baf492f45-v3.txt","exact","archived source (live capture)"," 
+ 
+ 
+ Equipment 
+ 
+ Learn About Our Equipment 
+ 
+ 
+ Service & Training 
+ Contact 
+ Log In 
+   
+ 
+ 
+ 
+ 
+ 
+ Select Page 
+ 
+ 
+     
+   
+ 
+ 
+ 
+   
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Parts 
+ EOTS is the leader in second source parts for the ASML PAS5500, PAS5000, & PAS2500 Series equipment. The three transaction types that we offer are Repair, Exchange, and Sale. EOTS is primarily a repair / rebuild center that focuses heavily on comprehensive rebuild solutions. Our exclusive ability to test rebuilt parts in PAS5500 steppers & scannners provides additional assurances to Semiconductor Fabs with tight QC standards and high uptime expectations. Repairs average 3-4 weeks for diagnostics, repairs, bench tests, and final tool qualification. 
+ Can’t wait for a repair? EOTS has developed a core exchange program for customers who are tool down.With nearly 30% of our orders being NFO or Counter-to-Counter, we’ve stocked 8000 parts to provide same day shipments for both domestic and international customers. 
+ The third transaction type is a “sale”, this means a core exchange is not required. Some PAS5500 parts such as lasers, motors, bearings, cables do not require an exchange as we supply them new.  Many PAS2500 & PAS5000 parts do not require a core exchange because of the recent purchase of new OEM-stock from Boston semiconductor. If you need a part that doesn’t fall into those categories and a core exchange isn’t possible, we ca"

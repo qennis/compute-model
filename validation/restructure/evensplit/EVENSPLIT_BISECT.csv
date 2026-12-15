@@ -1,0 +1,9 @@
+step,commit,what,gap_max_rel,argmax_step,equal_through_step9,split_ge_whole,test_status_at_rtol_0.06,note
+1,7813b388,D-RS-B4A-05 applied (consistent default); bound set to 0.06,0.054317,32,True,True,green,re-run; the docstring quoted 5.43%
+2,77a0c153,merge int-b4a (b8b3248f: exact bars + REGRESSION BOUND label),0.054512,31,True,True,green,re-run; unchanged through 373529db 61b83cb8 4ca3efd7 26558c5c a4f5b07f add93e89
+3,04ac33e9,merge px2b: litho_cn.vintage 2021-24 and litho.N_W0 390 -> 383,0.057239,32,True,True,green,unchanged through 2d74d1ec b508c738 d50d77b1 bac6b2db 0309d4f0
+4,08122d65,merge f1rebase: non-fab block re-based (china.py; conv.output_mh100e_q / nonfab.x_unit_mh100e),0.059949,32,True,True,green,unchanged through 1e6e412f 62bf5547 ef917801 ed86d7de
+5,78f7f810,merge rrtriage-noE (first red),0.060702,31,True,True,red,unchanged through 8904cb49 and 42e3ce37
+5a,42e3ce37 + litho.resist.dom_start_yr 2027 (reverted alone),the moving row inside 78f7f810,0.059937,32,True,True,green,every other row changed in 78f7f810 reverted alone moves the gap by < 1e-4 (ally.leakage.JP 0.9: 0.060761; etch.dom_esc.jp_share 0.6; hbm_tsv.tau_D_rel 0.7; litho.resist.cover_scale 0.33; nonfab.rented.wind_q 1.04; west.gallium.resp_lag_q 12: 0.060702)
+6,42e3ce37 with rest wear at the AI chain's util,P1: the wear rule alone separates split and whole,0.0,,True,True,,the whole 6.07% is the D-RS-B4A-04/05 wear split
+7,42e3ce37 with rest wear at zero,P2 ceiling C_zero vs C_whole,0.284415,,,,,C_split <= C_zero at every step

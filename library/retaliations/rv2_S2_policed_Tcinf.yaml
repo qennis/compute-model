@@ -1,0 +1,11 @@
+# S2_policed, contract variant Tcinf (the allocation stage-1 period; D-RS-A2-03).
+id: rv2_S2_policed_Tcinf
+kind: retaliation
+label: "October 2025 package returns (S2), strictly enforced (policed); pro rata throughout (Tcinf)"
+status: example
+base: rv2_S2_policed
+sources: [D-RS-A2-03]
+hits:
+  west_econ:
+    rows:
+      contract: we.contract.Tcinf

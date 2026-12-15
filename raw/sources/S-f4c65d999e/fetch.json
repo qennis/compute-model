@@ -1,0 +1,21 @@
+{
+ "source_id": "S-f4c65d999e",
+ "url": "https://epoch.ai/data/gpu_clusters.csv",
+ "url_normalized": "https://epoch.ai/data/gpu_clusters.csv",
+ "retrieved_at": "2026-10-16T04:00:10Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://epoch.ai/data/gpu_clusters.csv",
+ "redirects": [],
+ "content_type": "text/csv",
+ "bytes": 304469,
+ "sha256": "b38c1b2ed67d0e97cc6324357c649e5fd3e00f46aca2fb7d114e288fb56b71d4",
+ "payload": "raw/sources/S-f4c65d999e/payload.csv",
+ "warc": "raw/sources/S-f4c65d999e/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "http://web.archive.org/web/20261015172626/https://epoch.ai/data/gpu_clusters.csv",
+ "wayback_timestamp": "20261015172626",
+ "wayback_status": "200",
+ "wayback_lookup": "ok"
+}

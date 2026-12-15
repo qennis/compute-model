@@ -1,0 +1,21 @@
+# Months model (configs/toy.yaml phase4-8b TC): truce collapse, sustained (the headline's hold regime; D108). The October 2025 package
+# returns with a broad rare-earth cutoff, extended to allied suppliers' Chinese material (cascade 1, the extraterritorial rule).
+# The headline pairs it with the policy M (a policy entry triggers it: {entry: retal_tc, when: always}).
+id: retal_tc
+kind: retaliation
+label: "truce collapse, sustained (hold)"
+status: example
+sources: [retal.TC.depth, D108, D-RS-A2-01]
+field_sources:
+  hits.west.cascade: D108
+hits:
+  west:
+    dy_magnet: retal.TC.depth
+    nd_magnet: retal.TC.depth
+    gallium: retal.TC.depth
+    germanium: retal.TC.depth
+    tungsten: retal.TC.depth
+    inp: retal.TC.depth
+    faraday: retal.TC.depth
+    battery: retal.TC.depth
+    cascade: 1.0

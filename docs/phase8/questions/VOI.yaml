@@ -1,0 +1,13 @@
+- title: West-side targets in the elicitation
+  text: >-
+    On the conditional ranking, phase 7's selection rule (the ten highest-ranked judgements of grade C, D or none that are observable
+    quantities) picks three West-side parameters (west.nd_magnet.china_share, west.optics_module.sub_end_yr, west.hf.sub_end_yr:
+    questions T21, T22, T28, on phase 8's canonical run p6-66109b1a0114), which the semiconductor-equipment experts the seed questions are built for may not know. The rule was kept
+    as written (Q96: "rebuild the elicitation targets on this"). Should the rule be limited to China-side quantities (the next three
+    eligible would replace them), or the panel widened to include data-centre supply-chain experts with seeds of their own?
+- title: The other copula groups' members
+  text: >-
+    Q96 names china_soften only, so the ally group's members (ally.leakage.decay_q, .NL, .JP: three of the top four of
+    the new ranking) keep their own EVPPI, which includes the ally factor's signal (the ally factor alone is worth 6.5% against the
+    members' 6.6% attributed). Should the ally group (and west_adjust, fold) be ranked with their factors held fixed too? The method is
+    in place: adding a group to analysis_plan.yaml decisions.conditional_on_factor does it (a plan change and a deviation).

@@ -1,0 +1,8 @@
+like for like: M x TC, relative installed, q16, lead slice (p central, defect), seed 1, first 1,000 draws
+c9e2: p50 8.20 p05 2.36 p95 14.97
+integration: p50 8.25 p05 2.33 p95 15.07
+integration, gate0 pinned 0.08|0.13|0.2: p50 8.20 p05 2.36 p95 14.97 | bit for bit vs c9e2: True
+China installed q16 bit for bit vs c9e2: True
+draws whose relative moves (all through the West delay): 335 of 1000; up 181, down 154; mean move of moved draws 0.091; max +1.881, min -1.356
+West delay q16: share of draws > 0: 0.27 -> 0.247 ; West p95 2.55 -> 2.58
+lowest 50 c9e2 draws (the p05 region): relative 0.66 -> 0.82; West delay 2.86 -> 2.70; moved 34 of 50

@@ -1,0 +1,24 @@
+state,run_root,per_draw_step_draws,status,note
+C0_S1_tolerated,runs_c_z10,yes,provisional,computed (seeds 1-5)
+C0_S1_tolerated_origin,runs_c_z10,yes,provisional,computed (seeds 1-5)
+C0_S4_policed,runs_c_z10,yes,provisional,computed (seeds 1-5)
+S2_tolerated,runs_c_z10,yes,provisional,computed (seeds 1-5)
+S2_policed,runs_c_z10,yes,provisional,computed (seeds 1-5)
+S0q_squeezed,runs_c_z10,yes,provisional,computed (seeds 1-5)
+S4_policed,runs_c_z10,yes,provisional,computed (seeds 1-5)
+C0_S4_policed_feed,runs_c_c0relabel_z10,no,not_built,no per-draw step arrays in the run (V2_STEPS quantiles / class draws only); computable when A2 / econ-west re-run it with D435_STEP_DRAWS=1
+C0_S4_policed_relabel,runs_c_c0relabel_z10,no,not_built,no per-draw step arrays in the run (V2_STEPS quantiles / class draws only); computable when A2 / econ-west re-run it with D435_STEP_DRAWS=1
+C0_S4_policed_relabel_ev,runs_c_c0relabel_ev_class_z10,no,not_built,no per-draw step arrays in the run (V2_STEPS quantiles / class draws only); computable when A2 / econ-west re-run it with D435_STEP_DRAWS=1
+C0_S1_tolerated_origin_transit_pt,runs_c_d437pt_z10,no,not_built,no per-draw step arrays in the run (V2_STEPS quantiles / class draws only); computable when A2 / econ-west re-run it with D435_STEP_DRAWS=1
+C0_S1_tolerated_transit_pt,runs_c_d437pt_z10,no,not_built,no per-draw step arrays in the run (V2_STEPS quantiles / class draws only); computable when A2 / econ-west re-run it with D435_STEP_DRAWS=1
+C0_S4_policed_transit_pt,runs_c_d437pt_z10,no,not_built,no per-draw step arrays in the run (V2_STEPS quantiles / class draws only); computable when A2 / econ-west re-run it with D435_STEP_DRAWS=1
+S0q_squeezed_transit_pt,runs_c_d437pt_z10,no,not_built,no per-draw step arrays in the run (V2_STEPS quantiles / class draws only); computable when A2 / econ-west re-run it with D435_STEP_DRAWS=1
+S2_policed_transit_pt,runs_c_d437pt_z10,no,not_built,no per-draw step arrays in the run (V2_STEPS quantiles / class draws only); computable when A2 / econ-west re-run it with D435_STEP_DRAWS=1
+S2_tolerated_transit_pt,runs_c_d437pt_z10,no,not_built,no per-draw step arrays in the run (V2_STEPS quantiles / class draws only); computable when A2 / econ-west re-run it with D435_STEP_DRAWS=1
+S4_policed_transit_pt,runs_c_d437pt_z10,no,not_built,no per-draw step arrays in the run (V2_STEPS quantiles / class draws only); computable when A2 / econ-west re-run it with D435_STEP_DRAWS=1
+S4_policed_usmag,,no,not_built,no reference run on this machine; class_split.csv also needs the variant YAML
+S0q_squeezed_usmag,,no,not_built,no reference run on this machine; class_split.csv also needs the variant YAML
+S2_policed_assemblies,,no,not_built,no reference run on this machine; class_split.csv also needs the variant YAML
+S2_tolerated_assemblies,,no,not_built,no reference run on this machine; class_split.csv also needs the variant YAML
+S2_policed_kr059,,no,not_built,no reference run on this machine; class_split.csv also needs the variant YAML
+S2_tolerated_kr059,,no,not_built,no reference run on this machine; class_split.csv also needs the variant YAML

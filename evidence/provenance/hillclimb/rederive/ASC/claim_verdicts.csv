@@ -1,0 +1,37 @@
+claim_id,verdict,notes
+RASC-001,accept,"verified against the stored evkit capture named in capture_id: quote present verbatim (white paper p.12: 2 AI Die, 2 IO Die, 8 (950PR) or 4 (950DT) memory modules; the PDF is Huawei Technologies' own, created 2026-06-04, so grade A holds); quote_en faithful. Confirms both variants carry 2 AI dies."
+RASC-002,accept,"verified against the stored evkit capture named in capture_id: quote present verbatim (p.8); the DT figures in notes also on p.8 and p.13. uncertainty_type point with low/high is two products, not a range; harmless."
+RASC-003,accept,verified against the stored evkit capture named in capture_id: quote present verbatim (p.8); quote_en faithful; the reading (no foundry or node named) is right.
+RASC-004,accept,"verified against the stored evkit capture named in capture_id: quote present verbatim (p.13); table 3-1 checked: Cube Core 32/28 (PR), 36/32/28 (DT); HiF8/MXFP8/FP8 TFLOPS 919/804 and 1034/919/804; 36 AI subsystems in the full design. Also memory 128/112 GB (PR) and 144/96 GB (DT) by bin."
+RASC-005,accept,verified against the stored evkit capture named in capture_id: quote present verbatim; the note (singular Die names the design) is a fair reading given RASC-001.
+RASC-006,accept,verified against the stored evkit capture named in capture_id: quote present verbatim
+RASC-007,accept,verified against the stored evkit capture named in capture_id: quote present verbatim; Q1 2026 = 2026.0 right.
+RASC-008,accept,verified against the stored evkit capture named in capture_id: quote present verbatim; Q4 2026 = 2026.75 right.
+RASC-009,accept,verified against the stored evkit capture named in capture_id: quote present verbatim; Q4 2027 = 2027.75; the 2 PFLOPS FP8 sentence is on the page.
+RASC-010,accept,verified against the stored evkit capture named in capture_id: quote present verbatim; Q4 2028 = 2028.75.
+RASC-011,accept,verified against the stored evkit capture named in capture_id: quote present verbatim
+RASC-012,accept,verified against the stored evkit capture named in capture_id: quote present verbatim; 1Q27 = 2027.0; 960PR 3Q27 and 970/980 2028/2029 on the page. B for a news relay of a keynote is right; RASC-012 and RASC-013 are one event.
+RASC-013,amend,"quote verified; date amended from 2026-09 to 2026-09-18 (the page: ""This article was published on September 18, 2026"")."
+RASC-014,accept,verified against the stored evkit capture named in capture_id: quote present verbatim (sina relay of 君实财经 minutes); quote_en faithful; C right (anonymous expert).
+RASC-015,accept,verified against the stored evkit capture named in capture_id: quote present verbatim; quote_en faithful.
+RASC-016,accept,verified against the stored evkit capture named in capture_id: quote present verbatim; quote_en faithful.
+RASC-017,accept,verified against the stored evkit capture named in capture_id: quote present verbatim; quote_en faithful; C right.
+RASC-018,accept,verified against the stored evkit capture named in capture_id: quote present verbatim; quote_en faithful.
+RASC-019,accept,verified against the stored evkit capture named in capture_id: quote present verbatim
+RASC-020,accept,verified against the stored evkit capture named in capture_id: quote present verbatim; the preceding sentence (multiple 910C samples) on the page.
+RASC-021,accept,"verified against the stored evkit capture named in capture_id: quote present verbatim. Note the same SemiAnalysis passage continues: ""It is rumored Huawei continues to receive wafers from TSMC via another 3rd party"" (Apr 2025), which bears on whether the die bank is a fixed stock."
+RASC-022,accept,verified against the stored evkit capture named in capture_id: quote present verbatim; C right (TSMC statement relayed twice).
+RASC-023,amend,"quote verified (the page has a single space before ""more""; the claim's double space is a copy artefact, the ingest locator accepts it). ""more than 2.9M"" is a floor, not a point: uncertainty_type amended to lower bound. The same page says 2025 910C output ""includes die made by TSMC and SMIC"" and expects SMIC to make 1M 910Cs and ~0.5M 910Bs in 2025: SemiAnalysis itself does not hold that every 2025 Ascend drew on the bank."
+RASC-024,amend,"quote verified; 8 Sep 2025 + 9 months = 8 Jun 2026 = 2026.44, 2026.45 fine. ""within the next 9 months"" is a projected latest date (an upper bound on the run-out, made in Sep 2025), not a point: uncertainty_type amended."
+RASC-025,accept,"verified against the stored evkit capture named in capture_id: quote present verbatim; CSIS page dated March 7, 2025; lower bound right; independent of SemiAnalysis as to the count."
+RASC-026,accept,verified against the stored evkit capture named in capture_id: quote present verbatim
+RASC-027,accept,verified against the stored evkit capture named in capture_id: quote present verbatim; the 665.61 mm2 / ~80 dies sentence is on the page.
+RASC-028,accept,verified against the stored evkit capture named in capture_id: quote present verbatim
+RASC-029,accept,"verified against the stored evkit capture named in capture_id: quote present verbatim (the quote is cut at a link; the continuation in notes is on the page). The same page: the stockpile ""has powered most of the Ascend 910C shipments through 2024 and 2025"" (most, not all) and SMIC ""also fabricates Ascend variants""."
+RASC-030,accept,"verified against the stored evkit capture named in capture_id: quote present verbatim; 812k, 150k (Q1 2026) and 572k all on the page; C right (36Kr relaying IDC)."
+RASC-031,accept,"verified against the stored evkit capture named in capture_id: quote present verbatim; the same sentence attributes the 910C yield to SMIC's 7nm process, i.e. 36Kr holds that 910Cs are SMIC-made."
+RASC-032,amend,quote verified; date amended from 2025-12 to 2025-12-11 (the page).
+RASC-033,amend,"quote verified; date amended from 2026 to 2026-06-14 (the page: Jun 14, 2026); ~140 mm2 for the Kirin 9030 on the page."
+RASC-034,accept,"verified against the stored evkit capture named in capture_id: quote present verbatim (the page breaks ""107 mm 2""); 665 mm2 for the 910B on the page."
+RASC-035,accept,verified against the stored evkit capture named in capture_id: quote present verbatim; attributed to SemiAnalysis on the page; C right.
+RASC-036,amend,"arithmetic re-run and right (2.9-0.5-2.17=0.23; 2.9-0.45-1.62=0.83; 0.23/2x0.75=0.09M, 0.83/2=0.42M; /0.15M per quarter = 0.6-2.8 q; 2026.15-2026.7). Amended: quantity and derivation now state the two assumptions (bank exactly 2.9M, a floor in the source; every 2025 Ascend a two-die TSMC part, which SemiAnalysis, 36Kr and The Substrate contradict) and the Epoch-mix variant (end about 2026.9). Grade C kept; it must not count toward the range rule."

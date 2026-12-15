@@ -1,0 +1,176 @@
+draw index ~/match_wt/int-a3/build/draws/draw_parameters.parquet: 2000 draws of seed 1; the gate reads i < 1000
+[realloc ('low', 'defect')] old 5s, new 3s; X identical: True
+[realloc ('low', 'litho')] old 5s, new 4s; X identical: True
+[realloc ('central', 'defect')] old 5s, new 6s; X identical: True
+[realloc ('central', 'litho')] old 5s, new 4s; X identical: True
+[realloc ('high', 'defect')] old 5s, new 3s; X identical: True
+[realloc ('high', 'litho')] old 4s, new 3s; X identical: True
+[idle_tools ('low', 'defect')] old 4s, new 3s; X identical: True
+[idle_tools_net_ai ('low', 'defect')] old 4s, new 3s; X identical: True
+[service_local ('low', 'defect')] old 5s, new 3s; X identical: True
+[buy_ahead ('low', 'defect')] old 4s, new 3s; X identical: True
+[buy_ahead_none ('low', 'defect')] old 4s, new 3s; X identical: True
+[demand_response ('low', 'defect')] old 5s, new 3s; X identical: True
+[demand_response_none ('low', 'defect')] old 5s, new 3s; X identical: True
+[fleet_takeover] not run: retired or its flags are not in this config
+[takeover_no_unlock ('low', 'defect')] old 5s, new 4s; X identical: True
+[resp_teardown_denial ('low', 'defect')] old 4s, new 3s; X identical: True
+[idle_tools ('low', 'litho')] old 5s, new 3s; X identical: True
+[idle_tools_net_ai ('low', 'litho')] old 4s, new 3s; X identical: True
+[service_local ('low', 'litho')] old 4s, new 3s; X identical: True
+[buy_ahead ('low', 'litho')] old 5s, new 4s; X identical: True
+[buy_ahead_none ('low', 'litho')] old 5s, new 4s; X identical: True
+[demand_response ('low', 'litho')] old 5s, new 4s; X identical: True
+[demand_response_none ('low', 'litho')] old 5s, new 5s; X identical: True
+[fleet_takeover] not run: retired or its flags are not in this config
+[takeover_no_unlock ('low', 'litho')] old 8s, new 6s; X identical: True
+[resp_teardown_denial ('low', 'litho')] old 7s, new 5s; X identical: True
+[idle_tools ('central', 'defect')] old 7s, new 5s; X identical: True
+[idle_tools_net_ai ('central', 'defect')] old 9s, new 5s; X identical: True
+[service_local ('central', 'defect')] old 6s, new 5s; X identical: True
+[buy_ahead ('central', 'defect')] old 8s, new 5s; X identical: True
+[buy_ahead_none ('central', 'defect')] old 5s, new 3s; X identical: True
+[demand_response ('central', 'defect')] old 4s, new 3s; X identical: True
+[demand_response_none ('central', 'defect')] old 5s, new 3s; X identical: True
+[fleet_takeover] not run: retired or its flags are not in this config
+[takeover_no_unlock ('central', 'defect')] old 5s, new 4s; X identical: True
+[resp_teardown_denial ('central', 'defect')] old 4s, new 4s; X identical: True
+[idle_tools ('central', 'litho')] old 5s, new 3s; X identical: True
+[idle_tools_net_ai ('central', 'litho')] old 4s, new 4s; X identical: True
+[service_local ('central', 'litho')] old 7s, new 4s; X identical: True
+[buy_ahead ('central', 'litho')] old 6s, new 5s; X identical: True
+[buy_ahead_none ('central', 'litho')] old 4s, new 3s; X identical: True
+[demand_response ('central', 'litho')] old 4s, new 3s; X identical: True
+[demand_response_none ('central', 'litho')] old 4s, new 3s; X identical: True
+[fleet_takeover] not run: retired or its flags are not in this config
+[takeover_no_unlock ('central', 'litho')] old 4s, new 3s; X identical: True
+[resp_teardown_denial ('central', 'litho')] old 4s, new 3s; X identical: True
+[idle_tools ('high', 'defect')] old 4s, new 3s; X identical: True
+[idle_tools_net_ai ('high', 'defect')] old 4s, new 3s; X identical: True
+[service_local ('high', 'defect')] old 4s, new 3s; X identical: True
+[buy_ahead ('high', 'defect')] old 4s, new 3s; X identical: True
+[buy_ahead_none ('high', 'defect')] old 4s, new 3s; X identical: True
+[demand_response ('high', 'defect')] old 4s, new 3s; X identical: True
+[demand_response_none ('high', 'defect')] old 4s, new 3s; X identical: True
+[fleet_takeover] not run: retired or its flags are not in this config
+[takeover_no_unlock ('high', 'defect')] old 4s, new 4s; X identical: True
+[resp_teardown_denial ('high', 'defect')] old 5s, new 3s; X identical: True
+[idle_tools ('high', 'litho')] old 4s, new 3s; X identical: True
+[idle_tools_net_ai ('high', 'litho')] old 4s, new 3s; X identical: True
+[service_local ('high', 'litho')] old 4s, new 3s; X identical: True
+[buy_ahead ('high', 'litho')] old 4s, new 3s; X identical: True
+[buy_ahead_none ('high', 'litho')] old 4s, new 3s; X identical: True
+[demand_response ('high', 'litho')] old 4s, new 3s; X identical: True
+[demand_response_none ('high', 'litho')] old 4s, new 3s; X identical: True
+[fleet_takeover] not run: retired or its flags are not in this config
+[takeover_no_unlock ('high', 'litho')] old 5s, new 4s; X identical: True
+[resp_teardown_denial ('high', 'litho')] old 4s, new 3s; X identical: True
+gate: 14400 series, 80 combos, 6 slices; not bit-identical: 0
+                                          sum  count
+set                  slice                          
+buy_ahead            p-central_op-defect  240    240
+                     p-central_op-litho   240    240
+                     p-high_op-defect     240    240
+                     p-high_op-litho      240    240
+                     p-low_op-defect      240    240
+                     p-low_op-litho       240    240
+buy_ahead_none       p-central_op-defect  240    240
+                     p-central_op-litho   240    240
+                     p-high_op-defect     240    240
+                     p-high_op-litho      240    240
+                     p-low_op-defect      240    240
+                     p-low_op-litho       240    240
+demand_response      p-central_op-defect  240    240
+                     p-central_op-litho   240    240
+                     p-high_op-defect     240    240
+                     p-high_op-litho      240    240
+                     p-low_op-defect      240    240
+                     p-low_op-litho       240    240
+demand_response_none p-central_op-defect  240    240
+                     p-central_op-litho   240    240
+                     p-high_op-defect     240    240
+                     p-high_op-litho      240    240
+                     p-low_op-defect      240    240
+                     p-low_op-litho       240    240
+idle_tools           p-central_op-defect  240    240
+                     p-central_op-litho   240    240
+                     p-high_op-defect     240    240
+                     p-high_op-litho      240    240
+                     p-low_op-defect      240    240
+                     p-low_op-litho       240    240
+idle_tools_net_ai    p-central_op-defect  240    240
+                     p-central_op-litho   240    240
+                     p-high_op-defect     240    240
+                     p-high_op-litho      240    240
+                     p-low_op-defect      240    240
+                     p-low_op-litho       240    240
+realloc              p-central_op-defect  240    240
+                     p-central_op-litho   240    240
+                     p-high_op-defect     240    240
+                     p-high_op-litho      240    240
+                     p-low_op-defect      240    240
+                     p-low_op-litho       240    240
+resp_teardown_denial p-central_op-defect  240    240
+                     p-central_op-litho   240    240
+                     p-high_op-defect     240    240
+                     p-high_op-litho      240    240
+                     p-low_op-defect      240    240
+                     p-low_op-litho       240    240
+service_local        p-central_op-defect  240    240
+                     p-central_op-litho   240    240
+                     p-high_op-defect     240    240
+                     p-high_op-litho      240    240
+                     p-low_op-defect      240    240
+                     p-low_op-litho       240    240
+takeover_no_unlock   p-central_op-defect  240    240
+                     p-central_op-litho   240    240
+                     p-high_op-defect     240    240
+                     p-high_op-litho      240    240
+                     p-low_op-defect      240    240
+                     p-low_op-litho       240    240
+                                                 sum  count
+slice                     series                           
+slice_p-central_op-defect delay_china_installed    8      8
+                          delay_west_installed     0      8
+                          relative_installed       0      8
+slice_p-central_op-litho  delay_china_installed    8      8
+                          delay_west_installed     0      8
+                          relative_installed       0      8
+slice_p-high_op-defect    delay_china_installed    8      8
+                          delay_west_installed     0      8
+                          relative_installed       0      8
+slice_p-high_op-litho     delay_china_installed    8      8
+                          delay_west_installed     0      8
+                          relative_installed       0      8
+slice_p-low_op-defect     delay_china_installed    8      8
+                          delay_west_installed     0      8
+                          relative_installed       0      8
+slice_p-low_op-litho      delay_china_installed    8      8
+                          delay_west_installed     0      8
+                          relative_installed       0      8
+pinned ('low', 'defect'): done
+pinned ('low', 'litho'): done
+pinned ('central', 'defect'): done
+pinned ('central', 'litho'): done
+pinned ('high', 'defect'): done
+pinned ('high', 'litho'): done
+                                                 sum  count
+slice                     series                           
+slice_p-central_op-defect delay_china_installed    8      8
+                          delay_west_installed     8      8
+                          relative_installed       8      8
+slice_p-central_op-litho  delay_china_installed    8      8
+                          delay_west_installed     8      8
+                          relative_installed       8      8
+slice_p-high_op-defect    delay_china_installed    8      8
+                          delay_west_installed     8      8
+                          relative_installed       8      8
+slice_p-high_op-litho     delay_china_installed    8      8
+                          delay_west_installed     8      8
+                          relative_installed       8      8
+slice_p-low_op-defect     delay_china_installed    8      8
+                          delay_west_installed     8      8
+                          relative_installed       8      8
+slice_p-low_op-litho      delay_china_installed    8      8
+                          delay_west_installed     8      8
+                          relative_installed       8      8

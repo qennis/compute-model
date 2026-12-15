@@ -1,0 +1,9 @@
+param_id,before,after,status,why
+hbm.backend_headroom,0.12|0.44|1.6,0.12|0.44|1.6,applied,keep
+mem.import_stock_q,0|0.1|0.7,0|0.1|0.7,applied,widen
+mem.import_flow,0|0.05|0.15,0|0.05|0.15,applied,widen
+hbm.growth_q,0|0.16|0.22,0|0.16|0.22,applied,keep
+mem.alt_share_max,0.3|1|1,0.3|1|1,applied,keep
+hbm.pre_cut.US,0|0.7|1,0|0.7|1,applied,keep
+model.chip_growth_hbm,,,not applied: no such parameter,
+hbm.headroom,0.15|0.6|1.6,0.15|0.6|1.6,applied,keep

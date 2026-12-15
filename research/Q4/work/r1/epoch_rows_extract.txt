@@ -1,0 +1,13 @@
+URL: https://epoch.ai/data/ai_chip_sales_timelines_by_chip.csv (fetched in Chrome page 2026-10-15; rows have 'Estimates generated on' 08-27-2026 (Nvidia/AMD/older), 10-01-2026 (Q1 2026 910C), 10-08-2026 (Q2 2026 910C, 950PR); Last Modified By Joshua You)
+Columns: Name; units median (5th-95th pct); H100e median
+Quarterly rows (units median (5th-95th)):
+Ascend 910B: Q1-Q4 2024 100000 (87500-125000) each; Q1-Q4 2025 50000 (37500-66500) each; no 2026 rows
+Ascend 910C: Q1-Q4 2024 12500 (6250-25000) each; Q1-Q4 2025 150000 (125000-175000) each; Q1 2026 256783 (83000-467000) H100e 202416; Q2 2026 171188 (55000-311000) H100e 134944
+Ascend 950PR: Q2 2026 138000 (108000-168000) H100e 69732 (55000-85000); source field = a Google Doc (access denied to Chrome profile); notes 'Estimates generated on: 10-08-2026 10:46; H1 2026 update'
+Siyuan 590 (Cambricon): 2024 Q1 547, Q2 832, Q3 2565, Q4 21056 (sum ~25.0k); 2025 Q1 18817, Q2 29953, Q3 29235, Q4 31995 (sum ~110.0k); 2026 Q1 47922 (43500-52800), Q2 47795 (42700-53400)
+Row note (910B/910C): 'Confidence intervals in units are relatively unprincipled due to lack of revenue model. Don't take them too literally. H100e conversion incorporates some uncertainty over average chip specifications. See methodology'
+Row note (Siyuan): 'Cambricon methodology ... quarterly allocation proportional to reported quarterly revenue'
+Sums (my arithmetic over quarterly medians; interval ends are sums of quantiles, NOT a proper interval): 910B 2024 400000, 2025 200000; 910C 2024 50000, 2025 600000, 2026H1 427971; 950PR 2026H1 138000; Siyuan 590 2024 ~25000, 2025 ~110000, 2026H1 95717.
+H100e sums: 910B 141515 (2024), 67266 (2025); 910C 38596, 460589, 337360 (2026H1); 950PR 69732; Siyuan 6468, 28458, 24763.
+No Q3 2026 Huawei or Cambricon rows (latest Huawei end date 2026-06-30). No separate H200-to-China row (H200 bucketed with H100/H200, global).
+Other China-market Nvidia rows: A800 Q4 2022 28132 (21517-36492); 2023 quarters 29306, 26386, 28505, 9089; H800 2023 quarters 7342, 31916, 56333, 19838; MI308X 2025 total 31783 (H100e 10498).

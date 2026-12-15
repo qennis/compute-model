@@ -1,0 +1,1848 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    
+    <title>Search-CNKI</title>
+    
+    
+        <link rel="stylesheet" href="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/oversea/en/css_min/kindex.min.css">
+        <link rel="stylesheet" href="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/oversea/en/css_min/public.min.css">
+        <link rel="stylesheet" href="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/oversea/en/css_min/layout.min.css">
+<!--        <link rel="stylesheet"-->
+<!--              th:href="${@pageHtmlOutUrlProperties.getPicCacheUrl()+'/'+@viewServices.cssPrefix()+'/css_min/layer.min.css'}">-->
+        <link rel="stylesheet" href="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/oversea/en/css_min/templatecommon.min.css">
+        <link rel="stylesheet" href="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/oversea/en/css_min/imglist_top.min.css">
+      <link rel="stylesheet" href="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/oversea/en/css_min/imglist_left.min.css">
+    
+    <script type="text/javascript" src="https://st.live800.com/live800/chatClient/script/monitorStatic8.js?v=20190712?tim=1776774641042"></script><script type="text/javascript" src="https://st.live800.com/live800/chatClient/floatButtonStatic.js?tim=1776774641042"></script><script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/common/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript">
+        var APPPATH = "\/kns8s";
+        var PICCACHEURL = "https:\/\/piccache.oversea.cnki.net\/kdn\/nxgp\/kns8\/20261022v2";
+        var UNIPLATFORM = "OVERSEA";
+        var LANGUAGE = "EN";
+    </script>
+    <meta charset="UTF-8">
+    
+<link rel="stylesheet" href="https://piccache.oversea.cnki.net/kdn/nxgp/head/20261022v1/loginhead/oversea/loginhead.css"><link rel="stylesheet" href="https://oversea.cnki.net/index/support/footer/en/css/footer.css"><link rel="stylesheet"><style>
+        .back-top {
+            position: fixed;
+            right: 30px;
+            bottom: 8%;
+            width: 50px;
+            height: 50px;
+            background: #2371ef;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s;
+            border-radius: 8px;
+            z-index: 999;
+        }
+        .back-top i {
+          display: block;
+          width: 22px;
+          height: 12px;
+          margin:0 auto;
+          background: url(https://piccache.oversea.cnki.net/kdn/nxgp/footer/icon-jt.png) no-repeat 0 -100px;
+        }
+        .back-top:hover i {
+          background-position: 0 -115px;
+        }
+        
+    </style><link rel="stylesheet" href="https://piccache.oversea.cnki.net/kdn/nxgp/head/20261022v1/loginhead/layer/layer.css?v=3.1.1" id="layuicss-layer"><script src="https://o.oversea.cnki.net/newOverseaLogin/js/loginHeader/jquery.cookie.js"></script><script src="https://o.oversea.cnki.net/newOverseaLogin/js/loginHeader/jquery.md5.js"></script><script src="https://o.oversea.cnki.net/newOverseaLogin/js/loginHeader/json2-min.js"></script><link href="https://o.oversea.cnki.net/newOverseaLogin/css/loginHeader/loginI18n.css?v=2025122501" rel="stylesheet"><link href="https://o.oversea.cnki.net/newOverseaLogin/css/loginHeader/TopLogin.css?v=2025122501" rel="stylesheet"><script src="https://o.oversea.cnki.net/newOverseaLogin/js/loginHeader/topLogin.js?v=2025122501"></script><script src="https://o.oversea.cnki.net/newOverseaLogin/js/loginHeader/common.js?v=2025122501"></script><script src="https://o.oversea.cnki.net/newOverseaLogin/js/loginHeader/qrcode.js"></script><script src="https://o.oversea.cnki.net/newOverseaLogin/js/loginHeader/md5.js"></script><script src="https://turing.captcha.qcloud.com/TJCaptcha.js"></script><script src="https://o.oversea.cnki.net/newOverseaLogin/js/loginHeader/tencentSlide.js?v=2025122501"></script><script src="https://o.oversea.cnki.net/newOverseaLogin/js/loginHeader/topenTxt.js?v=2025122501"></script><script src="https://o.oversea.cnki.net/newOverseaLogin/js/loginHeader/topNewLogin.js?v=2025122501"></script><script src="https://o.oversea.cnki.net/newOverseaLogin/js/loginHeader/jquery.placeholder.min.js"></script><script src="https://o.oversea.cnki.net/newOverseaLogin/js/loginHeader/login.en-US.js"></script><script src="https://o.oversea.cnki.net/newOverseaLogin/js/loginHeader/resource.js"></script><script type="text/javascript" id="lim:component" src="https://v88.live800.com/live800/chatClient/script/component-v5.js?v=20190403"></script><link id="invite_style" type="text/css" rel="stylesheet" href="https://v88.live800.com/live800/chatClient/invite/invite.css?ss=1"><link id="mini_chat_style" type="text/css" rel="stylesheet" href="https://v88.live800.com/live800/chatClient/version8/css/chatEntry.css?v=20190426"><link href="https://turing.captcha.gtimg.com/1/tgJCapCss.b59b2c16.css" type="text/css" rel="stylesheet"><script type="text/javascript" async="" src="https://turing.captcha.gtimg.com/1/dy-jy3.js" id="tCaptchaJy"></script><script type="text/javascript" async="" id="tCaptchaScriptFrame" src="https://turing.captcha.gtimg.com/1/tgJCap.2f0b2c65.js"></script><style type="text/css">@keyframes tencent-captcha-animate-dots{0%{opacity:1}to{opacity:0}}@-webkit-keyframes tencent-captcha-animate-dots{0%{opacity:1}to{opacity:0}}@keyframes tencent-captcha-animate-rotate{0%{transform:rotate(0deg)}to{transform:rotate(1turn)}}.tencent-captcha__loading-wrap{width:100%;height:100%;position:relative;display:flex;justify-content:center;align-items:center}.tencent-captcha__loading-icon{width:28px;height:28px;border:5px solid rgba(81,139,255,.9);border-left-color:rgba(81,139,255,.2);border-bottom-color:rgba(81,139,255,.2);border-right-color:rgba(81,139,255,.2);border-radius:100%;outline:none;animation:tencent-captcha-animate-rotate .5s linear infinite}.tencent-captcha__embed-loading{position:relative;width:360px;height:360px;background-color:#fff}.tencent-captcha__embed-dots{position:absolute;left:50%;top:50%;margin-left:-22.5px;margin-top:-5px}.tencent-captcha__embed-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;background:#4886ff}.tencent-captcha__mask-layer{width:100%;height:100%;position:fixed;_position:absolute;left:0;top:0;background:#000;opacity:.5;filter:progid:DXImageTransform.Microsoft.Alpha(opacity=50);z-index:2000000000}</style></head>
+<body class="rootw" lim:visitorcapacity="1">   <!--海外英文--> <div id="Ecp_top_login_oversea_en" class="login-modal Ecp_top_login_oversea" style="display: none"> <div class="login-l pull-left" style="width: 483px"> <div class="ecpover-mask"></div> <div class="ecpover-modal"> <div class="ecpover-modal-hd"> Notice<a onclick="Ecp_LoginResult();" class="close"></a> </div> <div id="ecpover_select" class="ecpover-modal-bd ecpover_select"> <p> Your IP is out of the permitted range. For account security, you can enable cross-border access (<i id="ecp_over_i" class="ecp_over_i"></i> times left this year,<i id="ecp_over_d" class="ecp_over_d"></i> days each) to continue. <br> <i>Enable now?</i> </p> <div class="btns"> <a onclick="Ecp_LoginResult();" class="btn btn-cancel">Cancel</a><a id="ecpover_open" class="btn ecpover_open">Enable</a> </div> <div class="ecpover-tip"> Users outside Mainland China, please visit<a href="https://oversea.cnki.net" target="_blank"><i> oversea.cnki.net</i> &gt;</a> </div> </div> </div> </div> </div> <!--海外英文--><div id="Ecp_top_update_password"></div>
+<div id="ModuleHeader" class="header-en">
+  <header>
+    <script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/common/jquery-3.7.1.min.js"></script>
+    <input type="hidden" id="RecSysAPI" value="https://recsys.oversea.cnki.net/RCDService" style="">
+    <input type="hidden" id="ScholarAPI" value="https://scholar.cnki.net/api/detail/url/" style="">
+    <input id="versionid" type="hidden" value="" style="">
+    <input type="hidden" value="/restapi/usercenter-api/v1/" id="userCenterUrl" style="">
+    <input type="hidden" value="https://t.oversea.cnki.net/wanproxy/" id="wanProxyUrl" style="">
+    <input type="hidden" value="/openapi/usercenter-api/v1/" id="userCenterUrlV2" style="">
+    <input type="hidden" value="36c8848550a147f18be0746277febbbf" id="restApiToken" style="">
+    <input type="hidden" value="36583a2e-653b-45d0-a66a-fb7762c5810e" id="restApiClientId" style="">
+    <input id="applogid" type="hidden" value="https://t.oversea.cnki.net/applog/front" style="">
+    <input type="hidden" id="persionsets" style="">
+    
+    
+        <script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/min/message.en.min.js"></script>
+        <script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/min/header.v3.min.js"></script>
+        <script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/min/crypto-js.min.js"></script>
+    
+    <script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/head/20261022v1/loginhead/loginhead.js">
+    </script>
+    <script type="text/javascript">
+        FUNCTION_LOGINHEAD.load("header");
+    </script>
+<style>
+    #ModuleHeader .nxgphome-r .nxgp-title {
+        display: inline-block;
+        height: 62px;
+        line-height: 62px;
+        min-width: 140px;
+        width: auto;
+        padding-left: 13px;
+        padding-right: 13px;
+        font-size: 16px;
+        font-weight: 400;
+        color: #004fd9;
+        cursor: pointer;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+
+    #ModuleHeader .nxgphome-r a {
+        font-size: 14px;
+        display: block;
+        color: #c3d9ff;
+        width: 100%;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+
+    #ModuleHeader .nxgphome-l ul {
+        padding-top: 12px;
+        padding-bottom: 12px;
+        width: 535px;
+        background: #fff;
+        box-shadow: 0px 2px 8px 0px rgba(0, 79, 217, 0.17);
+        border-radius: 6px;
+        left: -120px;
+        z-index: 99;
+        padding: 10px 20px;
+        box-sizing: border-box;
+        cursor: default;
+    }
+    #Ecp_top_bk_login span#bk_login_bkname {
+        max-width: 50px;
+    }
+    .gv4p8b0:focus-visible {
+        outline: 3px solid #000000; /* 仅键盘操作时显示边框 */
+        outline-offset: 2px;
+        top:30px;
+    }
+
+    ._1gzv7750:focus-visible {
+        transform: translate(-50%);
+    }
+
+    .gv4p8b0 {
+        position: absolute;
+        z-index: 999;
+        left: 50%;
+        transform: translate(-50%, -175%);
+        display: inline-block;
+        padding: 10px 20px;
+        background-color: #fff;
+        border: 1px solid #ccc;
+        box-shadow: 0 0 6px rgba(0, 0, 0, .3);
+        border-radius: 2px;
+    }
+
+</style>
+<div class="nxgpheader">
+  <a class="_1gzv7750 gv4p8b0" href="#main-content">
+    Skip to content
+  </a>
+  <a class="cnkihome" id="cnki-logo" target="_blank" href="https://oversea.cnki.net/" title="CNKI">  <i class="img-logo"></i></a>
+  <script type="text/javascript" id="toploginoversea" src="https://o.oversea.cnki.net/newOverseaLogin/js/loginHeader/topen.js" data="style=3&amp;laylocate=right&amp;nojquery=1&amp;unclose=#SubjectCustomization"></script>
+  <div class="nxgphome-l">
+    <a href="https://oversea.cnki.net/starter/index?la=en" target="_blank" rel="noopener noreferrer" class="nxgp-title">Databases</a>
+    <ul id="headResourceHomePage">
+
+      <li id="CROSSDB">
+        <a href="https://oversea.cnki.net/starter/index?rs=lang&amp;sv=ZH&amp;rc=SCDB&amp;la=en" target="_blank" rel="noopener noreferrer">
+          <span>Databases</span>
+        </a>
+      </li>
+
+      <li id="JOURNAL">
+        <a href="https://oversea.cnki.net/res/category/journal?uniplatform=OVERSEA&amp;language=en" target="_blank" rel="noopener noreferrer">
+          <span>Academic Journals</span>
+        </a>
+      </li>
+
+      <li id="DISSERTATION">
+        <a href="https://oversea.cnki.net/res/category/dissertation?uniplatform=OVERSEA&amp;language=en" target="_blank" rel="noopener noreferrer">
+          <span>Theses &amp; Dissertations</span>
+        </a>
+      </li>
+      <li id="BOOK">
+        <a href="https://oversea.cnki.net/res/category/book?uniplatform=OVERSEA&amp;language=en" target="_blank" rel="noopener noreferrer">
+          <span>eBooks</span>
+        </a>
+      </li>
+      <li id="CONFERENCE">
+        <a href="https://oversea.cnki.net/res/category/conference?uniplatform=OVERSEA&amp;language=en" target="_blank" rel="noopener noreferrer">
+          <span>Conferences</span>
+        </a>
+      </li>
+
+      <li id="CCND">
+        <a href="https://oversea.cnki.net/res/ccnd?uniplatform=OVERSEA&amp;language=en" target="_blank" rel="noopener noreferrer">
+          <span>Core Newspapers</span>
+        </a>
+      </li>
+
+      <li id="CYFD">
+        <a href="https://oversea.cnki.net/res/cyfd?uniplatform=OVERSEA&amp;language=en" target="_blank" rel="noopener noreferrer">
+          <span>Yearbooks</span>
+        </a>
+      </li>
+
+
+
+      <li id="PATENT">
+        <a href="https://oversea.cnki.net/res/category/patent?uniplatform=OVERSEA&amp;language=en" target="_blank" rel="noopener noreferrer">
+          <span>Patents</span>
+        </a>
+      </li>
+
+      <li id="STANDARD">
+        <a href="https://oversea.cnki.net/res/category/standard?uniplatform=OVERSEA&amp;language=en" target="_blank" rel="noopener noreferrer">
+          <span>Standards</span>
+        </a>
+      </li>
+
+      <li id="ACHIEVEMENTS">
+        <a href="https://oversea.cnki.net/res/category/achievements?uniplatform=OVERSEA&amp;language=en" target="_blank" rel="noopener noreferrer">
+          <span>Achievements</span>
+        </a>
+      </li>
+
+      <li id="CCJD">
+        <a href="https://oversea.cnki.net/res/ccjd?uniplatform=OVERSEA&amp;language=en" target="_blank" rel="noopener noreferrer">
+          <span>Monographic Serials</span>
+        </a>
+      </li>
+
+    </ul>
+  </div>
+  <div class="nxgphome">
+    <div class="nxgphome-r headsch active">
+      <a class="nxgp-title" href="https://oversea.cnki.net/kns8s/defaultresult/index?language=en" target="_blank" rel="noopener noreferrer" style="width: 130px; min-width: 130px;">Search<span class="icon-cate" style="margin-left: 4px;"></span></a>
+      <ul id="headSearchPage">
+        <li id="simple" class="active">
+          <a href="https://oversea.cnki.net/kns8s/defaultresult/index?language=en" target="_blank" rel="noopener noreferrer" style="width: 130px; min-width: 130px;">
+            <span>Basic Search</span>
+          </a>
+        </li>
+        <li id="adv" style="">
+          <a href="https://oversea.cnki.net/kns8s/AdvSearch?language=en" target="_blank" rel="noopener noreferrer" style="width: 130px; min-width: 130px;">
+            <span>Advanced Search</span>
+          </a>
+        </li>
+        <li id="expert" style="">
+          <a href="https://oversea.cnki.net/kns8s/AdvSearch?type=expert&amp;language=en" target="_blank" rel="noopener noreferrer" style="width: 130px; min-width: 130px;">
+            <span>Professional Search</span>
+          </a>
+        </li>
+        <li id="author" style="display: none;">
+          <a href="https://oversea.cnki.net/kns8s/AdvSearch?type=author&amp;language=en" target="_blank" rel="noopener noreferrer" style="width: 130px; min-width: 130px;">
+            <span>Author Search</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nxgphome-r check headnavisearch">
+      <a class="nxgp-title" href="https://oversea.cnki.net/knavi/?language=EN" target="_blank" rel="noopener noreferrer">Publication Source<span class="icon-cate" style="margin-left: 4px;"></span></a>
+      <ul id="headNaviPage">
+        <li>
+          <a value="journals" href="https://oversea.cnki.net/knavi/journals/index?language=EN" target="_blank" rel="noopener noreferrer">
+            <span>Journals</span>
+          </a>
+        </li>
+        <li>
+          <a value="jjournals" href="https://oversea.cnki.net/knavi/jjournals/index?language=EN" target="_blank" rel="noopener noreferrer">
+            <span>Monographic Serials</span>
+          </a>
+        </li>
+        <!--        <li>-->
+        <!--          <a value="degreeunits" href="https://t.oversea.cnki.net/knavi/degreeunits/index" target="_blank" rel="noopener noreferrer">-->
+        <!--            <span title="Degree-Granting Institution">Degree-Granting Institution</span>-->
+        <!--          </a>-->
+        <!--        </li>-->
+        <li>
+          <a value="conferences" href="https://oversea.cnki.net/knavi/conferences/index?language=EN" target="_blank" rel="noopener noreferrer">
+            <span>Conference Proceedings</span>
+          </a>
+        </li>
+        <li>
+          <a value="newspapers" href="https://oversea.cnki.net/knavi/newspapers/index?language=EN" target="_blank" rel="noopener noreferrer">
+            <span>Newspapers</span>
+          </a>
+        </li>
+        <li>
+          <a value="yearbooks" href="https://oversea.cnki.net/knavi/yearbooks/index?language=EN" target="_blank" rel="noopener noreferrer">
+            <span>Yearbooks</span>
+          </a>
+        </li>
+        <li>
+          <a value="refbooks" href="https://oversea.cnki.net/knavi/refbooks/index?language=EN" target="_blank" rel="noopener noreferrer">
+            <span>Reference Works</span>
+          </a>
+        </li>
+        <!--        <li>-->
+        <!--          <a value="book"  href="https://t.oversea.cnki.net/knavi/book/index" target="_blank" rel="noopener noreferrer">-->
+        <!--            <span>Books</span>-->
+        <!--          </a>-->
+        <!--        </li>-->
+      </ul>
+    </div>
+    <!--AI按钮-->
+    <div class="nxgphome-r headsearch">
+      <a class="nxgp-title" href="https://ai.oversea.cnki.net/inds/aigc?sysid=4&amp;lang=en" target="_blank" rel="noopener noreferrer" style="width: 130px; min-width: 130px;">CNKI AI<span class="icon-cate" style="margin-left: 4px;"></span></a>
+      <ul>
+        <li>
+          <a id="aiChat" href="https://ai.oversea.cnki.net/inds/aigc?sysid=4&amp;module=aigcAsk&amp;lang=en" target="_blank" rel="noopener noreferrer" style="width: 130px; min-width: 130px;">
+            <span>Intelligent Q &amp; A</span>
+          </a>
+        </li>
+        <li style="">
+          <a id="aiSearch" href="https://ai.oversea.cnki.net/inds/aigc?sysid=4&amp;module=aigcAccompaniedReading&amp;params=single&amp;lang=en" target="_blank" rel="noopener noreferrer" style="width: 130px; min-width: 130px;">
+            <span>Article Research</span>
+          </a>
+        </li>
+        <li style="">
+          <a id="aiStudy" href="https://ai.oversea.cnki.net/inds/aigc?sysid=4&amp;module=aigcAccompaniedReading&amp;params=multi&amp;lang=en" target="_blank" rel="noopener noreferrer" style="width: 130px; min-width: 130px;">
+            <span>Collection Research</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="nxgphome-r check headmycnkisearch" id="btnMyCnki">
+      <a class="nxgp-title" href="https://oversea.cnki.net/myspace/collect?uniplatform=OVERSEA&amp;language=en" target="_blank" rel="noopener noreferrer" style="width: 106px; min-width: 106px;">My CNKI</a>
+    </div>
+
+  </div>
+  <div class="right">
+    <div class="personal-area"><div class="itemPersonal subscribe" title="Subscribed"><a class="icon-subscribe" href="#"></a></div>
+      <!-- 多语言 -->
+      <div class="itemPersonal multilingual">
+        <span class="icon-multilingual" style="font-size: 0;">多语言</span>
+        <div class="list" id="headMultilingual">
+          <span class="list-item"><a language="chs" target="_self" href="https://oversea.cnki.net/kns8s/defaultresult/index?classid=B7ZYGRCM&amp;korder=SU&amp;kw=%E5%85%89%E5%88%BB%E6%9C%BA%20%E7%BB%B4%E6%8A%A4%20%E4%B8%AD%E8%8A%AF%E5%9B%BD%E9%99%85&amp;language=chs">简体中文</a></span>
+          <span class="list-item"><a language="cht" target="_self" href="https://oversea.cnki.net/kns8s/defaultresult/index?classid=B7ZYGRCM&amp;korder=SU&amp;kw=%E5%85%89%E5%88%BB%E6%9C%BA%20%E7%BB%B4%E6%8A%A4%20%E4%B8%AD%E8%8A%AF%E5%9B%BD%E9%99%85&amp;language=cht">繁體中文</a></span>
+          <span class="list-item active"><a language="en" target="_self" href="https://oversea.cnki.net/kns8s/defaultresult/index?classid=B7ZYGRCM&amp;korder=SU&amp;kw=%E5%85%89%E5%88%BB%E6%9C%BA%20%E7%BB%B4%E6%8A%A4%20%E4%B8%AD%E8%8A%AF%E5%9B%BD%E9%99%85&amp;language=en">English</a></span>
+        </div>
+      </div>
+      <!-- 帮助 -->
+      <div class="itemPersonal help">
+        <a class="icon-help" href="https://oversea.cnki.net/index/second/Faq.html#cardaq" target="_blank"></a>
+      </div>
+
+      <!-- 如果有更新消息，需要添加类名active -->
+<!--      <div class="item msg">-->
+<!--        <span class="icon-bell"></span>-->
+<!--        <div class="box">-->
+<!--          <div class="new-msg">-->
+<!--            <p class="title">【Update Notifications】</p>-->
+<!--            <div class="content"><div class="content-item"> <p class="subtitle">【发布】 AI增强检索</p><div class="content-list"><p class="msg-list">自然语言和智能交互的检索体验</p><p class="msg-list">融合关键词和语义向量的检索优势</p><p class="msg-list">AI增强段落检索，直达原文段落</p><p class="msg-list">提供生成引用、原文定位智慧化服务</p><p class="msg-list">作者/机构/基金等规范引导检索功能</p></div></div></div>-->
+<!--            <p class="btn-wrap" id="allUpdata">See More</p>-->
+<!--          </div>-->
+<!--          <div class="more-msg"><a href="https://piccache.cnki.net/kdn/index/newhelper/manual.html#frameupdate-1" target="_blank"><p class="text">View All Update Information</p></a></div>-->
+<!--        </div>-->
+<!--      </div>-->
+
+<!--      <div class="item">-->
+<!--        <span class="text">Recharge</span>-->
+<!--        <div class="list">-->
+<!--          <span class="list-item"><a href="https://zhifu.cnki.net/#/" target="_blank">Recharge Center</a></span>-->
+<!--          <span class="list-item"><a href="https://vipcard.cnki.net/ec/skwd/skwd.htm" target="_blank">Purchase CNKI Card</a></span>-->
+<!--        </div>-->
+<!--      </div>-->
+<!--      <span class="item">-->
+<!--                <a href="https://member.cnki.net/" target="_blank" rel="noopener noreferrer">-->
+<!--                    <span>Membership</span>-->
+<!--                </a>-->
+<!--            </span>-->
+    </div>
+    <div id="headerBox">
+    <div class="ecp_top-nav overseaNav" dir="ltr" style="display: block;"> <div class="ecp_tn-header" style="text-align: right;"> <div class="ecp_tn-nav" style="display: inline-block; float: none;"> <div class="ecp_tn-title"> <a id="Ecp_header_Mobile" class="ecp_tn-tab" target="_blank" href="https://m.cnki.net/mcnkidown/index.html" style="display: none;"><i>Mobile App</i></a>  <a id="Ecp_header_english" class="ecp_tn-tab" target="_blank" href="https://oversea.cnki.net" style="display: none;"><i>English</i></a> <!--<a id='Ecp_header_Map' class='ecp_tn-tab' target='_blank' href=''><i>Site Map</i></a>--> <a id="Ecp_header_Help" class="ecp_tn-tab" target="_blank" href="https://oversea.cnki.net/index/en/en-manual.html" style="display: none;"><i>Help Center</i></a> </div> </div> <div class="tn-person-r"> <div id="Ecp_top_login_div2" class="ecp_tn-title ecp_tn-title-login"> <!--登录--> <div id="Ecp_top_login" class="Ecp_top_login" style="display: none;"> <a class="ecp_tn-tab" href="javascript:void(0);"> <i>Login<span class="ecp_tn-arrow"></span></i> </a> </div> <!--弹框--> <div class="overseas-wrap" id="Ecp_top_login_layer" style="display: none"> <!-- 账号登录 --> <div class="account-login"> <p class="overseas-header">Password Login</p> <div class="tip"> <img src="https://o.oversea.cnki.net/newOverseaLogin/images/loginHeader/tip.png"> <span class="error-tip"></span> </div> <div class="continer"> <input type="text" id="ecpUsername" placeholder="Username" aria-label="Username" style=""><div style="position: relative"><input type="password" maxlength="20" id="ecpPassword" placeholder="Password" aria-label="Password" style=""><img src="https://o.oversea.cnki.net/newOverseaLogin/images/loginHeader/show_pwd.png" tabindex="0" onclick="ecpShowPwd()" id="ecp_showpwd"><img src="https://o.oversea.cnki.net/newOverseaLogin/images/loginHeader/hide_pwd.png" tabindex="0" onclick="ecpHidePwd()" id="ecp_hidepwd"> </div> <div class="authcode-wrap"> <div id="slideVerify" class="nc-container"></div> </div> <div class="auto"> <input type="checkbox" id="checkCode" style=""> <label for="checkCode" class="auto-login" name="auto-login">Automatic Login</label> </div> <div class="loginText"><span class="login-btn" tabindex="0" onclick="loginHandle()">Login</span><span class="ip-login" tabindex="0" onclick="ipLogin()">IP Login</span></div> <div class="third-party"> <p class="third-text">Other access methods:</p><img class="image" tabindex="0" onclick="linkToFsso()" title="Off-campus Access" id="fsso" src="https://o.oversea.cnki.net/newOverseaLogin/images/loginHeader/outsideSchool.png"> <img src="https://o.oversea.cnki.net/newOverseaLogin/images/loginHeader/wechat.png" tabindex="0" id="wechat" onclick="thirdLogin(0)" title="WeChat">  <!-- <img src='https://o.oversea.cnki.net/newOverseaLogin/images/loginHeader/microsoft.png' tabindex='0' id='microsoft' onclick='thirdLogin(1)' title='microsoft' /> --> <img src="https://o.oversea.cnki.net/newOverseaLogin/images/loginHeader/orcid.png" tabindex="0" id="orcid" onclick="thirdLogin(2)" title="ORCID"></div> <div class="divide"></div> <div class="btn-group"> <span class="forget" tabindex="0" onclick="forgetPassword()">Forget password?</span> <span class="top-register" tabindex="0" id="Origister" onclick="register()">Register Now</span> </div> </div> <!-- 右上角切换 --> <div class="toggle" onclick="toggleQrcodeLogin()"> <span class="login-text" id="login-text">Scan Code Login</span> <img id="ecpQrCodeImg" tabindex="0" src="https://o.oversea.cnki.net/newOverseaLogin/images/loginHeader/qrcode.png" alt="Scan Code Login"> </div> </div> <!--  扫码登录 --> <div class="qrcode-login"> <!-- 右上角切换 --> <div class="toggle" onclick="toggleAccountLogin()"> <span class="login-text">Password Login</span> <img tabindex="0" id="ecpPasswordImg" src="https://o.oversea.cnki.net/newOverseaLogin/images/loginHeader/account.png" alt="Password Login"> </div> <div class="body"> <p class="qrcode-text">Scan Code Login</p> <!-- 二维码 --> <div class="qrcode"> <div id="h-qrcodeW"> <div class="qrcode_zhezhao"> <p class="overdue-tip">The QR code has expired, click refresh</p> </div> </div> <div class="qrcode_img"><img id="ecpTipImg" src="https://o.oversea.cnki.net/newOverseaLogin/images/loginHeader/sys.png" alt="Scan Code Login"></div> </div> <p style="font-size: 14px;"> <span class="open-text">Scan code by</span><span class="app" tabindex="0" onclick="linkToAppPage()">CNKI EXPRESS APP</span><span class="qrcode-login-text">to login</span></p> </div> </div> </div> <!--退出--> <div id="Ecp_top_logout" class="ecp_tn-title" style=""> <a id="Ecp_top_logout_showLayer" class="ecp_tn-tab ecp_tn-tab-user Ecp_top_logout_showLayer" href="javascript:void(0);" style="display: none;"> <span class="tn-greeting">Welcome</span> <i><em title="" id="Ecp_loginShowName"></em><span class="ecp_tn-arrow"></span></i> </a> <!--包库登录--> <div id="Ecp_top_bk_login" style=""> <span style="vertical-align: middle">Welcome <span style="cursor: pointer" class="Ecp_top_logout_showLayer"> <span id="bk_login_bkname" class="login-name-color" title="某大学（已隐去）">某大学（已隐去）</span><span class="ecp_tn-arrow"></span></span>, <span class="Ecp_top_personal_login">Personal account</span></span> <a class="ecp_tn-tab" style="vertical-align: middle" href="javascript:void(0);"> <i style="padding-left: 8px" class="Ecp_top_login">Login<span class="ecp_tn-arrow"></span></i> </a> </div> <!--计费登录  没有父用户--> <div id="Ecp_top_jf_login" style="display: none"> <span style="position: relative;top: 12px">Welcome <span id="jf_login_bkname" class="login-name-color Ecp_top_logout_showLayer"></span><span class="ecp_tn-arrow Ecp_top_logout_showLayer"></span></span> </div> <!--计费登录  有父用户--> <div id="Ecp_top_jf_login2" style="display: none"> <span style="position: relative;top: 12px">Welcome <span id="bk_login_bkname2" class="login-name-color"></span>'s <span id="jf_login_bkname2" class="login-name-color Ecp_top_logout_showLayer jf_login_bkname2_en"></span><span class="ecp_tn-arrow Ecp_top_logout_showLayer"></span></span> </div> <div id="Ecp_top_logout_layer" class="tn-topmenulist tn-topmenulist-a tn-topmenulist-a-user" style="display: none; left: 48px;"> <ul class="tn-text-list"> <li><a id="Ecp_MycnkiLink" href="https://o.oversea.cnki.net/mycnki/myAccount.html#/?lang=en" target="_blank">My Account</a></li> <li><a id="Ecp_top_logoutClick">Logout</a></li> </ul> </div> </div> </div> <!--其他--> <div class="ecp_tn-title" id="Ecp_header_Register" style="display: none;"> <a class="ecp_tn-tab" target="_blank" href="https://o.oversea.cnki.net/Register/CommonRegister.aspx?lang=en-US&amp;returnUrl=https%3A%2F%2Foversea.cnki.net%2Fkns8s%2Fdefaultresult%2Findex%3Fclassid%3DB7ZYGRCM%26korder%3DSU%26kw%3D%25E5%2585%2589%25E5%2588%25BB%25E6%259C%25BA%2520%25E7%25BB%25B4%25E6%258A%25A4%2520%25E4%25B8%25AD%25E8%258A%25AF%25E5%259B%25BD%25E9%2599%2585"><i>Register</i></a> </div> <div class="ecp_tn-title" id="Ecp_header_mycnki" style="display:none;"> <a class="ecp_tn-tab" target="_blank" href="https://my.cnki.net"><i>My CNKI<em class="icon-new"></em></i></a> </div> <div class="ecp_tn-title" id="Ecp_header_ChargeCenter" style="display: none;"> <a class="ecp_tn-tab" target="_blank" href="https://o.oversea.cnki.net/mycnki/index.html?lang=en"><i>Recharge Center</i></a> </div> <div class="ecp_tn-title" id="Ecp_header_BuyCard" style="display: none;"> <a class="ecp_tn-tab" target="_blank" href="https://oversea.cnki.net/index/personal_service/en/index-en.html"><i>Purchase CNKI Card</i></a> </div> </div> </div> <input type="hidden" id="Ecp_LoginUserName" style=""> <input type="hidden" id="Ecp_LoginUid" style=""> <p style="display:none" id="Ecp_ReturnMsg"></p> </div></div>
+  </div>
+  <input type="hidden" id="lubanSearchTypeUrl" value="https://oversea.cnki.net/openapi/luban/v1/tags/data?func=KNS&amp;tag=get_jsfs&amp;prod=OVERSEA" style="">
+
+  <script>
+
+  </script>
+
+</div></header>
+</div><script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/head/20261022v1/loginhead/layer/layer.js"></script>
+
+<div class="module-main">
+    <div id="ModuleSearch">
+        <div>
+
+<div class="search-box">
+    <div class="content">
+        <div class="search-left">
+
+            <!--data-classify-->
+        </div>
+        <!--search-left-->
+        <div class="search-main">
+            <div class="input-box">
+                <div class="sort reopt">
+                    <div class="sort-default">
+                        <span title="Subject">Subject</span>
+                        <i class="icon-sort"></i>
+                        <input type="hidden" id="postfield" style="">
+                        <input type="hidden" id="selectfield" value="SU" korder="SU" data-opt="TOPRANK" title="Subject" vmode="" style="">
+                        <input type="hidden" id="advSearchUrl" value="/AdvSearch" style="">
+                        <input type="hidden" id="defaultSearchUrl" value="/search" style="">
+                        <input type="hidden" id="aiUrl" value="https://ai.oversea.cnki.net/inds/aigc?sysid=4&amp;lang=en" style="">
+                    </div>
+
+                    <!-- 检索项-->
+                    
+
+                
+    <div class="sort-list">
+        <ul>
+            
+            <li name="true" data-val="SU" class="cur">
+                <a value="TOPRANK" title="Subject">Subject</a>
+            </li>
+            <li name="false" data-val="TKA">
+                <a value="FUZZY" title="Title &amp; Keyword &amp; Abstract">Title &amp; Keyword &amp; Abstract</a>
+            </li>
+            <li name="false" data-val="KY">
+                <a value="DEFAULT" title="Keyword">Keyword</a>
+            </li>
+            <li name="false" data-val="TI">
+                <a value="FUZZY" title="Title">Title</a>
+            </li>
+            <li name="false" data-val="AU">
+                <a value="DEFAULT" title="Author">Author</a>
+            </li>
+            <li name="false" data-val="AF">
+                <a value="FUZZY" title="Author Affiliation">Author Affiliation</a>
+            </li>
+            <li name="false" data-val="TU">
+                <a value="FUZZY" title="Supervisor">Supervisor</a>
+            </li>
+            <li name="false" data-val="FTU">
+                <a value="DEFAULT" title="First Supervisor">First Supervisor</a>
+            </li>
+            <li name="false" data-val="LY">
+                <a value="FUZZY" title="Literature Sources">Literature Sources</a>
+            </li>
+            <li name="false" data-val="AB">
+                <a value="FUZZY" title="Abstract">Abstract</a>
+            </li>
+            <li name="false" data-val="CO">
+                <a value="FUZZY" title="Subhead">Subhead</a>
+            </li>
+            <li name="false" data-val="RF">
+                <a value="DEFAULT" title="Reference">Reference</a>
+            </li>
+            <li name="false" data-val="CLC">
+                <a value="SUFFIX" title="Chinese Library Classification">Chinese Library Classification</a>
+            </li>
+            <li name="false" data-val="XF">
+                <a value="FUZZY" title="Discipline">Discipline</a>
+            </li>
+            <li name="false" data-val="DOI">
+                <a value="PREFIX" title="DOI">DOI</a>
+            </li>
+        </ul>
+        
+            <input type="hidden" id="showField" value="true" style="">
+            <input type="hidden" id="showField1" value="" style="">
+            <input type="hidden" id="displaySearchExtra" value="" style="">
+            <input type="hidden" id="searchTip" value="" style="">
+        
+    </div>
+
+</div>
+                <!--sort-->
+                <span class="btn-clear" style="display: inline;">×</span>
+                <input id="txt_search" class="search-input" type="text" autocomplete="off" placeholder=" " maxlength="100" data-checkedcode="" data-authorcode="" data-authorunit="" data-field="" value="光刻机 维护 中芯国际" searchword="" aria-label=" " style="font-size: 14px;">
+                <a class="btn-cleartext" href="javascript:void(0)" title="#"></a>
+                <span class="image-search-btn" style="display: none"></span>
+                <input class="search-btn" type="button" value="" aria-label="" style="">
+                <a class="csmart" aria-label="CNKI SMART" onclick="window.open($('#aiUrl').val()+($('#txt_search').val()?'&amp;w='+encodeURIComponent($('#txt_search').val()):''));return false;">
+                    <img src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/oversea/en/images/btn-ai.svg" alt="CNKI SMART">
+                </a>
+                
+                <div class="droplist recommend-info is-hide" style="display: none;">
+                    <ul></ul>
+                    <div class="search-page">
+                        <a class="but-l">&lt;</a>
+                        <b>1</b> / <em>10</em>
+                        <a class="but-r">&gt;</a>
+                    </div>
+                </div>
+            </div>
+            <a class="btn-result-search" href="javascript:void(0)">Search in Result</a>
+            <a id="searchset" class="btn-search-set" onclick="searchSet()" style="display: none;">Search Options</a>
+        </div>
+        <!--search-main-->
+        
+    <div id="imgSearchContent" class="analyzing-content" style="display: none;">
+      <div class="analyzing-container">
+        <!-- 标题栏 -->
+        <div class="title">
+          <span class="type-btn" id="typeBtn">
+            <span class="active" data-type="1">以图搜图</span>
+            <span data-type="2">图片解析</span>
+          </span>
+        </div>
+        <!-- 上传区域 -->
+        <div class="up-content" id="dropZone">
+          <div class="el-upload__img">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 24 24' fill='%231b66e6'%3E%3Cpath d='M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z'/%3E%3C/svg%3E" alt="upload">
+          </div>
+          <div class="el-upload__text">拖拽、Ctrl+V 粘贴图片至此</div>
+          <div class="el-upload__tip">
+            支持 jpg，png，jpeg，bmp 等格式，最大10M，最多上传 1 个文件
+          </div>
+          <button class="el-button--primary" id="uploadBtn">上传图片</button>
+          <input type="file" id="fileInput" accept=".jpg,.png,.jpeg,.bmp" style="">
+          <div class="paste-hint">✨ 支持粘贴 (Ctrl+V) 或拖拽</div>
+          <!-- 文件预览占位 -->
+          <div class="file-list-preview" id="filePreview"></div>
+        </div>
+      </div>
+    </div>
+
+
+
+
+    </div>
+</div>
+<input type="hidden" id="hidRecommendApi" value="https://t.oversea.cnki.net/sug" style="">
+<input type="hidden" id="hidKnaviApi" value="https://t.cnki.net/publication-api/v1/navi" style="">
+</div>
+        <div>
+
+<div class="top-doctype">
+    <div class="content">
+        <input type="hidden" id="isscdb" value="0" style="">
+        <input type="hidden" id="classid" value="B7ZYGRCM" style="">
+        <input type="hidden" id="resource" value="DISSERTATION" style="">
+        <input type="hidden" id="rlang" value="Both" style="">
+        <input type="hidden" id="ilr" value="0" style="">
+        <input type="hidden" id="displayMode" value="listmode" style="">
+        <div class="all-box">
+            <a data-id="all" class="all" name="classify" href="javascript:void(0)" classid="R0DPFOXP" resource="CROSSDB" data-showbtn="true" data-lang="Both" isdefault="true" data-en="WWJD,WWPD,SOSD" data-chs="CJFQ,CAPJ,ZHYX,CJTL,CDFD,CMFD,CPFD,IPFD,CCND,CCGB,SCSF,SCHF,SCSD,SNAD,CCJD,CJFN" searchable="true" supportadv="true"><span>ALL</span><em></em></a>
+            <div class="switch-ChEn is-hidden">
+                <a class="ch" data-val="Chinese">Chinese</a>
+                <a class="en" data-val="Foreign">Other Languages</a>
+            </div>
+            <input type="hidden" id="CheckedDB" value="ON8XK5WL,B7ZYGRCM,BT8YKI4I,TBRPZP83,I8IOAWAD,HT3U9UVL,BHWTLLXZ,SZU0GLDC,IAF5Y951" data-htime="1793150673838" style="">
+        </div>
+
+        <ul class="doctype-menus keji">
+            <div class="btn-wrap"><button class="btn-pre disabled"><i></i></button></div>
+            
+                <li>
+                    
+                    <a href="javascript:void(0)" name="classify" classid="ON8XK5WL" resource="JOURNAL" data-showbtn="true" data-lang="Both" isdefault="false" supportthirdparty="false" data-en="WWJD" data-chs="CJFQ,CAPJ,ZHYX,CJTL" searchable="true" supportadv="true">
+                        <span>Academic Journals</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                
+
+                
+
+                <li class="haschild cur">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="B7ZYGRCM" resource="DISSERTATION" data-showbtn="false" isdefault="false" supportthirdparty="false" data-lang="Chinese" data-chs="CDFD,CMFD" searchable="true" supportadv="true">
+                        <span>Theses &amp; Dissertations</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="B7ZYGRCM" resource="DISSERTATION" data-showbtn="false" isdefault="false" supportthirdparty="false" data-lang="Chinese" data-chs="CDFD,CMFD" searchable="true" supportadv="true">
+                                <span>Theses &amp; Dissertations</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="HNXQ58ZR" resource="DISSERTATION" data-showbtn="false" prcode="B7ZYGRCM" isdefault="false" supportthirdparty="false" data-lang="Chinese" data-chs="CDFD" searchable="true" supportadv="true">
+                                    <span>Doctoral Dissertations</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="RJS22WAT" resource="DISSERTATION" data-showbtn="false" prcode="B7ZYGRCM" isdefault="false" supportthirdparty="false" data-lang="Chinese" data-chs="CMFD" searchable="true" supportadv="true">
+                                    <span>Master's Theses</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                
+
+                
+
+                <li class="haschild">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="BT8YKI4I" resource="CONFERENCE" data-showbtn="false" isdefault="false" supportthirdparty="false" data-lang="Both" data-en="WWPD" data-chs="CPFD,IPFD" searchable="true" supportadv="true">
+                        <span>Conferences</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="BT8YKI4I" resource="CONFERENCE" data-showbtn="false" isdefault="false" supportthirdparty="false" data-lang="Both" data-en="WWPD" data-chs="CPFD,IPFD" searchable="true" supportadv="true">
+                                <span>Conferences</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="48VMO652" resource="CONFERENCE" data-showbtn="false" prcode="BT8YKI4I" isdefault="false" supportthirdparty="false" data-lang="Chinese" data-chs="CPFD" searchable="true" supportadv="true">
+                                    <span>China Conferences</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="XL02BDJN" resource="CONFERENCE" data-showbtn="false" prcode="BT8YKI4I" isdefault="false" supportthirdparty="false" data-lang="Chinese" data-chs="IPFD" searchable="true" supportadv="true">
+                                    <span>International Conferences</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="OIZN7GI1" resource="CONFERENCE" data-showbtn="false" prcode="BT8YKI4I" isdefault="false" supportthirdparty="false" data-lang="Foreign" data-en="WWPD" searchable="false" supportadv="true">
+                                    <span>Foreign Conferences</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                <li>
+                    
+                    <a href="javascript:void(0)" name="classify" classid="TBRPZP83" resource="NEWSPAPER" data-showbtn="false" data-lang="Chinese" isdefault="false" supportthirdparty="false" data-chs="CCND" searchable="true" supportadv="true">
+                        <span>Newspapers</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                <li>
+                    
+                    <a href="javascript:void(0)" name="classify" classid="4SCRTXA2" resource="ALMANAC" data-showbtn="false" data-lang="Chinese" isdefault="false" supportthirdparty="false" data-chs="CYFD" searchable="true" supportadv="true">
+                        <span>Yearbooks</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                <li>
+                    
+                    <a href="javascript:void(0)" name="classify" classid="I8IOAWAD" resource="BOOK" data-showbtn="false" data-lang="Chinese" isdefault="false" supportthirdparty="false" data-chs="CCGB" searchable="true" supportadv="true">
+                        <span>Books</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                
+
+                
+
+                <li class="haschild">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="O9PLHSSP" resource="PATENT" data-showbtn="false" isdefault="false" supportthirdparty="false" data-lang="Both" data-en="SOPD" data-chs="SCPD" searchable="true" supportadv="true">
+                        <span>Patents</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="O9PLHSSP" resource="PATENT" data-showbtn="false" isdefault="false" supportthirdparty="false" data-lang="Both" data-en="SOPD" data-chs="SCPD" searchable="true" supportadv="true">
+                                <span>Patents</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="0RV3BA95" resource="PATENT" data-showbtn="false" prcode="O9PLHSSP" isdefault="false" supportthirdparty="false" data-lang="Chinese" data-chs="SCPD" searchable="true" supportadv="true">
+                                    <span>China Patent</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="FA78L6HV" resource="PATENT" data-showbtn="false" prcode="O9PLHSSP" isdefault="false" supportthirdparty="false" data-lang="Foreign" data-en="SOPD" searchable="true" supportadv="true">
+                                    <span>Overseas Patent</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                
+
+                
+
+                <li class="haschild">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="HT3U9UVL" resource="STANDARD" data-showbtn="false" isdefault="false" supportthirdparty="false" data-lang="Both" data-en="SOSD" data-chs="SCSF,SCHF,SCSD" searchable="true" supportadv="true">
+                        <span>Standards</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="HT3U9UVL" resource="STANDARD" data-showbtn="false" isdefault="false" supportthirdparty="false" data-lang="Both" data-en="SOSD" data-chs="SCSF,SCHF,SCSD" searchable="true" supportadv="true">
+                                <span>Standards</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="HL17GJRY" resource="STANDARD" data-showbtn="false" prcode="HT3U9UVL" isdefault="false" supportthirdparty="false" data-lang="Chinese" data-chs="SCSF" searchable="true" supportadv="true">
+                                    <span>National Standard</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="93TPH0PF" resource="STANDARD" data-showbtn="false" prcode="HT3U9UVL" isdefault="false" supportthirdparty="false" data-lang="Chinese" data-chs="SCHF" searchable="true" supportadv="true">
+                                    <span>Industrial Standard</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="G86PCZM9" resource="STANDARD" data-showbtn="false" prcode="HT3U9UVL" isdefault="false" supportthirdparty="false" data-lang="Both" data-en="SOSD" data-chs="SCSD" searchable="true" supportadv="true">
+                                    <span>Standard Bibliography</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                <a href="https://r.cnki.net/inds/advsearch?sysid=102" target="_blank" classid="512Q21U6" data-showbtn="false" isdefault="false" supportthirdparty="false" searchable="false" supportadv="false">
+                                    <span>Corporate Standard</span><em></em>
+                                </a>
+                                
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                <li class="is-last">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="BHWTLLXZ" resource="ACHIEVEMENTS" data-showbtn="false" data-lang="Chinese" isdefault="false" supportthirdparty="false" data-chs="SNAD" searchable="true" supportadv="true">
+                        <span>Achievements</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                
+
+                
+
+                
+            
+                
+
+                
+
+                
+            
+                
+
+                
+
+                
+            
+
+        <div class="is-bottom-list"><li class="is-bottom is-hide">
+                    <a href="javascript:void(0)" name="classify" classid="BHWTLLXZ" resource="ACHIEVEMENTS" data-showbtn="false" isdefault="false" supportthirdparty="false" data-lang="Chinese" data-chs="SNAD" searchable="true">
+                        <span>Achievements</span><em></em></a>
+                    
+                </li><li class="is-bottom">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="SZU0GLDC" resource="JOURNAL" data-showbtn="false" data-lang="Chinese" isdefault="false" supportthirdparty="false" data-chs="CCJD" searchable="true" supportadv="true">
+                        <span>Monographic Serials</span><em></em></a>
+                </li><li class="is-bottom">
+                    <a href="https://gongjushu.oversea.cnki.net/" target="_blank" classid="XR3FZ9IJ" data-showbtn="false" isdefault="false" supportthirdparty="false" searchable="false" supportadv="false">
+                        <span>Reference Books</span><em></em>
+                    </a>
+                    
+                </li><li class="is-bottom">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="IAF5Y951" resource="JOURNAL" data-showbtn="false" data-lang="Chinese" isdefault="false" supportthirdparty="false" data-chs="CJFN" searchable="true" supportadv="true">
+                        <span>Magazines</span><em></em></a>
+                </li></div></ul>
+
+        <a id="more" class="btn-crossDb-search" href="javascript:void(0);" title="More Resources">
+            <i></i>
+        </a>
+    </div>
+    <input type="hidden" id="hidRecommendApi" value="https://t.oversea.cnki.net/sug" style="">
+    <!--aisearch 相关-->
+    <input type="hidden" value="" id="aiSearchApiUrl" style="">
+    <input type="hidden" value="" id="imageApiUrl" style="">
+    <input type="hidden" value="" id="aiSearchApiClientId" style="">
+    <input type="hidden" value="" id="aiSearchApiToken" style="">
+    <input type="hidden" value="" id="aiSearchApiClassId" style="">
+    <!--文内图片附属信息查询接口-->
+    <input type="hidden" value="" id="hidAttachUrl" style="">
+    <input type="hidden" value="" id="hidAttachVideoUrl" style="">
+
+    
+    
+        <script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/min/common.min.js"></script>
+        <script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/min/cnkisug.min.js"></script>
+        <script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/min/kns.common.min.js"></script>
+        <script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/min/kns.brief.min.js"></script>
+        <script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/min/dblistnew.index.min.js"></script>
+    
+
+</div></div>
+        
+    </div>
+    <div class="module-wrap-content wrap-content is-filter-on">
+
+        <div class="module-wrap-aside w256">
+            <div id="gcts" style="display:none">
+                <div class="title"><b title="" class="noorders"></b><i class="icon icon-arrow"></i></div>
+                <div class="gcts-wrap">
+                    <ul class="gcts-content">
+                    </ul>
+                    <p class="gcts-more"><span>更多</span></p>
+                </div>
+                <input type="hidden" id="gctsIsbns" value="" style="">
+                <input type="hidden" id="libsMore" style="">
+                <input type="hidden" id="libsUrl" value="" style="">
+                <input type="hidden" id="libsList" value="" style="">
+                <input type="hidden" id="authorSearchUrl" value="" style="">
+            </div>
+            <div id="ModuleGroupFilter">
+                <!-- 分组结果的占位模板-->
+<div class="sidebar-filter">
+    <a class="icon-arrow-filter" style=""><i></i></a>
+<!--    <div class="kjsk">-->
+<!--        <dl>-->
+<!--            <dt id="btnKjSkTab" class="subtit sidedh-bar">-->
+<!--                <a class="" onclick="clickKjSkTab(this)"-->
+<!--                   style="height:35px;width: 48%;border:1px #eee solid;margin: 1px;"-->
+<!--                   value="kj">Sci &amp; Tech</a>-->
+<!--                <a class="" onclick="clickKjSkTab(this)"-->
+<!--                   style="height:35px;width: 48%;border:1px #eee solid;margin: 1px;"-->
+<!--                   value="sk">Humanity &amp; Social</a>-->
+<!--            </dt>-->
+<!--        </dl>-->
+<!--    </div>-->
+    <div id="rssreslut"><dl><dt class="tit2"><b class="noorders">Subscribed</b></dt><dd><div class="rssreslut"><label><input id="newrssCheck" type="checkbox" text="Subscribed" value="Subscribed" style=""><span title="Subscribed">Subscribed</span></label></div></dd></dl> </div><div id="divGroup" class="sidebar-filter-sort js-condition js-single"><dl class="  " groupid="CCL"><dt class="tit" groupid="CCL" groupitem="Disciplines"><b title=" Only the  First 40,000 records are grouped" class="noorders">Disciplines</b><i class="icon icon-arrow"></i><i class="icon icon-visual" title="Visual" onclick="Visualization.pop.showGroup(event,this,1)"></i></dt><dd field="CCL" tit="Disciplines"><div class="resultlist" onmouseout="mouseout(this)" onmouseenter="resultHide($(this))"><ul><li style="display:list-item"><input type="checkbox" value="J152" text="Enterprise Economy" title="Enterprise Economy" style=""> <a href="javascript:void(0)" title="Enterprise Economy">Enterprise Economy<span>(2)</span></a></li><li style="display:list-item"><input type="checkbox" value="I135" text="Wireless Electronics" title="Wireless Electronics" style=""> <a href="javascript:void(0)" title="Wireless Electronics">Wireless Electronics<span>(2)</span></a></li><li style="display:list-item"><input type="checkbox" value="J163" text="Accounting" title="Accounting" style=""> <a href="javascript:void(0)" title="Accounting">Accounting<span>(2)</span></a></li><li style="display:list-item"><input type="checkbox" value="J150" text="Theory of Industrial Economy" title="Theory of Industrial Economy" style=""> <a href="javascript:void(0)" title="Theory of Industrial Economy">Theory of Industrial Economy<span>(2)</span></a></li></ul> </div></dd></dl><dl class="is-up-fold off " groupid="YE"><dt class="tit" groupid="YE" groupitem="Degree Year"><b title=" Only the  First 40,000 records are grouped" class="noorders">Degree Year</b><i class="icon icon-arrow"></i><i class="icon icon-visual" title="Visual" onclick="Visualization.pop.showGroup(event,this,1)"></i></dt><dd field="YE" tit="Degree Year"><div class="resultlist" onmouseout="mouseout(this)" onmouseenter="resultHide($(this))"> </div></dd></dl><dl class="is-up-fold off " groupid="YJCC"><dt class="tit" groupid="YJCC" groupitem="Research Level"><b title=" Only the  First 40,000 records are grouped" class="noorders">Research Level</b><i class="icon icon-arrow"></i><i class="icon icon-visual" title="Visual" onclick="Visualization.pop.showGroup(event,this,1)"></i></dt><dd field="YJCC" tit="Research Level"><div class="resultlist" onmouseout="mouseout(this)" onmouseenter="resultHide($(this))"> </div></dd></dl><dl class="is-up-fold off " groupid="SBC"><dt class="tit" groupid="SBC" groupitem="Major"><b title=" Only the  First 40,000 records are grouped" class="noorders">Major</b><i class="icon icon-arrow"></i><i class="icon icon-visual" title="Visual" onclick="Visualization.pop.showGroup(event,this,1)"></i></dt><dd field="SBC" tit="Major"><div class="resultlist" onmouseout="mouseout(this)" onmouseenter="resultHide($(this))"> </div></dd></dl><div class="sidebar-filter-btns fixed disableclick" style="display:none"><a class="btn-submit" href="javascript:void(0)" onclick="mutiSelectedGroup()">Confirm</a> <a class="btn-clearall" href="javascript:void(0)">Clear</a></div><input id="traceid" type="hidden" value="156c9b8ce24c417198cc89e08ab09d4a.303.17931506751123145" style=""> <input type="hidden" value="false" id="hasFulltextBtn" style=""></div>
+    <!-- 广告加载阻塞页面，删除，需要改成js异步加载 -->
+    
+    <input type="hidden" id="isGroup" value="false" style="">
+</div>
+
+            </div>
+        </div>
+        <div class="module-wrap-aside main">
+            <!--检索条件-->
+            <div class="result-con-l" style="">
+                <div class="search-his-tip">
+                    <span class="tip-range">Search Range：</span>
+                    <b class="range"><b>Theses &amp; Dissertations</b></b>
+                    <span class="conditions"><a><i>&gt;</i>Subject：光刻机 维护 中芯国际</a></span>
+                    <a class="tiphide" style="display: none">×</a>
+                    <input type="hidden" id="scdbfield" value="" style="">
+                </div>
+                <a class="btn-subscribe js-haslogin" id="btnSubscribe" href="javascript:void(0)">Subject Customization</a>
+                <a class="btn-search-his" href="javascript:void(0)">Search History</a>
+                <input type="hidden" id="authorSearchBtnShow" value="" style="">
+                <a target="_blank" id="author_search" class="btn-author-search" href="javascript:void(0)" style="display:none">Author of literature traceability</a>
+            </div>
+            <!--检索结果展示-->
+            <div id="ModuleSearchResult">
+
+    <div id="briefBox">
+        
+            <div>
+                <!--检索结果工具条-->
+                <div class="toolbar">
+    <div id="countPageDiv" class="result-con-r">
+        <span class="pagerTitleCell"><span>Total:</span>
+            <em>2</em>
+            <span>articles</span>
+        </span>
+
+        
+
+    </div>
+    <!--翻译开关-->
+    <div class="original-tips"><i></i> Some fields may be automatically translated. <span class="original-button">View Original</span></div>
+    <!--法律法规的条目用classid判断是否要隐藏(初始化隐藏)，后面的js还会处理法律条目的隐藏，避免使用classid这个值造成的影响-->
+    <div class="toolbar-col">
+        
+        
+            <div class="checkcount">
+                <label class="checkAll">
+                    <input type="checkbox" name="selectCheckbox" id="selectCheckAll1" onclick="$(this).filenameClick()" style="">All</label>
+                <span>Selected</span>
+                <em title="Click to view the selected literature" id="selectCount" name="selectCount">0</em>
+                <a href="javascript:$(this).filenameClear();">Clear</a>
+            </div>
+            <ul class="dropdown-analysis-btns" id="batchOpsBox">
+                <!--!#strings.isEmpty(brief.getButtonMap().get("NXGP_SEARCH_BULKOPERATE_TOLOCAL"))
+                &&#strings.containsIgnoreCase(brief.getButtonMap().get("NXGP_SEARCH_BULKOPERATE_TOLOCAL"),brief.getDbcode())-->
+                <li class="bulkdownload export" style="display: none;">
+                    <a href="javascript:void(0)">Batch Favorite</a><i class="icon-d"></i>
+                    <ul>
+                        
+                        
+                        
+                        
+                    </ul>
+                </li>
+                <li>
+                    <a href="javascript:void(0)">Export and Analysis</a><i class="icon-d"></i>
+                    <ul>
+                        <li class="export">
+                            <a href="javascript:void(0)">Export Reference</a>
+                            <i class="icon-r"></i>
+                            <ul class="secondUl">
+                                <li><a href="javascript:void(0)" exporttype="GBTREFER">GB/T 7714-2025 Citation</a>
+                                </li>
+                                
+                                <li><a href="javascript:void(0)" exporttype="REFER">CAJ-CD Citation</a></li>
+                                <li><a href="javascript:void(0)" exporttype="MLA">MLA</a></li>
+                                <li><a href="javascript:void(0)" exporttype="APA">APA</a></li>
+                                <li><a href="javascript:void(0)" exporttype="NEW">Novelty Search(citation format)</a></li>
+                                <li><a href="javascript:void(0)" exporttype="newdefine">Novelty Search(self-defined)</a>
+                                </li>
+                                <li><a href="javascript:void(0)" exporttype="Refworks">Refworks</a>
+                                </li>
+                                <li><a href="javascript:void(0)" exporttype="EndNote">EndNote</a>
+                                </li>
+                                <li><a href="javascript:void(0)" exporttype="NoteExpress">NoteExpress</a>
+                                </li>
+                                <li><a href="javascript:void(0)" exporttype="NodeFirst">NoteFirst</a>
+                                </li>
+                                <li><a href="javascript:void(0)" exporttype="BibTex">BibTex</a>
+                                </li>
+                                <li><a href="javascript:void(0)" exporttype="selfDefine">Self-defined</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li id="analysisLi">
+                            <a href="javascript:void(0)">Visual Analysis</a><i class="icon-r"></i>
+                            <ul class="secondUl">
+                                <li id="anisys_select"><a href="javascript:void(0)">
+                                    Analysis of Selected Results
+                                    (<span>0</span>)</a></li>
+                                <li id="anisys_all"><a href="javascript:void(0)">Analysis of All Search Results</a>
+                                </li>
+                            </ul>
+                        </li>
+                        
+                        
+                        <!--                        <li id="chaXin">-->
+                        <!--                            <a href="https://chaxin.cnki.net/" th:text="#{M_Export_科技查新}" target="_blank"></a>-->
+                        <!--                        </li>-->
+                    </ul>
+                </li>
+                
+                
+            </ul>
+        
+        <ul class="change-list" id="DivDisplayMode">
+            <li title="detail" data-obj="result-piclist" data-mode="custommode"><i class="icon-detail"></i></li>
+            
+            
+            
+
+            
+
+            <li title="list" data-obj="result-table-list" data-mode="listmode" class="active"><i class="icon-table"></i></li>
+
+            
+
+            
+            
+            
+            
+            
+
+            
+
+            
+
+            
+
+            
+        </ul>
+        <div class="statistic">
+            <div id="id_grid_display_num" class="page-show-count"><span>Records/Page</span>
+                <div class="sort" id="perPageDiv">
+                    <div class="sort-default">
+                        <span>20</span>
+                        <i class="icon icon-sort"></i>
+                    </div>
+                    <ul class="sort-list" style="display: none;">
+                        <li data-val="10"><a href="javascript:void(0);">10</a>
+                        </li>
+                        <li data-val="20" class="cur"><a href="javascript:void(0);">20</a>
+                        </li>
+                        <li data-val="50"><a href="javascript:void(0);">50</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="order-group" id="sortList">
+            <span>Sort：</span>
+            <ul class=" DESC  order" id="orderList">
+                <li id="FFD" value="FFD" title="Only valid within 8 million records" data-sort="FFD" data-onlydesc="DESC" data-defaults="false">Relevance</li>
+                <li class="DESC cur" id="PT" value="PT" title="Only valid within 8 million records" data-sort="PT" data-onlydesc="BOTH" data-defaults="true">Publication Date</li>
+                <li id="CF" value="CF" title="Only valid within 8 million records" data-sort="CF" data-onlydesc="BOTH" data-defaults="false">Cites</li>
+                <li id="DFR" value="DFR" title="Only valid within 8 million records" data-sort="DFR" data-onlydesc="BOTH" data-defaults="false">Downloads</li>
+                <li id="YEX" value="YEX" title="Only valid within 8 million records" data-sort="YEX" data-onlydesc="BOTH" data-defaults="false">Degree Year</li>
+                <li id="ZH" value="ZH" title="Only valid within 8 million records" data-sort="ZH" data-onlydesc="DESC" data-defaults="false">Overall</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 图片对比底部栏 -->
+    
+    <input type="hidden" value="" id="hidBatchBalanceUrl" style="">
+
+    <input type="hidden" id="RecSysAPI" value="https://recsys.oversea.cnki.net/RCDService" style="">
+    <input type="hidden" value="https://login.cnki.net" id="hidLoginUrl" style="">
+    <input type="hidden" value="https://aiplus.cnki.net/cnki-ai-api/aiplus/v1/summary/cross.html" id="hidAiExportUrl" style="">
+    <div id="modalBoxAiExport1" style="display:none;">
+    <div class="layer-mask"></div>
+    <div class="layerwxzs" id="layer-wxzs">
+        <div class="layer-title-wrap">
+            <div class="layer-title"></div>
+            <span class="icon icon-close">×</span>
+        </div>
+        <div class="layer-wrap">
+            <div class="label-wrap">
+                <div class="label-item">更专业</div>
+                <div class="label-item">更全面</div>
+                <div class="label-item">更深入</div>
+                <div class="label-item">更系统</div>
+            </div>
+            <div class="content-text">AI文献综述是专为文献调研场景设计的AI增值服务，可根据您选择的文献，一键生成内容丰富、层次清晰、分析深入的高质量文献综述，助力您高效挖掘研究价值，深度洞察学术前沿。 </div>
+            <div class="prompt-wrap">
+                <span class="prompt-icon"></span>
+                <p class="text">请登录个人账号使用。</p>
+            </div>
+        </div>
+        <div class="btn-wrap">
+            <!-- 按钮共四种提示，注意区分 -->
+            <span class="wxzs-btn">登录个人账号使用</span>
+        </div>
+    </div>
+</div>
+    <div id="modalBoxAiExport2" style="display:none;">
+    <div class="layer-mask"></div>
+    <div class="layerwxzs" id="layer-wxzs">
+        <div class="layer-title-wrap">
+            <div class="layer-title"></div>
+            <span class="icon icon-close">×</span>
+        </div>
+        <div class="layer-wrap">
+            <div class="label-wrap">
+                <div class="label-item">更专业</div>
+                <div class="label-item">更全面</div>
+                <div class="label-item">更深入</div>
+                <div class="label-item">更系统</div>
+            </div>
+            <div class="content-text">AI 文献综述可根据您选择的文献，一键生成内容丰富、层次清晰、分析深入的高质量文献综述，助力您高效挖掘研究价值，深度洞察学术前沿。</div>
+            <div class="prompt-wrap">
+                <span class="prompt-icon"></span>
+                <p class="text">AI文献综述是专为文献调研场景设计的AI增值服务，按次计费。</p>
+            </div>
+        </div>
+        <div class="btn-wrap">
+            <!-- 按钮共四种提示，注意区分 -->
+            <span class="wxzs-btn">开始生成综述</span>
+        </div>
+    </div>
+</div>
+    <div id="modalBoxAiExport3" style="display:none;">
+    <div class="layer-mask"></div>
+    <div class="layerwxzs" id="layer-wxzs">
+        <div class="layer-title-wrap">
+            <div class="layer-title"></div>
+            <span class="icon icon-close">×</span>
+        </div>
+        <div class="layer-wrap">
+            <div class="label-wrap">
+                <div class="label-item">更专业</div>
+                <div class="label-item">更全面</div>
+                <div class="label-item">更深入</div>
+                <div class="label-item">更系统</div>
+            </div>
+            <div class="content-text">AI 文献综述可根据您选择的文献，一键生成内容丰富、层次清晰、分析深入的高质量文献综述，助力您高效挖掘研究价值，深度洞察学术前沿。</div>
+        </div>
+        <div class="btn-wrap">
+            <!-- 按钮共四种提示，注意区分 -->
+            <span class="wxzs-btn">开始生成综述</span>
+        </div>
+    </div>
+</div>
+    <div id="modalBoxAiExport4" style="display:none;">
+    <div class="layer-mask"></div>
+    <div class="layerwxzs" id="layer-wxzs">
+        <div class="layer-title-wrap">
+            <div class="layer-title"></div>
+            <span class="icon icon-close">×</span>
+        </div>
+        <div class="layer-wrap">
+            <div class="label-wrap">
+                <div class="label-item">更专业</div>
+                <div class="label-item">更全面</div>
+                <div class="label-item">更深入</div>
+                <div class="label-item">更系统</div>
+            </div>
+            <div class="content-prompt">AI文献综述是专为文献调研场景设计的AI增值服务，可根据您选择的文献，一键生成内容丰富、层次清晰、分析深入的高质量文献综述，助力您高效挖掘研究价值，深度洞察学术前沿。</div>
+            <div class="filter-wx">
+                <p class="title">选文说明：</p>
+                <div class="content">
+                    <p class="filter-item">1、可选文献篇数：最多100篇文献，其中学位论文选1篇按2篇计数。</p>
+                    <p class="filter-item">2、可选文献类型：期刊论文、学位论文、会议论文、重要报纸、本地上传文件（Word、PDF、PPT）。</p>
+                </div>
+            </div>
+            <div class="prompt-wrap">
+                <span class="prompt-icon"></span>
+                <p class="text"><span id="layer-select">您已选择95篇文献，另有3篇所选文献为专利、年鉴与标准，</span>这些内容暂不支持生成综述，系统将自动过滤。</p>
+            </div>
+            <div class="filter-wx">
+                <p class="title">过滤文献：</p>
+                <div class="content" id="layer-prompt">
+                    <p class="filter-item">1、AI 提示工程实战[图书] </p>
+                    <p class="filter-item">2、AI 提示工程实战战战战战战战战战战战战战战战战战战战[图书] </p>
+                    <p class="filter-item">3、AI 提示工程实战战战战战战战战战战战战战战战战战战战[图书] </p>
+                    <p class="filter-item">4、AI 提示工程实战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战战</p>
+                </div>
+            </div>
+        </div>
+        <div class="btn-wrap">
+            <!-- 按钮共四种提示，注意区分 -->
+            <span class="wxzs-btn">继续生成文献综述</span>
+        </div>
+    </div>
+</div>
+    <div id="modalBoxAiExport5" style="display:none;">
+    <div class="layer-mask"></div>
+    <div class="layerwxzs" id="layer-wxzs">
+        <div class="layer-title-wrap">
+            <div class="layer-title"></div>
+            <span class="icon icon-close">×</span>
+        </div>
+        <div class="layer-wrap">
+            <div class="label-wrap">
+                <div class="label-item">更专业</div>
+                <div class="label-item">更全面</div>
+                <div class="label-item">更深入</div>
+                <div class="label-item">更系统</div>
+            </div>
+            <div class="content-prompt">AI文献综述是专为文献调研场景设计的AI增值服务，可根据您选择的文献，一键生成内容丰富、层次清晰、分析深入的高质量文献综述，助力您高效挖掘研究价值，深度洞察学术前沿。</div>
+            <div class="filter-wx">
+                <p class="title">选文说明：</p>
+                <div class="content">
+                    <p class="filter-item">1、可选文献篇数：最多100篇文献，其中学位论文选1篇按2篇计数。</p>
+                    <p class="filter-item">2、可选文献类型：期刊论文、学位论文、会议论文、重要报纸、本地上传文件（Word、PDF、PPT）。</p>
+                </div>
+            </div>
+            <div class="prompt-wrap">
+                <span class="prompt-icon"></span>
+                <p class="text"><span id="layer-allselect">您已选择50篇文献，生成综述最多支持100篇文献，请删减。</span></p>
+            </div>
+        </div>
+        <div class="btn-wrap">
+            <!-- 按钮共四种提示，注意区分 -->
+            <span class="wxzs-btn-finish">我知道了</span>
+        </div>
+    </div>
+</div>
+</div>
+
+
+            </div>
+            <!--检索结果-->
+            <div>
+                
+
+<div id="main-content" method="post" name="gridTableForm">
+    <div id="gridTable" class="search-result">
+        <div>
+            <!--从配置获取的模板内容-->
+            <div><div><table class="result-table-list"><thead><tr><td class="empty"></td><th>Title</th><th>Author</th><th>Degree-Granting Institution</th><th>Database</th><th>Degree-Granting Year</th><th>Cites</th><th>Downloads</th><th>Options</th></tr></thead><tbody><tr class="odd"><td class="seq"><input class="cbItem" type="checkbox" data-cur="1" name="CookieName" value="RGa7mrESpptToOMuMXTtLIdDpABOkPy0aETAVZfzihwm4iM4UTsUTJq-th3gskmn3rlf_72unwbZcTuKdZpRkLqTg40WRJ4AXnIPAl1vH-jPhQCRo5kYiP4eWkONp9c2" onclick="$(this).filenameClick()" aria-label="CookieName" style="">1</td><td class="name" istranlate="true" textid="TI" originaltext="&lt;a target=&quot;_blank&quot; class=&quot;fz14&quot; href=&quot;https://oversea.cnki.net/kcms2/article/abstract?v=txIpKU2KNMpm7BxAzjY3oBUIpBmOmL---UQZI24c3XkzeRFVqcTdwDm9SlfPGXLesM9K7LZQkEe_tRi3DjKPuvlAdoz8SVyMvQUTYhgw3R0JAZREltiqmWYHYN4DTe3tOStSVgtoHzOES3IJO0VofU6rEw8mj2ATJ94CtGBvws3imBnaFcMMrjONEEaSNC1G&amp;amp;uniplatform=OVERSEA&quot;&gt;Res⁭ear⁢ch ⁤on ﻿the‏ Im‎pac⁠t o⁬f T⁯ech​nol‏ogy⁡ Bl​ock‎ade‎s o⁫n t‍he ⁣Inn⁭ova⁮tio‎n P⁣erf⁭orm‍anc‍e of S⁫emi⁯con⁭duc​tor⁬ Enterpri⁤ses⁣—Ta​kin⁣g SMIC⁬ as⁫ an‏ Ex⁡amp⁠le&lt;/a&gt;&lt;i class=&quot;freeIdent is-hide&quot; title=&quot;Free&quot; style=&quot;display: none;&quot;&gt;免费&lt;/i&gt;" badgehtml="&lt;i class=&quot;freeIdent is-hide&quot; title=&quot;Free&quot; style=&quot;display: none;&quot;&gt;免费&lt;/i&gt;"><button id="translate-btn" class="translate-btn" title="Machine-translated for reference only" style="display: none;"></button><a target="_blank" class="fz14 inline" href="https://oversea.cnki.net/kcms2/article/abstract?v=txIpKU2KNMpm7BxAzjY3oBUIpBmOmL---UQZI24c3XkzeRFVqcTdwDm9SlfPGXLesM9K7LZQkEe_tRi3DjKPuvlAdoz8SVyMvQUTYhgw3R0JAZREltiqmWYHYN4DTe3tOStSVgtoHzOES3IJO0VofU6rEw8mj2ATJ94CtGBvws3imBnaFcMMrjONEEaSNC1G&amp;uniplatform=OVERSEA">Res⁭ea<span class="hrc">知网</span>r⁢ch ⁤on ﻿the‏ Im‎pac⁠t o⁬f T⁯ech​nol‏ogy⁡ Bl​ock‎ade‎s o⁫n t‍he ⁣Inn⁭ova⁮tio‎n P⁣erf⁭orm‍anc‍e of S⁫emi⁯con⁭duc​tor⁬ Enterpri⁤ses⁣—Ta​kin⁣g SMIC⁬ as⁫ an‏ Ex⁡amp⁠le</a><i class="freeIdent is-hide" title="Free" style="display: none;">免费</i></td><td class="author"><div class="authorinfo"><label>刘鑫</label></div></td><td class="unit"><span>重庆理工大学</span></td><td class="data"><span>Master's Theses</span></td><td class="date">2026</td><td class="quote"></td><td class="download"><span><a class="downloadCnt" href="javascript:void(0);">85</a></span></td><td class="operat"><a title="机构账户没有订购此产品。" target="" href="javascript:void(0);" class="downloadlink icon-nodownperm" downloadurl="https://o.oversea.cnki.net/barnew/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyR%2FRCHWdNr2XFJuCfrkGUnpVkTBStnvQmcAhRPkKHDP3BZvEoY%2F8v%2B5GuBqMqsHgEwil80vbNomKFjMOhCCNkgbRL5TrvbD%2FzoXbHrAua2D%2FEYqVQU7m4DA0dixYqmPrAZ1%2Fe4MWtQzJtQ29M3Xdc4hITTsdsyfyUlAJ6iHGie1nK226699%2FD6k7eFks%2FuVv69u4flGGyv%2FdAxC2lUXR54hjYnycYluI01XGWSU7LYsPrg%2B%2F3VrOnUsITgbWTBGvwWOQwd9cb5T817TEyM2PD5r"><i></i></a><a class="icon-read" target="online_open" href="https://o.oversea.cnki.net/barnew/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyR%2FRCHWdNr2XFJuCfrkGUnpVkTBStnvQmcAhRPkKHDP3BZvEoY%2F8v%2B5GuBqMqsHgEzcU5DNpzsJBExlSG2DYJiyOKcEuiGBHYRrSZfqbgWXfAqrBqCZ4JEfMxq%2B%2BqHy9SIJlHhTb2cp3rnxs%2Btf%2FgURogCXv%2FPx9WtSPjUbLtL8nFdv5e5fx9XmPM%2FsLyjpaiRYWFtqKZA4C1GM1PYh2w2WezoJilMVxj%2BX26EuSI3qVhuEJKxLKhHDn%2BVdx1XZV2%2FgaWwslSu%2B6%2Bb2qmQCPy4vO80gRPyJbqkSZ%2BGmURDC7A%3D%3D" title="Read Original"><i></i><b>Read Original</b></a><a class="icon-collect" title="Favorite" data-dbname="CMFD" data-filename="1026347819.nh"><i></i></a><a class="icon-quote" title="Citation" href="javascript:void(0)"><i></i></a><a class="icon-airead" target="_blank" href="https://oversea.cnki.net/openlink/aigc?path=study&amp;cid=RGa7mrESpptToOMuMXTtLIdDpABOkPy0aETAVZfzihwm4iM4UTsUTJq-th3gskmn3rlf_72unwbZcTuKdZpRkLqTg40WRJ4AXnIPAl1vH-jPhQCRo5kYiP4eWkONp9c2&amp;mimetype=PDF&amp;srid=kns" title="CNKI AI Reading"><i></i><b>CNKI AI Reading</b></a></td></tr><tr><td class="seq"><input class="cbItem" type="checkbox" data-cur="1" name="CookieName" value="RGa7mrESpptToOMuMXTtLIdDpABOkPy0aETAVZfzihwm4iM4UTsUTJq-th3gskmn3shgNhts0wYbRBBFI8tXD7qTg40WRJ4AXnIPAl1vH-jPhQCRo5kYiP4eWkONp9c2" onclick="$(this).filenameClick()" aria-label="CookieName" style="">2</td><td class="name" istranlate="true" textid="TI" originaltext="&lt;a target=&quot;_blank&quot; class=&quot;fz14&quot; href=&quot;https://oversea.cnki.net/kcms2/article/abstract?v=txIpKU2KNMr-wHy-ooQR-lJUxDlfzElazz2NU8qfFJ05z7clqVY7ZS5MOhr_DnMn0y2GArQn7mkuAazHlAN_zqSS1s9Or86Lks6Aem3zP9rg2phg3U9n5rrQL6M6MAd2qjWFoYFSLW2jNJQndp64DRz2Hk58bkvFA2o1hWypoeIG2BquzfL8VH8Es_tDBKdm&amp;amp;uniplatform=OVERSEA&quot;&gt;Resear⁢ch ​on ⁤the‍ Re⁡sou⁫rce⁮ Ac‏tio⁣n P‏ath⁤ an﻿d Perf⁯orm‍anc⁮e of E​nte⁣rpr⁫ise⁫ En‏vir⁢onm⁫ent⁬al ﻿Ada﻿pta⁮tio﻿n S‎tra⁬teg‏y—T⁭ake⁮ SM‍IC as ‏an ⁯Exa‍mpl⁭e&lt;/a&gt;&lt;i class=&quot;freeIdent is-hide&quot; title=&quot;Free&quot; style=&quot;display: none;&quot;&gt;免费&lt;/i&gt;" badgehtml="&lt;i class=&quot;freeIdent is-hide&quot; title=&quot;Free&quot; style=&quot;display: none;&quot;&gt;免费&lt;/i&gt;"><button id="translate-btn" class="translate-btn" title="Machine-translated for reference only" style="display: none;"></button><a target="_blank" class="fz14 inline" href="https://oversea.cnki.net/kcms2/article/abstract?v=txIpKU2KNMr-wHy-ooQR-lJUxDlfzElazz2NU8qfFJ05z7clqVY7ZS5MOhr_DnMn0y2GArQn7mkuAazHlAN_zqSS1s9Or86Lks6Aem3zP9rg2phg3U9n5rrQL6M6MAd2qjWFoYFSLW2jNJQndp64DRz2Hk58bkvFA2o1hWypoeIG2BquzfL8VH8Es_tDBKdm&amp;uniplatform=OVERSEA">R<span class="hrc">知网</span>esear⁢ch ​on ⁤the‍ Re⁡sou⁫rce⁮ Ac‏tio⁣n P‏ath⁤ an﻿d Perf⁯orm‍anc⁮e of E​nte⁣rpr⁫ise⁫ En‏vir⁢onm⁫ent⁬al ﻿Ada﻿pta⁮tio﻿n S‎tra⁬teg‏y—T⁭ake⁮ SM‍IC as ‏an ⁯Exa‍mpl⁭e</a><i class="freeIdent is-hide" title="Free" style="display: none;">免费</i></td><td class="author"><div class="authorinfo"><label>姚子琦</label></div></td><td class="unit"><span>广东技术师范大学</span></td><td class="data"><span>Master's Theses</span></td><td class="date">2026</td><td class="quote"></td><td class="download"><span><a class="downloadCnt" href="javascript:void(0);">21</a></span></td><td class="operat"><a title="机构账户没有订购此产品。" target="" href="javascript:void(0);" class="downloadlink icon-nodownperm" downloadurl="https://o.oversea.cnki.net/barnew/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyR%2FRCHWdNr2XFJuCfrkGUnpVkTBStnvQmcAhRPkKHDP3IEuSfHBSZT%2FbvHiwaLK1Z0il80vbNomKFjMOhCCNkgbRL5TrvbD%2FzoXbHrAua2D%2FEYqVQU7m4DA0dixYqmPrAZ1%2Fe4MWtQzJtQ29M3Xdc4hITTsdsyfyUlAJ6iHGie1nE27ndC2i6fUfKz3qzA%2FCQlu4flGGyv%2FdAxC2lUXR54hjYnycYluI01XGWSU7LYsPrg%2B%2F3VrOnUsITgbWTBGvwWOQwd9cb5T817TEyM2PD5r"><i></i></a><a class="icon-read" target="online_open" href="https://o.oversea.cnki.net/barnew/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyR%2FRCHWdNr2XFJuCfrkGUnpVkTBStnvQmcAhRPkKHDP3IEuSfHBSZT%2FbvHiwaLK1Z3cU5DNpzsJBExlSG2DYJiyOKcEuiGBHYRrSZfqbgWXfAqrBqCZ4JEfMxq%2B%2BqHy9SIJlHhTb2cp3rnxs%2Btf%2FgURogCXv%2FPx9WtSPjUbLtL8nFdv5e5fx9XmPM%2FsLyjpaiSEfmycbJXZxkXOGzkrC1uOezoJilMVxj%2BX26EuSI3qVhuEJKxLKhHDn%2BVdx1XZV2%2FgaWwslSu%2B6%2Bb2qmQCPy4vO80gRPyJbqkSZ%2BGmURDC7A%3D%3D" title="Read Original"><i></i><b>Read Original</b></a><a class="icon-collect" title="Favorite" data-dbname="CMFD" data-filename="1026373185.nh"><i></i></a><a class="icon-quote" title="Citation" href="javascript:void(0)"><i></i></a><a class="icon-airead" target="_blank" href="https://oversea.cnki.net/openlink/aigc?path=study&amp;cid=RGa7mrESpptToOMuMXTtLIdDpABOkPy0aETAVZfzihwm4iM4UTsUTJq-th3gskmn3shgNhts0wYbRBBFI8tXD7qTg40WRJ4AXnIPAl1vH-jPhQCRo5kYiP4eWkONp9c2&amp;mimetype=PDF&amp;srid=kns" title="CNKI AI Reading"><i></i><b>CNKI AI Reading</b></a></td></tr></tbody></table></div></div>
+
+        </div>
+    </div>
+
+    <!-- 分页-->
+    
+</div>
+
+
+
+
+
+
+
+            </div>
+            
+            
+            
+
+            <input id="errorMsgHid" type="hidden" value="B7ZYGRCM" style="">
+            <input id="briefRequest" type="hidden" value="{&quot;queryJson&quot;:&quot;{\&quot;resource\&quot;:\&quot;DISSERTATION\&quot;,\&quot;classid\&quot;:\&quot;B7ZYGRCM\&quot;,\&quot;exScope\&quot;:\&quot;1\&quot;,\&quot;view\&quot;:null,\&quot;searchType\&quot;:2,\&quot;searchFrom\&quot;:1,\&quot;select\&quot;:null,\&quot;aggr\&quot;:null,\&quot;rlang\&quot;:\&quot;Chinese\&quot;,\&quot;pageNum\&quot;:null,\&quot;pageSize\&quot;:null,\&quot;sort\&quot;:null,\&quot;sortType\&quot;:null,\&quot;fx\&quot;:null,\&quot;simpTrad\&quot;:\&quot;0\&quot;,\&quot;expands\&quot;:{},\&quot;qnode\&quot;:{\&quot;qgroup\&quot;:[{\&quot;key\&quot;:\&quot;Subject\&quot;,\&quot;title\&quot;:\&quot;\&quot;,\&quot;logic\&quot;:\&quot;AND\&quot;,\&quot;items\&quot;:[{\&quot;logic\&quot;:\&quot;AND\&quot;,\&quot;operator\&quot;:\&quot;TOPRANK\&quot;,\&quot;field\&quot;:\&quot;SU\&quot;,\&quot;value\&quot;:\&quot;光刻机 维护 中芯国际\&quot;,\&quot;value2\&quot;:null,\&quot;options\&quot;:null,\&quot;title\&quot;:\&quot;Subject\&quot;}],\&quot;childItems\&quot;:[]}]},\&quot;kuaKuCode\&quot;:\&quot;\&quot;,\&quot;Products\&quot;:\&quot;CDFD,CMFD\&quot;}&quot;,&quot;classid&quot;:&quot;B7ZYGRCM&quot;,&quot;resLang&quot;:&quot;Chinese&quot;,&quot;resource&quot;:&quot;DISSERTATION&quot;,&quot;kuakuCode&quot;:&quot;&quot;,&quot;pageNum&quot;:1,&quot;turnpage&quot;:null,&quot;pageSize&quot;:20,&quot;dstyle&quot;:&quot;listmode&quot;,&quot;sortField&quot;:&quot;PT&quot;,&quot;sentenceSearch&quot;:false,&quot;sortType&quot;:&quot;DESC&quot;,&quot;boolSearch&quot;:true,&quot;boolSortSearch&quot;:false,&quot;productStr&quot;:&quot;ON8XK5WL,B7ZYGRCM,HNXQ58ZR,RJS22WAT,BT8YKI4I,48VMO652,XL02BDJN,TBRPZP83,I8IOAWAD,HT3U9UVL,HL17GJRY,93TPH0PF,G86PCZM9,BHWTLLXZ,SZU0GLDC,IAF5Y951,&quot;,&quot;productStrNumber&quot;:null,&quot;aside&quot;:&quot;(Subject：光刻机 维护 中芯国际)&quot;,&quot;searchFrom&quot;:&quot;search range:Theses &amp; Dissertations&quot;,&quot;start&quot;:1,&quot;size&quot;:20,&quot;manageId&quot;:null}" style="">
+            
+            <input id="curPageHid" type="hidden" value="1" style="">
+            <input id="totalCnt" type="hidden" value="2" style="">
+            <input id="isSortHid" type="hidden" value="false" style="">
+            <input id="pathAnalysisHid" type="hidden" value="https://oversea.cnki.net/kvisual8/" style="">
+            <input id="hidGroupCount" type="hidden" value="" style="">
+            <input id="hidTurnPage" type="hidden" value="8Kf6r96aVUubfe4hUZXU-w!!" style="">
+            <input type="hidden" value="false" id="checkAttachInfoFLag" style="">
+            
+                <!--        <input type="hidden" id="docpreurl" th:value="${brief.getDataMap().get('url')}">-->
+                <!--        <input type="hidden" id="encryptData" th:value="${brief.getDataMap().get('encryptData')}">-->
+                <input type="hidden" id="freeLogoData" value="wyCsKVqrup_0Fd5_-nFo1sQQvzFny7wM5oi0YyTvmlahtarG77mQUw9dsh1W_3tvCOx5K_8JU1DyvJNLfusTiF_go-1jQ1i_lKDmm-mz8RQwe3NW-Bf4I_1bllcexvUHm5yirLrrJ1oDMkqbPjdvmCl1qaoIjA8v9GmO9km_w5K294IE8NVmawo4aQigthiTgDl_0CXkEWhkkUlWdat6Eg3N8QkRfi3XmIoe_Q5BplbHVri3cZYGqV83CBJ6Y_Zl3IsWgtYH1M7ZNO5c9CZ_Qw==,wyCsKVqrup9zybRKvMjMLVaxGTa8YX-69sEvm0SDMLJ2_E4NblwlkAkTXfbxTzhsLyjYQpfNpYJd--wSQoFmZhews2h8LQ0TtJQf-z07W6Ke00ltVTu-FugZWn291RPOMtEl-dhoOrtbn1FPnnOZH2i9pYhy6hHeV874JsqeblknUtpp3_WNYBvqndnUBWu4iCY2BpLfxW3SemyVBMabpqWOM0-0sLAPWBQKVOjQmyVpG5FL34bMFBMF-UJWMuD4G-D9y6EN-BvFM9yHzMC0ZQ==" style="">
+                <input type="hidden" id="isFreeLogoEnable" value="false" style="">
+            
+            
+                <input type="hidden" id="hidDocprev2" value="https://oversea.cnki.net/docpre/v2/api/inner/multi-statusex" style="">
+                <input type="hidden" id="hidGetFolder" value="https://kns.cnki.net/restapi/aipower-doc-api/v1/session/muti/getsession" style="">
+                <input type="hidden" id="hidAddFolder" value="https://kns.cnki.net/restapi/aipower-doc-api/v1/session/muti/add" style="">
+                <input type="hidden" id="hidAddFile" value="https://kns.cnki.net/restapi/aipower-doc-api/v1/session/muti/addbysid" style="">
+                <input type="hidden" id="hidCnkiStudy" value="https://ai.cnki.net/study" style="">
+                <input type="hidden" id="hidGetFolderv2" value="" style="">
+                <input type="hidden" id="hidAddFolderv2" value="" style="">
+                <input type="hidden" id="hidAddFilev2" value="" style="">
+                <input type="hidden" id="hidCnkiStudyv2" value="" style="">
+                <input type="hidden" id="hidAddZhuanTiv2" value="" style="">
+
+
+            
+        
+        
+    </div>
+
+</div>
+            <div id="ModuleRelatedWord">
+                <div class="relevant">
+                    
+
+<ul class="bottom-commend-list">
+    <li class="rlv-word">
+
+    </li>
+</ul>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <input type="hidden" id="moduleWrapType" value="3" style="">
+
+    <div id="modalBox" style="display:none;">
+    <div class="mask"></div>
+    <div class="visPop">
+        <a href="javascript:void(0);" class="close">X</a>
+        <div class="vpSide">
+            <div class="vpsHd">
+                <label aria-label="#"></label>
+            </div>
+            <div class="vpsBd">
+                <div class="reco">
+                    <div class="item">
+                        <label>Database：</label><span id="item_database">English Articles</span>
+                    </div>
+                    <div class="item">
+                        <label>Search query:</label><span id="item_query">Title</span>
+                    </div>
+                    <div class="item">
+                        <label>Distributed Term:</label><span id="item_group">Title</span>
+                    </div>
+                </div>
+                <div class="vpSideShow">
+                    <a href="javascript:void(0);" class="vpsHideBar">&lt;&lt;</a>
+                </div>
+                <div class="filt">
+                    <div class="dispNum">
+                        Display Amount:
+                        <span class="sel_cnt"></span></div>
+                    <div class="choose"></div>
+                </div>
+                <div class="cont hidden">
+                    <ul>
+                        <li></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="vpSideHide">
+            <a href="javascript:void(0);" class="vpsHideBar"><label aria-label="#"></label><i>&gt;&gt;</i></a>
+        </div>
+        <div class="vpMain">
+            <div id="chartbox" class="vpChart"></div>
+            <p class="disc" style="display:none;"><label>Note:</label><span class="sp_desc"></span></p>
+            <div class="visual-row">
+                <input id="txtStartYear" type="text" value="" onkeyup="setDateKeyUp(event)" style=""> <label>——</label> <input id="txtEndYear" type="text" value="" onkeyup="setDateKeyUp(event)" style=""> <a id="btnFilterYear" href="javascript:void(0)" onclick="setDateItem(this,function () {$('#modalBox').find('.close').click();});">Filter</a>
+            </div>
+
+        </div>
+        <script>
+            var version = GetQueryStringByName("version")||$("#versionid").val();
+            if (version && version.toLowerCase() == "kns7") {
+                $("#modalBox .vpMain .visual-row").empty();
+            }
+        </script>
+    </div>
+</div>
+    
+    
+        <script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/min/defaultsearchindex.index.min.js"></script>
+        <script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/common/imageai.min.js"></script>
+        <script type="text/javascript">
+            //异步加载工具组件
+            loadScript(PICCACHEURL + '/scripts/min/visual.min.js', null);
+        </script>
+    
+</div><script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/min/visual.min.js"></script>
+
+<!--年鉴已对比放入公共模板，防止单个模板的样式影响已对比样式-->
+
+    <link rel="stylesheet" href="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/oversea/en/css/cyfd/normalize.css">
+    <link rel="stylesheet" href="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/oversea/en/css/cyfd/compare_template.css">
+    <div id="fixed_right" style="width: 20px;display: none">
+    <span class="open close">》</span>
+    <div id="compare_box" style="display: none">
+        <div class="compare_box_content">
+            <div class="number_illustrate flex">
+                <div>已选<span class="num">0</span>篇文献</div>
+                <span class="delete">清空</span>
+            </div>
+            <div id="compare_main">
+                <div class="tab">
+                    <span class="active">默认</span>
+                </div>
+                <div class="compare_content">
+                    <div class="tab_content">
+
+                    </div>
+
+                </div>
+                <div class="delete-ceng" style="display:none"></div>
+                <div class="is-delete-div" style="display:none">
+                    <div class="is-delete-tip">提示</div>
+                    <div class="is-delete-halder">
+                        <span class="is-delete-content">是否删除全部文献？</span>
+                        <div class="btn-delete-wrap">
+                            <span class="btn commit">确认</span>
+                            <span class="btn cancel">取消</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="button">
+            <button id="compare">开始对比</button>
+        </div>
+    </div>
+    <div>
+        <input type="hidden" id="userCenterUrl" value="/restapi/usercenter-api/v1/" style="">
+        <input type="hidden" value="/openapi/usercenter-api/v1/" id="userCenterUrlV2" style="">
+        <input type="hidden" id="comparePageUrl" value="https://kns.cnki.net/reader/compareListRead?f1={0}&amp;f2={1}" style="">
+        <input type="hidden" id="checkedLi" style="">
+    </div>
+</div>
+<script>
+    var checkCompareFn = [];
+</script>
+
+<div id="ModuleFooter">
+  <footer>
+
+<script type="text/javascript" src="https://oversea.cnki.net/index/support/footer/foot.js"></script>
+
+<script type="text/javascript">
+    $(function () {
+        backTop();
+
+    })
+    /*功能：返回顶部
+       * 说明：页面较长，滚动到大于1000px时，会显示“返回顶部”按钮
+       * */
+    function backTop() {
+        backBtn = $(".back-top");
+        var y = 100;
+        $(window).on("load scroll", function () {//滚动页面时
+            if ($(window).scrollTop() > y) backBtn.show();
+            else backBtn.hide();
+        });
+        backBtn.click(function () {//当点击跳转链接后，回到页面顶部位置
+            $('body,html').animate({scrollTop: 0}, 500);
+            return false;
+        });
+    }
+
+    if(true){
+        loadScript(PICCACHEURL +'/scripts/min/collect.min.js',null);
+    }else{
+        loadScript(APPPATH +'/scripts/common/collect.js',null);
+    }
+
+    if(typeof UNIPLATFORM!="undefined"&&UNIPLATFORM=='OVERSEA'){
+        loadScript("https://v88.live800.com/live800/chatClient/monitor.js?jid=2632204061&companyID=1573360&configID=18446&delayload=1",null);
+        //&codeType=custom&ss=1
+        loadScript("https://v88.live800.com/live800/chatClient/floatButton.js?jid=2632204061&companyID=1573360&configID=18445&delayload=1",null);
+    }
+    var waSrc = "";
+    if(waSrc){
+      window.WA_SITE_ID = "";
+      window.WA_ENDPOINT = "";
+      window.WA_PAYLOAD_MODE = "";
+      window.WA_AUTO_TRACK_PAGEVIEW = true;
+    }
+
+</script>
+</footer>
+
+<footer>
+        <div class="footer-box">
+            <div class="foot">
+                <div class="footer-top">
+                    <div class="top-item">
+                        <p>About</p>
+                        <ul>
+                            
+                                <li><a href="https://oversea.cnki.net/index/second/aboutUs.html" target="_blank">About Us</a></li>
+                            
+                                <li><a href="https://oversea.cnki.net/index/second/dynamic.html" target="_blank">CNKI Newsroom</a></li>
+                            
+                                <li><a href="https://oversea.cnki.net/index/second/contactUs.html" target="_blank">Contact Us</a></li>
+                            
+                                <li><a href="https://o.oversea.cnki.net/Register/en/UserAgreement.html" target="_blank">Terms &amp; Conditions</a></li>
+                            
+                                <li><a href="https://o.oversea.cnki.net/Register/en/PrivacyPolicy.html" target="_blank">Privacy Policy</a></li>
+                            
+                                <li><a href="https://oversea.cnki.net/index/second/accessibility.html" target="_blank">Accessibility</a></li>
+                            
+                        </ul>
+                    </div>
+                    <div class="top-item">
+                        <p>Products &amp; Solutions</p>
+                        <ul>
+                            
+                                <li><a href="https://oversea.cnki.net/index/second/resources.html" target="_blank">Digital Resources</a></li>
+                            
+                                <li><a href="https://oversea.cnki.net/index/second/digitalService.html" target="_blank">Digital Services</a></li>
+                            
+                                <li><a href="https://oversea.cnki.net/index/second/publish.html" target="_blank">Publishing Services</a></li>
+                            
+                                <li><a href="https://oversea.cnki.net/index/second/distribution.html" target="_blank">Distribution Partnership</a></li>
+                            
+                        </ul>
+                    </div>
+                    <div class="top-item">
+                        <p>Services</p>
+                        <ul>
+                            
+                                <li><a href="https://oversea.cnki.net/index/second/Introduction.html" target="_blank">Product Introduction</a></li>
+                            
+                                <li><a href="https://oversea.cnki.net/index/second/training.html" target="_blank">Product Training</a></li>
+                            
+                                <li><a href="https://oversea.cnki.net/index/second/xssytrining.html" target="_blank">Academic Training</a></li>
+                            
+                                <li><a href="https://oversea.cnki.net/index/second/connect.html" target="_blank">CNKI Connect</a></li>
+                            
+                                <li><a href="https://oversea.cnki.net/index/second/Faq.html" target="_blank">FAQs</a></li>
+                            
+                                <li><a href="https://oversea.cnki.net/index/second/pdf/User Guide for CNKI Overseas Platform.pdf" target="_blank">User Guide</a></li>
+                            
+                        </ul>
+                    </div>
+                    <div class="top-item">
+                        <p>Download Center</p>
+                        <ul>
+                            
+                                <li><a href="https://oversea.cnki.net/index/App/index.html" target="_blank">CNKI EXPRESS</a></li>
+                            
+                                <li><a href="https://cajviewer.oversea.cnki.net/" target="_blank">CAJViewer</a></li>
+                            
+                        </ul>
+                    </div>
+                    <div class="top-item">
+                        <p><img src="https://oversea.cnki.net/index/second/images/logo_orange_2024.svg" alt="CNKI"></p>
+                        <ul class="share">
+                            <li><a target="_blank" href="//www.facebook.com/oversea.cnki.net/"><img src="https://oversea.cnki.net/index/second/images/icon/icon5.svg" alt="facebook"></a></li>
+                            <li><a target="_blank" href="https://x.com/CNKI_Int"><img src="https://oversea.cnki.net/index/second/images/icon/icon4.svg" alt="twitter"></a></li>
+                            <li><a target="_blank" href="//www.youtube.com/channel/UCfdsMjnhKLlaEYV2y-yOjeQ"><img src="https://oversea.cnki.net/index/second/images/icon/icon3.svg" alt="youtube"></a></li>
+                            <li>
+                                <a href="javascript:void(0);">
+                                    <img src="https://oversea.cnki.net/index/second/images/icon/icon2.svg" alt="wechat">
+                                    <i class="code-wx">
+                                        <div class="arrow"></div>
+                                        <img src="https://oversea.cnki.net/index/second/images/code-wx.png" alt="二维码">
+                                    </i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 1998-<em id="timeShow">2026</em> 中国知网（CNKI）</p>
+                    <p>
+                        <span><a href="https://beian.miit.gov.cn/#/Integrated/index" target="_blank">京 ICP 备11019815号-4</a></span>
+                        <span>京 ICP 证040431号</span>
+                        <span><a href="https://piccache.oversea.cnki.net/2022/index/images/gb/416.jpg" target="_blank">网络出版服务许可证网出证(京)字第416号</a></span>
+                        <span><a href="https://piccache.oversea.cnki.net/2022/index/images/gb/170001.jpg" target="_blank">出版物经营许可证</a></span>
+                        <span>京公网安备11010802020460号</span>
+                        <span>互联网宗教信息服务许可证：京（2022）0000115</span>
+                        <span>同方知网数字科技有限公司</span>
+                        <span>KDN 平台基础技术由 AIKBase 提供</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer></div><script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/min/collect.min.js"></script><script type="text/javascript" src="https://v88.live800.com/live800/chatClient/monitor.js?jid=2632204061&amp;companyID=1573360&amp;configID=18446&amp;delayload=1"></script><script type="text/javascript" src="https://v88.live800.com/live800/chatClient/floatButton.js?jid=2632204061&amp;companyID=1573360&amp;configID=18445&amp;delayload=1"></script>
+
+
+
+<div class="setmodule" id="searchsetdiv">
+    <!-- 检索设置 start -->
+    <dl class="setup">
+        <dt>Search Range</dt>
+        <dd class="setdoctype">
+            <input type="hidden" id="defaultProducts" value="[&quot;ON8XK5WL&quot;,&quot;B7ZYGRCM&quot;,&quot;BT8YKI4I&quot;,&quot;TBRPZP83&quot;,&quot;I8IOAWAD&quot;,&quot;HT3U9UVL&quot;,&quot;BHWTLLXZ&quot;,&quot;SZU0GLDC&quot;,&quot;IAF5Y951&quot;]" style="">
+            <ul class="haschecked-list" data-listidx="0">
+                
+                    <li data-id="ON8XK5WL">
+                        <div class="item" style="cursor: pointer;">Academic Journals</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="B7ZYGRCM">
+                        <div class="item" style="cursor: pointer;">Theses &amp; Dissertations</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="BT8YKI4I">
+                        <div class="item" style="cursor: pointer;">Conferences</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="TBRPZP83">
+                        <div class="item" style="cursor: pointer;">Newspapers</div>
+                        <i class="icon-del"></i></li>
+                
+                    
+                
+                    <li data-id="I8IOAWAD">
+                        <div class="item" style="cursor: pointer;">Books</div>
+                        <i class="icon-del"></i></li>
+                
+                    
+                
+                    <li data-id="HT3U9UVL">
+                        <div class="item" style="cursor: pointer;">Standards</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="BHWTLLXZ">
+                        <div class="item" style="cursor: pointer;">Achievements</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="SZU0GLDC">
+                        <div class="item" style="cursor: pointer;">Monographic Serials</div>
+                        <i class="icon-del"></i></li>
+                
+                    
+                
+                    <li data-id="IAF5Y951">
+                        <div class="item" style="cursor: pointer;">Magazines</div>
+                        <i class="icon-del"></i></li>
+                
+            </ul>
+            <a class="add-doctype" href="javascript:void(0)"><i>+</i></a>
+            <ul class="doctype-list" style="display: none;">
+                
+                    <li id="ON8XK5WL" class="selected" classid="ON8XK5WL" resource="JOURNAL" searchable="true">
+                        <span>Academic Journals</span>
+                        <a href="javascript:void(0)">Selected</a>
+                        
+                    </li>
+                
+                    <li id="B7ZYGRCM" class="selected" classid="B7ZYGRCM" resource="DISSERTATION" searchable="true">
+                        <span>Theses &amp; Dissertations</span>
+                        <a href="javascript:void(0)">Selected</a>
+                        
+                    </li>
+                
+                    <li id="BT8YKI4I" class="selected" classid="BT8YKI4I" resource="CONFERENCE" searchable="true">
+                        <span>Conferences</span>
+                        <a href="javascript:void(0)">Selected</a>
+                        
+                    </li>
+                
+                    <li id="TBRPZP83" class="selected" classid="TBRPZP83" resource="NEWSPAPER" searchable="true">
+                        <span>Newspapers</span>
+                        <a href="javascript:void(0)">Selected</a>
+                        
+                    </li>
+                
+                    <li id="4SCRTXA2" classid="4SCRTXA2" resource="ALMANAC" searchable="true">
+                        <span>Yearbooks</span>
+                        
+                        <a href="javascript:void(0)">add </a>
+                    </li>
+                
+                    <li id="I8IOAWAD" class="selected" classid="I8IOAWAD" resource="BOOK" searchable="true">
+                        <span>Books</span>
+                        <a href="javascript:void(0)">Selected</a>
+                        
+                    </li>
+                
+                    <li id="O9PLHSSP" classid="O9PLHSSP" resource="PATENT" searchable="true">
+                        <span>Patents</span>
+                        
+                        <a href="javascript:void(0)">add </a>
+                    </li>
+                
+                    <li id="HT3U9UVL" class="selected" classid="HT3U9UVL" resource="STANDARD" searchable="true">
+                        <span>Standards</span>
+                        <a href="javascript:void(0)">Selected</a>
+                        
+                    </li>
+                
+                    <li id="BHWTLLXZ" class="selected" classid="BHWTLLXZ" resource="ACHIEVEMENTS" searchable="true">
+                        <span>Achievements</span>
+                        <a href="javascript:void(0)">Selected</a>
+                        
+                    </li>
+                
+                    <li id="SZU0GLDC" class="selected" classid="SZU0GLDC" resource="JOURNAL" searchable="true">
+                        <span>Monographic Serials</span>
+                        <a href="javascript:void(0)">Selected</a>
+                        
+                    </li>
+                
+                    
+                
+                    <li id="IAF5Y951" class="selected" classid="IAF5Y951" resource="JOURNAL" searchable="true">
+                        <span>Magazines</span>
+                        <a href="javascript:void(0)">Selected</a>
+                        
+                    </li>
+                
+            </ul>
+            <div class="clear"></div>
+        </dd>
+
+        <dt>Search Results</dt>
+        <dd class="dsorder">
+            <b class="tit">Default sort:</b>
+            <label isdefault="0">
+                
+                <input type="radio" name="order" value="FFD" id="FFD" style="">Relevance
+            </label><label class="on" isdefault="1">
+                <input checked="" type="radio" name="order" value="PT" id="PT" style="">Publication Date
+                
+            </label><label isdefault="0">
+                
+                <input type="radio" name="order" value="CF" id="CF" style="">Cites
+            </label><label isdefault="0">
+                
+                <input type="radio" name="order" value="DFR" id="DFR" style="">Downloads
+            </label><label isdefault="0">
+                
+                <input type="radio" name="order" value="ZH" id="ZH" style="">Overall
+            </label>
+        </dd>
+        <dd class="dmaxgroup">
+            <b class="tit">GroupMaxNum:</b>
+            <label class="on"><input type="radio" checked="" name="group" value="20" style="">20</label>
+            <label><input type="radio" name="group" value="50" style="">50</label>
+            <label><input type="radio" name="group" value="100" style="">100</label>
+        </dd>
+        <dd class="dSearchFold">
+            <b class="tit">Automatic folding of search area:</b>
+            <label class="on">
+                <input type="radio" checked="" name="fold" value="true" style="">
+                Yes
+            </label>
+            <label>
+                <input type="radio" name="fold" value="false" style="">
+                No
+            </label>
+        </dd>
+        <dd class="drlang">
+            <b class="tit">Default Resource Language:</b>
+            <label><input type="radio" name="lang" value="BOTH" style="">ALL</label>
+            <label class="on" isdefault="1"><input type="radio" checked="" name="lang" value="CHINESE" style="">Chinese</label>
+            <label><input type="radio" name="lang" value="FOREIGN" style="">Foreign</label>
+        </dd>
+    </dl>
+
+    <script type="text/javascript">
+
+    </script>
+
+    <div class="btn-box">
+        <a href="javascript:void(0);" id="ctrl-s">Save Settings</a>
+        <a href="javascript:void(0);" id="ctrl-z">Restore Settings</a>
+    </div>
+    <!-- 检索设置 end-->
+
+
+</div><!-- setmodule -->
+
+
+
+<input type="hidden" value="https://oversea.cnki.net/dm8" id="hidDocumentManageUrl" style="">
+<input type="hidden" value="https://oversea.cnki.net/dm8/API/GetExport" id="hidQuoteUrl" style="">
+<input type="hidden" value="/restapi/usercenter-api/v1/" id="krs" style="">
+<input type="hidden" value="/openapi/usercenter-api/v1/" id="userCenterUrlV2" style="">
+<input type="hidden" value="OVERSEA" id="uniplatform" style="">
+<input type="hidden" value="" id="hidPatentAppraisalUrl" style="">
+<input type="hidden" value="" id="hidPatentPanoramalUrl" style="">
+<input type="hidden" value="" id="hidPatentCompetitionUrl" style="">
+<input type="hidden" value="" id="hidPatentRegionUrl" style="">
+<input type="hidden" value="" id="hidPatentCompanyUrl" style="">
+<input type="hidden" value="" id="hidStandardQualityUrl" style="">
+<input id="userapiHead" type="hidden" value="http://sso.oversea.cnki.net/UserApi/" style="">
+<input type="hidden" value="EN" id="language" style="">
+
+
+<input type="hidden" id="RecommAPI" name="RecommAPI" value="" style="">
+
+
+
+<!--<th:block th:if="${@pageHtmlOutUrlProperties.hasPicCacheUrl()}">
+  <script type="text/javascript"
+          th:src="${@pageHtmlOutUrlProperties.getPicCacheUrl()+'/scripts/min/layout.index.min.js'}"></script>
+</th:block>-->
+<script>
+  (function ($) {
+    $.clientIdInit = function () {
+      var LocalStorageKey = "fingerprintId";
+      var clientID = $.cookie("Ecp_ClientId");
+      if (clientID === undefined || clientID === "" || clientID == null || clientID === 'null') {
+        getFingerprint();
+      } else {
+        //如果当天已发送过浏览器指纹id，则退出
+        if (getLocalStorageWithExpire(LocalStorageKey)) {
+          return;
+        }
+        getFingerprint();
+      }
+
+      function getFingerprint() {
+        //等待 FingerprintJS 初始化  指纹1
+        var dynamicPath = "https:\/\/piccache.oversea.cnki.net\/kdn\/nxgp\/kns8\/20261022v2\/scripts\/common\/pf.js";
+        var fpPromise = import(dynamicPath).then((FingerprintJS) =>
+            FingerprintJS.load()
+        );
+        // 获取指纹1
+        fpPromise
+            .then(fp => fp.get())
+            .then(result => {
+              // getClientId(result.visitorId);
+              saveFingerLog(result.visitorId)
+            });
+
+        function getClientId(fingerprintId) {
+          var getUrl = recSysAPI.getRecSysAPIURL() + "/api/UtilityOpenApi/GenerateClientID?fingerprint=" + fingerprintId + "&platform=" + $.getUniplatform();
+          $.ajax({
+            type: "GET",
+            url: getUrl,
+            success: function (result) {
+              if (result.Success) {
+                $.cookie('Ecp_ClientId', result.Data, {expires: 400, path: '/', domain: '.cnki.net'})
+              } else {
+                console.log(result.Message)
+              }
+            },
+            error: function (xmlHttpRequest, textStatus, errorThrown) {
+
+            }
+          });
+
+        }
+
+        //发送日志
+        function saveFingerLog(fingerprintId) {
+          if (getLocalStorageWithExpire(LocalStorageKey)) {
+            return;
+          }
+          var param = {
+            "broRes": window.screen.width + "*" + window.screen.height
+          }
+          var paramHead = {
+            "visitorId": fingerprintId
+          }
+          var url = $("#applogid").val() + "/browser";
+          if ($("#applogid").val()) {
+            $.ajax({
+              url: url,
+              type: "POST",
+              contentType: "application/json",
+              headers: paramHead,
+              data: JSON.stringify(param),
+              success: function (result) {
+                setLocalStorageCurrentDay(LocalStorageKey, fingerprintId);
+                console.log(result);
+              },
+              error: function (e) {
+                console.log(e);
+              }
+            });
+          }
+
+        }
+      }
+
+      //存储localstorage到当天24点
+      function setLocalStorageCurrentDay(key, value) {
+        // 获取当前日期
+        var now = new Date();
+        // 创建一个新的日期对象，设置为今天的日期，时间部分设置为23:59:59
+        var endOfDay = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 23, 59, 59);
+        // 计算今天结束与当前时间的毫秒差
+        var millisecondsUntilEndOfDay = endOfDay.getTime() - now.getTime();
+        setLocalStorageWithExpire(key, value, millisecondsUntilEndOfDay);
+      }
+
+      function setLocalStorageWithExpire(key, value, ttl) {
+        var now = new Date().getTime();
+
+        // 创建一个对象来保存值和过期时间
+        var item = {
+          value: value,
+          expiry: now + ttl,
+        };
+        localStorage.setItem(key, JSON.stringify(item));
+      }
+
+      function getLocalStorageWithExpire(key) {
+        var itemStr = localStorage.getItem(key);
+
+        // 如果没有该项或者已经过期，返回null
+        if (!itemStr) {
+          return null;
+        }
+        var item = JSON.parse(itemStr);
+        var now = new Date().getTime();
+
+        // 检查是否过期
+        if (now > item.expiry) {
+          localStorage.removeItem(key);
+          return null;
+        }
+        return item.value;
+      }
+
+      return clientID;
+    }
+  })(jQuery)
+  //初始化clientid及指纹
+  $.clientIdInit();
+  if(true){
+      loadScript(PICCACHEURL +'/scripts/min/layout.index.min.js',null);
+  }
+</script><script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/min/layout.index.min.js"></script>
+
+<a id="backtop" class="back-top" href="javascript:scroll(0,0);" target="_self" title="返回顶部" style="display: none;"><i class="icon-backtop"></i></a><div id="__droplist" class="dictdiv"></div><script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/common/aes.js"></script><script type="text/javascript" src="https://piccache.oversea.cnki.net/kdn/nxgp/kns8/20261022v2/scripts/common/crypto-js.js"></script><input type="hidden" name="knsadv-searchtype" id="knsadv-searchtype" value="{&quot;HL17GJRY&quot;:&quot;gradeSearch,majorSearch&quot;,&quot;TBRPZP83&quot;:&quot;gradeSearch,majorSearch&quot;,&quot;4SCRTXA2&quot;:&quot;gradeSearch,majorSearch&quot;,&quot;BHWTLLXZ&quot;:&quot;gradeSearch,majorSearch&quot;,&quot;SZU0GLDC&quot;:&quot;gradeSearch,majorSearch&quot;,&quot;48VMO652&quot;:&quot;gradeSearch,majorSearch,authorSearch&quot;,&quot;RJS22WAT&quot;:&quot;gradeSearch,majorSearch&quot;,&quot;HNXQ58ZR&quot;:&quot;gradeSearch,majorSearch&quot;,&quot;B7ZYGRCM&quot;:&quot;gradeSearch,majorSearch&quot;,&quot;PKKM3JRF&quot;:&quot;gradeSearch&quot;,&quot;FA78L6HV&quot;:&quot;gradeSearch,majorSearch&quot;,&quot;HT3U9UVL&quot;:&quot;gradeSearch,majorSearch&quot;,&quot;IAF5Y951&quot;:&quot;gradeSearch,majorSearch,authorSearch&quot;,&quot;I8IOAWAD&quot;:&quot;gradeSearch,majorSearch&quot;,&quot;ON8XK5WL&quot;:&quot;gradeSearch,majorSearch,authorSearch&quot;,&quot;G86PCZM9&quot;:&quot;gradeSearch,majorSearch&quot;,&quot;93TPH0PF&quot;:&quot;gradeSearch,majorSearch&quot;,&quot;XL02BDJN&quot;:&quot;gradeSearch,majorSearch,authorSearch&quot;,&quot;R0DPFOXP&quot;:&quot;gradeSearch,majorSearch,authorSearch&quot;,&quot;BT8YKI4I&quot;:&quot;gradeSearch,majorSearch,authorSearch&quot;,&quot;O9PLHSSP&quot;:&quot;gradeSearch,majorSearch&quot;,&quot;OIZN7GI1&quot;:&quot;gradeSearch,majorSearch,authorSearch,sentenceSearch&quot;,&quot;0RV3BA95&quot;:&quot;gradeSearch,majorSearch&quot;}" style=""><div><div class="lim_float_icon" id="1573360live80018446" lim_company="1573360" lim_float="1" lim_close="0" lim_side="20" lim_top="380" lim_online="https%3A%2F%2Ficon.live800.com%2Ffileupload%2FCustomFileDownloadServer%3FcompanyID%3D1573360%26fna%3D16787772687041573360" lim_offline="https%3A%2F%2Ficon.live800.com%2Ffileupload%2FCustomFileDownloadServer%3FcompanyID%3D1573360%26fna%3D16787772774221573360" style="position: absolute; z-index: 2147480000; top: 380px; right: 20px;"><div style="position:relative;z-index:2147480000;"><a id="live800iconlink" target="_blank" href="javascript:void(0)" onclick="return openChat(this);" lim_company="1573360"><img name="live800icon" id="live800icon" src="https://v88.live800.com/live800/SurferServer?cmd=111&amp;companyID=1573360&amp;online=https%3A%2F%2Ficon.live800.com%2Ffileupload%2FCustomFileDownloadServer%3FcompanyID%3D1573360%26fna%3D16787772687041573360&amp;offline=https%3A%2F%2Ficon.live800.com%2Ffileupload%2FCustomFileDownloadServer%3FcompanyID%3D1573360%26fna%3D16787772774221573360&amp;tm=1793150676729" border="0"></a></div></div></div><a href="javascript:void(0);" id="live800:link" style="display:none;position:absolute;top:0px;left:0;width:0;height:0">&nbsp;</a><div><div id="lim:sharedObject" style="position:absolute;z-index:-3;top:0;left:0;visibility:hidden"><iframe id="lim:share" name="lim:share" height="0" width="0" src="https://v88.live800.com/live800/chatClient/shared.html?companyID=1573360&amp;configID=18445"></iframe></div></div><div id="InviteWindow" style="z-index: 2147480000; opacity: 0; visibility: hidden; display: none;"><div class="chatInvite-window-box"><div class="chatInvite-window chatInvite-window-first"><span class="chatInvite-window-close" onclick="globalInviteWindow.refuse();return false;"></span><div class="chatInvite-window-title">邀请</div><div class="chatInvite-window-info"><div class="chatInvite-window-info-first">欢迎您的来访</div><div class="chatInvite-window-info-second">请问有什么可以帮您?</div></div><div class="chatInvite-window-btn" style="background-color: #23a0ee" onclick="return globalInviteWindow.accept(this);">立即咨询</div></div></div></div><div id="lim_mini_wrap" class="lim_mini_wrap" style="display: none; bottom: 30px; right: 30px; height: 520px; width: 380px;"><div class="lim_mini_box"></div></div><div id="lim_mini" class="chat_entry" style="display: none; right: 30px; left: auto; background: linear-gradient(rgb(35, 160, 238) 0%, rgb(5, 130, 208) 100%); box-shadow: rgba(35, 160, 238, 0.4) 0px 13px 40px 0px;"><div id="lim_mini_icon" class="lim_mini_icon-message"><div id="lim_mini_new" class="lim_mini_badge"></div></div></div><iframe id="lim_frame" height="0" width="0" src="https://v88.live800.com/live800/chatClient/spacer.gif" class="spacer_frame" style="display: none;"></iframe> <input type="hidden" id="rssstatus" value="0" style=""> <input type="hidden" id="rsscodes" value="CCJD,CCND,CJFQ" style="">
+            <input type="hidden" id="navicode" value="CCND:F;G;H!CJFQ:F;G;H;J;C" style=""><div id="tcaptcha_transform_dy" style="opacity: 0; position: absolute; transition: opacity 0.3s linear; top: -1e+06px;"><div class="tencent-captcha-dy__content" id="tCaptchaDyContent"> <div class="tencent-captcha-dy__full-header-wrap"> <div class="tencent-captcha-dy__full-header-left"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAYKADAAQAAAABAAAAYAAAAACpM19OAAACfUlEQVR4Ae3cQU7CQBTG8QEu4NJboJC45giewKgLE08h3sCdxg2oF9G9xHIDj+AFSO0IDdpAYAzMe+97XzctpNLp/9eKi6khcGEBFmABFmABFmABFmABFmABFmABFmABFmABFmABDwVaHk6yeY5nl1c3oQzD+H4ndM5Ho/unuC2xdCQOKnnM3/HjOMpQnvaOTz6L4n0qMS5XAM34dXBJBDcA6+JLI7TrASCvN8Wvz30WZnf1dq41PMC28RfBD3KFr48DDZAYP34j39Zhcq1h/wz9T/zn8eMwV/j6OJAAVuJHBDgAS/HhAKzFhwKwGB8GwGp8CADL8c0DWI9vGgAhvlkAlPgmAZDimwNAi28KADG+GQDU+CYAkOOrB0CPrxrAQ3y1AF7iqwTwFF8dgLf4qgA8xlcD4DW+CgDP8cUBvMcXBWD8mF9oWgrjz+OLADD+Mn7cyj83dPFkyt9hrH5VzRorJKYLrh7Nft7ND7Cf8zD7qdkf0Oge9VvVhMjBlsUOu71+mH5M3rbc39xu2QGmxeQ1EWGAjJAdIF6iRFjeqCIARFAAQIQ5gtgdUF8D3n8diQN4vxNUAHhGUAPgFUEVgEcEdQDeEFQCeEJQC+AFQTWABwT1AOgIJgCQEcwAoCKYAkBEMAeAhmASAAnBLAAKgmkABATzANYRIAAsI8AAWEWAArCIAAdgDQESwBIC9OTcn5nVKf8NN2HmdkTexQINEAMlI+yiasJnwAOkIJRl+yKh3U52hf0OaNbZNAMvxn8ZP4ybP7fv124AYsh1CFLx45hcATQRqkegvqr41xJXfhwLFxZgARZgARZgARZgARZgARZgARZgARZgAV8FvgFD6vxtHUksGAAAAABJRU5ErkJggg==" class="tencent-captcha-dy__full-header-icon--back-normal"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAYKADAAQAAAABAAAAYAAAAACpM19OAAACi0lEQVR4Ae3cgW2CYBCGYegEjNARZIRu0BW6gZ2kI3QFO4HdgI7QEdzA3gWJhrQFFP+7++4jsWKNIs8LiPGPVcWJAhSgAAUoQAEKUIACFKAABShAAQpQgAIUoAAFKEABdIEafQV1/bque6zr+l1mN3Jp5LI7Ho+vbdt+y7zpBB9A8DeCvxdlhb+cDhJBGthGeLh8RWjz/+DrqjanvcJ0tWEDTOAP6HpIMp0gA8zEV/jxYal4DLgAC/AreQ/4KC4+WiBUgCX44nCQy3bkUfwmTICl+LL1P1mfAWltiNPQK/G/im/uvywwfIDI+OH3gOj4oQMg4IcNgIIfMgASfrgAaPihAiDihwmAih8iADK++wDo+K4DZMB3GyALvssAmfDdBciG7ypARnw3AbLiuwiQGd88QHZ80wDEV36j74SJ3+ObBBB8HSjbycLnDIrS8Zs6esHFF+hntvXmig9LEfw34p8DFg8gi34+L/7POfgtf1hziwCHYeG8riqLAHOO5zp0fK9v1uiRigeQN9UXQZ2zF6SIUDyAjsfUMxtG6Pdts6GJ/CxgHEAXzwhGn4T79v3f7BHMDkGM0Au4CKAvJeue4CZA1giuAmSM4C5AtgguA2SK4DZAlgiuA2SI4D4AeoQQAZAjhAmAGiFUAMQI4QKgRQgZAClC2AAoEUIHQIgQPkD0CBABIkeACXBlBBmkwd8NVbtVJh3Eu3DIi/6arulUfFzQvdd2YQTzkXdwATTwggjNvTeIqeeHDDA3ghyu+LuhU1vILfdP7Ak6PnV7y/Ov8VjYPWDAOUVo5fbu9D+F/5StX+6yPQMaXiOvKUABClCAAhSgAAUoQAEKUIACFKAABShAAQpQgAIUwBb4AaTaDiOFJoyEAAAAAElFTkSuQmCC" class="tencent-captcha-dy__full-header-icon--back-dark"> </div> <div class="tencent-captcha-dy__full-header-middle">安全验证</div> </div> <div class="tencent-captcha-dy__warp" id="tCaptchaDyMainWrap"> <div class="tencent-captcha-dy__header-wrap"> <div class="tencent-captcha-dy__header-title-wrap"> <div class="tencent-captcha-dy__header-text">拖动下方拼图完成验证</div> <div class="tencent-captcha-dy__header-answer"></div> </div> <div class="tencent-captcha-dy__header-close"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAIKADAAQAAAABAAAAIAAAAACshmLzAAAByElEQVRYCeWXy5GDMAyGA8wAx5SSEpYS6GS5cObMhVJ2OyAlUArcMjkkqz9BGvO0LfYWzyR+yfr+kWzAp9Onl2AegLquL4/Ho7ndbnlVVf18XtMnP+c0TX/CMCzKsuxMH6HZAfz5fLY09kULWiw05zXtEf7yCd9gmH4kAgwnIxPaUSQybSQMuECDIOjpl3EkJAII+wwOoRdtJNbgcAgGWGijiIAkSXJS1r2HJ//eIrbgo1dENWeCpAADTdOc7/d7SyolZGxItVM6HOCTlE4EHBXhCwdvIUArQgPfFOArQgvfFeAqAnY4KVSp9s1qCuCUi21jjnYqONZaBcDIIgIm8+J0YrDISQAMPUQ4w70EOIrwgsOnPAnRsZVhGPAotZl5zTunwHLUTKhXFJwEeMBZiLMIawos8O7oC2xXgA2Ob4U4jrMjIjZT4AInmx4xtxzR3XSsCvCBc9K1IhYCNPAjIiYCjsC1IkTAf8A1IuQU4LudHKjfagxHXRRFv3c66Pvzl+1FAC4NdJxeu5onqd7dwYbdorklAowoir55gaQAA7O7gRrOzlGbpwNw+smdAPMSAXRwWYABNa9HLiTwxYUjQf3rHM42n13/Ady+5lD4HzwpAAAAAElFTkSuQmCC" alt="close" class="tencent-captcha-dy__unselectable"> </div> </div> <div class="tencent-captcha-dy__body-wrap"> <div class="tencent-captcha-dy__image-area"> <div> <img class="tencent-captcha-dy__bg-placeholder tencent-captcha-dy__bg-placeholder--normal" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAFAQMAAACzVGSbAAAAA1BMVEVHcEyC+tLSAAAAAXRSTlMAQObYZgAAAAtJREFUCNdjYIABAAAKAAHn+Nr6AAAAAElFTkSuQmCC"> <img class="tencent-captcha-dy__bg-placeholder tencent-captcha-dy__bg-placeholder--slider" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHAAAABBCAMAAAA+GNBxAAAAA1BMVEVHcEyC+tLSAAAAAXRSTlMAQObYZgAAAAlwSFlzAAALEwAACxMBAJqcGAAABcNpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDkuMS1jMDAyIDc5LmYzNTRlZmM3MCwgMjAyMy8xMS8wOS0xMjowNTo1MyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczpkYz0iaHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8iIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0RXZ0PSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VFdmVudCMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDI1LjUgKE1hY2ludG9zaCkiIHhtcDpDcmVhdGVEYXRlPSIyMDI0LTA5LTAzVDE2OjMwOjE2KzA4OjAwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyNC0wOS0xMFQxMTozOTo1NiswODowMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyNC0wOS0xMFQxMTozOTo1NiswODowMCIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciIHBob3Rvc2hvcDpDb2xvck1vZGU9IjIiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6ZWE3OGYzODAtMDVkNi00ZGQ3LWJiYTAtMTE1YTk4NjcwMzMzIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOjc0YjZkMGE4LWRlNGItNGY5MC1iZGI1LWU0MmI2NzllYzZlZSIgeG1wTU06T3JpZ2luYWxEb2N1bWVudElEPSJ4bXAuZGlkOjc0YjZkMGE4LWRlNGItNGY5MC1iZGI1LWU0MmI2NzllYzZlZSI+IDx4bXBNTTpIaXN0b3J5PiA8cmRmOlNlcT4gPHJkZjpsaSBzdEV2dDphY3Rpb249ImNyZWF0ZWQiIHN0RXZ0Omluc3RhbmNlSUQ9InhtcC5paWQ6NzRiNmQwYTgtZGU0Yi00ZjkwLWJkYjUtZTQyYjY3OWVjNmVlIiBzdEV2dDp3aGVuPSIyMDI0LTA5LTAzVDE2OjMwOjE2KzA4OjAwIiBzdEV2dDpzb2Z0d2FyZUFnZW50PSJBZG9iZSBQaG90b3Nob3AgMjUuNSAoTWFjaW50b3NoKSIvPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0ic2F2ZWQiIHN0RXZ0Omluc3RhbmNlSUQ9InhtcC5paWQ6ZWE3OGYzODAtMDVkNi00ZGQ3LWJiYTAtMTE1YTk4NjcwMzMzIiBzdEV2dDp3aGVuPSIyMDI0LTA5LTEwVDExOjM5OjU2KzA4OjAwIiBzdEV2dDpzb2Z0d2FyZUFnZW50PSJBZG9iZSBQaG90b3Nob3AgMjUuNSAoTWFjaW50b3NoKSIgc3RFdnQ6Y2hhbmdlZD0iLyIvPiA8L3JkZjpTZXE+IDwveG1wTU06SGlzdG9yeT4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz4TrcpPAAAAHklEQVRYhe3BMQEAAADCoPVPbQwfoAAAAAAAAABOBhyxAAEnX0YqAAAAAElFTkSuQmCC"> </div> <div class="tencent-captcha-dy__verify-bg"> <div class="tencent-captcha-dy__verify-bg-img tencent-captcha-dy__unselectable"> </div> </div> <div class="tencent-captcha-dy__watermark-area">AI生成背景</div> <div class="tencent-captcha-dy__verify-status-area"> <div class="tencent-captcha-dy__verify-status-icon"> <div class="tencent-captcha-dy__verify-status-img tencent-captcha-dy__verify-status-img--loading"> <div class="tencent-captcha-dy__loading-icon"></div> </div> <div class="tencent-captcha-dy__verify-status-img tencent-captcha-dy__verify-status-img--success"> <img src="data:image/png;base64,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" alt="success"> <div class="tencent-captcha-dy__verify-speed">您的速度已超过 99% 的用户</div> </div> </div> <div class="tencent-captcha-dy__verify-error-tip"> <div class="tencent-captcha-dy__verify-error-text">验证错误,请重试</div> </div> </div> <div class="tencent-captcha-dy__network-status-area"> <div class="tencent-captcha-dy__network-status-icon tencent-captcha-dy__network-status-icon--error"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANwAAADcCAMAAAAshD+zAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAL6UExURUdwTAAAAODs+9TU1ODs/ODt/P///////+Dt/////7PT/7+/v6qqqv///8zMzP///7XQ++Li4t/f363J/7PP/OXl5cff/+Dr+7TP/N3t/d3t//////94b7bR+tPn//92ba3J/7/Y/dHl/73Z/9fp/8Pd/7nV/7XV/7DK/cvh/83j/////////////+Pu/8/j//99c9zr/f///+Dt+7XR/P///////////////7fT/////////////////////+v1/////////////+Hu/+Hu/uHt/eHt/q3J//7+/vLy8q/K/srh/7XR/fv9/7TT//P4/7XR/v9aUeXu+rfS/P9fVv9US/9cUwBa//9kWtrq//9yaP9hV+30/7bS/f9eVOrw997t/8ne/f9PRv93bvf7//+Adv90av9uZNHj/P9+dP9oX/9NRP9sYv9xZ9/t//9iWP91a/98cv9vZf9jWf9wZuXw/9zr/drp/f9qYc3h/LnT/P+Cef9ZUODt/tzr//9YT/9XTtfn/7TU/8Xb//96cf9WTczg/93s/97s//9LQsfd/8La/8ng/9Xm/N/s/d3s/v9zaf92bK7J//95b4Cs//9TStTl//+FfK7J/rfS/73W/7DO/6nK//96cP9SSf9RSOHt/Ojy//+EesXb/P+Bd/9mXMbb/rXR/Njo/NPm/8nf/+vw+NDk//99c/+Riv3+/8/g++/2/87j//9nXdXn/9vr/+Ht/9fk+N7r/dXo/+Hs/djo/uHu/f9JQMHZ/PH3/+Pv/9Hl/9nq/7/a/7vV/Mzi/7fT/tHj/tjp/+30/r7X/P/29rTR/7fW/83h/v/Z1v+HftHk/8ff/7zZ/+Hs/PPz8/T5/8Lc/8Te/7rW/v+Lg9fp///p6P/Sz//Cvs/k/+Ds/dLl/vr8/9Xm/v+9uf+Oh/+clv+0r//k4/b6/7TQ//L4/+bt9//Kxv+kn/+tqP/f3dLl/7/X/v/w79vm9//u7f/v7unz/+bv++Tu++Dp92CX/6/M//+VjolQKnYAAABCdFJOUwAB/gb+/gMB/gKABAMEBQX+CQiA/gqA/v6CgAf+/oD+gYSAgICBgYCCgIDfgCD+gP6GYP7+vxCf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" alt="load error"> <p class="tencent-captcha-dy__network-status-text tencent-captcha-dy__network-status-text--error"></p> </div> </div> </div> <div class="tencent-captcha-dy__opera-area"> <div class="tencent-captcha-dy__verify-confirm-btn tencent-captcha-dy__verify-confirm-btn--disabled">确定</div> <div class="tencent-captcha-dy__verify-slider-area"> <div class="tencent-captcha-dy__slider-groove"> <div class="tencent-captcha-dy__slider-block tencent-captcha-dy__slider-block--normal"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAnCAYAAABNJBuZAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAMqADAAQAAAABAAAAJwAAAADdy7dZAAAEZ0lEQVRYCbVZTVIaQRTuHhVLVx6BI+AmSmUDN5ClPzGwVEzFOUHICSCl6JKx/FviDcwmBWYDR+AIZINCFdN5b6ClZ5jp6TfILOz/r+fj9fvmvZazwHP92Eq7Lq9alrBP9rO9wPDCzfrjyw8uxL/Tg93awmAKgKXU2ZTEM/TtAZlnbKvji9aRBHNFRQhWvcb6Bz5cYikk0rIPyh5YJv8RlpEkFGxmWbxysr/zU+1LWveINJqdrcFgBJYQmRCgHmNWoXz4qRsyZtR19fDyVQjhhE3mnNXgmNlhY5Q+HkNCYvWBTD4JGR0JCQ6lM9pct+3CNuyT7LEGg7e9CEuoiFuMuR18KbXTpA6WqBjMK6bgRFThZBjMDZ1ilQ+zjusKo3OKx4PqpOhjsHMvdHdfp8ikBsNOUoHxfATxLm5bFXA+IyWhOmmEkPhoKI1EAvNOBIHq960iY7yhgEZWqWSqjc5WKhUpKMF9yGR8RBANLJODl2xC1eS8OuXD3VLwLaLaSGZt7a3GOTfxtT5FYOaI4EvU7/9kGFtBMmls6x6Qz6fhxnqJojgXt+2aZbHvOtzpWB9Il04Pdp7i5oYSwUW0c827luUWKB9Oik/Cj2XHhTS+EEVljS9FURxqSPPtS7ZirpbxIU2kRSSpiWUsOGahX305TZZkJ728a5/DL16VALpSJzCxRBCYqjjUkIaillEhjRER+Std3rWcZSgO4k8F5hmqidSSRAQ3pDkpL4Li3OA6k4cqMKPNVF6qZaSzR21Mc1JaSEMVGDWkIVtEEqRYRuekEk8taZaZ5Exki8gNV1eZA/WebOtKkNkiJbL1vkcWd3SYylhaCL6XyCK0X4x3N+Eslwi5Rlg2qby4vzoWpfJx1iETQXURbOUZFsaqC0jl742N9QKNRLvBXFb0v+18SzDW52NhIwkcJREBS+TGLm+akIDc5ebsKFvETUweL1N9G1aNSbAxZKyfuxLbmIhhyjrBhUStDCGI3CSuNEy3JUxo9GDk7HhmMTuUSNqSSAL9bQCZ4aIhUKxFKI4H91X22ZH5xRtVNHQRtpbI1cPfqhDuudYCcnCqHrIZV1JyHnDlWOWLPFr1x3bDhASqB3wn8lI94gjguFQ+qKaxrXtQNEzke84i6Hivr8MmHJOcboPpWI+xMVzezdQjbg2KhitEDTaOlW/A+gWptNGJ8BGZnNnl5R71+zamt7U4st44UTTej9bM8ZaTQHmisSQSSNyzyIwES3u/hvZPvOMFl1OUjxFFQ+5loeNhvg0dadkZVWLIYeJ46npUPvxXgtoXVkfRSEoC8VYhLc1AmcaG7kH1gOvVom5OcAxTZCFGuWB/sO3FTRhyHJuLRhDDu/uFr2opOOBrg+NR4ia51i5t90ejVB6/A7IvpOytWGKbonwhGBMfwYHICwCieoRtorm8CI2bwjDi+rg6IUiGGnKoWMH6PBn6pV4QU237iODAO5mE6qGCB+szMoxRRSOIZdRGOTaamGASksHoIcFS7ZL/NG5/ZjacVysAAAAASUVORK5CYII=" class="tencent-captcha-dy__slider-img--normal tencent-captcha-dy__unselectable" alt="slider arrow"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAnCAYAAABNJBuZAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAMqADAAQAAAABAAAAJwAAAADdy7dZAAAC2ElEQVRYCd2Wa3HrQAyFCyEQDCEQAuEysBk0DGwGKYOYQSEEQiEshEJIP3VsT669j6N18qeaUe3sHh3p7EPu29vK7vd7g3/aczX1lJ/w9vj5KWQpEiseD7hZwJsUtmYcvh6fra/hKMbA/ihiThZsvBgsAODp8bU9VwzsB/xrnWX6HXgehVqTEOJbPGWXZKBnAvaciDn5Ny9VYohrZ5LM88rcwVP3BgtBl0mwnmo3BIUBCMKaJPHbTsRuMUOCPDbsOtcQxO5ejNfGAt4U1iY/DcGfEuM5Zt6dUe4i6/lrgb+7d+YEiV1uxa75ff5/FkITMyrEYKobzJIVkiMecMU+AbkuKfgPhRiMifm3FFbzAkGDB1yxL0CNJw/4QSGeMGcP9wZrxeFhIis9DPdKMa47mRJjK65YAOQVc1aIJ8xuMXZJPWKOmxXJDMDdOcTs/5eGZKOY0C6pV4w1GItTzNUto2tIFs8lbaMkiUG4PXfSTsghQaUNO8W4zrVTTDC8VnUC9WfEVKyc6xjA3+OqnRPrnR+G/aVnGf5eVQCuy1ebmCXQ011u4L07cSVGMetw1SJOBKstckysRXQYXvtWXXHFrIZjlKg0SGCrZJgwQ4nvcZ4Y7we3eYyX30nUTwUqj0EmBgih574Fw3v4FyyBPa6aq3tA6hFhH8BqERdVAbhuUS+8gLemEXDFTISraSwlEHhVMoCxi3daAoUX8J7ON4L3i7Ag/IYrFgC5ugf4Fjfxin0I67KFwGxn1rZRsQCo2bKkR8C/K8QTZkgzZWasKDxMJKWH4ZoM3WYKfI+rNmwIlAHYPSJsx1xnFnyPq9YpNW8wsHu6xw28V8RFVPANrk6EqbJgMdFoeI/Ba43DdrBkJsLVNKJ1QFISM0QDhUG4S2ICmEag0iAZMYPGkEZlxDxXxFxCRMx5ntv7jIixI9fs5U3GP4jpkqDKiQcxJsLVNKpSvnKlJjFPF/EDZb2hePTkuHYAAAAASUVORK5CYII=" class="tencent-captcha-dy__slider-img--active tencent-captcha-dy__unselectable" alt="slider arrow"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAKKADAAQAAAABAAAAKAAAAAB65masAAABi0lEQVRYCd2YgW3EIAxFUSfJCN1/CUZghI6QftNY56SEAP6u2lriCAH//2LukC4p/cXY931Dy2jv0fzicXhtQ15YLHAFTeIDLQxStA8PdNWzD4lFFk6SJEIgoWvhqhE+ClobUiaOBei+BRUS6i04NS24OEPKDTSZ6AUFEgY9OPUvuHhBYpB15qF3QUJ7BE4RctKYTFyCdHu4BfRpGz1NmyZkIOmaTEGmlnnmlBjCDI0T1HXgMfDkXjm64xWjlZwuxNPkgqEcQyOxdFw1eeE2c8D+LJwSEyF5lVM47QmQcXAEyHg4B+Qy3Jua/pve8T1cruJw8RxwSK0RBwl51lnIhyTCfdWR+UdsEk6qI20k/JWEy8y2VsOVnOEfgV3oMfLkWobba4YBQ6MJyBRmalVYuiBUaZo0oca+uLXdAg2o6y2XB5Iz2ki4zi4YzBxbp1cfv/vlkWwHnq4H6arc5HYXYbnm1PENJBVOjeHV2u57OJNoKxkCZ7ws5DOcSRTILE+p96J68Ti8tiiPUN1PZTx+6m+iH0UAAAAASUVORK5CYII=" class="tencent-captcha-dy__slider-img--fail tencent-captcha-dy__unselectable" alt="slider arrow"> </div> </div> </div> </div> </div> <div class="tencent-captcha-dy__footer-area"> <div class="tencent-captcha-dy__footer-left"> <div class="tencent-captcha-dy__footer-title">安全验证</div> </div> <div class="tencent-captcha-dy__footer-right"> <div class="tencent-captcha-dy__footer-icon tencent-captcha-dy__footer-icon--refresh tencent-captcha-dy__show"> <div class="tencent-captcha-dy__bubble"> <div class="tencent-captcha-dy__bubble-text tencent-captcha-dy__bubble-text--refresh">刷新验证码</div> </div> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAMKADAAQAAAABAAAAMAAAAADbN2wMAAAEVElEQVRoBe1Zy3HbMBCV5IzHvqkEuoIoFYTuwK4gSgWJLv5dTF/8uyipIEoFcSowOzDTAV1BdPPnYOU9hcBASwAEaUp2ZsIZBcAudvftYrEGkE7n//eyEei2YT5Jkv76+nrc6/Xed7vdaDabDdD20fbb0A893x8eHj7DzlTqe5YDZ2dnMYAe4zdoC6wECL0nh4eHiaSrcSMHTk9PdxDtMZRESlHbLYIyfXp62gX41Ke7lgOIeATF36Aw9iltgZcj8tsAn1fp6lVNUPzLy8tPiPoNxrGiLaNlvt/f378LAU/7QStwcXFxDMXJMgCbOmHDm+/mXNWvdGAV4EPzXYE2W68DDcGniOQvGMloqNgzpk3ZD853Kcix0wHmPKrAF5uQhZYD6Ne7u7uJrNXn5+czy/w5CY4667tLRtLfSALHrDYhOc+lx/ST/f39UEe1uSb5roWNjtUBVJsfMNA35tm6WVGncxvTRXtOvtt0lhxA9IcAP7BNNmgZSt22TBeD7+rmcDqovrsUSHrp7wAidCwniXHeBDyCUqu+C5sd7MkB9tO1pC84gKqzgwmRnGSM5xWjbuSLfB/WlVN2CR46CD7m+UvR2S44gEkfTKbsF0BySfeNIcOUSXxzfDwFHnrme1JmiC6j4/G4jyPrb4+y/ODgYMvDb50lwdMAiwDK9ZZaTb0Cj4+PsQ8Bo+/jt82zgacNrsTm5mas7GkHwNBExTRbrM6VOV52H3iuCdZmB5UsVnTtAAhvFdHSpmrJLLylkAA+cylGGkWKpx0A0eotJ0IZzzar/nw2dbC1A0AXuRDiL3Pu4i2LXrECOtjaAVe+ESBybrosoE30mli1A00UvQYZ7QDr62sApDAgbXWaKJpqTazaASyLz4GBEl5VCzyRx1aueNoBEDJFNFt6u7a2NjFpK+rrSiPtmcE2HbiVEwkev+29vT2rc3J+W2Mea6ArdumDA7rEagcANDUFXgo8MeC4vmNikX3sj1TRtAN420wJmoyXBF/Y995JcJhLOY+fdmA0Gk2xNFmb4OXZ/a9J/7+8EWJG5Jn10zzWaAcoAAdO4EArOc8nGegq3aA8wOaPCZDxRh/8iamjaw7a6CM6/Y2NjTF0DakPd4ggG4XcDUQiyjm+0p2kdKl3CAaRsfxREfUoSKCYVIDnannlmCFS70IKSWadMfMd1aEqgiWVdBorRvCDEnORkOFqOlkkGZtYMuqMVb4jQqzfwR9uXerF2wseq8oCs2tT/KwUUvkO5UObchuNMrgSDiHDp8vINsdC46t1bqF3gjaYTTA03wH0I+URRR4NGOkYv+AP8t4n90YOFPke8vwYDNQ2sQo8ZWpv4qb5bgPoo4WAp3zwCqh8h8yQgsv6uGGhO/jFO8iB0HxvwamUe8a1YW36Kx1YUb7z1Xp0dHR0ZQPpo3kdYL4jIolPQVNeUduzItfTxnpsgm3newGWlyP+p8gtz/M8EsMO8/3/909H4A8qNCgQ1Ilc/gAAAABJRU5ErkJggg==" class="tencent-captcha-dy__unselectable" alt="refresh"> </div> <div class="tencent-captcha-dy__footer-icon tencent-captcha-dy__footer-icon--feedback"> <div class="tencent-captcha-dy__bubble"> <div class="tencent-captcha-dy__bubble-text tencent-captcha-dy__bubble-text--feedback">反馈</div> </div> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAMKADAAQAAAABAAAAMAAAAADbN2wMAAAFJklEQVRoBdVZO3LbSBAlua4SlfEI2BMIPsFCgWLLmTNpTyAx0S9ZKNEvIXUCwydYOleVoBMsfQM625ChlEj7HmoGGoLdAwIEuOWpojDT39fTPR9A3U4DLY7jwdbW1n63293BL3h7ewvxHOA5cMzP0OdvCvoPPNPz83OO12rdutoEvb29fQQwEWzwV6cxmHso1g6mcgAWOJweF2a4TgCuTgJ7l1WzUimA29vbv1oA7gbRQenFp6enlwtEz2ClAK6vrwMY/ht2Qo+tJlkzZGN3lWz0yrxi1g96vd4/GwRPSAF9Xl1d7Zfh+80nwJLBTIwh0/fJSTxkbA76v/jN0adIVRt96H3Z29vrPDw8PNGA1NQSMuBjSUmhpXD4/fX1dfry8jLFYmcAeTNbbYiZDTEpn8CIcmZJB3bVdSEGwNTBEWu+tAEMt8HxKvXqGuO6wjgGuAOXrvUhd4jF/a3IXwqAhll/ADYoChfGKWT+rAq8YKNjNoivoEdFnjtGAHNk92PR3wdXiH0IPpaBh8wQs8G1sdQAKAKf2+1SA/0eehOXYQDtQo/ZEPUoT0zgsyo+uvoLu5DZ5wNXoNjnrGvgjSz1I+mHGVSzikBi2oaer4UM1BXIA2AqYWCB6QqyTwdwlBTpTY1puywIlPcRNwTrMw/Alz4KwzCP+cQqtvWkD2RqqNkHDl4cjy0/C4CzD8KhJQpPXrZigd4K6eLiYgzDqWbczYLNQKQJk16WVp9uXZ7Pp5uFLABG5HGUYPZnHn4rLOOTZ4zYUPJ/kPHBLN5QlAIR0V5qPImOU3iCGk0V3lyiazT4HgOoNrkRF3MXARxCiAeJ1NKzs7NdibEp2s3NzSN8RZI/llkP4NXZB++7pLhJWgmGkCfxjgaIFzON59JxAO77DilHtvKrIzEgCMfEexf0gAEE76TFHm+VixR5hFSOaEzmvlOZcoySd0p5r9/v83arCe5wFwokLgDNsUgqLTrJzrq04XDI9wkRB+gDew4s+cFsiUpLghsgaFhAHyzdRuvgwU71u9Ur2dWsWGNP7kLiTDM9jXlZ05APS8+XHvfWtyaG2uqj0WjAUlEMzLgGpgqzgxM11Hiboj8/P/swZAH81MDgjuRT1tQapfswIDM/WEJqBsD71CiaGsZKMEx7OCgmHruReVfwiLTHMr4jj4e0x4MCAqlH6NjDa5WF3Ud9yQdvyit3dpAhTU8aEgge/R9ZMD4PNVy4I2XvClkAKCPeu5kJsYGnXbdF+SaIK/hM6ScLgGVkI1KcR7hxrl1KfPPj/Z6/u7u7UPHVMZ93Io0Pev6WmAVAwbIsoMxGMHzgMVrKgg2CjvD8dnJyMpUU6AP8WOJZGviXtp8HsEIW+HqZNBCE+m3JgE8sOOlJ8O47eh4AhcHg5z1xZqwxE4S6O6BM5pBNpR90VfAoKf6/LYGer82I0RXougP2ufoB4pf5uLsUgAnC96JfjDkpprUoII05Ucg2vzgcS/wiDZvMZ3zwmhTpYgAUggOWk1oqRUMYp5Bv5R8cZoJiwWdHDYDCNYLIfSCYORxzPXTQ912Jcx2p4wOf2ZaUXBp2hn2Mv8LQwKW33ecEoGyGWLSJz5c3A1bR1OsjxoGltfycYsI+u9ul5m+lAKzyOiVlbfieZtbvi1ulV8fHlHjMBuhc4Gudyq5tCxzff8ZVP+VUyoDr1AQS8X6DdIcur0I/he5THeDWR+0ArAE+bTDohphNfqoMzA+PbBfKdiTwpliYP0Hi17ZJ1dnOjBX+/AeWcYogPdsGeQAAAABJRU5ErkJggg==" class="tencent-captcha-dy__unselectable" alt="tip"> </div> <div class="tencent-captcha-dy__footer-icon tencent-captcha-dy__footer-icon--aged"> <div class="tencent-captcha-dy__bubble"> <div class="tencent-captcha-dy__bubble-text tencent-captcha-dy__bubble-text--aged">切换无障碍验证</div> </div> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAABYlAAAWJQFJUiTwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAARSSURBVHgBxVnLUeQwEO0ZtgqK02wEDBEAGZgIgAjwRgBc+F3wXvhdgAgwETAbASYCZiPAIXgv/IrPvi40VYPdkvWb3Vflsi21bLX6o+5WhyIiy7Le7Ozs+vv7+yK/4/5namrqDvfbvb29kiaADkXA0dFRv9PpXOIxMZDlHx8fP2MzEszAycnJOiZ2jseeBXkFRjd3dnauKBKCGDg8PFztdrvX5AgwvAxJFBQB3gwotbnBY5/cUT09Pc3DZioKRJf8kZEwedZzXPO7u7sdvvO7MLY3PT29SRHgLYHj4+N7qjGAyf6AauR1WkgrUdIaRwUmv1MgvCTAE6Lm6ufS5Bms72Cubri909PTRQqEFwMw3IbHgb8ftAwr6g1vb2//hwFsTDYus46SJgBfCTS8x+vr61LLGGm1SwqEFwOPj49FvQ1Gus6hhETP7bCBDaGrpEB4MaD8d1Fr7sM13vD+UKNllyntF0WMsOIbeYL9O1Y9GW/DO6vJPcKLAezkN97n8L5KQpiBvpwiICiUwGrnrDrkCDB3sb+/H2UjC9mJ6fn5eROSGLqMYfqXl5eMIiFKOI1dmaPRjTa6mCs/QhQGGC05QaFygYIiI0iFxsEeBZO8lfq4fRKTZ3h7IUesQM3mTASQXuGT6DgzoAK5BDvrvW2uq9yrMe6BlFIwmSJCXSYHWKsQTxw/uOGwGNcBfsgutLFxBSJRC2QNKwawMZ2peD6pdfXBSFSvQo4ZXqsKYdUvWby6fqjSAsVF4UJslACvPG4pmVFSJPiUXbQSwMofWKhHqcl5vwDqx7HRrxYyr+BOZEAZZmYYV0F1soeHhyubygIHdrp0MxQ6CWS6ARzLIAZajlESiYEGAyok0EWYpc/k8b0NqKTum0VIyVGSQKIj5oqa58r3SF96TOlzkzOmpDpIXmhFQ5tPrMKMnVp5PGdIDPQlQqGu0/yYkOzbgj0emHDeFBsMqLilAeh+a+LCARkFAEycuRa7rGMhG93f3t4egok1Ctjc4HKvXeIrFwasilkIiQeIKOdVYVe8oGpssKXmE31c1iX7RkYmFW0ZMWv6DOWu70jjndB3jsXYavtOQwK6JB3tqxQAnvC4FFUGt6ajtzXqhgR4EBuTQFuhfcnVlQq5co7Dja2RTaE/4/xCN57VjW1L219vQNkw19D21ESswSsu5BHp+OEGFiQzueg2o+4KP5XKhiNwVmbFhKGkSPVQhetL5GnUohfikxbSg3NXLh9qK3JYsXRmZuZOt6eg/YtL5kVjJ4HHSkO/yKom9pF+EkbdVChBM+RwWf1IWwutTSiVKhCao6gRxCMpY2GLk3gyH147o606Z1g4kQHjRgZvseZa+zSBjbWttGgw6oFEb2SAdZPjfzxeUCB45TG51IZWFY1HTFQ8ll2vRGtdG2XDVKLtkxtKdfxa0ATgXNxVjLAHSlpIJ1bQHYd3dVr5+UUcry7guHRkXCV9pp3Df5Uz/wW3K1mtzrCDSwAAAABJRU5ErkJggg==" class="tencent-captcha-dy__unselectable" alt="Barrier-free verification"> </div> <div class="tencent-captcha-dy__footer-icon tencent-captcha-dy__footer-icon--normal"> <div class="tencent-captcha-dy__bubble"> <div class="tencent-captcha-dy__bubble-text tencent-captcha-dy__bubble-text--normal">切换常规验证</div> </div> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAMKADAAQAAAABAAAAMAAAAADbN2wMAAAC3ElEQVRoBe2ZTa7aMBDHoRTxscoRcgR6g5cF+96g9AZd8bFquuJjwxHe6z2QUFddlhuUI3SFEBs6/xQj44wd28mLX6RGQkkcz+T/s8eTSWi1/m/+I5CmaeRv/c/yXVkHvvbL5TLu9/u/1uv1V18fsOuUMfa1hfh2u70n+5h+T+PxuLXb7X74+KsdQBEvNHtD1AqAmO92uz9JdSyUS3sviFrXQK/XMy7a6/WarlarZwmq8LBd2KPiDpoQUu/yMp/PP6uN3HntABBRJUStISRGcLFYHClcEspEB9HG7Cc24RRkBoTY7XYbXS6XPcGMRBuzP5zP54QSwB/mWisHIE0v1/+12uICx1oIHcDvAochLrMQQdaAJ/2ISo+9Wj81CQDc0XA4jOUBeC+fvPHjLHNNp9OjrLMpM5CJR/qVxeM4t4jRiEyEfU1bSs+DT4Z7acXDhgUwOKv0Et4F6BmQGpwaxcMuGACJ35L4L2XEBwO4lQiTsuKDAFQpHgClspDrYr+VKR+rGHnhwxsAI4n3WhcIpEGySejHFWYHWhMJlyqFWG7vBSCFQfZy7gJBD6IDA5HVOa7iAeSUhVCHDAaDZxopNQyOVPJ+0JW83MhtNpsR+dnTD7bacpmzldusASAexRQZj2QH0jFbLUrXc4eAOJ1ORxdw1YlVLWQhXvVrdY5wsupo6FQ4A5binUffoMnpknER24inGP5eJoad1DKdtTNwy9mI+Zixy5ognjLHRHe9jnYWoCniMUA5ABvxdYyseg/60JXTij4Pa+Ctildh5PM7QBPFP8xAp9OJZLKmHN9nAA8VyioJCT82RTx03gFwgmKqaRDsyrZZD1RRprPZ7BvAQ24sAAQ1BUIL0BQII4AtBPWz/kcFPqvcCgFwM5twom5BIB6ykG5kLLPTE0B1Pl6r3WoGxM0NM1H4BU34qHrvBICbM38LBRMPPc4ACkSEB5/P1wT4CbphJkLEvAr9F0yadMqJIieoAAAAAElFTkSuQmCC" class="tencent-captcha-dy__unselectable" alt="switch"> </div> </div> </div> </div> </div></div></body></html>

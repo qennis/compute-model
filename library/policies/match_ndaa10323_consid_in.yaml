@@ -1,0 +1,24 @@
+# FY27 NDAA Sec. 10323, named state "consideration list in" (D-RS-FIX237-03; the central before it, D-RS-P1NDAA-02): the (a)(3) items
+# (p. 3872) designated in the first cycle, so the components shipped to Chinese toolmakers (chucks, RF generators, the domestic makers'
+# imported subsystems) are cut as key chokepoint SME. Pre-registered odds ndaa10323.consid_in_prob 0.2 | 0.45 | 0.75. It also bounds
+# from above the (k)(8)(C) route (p. 3887): any toolmaker restricted by US end-user controls is a covered facility, cut by (c)(1)(C).
+# Since D-RS-ADD237-15 / -16 the central cuts every component too ((k)(8)(C) through EAR 744.23(a)(4)): this state now equals the
+# central (kept as an entry; its nulls name keys the central no longer sets).
+id: match_ndaa10323_consid_in
+kind: policy
+label: "FY27 NDAA Sec. 10323, consideration list designated: components to Chinese toolmakers cut"
+status: example
+sources: [D-RS-FIX237-03, D-RS-P1NDAA-02, D-RS-ADD237-06, D-RS-ADD237-15]
+base: match_ndaa10323
+hits:
+  china:
+    # D-RS-ADD237-06: the central's remaining off keys (etch, hbm_tsv, rf_gen_d whole; the US lever on the listed toolmakers' groups)
+    off:part:rf_gen_d: null
+    off:part:dom_etch: null
+    off:part:dom_hbm_tsv: null
+    off:part:dom_litho:US: null
+    off:part:dom_track:US: null
+    off:part:dom_hbm_depo:US: null
+    off:part:dom_hbm_bond:US: null
+    off:part:dom_hbm_thin:US: null
+    off:part:dom_hbm_metro:US: null

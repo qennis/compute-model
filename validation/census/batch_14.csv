@@ -1,0 +1,1641 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B13b-003","read by a derivation","B13b","","service.domestic_capacity_share.hbm","0.3|0.6|0.9","0.3","0.6","0.9","","2026-09","","","","C","","","","Own reasoning; CXMT HBM3 yield estimates (SemiAnalysis 2026-06-23, ChosunBiz 2026-09-09, via Xenospectrum, opened) show a line still on its learning curve","","","","","",""
+"B15-027","read by a derivation","B15","","realloc.consumables.lag_q","0|0|1","0.0","0.0","1.0","quarters","2026-10-13","","","","C","","","","Own reasoning","","","","","",""
+"B15-035","cited by a handoff proposal; read by a derivation","B15","","realloc.no_donor.hbm_backend","0.0|0.1|0.4","0.0","0.1","0.4","","2026-10-13","","","","C","","","","Own reasoning","","","","","",""
+"B17-034","read by a derivation","B17","","ally.leakage.decay_q","1|4|12","1.0","4.0","12.0","quarters","2023-2026","","","","C","","","T-fa22f9d0c8","This note section 4","","","","","",""
+"B18-003","read by a derivation","B18","","brick.delay_q","0|1|4","0.0","1.0","4.0","quarters","2026-10-13","","","","C","","","","Own reasoning","","","","","",""
+"B18-006","read by a derivation","B18","","brick.teardown.lag_cut_q","0|1|4","0.0","1.0","4.0","quarters","2026-10-13","","","","C","","","","Own reasoning","","","","","",""
+"B18-012","read by a derivation","B18","","import.pullforward_share","0|0.3|0.55","0.0","0.3","0.55","share","2026-07-15","","","","B","","","L-073a37750d","trade_data/out/A3_gacc_litho_from_NL_monthly.csv (repo, GACC): $2.38bn a quarter in 2024, $2.46bn in 2025, $1.37bn in 2026H1 (-44%), then $1.73bn in Jul-Aug 2026; ASML Q2 2026 transcript (primary, opened): China about 20% of 2026 net sales, against 33% (2025) and 36% (2024) (Caixin 29 Jan 2026, opened)","","trade_data/out/A3_gacc_litho_from_NL_monthly.csv","","","",""
+"B18-015","read by a derivation","B18","","surge.delivery_cap","1.0|1.6|2.5","1.0","1.6","2.5","multiple of baseline pace","2026-10-13","","","","C","","","T-bb5f516fca","Own arithmetic: about 130 immersion shipments expected in 2026 (Reuters relay, snippet), China 69 (CTS); China 60-70% of immersion shipments 2024-26Q1 (CTS p. 41); China backlog about EUR 7.8bn at end-2025 (CTS p. 55)","","","","","",""
+"B20-004","cited by a handoff proposal; read by a derivation","B20","","smic.etch_inflow_rel","0.8|2|5","0.8","2.0","5.0","","2023-2025","","","","C","","","T-094c5a0109","CSIS 2025-03 (opened via B14); CTS pp. 33, 43-44, 82 (opened); B14 headroom arithmetic; DIGITIMES 2023-06-07 (snippet)","","","","","",""
+"B21-006","cited by a handoff keep row; read by a derivation","B21","","hbm.depo.share_us","0.3|0.5|0.75","0.3","0.5","0.75","share of group","2019 to 2026-08","","","","C","","","T-61891096bc","China customs CVD/PVD by origin (already in hbm_depo.us_vendor_share note: US/(US+JP) 0.81-0.95); Nikkei via TrendForce (AMAT, Lam licences for CXMT HBM tools)","","","","","",""
+"B21-024","cited by a handoff proposal; read by a derivation","B21","","hbm.metro.share_jp","0.03|0.1|0.25","0.03","0.1","0.25","share of group","2026","","","","C","","","T-b568be31cc","Lasertec, Toray Engineering, Hitachi High-Tech (recall)","","","","","",""
+"B3-004","read by a derivation","B3","","west.germanium.soften_full_q","16|28|60","16.0","28.0","60.0","quarters","2026-10-12","","","","B","","","L-f82cc37515","USGS MCS 2026 (opened in research/west_minerals.md)","","research/west_minerals.md","","","",""
+"B3-005","read by a derivation","B3","","west.tungsten.soften_full_q","16|28|60","16.0","28.0","60.0","quarters","2026-10-12","","","","C","","","L-f82cc37515","SMM export series (search extracts); Japanese WF6 stop 1 Jul 2026 (Sinolytics, opened in research/west_minerals.md)","","research/west_minerals.md","","","",""
+"B6-017","read by a derivation","B6","","mem.inference_share_2027","0.5|0.65|0.8","0.5","0.65","0.8","","2026-01-24","","","","B","","","T-c1d32e4df6","IDC/Inspur 2023-24 report via broker note (snippet): 41.3% in 2023, 72.6% in 2027; IDC China via Gasgoo 24 Jan 2026 (opened): inference cards 57.6% of 2024 accelerator shipments; IDC H1 2025 GenAI IaaS 42% (snippet)","","","","","",""
+"B9b-020","cited by a handoff keep row; read by a derivation","B9b","","nonfab.licensed.reach","0.9|1.0|1.0","0.9","1.0","1.0","share","2025","","","","A","","","T-9a2080b027","Nvidia 10-Qs Apr and Jul 2025 (opened): $4.6bn of H20 a quarter to zero after the 9 Apr 2025 licence requirement","","","","","",""
+"P1A-017","read by a derivation","pair1_china_tool_parts","Etch focus ring replacement cycle","flow","Si focus rings replaced every 10-12 days; SiC focus rings every 15-20 days","","","","days","2022-02 (TheElec via PingWest)","","","","C","","","S-f40d2c6148","PingWest article on Samsung B4C focus rings","https://www.pingwest.com/w/258602","raw/sources/S-f40d2c6148","","","",""
+"P2A-032","read by a derivation","pair2_china_litho_materials","Cymer ArFi light source service interval (current gen)","flow","XLR 800ix: service interval 40 Bp (+33%), chamber/optics in >250 systems; XLR 900ix: +25% interval = 'one service touch per year', >140 systems; XLR 1000ix (6th-gen chamber, 6.75 kHz): +20% interval, 'single service touch per year'","","","","service events/yr","2024-10","","","","A","","","S-fb813ba194","Cymer product pages (XLR 800ix/900ix/1000ix, ArFi overview)","https://www.cymer.com/product/xlr-1000ix/","raw/sources/S-fb813ba194","build/source_text/S-fb813ba194-23ef027f67-v3.txt","","",""
+"P2S-068","read by a derivation","pair2_china_litho_materials","ASML in-China reuse & repair","other","ASML upgraded its China repair center into a Beijing 'reuse and repair' center (2025), part of its reuse organization; ASML has refurbished >500 litho systems, 38 refurbished systems sold in 2024","","","","qualitative","2025-03-10","","","","B","","","S-6d5ad72744","DCD citing ASML annual report / SCMP","https://datacenterdynamics.com/en/news/asml-plans-new-reuse-and-repair-center-in-beijing-amid-ongoing-us-china-chip-war","raw/sources/S-6d5ad72744","","","",""
+"P4S-042","read by a derivation","pair4_us_minerals_components","MLCCs - AI demand/tightness","lead_time","MLCC value per rack ~$1,530 (GB300) -> ~$4,320 (Vera Rubin NVL72); lead times 20+ weeks, constraints through 2027; AI MLCC demand >4x 2025-30 vs capacity growth ~10%/yr","","","","$/rack; weeks","2026-06-15","","","","B","","","S-38c2090b47","Nvidia Vera Rubin: why one AI rack needs so many more MLCC capacitors (Passive Components EU)","https://passive-components.eu/nvidia-vera-rubin-why-one-ai-rack-needs-so-many-more-mlcc-capacitors/?amp=1","raw/sources/S-38c2090b47","","","",""
+"Q3-D-077","cited by a handoff proposal","Q3","product_mix / FOREIGN_SAMSUNG_SKH","TrendForce (Avril Wu), 30 Sep 2024: Samsung TSV capacity 120k wafers per month (end-2024) planned to 170k (end-2025); SK hynix planned +25% over the same year; HBM 10% of total DRAM bit output in 2025, double 2024; HBM stable-yield learning at least 2 quarters for HBM3/HBM3e 8-Hi, not expected to shorten for 12-Hi. A plan, labelled by TrendForce as dependent on validation; capacity is TSV-line wpm, not DRAM wafer share.","Samsung +50k wpm TSV (+40%, plan) in 4 quarters; SK hynix +25% in 4 quarters (plan); learning >= 2 quarters; HBM 5% -> 10% of DRAM bit output 2024 -> 2025","2.0","","4.0","quarters (yield learning; capacity step)","2024-09-30 (plans for 2024-12 to 2025-12)","Samsung is set to increase its TSV production from 120K wafers per month at the end of 2024 to 170K wafers by the end of 2025 - a 40% increase.","same","paragraphs 3, 4 and 6","C","Samsung 170/120-1 = +41.7% (TrendForce says 40%).","","S-4f081f54f1","HBM3e 12-Hi Faces Yield Learning Curve and Customer Validation Challenges; 2025 HBM Supply Outlook Remains Uncertain, Says TrendForce","https://www.trendforce.com/presscenter/news/20240930-12319.html","raw/sources/S-4f081f54f1","build/source_text/S-4f081f54f1-940e48472d-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ HBM3e 12-Hi Faces Yield Learning Curve and Customer Validation Challenges; 2025 HBM Supply Outlook Remains Uncertain, Says TrendForce 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                                        Research Report
+                                         
+ 
+ 
+ 
+ 
+  Back
+                                             
+ 
+ 
+                                            Research Report  
+ 
+ 
+ 
+ 
+                                                                                                                    AI & Smart Terminals
+                                                                                                                 
+ 
+ 
+ 
+ 
+                                                                                                                                            AI Server / Data Center
+                                                                                                                                     
+ 
+ 
+ 
+                                                                                                                                            Consumer Electronics
+                                                      "
+"Q3-I-042","cited by a handoff proposal","Q3","idle_unqualified / NEW_HH_GROUP / all_tools","Hua Hong Semiconductor consolidated construction in progress (mainly Wuxi Fab 9 line under construction/tool install), gross cost at period end, and CIP movements","CIP 0.77bn (2024-01-01), 1.89bn (2024-12-31), 2.08bn (2025-12-31); 2025 additions 1.46bn, transfers to PP&E 1.28bn; plant and machinery cost 7.14bn (2024-01-01), 8.35bn (2024-12-31), 9.63bn (2025-12-31); other non-current assets (mainly equipment prepayments) 130.2m -> 321.8m in 2025","","","","USD bn","2024-01-01 to 2025-12-31","At 31 December 2025: Cost 997,566 9,625,534 69,279 1,262 4,085 2,076,403 12,774,129 ... Other non-current assets increased from US$130.2 million to US$321.8 million, primarily due to increased prepayments for equipment.","At 31 Dec 2025, construction in progress cost US$2,076,403k; plant and machinery cost US$9,625,534k. Additions to CIP 1,462,704 and transfers out (1,277,037) in 2025. Other non-current assets rose from US$130.2m to US$321.8m, primarily on increased prepayments for equipment.","PDF p.375-376 Note 13; p.44 MD&A explanations","A","CIP / plant-and-machinery gross: 2024-01-01 10.7%; 2024-12-31 22.6%; 2025-12-31 21.6%. CIP turnover: 2025 transfers 1.277bn / average CIP 1.98bn = 0.65 per year.","","S-9a0ae71284","Hua Hong Semiconductor Limited Annual Results Announcement / Annual Report 2025, Note 13 and MD&A","https://www.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032602730.pdf","raw/sources/S-9a0ae71284","build/source_text/S-9a0ae71284-ff4595231a-v3.txt","fuzzy","research agent's saved excerpt","Hong Kong Exchanges and Clearing Limited and The Stock Exchange of Hong Kong Limited take no responsibility 
+for the contents of this announcement, make no representation as to its accuracy or completeness and expressly 
+disclaim any liability whatsoever for any loss howsoever arising from or in reliance upon the whole or any part of the 
+contents of this announcement.
+HUA HONG SEMICONDUCTOR LIMITED
+ശࠀ̒ኬ᜗Ϟࠢʮ̡
+(Incorporated in Hong Kong with limited liability)
+(Stock Code: 01347)
+ANNUAL RESULTS ANNOUNCEMENT
+FOR THE YEAR ENDED 31 DECEMBER 2025
+The board of directors (the “Board”) of Hua Hong Semiconductor Limited (the “Company ”) 
+hereby announces the audited results of the Company and its subsidiaries for the year ended 31 
+December 2025.
+This announcement, containing the full text of the 2025 Annual Report of the Company, complies 
+with the relevant requirements of the Rules Governing the Listing of Securities on The Stock 
+Exchange of Hong Kong Limited (the “Hong Kong Stock Exchange ”) in relation to information 
+to accompany preliminary announcement of annual results.
+Printed versions of the Company ’s 2025 Annual Report will be dispatched to shareholders of the 
+Company and the same will be available for viewing on the websites of the Hong Kong Stock 
+Exchange at www.hkexnews.hk and of the Company at www.huahonggrace.com in due course.
+By order of the Board
+Hua Hong Semiconductor Limited 
+Mr. Peng Bai
+Chairman and Executive Director
+Shanghai, PRC, 26 March 2026
+As at the date of this announcement, the directors of the Company are:
+Executive Directors:
+Peng Bai (Chairman and President)
+Non-Executive Directors:
+Jun Ye
+Guodong Sun
+Bo Chen
+Chengyan Xiong
+Independent Non-Executive Directors:
+Stephen Tso Tung Chang 
+Kwai Huen Wong, JP
+Songlin Feng
+CONTENTS
+Definitions 2
+Key Financials 5
+Letter to Shareholders 6
+Corporate Information 7
+Directors and Senior Management Team 10
+Corporate Governance Report 22
+Directors’ Report 34
+2025 Environmental, Social and Governance Report 6"
+"Q4-1-026","cited by a handoff proposal","Q4","nvidia_licensed / A800 80GB (cut-down A100) / licensed","A800 processors on order for delivery in 2023 by the four big Chinese tech firms: about 100,000 (part of $1bn for 2023 delivery; a further $4bn for 2024 delivery). Orders, not shipments","100000","","100000.0","","A800 chips ordered for 2023 delivery","2023 (report 2023-08-10)","For the semiconductors due this year, it includes about 100,000 A800 processors.","","","C","Epoch 2023 A800 quarters 29,306 + 26,386 + 28,505 + 9,089 = 93,286 units (from epoch_rows_extract.txt, my arithmetic); FT/DCD 'about 100,000 A800 for 2023' agrees with Epoch's A800 2023 sum within ~7%. H800 (Epoch 2023: 7,342+31,916+56,333+19,838 = 115,429) is not in the FT figure. $1bn for 2023 delivery implies ~$10k per A800 at 100k units.","","S-a2fd4e9820","DCD relaying Financial Times, 'China's tech giants order $5bn in Nvidia chips, including 100,000 A800 GPUs for 2023'","https://www.datacenterdynamics.com/en/news/chinas-tech-giants-order-5bn-in-nvidia-chips-including-100000-a800-gpus-for-2023","raw/sources/S-a2fd4e9820","build/source_text/S-a2fd4e9820-c6719bf4ad-v3.txt","exact","archived source (live capture)","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+   News 
+ 
+   The Compute, Storage & Networking Channel 
+ 
+ 
+ 
+ China's tech giants order $5bn in Nvidia chips, including 100,000 A800 GPUs for 2023 
+ 
+ Local hyperscalers want to get in on generative AI explosion, but can only get pared-back chips 
+ 
+ 
+ August 10, 2023 
+ 
+ By 
+ 
+ 
+ Sebastian Moss 
+ 
+ 
+ 
+ 
+ 
+ 
+         
+            Have your say
+        
+     
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ China's largest tech companies have ordered Nvidia GPU chips worth around $5 billion. Baidu, ByteDance, Tencent, and Alibaba plan to spend $1bn on chips that will be delivered this year, and $4bn on chips for 2024,  the Financial Times reports . 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ – Baidu 
+ 
+ 
+ 
+ For the semiconductors due this year, it includes about 100,000 A800 processors. The A800 is a cut-back version of Nvidia's A100 GPU, with the chip's interconnect speeds halved to 300GBps. The weaker version of the GPU was released last November due to US export controls that limit the performance of high-end chips sold to China. Now, Chinese tech companies are looking to stockpile A800s amid fears that the Biden administration is considering new export restrictions that could also ban those chips. “Without these Nvidia chips, we can’t pursue the training for any large language model,” a Baidu employee told the FT. Just like Western hyperscalers, Chinese companies are seeking to build their own large language models and generative AI tools following the release of OpenA"
+"Q4-3-031","cited by a handoff proposal","Q4","depreciation / GPU servers (models anonymised: 'type 1/2/3/4'; 540 servers; 142 'type 3 module' at 2.43M yuan each) / mixed","Accounting life of leased GPU servers: 8 years straight line, residual 5%; 540 servers, original cost 45,485.74 (10^4 yuan), carrying value 34,314.30 (75.4% of cost); utilisation 88.52% (2025-12-31) and 97.41% (2026-05-31). Peer table in the same reply: 安诺其 servers 5-10 years (residual 5%), 德赛西威 servers 7 years (changed from 3 years in 2024), 宏景科技 compute servers 5 years, 莲花控股 8 years.","32","20.0","32.0","40.0","quarters (accounting life; 8 years = 32; peers 5-10 years = 20-40; 德赛西威 3 to 7 years = 12 to 28)","2025-12-31 (policy); utilisation to 2026-05-31","公司服务器折旧年限与其他上市公司公开披露情况对比如下：...莲花控股 专用设备 8 5","Server depreciation lives compared with other listed companies: ... Lotus Holdings, special equipment, 8 years, residual 5%","B080, section 三(二)4 and asset table","A","Carrying value / cost = 34,314.30 / 45,485.74 = 0.754. Under 8-year straight line with 5% residual (0.95/8 = 11.9% of cost per year) the elapsed life = (1-0.754)/0.1188 = 2.07 years (about 8 quarters), so the fleet is about 2 years old at the end of 2025 (bought mostly 2023-24). Life 8 years = 32 quarters.","","S-6a1a6f080a","莲花控股 reply to exchange inquiry on 2025 annual report, 中国证券报 信息披露 2026-07-14 B079-B080","https://epaper.cs.com.cn/zgzqb/images/2026-07/14/B080/zqB08014.pdf","raw/sources/S-6a1a6f080a","build/source_text/S-6a1a6f080a-197fa34c50-v3.txt","exact","research agent's saved excerpt","星期二
+B080
+Disclosure
+资产类别 规格型号 资产数量 账面原值 折旧年限 账面价值 截至
+2025/12/31
+使
+用率
+截至
+2026/5/31
+使
+用率
+GPU
+服务器 型号
+4 373 7,965.73 8
+年
+6,246.89 88.47% 99.46%
+GPU
+服务器 型号
+1 PCIE 19 2,102.98 8
+年
+1,635.21 78.95% 100.00%
+GPU
+服务器 型号
+1
+模组
+1 99.59 8
+年
+71.79 100.00% 0.00%
+GPU
+服务器 型号
+3 
+模组
+142 34,492.04 8
+年
+25,766.58 92.96% 92.96%
+GPU
+服务器 型号
+2
+PCIE 5 825.41 8
+年
+593.83 0.00% 80.00%
+合 计
+540 45,485.74 34,314.30 88.52% 97.41%
+4.
+相关资产摊销年限设置及减值计提情况
+公司服务器折旧年限与其他上市公司公开披露情况对比如下：
+序号 上市公司 固定资产类别 折旧年限（年） 残值率（
+%
+）
+1
+安诺其 机器及服务器设备
+5-10 5
+2
+德赛西威
+[
+注
+]
+服务器
+7 1
+3
+宏景科技 算力服务器
+5 5
+4
+莲花控股 专用设备
+8 5
+注：根据德赛西威
+2024
+年报，公司于
+2024
+年度进行重要会计估计变更
+,
+将服务器折旧
+年限由
+3
+年变更为
+7
+年
+由上表可见，公司对服务器的折旧年限与安诺其、德赛西威的服务器折旧年限相近。公
+司
+2025
+年度持有的算力服务器原厂商具备全球领先的技术实力， 其设备性能领先于同行
+业。 通过模型算法的优化，因长期使用而性能下降的
+GPU
+也可以在一定程度上实现高精度
+的计算任务。 同时，随着信息科技行业的快速发展，不同层次的算力需求呈现快速增长态
+势，而公司服务器主要用于对外提供算力服务，可基于服务器的即时性能向不同用途的客
+户提供算力服务，有效延长服务器的可使用年限。因此，当前公司服务器的折旧年限具有合
+理性。
+2025
+年度莲花紫星的核心经营数据列示如下：
+金额单位：人民币万元
+项 目 金额
+营业收入
+12,187.63
+营业成本
+6,572.91
+销售费用
+835.44
+管理费用
+450.29
+研发费用
+541.32
+财务费用
+2,974.24
+资产减值损失
+-4,410.43
+营业利润
+-3,723.72
+营业外支出
+202.06
+所得税费用
+-1,067.43
+净利润
+-2,857.86
+如上表所示，
+2025
+年度莲花紫星的营业收入已可覆
+盖
+营业成本及
+各
+项期
+间
+费用，
+2025
+年度
+亏
+损主要
+系确认
+资产减值损失
+4,410.43
+万元所
+致
+，
+包括
+以下
+事
+项：
+（
+1
+）计提固定资产减值
+准
+备
+1,221.65
+万元
+2025
+年
+末
+公司持有的固定资产主要为
+大
+型服务器、
+显卡
+、
+网卡
+、
+交换
+机、
+光
+模
+块等
+，相
+关
+设备的账面原值为
+45,897.09
+万元，计提减值
+准
+备前的账面净值为
+35,853.65
+万元。
+根
+据
+《企
+业会计
+准则第
+8
+号一资产减值
+》
+的相
+关
+规定，公司对持有的固定资产进行减值
+测试
+。 公
+司
+委托和汛
+资产
+评
+估有限公司对公司
+申
+报的
+2025
+年
+12
+月
+31
+日
+资产组的可
+回
+收价值进行
+评
+估。 本次
+评
+估以可
+回
+收价值
+作
+为
+评
+估报
+告
+的价值类型。 在本次
+评
+估
+中
+可
+回
+收价值
+指
+在现有
+的经营管理模
+式
+下，
+被评
+估资产的公
+允
+价值减
+去处
+置费用
+后
+的净额与资产在
+剩余
+使用
+寿命
+内预"
+"Q4-3-032","cited by a handoff proposal","Q4","refresh_cycle / GPU servers, 540-server asset group (about 2 years old at end-2025) / mixed","Management's own six-year cash-flow forecast for the GPU server asset group (impairment test at 2025-12-31), 10^4 yuan: revenue 11,438 (2026), 10,306, 8,649, 6,770, 6,438, 5,966 (2031); operating profit 4,964, 3,805, 2,124, 220, -113, -388. No server retirement is modelled; the decline is price and utilisation. Operating profit turns negative in 2030, when the fleet is about 7 years old. Recoverable amount 34,632 vs carrying 35,854: impairment 1,221.65 (3.41%).","-0.032","-0.049","-0.032","-0.013","change in asset-group revenue per quarter, 2026-2031 (CAGR -12.2% a year = -3.2% per quarter); not a retirement rate","2025-12-31 (forecast 2026-2031)","营业利润 4,964.21 3,804.69 2,123.94 219.80 -113.27 -387.59","Operating profit by year 2026-2031: 4,964.21; 3,804.69; 2,123.94; 219.80; -113.27; -387.59 (10^4 yuan)","B080, 预计未来现金流量的现值测算 table","A","Revenue 2026 to 2031: (5,966.04/11,438.14)^(1/5) - 1 = -12.2% per year; per quarter (0.878)^(1/4) - 1 = -3.2%. Year-on-year: -9.9%, -16.1%, -21.7%, -4.9%, -7.3% (range per quarter -1.3% to -5.9%). Economic break-even: operating profit zero between 2029 (220) and 2030 (-113), i.e. fleet age 6.1-7.1 years (about 24-28 quarters) assuming the fleet is 2.07 years old at 2025-12-31 (R3-031) and the forecast starts at age 3.","","S-6a1a6f080a","莲花控股 reply to exchange inquiry, impairment test table","https://epaper.cs.com.cn/zgzqb/images/2026-07/14/B080/zqB08014.pdf","raw/sources/S-6a1a6f080a","build/source_text/S-6a1a6f080a-197fa34c50-v3.txt","exact","research agent's saved excerpt","（上接
+B079
+版）
+信息披露
+2026/7/14
+星期二
+B080
+Disclosure
+资产类别 规格型号 资产数量 账面原值 折旧年限 账面价值 截至
+2025/12/31
+使
+用率
+截至
+2026/5/31
+使
+用率
+GPU
+服务器 型号
+4 373 7,965.73 8
+年
+6,246.89 88.47% 99.46%
+GPU
+服务器 型号
+1 PCIE 19 2,102.98 8
+年
+1,635.21 78.95% 100.00%
+GPU
+服务器 型号
+1
+模组
+1 99.59 8
+年
+71.79 100.00% 0.00%
+GPU
+服务器 型号
+3 
+模组
+142 34,492.04 8
+年
+25,766.58 92.96% 92.96%
+GPU
+服务器 型号
+2
+PCIE 5 825.41 8
+年
+593.83 0.00% 80.00%
+合 计
+540 45,485.74 34,314.30 88.52% 97.41%
+4.
+相关资产摊销年限设置及减值计提情况
+公司服务器折旧年限与其他上市公司公开披露情况对比如下：
+序号 上市公司 固定资产类别 折旧年限（年） 残值率（
+%
+）
+1
+安诺其 机器及服务器设备
+5-10 5
+2
+德赛西威
+[
+注
+]
+服务器
+7 1
+3
+宏景科技 算力服务器
+5 5
+4
+莲花控股 专用设备
+8 5
+注：根据德赛西威
+2024
+年报，公司于
+2024
+年度进行重要会计估计变更
+,
+将服务器折旧
+年限由
+3
+年变更为
+7
+年
+由上表可见，公司对服务器的折旧年限与安诺其、德赛西威的服务器折旧年限相近。公
+司
+2025
+年度持有的算力服务器原厂商具备全球领先的技术实力， 其设备性能领先于同行
+业。 通过模型算法的优化，因长期使用而性能下降的
+GPU
+也可以在一定程度上实现高精度
+的计算任务。 同时，随着信息科技行业的快速发展，不同层次的算力需求呈现快速增长态
+势，而公司服务器主要用于对外提供算力服务，可基于服务器的即时性能向不同用途的客
+户提供算力服务，有效延长服务器的可使用年限。因此，当前公司服务器的折旧年限具有合
+理性。
+2025
+年度莲花紫星的核心经营数据列示如下：
+金额单位：人民币万元
+项 目 金额
+营业收入
+12,187.63
+营业成本
+6,572.91
+销售费用
+835.44
+管理费用
+450.29
+研发费用
+541.32
+财务费用
+2,974.24
+资产减值损失
+-4,410.43
+营业利润
+-3,723.72
+营业外支出
+202.06
+所得税费用
+-1,067.43
+净利润
+-2,857.86
+如上表所示，
+2025
+年度莲花紫星的营业收入已可覆
+盖
+营业成本及
+各
+项期
+间
+费用，
+2025
+年度
+亏
+损主要
+系确认
+资产减值损失
+4,410.43
+万元所
+致
+，
+包括
+以下
+事
+项：
+（
+1
+）计提固定资产减值
+准
+备
+1,221.65
+万元
+2025
+年
+末
+公司持有的固定资产主要为
+大
+型服务器、
+显卡
+、
+网卡
+、
+交换
+机、
+光
+模
+块等
+，相
+关
+设备的账面原值为
+45,897.09
+万元，计提减值
+准
+备前的账面净值为
+35,853.65
+万元。
+根
+据
+《企
+业会计
+准则第
+8
+号一资产减值
+》
+的相
+关
+规定，公"
+"Q4-3-033","cited by a handoff keep row","Q4","rental_price / GPU server type 3 module (142 servers) and type 4 (373 servers), unnamed / mixed","Average contract prices signed per quarter (10^4 yuan per unit per month): type 3 module 5.40 (2025Q3), 6.60 (2025Q4), 4.50 (2026Q1), 5.50 (2026Q2); type 4 0.53, 0.44, 0.48, 0.55. Company statement: unit prices of compute services were at a low at end-2025 and early 2026 and have gradually recovered since 2026Q1.","0.22","0.15","0.22","0.25","rise in average contract price 2026Q1 to 2026Q2 (type 3: 4.50 to 5.50 = +22%; type 4: 0.48 to 0.55 = +15%); type 4 from the 2025Q4 low 0.44 to 0.55 = +25%","2025Q3 to 2026Q2","2025年末及2026年初，算力服务市场整体单价处于低点，自2026年一季度起，算力服务价格逐步回升。","At end-2025 and early 2026 the overall unit price of compute services was at a low; since 2026Q1 prices have recovered gradually.","B080, table after cash-flow forecast","A","Type 3: 5.50/4.50 - 1 = 0.222. Type 4: 0.55/0.48 - 1 = 0.146; 0.55/0.44 - 1 = 0.25. Type 3 is not monotone (Q4 high 6.60 then 4.50), so contract mix matters.","","S-6a1a6f080a","莲花控股 reply to exchange inquiry, compute service contract price table","https://epaper.cs.com.cn/zgzqb/images/2026-07/14/B080/zqB08014.pdf","raw/sources/S-6a1a6f080a","build/source_text/S-6a1a6f080a-197fa34c50-v3.txt","exact","research agent's saved excerpt","（上接
+B079
+版）
+信息披露
+2026/7/14
+星期二
+B080
+Disclosure
+资产类别 规格型号 资产数量 账面原值 折旧年限 账面价值 截至
+2025/12/31
+使
+用率
+截至
+2026/5/31
+使
+用率
+GPU
+服务器 型号
+4 373 7,965.73 8
+年
+6,246.89 88.47% 99.46%
+GPU
+服务器 型号
+1 PCIE 19 2,102.98 8
+年
+1,635.21 78.95% 100.00%
+GPU
+服务器 型号
+1
+模组
+1 99.59 8
+年
+71.79 100.00% 0.00%
+GPU
+服务器 型号
+3 
+模组
+142 34,492.04 8
+年
+25,766.58 92.96% 92.96%
+GPU
+服务器 型号
+2
+PCIE 5 825.41 8
+年
+593.83 0.00% 80.00%
+合 计
+540 45,485.74 34,314.30 88.52% 97.41%
+4.
+相关资产摊销年限设置及减值计提情况
+公司服务器折旧年限与其他上市公司公开披露情况对比如下：
+序号 上市公司 固定资产类别 折旧年限（年） 残值率（
+%
+）
+1
+安诺其 机器及服务器设备
+5-10 5
+2
+德赛西威
+[
+注
+]
+服务器
+7 1
+3
+宏景科技 算力服务器
+5 5
+4
+莲花控股 专用设备
+8 5
+注：根据德赛西威
+2024
+年报，公司于
+2024
+年度进行重要会计估计变更
+,
+将服务器折旧
+年限由
+3
+年变更为
+7
+年
+由上表可见，公司对服务器的折旧年限与安诺其、德赛西威的服务器折旧年限相近。公
+司
+2025
+年度持有的算力服务器原厂商具备全球领先的技术实力， 其设备性能领先于同行
+业。 通过模型算法的优化，因长期使用而性能下降的
+GPU
+也可以在一定程度上实现高精度
+的计算任务。 同时，随着信息科技行业的快速发展，不同层次的算力需求呈现快速增长态
+势，而公司服务器主要用于对外提供算力服务，可基于服务器的即时性能向不同用途的客
+户提供算力服务，有效延长服务器的可使用年限。因此，当前公司服务器的折旧年限具有合
+理性。
+2025
+年度莲花紫星的核心经营数据列示如下：
+金额单位：人民币万元
+项 目 金额
+营业收入
+12,187.63
+营业成本
+6,572.91
+销售费用
+835.44
+管理费用
+450."
+"Q4-4-018","cited by a handoff proposal","Q4","nvidia_spec / H200 SXM 141GB / licensed","H200 HBM3e capacity/bandwidth; tensor throughput same as H100","141 GB; 4.8 TB/s; BF16 989 / FP8 1,979 dense (page prints 1,979 / 3,958 sparse); 700 W","","","","mixed","H200 shipping 2024Q2-Q3","BFLOAT16 Tensor Core 1,979 TFLOPS ... FP8 Tensor Core 3,958 TFLOPS ... GPU Memory 141GB ... GPU Memory Bandwidth 4.8TB/s ... Up to 700W","","Specifications","A","dense = sparse/2","","S-84780d1677","NVIDIA H200 Tensor Core GPU (product page)","https://www.nvidia.com/en-us/data-center/h200/","raw/sources/S-84780d1677","build/source_text/S-84780d1677-99b3e7c400-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ H200 GPU | NVIDIA 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NVIDIA Home 
+ NVIDIA Home 
+ 
+ 
+ 
+ 
+ 
+ Menu 
+ Menu icon 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Menu 
+ Menu icon 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Close 
+ Close icon 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Close 
+ Close icon 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Close 
+ Close icon 
+ 
+ 
+ 
+ 
+ 
+ Caret down icon 
+ Accordion is closed, click to open. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret down icon 
+ Accordion is closed, click to open. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret up icon 
+ Accordion is open, click to close. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret right icon 
+ Click to expand 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret right icon 
+ Click to expand 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret right icon 
+ Click to expand menu. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret left icon 
+ Click to collapse menu. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret left icon 
+ Click to collapse menu. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Caret left icon 
+ Click to collapse menu. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Shopping Cart 
+ Click to see cart items 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+"
+"Q4-D-003","cited by a handoff proposal","Q4","stock_total","conv.N_Z0_quarters candidates: stock at 2027Q1 / domestic output per quarter at 2027Q1","MC P50 of stock/output per draw (output median ~0.38M): all-in 16.4; in China 12.1; FU incl. offshore T1k 11.5, T2k 10.4, T10k 8.0; FU in China only T1k 7.1, T2k 6.1, T10k 3.7","","","","quarters of 2027Q1 domestic output","2027-03-31","","","","D","Ratio computed per draw (MC) and at corners (low stock / high output .. high stock / low output).","Q4-D-001;Q4-D-002;Q4-D-006","L-6a09752ee9","Verifier derivation","research/Q4/work/stock_derivations.txt","research/Q4/work/stock_derivations.txt","","","",""
+"Q5-R1-012","cited by a handoff proposal","Q5","trigger / E09","USG informs Nvidia H20 needs licence to China/D:5 (9 Apr 2025); told 14 Apr licence requirement indefinite; up to $5.5bn charge","2025-04-09","","","","date","2025-04-15","On April 14, 2025, the USG informed the Company that the license requirement will be in effect for the indefinite future.","","Item 8.01","A","","","S-f21cf85b44","NVIDIA Form 8-K (Item 8.01), filed 15 Apr 2025","https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm","raw/sources/S-f21cf85b44","build/source_text/S-f21cf85b44-db33dff7bf-v3.txt","exact","archived source (Wayback copy)","ith any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01    Other Events. On April 9, 2025, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein, of the Company’s H20 integrated circuits and any other circuits achieving the H20’s memory bandwidth, interconnect bandwidth, or combination thereof. The USG indicated that the license requirement addresses the risk that the covered products may be used in, or diverted to, a supercomputer in China. On April 14, 2025, the USG informed the Company that the license requirement will be in effect for the indefinite future.  The Company’s first quarter of fiscal year 2026 ends on April 27, 2025. First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.  Certain statements in this Current Report on Form 8-K including statements regarding the USG’s intentions and the impact of the license requirement on the Company’s first quarter financial results are forward-looking statements that are subject to risks and uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual results to differ materially include: global economic conditio"
+"Q5-R1-016","cited by a handoff keep row; cited by a handoff proposal","Q5","fold event / E11","Trump announces H200 sales to approved Chinese customers with 25% payment to US (8 Dec 2025); BIS final rule 13 Jan 2026 moves H200/MI325X to case-by-case; effective 15 Jan 2026","2025-12-08","","","","date","2026-01-20","On December 8, 2025, President Trump announced an easing of this policy that would allow the shipment of NVIDIA H200 chips and similar products to approved customers in China under a revenue sharing agreement that would result in a 25 percent payment to the United States.","","","C","","","S-19671d98e7","US Commerce Department Revises License Review Policy for Exports of Certain Advanced Computing Commodities to China and Macau (Covington)","https://www.cov.com/en/news-and-insights/insights/2026/01/us-commerce-department-revises-license-review-policy-for-exports-of-certain-advanced-computing-commodities-to-china-and-macau","raw/sources/S-19671d98e7","build/source_text/S-19671d98e7-24d2732b8e-v3.txt","normalised","archived source (live capture)","(“BIS”) issued a final rule, titled  Revision to License Review Policy for Advanced Computing Commodities   (the “BIS Rule”), that implements a more favorable license application review policy for exports from the United States of certain advanced computing commodities, including NVIDIA H200 and AMD MI325X chips, to China and Macau, provided that certain requirements are met. Those requirements include, among other things, conducting independent lab testing in the United States of the advanced computing commodities prior to export. Notably, applications for reexports, exports from abroad, and transfers of these same commodities to or within China or Macau remain subject to a presumption of denial.  
+ In parallel, on January 14, 2026, President Trump issued a  Presidential Proclamation  imposing a 25 percent  ad valorem  duty rate on the import into the United States of certain advanced computing chips and related derivative products identified by similar, but not identical, performance parameters as items eligible for the more favorable license review policy announced in the BIS Rule, when such importation does not contribute to the buildout of the United States technology supply chain and the strengthening of domestic manufacturing capacity for derivatives of semiconductors. 
+ Accordingly, foreign-produced advanced computing commodities that would be eligible for the more favorable export license review policy when exported from the United States would presumably first be subject to a 25 percent tariff upon import into the United States for required lab testing. Both the BIS Rule and the tariff are effective January 15, 2026.  
+ 
+ Exports Elig"
+"Q5-R1-026","cited by a handoff proposal","Q5","fold event / E15","AI Diffusion Rule (90 FR 4544, eff 13 Jan 2025): administration announces 15 May 2025 it will no longer enforce the worldwide licence requirement - rule not rescinded in Federal Register as of 15 Oct 2026 (FR API search ""Artificial Intelligence Diffusion"" returns no rescission document)","2025-05-15","","","","date","2026-01-20","On May 15, 2025, the Trump Administration announced that it would no longer enforce this worldwide license requirement; however, the Administration continues to enforce the license requirement for exports, reexports, and transfers of these items to or within the EAR’s Country Groups D:1, D:4, and D:5","","","C","FR: rule published 2025-01-15, effective 2025-01-13; non-enforcement announced 2025-05-15 -> 122 days after effective date. Trigger_type = lobbying/domestic politics (industry, allies), NOT Chinese retaliation. The announced rescission date commonly given as 13 May 2025 (recall, not opened).","","S-19671d98e7","US Commerce Department Revises License Review Policy ... (Covington, 20 Jan 2026)","https://www.cov.com/en/news-and-insights/insights/2026/01/us-commerce-department-revises-license-review-policy-for-exports-of-certain-advanced-computing-commodities-to-china-and-macau","raw/sources/S-19671d98e7","build/source_text/S-19671d98e7-24d2732b8e-v3.txt","normalised","archived source (live capture)"," of certain advanced computing chips and related derivative products identified by similar, but not identical, performance parameters as items eligible for the more favorable license review policy announced in the BIS Rule, when such importation does not contribute to the buildout of the United States technology supply chain and the strengthening of domestic manufacturing capacity for derivatives of semiconductors. 
+ Accordingly, foreign-produced advanced computing commodities that would be eligible for the more favorable export license review policy when exported from the United States would presumably first be subject to a 25 percent tariff upon import into the United States for required lab testing. Both the BIS Rule and the tariff are effective January 15, 2026.  
+ 
+ Exports Eligible for Case-by-Case License Review Policy 
+ 
+ Since 2022, BIS has issued several rounds of rules that expanded U.S. export controls on advanced integrated circuits (“ICs”) and related commodities that could contribute to the development and deployment of advanced AI platforms and other emerging technology, with a particular focus on restricting China’s and Chinese companies’ access to such advanced ICs. On December 8, 2025, President Trump  announced  an easing of this policy that would allow the shipment of NVIDIA H200 chips and similar products to approved customers in China under a revenue sharing agreement that would result in a 25 percent payment to the United States. Last week’s actions take steps to implement that announcement by identifying the items and export transactions that are now eligible for a case-by-case license application review policy, subject to the conditions discussed "
+"Q5-R1-030","cited by a handoff proposal","Q5","fold event / E13","USTR suspends Section 301 port fees on Chinese-linked vessels for one year effective 10 Nov 2025 (fees took effect 14 Oct 2025); China suspends its retaliatory port fees; first announced in White House fact sheet 1 Nov 2025","2025-11-10","","","","date","2025-11-12","The fees originally went into effect on Oct. 14, 2025","","","C","","","S-42757b1944","USTR Port Fee Suspension: What You Need to Know (Holland & Knight, 12 Nov 2025)","https://www.hklaw.com/en/insights/publications/2025/11/ustr-port-fee-suspension-what-you-need-to-know","raw/sources/S-42757b1944","build/source_text/S-42757b1944-46bc95a725-v3.txt","exact","archived source (live capture)","
+ 
+ Mike Timpone 
+ | 
+ Sophia Agathis 
+ | 
+ Kurt B. Plankl 
+ | 
+ Nicholas Kaasik 
+ | 
+ Sean T. Pribyl 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The United States Trade Representative (USTR)  announced  that effective Nov. 10, 2025, the U.S. will suspend for one year the implementation of actions taken against China pursuant to Section 301 of the Trade Act of 1974. The Transport Ministry of China has likewise declared that China will suspend its retaliatory port fee measures against the U.S. for one year. 
+ The suspended measures include the USTR port fees on certain Chinese-built vessels and vessels with Chinese owners or operators and foreign-built vehicle carriers calling at U.S. ports. The fees originally went into effect on Oct. 14, 2025 (See Holland & Knight's previous alert, "" USTR Port Fee Implementation: What You Need to Know ,"" Oct. 16, 2025.) 
+ The reciprocal rollback was first announced in a  Fact Sheet  published by the White House on Nov. 1, 2025, and comes amid larger trade negotiations between the U.S. and China following the recent Oct. 30, 2025, meeting between President Donald Trump and China President Xi Jinping held in the Republic of Korea. 
+ In light of the rapid developments concerning USTR port fees, it is recommended that clients monitor regulatory developments closely and stay informed of further guidance from the USTR, U.S. Customs and Border Protection (CBP) and relevant port authorities. 
+ We will c"
+"Q5-R2-042","cited by a handoff proposal","Q5","legal: licensing policy / HR8170","Servicing at covered facilities: licence for all servicing AND policy of denial","policy of denial","","","","","2026-04-02","(B) require a license for all servicing of any applicable item located in any covered facility, and implement a policy of denial for such servicing; and","","sec. 3(c)(3)(B)","A","","","S-bbee857a5b","H.R. 8170, MATCH Act, as introduced (2 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/html/BILLS-119hr8170ih.htm","raw/sources/S-bbee857a5b","build/source_text/S-bbee857a5b-bef48c16af-v3.txt","normalised","archived source (live capture)","                    taken or plans to take to implement the 
+                        controls described in paragraph (1).
+    (c) Exhaustion of Diplomatic Recourse and Application of 
+Controls.--
+            (1) Application of controls.--Not later than 150 days after 
+        the enactment of this Act, and annually thereafter, the covered 
+        agency heads shall publish regulations that--
+                    (A) ensure all U.S. countrywide controls include 
+                all U.S.-origin covered semiconductor manufacturing 
+                equipment; and
+                    (B) ensure all covered facilities in countries of 
+                concern are subject to comprehensive U.S. restrictions.
+            (2) Exhaustion of diplomatic recourse.--By the date that is 
+        150 days after the date of the enactment of this Act, the 
+        covered agency heads shall jointly either--
+                    (A) certify to the appropriate congressional 
+                committees that all allied supplier countries have 
+                implemented--
+                            (i) countrywide controls over all covered 
+                        semiconductor manufacturing equipment subject 
+                        to the allied supplier country's jurisdiction, 
+                        or other controls and licensing policies having 
+                        the same practical effect; and
+                            (ii) license requirements for all 
+                        applicable items, with a licensing policy of 
+            "
+"Q5-R2-043","cited by a handoff proposal","Q5","legal: licensing policy / HR8170","Countrywide controls: licensing requirements and a policy of denial for export, reexport, transfer or servicing; pre-existing foreign-owned fab carve-out for exports","policy of denial","","","","","2026-04-02","The term ``countrywide controls'' means licensing requirements and a policy of denial for the export, reexport, transfer or servicing of all specified items to any destination within any country of concern, excluding exports where the destination is a fabrication facility that existed as of the date of the enactment of this Act and remains owned and operated by a company headquartered, and having an ultimate parent headquartered, outside of any country of concern.","","sec. 3(i)(6)","A","","","S-bbee857a5b","H.R. 8170, MATCH Act, as introduced (2 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/html/BILLS-119hr8170ih.htm","raw/sources/S-bbee857a5b","build/source_text/S-bbee857a5b-bef48c16af-v3.txt","normalised","archived source (live capture)","e congressional 
+        committees of such determination, terminate or modify any 
+        control imposed under subsection (c)(3) for items exported from 
+        that allied supplier country.
+            (2) Reimposition.--If, after terminating or modifying a 
+        control under paragraph (1), the covered agency heads determine 
+        that the allied supplier country has materially weakened, 
+        suspended, or revoked the control or licensing policy of denial 
+        that justified the termination or modification under paragraph 
+        (1), the covered agency heads shall, not later than 60 days 
+        after making such determination--
+                    (A) notify the appropriate congressional committees 
+                of such determination; and
+                    (B) reimpose the control under subsection (c)(2) 
+                that was terminated or modified under paragraph (1).
+    (g) Administrative Procedure Act Rulemaking and Judicial Review.--
+The provisions of section 1762 of the Export Control Reform Act of 2018 
+(50 U.S.C. 4821) shall apply to this Act in the same manner and to the 
+same extent as such provisions apply to the Export Control Reform Act 
+of 2018.
+    (h) Sunset.--
+            (1) Expiration.--This Act shall cease to have effect on the 
+        date that is 5 years after the date of the enactment of this 
+        Act.
+            (2) Continuation of prior obligations.--The expiration of 
+        this Act under subsection (a) shall not affect any action, 
+        proceeding, or obligation that was commenced or incurred prior 
+        to such expiration.
+    (i) Definitions.--In this section:
+            (1) Advanced-node integrated circuits.--The term 
+        ``advanced-node integrated circuits'' has the meaning given 
+        that term in section 772.1 of the Export Administration 
+        R"
+"Q5-R2-044","cited by a handoff proposal","Q5","legal: waiver / HR8170","One-time waiver of the 150-day deadline ""under subsection (c)"", max 90 days; BIS and State with Defense and Energy concurrence; report and certification","max 90 days","","","","","2026-04-02","The covered agency heads may jointly grant a one-time waiver to extend the 150-day deadline under subsection (c) by not more than 90 days, if the covered agency heads, with concurrence from the Secretary of Defense and the Secretary of Energy, jointly--","","sec. 3(d)","A","","","S-bbee857a5b","H.R. 8170, MATCH Act, as introduced (2 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/html/BILLS-119hr8170ih.htm","raw/sources/S-bbee857a5b","build/source_text/S-bbee857a5b-bef48c16af-v3.txt","normalised","archived source (live capture)","      (A) ensure all U.S. countrywide controls include 
+                all U.S.-origin covered semiconductor manufacturing 
+                equipment; and
+                    (B) ensure all covered facilities in countries of 
+                concern are subject to comprehensive U.S. restrictions.
+            (2) Exhaustion of diplomatic recourse.--By the date that is 
+        150 days after the date of the enactment of this Act, the 
+        covered agency heads shall jointly either--
+                    (A) certify to the appropriate congressional 
+                committees that all allied supplier countries have 
+                implemented--
+                            (i) countrywide controls over all covered 
+                        semiconductor manufacturing equipment subject 
+                        to the allied supplier country's jurisdiction, 
+                        or other controls and licensing policies having 
+                        the same practical effect; and
+                            (ii) license requirements for all 
+                        applicable items, with a licensing policy of 
+                        denial, or other controls and licensing 
+                        policies having the same practical effect; or
+                    (B) provide a list to the appropriate congressional 
+                committees of any allied supplier countries that have 
+                not implemented all controls described in subparagraph 
+                (A)(i) or (ii).
+            (3) Extension of controls.--Unless the covered agency heads 
+        provide the certification in subparagraph (A), the covered "
+"Q5-R2-046","cited by a handoff proposal","Q5","legal: enforcement / HR8170","ECRA sec. 1762 applies: no APA review","APA exempt","","","","","2026-04-02","The provisions of section 1762 of the Export Control Reform Act of 2018 (50 U.S.C. 4821) shall apply to this Act in the same manner and to the same extent as such provisions apply to the Export Control Reform Act of 2018.","","sec. 3(g)","A","","","S-bbee857a5b","H.R. 8170, MATCH Act, as introduced (2 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/html/BILLS-119hr8170ih.htm","raw/sources/S-bbee857a5b","build/source_text/S-bbee857a5b-bef48c16af-v3.txt","normalised","archived source (live capture)","B) the governments of an allied supplier country 
+                or countries are taking concrete, verifiable steps, 
+                pursuant to their domestic laws and regulations and as 
+                expeditiously as possible, to adopt and implement 
+                controls that are fully aligned with, or more stringent 
+                than, the controls that would otherwise be imposed 
+                under subsection (c)(3); and
+            (2) submit a report to the appropriate congressional 
+        committees describing--
+                    (A) the details justifying the national security 
+                interest determination and progress that is intended to 
+                be achieved by the extension; and
+                    (B) the concrete and verifiable interim steps the 
+                covered agency heads have taken to prevent stockpiling 
+                of covered semiconductor manufacturing equipment by 
+                countries of concern.
+    (e) Report.--Not later than 180 days after the date of the 
+enactment of this Act, and annually thereafter, the covered agency 
+heads shall provide to the appropriate congressional committees a 
+report that includes--
+            (1) a list of all covered semiconductor manufacturing 
+        equipment;
+            (2) a list of all covered facilities and all entities that 
+        own or operate any covered facility;
+            (3) the scope of the controls described in subsection 
+        (b)(1) imposed by the United States and allied supplier 
+        countries for all covered semiconductor manufacturing equipment 
+      "
+"Q5-R2-047","cited by a handoff proposal","Q5","legal: other / HR8170","Sunset five years after enactment; prior obligations preserved","5 years","","","","","2026-04-02","This Act shall cease to have effect on the date that is 5 years after the date of the enactment of this Act.","","sec. 3(h)(1)-(2)","A","","","S-bbee857a5b","H.R. 8170, MATCH Act, as introduced (2 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/html/BILLS-119hr8170ih.htm","raw/sources/S-bbee857a5b","build/source_text/S-bbee857a5b-bef48c16af-v3.txt","normalised","archived source (live capture)","ent 
+                controls that are fully aligned with, or more stringent 
+                than, the controls that would otherwise be imposed 
+                under subsection (c)(3); and
+            (2) submit a report to the appropriate congressional 
+        committees describing--
+                    (A) the details justifying the national security 
+                interest determination and progress that is intended to 
+                be achieved by the extension; and
+                    (B) the concrete and verifiable interim steps the 
+                covered agency heads have taken to prevent stockpiling 
+                of covered semiconductor manufacturing equipment by 
+                countries of concern.
+    (e) Report.--Not later than 180 days after the date of the 
+enactment of this Act, and annually thereafter, the covered agency 
+heads shall provide to the appropriate congressional committees a 
+report that includes--
+            (1) a list of all covered semiconductor manufacturing 
+        equipment;
+            (2) a list of all covered facilities and all entities that 
+        own or operate any covered facility;
+            (3) the scope of the controls described in subsection 
+        (b)(1) imposed by the United States and allied supplier 
+        countries for all covered semiconductor manufacturing equipment 
+        identified pursuant to paragraph (1);
+            (4) a summary of diplomatic engagements and unilateral 
+        actions undertaken in th"
+"Q5-R2-048","cited by a handoff proposal","Q5","legal: enforcement / HR8170","Covered SME definition: agency determines China produces no comparable item ""in high volume"", comparator global market leader; floor incl. 3B001/3B002/3B993 only ""presumptively""","agency determination; ""presumptively""","","","","","2026-04-02","the covered agency heads determine no country of concern produces in high volume and with capabilities comparable to those of the product sold by the global market leader, as of the date of the enactment of this Act","","sec. 3(i)(9)","A","","","S-bbee857a5b","H.R. 8170, MATCH Act, as introduced (2 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/html/BILLS-119hr8170ih.htm","raw/sources/S-bbee857a5b","build/source_text/S-bbee857a5b-bef48c16af-v3.txt","normalised","archived source (live capture)","roduction of covered 
+                semiconductor manufacturing equipment.
+            (3) Applicable item.--The term ``applicable item'' means 
+        any item that is or can be made subject to the Export 
+        Administration Regulations, including--
+                    (A) a foreign-produced item that is the direct 
+                product of, or produced by plants or major components 
+                that are themselves the direct product of software or 
+                technology subject to the Export Administration 
+                Regulations;
+                    (B) a foreign-produced item with more than zero 
+                percent de minimis controlled United States-origin 
+                content; and
+                    (C) a foreign-produced item that contain United 
+                States-origin or foreign-produced integrated circuits 
+                that are presumptively designed or produced, directly 
+                or indirectly, with technology, software, or equipment 
+                that is subject to the Export Administration 
+                Regulations.
+            (4) Appropriate congressional committees.--The term 
+        ``appropriate congressional committees'' means--
+                    (A) the Committee on Banking, Housing, and Urban 
+                Affairs of the Senate; and
+                    (B) the Committee on Foreign Affairs of the House 
+                of Representatives.
+            (5) Country of concern.--The term ``country of concern'' 
+        means--
+                    (A) the People's Republic of China, including the 
+              "
+"Q5-R2-049","cited by a handoff proposal","Q5","legal: congressional / HR8170","Annual report certification: licences ""will be reviewed under a policy of denial""","180 days, annually","","","","","2026-04-02","a certification that the export of all covered semiconductor manufacturing equipment to a country of concern, and the export, reexport, or transfer, or servicing of all applicable items to any covered facility, requires a United States or allied license and applications for such licenses will be reviewed under a policy of denial.","","sec. 3(e)(5)","A","","","S-bbee857a5b","H.R. 8170, MATCH Act, as introduced (2 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/html/BILLS-119hr8170ih.htm","raw/sources/S-bbee857a5b","build/source_text/S-bbee857a5b-bef48c16af-v3.txt","normalised","archived source (live capture)","         controls directly, or by restricting the end-uses of 
+                essential components of such equipment that are already 
+                subject to U.S. jurisdiction, or both;
+                    (B) require a license for all servicing of any 
+                applicable item located in any covered facility, and 
+                implement a policy of denial for such servicing; and
+                    (C) establish jurisdiction over, and apply end-user 
+                or end-use controls prohibiting, the export from 
+                countries identified by the covered agency heads under 
+                subsection (c)(2)(B) of all applicable items to any 
+                covered facility.
+    (d) National Security Waiver.--The covered agency heads may jointly 
+grant a one-time waiver to extend the 150-day deadline under subsection 
+(c) by not more than 90 days, if the covered agency heads, with 
+concurrence from the Secretary of Defense and the Secretary of Energy, 
+jointly--
+            (1) determine and certify to the appropriate congressional 
+        committees that--
+                    (A) the extension is in the national security 
+                interest of the United States, despite the risk that 
+                countries of concern may take advantage of the delay to 
+                further stockpile covered semiconductor manufacturing 
+                equipment; and
+                    (B) the governments of an allied supplier country 
+                or countries are taking concrete, verifiable steps, 
+                pursuant to their domestic laws and regulations and as 
+                expeditiously as possible, to adopt and implement 
+                controls that are ful"
+"Q5-R2-050","cited by a handoff proposal","Q5","legal: enforcement / HR8170","US-origin regulations: ""publish regulations that ensure"" US countrywide controls include US-origin covered SME; 150 days annually","150 days, annually","","","","","2026-04-02","Not later than 150 days after the enactment of this Act, and annually thereafter, the covered agency heads shall publish regulations that-- (A) ensure all U.S. countrywide controls include all U.S.-origin covered semiconductor manufacturing equipment; and (B) ensure all covered facilities in countries of concern are subject to comprehensive U.S. restrictions.","","sec. 3(c)(1)","A","","","S-bbee857a5b","H.R. 8170, MATCH Act, as introduced (2 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/html/BILLS-119hr8170ih.htm","raw/sources/S-bbee857a5b","build/source_text/S-bbee857a5b-bef48c16af-v3.txt","normalised","archived source (live capture)","    (1) In general.--The covered agency heads shall prioritize 
+        and upon enactment of this Act immediately engage 
+        diplomatically to seek for the governments of allied supplier 
+        countries to adopt--
+                    (A) countrywide controls on covered semiconductor 
+                manufacturing equipment subject to the allied supplier 
+                country's jurisdiction, or other controls and licensing 
+                policies having the same practical effect; and
+                    (B) license requirements for the export of all 
+                applicable items to any covered facility, and the 
+                servicing of all applicable items at any covered 
+                facilities, with a licensing policy of denial.
+            (2) Briefing on diplomatic efforts.--Not later than 90 days 
+        after the date of the enactment of this Act, the covered agency 
+        heads shall provide a briefing to members of the appropriate 
+        congressional committees that--
+                    (A) describes the status of diplomatic efforts to 
+                secure the adoption by allied supplier countries of the 
+                controls described in paragraph (1);
+                    (B) outlines and assesses incentives to encourage 
+                adoption of these controls; and
+                    (C) identifies--
+                            (i) allied supplier countries that have not 
+                        adopted the controls described in paragraph 
+                        (1)(A);
+                            (ii) allied supplier countries that have 
+                        not adopted the controls described in paragraph 
+                        (1)(B); and
+                            (iii)"
+"Q6-1-016","cited by a handoff proposal","Q6","rented_cluster / rented","FT (Nov 2025): Alibaba and ByteDance among firms training their AI models in SE Asian data centres on servers with H20 chips; no cluster sizes","","","","","qualitative","2025-11-27","Giants Alibaba and ByteDance are among the tech firms training their models in data centers in Southeast Asia using servers running on Nvidia's H20 chips, which the US banned from export to China in April.","","para 2","C","","","S-da413b9870","China tech giants move AI training offshore to tap Nvidia chips (Semafor, relaying FT)","https://www.semafor.com/article/11/27/2025/china-tech-giants-move-ai-model-training-offshore-to-tap-nvidia-chips","raw/sources/S-da413b9870","build/source_text/S-da413b9870-e41cecbe85-v3.txt","exact","research agent's saved excerpt","  China tech giants move AI training offshore to tap Nvidia chips | Semafor 
+       Events   Email Briefings Home Politics Business Technology Energy Gulf China Africa Security Media CEO Signal Semafor World Economy Events Email Briefings Shows About Speakers Bureau Careers Privacy ©  2026  Semafor Inc. Home Politics Business Technology Energy Gulf China Africa Security Media CEO Signal Semafor World Economy Events Email Briefings Shows About Speaker Bureau Careers Privacy ©  2026  Semafor Inc. D.C. BXL Lagos Riyadh Beijing SG   Events   Email Briefings Intelligence for the New World Economy D.C. BXL Lagos Riyadh Beijing SG Intelligence for the New World Economy Home Politics Business Technology Energy Gulf China Africa Security Media CEO Signal Semafor World Economy Events Email Briefings Shows About Speakers Bureau Careers Privacy ©  2026  Semafor Inc. Home Politics Business Technology Energy Gulf China Africa Security Media CEO Signal Semafor World Economy From Semafor  Flagship In your inbox,  every weekday Sign up China tech giants move AI training offshore to tap Nvidia chips Nov 27, 2025, 6:24am EST Post Email Whatsapp Copy link Share Dado Ruvic/File Photo/Reuters Some of China’s biggest tech companies are training their AI models overseas as they look to circumvent US restr"
+"Q6-2-013","cited by a handoff keep row; cited by a handoff proposal","Q6","beijing_policy / licensed","Beijing's per-purchase approval mechanism for H200: each buyer applies to NDRC, states quantity and justifies why domestic alternatives are not enough; ~10,000 of a 75,000-per-buyer US cap delivered to ByteDance and Tencent (13%); other groups expected to get comparable approvals 'in the coming weeks' (as of 20 Aug 2026)","0.13","","0.13","","share of per-buyer US cap delivered (10,000 / 75,000)","2026-08-19/20","Every future H200 purchase still requires individual NDRC sign-off through an application process that forces buyers to disclose how many chips they need and justify why they cannot use domestic alternatives.","","paras 1-2, 'Why 10,000 Chips...'","C","10,000 / 75,000 = 13.3% per buyer (TechTimes arithmetic; FT's own cap is 100,000 -> 10%).","","S-c645cfdae1","Nvidia H200 Chips Enter China at 13% of Quota; Beijing, Not Washington, Controls Rest (TechTimes, drawing on FT)","https://www.techtimes.com/articles/325078/20260820/nvidia-h200-chips-enter-china-13-quota-beijing-not-washington-controls-rest.htm","raw/sources/S-c645cfdae1","build/source_text/S-c645cfdae1-d7f04c6342-v3.txt","exact","research agent's saved excerpt","    Nvidia H200 Chips Enter China at 13% of Quota; Beijing, Not Washington, Controls Rest                                 
+ 
+ 
+ Tech Science Business Tech Health Culture Deals & Reviews 
+ 
+ 
+ 
+ Sign In 
+ 
+ 
+ 
+ 
+ Account 
+ Manage Account Logout 
+ 
+ 
+ 
+     Home Tech Artificial Intelligence Nvidia H200 Chips Enter China at 13% of Quota; Beijing, Not Washington, Controls Rest ByteDance and Tencent received first mainland deliveries as NDRC approval gates 87% remaining 
+ By 
+ 
+  William Chan  
+ 
+ 
+ Published: Aug 20 2026, 8:07 AM EDT 
+ Share on Facebook 
+ Share on Twitter 
+ Share on LinkedIn 
+ Share on Reddit 
+ Share on Flipboard     Share on Pocket 
+ 
+ 
+ 
+ 
+ Nvidia CEO Jensen Huang (C) speaks to media after a fireside chat event during the China International Supply Chain Expo (CISCE) in Beijing on July 17, 2025. 
+ JADE GAO/AFP via Getty Images 
+ 
+ Small batches of Nvidia's H200 artificial intelligence processors entered mainland China in recent weeks, with ByteDance and Tencent  each receiving roughly 10,000 units  — the first meaningful deliveries since President Trump approved their export in December 2025. The arrival ends more than eight months of delivery paralysis, during which Washington had cleared the sale while Beijing sat on its hands. But 10,000 chips against a legal ceiling of 75,000 per "
+"Q6-2-016","cited by a handoff proposal","Q6","beijing_policy / licensed","Hong Kong as the sanctioned landing place for H200: infrastructure limit. Quote from a person familiar (via FT) that firms 'struggle to find a way to use them in Hong Kong'","","","","","n/a","2026-08","""It's a dilemma. Everyone needs the chips but struggles to find a way to use them in Hong Kong,"" a person familiar with the situation told the Financial Times.","","para 2","C","","","S-c645cfdae1","Nvidia H200 Chips Enter China at 13% of Quota (TechTimes, citing FT)","https://www.techtimes.com/articles/325078/20260820/nvidia-h200-chips-enter-china-13-quota-beijing-not-washington-controls-rest.htm","raw/sources/S-c645cfdae1","build/source_text/S-c645cfdae1-d7f04c6342-v3.txt","exact","archived source (live capture)","quires  individual NDRC sign-off  through an application process that forces buyers to disclose how many chips they need and justify why they cannot use domestic alternatives. The structural result: Beijing gets ongoing visibility into which AI labs are training on Nvidia hardware, at what scale, and for what purpose — turning what looks like a market opening into an ongoing industrial-policy lever. Chinese regulators have also told companies they may ship H200 chips to Hong Kong, which sits outside mainland China's customs border. But that route comes with its own dead end:  Hong Kong's data-center infrastructure  cannot absorb the volumes that approved buyers could theoretically receive. ""It's a dilemma. Everyone needs the chips but struggles to find a way to use them in Hong Kong,"" a person familiar with the situation told the Financial Times. Several other major Chinese technology groups are expected to receive NDRC approval for shipments of comparable size in the coming weeks, according to the FT report. Why 10,000 Chips Is a Bigger Deal Than It Sounds — and a Smaller Deal Than It Looks The numbers carry two stories simultaneously, and readers who hear only one of them will misunderstand the event. The bigger-than-it-sounds story: these chips are going specifically toward frontier AI model training, the most computationally demanding phase of AI development — and the one phase for which Chinese companies cannot substitute domestic hardware. Nvidia designed the H200 around  141 gigabytes of HBM3e memory  running at 4.8 terabytes"
+"Q6-2-025","cited by a handoff proposal","Q6","beijing_policy / licensed","CAC summoned Nvidia on 31 Jul 2025 over alleged 'vulnerability backdoor' security risks in H20 sold to China; required explanation and supporting documents. Two weeks before the US H20 licences were issued (8 Aug 2025).","","","","","n/a (event, dated)","2025-07-31","国家互联网信息办公室于 2025 年 7 月 31 日约谈了英伟达公司，要求英伟达公司就对华销售的 H20 算力芯片漏洞后门安全风险问题进行说明并提交相关证明材料。","On 31 July 2025 the Cyberspace Administration of China summoned Nvidia and required it to explain the vulnerability/backdoor security risks of the H20 compute chip sold to China and to submit supporting materials.","body","B","","","S-1039cc0a0f","国家互联网信息办公室就 H20 算力芯片漏洞后门安全风险约谈英伟达公司 (IT之家, quoting 网信中国 official account)","https://www.ithome.com/0/872/021.htm","raw/sources/S-1039cc0a0f","build/source_text/S-1039cc0a0f-2a88606141-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 国家互联网信息办公室就 H20 算力芯片漏洞后门安全风险约谈英伟达公司 - IT之家 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页 
+ 
+ IT圈 
+ 最会买 
+ 
+ 
+ 
+ 设置 
+ 
+ 
+ 日夜间   
+ 随系统 
+ 浅色 
+ 深色 
+ 
+ 
+ 
+ 主题色   黑色 
+ 
+ 
+ 
+ 投稿 
+ 
+ 订阅 
+ 
+ RSS订阅 
+ 收藏IT之家 
+ 
+ 
+ 
+ 软媒应用 
+ 
+ App客户端 
+ 要知App 
+ 软媒魔方 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 业界 
+ 手机 
+ 电脑 
+ 测评 
+ 视频 
+ AI 
+ 苹果 
+ iPhone 
+ 鸿蒙 
+ 软件 
+ 
+ 
+ 智车 
+ 数码 
+ 学院 
+ 游戏 
+ 直播 
+ 5G 
+ 微软 
+ Win10 
+ Win11 
+ 专题 
+ 
+ 
+ 
+ 搜索 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页   >   IT资讯 > 业界 
+ 
+ 国家互联网信息办公室就 H20 算力芯片漏洞后门安全风险约谈英伟达公司 
+ 
+ 
+ 2025/7/31 13:09:56 
+ 来源： IT之家 
+ 作者： 归泷 
+ 责编： 归泷 
+ 
+ 
+ 
+ 评论： 
+ 
+ 
+ 
+ 感谢IT之家网友  delexia 、 某咸鱼的小号 、 biggerdad 、 風見暉一 、 小星_14 、 海绵宝宝捡的  的线索投递！ 
+ IT之家  7 月 31 日消息，据网信中国消息，近日，英伟达算力芯片被曝出存在严重安全问题。此前，美议员呼吁要求美出口的先进芯片 必须配备“追踪定位”功能 。美人工智能领域专家透露，英伟达算力芯片“追踪定位”“远程关闭”技术已成熟。 IT之家从网信中国官方公众号了解到，为维护中国用户网络安全、数据安全，依据《网络安全法》《数据安全法》《个人信息保护法》有关规定，国家互联网信息办公室于 2025 年 7 月 31 日约谈了英伟达公司， 要求英伟达公司就对华销售的 H20 算力芯片漏洞后门安全风险问题进行说明并提交相关证明材料 。 
+ 
+ 
+ 投诉水文 
+ 我要纠错 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 下载IT之家APP，签到赚金币兑豪礼 
+ 
+ 
+ 
+ 相关文章 关键词： 国家互联网信息办公室 ， H20 算力芯片 ， 英伟达 商务部就美批准对华销售英伟达 H20 芯片有关情况答记者问 继英伟达 H20 后，AMD 确认将恢复向中国出口 MI308 芯片 消息称"
+"Q7-A-054","cited by a handoff keep row","Q7","headroom / CN_ALL / publicly identified HBM stacking capacity vs claimed HBM wafer starts","Identified stacking-line capacity in public documents: Tongfu Nantong 3,000 wafers/month (36,000/yr planned) plus XMC 3,000 wafers/month (planned) = about 6,000 wafers/month, against CXMT HBM wafer starts of 30,000/month (end-2026, SemiAnalysis path): ratio about 0.2 (0.1-0.4 on other paths)","0.2","0.1","0.2","0.4","ratio of identified stacking capacity to claimed HBM wafer starts","2026-12","","","","D","(3,000 Tongfu + 3,000 XMC) / 30,000 = 0.20. Low 0.1 = 6,000/60,000 (MK path); high 0.4 = 6,000/15,000 (about the mid-2026 average of the 5k-30k path). Excludes CXMT's own Shanghai packaging plant (A3-033: RMB 17.1bn, start mid-2026, capacity unknown), JCET and Huatian HBM lines, and any unreported lines, all of which would raise it.","","T-dce04c4320","Derived from A2-001 (Tongfu EIA), A3-028 (XMC 3,000 wpm), A3-016/A3-018 (30k path)","","","","","",""
+"Q7-A-076","cited by a handoff proposal","Q7","process_flow / GLOBAL / via-reveal dry etch with endpoint (SPTS Pegasus Rapier + ReVia); grind -> dry etch -> passivation -> CMP sequence","Qualitative: after TSV formation the wafer is temporarily bonded face-down to a carrier and ground to within 5-10 um of the buried TSVs; silicon is then dry etched selectively to the liner oxide to reveal Cu vias to ~5 um height; tips are passivated with dielectric and CMP-polished to expose Cu before RDL. Etch uniformity +/-2.5% on 300mm bonded TSV wafers.","","","","","","2012-09-05","The wafer is then temporarily bonded, face down, onto a carrier and ground typically to within 5 to 10 µm of the buried TSV's. The ground silicon surface is then dry etched, selectively to the TSV liner oxide, revealing the copper filled vias to a height of around 5 µm.","","","C","","","S-964dbfa88f","SPTS Doubles Silicon Etch Rates In TSV Processing (Silicon Semiconductor, vendor announcement)","https://siliconsemiconductor.net/article/75895/SPTS_Doubles_Silicon_Etch_Rates_In_TSV_Processing","raw/sources/S-964dbfa88f","build/source_text/S-964dbfa88f-cd66b0b5af-v3.txt","fuzzy","archived source (live capture)","gazine Archive 
+ 
+ Interviews 
+ Technical Insights 
+ Conference Reports 
+ Vendor View 
+ SiS China 
+ 
+ 
+ 
+ Videos 
+ Buyer's Guide 
+ Events 
+ Subscribe 
+ 
+ 
+ SiS China 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+*/
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                                            News Article
+                                         
+ 
+ 
+ 
+ 
+ 
+ Follow (3992) 
+ 
+ 
+ Tweet 
+ 
+ 
+ Share 
+ 
+ 
+ 
+ E-mail 
+ 
+ 
+ Add to reading list 
+ 
+ 
+ Remove from reading list 
+ 
+ 
+ 
+ 
+ SPTS Doubles Silicon Etch Rates In TSV Processing 
+ 
+ Wednesday 5th September 2012 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+     
+    SPTS Technologies, a supplier of advanced wafer processing solutions for the global semiconductor industry and related markets, has announced its dry etch process technology for via reveal applications.  Already established at some major customer sites, SPTS says its Pegasus Rapier module offers a silicon etch rate at least twice as good as its nearest competitor, class-leading uniformities of +/- 2.5% on 300mm bonded TSV wafers, and the industry's only via reveal endpoint system, ReVia.  The Pegasus Rapier module etches silicon using Bosch switched processing as well as non-switched etching for tapered profiles, wafer thinning and via reveal.  Via reveal, or post-TSV processing occurs after the through silicon vias (TSVs) are formed. The wafer is then temporarily bonded, face down, onto a carrier and ground typically to within 5 to 10 Âµm of the buried TSV's. The ground silicon surface is then dry etched, selectively to the TSV liner oxide, revealing the copper filled vias to a height of around 5 Âµm. After silicon etching, these via tips are passivated with further dielec"
+"Q7-P27","a handoff proposal","Q7","proposed values for the model parameter hbm.growth_q (Q7 handoff, 4. `hbm.headroom`, step multipliers, growth)","hbm.growth_q","0.16","0","0.16","0.22","per quarter","2026-10-16","","","4. `hbm.headroom`, step multipliers, growth","C","Current: 0 | 0.12 | 0.22. Proposed: 0 | 0.16 | 0.22 (central changed), or keep 0.12 with a note that the source path implies 0.16. Grade C. On the SemiAnalysis path: (55/30)^(1/4) − 1 = 0.164 and (100/55)^(1/4) − 1 = 0.161 per quarter for 2027-28. The 2027-28 points assume government pressure. The 2026 step, (30/5)^(1/4) − 1 = 0.565, is a ramp from a small base. It falls before t = 0 and is not used.","Q7-A-094","T-7548f3ce51","research/Q7/model_handoff.md, section 4. `hbm.headroom`, step multipliers, growth","","","","","",""

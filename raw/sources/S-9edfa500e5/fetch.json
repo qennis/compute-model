@@ -1,0 +1,23 @@
+{
+ "source_id": "S-9edfa500e5",
+ "url": "https://wetten.overheid.nl/BWBR0030545/",
+ "url_normalized": "https://wetten.overheid.nl/BWBR0030545/",
+ "retrieved_at": "2026-10-22T15:56:09Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://wetten.overheid.nl/BWBR0030545/2024-12-19",
+ "redirects": [
+  "https://wetten.overheid.nl/BWBR0030545/"
+ ],
+ "content_type": "text/html;charset=UTF-8",
+ "bytes": 359265,
+ "sha256": "1a897a8f0e785edb72329bffa9dac2403c96849c4b1460a0fc83d12e9e9486a9",
+ "payload": "raw/sources/S-9edfa500e5/payload.html",
+ "warc": "raw/sources/S-9edfa500e5/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "",
+ "wayback_timestamp": "",
+ "wayback_status": "",
+ "wayback_lookup": "failed: JSONDecodeError"
+}

@@ -1,0 +1,35 @@
+claim_id,verdict,notes
+RENF-001,accept,"Verbatim, sec. 3(c)(1). 150 days, 'shall issue regulations'. Full text searched: no remedy, default or private right of action attached (confirmed)."
+RENF-002,accept,"Verbatim, 3(c)(4): the waiver extends 'the 150-day deadline for certification under paragraph (2)'; it does not name (c)(1). Correct."
+RENF-003,accept,"Verbatim, 3(d)(5)."
+RENF-004,accept,"Verbatim, 3(g)(10)(B)(iii)."
+RENF-005,accept,"Verbatim, 3(f)."
+RENF-006,accept,"Negative finding, no quote (grade C, as the brief allows). Verifier re-searched the capture: no '1762', '4821', 'judicial' or 'review' (other than the chokepoint review in 3(a)); S. 4281 indeed has no ECRA 1762 clause, unlike SA 6691 (h), H.R. 8170 (g) and the House substitute (l)."
+RENF-007,accept,"Verbatim, 6040(e)(1)."
+RENF-008,accept,"Verbatim, 6040(h). H.R. 8170 (g) and the substitute (l) carry the same sentence (checked in their captures)."
+RENF-009,accept,"Verbatim, 50 U.S.C. 4821(a) (LII copy; 'Except as provided in section 4819(c)(2) or 4843(c)' precedes it)."
+RENF-010,accept,"Verbatim, new 1758A(c); (b)(2) general-licence bar also present."
+RENF-011,accept,"Verbatim, 3(h)(1)."
+RENF-012,accept,Verbatim across a PDF line break (3(f)(3) 'the Secretary shall impose United | States controls on or establish United States jurisdiction over and issue regulations that'); no date in (f)(3): confirmed undated.
+RENF-013,accept,Verbatim across a line break (sec. 4). Full sentence: '... or licensing policies in which any allied supplier country's controls or licensing policies do not have the same practical effect as United States controls.'
+RENF-014,accept,"Verbatim, 3(h); continuation: 'manner that would result in or allow allied supplier countries' controls or licensing policies to not have the same practical effect as United States controls'."
+RENF-015,accept,"Verbatim, new ECRA 1742 definition of 'remote access' (the determination condition sits inside the definition). The only 'shall' in H.R. 2683 is sec. 3(a) keeping the committees informed: no mandate, confirmed."
+RENF-016,accept,"Verbatim, 3(b)."
+RENF-017,accept,"Verbatim, BILLSTATUS action 2026-01-12 (roll no. 13, 369-22)."
+RENF-018,accept,"Verbatim, S. 3519 sec. 4(a) (the claim says sec. 3; the XML numbers it 4: 'Report and recommendations'). Harmless."
+RENF-019,accept,"Verbatim, PAFACA 2(a)(3)."
+RENF-020,accept,"Verbatim, 2(d)(2)(A)."
+RENF-021,amend,quantity: the parenthetical 'upheld by Congress by large majorities' is not in the capture and conflates passage (Congress) with the Supreme Court's January 2025 decision; removed. Quote verbatim (EO 14352 sec. 3(a)).
+RENF-022,accept,"Verbatim, Bondi letter to Apple, 11 Feb 2025 (DOJ FOIA PDF); 'plenary authority over all litigation' follows in the same paragraph."
+RENF-023,accept,"Verbatim, EO 14352 sec. 1. Arithmetic: 19 Jan 2025 to 22 Jan 2026 = 368 days; 368/91.31 = 4.030 q; 90/91.31 = 0.986 q. Grade B right (end date from Q5-R1-024, grade C)."
+RENF-024,accept,"Verbatim, 90 FR 50857 summary."
+RENF-025,amend,"A search-term negative: the FR API query is the full-text phrase 'affiliates rule' by BIS; an extension notice could be worded otherwise (the IFR's own title has no such phrase). Quantity bounded to the query; grade A -> B. The JSON reads count 2 (the IFR 2025-19001 and the stay 2025-19846), as claimed."
+RENF-026,accept,"Verbatim, Crowell & Moring key takeaway 1 (30 Sep 2026). Grade B independent, fine."
+RENF-027,accept,"JSON path reads results[0].publication_date 2025-10-09 (the next result is 'Additions and Revisions to the Entity List', 16 Sep 2025). 9 Oct 2025 to 28 Oct 2026 = 384 days, correct. Search-term negative, but 'Additions to the Entity List' is BIS's standard title, so grade A is acceptable."
+RENF-028,accept,"Verbatim, Bloomberg via FMT, 12 Aug 2025."
+RENF-029,accept,"Verbatim, FR 2026-00789 summary."
+RENF-030,accept,Verbatim (Trump quote in Reuters via FMT).
+RENF-031,amend,"Quote verbatim. 'more than 9 out of 10' is a floor, so value 0.9 understates SMIC's share; low 0.69 is Huawei's suppliers' share, a different listed party. Notes amended to say so; numbers kept (the row is cited only in judgements)."
+RENF-032,accept,"Verbatim, FY2026 NDAA signing statement."
+RENF-033,accept,Verbatim.
+RENF-034,accept,"Verbatim, MoFo June 2022."

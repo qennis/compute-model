@@ -1,0 +1,10 @@
+{
+ "west.optics_module.sub_cover": {"definition": "Share of China's (Chinese-owned makers') share of the West's datacom optical module supply replaced by non-Chinese-owned capacity by the end of the sub_start_yr..sub_end_yr ramp", "keywords": ["(AAOI|Applied Optoelectronics).{0,80}(capacity|transceivers? a month)", "Fabrinet.{0,80}(capacity|building)", "Coherent.{0,80}(capacity|transceiver)", "Lumentum.{0,80}(capacity|fab)"]},
+ "west.ai_board.sub_cover": {"definition": "Share of China's share of US AI server-board supply replaced by non-Chinese-owned capacity outside China", "keywords": ["(Gold Circuit|金像).{0,80}(Thailand|泰國)", "(TTM|Isu Petasys|Tripod|健鼎|Compeq|華通).{0,80}(capacity|Thailand|Penang|Malaysia)"]},
+ "west.electronics.sub_cover": {"definition": "Share of China's share of server electronics (PCB, MLCC, PSU) replaced by non-Chinese capacity outside China", "keywords": ["(Delta|台達|Lite-?On|光寶).{0,80}(Thailand|Vietnam|Mexico)", "MLCC.{0,80}(capacity|plant)"]},
+ "west.hf.sub_cover": {"definition": "Share of China's share of HF used by Korean/Taiwanese fabs replaced by non-Chinese HF/fluorspar capacity", "keywords": ["hydrogen fluoride.{0,80}(capacity|plant|tonnes)", "fluorspar.{0,80}(mine|project|tonnes)", "불화수소"]},
+ "west.tungsten.sub_cover": {"definition": "Share of China's share of tungsten replaced by non-Chinese tungsten capacity", "keywords": ["Sangdong", "Almonty", "tungsten.{0,80}(mine|project|concentrate).{0,80}(tonnes|mtu|t)"]},
+ "west.inp.sub_cover": {"definition": "Share of China's share of InP substrates replaced by non-Chinese capacity", "keywords": ["(JX|Sumitomo).{0,80}(InP|indium phosphide)", "indium phosphide.{0,80}(capacity|expan)"]},
+ "west.wf6.sub_cover": {"definition": "Share of China's direct WF6 share replaced by non-Chinese WF6 capacity", "keywords": ["WF6.{0,80}(capacity|expan|tonnes|t)", "tungsten hexafluoride"]},
+ "west.neon.sub_cover": {"definition": "Share of China's share of fab neon replaced by non-Chinese neon capacity", "keywords": ["neon.{0,80}(plant|capacity|production)", "네온"]}
+}

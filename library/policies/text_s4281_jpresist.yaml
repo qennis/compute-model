@@ -1,0 +1,18 @@
+# phase 2-3 companion: S. 4281 plus Japanese ArF photoresist
+id: text_s4281_jpresist
+kind: policy
+label: S. 4281 plus Japanese ArF photoresist to covered facilities (within the text's reach under 3(c)(3)(C) and 3(g)(3); implementation
+  contested; not in the headline)
+status: example
+sources:
+- D099
+field_sources:
+  hits.china: D099
+base: text_s4281
+hits:
+  china:
+    JPX: 1
+    eff:JPX: scenario.eff.aligned
+    lag:JPX: scenario.waiver_q
+note: 'Migrated from configs/toy.yaml phase2.allied[''S4281+JPresist''] (lane A1, D-RS-A1-01). phase 2-3 companion: S. 4281 plus Japanese
+  ArF photoresist.'

@@ -1,0 +1,778 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B10-058","read by a derivation","B10","","west.battery.allied_upstream_china.KR","0.66|0.8|0.93","0.66","0.8","0.93","","2026-10-13","","","","A","","","T-4cf2db1588","UN Comtrade annual HS6 250410, Korea imports by partner 2024 and 2025, pulled 2026-10-13: natural graphite from China 93% (2024 and 2025); UN Comtrade annual HS6 380110, Korea imports by partner 2024 and 2025, pulled 2026-10-13: artificial graphite 66%; UN Comtrade annual HS6 850760, Korea imports by partner 2024 and 2025, pulled 2026-10-13: finished Li-ion 85% (2024), 76% (2025)","","","","","",""
+"B13b-019","read by a derivation","B13b","","litho.light_src.mean_yr","0.6|0.8|1.0","0.6","0.8","1.0","years","2017-06-21","","","","B","","","T-38f632269d","Cymer release 2017-06-21 via EE Journal (opened): 30 Bp is one service event every 7-8 months at high-volume fabs; 40 Bp interval with redesigned chamber (also Semiconductor Digest relay, opened: XLR 800ix '33% increase in time between service intervals to 40 billion pulses'); Cymer 2020 release (snippet): XLR 960ix 'approximately one year between scheduled maintenance'","","","","","",""
+"B13c-018","read by a derivation","B13c","","svc.scanner.immersion.recal","0.5|0.85|1.0","0.5","0.85","1.0","share","2026-10-14","","","","C","","W1-091;W1-098;W1-116;W1-117;W1-230;W1-237;W1-238","T-7d846163a0","Q1 row immersion hood: detection (a) and most cleaning/inspection fab-run (b) at NXT-class fabs W1-098, W1-116, W1-230, W1-237, W1-238 (A); porous-member clean and coatings need OEM parts W1-117, W1-091 (A)","","","","","",""
+"B13c-019","read by a derivation","B13c","","svc.scanner.calibration.recal","0.3|0.6|0.9","0.3","0.6","0.9","share","2026-10-14","","","","D","","","T-ec7dd2ed84","Q1: for the event row, recal = 1 - p, p = 0.1/0.4/0.7 kept from B13b","","","","","",""
+"B13c-025","read by a derivation","B13c","","svc.severity.scanner","0|1|5","0.0","1.0","5.0","multiple","2026-10-14","","","","C","","","T-7e0ffb52b1","Own construction from the row ratios high/central (current table: 4.0-5.0, drift-weighted 4.3; Q1-mapped table: 3.4-5.6, weighted 4.0)","","","","","",""
+"B14-002","cited by a handoff keep row; cited by a handoff proposal","B14","","fleet.litho.ai_share.documented","0.16|0.21|0.26","0.16","0.21","0.26","","2026Q1","","","","B","","","L-81b655d020","sourcing/CTS_DUV_2026.pdf Tables 29, 30","","sourcing/CTS_DUV_2026.pdf","","","",""
+"B14-003","cited by a handoff keep row; cited by a handoff proposal","B14","","fleet.litho.ai_share.cts_allocation","0.26|0.36|0.5","0.26","0.36","0.5","","2026Q1","","","","C","","","L-81b655d020","sourcing/CTS_DUV_2026.pdf Table 33 and p.120","","sourcing/CTS_DUV_2026.pdf","","","",""
+"B14-005","cited by a handoff keep row; read by a derivation","B14","","fleet.litho.ai_use_within_ai_fabs","0.05|0.1|0.2","0.05","0.1","0.2","","2026","","","","B","","","L-81b655d020","sourcing/CTS_DUV_2026.pdf p.120","","sourcing/CTS_DUV_2026.pdf","","","",""
+"B14-018","cited by a handoff proposal; read by a derivation","B14","","fleet.etch.ai_share","0.12|0.25|0.4","0.12","0.25","0.4","","2025","","","","C","","","L-81b655d020","sourcing/CTS_DUV_2026.pdf Table 39 (CXMT prospectus capital stock) and p.101 (YMTC, SMIC capital); SEMI China equipment sales (from memory)","","sourcing/CTS_DUV_2026.pdf","","","",""
+"B14-024","cited by a handoff keep row; cited by a handoff proposal","B14","","etch.headroom.ai","0.45|0.75|1.15","0.45","0.75","1.15","","2024-12 to 2026","","","","C","","","S-9c30a34692","https://csis-website-prod.s3.amazonaws.com/s3fs-public/2025-03/250307_Allen_AI_Race.pdf; sourcing/CTS_DUV_2026.pdf pp.33, 43-44, 82; https://newsletter.semianalysis.com/p/huawei-ascend-production-ramp","https://csis-website-prod.s3.amazonaws.com/s3fs-public/2025-03/250307_Allen_AI_Race.pdf","raw/sources/S-9c30a34692","","","",""
+"B14-025","cited by a handoff keep row; cited by a handoff proposal","B14","","etch.headroom.ai.smic_advanced","0.4|0.65|1.1","0.4","0.65","1.1","","2024-12 to 2026","","","","C","","","S-9c30a34692","https://csis-website-prod.s3.amazonaws.com/s3fs-public/2025-03/250307_Allen_AI_Race.pdf; https://newsletter.semianalysis.com/p/huawei-ascend-production-ramp; sourcing/CTS_DUV_2026.pdf Tables 16, 17, 30","https://csis-website-prod.s3.amazonaws.com/s3fs-public/2025-03/250307_Allen_AI_Race.pdf","raw/sources/S-9c30a34692","","","",""
+"B14_fabs-002.5","cited by a handoff keep row","B14","CXMT Hefei (Fab 1, Fab 2)","AI share of capacity","0.03|0.09|0.17","0.03","0.09","0.17","share","2026Q1","","","","B","","","L-81b655d020","sourcing/CTS_DUV_2026.pdf (Brown & Khan, CTS, Appendix E) Tables 29, 40; Reuters via The Standard 2026-08 (search summary) for capacity","","sourcing/CTS_DUV_2026.pdf","","","",""
+"B14_fabs-003.5","cited by a handoff keep row","B14","CXMT Beijing (Changxin Jidian)","AI share of capacity","0.03|0.09|0.17","0.03","0.09","0.17","share","2026Q1","","","","B","","","L-81b655d020","sourcing/CTS_DUV_2026.pdf (Brown & Khan, CTS, Appendix E) Tables 29, 40","","sourcing/CTS_DUV_2026.pdf","","","",""
+"B14_fabs-020.1","cited by a handoff keep row","B14","Unallocated Chinese-owned immersion scanners","immersion scanners","120|165|220","120.0","165.0","220.0","systems","2026Q1","","","","C","","","L-81b655d020","sourcing/CTS_DUV_2026.pdf (Brown & Khan, CTS, Appendix E) Tables 24, 28, 33","","sourcing/CTS_DUV_2026.pdf","","","",""
+"B15-016","read by a derivation","B15","","realloc.tools.reachable_share.litho","0.0|0.6|0.86","0.0","0.6","0.86","","2026","","","","C","","","L-81b655d020","sourcing/CTS_DUV_2026.pdf (Brown and Khan 2026; App. E and pp. 38-44, 120-121)","","sourcing/CTS_DUV_2026.pdf","","","",""
+"B17-023","read by a derivation","B17","","litho.N_W0","312|343|383","312.0","343.0","383.0","tools","2026Q1","","","","B","","","L-81b655d020","sourcing/CTS_DUV_2026.pdf (Brown and Khan 2026) pp. 40, 87-107","","sourcing/CTS_DUV_2026.pdf","","","",""
+"B17-029","cited by a handoff proposal","B17","","ally.leakage.NL.licence_4q","0.85|0.88|1.0","0.85","0.88","1.0","","2024Q4-2025Q3","","","","A","","","L-81b655d020","China customs via UN Comtrade tariff-line (trade_data/clean/comtrade_tl.csv; scratchpad/B12/china_imports_long.csv) and GACC Jan-Aug 2026 (trade_data/clean/gacc.csv); tables scratchpad/B17/work/nl_china_import_shares.csv; units sourcing/CTS_DUV_2026.pdf (Brown and Khan 2026)","","sourcing/CTS_DUV_2026.pdf","","","",""
+"B3-002","read by a derivation","B3","","west.dy_magnet.soften_full_q","16|28|60","16.0","28.0","60.0","quarters","2026-10-12","","","","B","","","L-ce0a180fa5","as above; Japan 2026: Shin-Etsu stopped taking orders for Dy grades (Reuters 22 May 2026, opened in research/magnets.md)","","research/magnets.md","","","",""
+"B3-009","read by a derivation","B3","","retal.R2.depth","0.6|0.9|1.0","0.6","0.9","1.0","share","2026-10-12","","","","A","","","T-c9710addf7","Dec 2024 US ban: -100% of direct flow on paper (MOFCOM Ann. 46, opened in memo). Antimony global: -80.6% (oxide) and -89.4% (unwrought) in 2025 (customs via SunSirs, extract). China gallium exports -94% in 2025 (GACC, measured)","","","","","",""
+"B3-011","read by a derivation","B3","","retal.R4.depth","0.4|0.9|1.0","0.4","0.9","1.0","share","2026-10-12","","","","C","","","T-5106487bc7","No Chinese precedent: the Oct 2025 package was suspended before taking effect. Analogues: antimony global -80% to -89% sustained; Russian pipeline gas about -80%; 2010 quota -40%","","","","","",""
+"B9-009","read by a derivation","B9","","west.site_gate_ratio","0.5|1|1.5","0.5","1.0","1.5","ratio","","","","","C","","","","none","","","","","",""
+"B9b-003","read by a derivation","B9b","","nonfab.smuggled.share","0.12|0.33|0.85","0.12","0.33","0.85","x fab output per quarter at 2027Q1","2026-04","","","","C","","","T-a37bf0324a","Epoch AI, epoch.ai/blog/chip-smuggling (29 Apr 2026, opened): 2024 159k (64k-419k), 2025 480k (189k-1,289k) H100e; ChinaTalk 7 Apr 2026 (opened): 2025 312k (176k-565k); CNAS Jun 2025 (leads): 2024 about 140k chips","","","","","",""
+"B9b-017","read by a derivation","B9b","","conv.import_share","0|1.0|4","0.0","1.0","4.0","multiple of baseline chip output","2026-10","","","","B","","","T-3b0eb29aa3","Sum of the component rows above: 0.30 / 0.82 / 2.6 without the stockpile","","","","","",""
+"B9b-022","read by a derivation","B9b","","nonfab.rented.reach","0|0.2|0.3","0.0","0.2","0.3","share","2026-08","","","","C","","","T-8c63fdb2fd","BIS guidance 31 May 2026 (leads, primary): Chinese-headquartered buyers need a licence anywhere, installed systems grandfathered; no authority over leasing from non-Chinese clouds (Bloomberg via TNW; lawyers via aiweekly, snippets)","","","","","",""
+"P1A-018","read by a derivation","pair1_china_tool_parts","SMIC 2020 stockpile of consumable parts","stock","'more than a year's worth' of consumable parts bought from US/EU/JP suppliers; shared parts reserve in central warehouse with other Chinese chipmakers","","","","months","2020-09-30","","","","B","","","S-04e4443fab","KrASIA/Nikkei Asia: SMIC stockpiles chip equipment","https://kr-asia.com/chinas-smic-stockpiles-chip-equipment-to-counter-us-restrictions","raw/sources/S-04e4443fab","","","",""
+"P4S-022","read by a derivation","pair4_us_minerals_components","Antimony","flow","US NIR 91% (2025); apparent consumption 45,000 t; metal price $10.24/lb (2024) -> $25 (2025), peak $27.50 Jun 2025; oxide imports 66% China; but China only ~36% of world mine output; US smelter ~700 t; Idaho (Perpetua Stibnite) broke ground Oct 2025 w/ $80M DoW award; Montana mining began Nov 2025","","","","%; $/lb; t","2026-01","","","","A","","","S-2b9d9e1f68","USGS MCS 2026: Antimony","https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf","raw/sources/S-2b9d9e1f68","","","",""
+"P4S-059","read by a derivation","pair4_us_minerals_components","US imports - capacitors (HS 8532 / 853224)","share","2023: HS 8532 $2.35B, Japan 32%, China 29%, Mexico 6.5%; MLCC (853224) $1.37B, China 39% ($538M), Japan 35% ($481M), Philippines 6.6%, Korea 4.8%, Taiwan 3.1%","","","","US$; %","2023","","","","C","","","S-9770729c62","TrendEconomy (UN Comtrade): US imports HS 8532 and 853224","https://trendeconomy.com/data/h2/UnitedStatesOfAmerica/853224","raw/sources/S-9770729c62","","","",""
+"Q3-D-027","cited by a handoff proposal","Q3","product_mix / FOREIGN_HBM_ANALOGUE","Samsung and SK hynix: over 20% of DRAM production lines converted to HBM by May 2024 (Korea Economic Daily, via TrendForce), after the AI-demand surge that began in 1H23; HBM sold out for 2024, nearly sold out for 2025 under binding annual contracts","0.2","0.2","0.2","","share of DRAM production lines (lower bound, 'over 20%')","2024-05","According to the Korea Economic Daily, Samsung and SK Hynix have converted over 20% of their DRAM production lines to produce HBM.","same","paragraph 2","C","Speed: HBM demand inflection 1H2023 (NVIDIA H100 ramp) to over 20% of lines by May 2024 = roughly 5-6 quarters; this is a share of lines converted, not of capacity moved per quarter","","S-899817300c","Samsung and SK Hynix Urgently Reallocate 20% of DRAM Production Capacity to Support Rising HBM demand","https://www.trendforce.com/news/2024/05/14/news-samsung-and-sk-hynix-urgently-reallocate-20-of-dram-production-capacity-to-support-rising-hbm-demand","raw/sources/S-899817300c","build/source_text/S-899817300c-291510bb51-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [News] Samsung and SK Hynix Urgently Reallocate 20% of DRAM Production Capacity to Support Rising HBM demand 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Popular Keywords 
+ 
+ #DRAM 
+ #Foundry 
+ #AI Server 
+ #HBM 
+ #FOPLP 
+ #CoWoS 
+ #NAND Flash 
+ #Automotive 
+ #MLCC 
+ #Server 
+ #Micro LED 
+ #IC Design 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                        Sign In
+                     
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Member Center 
+ SIGN OUT 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Sign In 
+ 
+ 
+ 
+ Member Center 
+ 
+ 
+ 
+ SIGN OUT 
+ 
+ 
+ 
+ 
+ 
+ About Us 
+ 
+ 
+ Research Report 
+ 
+ 
+ 
+ 
+ Research Directory 
+ 
+ 
+ 
+ Semiconductor Research 
+ 
+ 
+ 
+ Display Research 
+ 
+ 
+ 
+ Optoelectronics Research 
+ 
+ 
+ 
+ Green Energy Research 
+ 
+ 
+ 
+ ICT Applications Research 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+						Semiconductors						 
+ 
+ 
+ 
+ 
+ 
+						DRAM						 
+ 
+ 
+ 
+						NAND Flash						 
+ 
+ 
+ 
+						MLCC						 
+ 
+ 
+ 
+						Wafer Foundries						 "
+"Q3-D-068","cited by a handoff proposal","Q3","product_mix / NEW_ALL_SMIC","Speed of refilling SMIC's advanced-node (14/28nm) revenue after the 3Q20->4Q20 collapse that coincided with the US licence/Entity List restrictions on SMIC (Huawei/HiSilicon the main advanced-node customer per outside sources, not named in the releases). Company-wide revenue share and a derived upper-bound dollar value; demand effects and reallocation not separable.","Trough in the first quarter after the shock: share 14.6% -> 5.0% (-9.6 pp, -66%), derived 14/28nm revenue about US$158m -> US$49m (-69%). Back above the pre-shock level in 2 quarters after the trough (2Q21 about US$195m; 3Q21 US$258m; 4Q21 US$294m). Share back to 14.5% in 2 quarters after trough, 18.6% in 4 quarters.","2.0","","4.0","quarters (trough to recovery; trough to new high)","3Q20-4Q21","Looking to 2021, as SMIC was placed on the US Entity List, the Company is restricted from procuring related US items or technologies; so, there are risks and uncertainties to our annual forecasts.","same","4Q20 release p.3 (guidance text) and 'By Technology' tables in 3Q20-4Q21 releases","C","Dollar value = share x total revenue (wafer revenue not used, so values overstate by the non-wafer share, probably 5-10%): 4Q19 6.0%x839.4=50.4; 1Q20 7.8%x904.9=70.6; 2Q20 9.1%x938.5=85.4; 3Q20 14.6%x1082.5=158.0; 4Q20 5.0%x981.1=49.1; 1Q21 6.9%x1104=76.2; 2Q21 14.5%x1344.1=194.9; 3Q21 18.2%x1415=257.5; 4Q21 18.6%x1580.1=293.9 (US$m). Quarters to recover = quarters from 4Q20 trough to first quarter with revenue >= 3Q20 level (2Q21 = 2) and to share >= 18% (3Q21 = 3).","","S-324c68407c","SMIC earnings releases 3Q20-4Q21","https://smic.cdn.shwebspace.com/uploads/601bd109/2020%20Q4%20Earnings%20Release_ENG_Final.pdf","raw/sources/S-324c68407c","build/source_text/S-324c68407c-3e9bc6fd52-v3.txt","exact","research agent's saved excerpt"," 
+ 
+- 1 - 
+ 
+Hong Kong Exchanges and Clearing Limited and The Stock Exchange of Hong Kong Limited take no 
+responsibility for the contents of this announcement, make no representation as to its accuracy or 
+completeness and expressly disclaim any liability whatsoever for  any loss howsoever arising from or 
+in reliance upon the whole or any part of the contents of this document. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SEMICONDUCTOR MANUFACTURING INTERNATIONAL CORPORATION 
+中 芯 國 際 集 成 電 路 製 造 有 限 公 司*  
+(Incorporated in the Cayman Islands with limited liability) 
+(STOCK CODE: 00981) 
+ 
+SMIC REPORTS UNAUDITED RESULTS FOR THE THREE MONTHS ENDED DECEMBER 31, 2020 
+ 
+The consolidated financial information is  prepared in accordance wit h International Financial 
+Reporting Standards ( “IFRS”) and is presented in accordance with IFRS unless otherwise stated 
+below. 
+ 
+ Revenue was  $981.1 million in 4Q20, compared to  $1,082.5 million in 3Q20 and $839.4 
+million in 4Q19.  
+ 
+ Gross profit was $176.8 million in 4Q20, compared to  $262.0 million in 3Q20 and $199.4 
+million in 4Q19.  
+ 
+ Gross margin was 18.0% in 4Q20, compared to 24.2% in 3Q20 and 23.8% in 4Q19.   
+ 
+ 
+Set out below is a copy of the full text of the release by the Company and its subsidiaries (the “Group”) 
+on February 4, 20 21, in relation to its unaudited results for the three months ended December 31, 
+2020. 
+ 
+All cur"
+"Q3-D-070","cited by a handoff keep row","Q3","priority_policy / NEW_ALL_SMIC","SMIC management response (4Q20 release dated 4 Feb 2021; call 5 Feb) to the Entity List: 2021 capex plan US$4.3bn, majority for non-FinFET capacity; non-FinFET capacity +10,000 wpm (12-inch) and 'not less than 45,000' wpm (8-inch) in 2021; non-FinFET 'will continue to be fully loaded'; will strengthen first and second generation FinFET multi-platforms; 2020 capex US$5.9bn -> 5.7bn 'mainly due to extended or uncertain delivery lead-times of certain equipment as result of the US Entity List'","2021 capex US$4.3bn; non-FinFET capacity +10k (12-inch) and +45k (8-inch) wpm; 2020 capex 5.9 -> 5.7bn (-3%)","","","","US$bn; wpm","2021-02-05","At present, the foundry industry capacity is tight, the demand for non-FinFET processes remain strong, and our capacity for non-FinFET will continue to be fully loaded. In order to meet customer needs, the Company expects capital expenditures this year to be US$4.3 billion, in which majority is for non-FinFET capacity expansion, and remaining for FinFET, the infrastructure of the new Beijing joint-venture project, and etc.","same","p.2-3, Management Comments / Co-CEO commentary","A","","","S-324c68407c","SMIC reports 2020 fourth quarter results","https://smic.cdn.shwebspace.com/uploads/601bd109/2020%20Q4%20Earnings%20Release_ENG_Final.pdf","raw/sources/S-324c68407c","build/source_text/S-324c68407c-3e9bc6fd52-v3.txt","fuzzy","archived source (live capture)","utable to the company was US$716 million, an increase of 204.9%; and EBITDA 
+was US$2,123 million, a growth of 54.6%. 
+ 
+Looking to 2021, as SMIC was pla ced on the US Entity List, the C ompany is restricted from procuring 
+related US items or technologies; so, there are risks and uncertainties to our annual forecasts. The 
+forecast we give today assumes that operational continuity is not significantly adversely affected. 
+Export license application processes must be followed, they take time and will face uncer tainty. Based 
+on the above, our targets and plan for 2021 are as follows: our annual revenue target is mid -to-high 
+single digit percentage growth; revenue target for 1st half is around $2.1 billion; and annual gross 
+margin target is in the mid-teens range.” 
+ 
+Dr. Haijun Zhao and Dr. Liang Mong Song, Co-CEOs of SMIC commented: 
+“At present, the foundry industry capacity is tight, the demand for non -FinFET processes remain 
+strong, and our capacity for non -FinFET will continue to be fully loaded. In order to mee t customer 
+needs, the C ompany expects capital expenditures this year to be US$4.3 billion, in which majority is 
+for non-FinFET capacity expansion, and remaining for FinFET, the infrastructure of the new Beijing 
+joint-venture project, and etc. In terms of c apacity expansion, we increase monthly non -FinFET 
+capacity by 10,000 for 12-inch, and not less than 45,000 for 8-inch this year. Given the impact of being 
+added to the Entity List, we will consider strengthening the development and deployment of our first 
+and second generation FinFET multi -platforms and expand the reliability and competitiveness of our 
+platforms.” 
+ 
+ 
+- 3 - 
+ 
+  
+Conference Call / Webcast Announcement 
+ 
+Date: February 5, 2021 
+Time: 8:30 a.m. Beijing time 
+ 
+Dial-in: 
+ 
+Teleconference call servi"
+"Q3-I-001","cited by a handoff keep row","Q3","tool_count / HH_WX / scanner_unspecified_ASML_Nikon","Photolithography scanners at Hua Hong Wuxi Fab 7 (whole fab, 12-inch 65k wpm, 90-65/55nm): EIA design 17, actually built 17 (unchanged). Model field 'NXT/XT Series/S3xx series' so immersion NXT, dry XT and Nikon S3xx dry/KrF are not separated.","17","","17.0","","scanners (台/套)","2022-08 (acceptance monitoring; whole-fab, 65k wpm)","19 光刻机 NXT/XT Series/S3xx series 17 17 不变","Row 19 photolithography machine, models NXT/XT/S3xx, EIA design 17, as built 17, unchanged.","PDF p.11 (page 11 of 214), 表2-2 row 19","A","","","S-905ab8f464","华虹半导体（无锡）有限公司扩产项目竣工环境保护验收监测报告表 (全厂主要生产设备一览表, 表2-2)","https://ash.qsyhbgj.com/1664279588%E9%AA%8C%E6%94%B6%E6%8A%A5%E5%91%8A-%E5%8D%8E%E8%99%B9%EF%BC%8865K%EF%BC%89.pdf","raw/sources/S-905ab8f464","build/source_text/S-905ab8f464-e83d44079c-v3.txt","exact","archived source (live capture)","） 
+环评 
+设计 
+实际 
+建设 
+变化 
+情况 
+1 背面减薄设备 DTGX 4 4 不变 
+2 背面金属溅射设备 Sigma 3 3 不变 
+3 背面真空贴膜机 RAD-25 series 2 2 不变 
+4 常压退火/氧化炉 INDY PLUS 24 24 不变 
+5 单片式刻蚀清洗机 DV series/Ultra-C/SP series 14 14 不变 
+6 氮化硅/二氧化硅/多晶硅沉积炉 FORMULA/INDY Plus 52 52 不变 
+7 氮化钽及铜金属溅射设备 Endura series 5 5 不变 
+8 等离子去胶机 Suprema 14 14 不变 
+9 等离子体边缘刻蚀机 Coronus 1 1 不变 
+10 等离
+体深沟槽刻蚀机 Syndion/Twin star 3 3 不变 
+11 等离子增强化学沉积机 SPEED/Ultima series 9 9 不变 
+12 低介电层/氧化层/应力氮化硅/先进图案化膜化/浅沟道化学沉积机 Producer series/Vector series 19 19 不变 
+13 多晶硅刻蚀机 Kiyo/Nanova/612C/DRIE/Flex 28 28 不变 
+14 二氧化硅湿法蚀刻机 FC3xxx series 6 6 不变 
+15 高电流离子注入机 SAION/VII
+ta HC/SHX 22 22 不变 
+16 高能量离子注入机 Purion/UHE 5 5 不变 
+17 高温退火炉 INDY PLUS/A302 29 29 不变 
+1 烘烤炉 INDY PLUS/A302 12 12 不变 
+19 光刻机 NXT/XT Series/S3xx series 17 17 不变 
+20 化学机械研磨机 Reflexion series/Universal 28 28 不变 
+21 激光刻号机 ILC3xxx 2 2 不变 
+22 激光退火设备 SLD series 2 
+ 不变 
+23 介质刻蚀机 VIGUS 4 4 不变 
+24 金属溅射沉积机 Endura series/EXITIN 6 6 不变 
+ 
+华虹半导体（无锡）有限公司扩产项目扩产项目竣工环境保护验收监测报告表 
+第 12 页 / 共 214 页 
+表二（续） 
+2.2 生产设备： 
+表 2-2  全厂主要生产设备一览表（续） 
+序
+号 名称 规格型号 
+设备数量（台/套） 
+环评 
+设计 
+实际 
+建设 
+变化 
+情况 
+25 金属刻蚀机 2300 / 612G 14 14 不变 
+26 金属钛及氮化钛沉积机 AX30/Endura series 8 8 不变 
+27 金属钛及铝铜沉积机 Endura series 7 7 不变 
+28 金属铜制程机 Sabre series 3 3 不变 
+29 金属钨化学沉积机 C3 4 4 不变 
+30 晶圆清洗机 SS-3200/Ultra- 16 1 不变 
+31 快速热退火设备 Helios/Vantage 16 16 不变 
+32 清洗机 SU3xxx/ZETA 3 3 不变 
+33 深度等离子刻蚀机 D-RIE/FLEX series 11 11 不变 
+34 填空型钛氮化溅射设备 Extensa 1 1 不变 
+35 通孔孔刻刻蚀机 SCCM-JIN 5 5 不变 
+36 涂布显
+机 ACT12/Lithius 21 21 不变 
+"
+"Q3-I-003","cited by a handoff keep row","Q3","tool_count / HH_WX / etch_unspecified","Dry plasma etch tools at Hua Hong Wuxi Fab 7, whole fab after 65k wpm expansion (design = built, 2022-08): 66 total in 7 line items. Conductor/dielectric split not stated: dielectric >=9 (VIGUS 4 + SCCM 5), up to ~20 if the D-RIE/FLEX row (11) is dielectric; conductor 46-57. Not counted: plasma strip (Suprema) 14, single-wafer etch-clean 14, wet oxide etch 6, wet nitride strip 3.","66","66.0","66.0","66.0","dry etch tools (台/套), 7 line items","2022-08 (acceptance monitoring; whole-fab, 65k wpm)","13 多晶硅刻蚀机 Kiyo/Nanova/612C/DRIE/Flex 28 28 不变; 25 金属刻蚀机 2300/612G 14 14; 33 深度等离子刻蚀机 D-RIE/FLEX series 11 11; 10 等离子体深沟槽刻蚀机 Syndion/Twin star 3 3; 9 等离子体边缘刻蚀机 Coronus 1 1; 23 介质刻蚀机 VIGUS 4 4; 35 通孔孔刻刻蚀机 SCCM-JIN 5 5","Dry-etch rows (design/as built): polysilicon 28/28, metal 14/14, deep RIE 11/11, deep trench 3/3, bevel 1/1, dielectric 4/4, via 5/5.","PDF p.11-12, 表2-2 rows 9,10,13,23,25,33,35","A","66 = 28+14+11+3+1+4+5; conductor-type 57 = 28+14+11+3+1; dielectric-type 9 = 4+5 (work/scripts/I2_huahong7_sums.py)","","S-905ab8f464","华虹半导体（无锡）有限公司扩产项目竣工环境保护验收监测报告表 (全厂主要生产设备一览表, 表2-2)","https://ash.qsyhbgj.com/1664279588%E9%AA%8C%E6%94%B6%E6%8A%A5%E5%91%8A-%E5%8D%8E%E8%99%B9%EF%BC%8865K%EF%BC%89.pdf","raw/sources/S-905ab8f464","build/source_text/S-905ab8f464-e83d44079c-v3.txt","mismatch","archived source (live capture)","故应急池 （容积分别设
+置 1000m3、263m3） 用于接收事故情况下的消
+防废水，同时可作为生产废水事故应急使用。 
+本次扩建后依托现有工程
+已有，不新增。 
+有厂区设置雨水截止阀， 并设置收集系统， 能
+够保证在事故状态下， 能够将雨水收集至事故
+池。 
+本次
+建后依托现有工程
+已有，不新增。 
+现有工程对危险品库、 化学品库地面已全部进
+行防渗处理，同时设置经过防渗处理的地沟、
+围堰。 
+本次扩建后依托现有工程
+已有，不新增。 
+现有工程设置人员防护设备， 如： 自备式呼吸
+器、面罩、防护服等，并设有安全淋浴和洗眼
+器 
+本次扩建后依托现有工程
+已有，不新增。 
+现有工程在危险品库设置应急活性炭吸附装
+置、抽风装置，抽风至楼顶排放（3 根 9m 排
+气筒）。 
+本次扩建后依托现有工程
+已有，不新增。 
+现有工程已设置有毒有害气体、 易燃气体泄漏
+探测装置、截止阀。 
+本次扩建后依托现有工 程
+已有，不新增。 
+现有工程已针对易燃易爆化学品设置 防爆措
+施。 
+本次扩建后依托现有工程
+已有，不新增。 
+现有厂区设置消防报警系统，包括感烟系统、
+应急疏散系统、 室内外消防装置系统、 排烟系
+统和应急照明及疏散指示系统。 
+本次扩建后依托现有工程
+已有，不新增。 
+ 
+华虹半导体（无锡）有限公司扩产项目扩产项目竣工环境保护验收监测报告表 
+第 11 页 / 共 214 页 
+表二（续） 
+2.2 生产设备： 
+表 2-2  全厂主要生产设备一览表 
+序
+号 名称 规格型号 
+设备数量（台/套） 
+环评 
+设计 
+实际 
+建设 
+变化 
+情况 
+1 背面减薄设备 DTGX 4 4 不变 
+2 背面金属溅射设备 Sigma 3 3 不变 
+3 背面真空贴膜机 RAD-25 series 2 2 不变 
+4 常压退火/氧化炉 INDY PLUS 24 24 不变 
+5 单片式刻蚀清洗机 DV series/Ultra-C/SP series 14 14 不变 
+6 氮化硅/二氧化硅/多晶硅沉积炉 FORMULA/INDY Plus 52 52 不变 
+7 氮化钽及铜金属溅射设备 Endura series 5 5 不变 
+8 等离子去胶机 Suprema 14 14 不变 
+9 等离子体边缘刻蚀机 Coronus 1 1 不变 
+10 等离
+体深沟槽刻蚀机 Syndion/Twin star 3 3 不变 
+11 等离子增强化学沉积机 SPEED/Ultima series 9 9 不变 
+12 低介电层/氧化层/应力氮化硅/先进图案化膜化/浅沟道化学沉积机 Producer series/Vector series 19 19 不变 
+13 多晶硅刻蚀机 Kiyo/Nanova/612C/DRIE/Flex 28 28 不变 
+14 二氧化硅湿法蚀刻机 FC3xxx series 6 6 不变 
+15 高电流离子注入机 SAION/VII
+ta HC/SHX 22 22 不变 
+16 高能量离子注入机 Purion/UHE 5 5 不变 
+17 高温退火炉 INDY PLUS/A302 29 29 不变 
+1 烘烤炉 INDY PLUS/A302 12 12 不变 
+19 光刻机 NXT/XT Series/S3xx series 17 17 不变 
+20 化学机械研磨机 Reflexion series/Universal 28 28 不变 
+21 激光刻号机 ILC3xxx 2 2 不变 
+22 激光退火设备 SLD series 2 
+ 不变 
+23 介质刻蚀机 VIGUS 4 4 不变 
+24 金属溅射沉积机 Endura series/EXITIN 6 6 不变 
+ 
+华虹半导体（无锡）有限公司扩产项目扩产项目竣工环境保护验收监测报告表 
+第 12 页 / 共 "
+"Q3-I-040","cited by a handoff keep row; cited by a handoff proposal","Q3","utilisation / NEW_ALL_SMIC / all_tools","SMIC consolidated monthly capacity, utilisation and capex, 3Q25-4Q25, and year-end capacity growth","Capacity 1,022,750 (3Q25), 1,058,750 (4Q25) k 8-in-eq wafers/month; year-end 2025 +111k vs end-2024; utilisation 95.8% (3Q25), 95.7% (4Q25), 85.5% (4Q24), 93.5% for 2025; capex 2,394.2m (3Q25), 2,407.5m (4Q25), 8.1bn for 2025","","","","8-inch-equivalent wafers per month; % ; USD","2025-12-31","Monthly capacity increased to 1,058,750 standard logic 8-inch equivalent wafers in 4Q25 from 1,022,750 standard logic 8-inch equivalent wafers in 3Q25. ... Utilization rate (2) 95.7% 95.8% 85.5%","Same. Capex 2025 total $8.1bn.","p.2 management comments; p.5 Capacity, Shipment and Utilization, Capex Summary","A","Series with I3-008 and I3-007: capacity 4Q23 805.5k -> 4Q25 1,058.75k (+31%) -> 2Q26 1,096.5k (+36% vs 4Q23); utilisation 76.8% (4Q23) -> 85.5% (4Q24) -> 95.7% (4Q25) -> 93.7% (2Q26). Capex 2023 7.47bn, 2025 8.1bn.","","S-7532da273f","SMIC Reports Unaudited Results for the Three Months Ended December 31, 2025","https://smic.cdn.shwebspace.com/uploads/698ad7da/ER_EN.pdf","raw/sources/S-7532da273f","build/source_text/S-7532da273f-042cd29bad-v3.txt","exact","research agent's saved excerpt"," 
+ 
+- 1 - 
+ 
+Hong Kong Exchanges and Clearing Limited and The Stock Exchange of Hong Kong Limited take no 
+responsibility for the contents of this announcement, make no representation as to its accuracy or 
+completeness and expressly disclaim any liability whatsoever for  any loss howsoever arising from or in 
+reliance upon the whole or any part of the contents of this document. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SEMICONDUCTOR MANUFACTURING INTERNATIONAL CORPORATION 
+中 芯 國 際 集 成 電 路 製 造 有 限 公 司*  
+(Incorporated in the Cayman Islands with limited liability) 
+(STOCK CODE: 00981) 
+ 
+SMIC REPORTS UNAUDITED RESULTS FOR THE THREE MONTHS ENDED DECEMBER 31, 2025 
+ 
+The consolidated financial information is prepared and presented in accordance with International 
+Financial Reporting Standards (“IFRSs”), unless otherwise stated below. 
+ 
+ Revenue was $ 2,488.7 million in 4Q25, compared to $2,381.8 million in 3Q25, and $ 2,207.3 
+million in 4Q24.  
+ 
+ Gross profit was $478.1 million in 4Q25, compared to $522.8 million in 3Q25, and $499.0 million in 
+4Q24.  
+ 
+ Gross margin was 19.2% in 4Q25, compared to 22.0% in 3Q25 and 22.6% in 4Q24. 
+ 
+ Unaudit"
+"Q4-2-044","cited by a handoff proposal","Q4","cluster_size / Ascend 910C (Atlas 900 A3 SuperPoD-class 'supernodes') / domestic","Greater Bay Area 'domestic-chip-trains-domestic-model' wan-ka cluster launched 2026-07-09: 30 Ascend 910C supernodes, 9,000 PFLOPS (FP16) unified pool, total investment ~RMB 5.5bn, built in 90 days; assigned to development of a fully domestic trillion-parameter foundation model","30","30.0","30.0","30.0","910C supernodes (x384 = 11,520 packages if each is a 384-NPU SuperPoD; derived)","2026-07-09","该集群总投资约55亿元，总计部署30个昇腾910C国产超节点，建成9000P（FP16）统一智算资源池，是大湾区规模领先的全国产万卡训练集群。","The cluster's total investment is about RMB 5.5bn; 30 Ascend 910C domestic supernodes in total; 9,000 PFLOPS (FP16) unified pool; the leading all-domestic 10k-card training cluster in the Greater Bay Area.","paragraph 2","B","30 x 384 = 11,520 910C packages (assuming 'supernode' = Atlas 900 A3 SuperPoD of 384 NPUs, R2-026). Check: 9,000 PFLOPS / 11,520 = 0.78 PFLOPS FP16 per package, consistent with the 910C dense BF16 figure Huawei uses (300 PF per 384, i.e. 0.78 PF each) -> arithmetic consistent. RMB 5.5bn / 11,520 = RMB 477k per package all-in (building, power, network).","","S-18b4f85bfe","大湾区首个“国芯训国模”万卡智算集群在韶关正式发布 (C114)","https://www.c114.com.cn/news/117/a1313669.html","raw/sources/S-18b4f85bfe","build/source_text/S-18b4f85bfe-1fc99b9791-v3.txt","exact","research agent's saved excerpt",""
+"Q4-3-041","cited by a handoff keep row","Q4","scarcity_keep / H100, A100 and other Nvidia AI GPUs (repair of banned parts) / smuggled","Reuters 2025-07-25: about a dozen boutique firms repair banned Nvidia AI chips, mainly H100 and A100; one firm repairs 'up to 500 Nvidia AI chips per month', with a test room for 256 servers; business began late 2024.","1500","1500.0","1500.0","18000.0","AI chips repaired per quarter: 1,500 for the one named firm (500/month x 3); 18,000 only if all twelve were its size (my assumption, not stated)","2025-07","which now repairs up to 500 Nvidia AI chips per month","(English original)","paras 2-4","C","500 x 3 = 1,500 chips per quarter for one firm at capacity ('up to'). 12 firms x 1,500 = 18,000 per quarter is a ceiling only under equal-size assumption. Against a smuggled stock of 452k to 660k (record), 18,000/quarter is 2.7%-4% of that stock per quarter, but repair throughput is a flow of faulty units, not a loss rate: it shows faulty chips are repaired rather than discarded.","","S-c73bc909a3","In China, repair demand for banned Nvidia AI chipsets booms (Reuters via BNN Bloomberg)","https://www.bnnbloomberg.ca/business/2025/07/25/in-china-repair-demand-for-banned-nvidia-ai-chipsets-booms/","raw/sources/S-c73bc909a3","build/source_text/S-c73bc909a3-882337fd3f-v3.txt","exact","archived source (live capture)","phics processing units (GPUs) that have somehow made their way to the country, as well as A100 GPUs and a range of other chips. Even before it was launched, the H100 was banned from sale in China in September 2022 by U.S. authorities keen to rein in Chinese technological development, particularly advances that its military could use. Its predecessor, the A100, was also banned at the same time after being on the market for over two years. “There is really significant repair demand,” said a co-owner of a firm that has been fixing Nvidia’s gaming GPUs for 15 years and began working on AI chips in late 2024. Business has been so good that the owners created a new company to handle those orders, which now repairs up to 500 Nvidia AI chips per month. Its facilities, as shown in social media advertising, include a room which can accommodate 256 servers, simulating customers’ data center environments to conduct testing and validate repairs. The rapid growth of the repair industry from late last year supports the view that there has been a significant amount of smuggling of Nvidia chipsets into China. Tenders have shown that the government and the military have made purchases of the U.S. firm’s banned AI chips. Concern about large-scale smuggling of high-end Nvidia products into China has prompted both Republican and Democratic lawmakers to introduce bills that would require the tracking of chipsets so that their location can be verified "
+"Q4-D-001","cited by a handoff proposal","Q4","stock_total","China's AI accelerator stock in H100e (shipped, no retirement except ~0.1-0.6% physical loss): in China at end-2025, mid-2026, end-2026 and 2027Q1; plus offshore rented","end-2025 2.30M; mid-2026 (rows to Aug) 2.91M; end-2026 4.14M; 2027Q1 in China 4.65M, all-in 6.32M (MC P50; central-row sums are ~7% lower: 2.14M end-2025, 2.71M mid-2026)","","","","H100e (Epoch 8-bit metric)","2027-03-31","","","","D","Sum over vintage rows of units x H100e per unit; MC with independent triangular draws (20,000) gives P10-P90; corner envelope sets every row low or high together. 2027Q1 adds one quarter of domestic output 0.30/0.36/0.50M H100e and non-fab (Q6 smuggled 0.03/0.09/0.24M + licensed 0.0015/0.009/0.021M per quarter), less one quarter of physical loss on the end-2026 stock. Offshore 1.0/1.64/2.34M: 1.37M at Oct 2026 (Q6-D-001) + 5/12 year of Q6 additions (0.3/0.65/1.3M a year), low lowered to 1.0M for uncertain tenant attribution (D). Composition end-2026: domestic 61%, smuggled 27%, licensed 12%; vintages 2026 44%, 2025 36%, 2024 15%, 2023 4%, <=2022 1%.","Q4-1-001;Q4-4-001;Q4-4-036;Q6-D-001","L-854e32598c","Verifier derivation (work/scripts/V_build_stock.py; vintage_stock.csv)","research/Q4/vintage_stock.csv","research/Q4/vintage_stock.csv","","","",""
+"Q4-D-006","cited by a handoff proposal","Q4","ascend_output","Domestic AI chip output per quarter at 2027Q1 (all vendors), H100e","0.36M","","","","H100e per quarter","2027-03-31","","","","C","Low = B9b's 0.30M. Central: Epoch 2026 H2 Ascend 934k units x ~0.6 = 0.28M/q Huawei + Cambricon/others ~0.06M/q, rising into 2027. High: Goldman's 4.8M domestic units in 2027 x ~0.45 H100e / 4 = ~0.54M/q, trimmed to 0.50. The model computes its own t=0 output; this sets the ratio only.","Q4-1-005;Q4-1-038","L-854e32598c","Verifier derivation","research/Q4/vintage_stock.csv","research/Q4/vintage_stock.csv","","","",""
+"Q5-R1-003","cited by a handoff proposal","Q5","fold event / E01","Commerce announces superseding settlement; path to lift denial order (limited service authorisations granted at once)","2018-06-07","","","","date","2018-06-07","On June 7, 2018, the US Department of Commerce announced that Zhongxing Telecommunications Equipment Corporation (“ZTE Corporation”) and ZTE Kangxun Telecommunications Ltd. (“ZTE Kangxun” and, collectively with ZTE Corporation, “ZTE”) had agreed to additional penalties and compliance measures to secure their removal from the Bureau of Industry and Security (“BIS”) Denied Persons List and regain access to US products and components.","","","C","","","S-cd4c620769","Commerce Department Reaches New Settlement with China’s ZTE to Suspend Denial Order (Baker McKenzie)","https://sanctionsnews.bakermckenzie.com/commerce-department-reaches-new-settlement-with-chinas-zte-to-suspend-denial-order/","raw/sources/S-cd4c620769","build/source_text/S-cd4c620769-628d415bd1-v3.txt","normalised","archived source (live capture)","s Imposed Sanctions 
+ Russian Imposed Sanctions 
+ UN Imposed Sanctions 
+ Other Sanctions Regimes 
+ 
+ 
+ Sanctions Targets 
+ 
+ Sanctions Targeting Crimea 
+ Sanctions Targeting Cuba 
+ Sanctions Targeting Iran 
+ Sanctions Targeting North Korea 
+ Sanctions Targeting Syria 
+ Sanctions Targeting Russia 
+ Sanctions Targeting China 
+ Sanctions Targeting Venezuela 
+ Sanctions Targeting Turkey 
+ Sanctions Targeting Myanmar 
+ 
+ 
+ Export Controls 
+ 
+ US Export Controls 
+ UK Export Controls 
+ EU Export Controls 
+ Chinese Export Controls 
+ 
+ 
+ Restricted Parties List 
+ Antiboycott 
+ Foreign Investment Review 
+ BIS 
+ OFAC 
+ DDTC 
+ Civil Monetary Penalties 
+ Intellectual Property & Data Measures 
+ EU Related Items and Policy 
+ UK Related Items and Policy 
+ US Related Items and Policy 
+ 
+ 
+ Resources 
+ Subscribe 
+ 
+ 
+ 
+ 
+ Search for: 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+				Commerce Department Reaches New Settlement with China’s ZTE to Suspend Denial Order			 
+ June 7, 2018 
+ By   Bart M. McMillan (US)  and  Joseph Schoorl 
+ 
+ 3 Mins Read 
+ 
+ 
+ 
+ 
+ 
+ 
+ Share 
+ 
+ 
+ 
+ Share on Facebook 
+ 
+ 
+ 
+ Share on Twitter 
+ 
+ 
+ 
+ Email 
+ 
+ 
+ 
+ 
+ 
+ On June 7, 2018, the US Department of Commerce  announced  that Zhongxing Telecommunications Equipment Corporation (“ZTE Corporation”) and ZTE Kangxun Telecommunications Ltd. (“ZTE Kangxun” and, collectively with ZTE Corporation, “ZTE”) had agreed to additional penalties and compliance measures to secure their removal from the Bureau of Industry and Security (“BIS”) Denied Persons List and regain access to US products and components. The new agreement imposes significant additional fines on ZTE, requires the company to carry out management changes, and institutes strict compliance requirements.  Importantly, ZTE has not yet been removed from the Denied Persons List and remains subject t"
+"Q5-R1-045","cited by a handoff keep row","Q5","ally follow / E26","Dutch order suspended 46 days after Chinese export ban (4 Oct -> 19 Nov 2025), 18 days after MOFCOM exemption (1 Nov), 9 days after US affiliates-rule suspension took legal effect (10 Nov)","2025-11-19","","","","date","2025-11-19","Order suspended (not revoked); minister keeps the option to reinstate","","","B","","","L-8062e55891","B19_episodes.csv row ""Nexperia Goods Availability Act order"" (prior work)","file:///mnt/user-data/uploads/MATCH/sourcing/B19_episodes.csv","sourcing/B19_episodes.csv","","not checkable","none",""
+"Q5-R1-046","cited by a handoff keep row; cited by a handoff proposal","Q5","non-fold / E27","Japan: no easing of export controls or Taiwan remarks 11 months after Takaichi remark (7 Nov 2025); Chinese pressure 14 Nov 2025 - 8 Sep 2026","2025-11-07","","","","date","2026-10-15","None on substance. Rhetoric only","","","B","","","L-8062e55891","B19_episodes.csv row ""Takaichi Taiwan remarks"" (prior work)","file:///mnt/user-data/uploads/MATCH/sourcing/B19_episodes.csv","sourcing/B19_episodes.csv","","not checkable","none",""
+"Q5-R1-047","cited by a handoff keep row","Q5","non-fold / E28","Japan July 2023 METI controls (23 items, effective 23 Jul 2023): no easing; Chinese pressure date 3 Jul 2023 (Ga/Ge announcement)","2023-07-23","","","","date","2023-07-23","MOFCOM warnings; gallium and germanium licensing (global, 1 Aug 2023)","","","A","","","L-8062e55891","B19_episodes.csv row ""Japan July 2023 SME controls"" (prior work)","file:///mnt/user-data/uploads/MATCH/sourcing/B19_episodes.csv","sourcing/B19_episodes.csv","","not checkable","none",""
+"Q5-R1-048","cited by a handoff keep row","Q5","non-fold / E29","Dutch Sept 2023 and Sept 2024 SME controls: no easing; Chinese protests only; licensed case by case; servicing never refused","2023-09-01; 2024-09-07","","","","date","2024-09-07","Chinese protests; no Netherlands-targeted measure found","","","A","","","L-8062e55891","B19_episodes.csv row ""Dutch Sept 2023 and Sept 2024 SME controls"" (prior work)","file:///mnt/user-data/uploads/MATCH/sourcing/B19_episodes.csv","sourcing/B19_episodes.csv","","not checkable","none",""
+"Q5-R3-026","cited by a handoff proposal","Q5","revenue exposure / tel-china-share","Tokyo Electron net sales to China as share of total, FY2024-FY2026 (company-wide) and FY2022-FY2023 (SPE division only); FYE 31 March","0.341","0.23","0.341","0.444","share of net sales, FY2026 (Apr 2025-Mar 2026) (range = FY2022-FY2026)","2026-04-30","China   259.1   277.0   233.9   279.4   224.6   212.1   254.1   175.5   190.7","","p.5 (FY26 deck); FY24 deck p.7 https://www.tel.com/ir/library/report/ll4pka00000000l9-att/fy24q4presentations-e.pdf; FY23 deck p.31 https://www.tel.com/ir/library/report/a4fd9v000000004h-att/fy23q4presentations-e.pdf","A","FY2026: China 212.1+254.1+175.5+190.7 = 832.4 bn yen / net sales 549.5+630.0+552.0+711.8 = 2,443.3 (reported 2,443.5) = 34.1%. FY2025: 277.0+233.9+279.4+224.6 = 1,014.9 / (555.0+566.5+654.5+655.4 = 2,431.4; reported 2,431.5) = 41.7%. FY2024: 813.3 bn yen = 44.4% (stated in deck). Last quarter FY26Q4: 190.7/711.8 = 26.8%. FY2022 and FY2023 are SPE division only (deck p.31): FY22 China 153.6+108.8+132.2+118.8 = 513.4 / SPE 437.9+467.8+488.8+549.2 = 1,943.7 = 26.4%; FY23 China 94.0+168.6+102.7+131.2 = 496.5 / SPE 464.0+689.0+458.8+543.3 = 2,155.1 = 23.0%. Company-wide FY22/FY23 shares not extracted.","","S-e5734cc453","Tokyo Electron FY2026 Q4 earnings presentation (30 Apr 2026), FY2024 Q4 presentation, FY2023 Q4 presentation","https://www.tel.com/ir/library/report/pjuomj00000000tf-att/fy26q4presentations-e.pdf","raw/sources/S-e5734cc453","build/source_text/S-e5734cc453-b0dd6b1284-v3.txt","normalised","archived source (live capture)","20.3%
+19.0%
+20.3%
+ 22.0%
+15.0%
+12.2%
+14.1%
+17.5%
+ 22.4%
+16.1%
+21.1%
+27.1%
+24.3%
+5.1%
+ 2.8%
+ 4.2%
+2.4%
+ 3.1%
+2.6%
+1.7%
+2.3%
+4.2%
+8.8%
+ 10.6%
+ 14.1%
+8.8%
+ 7.1%
+7.9%
+6.1%
+5.1%
+8.0%
+10.4%
+ 7.0%
+ 9.3%
+6.9%
+ 8.1%
+11.7%
+8.4%
+7.1%
+11.6%
+547.2 555.0 566.5
+654.5 655.4
+549.5
+630.0
+552.0
+711.8
+0
+100
+200
+300
+400
+500
+600
+700
+4Q 1Q 2Q 3Q 4Q 1Q 2Q 3Q 4QFY2024 FY2025 FY2026
+Q4 Q1 Q2 Q3 Q4 Q1 Q2 Q3 Q4
+Japan 56.7 38.5 52.6 45.3 53.4 64.3 52.9 39.3 82.8
+North America 48.3 59.0 79.9 57.7 46.2 43.4 38.4 27.8 56.7
+Europe 28.1 15.5 23.8 15.7 20.3 14.0 10.8 12.7 29.7
+South Korea 82.0 67.8 79.5 114.5 147.0 88.3 132.5 149.7 173.1
+Taiwan 55.2 80.0 75.3 119.3 135.8 111.5 119.7 111.9 156.5
+Southeast Asia, Others 17.5 17.0 21.2 22.3 27.8 15.6 21.3 34.8 22.1
+China 259.1 277.0 233.9 279.4 224.6 212.1 254.1 175.5 190.7
+Japan
+North America
+South Korea
+Europe
+Taiwan
+China
+Southeast Asia, 
+Others
+（Billion yen）
+Investor Relations / April 30, 2026 6
+Financial Summary
+FY2025 FY2026
+FY2026
+vs
+FY2025
+Reference:
+FY2026 estimates 
+announced on 
+February 6, 2026
+Net sales 2,431.5 2,443.5 +0.5% 2,410.0
+Gross profit 1,146.2 1,107.8 -3.4% 1,092.0
+Gross profit margin 47.1% 45.3% -1.8pts 45.3%
+SG&A expenses 448.9 482.9 +7.6% 499.0
+Operating income 697.3 624.9 -10.4% 593.0
+Operating margin 28.7% 25.6% -3.1pts 24.6%
+Income before income taxes 706.1 748.1 +6.0% 714.0
+Net income attributable to 
+owners of parent 544.1 574.4 +5.6% 550.0
+EPS (Yen) 1,182.40 1,254.57 +6.1% 1,200.05
+R&D expens"
+"Q5-R3-027","cited by a handoff proposal","Q5","lobbying / ld2-match-toolmakers","LD-2 filings naming MATCH Act (H.R. 8170 / S. 4281) in 2026: AMAT (Q2, $680k total expenses), ASML US (Q1 $600k; Q2 $600k+$70k), KLA (Q1 $60k), Micron (Q2 $30k), Carl Zeiss (Q2), ASM America (Q2), ACM Research (Q2); Lam Research and Tokyo Electron not returned","54","","54.0","","filings (2026 Q1-Q2 LD-2) naming MATCH among ~34 clients","2026-07-20","China trade policy, multi-lateral agreements (no legislation); trade enforcement cases (no legislation); export control policy (MATCH Act); tariffs; outbound investment","","Applied Materials Q2 2026 LD-2, lobbying_activities[].description; other uuids in sources/ld2_match_filings_20261015.txt","C","Count of filings after filtering API results for text ""MATCH Act|Multilateral Alignment|S. 4281|H.R. 8170"". Expenses are total for each quarterly report, not MATCH-specific. LD-2 lists issues lobbied, not positions.","","S-55a4f4aa69","LDA.gov public filings API (LD-2 quarterly reports, 2026 Q1 and Q2)","https://lda.gov/api/v1/filings/87431f84-ee8c-470a-b94b-5b5ee39b0ef3/","raw/sources/S-55a4f4aa69","build/source_text/S-55a4f4aa69-4ee3805330-v3.txt","exact","archived source (live capture)","_display"": null
+                    },
+                    ""covered_position"": null,
+                    ""new"": false
+                }
+            ],
+            ""government_entities"": [
+                {
+                    ""id"": 2,
+                    ""name"": ""HOUSE OF REPRESENTATIVES""
+                },
+                {
+                    ""id"": 1,
+                    ""name"": ""SENATE""
+                },
+                {
+                    ""id"": 41,
+                    ""name"": ""Treasury, Dept of""
+                }
+            ]
+        },
+        {
+            ""general_issue_code"": ""TRD"",
+            ""general_issue_code_display"": ""Trade (domestic/foreign)"",
+            ""description"": ""China trade policy, multi-lateral agreements (no legislation); trade enforcement cases (no legislation); export control policy (MATCH Act); tariffs; outbound investment"",
+            ""foreign_entity_issues"": """",
+            ""lobbyists"": [
+                {
+                    ""lobbyist"": {
+                        ""id"": 109043,
+                        ""prefix"": null,
+                        ""prefix_display"": null,
+                        ""first_name"": ""KAROLINA"",
+                        ""nickname"": null,
+                        ""middle_name"": null,
+                        ""last_name"": ""FILIPIAK"",
+                        ""suffix"": null,
+                        ""suffix_display"": null
+                    },
+                    ""covered_position"": null,
+                    ""new"": false
+                },
+                {
+                    ""lobbyist"": {
+     "
+"Q6-2-033","cited by a handoff proposal","Q6","beijing_policy / licensed","CAC order (reported 17 Sep 2025) to ByteDance, Alibaba and others to end testing and cancel orders of Nvidia's RTX Pro 6000D; 'several companies had indicated they would order tens of thousands'; stronger than earlier H20 guidance","","","","","orders cancelled: 'tens of thousands' of units indicated, no firm figure","2025-09-17","The Cyberspace Administration of China (CAC) directed companies including ByteDance and Alibaba this week to terminate their testing and orders of the RTX Pro 6000D, the report said, citing three people with knowledge of the matter.","","paras 1-3","C","","","S-2066500f80","China tells tech firms to stop buying Nvidia's AI chips, FT reports (Reuters via The Standard HK)","https://www.thestandard.com.hk/innovation/article/311827/China-tells-tech-firms-to-stop-buying-Nvidias-AI-chips-FT-reports","raw/sources/S-2066500f80","build/source_text/S-2066500f80-0206fd53fb-v3.txt","exact","archived source (live capture)","nternet regulator has ordered top technology firms to halt purchases of Nvidia artificial intelligence chips and cancel existing orders as part of a broader push to cut reliance on US technology, the Financial Times reported on Wednesday. ADVERTISEMENT SCROLL TO CONTINUE WITH CONTENT Shares of the US company were down 1 percent in premarket trading. Successive US administrations have restricted China's access to advanced chips, prompting Beijing to press domestic firms to turn away from American suppliers, hitting industry leaders like Nvidia. The move comes days after China accused the company of violating its anti-monopoly law, marking the latest flare-up in the trade war with Washington. The Cyberspace Administration of China (CAC) directed companies including ByteDance and Alibaba this week to terminate their testing and orders of the RTX Pro 6000D, the report said, citing three people with knowledge of the matter. The fresh ban is stronger than the earlier guidance from regulators that focused on the H20, the previous version of Nvidia's China-tailored AI chip, the report said. Nvidia, Alibaba and Bytedance did not immediately respond to Reuters requests for comment. Nvidia's RTX6000D, its newest artificial intelligence chip tailored for the Chinese market, has seen only lukewarm demand with some major tech firms opting not to place order, Reuters first reported earlier this week. Several companies had indicated they would order tens of thousands of the RTX Pro 6000D and had started testing and verification work with Nvidia's server suppliers before telling them to stop the work after receiving the C"
+"W1-145","cited by a handoff proposal","Q1","whole tool","NXT:2000i spec and sensor/stage hardware changes","2.5 nm cross-matching on-product overlay; ORION alignment sensor; UVLS-2 level sensor; improved wafer table flatness, endurance and clamping","2.5","","2.5","nm","undated; retrieved 2026-10-14 (launched 2018)","The NXT:2000i can achieve a 2.5 nm cross-matching on-product overlay.","","product page","A","","","S-3e16f12329","ASML TWINSCAN NXT:2000i product page","https://www.asml.com/en/products/duv-lithography-systems/twinscan-nxt2000i","raw/sources/S-3e16f12329","build/source_text/S-3e16f12329-f51faf8f5e-v3.txt","exact","archived source (live capture)","afer processing time and reduce lot overhead for specific use cases.    The system has shown the fastest ramp-to-maturity ever, getting to a reliability of 150 hours in just 2 months (compared to 6 months in the previous generation). 02. Optics The TWINSCAN NXT:2000i includes a 1.35 NA 193 nm catadioptric projection lens that can achieve production resolutions down to 40 nm (C-quad) and 38 nm (dipole) and an in-line design supporting full 26 x 33 mm field size, 4X reduction and reticle compatibility with existing designs.   The FlexRay Prepared Illuminator extends the range of conventional and off-axis illumination to enable advanced pupil shaping for low-k1 imaging. 03. Imaging performance The NXT:2000i can achieve a 2.5 nm cross-matching on-product overlay. The new ORION alignment sensor offers more accurate alignment measurements and enhanced process robustness for better overlay performance.   In addition, the new ultraviolet level sensor mark 2 (UVLS-2) provides even more accurate leveling measurements that improve imaging performance.   Finally, improvements to the wafer table flatness, endurance and clamping mechanism enhance the system’s matching to EUV. Related content TWINSCAN NXT:1980Di The TWINSCAN NXT:1980Di delivers high productivity and reliability for volume production at advanced nodes with a global system uptime of >97%. Technology Learn about the technology behind our lithography, metrology and inspection, and software solutio"

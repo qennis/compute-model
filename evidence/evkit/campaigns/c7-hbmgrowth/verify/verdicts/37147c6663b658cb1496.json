@@ -1,0 +1,17 @@
+{
+ "packet_id": "37147c6663b658cb1496",
+ "packet_sha": "37147c6663b658cb1496",
+ "status": "needs-human",
+ "grade": "C",
+ "primary": false,
+ "mapping_expr": "x",
+ "mapped_low": null,
+ "mapped_high": 0.375,
+ "matched_independent_copy": false,
+ "kind": "upper_bound",
+ "notes": "hbm.growth_q (model/china.py, growth_basis total, FIX-050; configs/toy.yaml): the HBM chain's total capacity growth a quarter, which the model itself reads as CXMT's HBM wafer starts (Q7-A-094), applied as (1+g)^t from the run start 2027Q1; under growth_phase two (default) it is the rate up to conv.growth_break_yr, after which the rate is g x conv.growth_late_share (a share that flattens growth, i.e. <= 1). Bernoulli: with r = x2/x1 over n quarters, (1+g)^n >= 1+ng gives g <= (r-1)/n and (1+g)^-n >= 1-ng gives g >= (1-1/r)/n; formula and inputs checked against the quote; mapping is the identity (increasing). Quote exact in capture C-b231e828ac5e011a (Wayback copy, 16 Jan 2026, of an anonymous Substack post of 13 Jul 2025): 'According to Morgan Stanley, CXMT's HBM production capacity will reach approximately 10,000 wpm by the end of 2026 and expand to 40,000 wpm by the end of 2028.' Context: a 2025 forecast, older than SemiAnalysis's and lower in level; the post frames it as a growth target. Population CXMT only; unit wafers a month (HBM production capacity; the same kind of quantity as the model's reading). Grade C: an unsigned blog's relay of a Morgan Stanley report (likely itself via press; date and method unstated); MS original not openable. Independent of SemiAnalysis and CGSI. End-2026 -> end-2028 (10,000 -> 40,000, n = 24 months / 3 = 8): g <= 30000/10000/8 = 0.375, compound 0.189. Needs-human: the span covers 2027 and 2028; under growth_phase two, if conv.growth_break_yr falls before end-2028, the path's average rate is below g and this is no upper bound on hbm.growth_q. The lead decides with the break year; if >= 2029 accept as upper_bound grade C (it is very loose anyway).",
+ "independence_key": "Morgan Stanley research report on CXMT HBM (c. 2025), relayed by Global Semi Research Substack",
+ "source_title": "Breaking Into China's CXMT: HBM Roadmap, Technology, and Market Strategy (Global Semi Research, Wayback copy 2026-01-16)",
+ "source_date": "2025-07-13",
+ "better_original": ""
+}

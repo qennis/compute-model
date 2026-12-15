@@ -1,0 +1,16 @@
+# Japan eases alone under retaliation
+id: match_jpsolo
+kind: policy
+label: mirror, fade, Japan eases alone under retaliation; no reallocation
+status: example
+sources:
+- D114
+base: match_s4281
+hits:
+  china:
+    ease_q:JP: allyfold.JP.solo_lag_q
+    ease_u:JP: allyfold.JP.solo_u
+    ease_prob:JP: allyfold.JP.solo_prob
+    ease_goods:JP: allyfold.JP.solo_relief_goods
+    ease_service:JP: allyfold.JP.solo_relief_service
+note: Migrated from configs/toy.yaml phase6.allied['M-JPsolo'] (lane A1, D-RS-A1-01). Japan eases alone under retaliation.

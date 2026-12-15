@@ -1,0 +1,11 @@
+# S0q_squeezed, contract variant Tcinf (the allocation stage-1 period; D-RS-A2-03).
+id: rv2_S0q_squeezed_Tcinf
+kind: retaliation
+label: "every legal text renewed, licence squeeze (S0q); pro rata throughout (Tcinf)"
+status: example
+base: rv2_S0q_squeezed
+sources: [D-RS-A2-03]
+hits:
+  west_econ:
+    rows:
+      contract: we.contract.Tcinf

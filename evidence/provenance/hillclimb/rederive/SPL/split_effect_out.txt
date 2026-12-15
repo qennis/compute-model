@@ -1,0 +1,13 @@
+256 draws, seed 11; h = fleet.logic.ai_hbm_share drawn: p5 0.376, median 0.502, p95 0.604
+scenario | quarter | China's delay, pooled median | split median | split - pooled: p5 | median | mean | p95 | max | share of draws > 0.05 months
+M | 16 | 7.829 | 8.985 | 0.256 | 0.917 | 1.029 | 2.135 | 5.470 | 0.980
+M | 8 | 0.666 | 0.881 | 0.000 | 0.129 | 0.206 | 0.701 | 1.383 | 0.621
+M-mix | 16 | 0.759 | 0.838 | 0.000 | 0.000 | 0.146 | 0.720 | 3.470 | 0.344
+M-mix | 8 | 0.065 | 0.068 | 0.000 | 0.000 | 0.006 | 0.059 | 0.186 | 0.066
+M-full | 16 | 0.004 | 0.005 | 0.000 | 0.000 | 0.012 | 0.000 | 1.932 | 0.016
+M-full | 8 | -0.005 | -0.005 | 0.000 | 0.000 | 0.000 | 0.000 | 0.002 | 0.000
+scenario | the AI subfleet's scanner fade loss at 16 quarters, pooled median | split median | split - pooled median | p95
+M | 0.282 | 0.335 | 0.049 | 0.103
+M-mix | 0.255 | 0.324 | 0.063 | 0.119
+M-full | 0.253 | 0.319 | 0.065 | 0.119
+M relative delay (China less the West) at 16 quarters: pooled median 7.564, split median 8.745, split - pooled median 0.917, p95 2.135

@@ -1,0 +1,54 @@
+input,class,magnet_pool_role,stockpile_eligible,west_input,note
+antimony,material,none,y,,
+backend,manufactured,none,n,,back-end assembly and test (a service bought by the chip firms); China share rc.backend.dc_chips_china_share
+ccl,manufactured,none,n,electronics,
+ceria,material,none,n,,
+chiller,capital,none,n,chiller,capital good: priced as delayed investment only (no end-use rows)
+chips,manufactured,none,n,,other chips made in China (TAI (d))
+compound_wafers,manufactured,none,n,inp,InP and GaAs substrates; TAI's "InP"
+fluorspar,material,none,n,,
+fused_quartz,manufactured,none,n,,
+gallium,material,none,y,gallium,
+genset,capital,none,n,genset,capital good: priced as delayed investment only (no end-use rows)
+germanium,material,none,y,germanium,
+glass_fabric,manufactured,none,n,electronics,
+graphite_natural,material,none,y,,
+graphite_synthetic,material,none,y,,
+hf,material,none,n,hf,
+hv_cable,capital,none,n,hvcable,capital good: priced as delayed investment only (no end-use rows)
+indium,material,none,y,,
+lasers,manufactured,none,n,,
+legacy_chips,manufactured,none,n,,legacy chips (discretes)
+magnet,manufactured,magnet,n,nd_magnet,imported NdFeB magnets: priced only through the country's magnet pool
+memory,manufactured,none,n,,memory made in China (TAI (d)); China share rc.share.memory
+mlcc,manufactured,none,n,electronics,
+neon,material,none,n,,
+optics,manufactured,none,n,optics_parts,
+optics_module,manufactured,none,n,optics_module,
+pcb,manufactured,none,n,ai_board,
+phosphoric_acid,material,none,n,,
+power_supply,manufactured,none,n,electronics,
+re_dy,material,element,y,dy_magnet,
+re_er,material,none,y,,
+re_eu,material,none,y,,
+re_gd,material,element,y,,
+re_ho,material,none,y,,
+re_lu,material,none,y,,
+re_sc,material,none,y,,
+re_sm,material,none,y,,SmCo magnets are an ordinary end-use category (not the NdFeB pool)
+re_tb,material,element,y,dy_magnet,
+re_tm,material,none,y,,
+re_yb,material,none,y,,
+si_wafer,manufactured,none,n,,
+storage_cell,capital,none,n,battery,capital good: priced as delayed investment only (no end-use rows)
+switchgear,capital,none,n,switchgear,capital good: priced as delayed investment only (no end-use rows)
+tantalum,material,none,y,,
+tool_parts,manufactured,none,n,,the toolmakers' parts: end-use rows and the RC4 firm line
+transformer,capital,none,n,transformer,capital good: priced as delayed investment only (no end-use rows)
+tungsten,material,none,y,tungsten,
+turbine_parts,manufactured,none,n,gtpart,also sets the shortfall of the capital good turbine (the turbine makers' loss)
+vacuum_pumps,manufactured,none,n,,
+wf6,material,none,n,,
+yttrium,material,none,y,yttrium,
+turbine,capital,none,n,,capital good without its own supply rows: its shortfall share is min(1; k x shortfall) of turbine_parts in the country
+tool,firm,none,n,,the five toolmakers (rc.tool.*): firm lines; the capital good tool's shortfall is the share of the year's tool deliveries not made

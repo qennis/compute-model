@@ -1,0 +1,17 @@
+# FY27 NDAA Sec. 10323, named state "servicing under a presumption of denial" (D-RS-FIX237-02): the text requires only a servicing
+# licence ((k)(7), pp. 3885-3886; (c)(1)(B), (c)(2)(B)(ii)), but BIS may write a presumption of denial into its rule (as July SA 6691
+# (i)(7) did by statute). The old central: the US lever's servicing denied in full (service:US 1.0, as match_s4281) and the allies'
+# reached servicing denied in full (no case-by-case factor).
+id: match_ndaa10323_svcpod
+kind: policy
+label: "FY27 NDAA Sec. 10323 with servicing under a presumption of denial (BIS's rule, not the text)"
+status: example
+sources: [D-RS-FIX237-02]
+base: match_ndaa10323
+hits:
+  china:
+    service:US: {value: 1.0, source: D-RS-FIX237-02}
+    service_cbc:NL: null
+    service_cbc:JP: null
+    service_cbc:KR: null
+    service_cbc:SG: null

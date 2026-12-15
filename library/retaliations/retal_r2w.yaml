@@ -1,0 +1,16 @@
+# Months model (configs/toy.yaml phase2 / phase4-6 R2w): a package the size of the historical ones (the six licensed minerals and cells).
+id: retal_r2w
+kind: retaliation
+label: "embargo of a historical-size package (R2-wide)"
+status: example
+sources: [retal.R2.depth, D094, D-RS-A2-01]
+hits:
+  west:
+    dy_magnet: retal.R2.depth
+    gallium: retal.R2.depth
+    germanium: retal.R2.depth
+    tungsten: retal.R2.depth
+    inp: retal.R2.depth
+    faraday: retal.R2.depth
+    battery: retal.R2.depth
+    cascade: retal.cascade

@@ -1,0 +1,40 @@
+# Block LU (notes 023/024/027/072/073): configs/toy.yaml additions, for the lead to paste after model_patch.diff is applied and the rows
+# of harvest_leak_units.csv are registered. Three pieces. Line numbers are those of HEAD 59cbb29 (the working tree's are within a few
+# lines; another agent was editing the file): find the anchor lines, not the numbers.
+
+# --- piece 1: in the `model:` block, directly after `ca_layer: own` (HEAD line 541) and its comment, before the leak_runoff comment ---
+  # Block LU (notes 023/027; model/cert.py): the basis of the rows set on the Dutch 1980i licensing record (China-reported Dutch-origin
+  # lithography imports after the licence requirement of 7 Sep 2024). value (default): ally.leakage_ca.NL and ally.leak_floor_cb.NL as
+  # registered. units (variant leak_units): <row>.leak_units in their place (C-A's own NL row, which KR and SG follow; the C-B floor row),
+  # each drawn at its value row's quantile (core.tied_rows).
+  leak_rows: value
+  # Block LU (notes 024/072/073; the review's ADJ-06): on the C-B route, once the grandfather window has run off, a lasting floor on the
+  # share of an allied lever's cut that still reaches China: the case where the ally licenses case by case under the US-required rule.
+  # Rows: NL ally.leak_floor_cb.NL (the 1980i record), JP ally.leak_floor_cb.JP (Japan's own record), KR and SG a copy of NL's (as
+  # C-A's own rows); none for JPX. "off" (default): no floor (full bite after the window; numbers unchanged). "on": a reported state
+  # (variants cb_leak_floor*), never a default without Quinn's decision. scope: all (every lever above) or NL. cover: tools (tool
+  # deliveries only; parts and servicing keep their class rows under ally_leak_scope part) or all (parts and servicing licensed too,
+  # floored from the lever's start: Dutch-style licensing of everything, B17-031-g1; the C-B analogue of C-A own).
+  imposed_leak_floor: "off"
+  imposed_leak_floor_scope: all
+  imposed_leak_floor_cover: tools
+
+# --- piece 2: in the `variants:` block, directly after `cert_CA_mirror: {...}` (HEAD line 1123) ---
+  leak_units: {leak_rows: units}                                                     # LU (023): the 1980i record's rows on units
+  ca_own_leak_units: {cert_scenario: {NL: C-A, JP: C-A, rest: as_NL}, ca_layer: own, leak_rows: units}   # LU (023): where leak_units moves anything
+  cb_leak_floor: {imposed_leak_floor: "on"}                                          # LU (024): C-B floor, tools, value, scope all
+  cb_leak_floor_units: {imposed_leak_floor: "on", leak_rows: units}                  # LU (024): the same on units
+  cb_leak_floor_nl: {imposed_leak_floor: "on", imposed_leak_floor_scope: NL}          # LU (072): the Dutch lever only
+  cb_leak_floor_units_nl: {imposed_leak_floor: "on", leak_rows: units, imposed_leak_floor_scope: NL}
+  cb_leak_floor_all: {imposed_leak_floor: "on", imposed_leak_floor_cover: all}        # LU (073): tools, parts and servicing
+  cb_leak_floor_all_units: {imposed_leak_floor: "on", imposed_leak_floor_cover: all, leak_rows: units}
+  cb_leak_floor_all_nl: {imposed_leak_floor: "on", imposed_leak_floor_cover: all, imposed_leak_floor_scope: NL}
+  cb_leak_floor_all_units_nl: {imposed_leak_floor: "on", imposed_leak_floor_cover: all, leak_rows: units, imposed_leak_floor_scope: NL}
+
+# --- piece 3: in `stochastic.common.ally.up` (HEAD line 2281), after "ally.leakage_ca.*": the floor rows move with the ally's other
+#     leakage and timing rows (the .leak_units twins are tied to their value rows in core.tied_rows, so the group adds nothing for them)
+           "ally.leakage_ca.*", "ally.leak_floor_cb.*"]
+
+# None of these is in the robustness set (phase6.specs): reported states, as main's notes ask. On main's article basis
+# (ndaa_text_measures: C-B-fast, ca_layer mirror; C-B-slow via cert_CBslow) `leak_units` alone moves nothing (0.0 on every draw in
+# the 50-draw smoke test): C-A's own row is read only under cert_scenario C-A with ca_layer own.

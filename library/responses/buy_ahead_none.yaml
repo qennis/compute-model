@@ -1,0 +1,9 @@
+# D-RS-A3-03: no buying ahead (surge and pullforward off): the rule before D-HC-49. Today: the variant `no_stockpile`
+# (a p6robust spec). The off-switch of the default response, so a grid row can show what buying ahead is worth per draw.
+id: buy_ahead_none
+kind: response
+label: "No buying ahead (no surge, no pull-forward)"
+status: example
+sources: [D253, D-HC-49]
+hits: {}
+model_flags: {surge: false, pullforward: false}

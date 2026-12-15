@@ -1,0 +1,12 @@
+param_id,status,why,before,after
+nonfab.stockpile.end_yr,not applied: verdict reject,"Superseded. The row is no longer adopt_claim of B9b-006-g1 (the proposal's ""current_method"" is stale): block ASC's verifier re-based it as bounding/covers_evidence on RASC-024, RASC-036 and 13 more RASC rows, values 2025.9|2026.5|2027.5 (applied; derivations.csv checked). Replacing that with a judgement citing one B relay (RMISS-003, a qualitative teardown finding with no date) and one C relay (RMISS-004, not independent of SemiAnalysis, which ASC already covers) would weaken the derivation. Definition fit of the two claims is right (model/china.py:1443 masks the stockpile stream by grid.year < end_yr), so the lead may append RMISS-003/RMISS-004 to the ASC derivation's evidence_ids as context, but nothing in them changes values or ends.",,
+nonfab.stockpile.share,not applied: verdict reject,"No change to apply; the proposal's derivation columns are stale. It writes transformation/adopt_claim of B9b-005-c1 as current and proposed, but ASC's verifier already re-based the row to judgement on RASC-023/025/030/036/035/001, Q4-4-047, B9b-005-c1 (applied). Applying this ""keep"" mechanically would regress that. Values 0|0.1|0.5 stand; the flag for VOL (2026 shipments include TSMC-bank packages) is sound and is carried by the conv.output_mh100e_q row below.",,
+mem.import_stock_q,not applied: verdict reject,"No change to apply; derivation columns stale. The proposal writes transformation/adopt_range of B6-007 as current and proposed; the row is now a judgement citing B6-007, B9b-005-c1 and twelve RHBM2 rows (applied, derivations.csv). Values 0|0.1|0.7 stand. RMISS-010/011 (Samsung HBM revenue share from China, 20-30% in 2024) are correctly kept out of covers; the lead may add them to evidence_ids as context.",,
+hbm.bond.share_kr,applied,keep,0.1|0.4|0.85,0.1|0.4|0.85
+hbm.headroom,applied,keep,0.15|0.6|1.6,0.15|0.6|1.6
+track.delta_tool_q,applied,re-base,4|8|20,4|8|20
+cert.rule_q.slow,applied,keep,2.4|4.35|6.3,2.4|4.35|6.3
+scenario.cut_effectiveness.part,applied,keep,0.1|0.5|1,0.1|0.5|1
+litho.resist.dom_share_end,applied,keep,0|0.3|1,0|0.3|1
+etch.headroom,applied,keep,0.45|0.75|1.6,0.45|0.75|1.6
+service.scanner.cover_max,applied,keep,0.3|0.7|0.95,0.3|0.7|0.95

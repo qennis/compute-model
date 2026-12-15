@@ -1,0 +1,41 @@
+# gitleaks configuration of the release (`gitleaks dir .` or `gitleaks git .`): the default rules, plus the reviewed false
+# positives below. Each was read when the release was cut (14 Dec 2026); none is a credential of this project.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "local environments, caches and build outputs: never committed"
+paths = [
+  '''(^|/)\.venv[^/]*/''',
+  '''(^|/)\.git/''',
+  '''\.egg-info/''',
+  '''(^|/)build/''',
+]
+
+[[allowlists]]
+description = """Archived third-party web pages (raw/sources payloads and WARCs, the figure captures in data/): the sites' own
+client-side tokens and site keys embedded in the pages as served (JWT-shaped tokens of public widgets, analytics and payment
+'publishable' keys, captcha site keys, New Relic browser tokens). Not credentials of this project; the bytes are kept as archived.
+Pages that embed a Google API key are not shipped (raw/MANIFEST_MANIFEST_ONLY.csv)."""
+targetRules = ["jwt", "generic-api-key", "new-relic-browser-api-token"]
+paths = [
+  '''^raw/sources/''',
+  '''^data/captures_2026-12-09_artfig/''',
+]
+
+[[allowlists]]
+description = """Words that the generic rule reads as key assignments: column and file names ('keys', 'access counts',
+'A27_keys.csv, ...'), a test fixture's dummy key, a dict key named 'key', and public URL parameters of embedded documents
+(scribd access_key, recorded in the capture ledger)."""
+targetRules = ["generic-api-key"]
+paths = [
+  '''^data/ndaa_fy27_capture/SECTIONS\.csv$''',
+  '''^validation/restructure/(add237|cap237/captures_2026-12-09)/SECTIONS\.csv$''',
+  '''^outputs/captions\.txt$''',
+  '''^validation/restructure/artfig2/src/captions_final\.py$''',
+  '''^tests/evkit/test_unblock_raw\.py$''',
+  '''^validation/restructure/artfig/src/a19_magnets\.py$''',
+  '''^evidence/evkit/campaigns/q3sweep/(ledger|index_lines)\.jsonl$''',
+  '''^analysis_plan/deviations\.yaml$''',
+  '''^evidence/tables/evidence\.csv$''',
+]

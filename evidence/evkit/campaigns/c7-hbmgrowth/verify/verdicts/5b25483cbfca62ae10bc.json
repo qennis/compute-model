@@ -1,0 +1,17 @@
+{
+ "packet_id": "5b25483cbfca62ae10bc",
+ "packet_sha": "5b25483cbfca62ae10bc",
+ "status": "accepted",
+ "grade": "B",
+ "primary": false,
+ "mapping_expr": "x",
+ "mapped_low": 0.1125,
+ "mapped_high": null,
+ "matched_independent_copy": false,
+ "kind": "lower_bound",
+ "notes": "hbm.growth_q (model/china.py, growth_basis total, FIX-050; configs/toy.yaml): the HBM chain's total capacity growth a quarter, which the model itself reads as CXMT's HBM wafer starts (Q7-A-094), applied as (1+g)^t from the run start 2027Q1; under growth_phase two (default) it is the rate up to conv.growth_break_yr, after which the rate is g x conv.growth_late_share (a share that flattens growth, i.e. <= 1). Bernoulli: with r = x2/x1 over n quarters, (1+g)^n >= 1+ng gives g <= (r-1)/n and (1+g)^-n >= 1-ng gives g >= (1-1/r)/n; formula and inputs checked against the quote; mapping is the identity (increasing). Quote exact in capture C-6f91b7c06a3d6867 (free section). Context: SemiAnalysis's own forecast (memory model reconciled with CXMT's IPO filings): ~5 kwspm of CXMT DRAM capacity allocated to HBM at end-2025, ~30 end-2026, ~55 end-2027, 100 end-2028, explicitly assuming government pressure to allocate more wafers to HBM. A forecast, not a measurement, and the parameter is forward-looking (run starts 2027Q1), so a forecast is the right kind of record. Population CXMT only (the chain's dominant maker; the model's own reading of the row is CXMT's HBM wafer starts); unit HBM-allocated wafer starts, no yield or packaging. Grade B: named analyst firm, own model, method partly stated. 2028 (55 -> 100, n=4): g >= 45/100/4 = 0.1125, compound 0.161. Holds whatever the break year: the 2028 rate is either g or g x late_share with late_share <= 1, both <= g. Same producer as the 2027 packets (one source).",
+ "independence_key": "SemiAnalysis, 'China's CXMT Is Set to Challenge DRAM Incumbents' (Wang, Xie, Patel et al., 23 Jun 2026), own memory model",
+ "source_title": "China's CXMT Is Set to Challenge DRAM Incumbents (SemiAnalysis)",
+ "source_date": "2026-06-23",
+ "better_original": ""
+}

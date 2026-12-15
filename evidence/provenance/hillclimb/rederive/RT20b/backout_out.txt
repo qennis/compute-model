@@ -1,0 +1,97 @@
+== 1. Named deployments and tenders (cards = accelerator packages). Never added to the aggregates of section 2: they are subsets
+  2023 tender    15,816 cards  910B              China Telecom 2023-24, G series 1,977 servers x8  [RT20b-009,008]
+  2024 tender    10,000 cards  910B              China Mobile 2023-24 pkg 12, 1,250 servers x8  [RT20b-012]
+  2024 tender    20,024 cards  910B              China Unicom 2024, 2,503 servers x8  [RT20b-011]
+  2024 tender    63,952 cards  910B/C            China Mobile 2024-25 pkg 1, 7,994 servers x8  [RT20b-010]
+  2026 tender     6,208 cards  910C or 950       China Mobile 2026-27 supernodes, 6,208 cards (CANN)  [RT20b-004]
+  2026 tender    20,480 cards  950 (not stated)  China Mobile new-generation supernodes, 20,480 cards  [RT20b-005,006]
+  2026 deployed  11,520 cards  910C              Shaoguan (Greater Bay Area) 30 x 384 supernodes  [Q4-2-044]
+  2026 deployed   1,024 cards  950DT             China Mobile Beijing 950DT supernode, 1,024 cards  [RT20b-007]
+  total named: 149,024 cards (2023-26)
+  not counted (no card count in the record): China Mobile 2025-26 inference servers, 7,058 units of which the CANN packages
+    are RMB 3.4bn of 5.1bn (RT20b-003); Huakun Zhenyu's 640 liquid-cooled nodes at Hohhot in 2023 (RT20b-013) are a DELIVERY
+    under a China Mobile tender, not extra cards (the double-count case: tender and deployment of one cluster).
+  of which 950-class at most 21,504 cards (the 6,208 are left out: chip not stated)
+== 2. Aggregates (the bound is built on these, one series at a time, never summed with section 1)
+  Epoch Ascend packages: 2024 450,000; 2025 800,000; 2026H1 565,971 (910C 427,971 + 950PR 138,000)
+  IDC Huawei cards:      2025 812,000; 2026H1 572,000  (Epoch/IDC 2026H1 = 0.989)
+  cumulative Huawei to 2026-06: 1,834,000 (Epoch 2024 + IDC 2025 + IDC 2026H1); named deployments are 8.1% of it
+  384-card supernodes 2025-09-18: >300 = up to 115,200 910C packages (a pod holds UP TO 384: Q4-4-005)
+  384-card supernodes 2026-07-17: >750 = up to 288,000 910C packages (a pod holds UP TO 384: Q4-4-005)
+  384-card supernodes 2026-09-17: >1000 = up to 384,000 910C packages (a pod holds UP TO 384: Q4-4-005)
+  check: 1,000 x 384 = 384,000 <= Epoch cumulative 910C 1,077,971: supernodes are a subset of shipments, not an addition
+  pace: (750-300) pods in 10 months = 17,280 910C a month; (1000-750) in 2 months = 48,000 a month
+== 3. Whose dies? The TSMC die bank against the installed 910B/910C base
+  910-class dies in packages shipped to 2026-06: Epoch mix 2.76M; die-heaviest mix 3.05M; die bank >2.9M
+  -> SMIC-made 910-class dies FORCED by the installed base: 0.00M (Epoch mix), 0.15M (heaviest mix)
+  every 910B/910C torn down so far carried TSMC dies (RASC-020, RASC-021). So the installed 910-class base proves NO SMIC wafer.
+  sensitivity, heaviest mix with Epoch's 2024 highs (910B 500k, 910C 100k): 3.25M dies, forcing 0.35M. So 0.15M is not a ceiling.
+  headroom: the bank exceeds the Epoch-mix dies by 0.14M (5%). Pre-2024 910B, scrap, bad dies and stock all eat into it: zero is a floor, by a thin margin.
+  sensitivity, bank at 2.0M (RASC-025's floor): 0.76M SMIC-made dies forced by mid-2026 = 1,044 wafer starts a month over 18 months (665 mm2, RVOL-010; yield 0.5). NOT in the bound: both sources say 'more than'.
+  the bank is 95% used by mid-2026 on the Epoch mix (SemiAnalysis: runs out about mid-2026, RASC-024):
+  from 2026H2 every Ascend installed needs a domestically made die. That is a statement about what comes next, not a count.
+== 4. Dies -> wafers: the lower bound
+  gross dies per wafer: 410 mm2 139.5; 700 mm2 75.8; 665 mm2 80.5
+  Cambricon units: 2025 110,000; 2026H1 100,400
+ T0 = products whose maker states domestic fabrication and that the record counts as shipped: Ascend 950 only (RASC-003, A)
+  calendar 2025 installs: 0 (no 950 shipped; 910-class covered by the die bank)
+  four quarters to 2026Q2, Epoch 5th pct 108k 950PR: 184 / 258 / 430 wafer starts a month at yield 0.7 / 0.5 / 0.3
+  four quarters to 2026Q2, Epoch median 138k 950PR : 236 / 330 / 550 wafer starts a month at yield 0.7 / 0.5 / 0.3
+  2026Q2 alone as a run-rate (median 138k in 3 months): 942 / 1,319 / 2,198 wafer starts a month at yield 0.7 / 0.5 / 0.3
+  at yield 0.63 (RT20c's top for the 410 mm2 die): floor 205 a month = 0.0026 of 80k. Yield 0.5 is RT17's top, not the fewest-wafers case.
+   (the run-rate reading assumes no pre-launch build of dies; mass production was due to begin in April 2026, RT20b-014, so it is NOT a floor)
+ T1 = T0 + Cambricon (fab per trade press, C; die area assumed)
+  calendar 2025, Cambricon 110k at 410 mm2: 94 / 131 / 219 wafer starts a month at yield 0.7 / 0.5 / 0.3
+  calendar 2025, Cambricon 110k at 700 mm2: 173 / 242 / 403 wafer starts a month at yield 0.7 / 0.5 / 0.3
+  four quarters to 2026Q2, 950 median + Cambricon 155k at 700 mm2: 480 / 671 / 1,119 wafer starts a month at yield 0.7 / 0.5 / 0.3
+  2026Q2 run-rate, 950 median + Cambricon 50k a quarter at 700 mm2: 1,258 / 1,761 / 2,934 wafer starts a month at yield 0.7 / 0.5 / 0.3
+ T2 (sensitivity, NOT in the bound): other domestic designers, 2025 IDC cards, if all were made at SMIC
+  722,000 cards, one die each, 300 mm2 (ASSUMED), yield 0.5: 610 wafer starts a month
+  722,000 cards, one die each, 500 mm2 (ASSUMED), yield 0.5: 1,079 wafer starts a month
+== 5. The lower bound as a share
+  timing: an install in quarter Q is a wafer started about 8 months earlier. Installs to 2026Q2 measure starts to about 2025Q4,
+  five quarters before the row's 2027Q1 reading. The record of installs cannot see wafer starts after about 2026Q1.
+  T0 2025                    yield 0.7: /45k 0.0000; /60k 0.0000; /80k 0.0000
+  T0 2025                    yield 0.5: /45k 0.0000; /60k 0.0000; /80k 0.0000
+  T0 2025                    yield 0.3: /45k 0.0000; /60k 0.0000; /80k 0.0000
+  T0 4Q to 2026Q2 (p5)       yield 0.7: /45k 0.0041; /60k 0.0031; /80k 0.0023
+  T0 4Q to 2026Q2 (p5)       yield 0.5: /45k 0.0057; /60k 0.0043; /80k 0.0032
+  T0 4Q to 2026Q2 (p5)       yield 0.3: /45k 0.0096; /60k 0.0072; /80k 0.0054
+  T0 4Q to 2026Q2 (median)   yield 0.7: /45k 0.0052; /60k 0.0039; /80k 0.0029
+  T0 4Q to 2026Q2 (median)   yield 0.5: /45k 0.0073; /60k 0.0055; /80k 0.0041
+  T0 4Q to 2026Q2 (median)   yield 0.3: /45k 0.0122; /60k 0.0092; /80k 0.0069
+  T0 2026Q2 run-rate         yield 0.7: /45k 0.0209; /60k 0.0157; /80k 0.0118
+  T0 2026Q2 run-rate         yield 0.5: /45k 0.0293; /60k 0.0220; /80k 0.0165
+  T0 2026Q2 run-rate         yield 0.3: /45k 0.0489; /60k 0.0366; /80k 0.0275
+  T1 2025 (410 mm2)          yield 0.7: /45k 0.0021; /60k 0.0016; /80k 0.0012
+  T1 2025 (410 mm2)          yield 0.5: /45k 0.0029; /60k 0.0022; /80k 0.0016
+  T1 2025 (410 mm2)          yield 0.3: /45k 0.0049; /60k 0.0037; /80k 0.0027
+  T1 2025 (700 mm2)          yield 0.7: /45k 0.0038; /60k 0.0029; /80k 0.0022
+  T1 2025 (700 mm2)          yield 0.5: /45k 0.0054; /60k 0.0040; /80k 0.0030
+  T1 2025 (700 mm2)          yield 0.3: /45k 0.0090; /60k 0.0067; /80k 0.0050
+  T1 4Q to 2026Q2            yield 0.7: /45k 0.0107; /60k 0.0080; /80k 0.0060
+  T1 4Q to 2026Q2            yield 0.5: /45k 0.0149; /60k 0.0112; /80k 0.0084
+  T1 4Q to 2026Q2            yield 0.3: /45k 0.0249; /60k 0.0187; /80k 0.0140
+  T1 2026Q2 run-rate         yield 0.7: /45k 0.0279; /60k 0.0210; /80k 0.0157
+  T1 2026Q2 run-rate         yield 0.5: /45k 0.0391; /60k 0.0293; /80k 0.0220
+  T1 2026Q2 run-rate         yield 0.3: /45k 0.0652; /60k 0.0489; /80k 0.0367
+  pooled over the AI fabs (SMIC 24, CXMT 33, Guangdong 6). This route says nothing about CXMT or the Guangdong fabs:
+  floor: T0 4Q to 2026Q2 (p5), yield 0.5, over 2027 capacity: a_SMIC 0.0032; logic fabs (SMIC+Guangdong, Guangdong 0) 0.0026; pooled, CXMT 0 0.0012; pooled, CXMT 0.086 (RAIU-G12, RT17's low) 0.0463
+  T1 4Q to 2026Q2, yield 0.5, over end-2025 capacity: a_SMIC 0.0149; logic fabs (SMIC+Guangdong, Guangdong 0) 0.0119; pooled, CXMT 0 0.0057; pooled, CXMT 0.086 (RAIU-G12, RT17's low) 0.0507
+  T1 2026Q2 run-rate, yield 0.5, over end-2025 capacity: a_SMIC 0.0391; logic fabs (SMIC+Guangdong, Guangdong 0) 0.0313; pooled, CXMT 0 0.0149; pooled, CXMT 0.086 (RAIU-G12, RT17's low) 0.0600
+  T1 2026Q2 run-rate, yield 0.5, over 2026 capacity: a_SMIC 0.0293; logic fabs (SMIC+Guangdong, Guangdong 0) 0.0235; pooled, CXMT 0 0.0112; pooled, CXMT 0.086 (RAIU-G12, RT17's low) 0.0562
+  T1 2026Q2 run-rate, yield 0.3, over end-2025 capacity: a_SMIC 0.0652; logic fabs (SMIC+Guangdong, Guangdong 0) 0.0522; pooled, CXMT 0 0.0248; pooled, CXMT 0.086 (RAIU-G12, RT17's low) 0.0699
+== 6. The path IF the stated plans are met (plans and forecasts, NOT installs, so NOT part of the bound)
+  2026 950 packages on Epoch's median: 1,070,000; shipped by Q2 138,000; left for 2026H2 932,000 (run-rate 1,864,000 a year)
+  calendar 2026 (950 1.07M + Cambricon 300k), yield 0.7: 2.3k wafer starts a month = 0.038 of 60k, 0.029 of 80k
+  calendar 2026 (950 1.07M + Cambricon 300k), yield 0.5: 3.2k wafer starts a month = 0.054 of 60k, 0.040 of 80k
+  calendar 2026 (950 1.07M + Cambricon 300k), yield 0.3: 5.4k wafer starts a month = 0.089 of 60k, 0.067 of 80k
+  calendar 2026 (950 1.07M + Cambricon 300k), yield 0.2: 8.0k wafer starts a month = 0.134 of 60k, 0.101 of 80k
+  2026H2 run-rate (950 1.86M a year + Cambricon 500k), yield 0.7: 4.0k wafer starts a month = 0.066 of 60k, 0.050 of 80k
+  2026H2 run-rate (950 1.86M a year + Cambricon 500k), yield 0.5: 5.6k wafer starts a month = 0.093 of 60k, 0.069 of 80k
+  2026H2 run-rate (950 1.86M a year + Cambricon 500k), yield 0.3: 9.3k wafer starts a month = 0.154 of 60k, 0.116 of 80k
+  2026H2 run-rate (950 1.86M a year + Cambricon 500k), yield 0.2: 13.9k wafer starts a month = 0.231 of 60k, 0.174 of 80k
+  Morgan Stanley's 13k a month for 2026 (RVOL-013) needs yield near 0.2 on the 2026H2 run-rate. That is below RT20c's area-scaled
+  range for the 410 mm2 die (0.32-0.63, RT20c-021), so the gap between the 0.10 and 0.22 readings is in volume or definition
+  (capacity allocation against die output), not in yield. CTS's 2.5-4.2k (RMGR-101) is the 950 at Epoch's calendar-2026 volume and
+  yield 0.5-0.3. T1 adds Cambricon on trade press (C): the 950-only tier T0 is the proof, T1 a plausible floor.

@@ -1,0 +1,23 @@
+{
+ "source_id": "S-756796e39d",
+ "url": "https://www.surplusglobal.com/",
+ "url_normalized": "https://www.surplusglobal.com/",
+ "retrieved_at": "2026-10-16T04:08:43Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.surplusglobal.com/about-surplus-global/",
+ "redirects": [
+  "https://www.surplusglobal.com/"
+ ],
+ "content_type": "text/html;charset=utf-8",
+ "bytes": 91005,
+ "sha256": "e577ef60eac8ca3e84a04a69c2837b15fadb1714c8fac30dccf4d0c7a95b95bc",
+ "payload": "raw/sources/S-756796e39d/payload.html",
+ "warc": "raw/sources/S-756796e39d/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "http://web.archive.org/web/20250517054217/https://www.surplusglobal.com/",
+ "wayback_timestamp": "20250517054217",
+ "wayback_status": "200",
+ "wayback_lookup": "ok"
+}

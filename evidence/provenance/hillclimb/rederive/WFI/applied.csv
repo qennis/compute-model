@@ -1,0 +1,7 @@
+param_id,before,after,status,why
+west.tungsten.pre_cut,0.2|0.45|0.9,0.1|0.45|0.9,applied,widen
+west.tungsten.wf6_share,,,not applied: no such parameter,
+west.tungsten.wf6_reach,,,not applied: no such parameter,
+west.inp.pre_cut,0|0.2|0.9,0|0.2|0.9,applied,re-base
+node.JP.inp.upstream,0|0.2|0.6,0|0.2|0.6,applied,keep
+node.JP.tungsten.upstream,0.3|0.85|0.95,0.3|0.85|0.95,applied,keep

@@ -1,0 +1,21 @@
+# The FY27 NDAA package (ndaa_fy27_final), static China, no fold, with the H200 stock approved / staged for China released on its own
+# (D-RS-FILL238-02, -02a; the one-thing-at-a-time H200 state: no fold). A one-off licensed stock of h200.hk_stock_m H200 (0.4 | 0.5 |
+# 0.7 M, drawn per run; D-RS-FILL237-01c) lands evenly over four quarters from 2027Q1 (licensed_stock_start_q 0, the earliest model quarter, a lower bound
+# on the start, D-RS-FILL238-02a; after the reports that the stock was approved, staged and mostly undelivered (~10-20k reported delivered): Q6-2-035, Q6-2-032, EVK32-Q6-2-014, Q5-R1-017, Q6-2-005,
+# Q6-2-022), at conv.h100e_per_h200 H100e each, in place of the scheduled licensed flow in those quarters (max of the two,
+# D-RS-FILL237-01d) and before the licensed cap (nonfab.licensed.cap, OVERWATCH's 50% limit). The grid pairs it with retal_tc.
+id: ndaa_fy27_final_h200
+kind: policy
+label: "FY27 NDAA (final text), with the H200 stock approved / staged for China (0.4-0.7M) released from 2027Q1 over four quarters, within the licensed cap; no fold"
+status: example
+sources: [D-RS-FILL238-02, D-RS-FILL237-01, D-RS-FILL237-01c, D-RS-FILL237-01d, D-RS-FINAL237-01]
+base: ndaa_fy27_final
+field_sources:
+  hits.china.licensed_stock_land_q: D-RS-FILL237-01
+  hits.china.licensed_stock_start_q: D-RS-FILL238-02
+hits:
+  china:
+    licensed_stock: h200.hk_stock_m
+    licensed_stock_per_unit: conv.h100e_per_h200
+    licensed_stock_land_q: 4
+    licensed_stock_start_q: 0

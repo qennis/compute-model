@@ -1,0 +1,20 @@
+# FY27 NDAA Sec. 10322 (ECRA enforcement), House text H.R. 11244, 8 Dec 2026 (capture C-5395c35429c10b01) (D-RS-P3NDAA-01, -03): out of scope, inert.
+id: enf_ndaa10322
+kind: policy
+label: FY27 NDAA Sec. 10322 (ECRA enforcement)
+status: out_of_scope
+sources:
+- D-RS-P3NDAA-01
+- D-RS-P3NDAA-03
+- D-RS-P3NDAA-02a
+- RBILLS-028
+hits: {}
+note: >-
+  Civil penalty cap $300k to $1.2M and 2x to 4x the transaction value for violations on or after enactment (10322(a), pp.
+  3855-3856); an export control officer program established for five years, at least 30 officers (10322(c)(1)(A), p. 3862);
+  10-year limitation periods (10322(d)); faster licensing; a 360-day report (10322(e)). No honest channel: no captured evidence shows that penalty size, the limitation period or officer
+  staffing changes smuggled chip or diverted tool volumes; documented diversions already exceed the old cap and are pursued
+  criminally, often against actors abroad, so detection binds; and the model reads one reach row per lever key on the smuggled
+  stream, so an unsized second row would be invented (debate (ii), D-RS-P3NDAA-03). The package ndaa_fy27_final carries the 10322(a)
+  penalty share through its smuggled reach row nonfab.smuggled.reach.ndaa_fy27_pkg (CSA + penalty, the old CSA row's split;
+  D-RS-FIX237-05); this entry alone stays inert.

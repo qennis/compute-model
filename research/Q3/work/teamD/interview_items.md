@@ -1,0 +1,12 @@
+# Team D interview-only items (questions no public source answered)
+
+1. **Non-OEM requalification of a moved scanner.** How long does it take a Chinese team, without ASML, to de-install, move, install and requalify an NXT:1980i to production overlay at SMIC SN1/SN2, and what overlay or throughput loss follows? Has it been done between operating fabs since 2022? (`realloc.tools.lag_q`, `realloc.tools.derate`)
+2. **The same for etch and deposition chambers.** For moved Lam, TEL, AMAT or AMEC etch and deposition chambers: how many weeks to requalify, and what yield or uptime loss? Is deposition slower than etch, as vendor acceptance data suggest? (`realloc.tools.lag_q.etch`, `.reach.etch`)
+3. **Cannibalisation today.** Do Chinese fabs strip running mature-line tools for modules (stages, lenses, sensors, laser chambers, ESCs, RF generators)? What share of harvested parts work after transfer? (`realloc.parts.*`, `realloc.parts.yield`)
+4. **The SN2 transfer.** How many etch, deposition and metrology tools moved from SiEn, Pensun and Huawei Dongguan to SMIC SN2 in 2024Q4–2025Q1? How long from arrival to production? Were any pulled from running lines?
+5. **N+2 allocation in practice.** How does SMIC split N+2/N+3 wafer starts between HiSilicon, other AI designers and phone SoCs? Who decides, and how fast can the split change? (`realloc.mix.*`, `fleet.logic.ai_use_share`)
+6. **Service priority.** Are domestic servicers, Huawei-network engineers or SiCarrier staff directed to SN1/SN2 and CXMT first? How many field engineers do Chinese third-party scanner and etch servicers have? (`realloc.service.*`)
+7. **Consumables priority.** Has any ministry or local list since 2022 ranked fabs or AI lines for resist, specialty gas or chamber-kit supply, like the 2022 Shanghai white list? (`realloc.consumables.*`, `realloc.intensity`)
+8. **CXMT HBM.** What are CXMT's actual HBM wafer starts and back-end capacity (TSV, thinning, bonding) at end-2026, and how many commodity-DRAM wafers per month could it switch within four quarters? (`fleet.hbm.*`, HBM mix row)
+9. **CXMT's removed tools.** Which tools did CXMT remove in its 2024 line upgrade, and were any resold to other Chinese fabs rather than scrapped?
+10. **Rest floor.** Is there a stated or informal floor on mature-node and commodity-DRAM output (contracts, auto and industrial supply, export earnings) that would limit stripping the rest of the fleet? (`realloc.rest_floor`)

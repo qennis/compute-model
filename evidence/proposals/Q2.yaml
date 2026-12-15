@@ -1,0 +1,99 @@
+# Q2, yield against drift by node: the proposals of research/Q2/model_handoff.md that are NOT yet in the model (phase 7, step A.1),
+# in the schema of evidence/proposals/README.md. `section` is the handoff's heading.
+# Checked against the phase-6 model: RUNLOG.md from "## Phase 6 (2026-10-15)" to the end of "### Cycle 1", configs/toy.yaml,
+# params/china_phase6.csv, model/china.py. Phase 6 (R1) implemented the handoff's yield-units route; what is in the model is under
+# already_in_model, with where it is. Not transcribed: "Quarters without service (provisional)" (placeholder rates, Q2-D-011, which
+# the handoff calls "a format, not a result") and the implied node factors (a finding, met by dropping node_x for the scanners).
+# Structural rows carry null values. The handoff states no grade for either row below, so grade is null.
+
+block: Q2
+handoff: research/Q2/model_handoff.md
+handoff_date: 2026-10-14
+author: Q2 verifier
+proposals:
+  - id: Q2-P01
+    section: "Recommended replacement"
+    param: "(each channel's physical error: the subsystems' drifts in nm combined by RSS)"
+    kind: structural
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: >-
+      The handoff's own fallback, which is what the model implements: "If the main model keeps drift in yield units (as B13b does),
+      use this translation instead of a node factor."
+    distribution: null
+    unit: null
+    grade: null
+    method: not stated
+    basis: >-
+      "Functional form. Drop `node_x`. Give each fleet segment (the AI subfleet and the rest) a yield multiplier per channel c ∈
+      {overlay, focus, CD}: Y_seg(q) = Π_c  exp( −ln2 · (Δ_c(q) / Δ50_seg,c)^β_seg,c ); Δ_c(q)   = sqrt( Σ_{s∈c} [ r_s · (1 −
+      cover_s(q)) · q_s ]² ). Inputs. `r_s` is subsystem s's physical drift in nm per quarter, and `cover_s` is the existing
+      Chinese-servicer correction share. `q_s` is the number of quarters since that lever's service cut, following the existing
+      per-lever clocks. Combining subsystems. Subsystems on the same channel combine by RSS, matching the curves."
+    claims: []
+    structure: >-
+      Δ_c(q) = sqrt( Σ_{s∈c} [ r_s · (1 − cover_s(q)) · q_s ]² ): "Subsystems on the same channel combine by RSS, matching the curves."
+    notes: >-
+      Not in the model. model/china.py adds the rows' yield-unit drift rates within each channel and translates the channel's
+      cumulative sum D to nm on the reference curve, Δ = Δ50·(D/ln2)^(1/β); summing D on a curve of shape β combines the rows'
+      physical errors as (Σ Δ_s^β)^(1/β), not by RSS. The form needs new rows r_s, each subsystem's physical drift in nm per quarter:
+      Q1 gives a physical rate for few rows (e.g. burl wear 1.25 / 5 / 20 nm per quarter) and says no measured unserviced rate exists,
+      and the handoff's only rates are per channel, grade-D placeholders (Q2-D-011: overlay 0 / 0.33 / 1.0, focus 0 / 1 / 3, CD 0 /
+      0.12 / 0.35 nm per quarter, cited under "Quarters without service (provisional)", not here). The section cites no evidence id.
+      The Δ50 and β the form reads are in the model (curve.* rows), as are the per-lever clocks and the servicers' cover.
+    status: deferred
+    reason: 'Deferred: Q2 is not among the handoffs decision 10 adopts (Q3-Q7). Combining a channel''s subsystem drifts in nm by RSS is a structural change to the yield translation; the model sums yield-unit drifts within a channel.'
+  - id: Q2-P02
+    section: "Recommended replacement"
+    param: "(reference curve of the yield-unit translation: the AI subfleet's own Δ50_AI and β_AI)"
+    kind: structural
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: null
+    unit: null
+    grade: null
+    method: not stated
+    basis: >-
+      "If the main model keeps drift in yield units (as B13b does), use this translation instead of a node factor. A cumulative
+      yield-unit drift D on the AI subfleet, where `Y_AI = exp(−D)`, corresponds to a physical error Δ = Δ50_AI · (D/ln2)^(1/β_AI) and
+      the rest of the fleet then has Y_rest = exp( −ln2 · (Δ/Δ50_rest)^β_rest ). The implied factor `D_AI / D_rest =
+      (Δ50_rest/Δ50_AI)^β_rest · (D/ln2)^(1 − β_rest/β_AI)` is not constant."
+    claims: []
+    structure: >-
+      Δ = Δ50_AI · (D/ln2)^(1/β_AI), with `Y_AI = exp(−D)` on the AI subfleet's own curve.
+    notes: >-
+      The translation is in the model with its reference fixed: Q1's yield units are read on SMIC N+2 under the defect-limited reading
+      in every variant and slice (model/china.py, _curve segment "ref"; a logged deviation, RUNLOG.md lines 2077 and 2140: "If the
+      reference moved with the variant, the N+3 variant and the litho-limited reading would lower the AI subfleet's loss, which is
+      backwards"). Read as written, Δ50_AI and β_AI move with the AI curve, so under curve_n3 and the litho-limited reading the AI
+      logic lines stay at exp(−D) and only CXMT's share and the rest move. The two readings agree in the default (AI logic on SMIC N+2,
+      defect-limited) and differ in the variant curve_n3 and the three litho-limited slices of the headline grid. The handoff's point 3
+      ("The halving point moves with SMIC's operating point. ... Draw `O` as a scenario parameter, not a constant.") sits more easily
+      with the model's reading. The section cites no evidence id.
+    status: deferred
+    reason: 'Deferred: Q2 is not among the handoffs decision 10 adopts (Q3-Q7). Reading the yield units on the AI subfleet''s own curve is a structural change; the model reads them on SMIC N+2 under the defect-limited reading.'
+
+already_in_model:
+  - proposal: "Drop node_x: each segment's yield per channel (overlay, focus, CD) on its own Weibull curve, Y = exp(−ln2·(Δ/Δ50)^β)"
+    where: "model.yield_map: curves (variant node_x), model/china.py on_curve and _curve; RUNLOG.md lines 2072-2074, 2138. For the scanners only: node_x stays for the process tools (etch, TSV, bonders, other HBM tools), which the lithographic curves do not cover (RUNLOG.md lines 2081, 2139; phase 7 B.2 gives that to Q7)"
+  - proposal: "Draw Δ50 and β per segment from the Δ50/β table (P10-P90 in curves/cliff.csv)"
+    where: "rows curve.<n28|n16|n2|n3|g4>.<overlay_rss|overlay_lin|focus|cd>.d50 and .beta in params/china_phase6.csv, P10 / P50 / P90 as low / central / high, drawn triangular (stochastic.triangular 'curve.*'), derivations from Q2-CLIFF-001, -002, -004, -005 and -006 (7nm generic, Q2-CLIFF-003, is not used); RUNLOG.md line 2078"
+  - proposal: "AI subfleet: SMIC N+2 for logic, CXMT G4 for HBM"
+    where: "model.curve_ai: n2 and model.curve_hbm: g4, the AI subfleet mixed by fleet.logic.ai_hbm_share 0.3 | 0.45 | 0.65 (china.hbm_share; the model's own row, judgement, grade C); RUNLOG.md line 2075"
+  - proposal: "SMIC N+3 is a variant"
+    where: "model.curve_ai: n3 (variant curve_n3); RUNLOG.md line 2081"
+  - proposal: "Rest of the fleet: 28nm, with 16/14nm as a high-sensitivity variant"
+    where: "model.curve_rest: n28 (variant rest_n16); RUNLOG.md lines 2076, 2081"
+  - proposal: "Overlay: the RSS column as the default and the linear column as a named variant"
+    where: "model.overlay_mode: rss (variant overlay_linear), rows curve.*.overlay_rss.* and curve.*.overlay_lin.*; RUNLOG.md line 2081"
+  - proposal: "Subsystem-to-channel map of the B13b rows (overlay, focus, CD)"
+    where: "china.subsystems.scanner_q1, each row on uptime, overlay, focus, cd or split; RUNLOG.md line 2073. Lens ageing and the wafer table are split between overlay and focus by svc.scanner_q1.overlay_share 0.25 | 0.5 | 0.75 (the model's assumption, D; the handoff gives no split). Q1's clamp-ancillaries row sits on focus only, where the handoff lists 'wafer table and clamp' under overlay and 'wafer table flatness' under focus (its drift is 0 | 0 | 0.002)"
+  - proposal: "If the model keeps drift in yield units, translate a cumulative drift D to Δ = Δ50·(D/ln2)^(1/β) and read each segment on its own curve"
+    where: "model/china.py on_curve, per channel; RUNLOG.md line 2074. The reference is fixed at SMIC N+2, defect-limited, in every variant (Q2-P02); uptime is not translated"
+  - proposal: "Run a variant with HBM given the SMIC N+2 curve until interviews resolve it"
+    where: "model.curve_hbm: ai (variant hbm_n2); RUNLOG.md lines 2081, 2126"
+  - proposal: "Draw O, SMIC's operating point, as a scenario parameter, not a constant"
+    where: "model.smic_op: defect | litho, a scenario slice reported beside the others and never averaged (Quinn's R1.5; configs/toy.yaml phase6.slices); rows curve.<n2|n3>.<overlay_rss|overlay_lin>_<defect|litho>.d50 from curves/operating_point_sweep.csv (Q2-OPSWEEP-001..022) over OPO 2-2.75 nm or 4.1-4.5 nm; RUNLOG.md line 2079. O itself is not drawn: within a slice its interval enters through the triangular Δ50 row"

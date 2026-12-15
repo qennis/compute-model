@@ -1,0 +1,16 @@
+param_id,before,after,status,why
+litho.resist.jp_share,0.5|0.7|0.9,0.5|0.7|0.9,applied,re-base
+litho.resist.mean_yr,|0.25|,|0.25|,applied,re-base
+litho.resist.cover_scale,0.15|0.5|1,0.15|0.33|0.75,applied,narrow
+litho.resist.alpha,0|0.3|1,0|0.3|1,applied,re-base
+litho.resist.delta_q,4|10|36,4|10|36,applied,re-base
+litho.resist.dom_share0,|0.01|,0.005|0.01|0.04,applied,widen
+litho.resist.dom_share_end,0|0.3|1,0|0.3|1,applied,re-base
+litho.resist.dom_start_yr,2027|2028|2031,2027|2027|2031,applied,move central
+litho.resist.dom_end_yr,2029|2031|2036,2029|2031|2036,applied,re-base
+litho.resist.n,|1|,|1|,applied,re-base
+litho.resist.r,|0|,|0|,applied,re-base
+litho.resist.pi,|1|,|1|,applied,re-base
+litho.resist.omega_q,|0|,|0|,applied,re-base
+litho.resist.k,|2|,|2|,applied,re-base
+litho.resist.r_keep,|0.5|,|0.5|,applied,re-base

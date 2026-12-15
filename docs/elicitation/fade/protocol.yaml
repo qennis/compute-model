@@ -1,0 +1,61 @@
+# Fade elicitation protocol: the rule's fixed parts (DRAFT, not hashed, not registered; note 199).
+# The code that applies them: pipeline/derivations/elicitation.py (pool, width_floor, slice_update), tested in
+# tests/test_elicitation_rule.py. CONVENTIONS.md section 2 (c); D-RS-RULE-01, D-RS-RULE-03.
+status: draft (not hashed, not registered via pipeline/evkit/ledger.py plan(); no contact)
+targets:
+  replace: [svc.scanner_q1.setup.p_low, svc.scanner_q1.setup.p_central, svc.scanner_q1.setup.p_high]   # eligible (b) at 43c09fd6
+  mapping_code: pipeline/derivations/fade_map.py           # its sha256 is pinned at registration; an edit after it is refused
+  widen_only_until_settled: [svc.scanner_q1.setup.lambda_q]   # path c-context-only (proposed): not eligible until settled
+  never_retired: [svc.scanner_q1.setup.p_one]                 # gate_fails, the bound check
+  recorded_only: [F2, F3, F4, F6]                             # bear on D-RS-RULE-02 (section 4), outside the range rule
+experts:
+  minimum_first_hand: 3
+  classes: [oem, servicer, fab]          # at least one first-hand expert of each; a class missing at the deadline: widen only
+  independence: no two share an employer (else grade D) (period spoken to, or last 5 years) or a published source for the claim; FT (Olcott,
+    19 Dec 2025) and CTS count as one source each; merged through pipeline.evkit.hillclimb.independence_groups
+  second_hand: widen only
+  stance: recorded before eliciting, for every expert
+  decliners: logged (status declined); no expert dropped
+pooling:
+  per_expert: the 5th / 95th percentiles are read as the 10th / 90th and fitted as a PERT (lambda 4) with the stated mode
+  seed_stretch: if the expert's 90% intervals hold fewer than half the seed answers (2k < n), the interval is stretched a further
+    1.5x about the mode before the fit; seeds are never used as weights
+  weights: equal
+  pool: linear; row low / high = the union of the fitted supports; central = the median of the modes
+  refused: quantile averaging (any pool other than linear raises)
+width_floor:
+  - at least as wide as the grade-C width rule of RANGE_AUDIT (high/low >= 3, or width >= |central|, or 0-1, or across 0;
+    years 4)
+  - at least half the incumbent's width
+  - contains every expert's mode
+  - only ever widens; an end that meets a bound (a share at 0 or 1) gives its excess to the other end
+  - for a row bounded in [0, 1] (the p slices) the floor is computed on whichever of p and 1 - p is smaller and mirrored
+    (main's ruling on R2-05, note 202), so 'fade larger' and its mirror 'fade smaller' get mirror-image ranges
+  - basis fixed in pipeline/derivations/fade_map.py - the p basis (after the F5 map), bounds 0-1, incumbent 0.1 / 0.4 / 0.7
+grade: C, method elicitation; capped at D if any step (experts, independence, observables, blind, pre-registration, seeds) is
+  missing; a D result does not qualify and only widens
+slices:
+  allowed: [re-anchor, re-weight, retire, add]
+  re_anchor: p_low = the pool's lower support end, p_central = the median mode, p_high = the upper support end (on p = 1 - F5)
+  retire: only a slice no expert's 90% interval contains; p_one never
+  never: drawing or averaging p (a section 4 structural deviation, outside this rule)
+counterfactual: >
+  If the experts say fade is larger (more set-ups not restored without the OEM: p higher than the incumbent slices), the rule
+  does what it does if they say it is smaller, mirrored: the p slices are re-anchored to the pool's support ends and median mode
+  on the p basis, and the width floor (half the incumbent's width, and the grade-C width rule taken on min(p, 1 - p), note 202)
+  is the same for answers near p and near 1 - p, so neither direction is diluted where the floor binds. Near a bound the range
+  is clipped to 0-1 and the lost width goes to the other side, in both directions alike. The change goes on the section 8
+  after-the-fact list with its direction and size. If F1 says events are more frequent, lambda_q only widens until its
+  context-only status is settled. If F6 says spares run out early, nothing in the range rule changes: it is evidence for the
+  section 4 question D-RS-RULE-02, decided there with a two-agent debate behind a flag.
+deadline: ""    # blank in this draft (note 200); the date after which a missing class means widen only
+seeds: 3-5 asked, required before registration, answers sourced and sealed (seeds.csv; seven sourced seeds, D-RS-RULE-03e / 03i;
+  asked S1, S2, S4, S5, S6; S3 (not sealed until its page and quote are confirmed at capture) and S7 are backups)
+seed_record: each expert's seed intervals and the sealed seed answers go into a table, so that seed_hits is recomputed by
+  pipeline.derivations.fade_map.seed_hits, not typed (D-RS-RULE-03f, U-06)
+hand_entered: seed_hits (until the seed table exists), first_hand, class, employer_keys and source_keys are entered by hand from the
+  slate and the answers; the code cannot recompute them (D-RS-RULE-03f, U-06)
+outside_reviewer: recommended, not required; not CTS (note 134, contact with Lithos)
+registration:
+  files: {}     # sha256 of each file of this directory, filled at registration
+  plan_hash: "" # from Ledger.plan(); the prereg_sha of every elicitations.csv row

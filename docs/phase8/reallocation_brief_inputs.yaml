@@ -1,0 +1,116 @@
+# The text of the research-brief list in docs/phase8/REALLOCATION.md, section 4 (TOY_MODEL_PHASE8.md 4.5: "a short list of what
+# would most narrow China's likely reallocation policy, as input to a research brief"). pipeline.reports.reallocation reads this file
+# and adds, from the evidence database, the value of information and grades of the parameters each item would narrow and the text of
+# the open questions it answers. Edit the text here and regenerate (make reproduce, rule reallocation_report); never edit the report.
+#
+# Written in phase 8 (block VOI) from the report's section 2 (most channel rows are grade C or D judgements or "own reasoning", several
+# cite no evidence row), section 3 (the channels' value of information, which comes from the full-priority decisions) and the open
+# questions table (evidence/tables/open_questions.csv). The policy itself (how much of the rest's capacity China diverts to AI uses,
+# and how fast) is a reported slice, not a draw: these items are what would let a later phase weigh the slices.
+# params: parameter names or patterns (fnmatch); open_questions: ids in evidence/tables/open_questions.csv.
+
+intro: >-
+  The policy question is how large a share of the fab capacity outside the AI lines China would divert to AI uses after a cut, and how
+  fast. In the model that is the policy slice (none, mix, floor, full priority) together with each channel's reach, lag, ramp and
+  ceiling. The value of information (section 3) is computed for the plan's decisions, in which the policy is fixed per pair (none, or full priority): it values the channels and the fleet split given a policy, not the choice of policy itself, which is what moves the headline most (section 1). So the list starts with what would tell the slices apart, then the fleet split (the block's largest value of information), then the channels whose evidence is thinnest; each says what to find, why it
+  would narrow the policy, and where the record might be.
+
+items:
+  - id: R2
+    title: Whether a state or ministry ranks fabs for scarce inputs, and the floor it keeps under mature-node output
+    question: >-
+      Has any ministry, provincial list or Big Fund instrument since 2022 ranked fabs or AI lines for tools, parts, resist, gases or
+      service (as the 2022 Shanghai key-enterprise list ranked firms for reopening), and is there a stated or informal floor on mature-
+      node and commodity-DRAM output (auto, industrial and export contracts) that would limit stripping the rest of the fleet?
+    why: >-
+      Full priority against a floor is the policy question itself; the floor on the rest's output (realloc.rest_floor) rests on a
+      Russian aviation analogy, and the drawn intensity (realloc.intensity) on one source's judgement. A documented allocation
+      mechanism, or its absence, would tell which slice is likely.
+    params: [realloc.intensity, realloc.rest_floor, realloc.consumables.*]
+    open_questions: [OQ-063, OQ-064]
+    where_to_look: >-
+      MIIT and NDRC notices, provincial key-enterprise lists, Big Fund III disclosures, auto-chip shortage measures of 2021-22 (which
+      did ration mature-node output), industry-association statements.
+  - id: R1
+    title: How fast and how far SMIC and CXMT have shifted product mix towards AI customers
+    question: >-
+      How do SMIC's N+2/N+3 starts divide between HiSilicon (Ascend), other AI designers and phone SoCs, and CXMT's DRAM starts between
+      commodity DRAM and HBM; who decides the split, and how many quarters did each past shift (the 2024 Ascend-over-Kirin priority,
+      SMIC's 2020-21 refill after the Entity listing, CXMT's HBM ramp) take from decision to output?
+    why: >-
+      The mix channel is the one reallocation that needs no tool to move; its reach and ceiling set how much of the AI fabs' own
+      capacity becomes AI capacity, and its lag and ramp how fast. Its values rest on revenue-share series (a price-affected proxy) and
+      on judgement.
+    params: [realloc.mix.*, fleet.logic.ai_use_share, fleet.hbm.ai_use_share]
+    open_questions: [OQ-061, OQ-070]
+    where_to_look: >-
+      SMIC and CXMT filings (quarterly application mix, the CXMT prospectus and its replies to the exchange), Huawei supply-chain
+      reporting, the 2024 priority reports already cited (Q3-D-035), wafer-start trackers.
+  - id: R7
+    title: How the AI subfleet is split from the rest of the fleet, tool group by tool group
+    question: >-
+      How many etch, deposition, track and metrology tools, and how many immersion scanners, sit at the AI-relevant fabs (SMIC SN1/SN2,
+      the Huawei-linked fabs, CXMT Hefei and Beijing) against the rest of China's fleet; which fabs hold the immersion scanners CTS
+      cannot place; and what share of the AI fabs' capacity works on AI chips today?
+    why: >-
+      Of the reallocation block, the fleet split carries most of the value of information for the plan's decisions (the etch share and
+      the AI-use share rank highest): it sets both what the AI subfleet loses under the cut and how large the donor pool is that any
+      policy draws on. The etch split rests on an equipment-value proxy; the AI-use share on one grade-B secondary source.
+    params: [fleet.*]
+    open_questions: [OQ-065, OQ-068]
+    where_to_look: >-
+      Environmental-impact and acceptance records of the fabs' tool tables (as for Hua Hong Wuxi Fab 7, Q3-I-001..008), customs records
+      by importer, CTS's scanner census (B14), SMIC and CXMT filings.
+  - id: R3
+    title: Whether Chinese fabs strip running tools for parts, and what share of harvested parts work
+    question: >-
+      Do Chinese fabs take modules (stages, lenses, sensors, laser chambers, ESCs, RF generators) from running mature-line tools to keep
+      advanced lines up; how many tools would a fab give up as donors; what share of harvested parts work after transfer; and do
+      scanners check that a module is a genuine, paired part?
+    why: >-
+      Parts harvesting is the channel with the widest ranges and no documented case in China; its reach, ceiling and yield decide how
+      much of the rest's installed base can serve the AI subfleet without moving whole tools.
+    params: [realloc.parts.*]
+    open_questions: [OQ-059, OQ-026]
+    where_to_look: >-
+      Second-hand and refurbishment markets for ASML, Lam and TEL modules in China, domestic spare-part makers' disclosures, the Russian
+      and Iranian aviation cannibalisation record as analogues, interviews with former field-service engineers.
+  - id: R4
+    title: How long a moved tool takes to requalify on an AI line, and whether it has been done between running fabs
+    question: >-
+      How long does a Chinese team take to de-install, move, install and requalify an immersion scanner or an etch or deposition chamber
+      to production on another line without the vendor, with what loss of output; and has it been done between operating fabs since 2022
+      (beyond the SiEn / Pensun / Huawei Dongguan sale to SMIC SN2)?
+    why: >-
+      Whole tools are the channel that moves the most capacity under full priority; its lag and ramp (one of them with no evidence row)
+      and its reach set how fast the rest's fleet becomes AI capacity.
+    params: [realloc.tools.*]
+    open_questions: [OQ-057, OQ-058, OQ-060, OQ-069]
+    where_to_look: >-
+      The SN2 transfer's documents (tool lists, acceptance dates), equipment makers' acceptance periods in prospectuses (Q3-I-065),
+      used-tool brokers, Chinese job postings for tool relocation and requalification.
+  - id: R5
+    title: Where the domestic servicers go first
+    question: >-
+      Are domestic servicers, Huawei-network engineers or SiCarrier staff sent first to SMIC's SN1/SN2 and CXMT, and how fast could the
+      rest's servicers be redirected?
+    why: >-
+      The service channel's reach and lag rest on one press report and own reasoning; service capacity, not tools, may be what binds a
+      redirected fleet.
+    params: [realloc.service.*]
+    open_questions: [OQ-062]
+    where_to_look: >-
+      Reporting on SiCarrier and third-party service on NXT:1980i tools, hiring data, local-government subsidy notices for service firms.
+  - id: R6
+    title: How many idle tools there are, and where
+    question: >-
+      How many tools of each idle kind (crated or warehoused, installed but not released, running below capacity) are at SMIC SN, CXMT,
+      Pensun, SiEn and Huawei Dongguan, and which tools CXMT removed in its 2024 upgrade?
+    why: >-
+      Idle tools are the donor pool that costs the rest nothing; the pools' shares are judgements on wafer-level slack, and the HBM pool
+      has no evidence row.
+    params: [idle.*, fleet.import_qual_lag_q]
+    open_questions: [OQ-067, OQ-072]
+    where_to_look: >-
+      Construction-in-progress notes in SMIC and CXMT filings, local environmental-acceptance records (验收) listing installed tools,
+      customs import records by fab location.

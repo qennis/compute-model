@@ -1,0 +1,11 @@
+# Open items phase 8 leaves (not blockers, not questions for Quinn); PHASE8_STATUS.md lists them.
+items:
+  - title: The full pipeline on a Linux machine with 16 GB or more.
+    text: >-
+      Quinn accepted phase 7's Linux replication as it stands (Q99): the 200-draw replications on macOS and linux/aarch64, and the full
+      make reproduce in Docker that stopped in its robustness step when a 10 GiB VM ran out of memory. A rerun of the full pipeline on a
+      Linux machine with 16 GB or more remains open.
+  - title: Sub-tier Chinese content in germanium (Q25).
+    text: >-
+      west.germanium.china_share's low (0.23) is the direct share, a floor on Chinese content; the sub-tier content is an open question
+      (OQ-148 in evidence/tables/open_questions.csv; low priority: West-side, it matters only if the truce collapses).

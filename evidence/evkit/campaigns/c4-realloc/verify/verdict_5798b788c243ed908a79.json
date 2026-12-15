@@ -1,0 +1,16 @@
+{
+ "packet_id": "5798b788c243ed908a79",
+ "packet_sha": "5798b788c243ed908a79",
+ "status": "accepted",
+ "grade": "C",
+ "primary": false,
+ "independence_key": "Center for Technology & Statecraft (Brown & Khan), DUV Immersion Lithography report, Appendix E fab-allocation Monte Carlo (2026Q1)",
+ "mapping_expr": "",
+ "mapped_low": 0.52,
+ "mapped_high": 0.52,
+ "source_title": "DUV Immersion Lithography: The Foundation of the US AI Advantage (Center for Technology & Statecraft; Brown & Khan), Appendix E and Appendix F 'AI Allocation'",
+ "source_date": "2026-09-26",
+ "better_original": "",
+ "notes": "Quote exact (Appendix E, 'Allocation to advanced fabs', NXT:1980i Monte Carlo components); 2026Q1 per Appendix E. Formula 33/(33+24+6) = 33/63 = 0.524 -> 0.52 checked. Definition: fleet.logic.ai_hbm_share = share of the AI subfleet's scanners on the HBM curve (CXMT); with one ai_use_share across the AI fabs (model/china.py fleet_shares) this equals CXMT's share of the AI-fab immersion fleet. The three components are exactly the model's AI-fab set (CXMT; SMIC's Shanghai fabs, which CTS uses for SMIC's advanced fleet after removing legacy Beijing; Guangdong Huawei-linked fabs). Caveats: NXT:1980i only (adding CXMT's 3 NXT:2050i + 6 NXT:2100i and SMIC's 7 NXT:2050i gives 42/79 = 0.53, essentially the same, checked against Appendix E text); ratio of component medians, not a joint central (the Guangdong component is right-skewed 3/6/22, so the ratio's distribution would sit lower in high-Guangdong draws); Guangdong includes SwaySure's DRAM lines, which a strict 'CXMT only' reading puts on the logic side and a 'DRAM/HBM curve' reading on the HBM side; SMIC Shanghai may include some non-advanced lines. Identity mapping. Grade C: extractor's ratio over a reputable source's (B) component medians; the source does not state the ratio. Same document as the other two packets: one source.",
+ "matched_independent_copy": false
+}

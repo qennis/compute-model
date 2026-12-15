@@ -1,0 +1,2 @@
+quantity,sample,n,p05,median,p95,runs_lower,net_landed_share_median,before_netting,decision
+"C(H200 state) - C(fold), end of horizon, fold runs; stock h200.hk_stock_m 0.4|0.5|0.7 M per run, netted against the scheduled licensed flow (D-RS-FILL237-01d)","test draws: 60 on seed 3 (not the result; delay_fold_h200_2030 comes from the 10,000-run build, as a range)",24,-0.218,0.0,0.4068,10,0.892,"median -0.022, p5 -0.249, p95 0.435, lower in 14 (c2dc9c6b)",D-RS-FILL237-01a; -01c; -01d

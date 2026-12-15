@@ -1,0 +1,42 @@
+claim_id,supersedes,action,locator,verify_after_merge,check_id,in_force,verdict,check_method,visual,private
+,,no row: re-quoted on lane verifypass as B3-J-028-v1 (D-RS-VER-04a); capture imported only (PAY03_IMPORT.csv); same bytes as its corpus copy (sha 958ff5d9...),,python -m pipeline.evidence.verify --set ids --ids B3-J-028-v1 --append,B3-J-028,B3-J-028,PASS,normalised,n,n
+FADE-207-05-f1-l1,FADE-207-05-f1,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids FADE-207-05-f1-l1 --append,FADE-207-05-f1,FADE-207-05-f1,PASS,normalised,n,y
+,,kept: flag / fallback stays (NOT RECOVERABLE),,,RLB-002,RLB-002,NOT RECOVERABLE,no,n,n
+,,kept: flag / fallback stays (NOT RECOVERABLE),,,RLB-003,RLB-003,NOT RECOVERABLE,no,n,n
+QS-SEMI-010-l2,QS-SEMI-010-l1,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-SEMI-010-l2 --append,QS-SEMI-010-l1,QS-SEMI-010-l1,PASS,exact,y,y
+QS-FR-004a-l2,QS-FR-004a-l1,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-FR-004a-l2 --append,QS-FR-004a-l1,QS-FR-004a-l1,PASS,normalised,n,n
+QS-FR-004b-l2,QS-FR-004b-l1,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-FR-004b-l2 --append,QS-FR-004b-l1,QS-FR-004b-l1,PASS,normalised,n,n
+,,no row: in force QS-HH-002-l2 (D-RS-XLS-01) already cites capture C-68411ea58c50baba with no flag; its locator names the 数量 cell C3: True,,python -m pipeline.evidence.verify --set ids --ids QS-HH-002-l2 --append,QS-HH-002-l1,QS-HH-002-l2,PASS,exact,n,n
+,,no row: in force QS-HH-003-l2 (D-RS-XLS-01) already cites capture C-4cc3dac626907d8a with no flag; its locator names the 数量 cell C3: True,,python -m pipeline.evidence.verify --set ids --ids QS-HH-003-l2 --append,QS-HH-003-l1,QS-HH-003-l2,PASS,exact,n,n
+,,no row: in force QS-HH-005-l2 (D-RS-XLS-01) already cites capture C-c85c5a79ecfca55f with no flag; its locator names the 数量 cell C3: True,,python -m pipeline.evidence.verify --set ids --ids QS-HH-005-l2 --append,QS-HH-005-l1,QS-HH-005-l2,PASS,exact,n,n
+,,no row: in force QS-HH-007-l2 (D-RS-XLS-01) already cites capture C-5c4717af73f515f1 with no flag; its locator names the 数量 cell C3: True,,python -m pipeline.evidence.verify --set ids --ids QS-HH-007-l2 --append,QS-HH-007-l1,QS-HH-007-l2,PASS,exact,n,n
+,,no row: in force QS-HH-009-l2 (D-RS-XLS-01) already cites capture C-47b18899eafdd256 with no flag; its locator names the 数量 cell C3: True,,python -m pipeline.evidence.verify --set ids --ids QS-HH-009-l2 --append,QS-HH-009-l1,QS-HH-009-l2,PASS,exact,n,n
+,,no row: in force QS-HH-011-l2 (D-RS-XLS-01) already cites capture C-6ddf66b104431433 with no flag; its locator names the 数量 cell C3: True,,python -m pipeline.evidence.verify --set ids --ids QS-HH-011-l2 --append,QS-HH-011-l1,QS-HH-011-l2,PASS,exact,n,n
+,,no row: in force QS-HH-013-l2 (D-RS-XLS-01) already cites capture C-fc11bea71afa9252 with no flag; its locator names the 数量 cell C3: True,,python -m pipeline.evidence.verify --set ids --ids QS-HH-013-l2 --append,QS-HH-013-l1,QS-HH-013-l2,PASS,exact,n,n
+,,no row: in force QS-HH-015-l2 (D-RS-XLS-01) already cites capture C-99f8b8973775ed13 with no flag; its locator names the 数量 cell C3: True,,python -m pipeline.evidence.verify --set ids --ids QS-HH-015-l2 --append,QS-HH-015-l1,QS-HH-015-l2,PASS,exact,n,n
+QS-RT-021-l2,QS-RT-021-l1,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-RT-021-l2 --append,QS-RT-021-l1,QS-RT-021-l1,PASS,normalised,n,n
+QS-RW-026-l2,QS-RW-026-l1,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-RW-026-l2 --append,QS-RW-026-l1,QS-RW-026-l1,PASS,normalised,n,n
+QS-SEMI-011-l2,QS-SEMI-011-l1,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-SEMI-011-l2 --append,QS-SEMI-011-l1,QS-SEMI-011-l1,PASS,exact,y,y
+QS-SP-010-l4,QS-SP-010-l3,superseded: flag lifted,exact,python -m pipeline.evidence.verify --set ids --ids QS-SP-010-l4 --append,QS-SP-010-l1,QS-SP-010-l3,PASS,exact,n,n
+QS-SP-011-l4,QS-SP-011-l3,superseded: flag lifted,exact,python -m pipeline.evidence.verify --set ids --ids QS-SP-011-l4 --append,QS-SP-011-l1,QS-SP-011-l3,PASS,exact,n,n
+QS-FR-015-l3,QS-FR-015-l2,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-FR-015-l3 --append,QS-FR-015-l2,QS-FR-015-l2,PASS,normalised,n,n
+QS-FR-037-l3,QS-FR-037-l2,superseded: flag lifted,meaning differs,python -m pipeline.evidence.verify --set ids --ids QS-FR-037-l3 --append,QS-FR-037-l2,QS-FR-037-l2,PASS,normalised,n,n
+QS-PAP2-004-l1,QS-PAP2-004,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-PAP2-004-l1 --append,QS-PAP2-004,QS-PAP2-004,PASS,normalised,n,y
+QS-PAP2-005-l1,QS-PAP2-005,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-PAP2-005-l1 --append,QS-PAP2-005,QS-PAP2-005,PASS,normalised,n,y
+QS-PAP2-013-l1,QS-PAP2-013,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-PAP2-013-l1 --append,QS-PAP2-013,QS-PAP2-013,PASS,normalised,n,y
+QS-PAP2-052-l1,QS-PAP2-052,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-PAP2-052-l1 --append,QS-PAP2-052,QS-PAP2-052,PASS,normalised,n,y
+QS-PAP2-053-l1,QS-PAP2-053,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-PAP2-053-l1 --append,QS-PAP2-053,QS-PAP2-053,PASS,normalised,n,y
+QS-PAP2-054-l1,QS-PAP2-054,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-PAP2-054-l1 --append,QS-PAP2-054,QS-PAP2-054,PASS,normalised,n,y
+QS-PAP2-055-l1,QS-PAP2-055,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-PAP2-055-l1 --append,QS-PAP2-055,QS-PAP2-055,PASS,normalised,n,y
+QS-PAP2-056-l1,QS-PAP2-056,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-PAP2-056-l1 --append,QS-PAP2-056,QS-PAP2-056,PASS,normalised,n,y
+QS-PAP2-057-l1,QS-PAP2-057,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-PAP2-057-l1 --append,QS-PAP2-057,QS-PAP2-057,PASS,normalised,n,y
+QS-PAP2-058-l1,QS-PAP2-058,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-PAP2-058-l1 --append,QS-PAP2-058,QS-PAP2-058,PASS,normalised,n,y
+QS-PAP2-059-l1,QS-PAP2-059,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-PAP2-059-l1 --append,QS-PAP2-059,QS-PAP2-059,PASS,normalised,n,y
+QS-PAP2-078-l1,QS-PAP2-078,superseded: flag lifted,not found,python -m pipeline.evidence.verify --set ids --ids QS-PAP2-078-l1 --append,QS-PAP2-078,QS-PAP2-078,PASS,no (text layer); labels read from the rendered page,y,y
+QS-CTS-022-l3,QS-CTS-022-l2,superseded: re-quoted (item 4); flag lifted,normalised,python -m pipeline.evidence.verify --set ids --ids QS-CTS-022-l3 --append,QS-CTS-022-l2,QS-CTS-022-l2,FAIL,no,n,n
+QS-CTS-023-l3,QS-CTS-023-l2,superseded: re-quoted (item 4); flag lifted,normalised,python -m pipeline.evidence.verify --set ids --ids QS-CTS-023-l3 --append,QS-CTS-023-l2,QS-CTS-023-l2,FAIL,no,n,n
+RC-020-l2,RC-020-l1,superseded: payload-lost flag lifted (ruling 3a),exact,python -m pipeline.evidence.verify --set ids --ids RC-020-l2 --append,RC-020,RC-020-l1,PASS (main 23:03),,n,n
+RC-003-l1,RC-003,superseded: re-quoted (ruling 3b),exact,python -m pipeline.evidence.verify --set ids --ids RC-003-l1 --append,RC-003,RC-003,PASS (main 23:03),,n,n
+RC-003-n1,,new row (ruling 3b),exact,python -m pipeline.evidence.verify --set ids --ids RC-003-n1 --append,RC-003,,PASS (main 23:03),,n,n
+RC-024-l3,RC-024-l2,superseded: re-quoted (ruling 3c),exact,python -m pipeline.evidence.verify --set ids --ids RC-024-l3 --append,RC-024,RC-024-l2,ruling (main 22:58),,n,n
+RC-005-l3,RC-005-l2,superseded: low 2.3 -> 2.4 (ruling 3d),exact,python -m pipeline.evidence.verify --set ids --ids RC-005-l3 --append,RC-005,RC-005-l2,ruling (main 22:58),,n,n

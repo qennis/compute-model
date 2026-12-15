@@ -1,0 +1,11 @@
+# S4_policed, contract variant Tc3 (the allocation stage-1 period; D-RS-A2-03).
+id: rv2_S4_policed_Tc3
+kind: retaliation
+label: "full crackdown: legal texts lapse plus a policed squeeze (S4); contracts / pro rata for 3 months (Tc3)"
+status: example
+base: rv2_S4_policed
+sources: [D-RS-A2-03]
+hits:
+  west_econ:
+    rows:
+      contract: we.contract.Tc3

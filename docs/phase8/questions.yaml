@@ -1,0 +1,18 @@
+# Questions for Quinn from phase 8: genuine judgement calls the phase 8 prompt does not settle (census corrections are not
+# questions; each block's own file under docs/phase8/questions/ is the source). PHASE8_STATUS.md lists them.
+questions:
+- title: KR and SG imposed leakage, which makes the fold's slip act on them
+  text: 'Quinn''s answer Q20 extends the fold''s certification slip to KR and SG as to NL and JP. Under the default late_cert deadline
+    a slip only moves the switch from the imposed to the certified leakage, and KR and SG have no imposed-extra row (ally.imposed_extra.NL
+    and .JP have no KR or SG counterpart; Q7 proposed none), so the slip changes nothing for them in the default model. Add an imposed-extra
+    row for KR and SG (for example a copy of ally.imposed_extra.JP, as ally.cert_q.KR copies ally.cert_q), or keep their imposed and
+    certified leakage equal (Q7''s KR leakage already describes enforcement against non-US firms)? (block STB: docs/phase8/questions/STB.yaml)'
+- title: West-side targets in the elicitation
+  text: 'On the conditional ranking, phase 7''s selection rule (the ten highest-ranked judgements of grade C, D or none that are observable
+    quantities) picks three West-side parameters (west.nd_magnet.china_share, west.optics_module.sub_end_yr, west.hf.sub_end_yr: questions T21, T22, T28, on phase 8''s canonical run p6-66109b1a0114), which the semiconductor-equipment experts the seed questions are built for may not know. The rule was kept as written
+    (Q96: "rebuild the elicitation targets on this"). Should the rule be limited to China-side quantities (the next three eligible would
+    replace them), or the panel widened to include data-centre supply-chain experts with seeds of their own? (block VOI: docs/phase8/questions/VOI.yaml)'
+- title: The other copula groups' members
+  text: 'Q96 names china_soften only, so the ally group''s members (ally.leakage.decay_q, .NL, .JP: three of the top four of the new ranking) keep their own EVPPI, which includes the ally factor''s signal (the ally factor alone is worth 6.5% against the members'' 6.6% attributed). Should the ally group (and west_adjust, fold) be ranked with their factors held fixed too? The method
+    is in place: adding a group to analysis_plan.yaml decisions.conditional_on_factor does it (a plan change and a deviation). (block
+    VOI: docs/phase8/questions/VOI.yaml)'

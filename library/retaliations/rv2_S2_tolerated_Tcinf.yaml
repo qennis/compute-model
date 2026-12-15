@@ -1,0 +1,11 @@
+# S2_tolerated, contract variant Tcinf (the allocation stage-1 period; D-RS-A2-03).
+id: rv2_S2_tolerated_Tcinf
+kind: retaliation
+label: "October 2025 package returns (S2), leaky (tolerated); pro rata throughout (Tcinf)"
+status: example
+base: rv2_S2_tolerated
+sources: [D-RS-A2-03]
+hits:
+  west_econ:
+    rows:
+      contract: we.contract.Tcinf

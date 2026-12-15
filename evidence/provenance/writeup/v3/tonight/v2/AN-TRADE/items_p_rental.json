@@ -1,0 +1,576 @@
+{
+ "draws": 1000,
+ "items": [
+  {
+   "name": "p_rental_ifr",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "rented_rule": "none"
+    },
+    {
+     "measures": [
+      "RASA"
+     ]
+    },
+    {
+     "rented_runoff": "mixed"
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    }
+   },
+   "pairs": [
+    [
+     "Moff",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ],
+   "overrides": {
+    "nonfab.rented.rule_reach": [
+     0.4,
+     0.545,
+     0.71
+    ],
+    "nonfab.rented.rasa_lag_q": [
+     0,
+     0.05,
+     0.33
+    ],
+    "nonfab.rented.wind_q": [
+     0.33,
+     1,
+     3.5
+    ],
+    "nonfab.rented.runoff_gf_prob": [
+     0.1,
+     0.25,
+     0.45
+    ]
+   }
+  },
+  {
+   "name": "p_rental_ifr_fold",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "rented_rule": "none"
+    },
+    {
+     "measures": [
+      "RASA"
+     ]
+    },
+    {
+     "rented_runoff": "mixed"
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    }
+   },
+   "pairs": [
+    [
+     "Moff-sun",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ],
+   "overrides": {
+    "nonfab.rented.rule_reach": [
+     0.4,
+     0.545,
+     0.71
+    ],
+    "nonfab.rented.rasa_lag_q": [
+     0,
+     0.05,
+     0.33
+    ],
+    "nonfab.rented.wind_q": [
+     0.33,
+     1,
+     3.5
+    ],
+    "nonfab.rented.runoff_gf_prob": [
+     0.1,
+     0.25,
+     0.45
+    ],
+    "scenario.sunset_q": [
+     1,
+     2,
+     4
+    ]
+   }
+  },
+  {
+   "name": "p_both_ifr",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "rented_rule": "none"
+    },
+    {
+     "measures": [
+      "RASA"
+     ]
+    },
+    {
+     "rented_runoff": "mixed"
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    }
+   },
+   "pairs": [
+    [
+     "M",
+     "R0"
+    ],
+    [
+     "M-mix",
+     "R0"
+    ],
+    [
+     "M-full",
+     "R0"
+    ],
+    [
+     "M-mix-wd",
+     "R0"
+    ],
+    [
+     "Moff",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ],
+   "overrides": {
+    "nonfab.rented.rule_reach": [
+     0.4,
+     0.545,
+     0.71
+    ],
+    "nonfab.rented.rasa_lag_q": [
+     0,
+     0.05,
+     0.33
+    ],
+    "nonfab.rented.wind_q": [
+     0.33,
+     1,
+     3.5
+    ],
+    "nonfab.rented.runoff_gf_prob": [
+     0.1,
+     0.25,
+     0.45
+    ]
+   }
+  },
+  {
+   "name": "p_both_ifr_cnone",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "rented_rule": "none"
+    },
+    {
+     "measures": [
+      "RASA"
+     ]
+    },
+    {
+     "rented_runoff": "mixed"
+    },
+    {
+     "cert_scenario": {
+      "NL": "C-none",
+      "JP": "C-none",
+      "rest": "as_NL"
+     }
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    }
+   },
+   "pairs": [
+    [
+     "M",
+     "R0"
+    ],
+    [
+     "M-mix",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ],
+   "overrides": {
+    "nonfab.rented.rule_reach": [
+     0.4,
+     0.545,
+     0.71
+    ],
+    "nonfab.rented.rasa_lag_q": [
+     0,
+     0.05,
+     0.33
+    ],
+    "nonfab.rented.wind_q": [
+     0.33,
+     1,
+     3.5
+    ],
+    "nonfab.rented.runoff_gf_prob": [
+     0.1,
+     0.25,
+     0.45
+    ]
+   }
+  },
+  {
+   "name": "p_both_ifr_fold",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "rented_rule": "none"
+    },
+    {
+     "measures": [
+      "RASA"
+     ]
+    },
+    {
+     "rented_runoff": "mixed"
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    }
+   },
+   "pairs": [
+    [
+     "M-mix-wd-sun",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ],
+   "overrides": {
+    "nonfab.rented.rule_reach": [
+     0.4,
+     0.545,
+     0.71
+    ],
+    "nonfab.rented.rasa_lag_q": [
+     0,
+     0.05,
+     0.33
+    ],
+    "nonfab.rented.wind_q": [
+     0.33,
+     1,
+     3.5
+    ],
+    "nonfab.rented.runoff_gf_prob": [
+     0.1,
+     0.25,
+     0.45
+    ],
+    "scenario.sunset_q": [
+     1,
+     2,
+     4
+    ]
+   }
+  },
+  {
+   "name": "p_rental_ifr_wind",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "rented_rule": "none"
+    },
+    {
+     "measures": [
+      "RASA"
+     ]
+    },
+    {
+     "rented_runoff": "wind"
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    }
+   },
+   "pairs": [
+    [
+     "Moff",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ],
+   "overrides": {
+    "nonfab.rented.rule_reach": [
+     0.4,
+     0.545,
+     0.71
+    ],
+    "nonfab.rented.rasa_lag_q": [
+     0,
+     0.05,
+     0.33
+    ],
+    "nonfab.rented.wind_q": [
+     0.33,
+     1,
+     3.5
+    ],
+    "nonfab.rented.runoff_gf_prob": [
+     0.1,
+     0.25,
+     0.45
+    ]
+   }
+  }
+ ]
+}

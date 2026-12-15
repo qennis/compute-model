@@ -1,0 +1,10 @@
+# D-RS-A3-06 defined this as a stub before model.teardown existed. The flag is now in the model (D362;
+# default brick, inert) and configs/toy.yaml now names it (D-RS-INT-A3-03): the runnable entry is resp_teardown_denial. This file stays
+# as the retired stub so old references resolve.
+id: teardown
+kind: response
+label: "Teardown under denial (retired stub; see resp_teardown_denial)"
+status: retired
+sources: [brick.teardown.rate_mult, brick.teardown.lag_cut_q, brick.teardown.already_captured, D-RS-INT-A3-03]
+hits: {}
+model_flags: {}

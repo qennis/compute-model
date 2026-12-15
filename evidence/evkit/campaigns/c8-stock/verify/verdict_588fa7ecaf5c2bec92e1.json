@@ -1,0 +1,17 @@
+{
+ "packet_id": "588fa7ecaf5c2bec92e1",
+ "packet_sha": "588fa7ecaf5c2bec92e1",
+ "status": "needs-human",
+ "grade": "A",
+ "primary": true,
+ "independence_key": "CanSemi Technology (粤芯半导体) ChiNext IPO prospectus, cninfo, Oct 2026",
+ "mapping_expr": "x",
+ "mapped_low": 3.52,
+ "mapped_high": 3.52,
+ "matched_independent_copy": false,
+ "source_title": "粤芯半导体技术股份有限公司 首次公开发行股票并在创业板上市招股说明书",
+ "source_date": "2026-10-08",
+ "better_original": "",
+ "kind": "point",
+ "notes": "Read PDF p.163 (1-1-162, 原材料采购, 单位 万元, 2025 总计 135,947.97) and p.259 (1-1-258, 存货跌价准备 table, 2025-12-31 原材料 账面余额 39,910.64 万元). Same issuer (CanSemi), same year, same unit; 39,910.64/135,947.97*12 = 3.52 checks; quote exact after normalisation. Primary filing, grade A for the arithmetic. Definition fit fails: stock.cover_months is the shared spare-part pool in months of gross tool-part failures (model/china.py l.589); this is all raw materials in months of all raw-material purchases, and spare parts are only 15.6% of 2025 purchases (21,193.79) while wafers are 28% and 'other' 30%, so the ratio is dominated by fast-turning wafers, gases and chemicals. The p.258 text says the 2025 raw-material rise was production-driven stock build for orders. Spare-part share of inventory is not disclosed and purchases are not gross failures (repairs, growth), so the mapping needs judgement and no bound direction follows. Also a mature-node fab not under a cut. Left to the lead: at most a weak proxy point, not the definition."
+}

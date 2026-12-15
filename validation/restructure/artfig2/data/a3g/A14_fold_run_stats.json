@@ -1,0 +1,22 @@
+{
+ "run_id": "grid-20261209-50709811",
+ "git_head": "507098112ca59ffd04198d05232565b1311c4ad6",
+ "export_dir": "~/match_data/qexport/grid-20261209-50709811",
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "n": 10000,
+ "array": "delay_china_installed",
+ "columns": "0 = end-2026, 8 = end-2028, 16 = end-2030",
+ "decision": "D-RS-ARTFIG2-09",
+ "fa_mean": 7.331140106734541,
+ "fa_fold_runs_p50": 1.653462100010974,
+ "fa_fold_runs_p05": 0.34228497778946343,
+ "fa_fold_runs_p95": 5.18350084417162,
+ "fold_share": 0.4792,
+ "allies_share_of_fold_runs": 0.7120200333889816
+}

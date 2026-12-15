@@ -1,0 +1,32 @@
+item,name,lead,capture,ok,growth,growth_factor,share,run_rate_musd_month,window_musd,baseline_musd,excess_musd,extra_cover_months,value,source
+check,Comtrade NL->CN 848690 2021,182.2,182.2,True,,,,,,,,,,
+check,Comtrade NL->CN 848690 2022,149.8,149.8,True,,,,,,,,,,
+check,Comtrade NL->CN 848690 2023,245.0,245.0,True,,,,,,,,,,
+check,Comtrade NL->CN 848690 2024,344.6,344.6,True,,,,,,,,,,
+check,Comtrade NL->CN 848690 2025,415.1,415.1,True,,,,,,,,,,
+check,Comtrade NL->CN 848620 2021,2350,2350,True,,,,,,,,,,
+check,Comtrade NL->CN 848620 2022,2232,2232,True,,,,,,,,,,
+check,Comtrade NL->CN 848620 2023,6534,6534,True,,,,,,,,,,
+check,Comtrade NL->CN 848620 2024,9692,9692,True,,,,,,,,,,
+check,Comtrade NL->CN 848620 2025,8266,8266,True,,,,,,,,,,
+check,Comtrade NL->CN 848690 month 202509,44.5,44.5,True,,,,,,,,,,
+check,Comtrade NL->CN 848690 month 202510,40.2,40.2,True,,,,,,,,,,
+check,Comtrade NL->CN 848690 month 202511,47.1,47.1,True,,,,,,,,,,
+check,Comtrade NL->CN 848690 month 202512,81.1,81.1,True,,,,,,,,,,
+check,Comtrade NL->CN 848690 2026 Jan-Sep,318.4,318.4,True,,,,,,,,,,
+check,Comtrade NL->CN 848690 Q4 2025,168.4,168.4,True,,,,,,,,,,
+check,Comtrade NL->CN 848690 Q4 2024,66.4,66.4,True,,,,,,,,,,
+extra_cover,,,,,flat (no installed-base growth),1.0,"uniform (excess litho share = run-rate litho share, 0.9)",27.43,531.2,356.6,174.6,6.4,,
+extra_cover,,,,,flat (no installed-base growth),1.0,"excess all litho, run-rate share 0.8",27.43,531.2,356.6,174.6,8.0,,
+extra_cover,,,,,half the cumulative NL tool-export growth,1.199,"uniform (excess litho share = run-rate litho share, 0.9)",27.43,531.2,427.4,103.8,3.2,,
+extra_cover,,,,,half the cumulative NL tool-export growth,1.199,"excess all litho, run-rate share 0.8",27.43,531.2,427.4,103.8,3.9,,
+extra_cover,,,,,cumulative NL tool exports since 2021 (no lag),1.397,"uniform (excess litho share = run-rate litho share, 0.9)",27.43,531.2,498.2,33.0,0.9,,
+extra_cover,,,,,cumulative NL tool exports since 2021 (no lag),1.397,"excess all litho, run-rate share 0.8",27.43,531.2,498.2,33.0,1.1,,
+assumption,installed-base growth scaling,,,,,,,,,,,,1.0 to 1.40,"Comtrade NL->CN 848620 (FADE-216-T2021..T2025): cumulative tool exports since 2021, end-2025 over end-2024 (as the derivation of parts.stocked.scale.*; D-RS-FADE-06k); 1.0 if new tools (warranty, newer) draw no extra parts in their first year"
+assumption,litho share of NL-reported 848690,,,,,,,,,,,,"0.8 | 0.9 | 0.97 (run-rate, the cases below); the excess's share up to 1.0","the cases as registered in D-RS-FADE-06h. The row parts.stocked.litho_share is 0.93 | 0.971 | 0.971 (B17-003 as given; D-RS-FADE-06k addendum): lithography MACHINES' share of Dutch-origin 8486 value, a proxy for the parts share, grade C; no published split (EU CN8 84869090 is the residual line, GACC's 8486909910 is not public). Read by no model code. Equal shares cancel in months; the high case puts the whole excess on litho with the run-rate at 0.8."
+reconcile,"lead's Fable check of parts215 (PF-01, PF-05)",,,,,,,,,,,,"PF-05: main's comtrade_cn_tariffline_full_2021..2025_848690.json reproduce parts215's Comtrade rows. Parts215's 2025 base contains the Q4 excess, so its ex-excess central is 5.8 months, not 4.6. PF-01: the 0.9 service class row is read by no litho part in the headline (US repair = service:US 1.0 x reach x (1-r_keep)); neither parts state of this lane reads it (stocked: the parts' pool x parts.stocked.scale.*; dry: cover at stock.cover_months's low and bite 1 on the items part:light_src_us / part:light_src_jp by name, so JP's missing eff key does not matter)",the lead's message of 6 Dec
+reconcile,"lane parts215 (PARTS215_COVER.csv, restructure/parts215 141f8531)",,,,,,,,,,,,"cover_scale stage_optics 1.31 (15.7 months; upper 2.06), gen_spares 1.19 (14.3; upper 1.66), light_src 1.0 (1.19)","parts215 used Comtrade / Eurostat rows it could not match to a manifest; this lane's NL-reported Comtrade figures are checked against main's capture (rows 'check'). On a 12-month central pool, parts215's 1.19-1.31 = +2.3 to +3.7 months, inside this lane's range; its uppers (+7.9 to +12.7) at or above this lane's high."
+result,"parts.stocked.scale.stage_optics / gen_spares (the derivation, methods:computed)",,,,,,,,,,,,"growth 1.1986 (half case), extra 3.16 months, scale 1 + extra / 12 = 1.26",evidence/tables/derivations.csv (equal shares; the same Comtrade inputs). The state parts_stocked is the leakage pin; this scale alone moves the paired median by 0.000 (D-RS-FADE-06k)
+result,"implied extra cover, months of the litho parts flow",,,,,,,,,,,,0.9 to 8.0,excess (Sep 2025 - Sep 2026 minus the Jan 2024 - Aug 2025 run-rate x growth) / monthly run-rate x growth; see rows
+result,"US / JP light-source parts (GACC by origin, Jan-Oct 2026 vs 2025)",,,,,,,,,,,,"JP +28.7%, US +18.0%, NL +58.8%",GACC 84869099 (FADE-216-G*): JP and US grow no faster than the installed base; at flat growth JP's +29% would add about 3.4 months of the JP flow (the high end); Cymer (US) parts are squeezed
+compare,stock.cover_months x cover_scale,,,,,,,,,,,,3|12|24 months x cover_scale (litho.light_src 0.1|1|3),"the central 12 months plus the implied extra 0.9 to 8.0 months = 12.9 to 20.0 months; the old placeholder 24 sat at or above the high end (no longer read, D-RS-FADE-06e); parts_stocked's stockpile sub-leg uses this lane's computed scale 1.26 (15.1 months at the central), inside this range; parts215's 1.19 / 1.31 are no longer used"

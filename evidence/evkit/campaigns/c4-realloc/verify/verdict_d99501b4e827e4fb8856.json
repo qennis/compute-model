@@ -1,0 +1,16 @@
+{
+ "packet_id": "d99501b4e827e4fb8856",
+ "packet_sha": "d99501b4e827e4fb8856",
+ "status": "accepted",
+ "grade": "B",
+ "primary": false,
+ "independence_key": "Center for Technology & Statecraft (Brown & Khan), DUV Immersion Lithography report, Appendix E fab-allocation Monte Carlo (2026Q1)",
+ "mapping_expr": "",
+ "mapped_low": 0.27,
+ "mapped_high": 0.53,
+ "source_title": "DUV Immersion Lithography: The Foundation of the US AI Advantage (Center for Technology & Statecraft; Brown & Khan), Appendix E and Appendix F 'AI Allocation'",
+ "source_date": "2026-09-26",
+ "better_original": "",
+ "notes": "Quote exact in the capture (Appendix F, AI Allocation > Allocation to advanced fabs, 'We adopt the estimates from Appendix E'); context read in Appendix E 'Allocation to advanced fabs' (five Monte Carlo components) and the stockpile paragraph ('imported by Chinese-owned fabs through 2026Q1'), so the as_of flag resolves to 2026Q1; it is CTS's present-allocation estimate (Baseline keeps it), not a forecast. Definition (model/china.py fleet_shares; configs/toy.yaml groups): fleet.logic.ai_fab_share is the share of the logic chain's Chinese-owned fleet (immersion scanners, tracks; etch has its own row) at AI-relevant fabs (SMIC advanced lines, Huawei-linked fabs, CXMT), foreign-owned fabs in none. CTS: share of the Chinese-owned NXT:1980i fleet (multinational fabs removed) at fabs 'producing advanced logic or DRAM suitable for AI chips' - same concept and denominator ownership. Differences, both stated in the packet and verified in the text: (1) population NXT:1980i only (249/270/294 of 312/343/383 Chinese-owned DUVi; NXT:1970i-and-older 29/45/69 mostly legacy, NXT:2050i/2100i mostly advanced, so the bias partly cancels); (2) CTS's advanced set is wider than the model's named fabs: it adds other Shanghai advanced logic incl. Hua Hong Fab 6/8a (5/19/49), Beijing others (1/2/22) and other provinces incl. JHICC (1/3/30), each with wide upside - this leans the share high relative to the model's named set; whether those fabs count as 'AI-relevant' is a reading the model's parenthetical list does not settle, so treat 0.53 as a generous upper end. The value is already a fraction (scale percent->fraction applied by the gate): identity mapping. Grade B: reputable think tank, stated Monte Carlo method with documented inputs; the CTS's own figure, not a relay.",
+ "matched_independent_copy": false
+}

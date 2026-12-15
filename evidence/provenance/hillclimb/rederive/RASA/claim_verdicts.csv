@@ -1,0 +1,35 @@
+claim_id,verdict,notes
+RRASA-001,accept,"Quote exact in C-76274e44e50be3cf. Actions parsed from the XML agree: introduced/referred 2025-04-07; ordered reported 51-0 2025-04-09; passed under suspension 369-22, Roll no. 13, 2026-01-12; received in Senate and referred to Banking 2026-01-13; updateDate 2026-01-15T04:08Z; relatedBills and committeeReports empty."
+RRASA-002,accept,"Quote exact in C-38d112723971b1f4. Only two actions, both 2025-12-17; updateDate 2026-08-05; cosponsors Wyden, Cotton, Coons (2025-12-17), R. Scott (2026-06-18), Banks and Slotkin (2026-08-04): six, as stated."
+RRASA-003,accept,Quote exact in the engrossed text; the mens-rea words and the could-pose-a-serious-risk clause are in the capture as the notes say; the introduced text (C-7e136a2a180691c7) has the any-other-form-of-access limb the engrossed text drops.
+RRASA-004,accept,"Quote exact. Checked the capture (1,232 words after tag stripping): no 3A090, no not-later-than, condition-precedent and kept-fully-and-currently-informed clauses present."
+RRASA-005,accept,Quote exact in the engrossed text.
+RRASA-006,accept,Quote exact in BILLS-119s3519is.
+RRASA-007,accept,"Quote exact; the CBRN, offensive-cyber and evades-human-control limbs are in the text as the quantity says."
+RRASA-008,accept,Quote exact.
+RRASA-009,accept,Quote exact; (l) Termination and sec. 4 report (Not later than 1 year) found; no other not-later-than clause in the bill.
+RRASA-010,accept,"Quote matches the capture after whitespace normalisation (HTML line breaks). Header confirmed: SA 6211, McCormick for himself, Wyden, Cotton and Banks; ordered to lie on the table; Subtitle F--Remote Access Security Act, SEC. 1271."
+RRASA-011,accept,Quote matches after whitespace normalisation; the 3A090 TPP standard and the three limbs (i)-(iii) read as stated.
+RRASA-012,accept,Quote matches after whitespace normalisation (new 1753(c)(4) Rule of construction).
+RRASA-013,accept,"Quote matches after whitespace normalisation. Checked SA 6211 (2,434 words): Not later than only in sec. 1274 (1 year report); termination 10 years after enactment in 1272(g)."
+RRASA-014,accept,"Quote matches after whitespace normalisation; SA 6211 cites 4872(d)(2) where S. 3519 cites 4872(f)(2), as the notes say."
+RRASA-015,amend,"Quote matches after whitespace normalisation and the finding holds: within SA 6691 (166k words, the whole amendment is in the granule) Remote Access Security 0, infrastructure as a service 0, cloud infrastructure service 0. But the derivation counts remote access over the whole granule (4: bitcoin mining and grid cybersecurity are in other amendments of that day) and omits the fourth hit; inside SA 6691 the words occur twice: the KYC licence condition in sec. 6243 (the licence requirement for covered integrated circuits to countries of concern, the AI OVERWATCH-type text) and a police mental-health finding. Derivation corrected in claims_verified.csv. The Chip Security Act (secs. 6081-6086) and the MATCH text (sec. 6040, covered semiconductor manufacturing equipment) are in SA 6691; the name OVERWATCH is not, the mechanism (sec. 6243) is."
+RRASA-016,accept,"Quote exact in the Rules Committee page; row 150 (Lawler, Version 1, Bi-Partisan) carries status Submitted, not Made in Order; cosponsors as the notes list."
+RRASA-017,accept,"Negative finding, no quote (grade C, as the brief allows). Recounted in C-605753f0ed49bd62: Remote Access Security 0, 3A090 0, 4A090 0; remote access 3, in the humanoid-robot procurement ban (two) and the maritime security programme (one)."
+RRASA-018,accept,"Quote exact. The page also says In the Senate, the bill has not reached the floor. The phrase lame duck is the claim's gloss: H&K says Congress will return after the midterm elections to a year-end agenda around the December 11, 2026 deadline; same meaning."
+RRASA-019,accept,Quote exact.
+RRASA-020,accept,Quote exact; the notes' sentence on the FY2027 NDAA is on the page.
+RRASA-021,accept,"Quote exact; (b) up to 20 years and (c)(1)(A) $300,000 or twice the transaction value confirmed. Statute reproduction (LII), grade A acceptable."
+RRASA-022,accept,Quote matches after quote-mark normalisation; (f) Definitions holds covered nation on the LII page.
+RRASA-023,accept,"Quote exact. Appendix 7 table confirmed: FP8 central 1,054,277 / 2,834,351; P10 680,642 / 1,966,870; P90 1,455,457 / 3,905,214. IFP builds on SemiAnalysis September 2026 leasing data, so not independent of Q6-1-023, as the notes say."
+RRASA-024,accept,"Quote matches after whitespace normalisation; 2026 components 774,667 + 279,609 = 1,054,277 confirmed; 861,070 / 2,834,351 = 0.304 and 279,609 / 1,054,277 = 0.265."
+RRASA-025,accept,"Quote matches after normalisation; ~5,800, ~12,800, ~25,300 as stated."
+RRASA-026,accept,Quote exact; note 120 sentence on renting from a non-Chinese owner is on the page.
+RRASA-027,accept,Quote matches after normalisation; the regional table reads as stated; 505.8 / 748.0 = 0.676.
+RRASA-028,accept,"Quote exact; preceding sentence as the notes give it. A modelling assumption of IFP, grade B is generous but tolerable since it is used only to inform a judgement."
+RRASA-029,accept,Quote exact.
+RRASA-030,accept,"Quote exact; 1.054 / 4.6 = 0.229, 2.834 / 8.8 = 0.322."
+RRASA-031,accept,"Quote exact; the letter lists the five measures with bill numbers (H.R. 6875/S. 4456, H.R. 2683/S. 3519, H.R. 3447/S. 1705, H.R. 8170/S. 4281, H.R. 8283)."
+RRASA-032,accept,"Quote exact; BILLSTATUS updateDate 2026-07-13, only introduction and referral 2026-06-30. The text (C-de807d4593504965) is an 18 U.S.C. 2702 exception letting providers disclose to Commerce, as the quantity says."
+RRASA-033,amend,"Arithmetic right: (2,834,351 - 1,054,277) / 4 / 300,000 = 1.483; TB/s (2,457,096 - 1,049,400) / 4 / 300,000 = 1.173; at growth_q_near 0.03 the 2027Q1 level is 1.48 / mean(1.03^0..3) = 1.42. The unit matches nonfab.rented.share (x of 2027Q1 fab output a quarter, 1.0x = nonfab.x_unit_mh100e = 0.30 M H100e a quarter; model/china.py 1424, streams = share x growth^quarters). Wording corrected: IFP assumes reported clusters stay active, so its change in stock is gross additions on its own terms; only if some terminations are inside its data is it a lower bound. Grade C derivation, fine."
+RRASA-034,accept,"Arithmetic right (0.69, 0.42, 0.895). This is a judgement decomposition (grade D, no capture), not a measurement: usable only in evidence_ids of a judgement, never in covers or measures. The proposal uses it that way."

@@ -1,0 +1,13 @@
+# Months model (configs/toy.yaml R2w6): R2-wide without cells. battery is written as the literal 0 the config writes (not null): the
+# West block then receives the config's c_Z key for key (the migration's input-identity gate, D-RS-A2-02).
+id: retal_r2w6
+kind: retaliation
+label: "R2-wide without cells (the six licensed minerals)"
+status: example
+base: retal_r2w
+sources: [D097]
+field_sources:
+  hits.west.battery: D097
+hits:
+  west:
+    battery: 0

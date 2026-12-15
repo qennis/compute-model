@@ -1,0 +1,12 @@
+# D-RS-FADE-07: the continuous service fade, the default before D-RS-FADE-07, as a NAMED SLICE
+# beside the headline, never drawn into it or averaged with it. model.fade_form continuous: every scanner_q1 drift row fades at its
+# drawn rate after the cut whatever the fab can recalibrate itself (no calibration tiers, no held rows, no repair_down); kept by
+# D-RS-INT-FADE until D-RS-FADE-07. Not a response China chooses: a model reading. The registered variant fade_form_continuous;
+# bit for bit the default before (tests/test_d348.py, tests/test_domw.py).
+id: fade_continuous
+kind: response
+label: "Continuous service fade, the default before D-RS-FADE-07 (named slice beside the headline; not a response China chooses)"
+status: stub
+sources: [D-RS-INT-FADE, D-RS-FADE-07]
+hits: {}
+model_flags: {fade_form: continuous}

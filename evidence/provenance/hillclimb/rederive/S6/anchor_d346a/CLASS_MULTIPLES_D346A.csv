@@ -1,0 +1,25 @@
+case,version,cls,loss_bn,missing_value_bn,mv_all,china_imports_bn,inputs,multiple_per_missing,multiple_per_missing_all_partner,loss_bn_d336,multiple_import_basis,verdict
+C1,v1,bulk,3.123,0.193,0.1492,0.8794,ccl;fluorspar;graphite_natural;graphite_synthetic;hf;yttrium,16.18,20.93,3.12,3.55,no bar
+C1,v1,essential,12.44,0.1111,0.08652,1.084,magnet;si_wafer,112,143.8,12.44,11.48,FAILS (> 23.1)
+C2,v1,bulk,6.875,0.2095,0.1637,1.353,ccl;fluorspar;graphite_natural;graphite_synthetic;hf;tungsten;yttrium,32.81,41.99,6.88,5.08,no bar
+C2,v1,essential,29.26,1.895,1.422,12.37,magnet;mlcc;pcb;power_supply;si_wafer,15.44,20.57,29.26,2.37,passes (<= 23.1)
+C2-C1,v1,bulk,3.752,0.01652,0.01455,,ccl;fluorspar;graphite_natural;graphite_synthetic;hf;tungsten;yttrium,227.1,257.9,3.75,7.93,no bar
+C2-C1,v1,essential,16.82,1.784,1.336,,magnet;mlcc;pcb;power_supply;si_wafer,9.428,12.59,16.9,1.5,passes (<= 23.1)
+TAI,v1,bulk,10.44,0.1149,0.09873,0.5853,ccl;hf;tungsten;yttrium,90.91,105.8,10.44,17.84,no bar
+TAI,v1,essential,48.63,3.1,2.333,12.37,magnet;mlcc;pcb;power_supply;si_wafer,15.69,20.85,48.63,3.93,passes (<= 23.1)
+TAI-dc,v1,bulk,3.821,0.01652,0.01455,0.5853,ccl;hf;tungsten;yttrium,231.3,262.6,3.82,6.53,no bar
+TAI-dc,v1,essential,17.91,1.785,1.337,12.37,magnet;mlcc;pcb;power_supply;si_wafer,10.03,13.4,17.91,1.45,passes (<= 23.1)
+TCB,v1,bulk,3.123,0.193,0.1492,0.8794,ccl;fluorspar;graphite_natural;graphite_synthetic;hf;yttrium,16.18,20.93,3.12,3.55,no bar
+TCB,v1,essential,10.08,0.09382,0.06976,1.022,magnet;si_wafer,107.4,144.5,10.08,9.87,FAILS (> 23.1)
+C1,v2,bulk,1.36,0.08386,0.06529,0.8794,ccl;fluorspar;graphite_natural;graphite_synthetic;hf;yttrium,16.22,20.83,1.36,1.55,no bar
+C1,v2,essential,10.15,0.1327,0.09803,1.084,magnet;si_wafer,76.44,103.5,10.15,9.36,FAILS (> 23.1)
+C2,v2,bulk,3.261,0.09106,0.07155,1.353,ccl;fluorspar;graphite_natural;graphite_synthetic;hf;tungsten;yttrium,35.82,45.58,3.26,2.41,no bar
+C2,v2,essential,18.52,0.9075,0.6793,12.37,magnet;mlcc;pcb;power_supply;si_wafer,20.41,27.26,18.52,1.5,passes (<= 23.1)
+C2-C1,v2,bulk,1.901,0.0072,0.006261,,ccl;fluorspar;graphite_natural;graphite_synthetic;hf;tungsten;yttrium,264.1,303.7,1.9,4.01,no bar
+C2-C1,v2,essential,8.37,0.7747,0.5812,,magnet;mlcc;pcb;power_supply;si_wafer,10.8,14.4,8.09,0.72,passes (<= 23.1)
+TAI,v2,bulk,5.464,0.05513,0.04756,0.5853,ccl;hf;tungsten;yttrium,99.11,114.9,5.46,9.34,no bar
+TAI,v2,essential,34.52,1.515,1.135,12.37,magnet;mlcc;pcb;power_supply;si_wafer,22.78,30.4,34.52,2.79,passes (<= 23.1)
+TAI-dc,v2,bulk,1.914,0.0072,0.006261,0.5853,ccl;hf;tungsten;yttrium,265.9,305.7,1.91,3.27,no bar
+TAI-dc,v2,essential,8.65,0.7761,0.5823,12.37,magnet;mlcc;pcb;power_supply;si_wafer,11.15,14.86,8.65,0.7,passes (<= 23.1)
+TCB,v2,bulk,1.36,0.08386,0.06529,0.8794,ccl;fluorspar;graphite_natural;graphite_synthetic;hf;yttrium,16.22,20.83,1.36,1.55,no bar
+TCB,v2,essential,8.983,0.1238,0.08948,1.022,magnet;si_wafer,72.55,100.4,8.98,8.79,FAILS (> 23.1)

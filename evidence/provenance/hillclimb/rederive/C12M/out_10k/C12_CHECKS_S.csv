@@ -1,0 +1,11 @@
+basis,check,value,expected
+S,West delay C1: M vs M-mix,0.0,0
+S,West delay C2: M vs M-mix,0.0,0
+S,West delay TC: M vs M-mix,0.0,0
+S,West delay R4: M vs M-mix,0.0,0
+S,MATCH M: ensemble placed at 2027Q3 vs side_cal match_given_rule_cal (2027Q4-2033Q4),0.0,< 1e-5 (float32)
+S,MATCH M-mix: ensemble placed at 2027Q3 vs side_cal match_given_rule_cal (2027Q4-2033Q4),0.0,< 1e-5 (float32)
+S,MATCH M-full: ensemble placed at 2027Q3 vs side_cal match_given_rule_cal (2027Q4-2033Q4),0.0,< 1e-5 (float32)
+S,C2 West delay >= C1 West delay per draw at 2028Q4 (D333: C2 <= C1 on compute),0.0,0 (share of draws below)
+S,C2 West delay >= C1 West delay per draw at 2030Q4 (D333: C2 <= C1 on compute),0.0,0 (share of draws below)
+S,C2 West delay >= C1 West delay per draw at 2032Q4 (D333: C2 <= C1 on compute),0.0,0 (share of draws below)

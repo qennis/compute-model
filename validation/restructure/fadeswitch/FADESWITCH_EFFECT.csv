@@ -1,0 +1,10 @@
+pair,q,side,old_p05,old_p50,old_p95,old_mean,new_p05,new_p50,new_p95,new_mean,paired_diff_p50,paired_diff_p05,paired_diff_p95,changed,seeds,draws,git
+M x TC,8,china,0.20966,0.890732,4.04863,1.37103,0.198774,0.84094,3.93795,1.32446,0,-0.280416,0.0981585,model.fade_form: continuous (old arm) -> reach (new arm),1 2 3 4 5,2000,31efc881
+M x TC,16,china,2.53354,7.90502,15.1575,8.23697,2.49369,7.81596,15.0822,8.14886,-0.0146906,-0.838918,0.453082,model.fade_form: continuous (old arm) -> reach (new arm),1 2 3 4 5,2000,31efc881
+M x TC,28,china,7.42684,18.4974,33.3752,19.1915,7.55663,18.7099,33.3945,19.3497,0.173231,-0.819221,1.00041,model.fade_form: continuous (old arm) -> reach (new arm),1 2 3 4 5,2000,31efc881
+M x TC,8,west,0,0,1.10313,0.170464,0,0,1.10313,0.170464,0,0,0,model.fade_form: continuous (old arm) -> reach (new arm),1 2 3 4 5,2000,31efc881
+M x TC,16,west,0,0,1.44958,0.229877,0,0,1.44958,0.229877,0,0,0,model.fade_form: continuous (old arm) -> reach (new arm),1 2 3 4 5,2000,31efc881
+M x TC,28,west,0,0,1.2717,0.220637,0,0,1.2717,0.220637,0,0,0,model.fade_form: continuous (old arm) -> reach (new arm),1 2 3 4 5,2000,31efc881
+M x TC,8,relative,-0.252353,0.790787,3.93865,1.20057,-0.281254,0.753983,3.84642,1.154,0,-0.280416,0.0981585,model.fade_form: continuous (old arm) -> reach (new arm),1 2 3 4 5,2000,31efc881
+M x TC,16,relative,2.24131,7.7271,14.9993,8.00709,2.23227,7.63976,14.9198,7.91898,-0.0146906,-0.838918,0.453082,model.fade_form: continuous (old arm) -> reach (new arm),1 2 3 4 5,2000,31efc881
+M x TC,28,relative,7.10267,18.2982,33.2223,18.9708,7.25048,18.5232,33.2625,19.1291,0.173231,-0.819221,1.00041,model.fade_form: continuous (old arm) -> reach (new arm),1 2 3 4 5,2000,31efc881

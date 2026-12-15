@@ -1,0 +1,15 @@
+# RASA passes with MATCH: the bill's arm only (variant rasa_bill)
+id: match_rasa
+kind: policy
+label: 'RASA passes with MATCH: the bill''s arm only (variant rasa_bill)'
+status: example
+sources:
+- D261
+- D-HC-54
+- D302
+base: match_s4281
+hits: {}
+model_flags:
+  measures:
+  - RASA
+note: Migrated from configs/toy.yaml variants.rasa_bill applied to phase6.allied['M'] (lane A1, D-RS-A1-01).

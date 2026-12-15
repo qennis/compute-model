@@ -1,0 +1,24 @@
+# Phase 2-3 text family: FY27 NDAA Sec. 10323 as enacted text (D-RS-P1NDAA-01), built as text_sa6691 is: the US, NL
+# and JP levers, servicing licensed case by case (D-RS-FIX237-02: (k)(7), pp. 3885-3886 and (b)(1)(B), p. 3873 put the presumption of
+# denial on transfers only; was scenario.service_denial.presumption), the allies after the one-time waiver
+# ((c)(3), p. 3877), no lapse at the sunset ((j)(2), p. 3883).
+id: text_ndaa10323
+kind: policy
+label: "FY27 NDAA Sec. 10323 text: presumption of denial on transfers, servicing licensed case by case; sunset stops new actions only"
+status: example
+sources: [D-RS-P1NDAA-01, D-RS-FIX237-02, D-RS-FIX237-04, D-RS-ADD237-12, D-RS-K8A237-01, D-RS-K8A237-03]
+base: text_s4281
+hits:
+  china:
+    sunset: false
+    # (c)(1)(C), (c)(2)(B)(iii): tools and parts to (k)(8) covered facilities prohibited at covered_share.<g>.NDAA10323 (D-RS-K8A237-03)
+    covered_tier: prohibit
+    service:US: ndaa10323.service_denial
+    service:NL: ndaa10323.service_denial
+    service:JP: ndaa10323.service_denial
+    lag:NL: ndaa10323.waiver_q
+    lag:JP: ndaa10323.waiver_q
+
+model_flags:
+  # the final text's own rows (D-RS-ADD237-12, -07): no S. 4281 or SA 6691 row is read
+  bill_text: NDAA10323

@@ -1,0 +1,18 @@
+# the NDAA vehicle, SA 6691 sec. 6040, under its own timing (C-B-fast), limb (A) on the mirror rows (variant vehicle_sa6691)
+id: match_ndaa6040
+kind: policy
+label: The NDAA vehicle, SA 6691 sec. 6040, under its own timing (C-B-fast), limb (A) on the mirror rows (variant vehicle_sa6691)
+status: example
+sources:
+- D-HC-50
+- D253
+base: match_s4281
+hits: {}
+model_flags:
+  bill_text: SA6691
+  cert_scenario:
+    NL: C-B-fast
+    JP: C-B-fast
+    rest: as_NL
+  ca_layer: mirror
+note: Migrated from configs/toy.yaml variants.vehicle_sa6691 applied to phase6.allied['M'] (lane A1, D-RS-A1-01).

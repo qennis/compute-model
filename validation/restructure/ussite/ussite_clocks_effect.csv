@@ -1,0 +1,25 @@
+state,m,clock,q,pair,side,paired_diff_p50,paired_diff_p05,paired_diff_p95,migrated_p50,source,old_p05,old_p50,old_p95,new_p05,new_p50,new_p95,git,step_over_increment_diff_p50,step_over_increment_migrated_p50
+zero,0,increment,8,M x TC,relative,0,0,0,0,"bit for bit the default (test_flag_off_and_m_zero_change_nothing, both clocks)",,,,,,,,,
+zero,0,increment,16,M x TC,relative,0,0,0,0,"bit for bit the default (test_flag_off_and_m_zero_change_nothing, both clocks)",,,,,,,,,
+zero,0,increment,28,M x TC,relative,0,0,0,0,"bit for bit the default (test_flag_off_and_m_zero_change_nothing, both clocks)",,,,,,,,,
+zero,0,step,8,M x TC,relative,0,0,0,0,"bit for bit the default (test_flag_off_and_m_zero_change_nothing, both clocks)",,,,,,,,,
+zero,0,step,16,M x TC,relative,0,0,0,0,"bit for bit the default (test_flag_off_and_m_zero_change_nothing, both clocks)",,,,,,,,,
+zero,0,step,28,M x TC,relative,0,0,0,0,"bit for bit the default (test_flag_off_and_m_zero_change_nothing, both clocks)",,,,,,,,,
+quarter,0.25,increment,8,M x TC,relative,-0.0301534,-0.212395,-0.00443918,0.556401,ussite_quarter_range_increment.csv,-0.287503,0.832013,3.90263,-0.311011,0.794262,3.69932,6262d9c0,0.0618305,0.270368
+quarter,0.25,increment,16,M x TC,relative,-0.190134,-0.795604,-0.014834,1.10992,ussite_quarter_range_increment.csv,2.12912,7.77444,15.1286,2.05467,7.44201,14.7608,6262d9c0,0.0601839,0.168246
+quarter,0.25,increment,28,M x TC,relative,-0.351563,-1.97674,0.042214,2.19716,ussite_quarter_range_increment.csv,6.97095,18.42,31.9721,6.69823,17.7341,31.0027,6262d9c0,0.0969129,0.119381
+quarter,0.25,step,8,M x TC,relative,-0.0320178,-0.227018,-0.00405541,0.706834,ussite_quarter_range_step.csv,-0.287503,0.832013,3.90263,-0.314443,0.797374,3.67892,6262d9c0,0.0618305,0.270368
+quarter,0.25,step,16,M x TC,relative,-0.201577,-0.880874,-0.00825565,1.29666,ussite_quarter_range_step.csv,2.12912,7.77444,15.1286,2.05378,7.4041,14.7868,6262d9c0,0.0601839,0.168246
+quarter,0.25,step,28,M x TC,relative,-0.385634,-2.21501,0.0594827,2.45946,ussite_quarter_range_step.csv,6.97095,18.42,31.9721,6.57074,17.6595,31.0647,6262d9c0,0.0969129,0.119381
+half,0.5,increment,8,M x TC,relative,-0.0578438,-0.393991,-0.00882588,1.1128,ussite_half_range_increment.csv,-0.287503,0.832013,3.90263,-0.319178,0.754324,3.55642,6262d9c0,0.0443608,0.270372
+half,0.5,increment,16,M x TC,relative,-0.366222,-1.48265,-0.0295655,2.21984,ussite_half_range_increment.csv,2.12912,7.77444,15.1286,1.96515,7.20174,14.0911,6262d9c0,0.0612415,0.168246
+half,0.5,increment,28,M x TC,relative,-0.68576,-3.5451,0.0839386,4.39432,ussite_half_range_increment.csv,6.97095,18.42,31.9721,6.09292,17.3309,30.7389,6262d9c0,0.0854264,0.119381
+half,0.5,step,8,M x TC,relative,-0.0604098,-0.424834,-0.00796721,1.41367,ussite_half_range_step.csv,-0.287503,0.832013,3.90263,-0.321371,0.749597,3.50868,6262d9c0,0.0443608,0.270372
+half,0.5,step,16,M x TC,relative,-0.38865,-1.62392,-0.0165487,2.59332,ussite_half_range_step.csv,2.12912,7.77444,15.1286,1.94513,7.14711,14.147,6262d9c0,0.0612415,0.168246
+half,0.5,step,28,M x TC,relative,-0.744342,-3.98173,0.119347,4.91892,ussite_half_range_step.csv,6.97095,18.42,31.9721,6.02759,17.2169,30.7403,6262d9c0,0.0854264,0.119381
+cts,0.64,increment,8,M x TC,relative,-0.0724213,-0.493544,-0.0112046,1.42439,ussite_cts_range_increment.csv,-0.287503,0.832013,3.90263,-0.333699,0.731265,3.45754,6262d9c0,0.0409962,0.270361
+cts,0.64,increment,16,M x TC,relative,-0.460492,-1.82712,-0.0377658,2.84139,ussite_cts_range_increment.csv,2.12912,7.77444,15.1286,1.90399,7.0693,13.9092,6262d9c0,0.0569565,0.168252
+cts,0.64,increment,28,M x TC,relative,-0.866086,-4.36359,0.107098,5.62474,ussite_cts_range_increment.csv,6.97095,18.42,31.9721,5.91566,17.1325,30.3686,6262d9c0,0.0848368,0.11938
+cts,0.64,step,8,M x TC,relative,-0.0753903,-0.526419,-0.0100965,1.80949,ussite_cts_range_step.csv,-0.287503,0.832013,3.90263,-0.347344,0.731371,3.41243,6262d9c0,0.0409962,0.270361
+cts,0.64,step,16,M x TC,relative,-0.48672,-1.99728,-0.0212073,3.31946,ussite_cts_range_step.csv,2.12912,7.77444,15.1286,1.88424,7.0168,13.9544,6262d9c0,0.0569565,0.168252
+cts,0.64,step,28,M x TC,relative,-0.939562,-4.79099,0.153041,6.29622,ussite_cts_range_step.csv,6.97095,18.42,31.9721,5.81676,16.9596,30.3858,6262d9c0,0.0848368,0.11938

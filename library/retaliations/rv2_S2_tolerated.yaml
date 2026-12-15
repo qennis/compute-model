@@ -1,0 +1,11 @@
+# Retaliation v2 state S2_tolerated (econ/west_econ/states_v2/S2_tolerated.yaml, pinned in econ/west_econ/PINS.csv): the dollar engine's
+# state. The engine computes every contract variant in one run; the grid reads one per entry, so this base is a stub and its three
+# children rv2_S2_tolerated_Tc0 / _Tc3 / _Tcinf are the entries in the grid (D-RS-A2-03).
+id: rv2_S2_tolerated
+kind: retaliation
+label: "October 2025 package returns (S2), leaky (tolerated)"
+status: stub
+sources: [D-RS-EW01, D-RS-A2-03]
+hits:
+  west_econ:
+    state: S2_tolerated

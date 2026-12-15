@@ -1,0 +1,16 @@
+default: M/TC relative_installed q16 p50 8.008 (10000 draws, 31 s)
+takeover_no_unlock: M/TC relative_installed q16 p50 7.633 (10000 draws, 31 s)
+takeover_norealloc: M/TC relative_installed q16 p50 7.555 (10000 draws, 31 s)
+           variant         pair       p05      p50       p95  paired_p50  paired_p05  paired_p95  draws
+           default       M / TC  2.491902 8.007701 14.744137    0.000000    0.000000    0.000000  10000
+           default   M-mix / TC -1.670572 0.733813  4.834033    0.000000    0.000000    0.000000  10000
+           default M-floor / TC -0.886220 3.562491 12.864308    0.000000    0.000000    0.000000  10000
+           default  M-full / TC -2.380686 0.000005  1.705920    0.000000    0.000000    0.000000  10000
+takeover_no_unlock       M / TC  2.229561 7.632627 14.381818   -0.260613   -1.196204   -0.005846  10000
+takeover_no_unlock   M-mix / TC -1.690175 0.721577  4.755554    0.000000   -0.101230    0.000000  10000
+takeover_no_unlock M-floor / TC -1.012570 2.851877 12.649616   -0.000874   -1.555543    0.000000  10000
+takeover_no_unlock  M-full / TC -2.380892 0.000000  1.697100    0.000000   -0.016647    0.000000  10000
+takeover_norealloc       M / TC  2.211044 7.555334 14.235906   -0.307674   -1.438487   -0.008094  10000
+takeover_norealloc   M-mix / TC -1.712803 0.714684  4.671916    0.000000   -0.209501    0.000000  10000
+takeover_norealloc M-floor / TC -1.054241 2.656402 12.469203   -0.001961   -2.123310    0.000000  10000
+takeover_norealloc  M-full / TC -2.380892 0.000000  1.690802    0.000000   -0.017011    0.000000  10000

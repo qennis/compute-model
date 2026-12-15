@@ -1,0 +1,17 @@
+{
+ "primary": true,
+ "independence_key": "Hengyunchang (Shenzhen Hengyunchang Vacuum Technology, 恒运昌) SSE STAR IPO first-round inquiry reply, 17 Oct 2025",
+ "matched_independent_copy": false,
+ "source_title": "关于深圳市恒运昌真空技术股份有限公司首次公开发行股票并在科创板上市申请文件的审核问询函之回复报告 (reply to SSE inquiry 上证科审〔2025〕97号)",
+ "source_date": "2025-10-17",
+ "better_original": "",
+ "grade": "A",
+ "packet_id": "c9648e0e9c8177017f6f",
+ "packet_sha": "c9648e0e9c8177017f6f",
+ "status": "rejected",
+ "kind": "upper_bound",
+ "mapping_expr": "x * 4",
+ "mapped_low": 4,
+ "mapped_high": 4,
+ "notes": "Read PDF pp. 8-1-10 to 8-1-14 (question 1 part 二 (二)). Quotes match verbatim; elided text between fragments is the narrative on the 7 Oct 2022 US rule and the Aspen table heading, same entity (Hengyunchang products), same measure (首次送样至累计量产出货50台). Section (二) opens: once a tool design is frozen the RF-power supplier on that tool is not easily changed (设备定型后，不会轻易更换机台上所使用的等离子体射频电源系统供应商), and the table measures qualification at domestic OEMs for their NEW tools (客户新机台). Grade A: issuer's own disclosure in a sponsor-verified exchange filing. Quote at p.8-1-12 verified: '2022 年以后，公司产品的整体认证周期缩短至1 年以内' refers to products sampled after 2022 (as_of flag: the sentence is about post-2022 cycles; the Aspen rows are 2023-24). DEFINITION FIT: rejected as an upper_bound. A certification cycle measured from first sample of at most 1 year does not bound the lag from a cut to extra supply: the lag also contains the time before first sample (development and sampling). The filing's own post-rule episodes show it: from the 7 Oct 2022 rule to the 50th unit took 443 days (AMEC, 4.85 q), 515 days (Piotech, 5.64 q) and 668 days (NAURA, 7.32 q), all above 4 quarters. Population also differs (OEM new tools, not replacement on the installed etch fleet). Mapping x*4 (years to quarters) is arithmetic-valid but the claim does not bound the parameter."
+}

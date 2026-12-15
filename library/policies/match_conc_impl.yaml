@@ -1,0 +1,15 @@
+# concession: softer implementation only
+id: match_conc_impl
+kind: policy
+label: 'mirror, concession: softer implementation only'
+status: example
+sources:
+- D083
+- D100
+base: match_s4281
+hits:
+  china:
+    concession_q: concession.q
+    relief:goods: concession.relief_goods
+    relief:service: concession.relief_service
+note: 'Migrated from configs/toy.yaml phase6.allied[''M+conc-impl''] (lane A1, D-RS-A1-01). concession: softer implementation only.'

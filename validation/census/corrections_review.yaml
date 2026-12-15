@@ -1,0 +1,620 @@
+# C.1: the hand review of the corrections that `python -m pipeline.validation.census corrections` drafts from the checkers' verdicts
+# (validation/census/verdicts_NN.csv). Each drafted row (the original evidence row restated, the checker's corrected_* fields applied)
+# was read against its finding; this file holds what the review changed, by evidence id:
+#   set:     fields of the claims-template row set outright (value_text: the value written as text, which goes to notes)
+#   replace: [old, new] edits inside a long field (the old text must be there)
+#   accept:  [value] takes the checker's corrected value, given as text, as the row's value text
+#   note:    the review's note, added to verifier_notes after the checker's finding
+#   drop:    an error verdict not turned into a correction, and why
+#   add:     a correction for a row the checker judged correct or unverifiable, and why (alike cases graded alike: `rule`)
+rule: >-
+  Alike cases graded alike (docs/validation/audit_protocol.md, step 4: D is "an assumption or a judgement with no direct source", C
+  "weak, vague, old or an inference"). The checkers split on rows whose value is the extractor's own reasoning. A row is graded D
+  when nothing it cites bears on its value: its source is own reasoning alone (or "no source", "none", recall), or it says no
+  measured value exists and its checker found that the items it cites do not bear on the value (B13b's "no measured drift rate
+  found" rows: every drift rate, the china_recal shares whose cited facts do not bear on China's recalibration and the node
+  sensitivities whose cited facts do not bear on how the drift's effect scales with the node; B13c's transcriptions of B13b's drift
+  rates). A row is graded C when its value is a judgement or an inference on cited facts that bear on
+  it, even though no source states the number: how the large majority of checkers graded such rows. Each checker's finding on
+  whether a cited item bears on the value is taken as given; what is made uniform is the grade the finding implies. Added under the
+  rule: the regrade to D of B13b_subsystems-007.1, -007.2, -015.1 (error verdicts whose checker kept C), B13b_subsystems-022.2,
+  B13c-011, B13c-015 and B15-015 (judged correct) and B13b-003, B15-027, B15-035, B18-003, B18-006 and B21-024 (marked unverifiable,
+  although each finding says the scale gives D: the grade needs no source to be read). Not applied under the rule: the regrade to D
+  of B5-016, B11-025, B19-008 and B19-015, judgements on cited facts that bear on the value, like the several dozen rows other
+  checkers kept at C (B5-001, B5-005, B5-011, B5-013, B13-009, the other B19 rows, B15-011, B18-002, B18-005, B18-018, ...).
+  The top-up (verdicts_21 to verdicts_25, the rows step B made load-bearing), under the same rule: added, the regrade to D of
+  B13b_subsystems-015.4 (an error verdict whose checker kept C, although it found the one item cited "does not bear on 4.0") and
+  of B13b_subsystems-003.1 and -006.1 (judged correct: drift rates the rows say were never measured, like the nine B13b drift rates
+  the top-up's checkers regraded D). Not applied: B13b_subsystems-003.4 and -007.4, node sensitivities judged correct whose
+  checkers found the cited items bear on them ("vague support", "inference"), and the own-reasoning rows judged correct whose cited
+  facts bear on the value (B12-042, B12-063, B15-021, B15-024).
+rows:
+  # --- batch 01 ---
+  Q5-R3-001:
+    set:
+      unit: "probability (the last price before the close, from CLOB's daily samples at 00:00 UTC; low/high = range of those samples)"
+    replace:
+      derivation:
+        - ["Daily closes (UTC) from CLOB prices-history, fidelity 1440:", "Daily samples at 00:00 UTC from CLOB prices-history, fidelity 1440:"]
+        - ["05-22 0.0155;", "05-22 0.0155; 05-23 0.031 (00:00 UTC = 22 May 20:00 ET, inside the market's window: the last price before the close);"]
+  # --- batch 02 ---
+  B13b_subsystems-012.2:
+    replace:
+      source_title:
+        - ["CTS 2026 p.66 (local)", "CTS 2026 p.65 (local)"]
+  Q4-2-047:
+    set:
+      source_title: "CAICT via Securities Times/10jqka (2026-09-29): 2025 intelligent compute supply about 3.8bn card-hours; TMTPost via ChinaTalk (2025-02-04): H1 2024 about 1.7bn card-hours (the inputs; read on the live pages by the census checker, not archived)"
+    replace:
+      quantity:
+        - ["CAICT card-hour reconstruction: 3.8bn card-hours (2025) / 8,760 h = ~434k card-equivalents in the measured pool (H1 2024: 1.7bn / 4,392 h = ~387k)",
+           "Card-hour reconstruction: CAICT's 3.8bn card-hours (2025) / 8,760 h = ~434k card-equivalents in the measured pool (H1 2024, TMTPost's estimate, not CAICT's: 1.7bn / 4,392 h = ~387k)"]
+    note: "The inputs are now cited (by title: the two pages are not archived) and the H1 2024 figure is attributed to TMTPost; the arithmetic is unchanged."
+  Q4-3-001:
+    replace:
+      quantity:
+        - ["system processor 6, thermal 6", "system processor 17, thermal 6"]
+      quote_en:
+        - ["GPU System Processor 6,", "GPU System Processor 17 (4.1%),"]
+      derivation:
+        - ["All five GPU rows: 251/16384 x 1.690 = 0.0259.", "All five GPU rows: 262/16384 x 1.690 = 0.0270."]
+  Q5-R1-013:
+    set:
+      value_text: "2025-07-15"
+    replace:
+      quantity:
+        - ["(reported 15 Jul 2025; announcement 14 Jul per recall)", "(reported 15 Jul 2025; the article does not date the announcement: 14 Jul was from recall)"]
+  # --- batch 03 ---
+  P2A-033:
+    set:
+      quote: "XLR 900ix Chamber Dual Ring Wavelength 193 nm Power 60-90 W ... XLR 800ix Chamber Dual Ring Wavelength 193 nm Power 60-90 W ... The XLR 700ix provides chipmakers tighter bandwidth control (300 +/- 5 fm wafer average)"
+    note: "The pair-ledger row had no quote, which the ingest needs for an A or B claim with a URL: the passage of the cited /arfi/ page (archived, S-c7de786ba1), found there; it gives the 800ix at 60-90 W, where the 800ix product page gives 60-120 W (the locator)."
+  B13b_subsystems-007.1:
+    set:
+      grade: D
+    replace:
+      source_title:
+        - ["sources include 'positioning drift in mirrors (XT) or grid plates and encoders (NXT)'", "sources include '1. Positioning drift (mirrors for XT and grid plates/encoders for NXT).'"]
+    note: "Also regraded C -> D under the rule: a drift rate for which the row says no measured rate was found, and the checker found the patent gives none; graded like the other B13b drift rates (B13b_subsystems-001.1, -004.1, -018.1)."
+  B13b_subsystems-007.2:
+    set:
+      grade: D
+    replace:
+      source_title:
+        - ["sources include 'positioning drift in mirrors (XT) or grid plates and encoders (NXT)'", "sources include '1. Positioning drift (mirrors for XT and grid plates/encoders for NXT).'"]
+    note: "Also regraded C -> D under the rule: the checker found nothing in the patent on China's recalibration share, so nothing cited bears on the value; graded like B13b_subsystems-001.2, -002.2, -010.2, -012.2 and -023.2."
+  P3A-055:
+    accept: [value]
+  Q3-I-108:
+    replace:
+      derivation:
+        - ["Upper bound 0.30 if the whole Shanghai group plus CXMT were AI; low 0.15 removes Lingang (assume half of Shanghai additions).",
+           "Upper bound 0.21 if the whole SMIC Shanghai site group plus CXMT were AI-located (0.30 is all four producers, Hua Hong and Nexchip included, not an AI-located bound); low 0.15 removes Lingang (assume half of Shanghai additions). The 2025 import totals (US$50.3bn under HS 8486, US$34.7bn under front-end 84862x) are from trade_data/clean/comtrade_tl.csv (FX 7.15), not an evidence row."]
+  Q6-3-030:
+    replace:
+      quantity:
+        - ["74 servers delivered to Chinese buyers (50 via Indonesia; 8 via Japan then Hong Kong); 56 servers seized in Taiwan; ordered 130 + 64; proceeds >$21.2M",
+           "74 servers delivered to Chinese buyers (the 2 of a first transaction and the 64 of a second, 50 of these via Indonesia; 8 of a third 64 via Japan then Hong Kong); 56 servers seized in Taiwan; 130 servers in all (Supermicro agreed to sell 130: 2 + 64 + 64); proceeds >$21.2M from the resale of the 74"]
+    note: "Re-read in the archived text (build/source_text/S-47e0f13e30-dbadc4a863-v3.txt): 'agree to sell 130 servers'; 'After Flying Tiger received two of the servers'; 'a second transaction involving 64 servers'; 'a third transaction involving another 64 servers, eight were shipped to Japan and then Hong Kong'."
+  # --- batch 04 ---
+  B21-037:
+    set:
+      as_of: "2025 to 2026-08"
+    replace:
+      source_title:
+        - ["Camtek: >50% of 2025Q2 orders from OSATs (call summary, C)", "Camtek: >50% of 2026 year-to-date orders (over $600M) from OSATs (Q2 2026 call, August 2026, C)"]
+  B3-020:
+    set:
+      as_of: "2021-2024 (USGS MCS 2026, February 2026)"
+    replace:
+      source_title:
+        - ["(3-5 t)", "(3 t in 2024 and 2025)"]
+  P3S-016:
+    set:
+      value_text: "China 66.5% of US Li-ion import volume Q2 2026; total 215,942 mt Q2, of which energy storage and non-EV 193,370 mt; H1 2026 imports about 31% lower YoY (the 60.3% for Q1 2026 is in S&P's May 2026 article, not this one; the 77% for Q2 2025 was not found)"
+      quote: "215,942 metric tons ... 66.5% ... 193,370 mt"
+    note: "No archived copy (HTTP 403, no Wayback capture); the figures as the checker found them in the search engine's index of the article. The pair-ledger row had no quote, which the ingest needs for a B claim with a URL: the quote is the three fragments the checker found there, and cannot be checked against the raw layer."
+  Q3-I-041:
+    accept: [value]
+    replace:
+      quote_en:
+        - ["4Q25 / 3Q25 / 4Q24: shipments 1,448k / 1,213k / 1,400k 8-in-eq wafers; utilisation 103.8% / 103.2% / 109.5%.",
+           "4Q25 / 4Q24 / 3Q25: shipments 1,448k / 1,213k / 1,400k 8-in-eq wafers; utilisation 103.8% / 103.2% / 109.5%."]
+  # --- batch 05 ---
+  P2A-015:
+    set:
+      quote: "planned to produce about five this year and roughly 20 in 2027 ... remains far from matching the Dutch firm's competing models ... The Chinese-made DUV machines are expected to be delivered this year to leading Chinese chipmakers including Semiconductor Manufacturing International Corp (SMIC) (0981), Hua Hong Semiconductor (1347) and memory-chip maker ChangXin Memory Technologies (CXMT), The Information said"
+    replace:
+      source_title:
+        - ["Reuters (Potkin) via The Standard HK, citing The Information", "Reuters via The Standard HK (no byline on the page), citing The Information"]
+    note: "The pair-ledger row had no quote, which the ingest needs for a B claim with a URL: the passages the value rests on, found in the archived copy (S-5e60c51774). The page names no Potkin."
+  B21_tools-001.1:
+    set:
+      value_text: "1-5 implied (not observed): 0.6-5.0 from the stated inputs (10k wpm / 18k per etcher = 0.6; 60k / 12k = 5.0)"
+    note: "The old 2-10 reproduces only with an unstated factor of 2 (for example two deep-silicon etch passes per wafer)."
+  B3-010:
+    replace:
+      source_title:
+        - ["yttrium oxide -84% to -100% in Feb-Aug 2026", "yttrium oxide -60% to -100% a month in Feb-Aug 2026 against the 2025 monthly mean (-84% over the seven months)"]
+  Q3-D-080:
+    accept: [value]
+  Q4-4-042:
+    replace:
+      derivation:
+        - ["over 2023Q2->2025Q1 (7 quarters) => 11.9%/q.", "over 2023Q2->2025Q1 (7 quarters) => ln(2.22)/7 = 11.4%/q (12.1%/q compounded)."]
+  Q7-A-100:
+    replace:
+      quantity:
+        - ["citing Shanghai government documents and Bloomberg)", "citing Shanghai government documents and the trading-centre notice; the article does not name Bloomberg)"]
+  # --- batch 06 ---
+  B10-004:
+    replace:
+      source_title:
+        - ["supply trails demand by about 30%; double ordering", "supply trails demand by about 30% (the blog does not mention double ordering, inventory or stock)"]
+  P3A-020:
+    set:
+      value_text: "Gas backlog + slot reservations 116 GW (53 GW firm + 63 GW SRAs) at Q2 2026, up from 100 GW in Q1 (8-K) and 83 GW at YE2025 (earnings call); >=125 GW expected by YE2026. Output 20 GW/yr from Q3 2026 -> 24 GW 2028 -> 30 GW 2030. More than half of the 2031 slots taken by YE2026 (earnings call). 'Most 2030 slots sold in 2026' is in neither source."
+      quote: "Gas Power equipment backlog and slot reservation agreements grew from 100 to 116 GW; now anticipate reaching at least 125 GW by year-end 2026 ... we remain on track to deliver 20 GW of annual gas turbine output in the third quarter of 2026, with 24 GW in 2028, and we are implementing actions to produce 30 GW in 2030"
+      url: "https://www.gevernova.com/sites/default/files/gev_webcast_pressrelease_07222026.pdf ; https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000147/gevpressrelease2q26.htm ; https://oilprice.com/Energy/Energy-General/The-Gas-Turbine-Shortage-Just-Became-AIs-Biggest-Constraint.amp.html"
+      source_title: "GE Vernova Q2 2026 earnings release (company-site PDF of the release filed as the Form 8-K exhibit); the 22 Jul 2026 earnings call via OilPrice, 2026-08-22"
+    note: "The pair-ledger row had no quote, which the ingest needs for an A claim with a URL: the release's highlights and CEO quote, found in the archived company-site PDF of the same release (S-0c2502bc5d), now the first URL since the SEC copy is blocked (403, no Wayback copy); the call's figures are in OilPrice (S-8bc7480d29)."
+  Q4-D-005:
+    set:
+      value_text: "per package 0.10 (0.03 to 0.19); per die 0.05 (0.00 to 0.09)"
+  # --- batch 07 ---
+  Q4-3-007:
+    accept: [value]
+    set:
+      quote: "GPU 虚拟化型 GPU 计算型 不推荐（如果以下规格售罄，建议使用前面的规格） ... GPU 计算型实例规格族 gn6i GPU 计算型实例规格族 gn6e GPU 计算型实例规格族 gn6v GPU 计算型实例规格族 gn7s"
+      quote_en: "Column headings: GPU virtualisation type | GPU compute type | not recommended (if these specs are sold out, use the earlier specs). Under GPU compute type: gn6i, gn6e, gn6v (with gn7e, gn7i, gn7, gn7r); under not recommended: gn7s (the columns are the page's table; its text runs them together)."
+    note: "The checker's corrected quote marks the columns in brackets, which is not the page's text; the quote is the verbatim text of the archived page (S-0509249a5e), and the column reading, from the page's table, is in quote_en and the quantity."
+    replace:
+      quantity:
+        - ["ECS GPU families listed on 2026-08-05 including gn6v/gn6e (V100), gn6i (T4), under a tier labelled '不推荐（如果以下规格售罄，建议使用前面的规格）' (not recommended; use only if the above are sold out). gn5 (P100) not on the page.",
+           "ECS GPU families listed on 2026-08-05: gn6v/gn6e (V100) and gn6i (T4) among the regular GPU计算型 (GPU compute) families; only gn7s is in the column '不推荐（如果以下规格售罄，建议使用前面的规格）' (not recommended; if these are sold out, use the earlier specs). gn5 (P100) not on the page."]
+      item:
+        - ["A100 (gn7e/gn7)", "A100 (gn7e/gn7; the chip is not named on the page)"]
+  Q5-R1-044:
+    accept: [value]
+  # --- batch 08 ---
+  B14_fabs-002.5:
+    set:
+      low: "0.03"
+      grade: C
+    replace:
+      source_title:
+        - ["Tables 29, 40;", "Tables 29, 40 (scanner counts) and p.120 (CXMT HBM 9-17% of advanced-node capacity, Epoch, end-2026); Morgan Stanley via Substack (search summary, not archived): 10k HBM wafer starts a month at end-2026, the low end (10k of 350k = 0.03);"]
+    note: "The checker's corrected low (0.09) is not applied: the row's notes, which the checker's batch did not show, give the low's basis, Morgan Stanley's 10k HBM wafer starts a month (via Substack) of about 350k DRAM starts at end-2026, i.e. 0.03; CTS p.120 gives 0.09-0.17. The correction names that basis and the page, and grades the row C, since its low end rests on a search summary that was not archived."
+  B14_fabs-003.5:
+    set:
+      low: "0.03"
+      grade: C
+    replace:
+      source_title:
+        - ["Tables 29, 40", "Tables 29, 40 (scanner counts) and p.120 (CXMT HBM 9-17% of advanced-node capacity, Epoch, end-2026); Morgan Stanley via Substack (search summary, not archived): 10k HBM wafer starts a month at end-2026, the low end (10k of 350k = 0.03), as in the CXMT Hefei row B14_fabs-002.5"]
+    note: "The checker's corrected low (0.09) is not applied, as for B14_fabs-002.5: the low (0.03) is CXMT's share by Morgan Stanley's 10k HBM wafer starts a month (via Substack, the CXMT Hefei row's notes); CTS p.120 gives 0.09-0.17. The row is graded C, its low end resting on a search summary that was not archived."
+  Q3-D-068:
+    set:
+      value_text: "Trough in the first quarter after the shock: share 14.6% -> 5.0% (-9.6 pp, -66%), derived 14/28nm revenue about US$158m -> US$49m (-69%). Revenue back above the pre-shock level in 2 quarters after the trough (2Q21 about US$195m; 3Q21 US$258m; 4Q21 US$294m). Share back to 14.5% in 2 quarters after the trough, above its pre-shock 14.6% in 3 (18.2% in 3Q21), 18.6% in 4."
+  Q4-D-001:
+    accept: [value]
+    set:
+      value_text: "end-2025 2.30M; mid-2026 (rows to Aug) 2.91M; end-2026 4.14M; 2027Q1 in China 4.65M, all-in 6.18M (MC P50, offshore 1.0/1.64/1.91M; central-row sums are ~7% lower: 2.14M end-2025, 2.71M mid-2026)"
+    replace:
+      derivation:
+        - ["Offshore 1.0/1.64/2.34M: 1.37M at Oct 2026 (Q6-D-001) + 5/12 year of Q6 additions (0.3/0.65/1.3M a year)",
+           "Offshore 1.0/1.64/1.91M: 1.37M at Oct 2026 (Q6-D-001) + 5/12 year of Q6 additions (0.3/0.65/1.3M a year; the high is 1.37 + 5/12 x 1.3 = 1.91M, written 2.34M before the census)"]
+  Q5-R1-003:
+    replace:
+      quantity:
+        - ["path to lift denial order (limited service authorisations granted at once)", "path to lift the denial order (ZTE 'remains subject to the existing restrictions until certain steps are taken': no authorisation granted at once)"]
+  Q5-R3-027:
+    set:
+      unit: "filings (2026 Q1-Q2 LD-2) naming the MATCH Act, H.R. 8170 / S. 4281 (the ~34 clients first counted include three filing on other bills)"
+    replace:
+      derivation:
+        - ["Count of filings after filtering API results for text \"MATCH Act|Multilateral Alignment|S. 4281|H.R. 8170\".",
+           "Count of filings after filtering API results for text \"MATCH Act|Multilateral Alignment|S. 4281|H.R. 8170\": 54, of which 6 name other bills (Cure SMA 3, the 'ABLE MATCH Act'; McGraw Hill 2 and LinkedIn 1, H.R. 8183, the 'MATCH Act of 2026'), so about 48 name H.R. 8170."]
+  # --- batch 09 ---
+  B11-024:
+    set:
+      as_of: "2023-11 to 2024-10 (data window; researched 2026-10-13)"
+  B11-025:
+    drop: "Not applied under the rule (consistency): the cited fact (VAC's only non-Chinese heavy rare-earth arrangement is a non-binding MOU; no European Dy/Tb separator before 2027) bears on the China share; no source states the number, the case of the many judgement rows the checkers graded C. C stays."
+  B13-002:
+    set:
+      high: "80"
+    note: "The analogues the row cites give a time constant of 33-38 quarters (Russia and Iran at a loss of 0.5-0.65) and 80 or more (Russia's 4-8% at 14 quarters): the corrected high is the top of that span. The central 11 has no source (the checker); kept as written."
+  B19-008:
+    drop: "Not applied under the rule (consistency): B17 sec. 4c (Japan has no servicing rule) and the CTS MATCH box bear on Japan's servicing relief; the checker of B19-016 (the same facts, Japan's solo servicing relief) kept C, as the checkers did for the other B19 judgements on the episode record. C stays."
+  B5-016:
+    drop: "Not applied under the rule (consistency): the cited events (AMAT's service halts in 2025, the halt of supply to two Huali fabs in 2026) bear on the US pre-cut share; no source states the number, the case of B5-001, B5-005, B5-011, B5-013 and B13-009, which their checkers kept at C. C stays."
+  Q3-D-018:
+    replace:
+      quote_en:
+        - ["RMB 195.9m(x10^4 units: 195,941.46 wan)", "RMB 1,959.4m (195,941.46 wan, i.e. in RMB 10,000)"]
+  Q5-R1-010:
+    replace:
+      quantity:
+        - ["TGL extensions: 19 Aug 2019 (to 18 Nov), 18 Nov 2019 (to 16 Feb 2020), later to 15 May 2020 and 13 Aug 2020; scope narrowed not widened",
+           "TGL extensions: 19 Aug 2019 (to 18 Nov; the scope was also widened, to 'personal consumer electronic devices' and customer premises equipment), 18 Nov 2019 (to 16 Feb 2020; no change to the scope); the later extensions (to 15 May and 13 Aug 2020) are not in this source"]
+  Q5-R1-029:
+    set:
+      low: ""
+      high: ""
+      value_text: "2020-08"
+    note: "low 8 and high 2020 were the migration's parse of the date '2020-08'; the research table gives one month."
+  # --- batch 10 ---
+  P1A-057:
+    accept: [value]
+    set:
+      as_of: "2005-2006 (filing; the patent was granted in 2015)"
+  P4A-017:
+    accept: [value]
+    set:
+      quote: "In February 2025, China’s Ministry of Commerce subjected several critical minerals, including indium, to new export restrictions. Asian Metal reported that exports of unwrought indium declined by 72%, year over year, from September 2024 to September 2025."
+    note: "The pair-ledger row had no quote, which the ingest needs for an A claim with a URL: the passage the correction rests on, found in the archived sheet (S-54c37e0e15)."
+  Q5-R2-031:
+    set:
+      quote: "The Secretary may grant a one-time waiver to extend the 240-day deadline under subsection (f)(2) by not more than 60 days, if the Secretary, with concurrence of the Secretary of State, the Secretary of Defense, and the Secretary of Energy, jointly ... the term ‘‘Secretary’’ means the Secretary of Commerce, in coordination with Secretary of State, Secretary of Defense, and Secretary of Energy."
+      page_or_figure: "ANS sec. 3(g), quoted as introduced (Amdt 1 strikes the concurrence: 'Page 10, beginning line 19, strike ‘‘Secretary,’’ and all that follows through line 21 and insert ‘‘Secretary— ’’'); ANS sec. 6(11), the definition of Secretary"
+    replace:
+      quantity:
+        - ["as amended the Secretary of Commerce alone (concurrence of State, Defense, Energy struck)", "as amended, the concurrence of State, Defense and Energy is struck, but sec. 6(11) defines the Secretary as the Secretary of Commerce in coordination with the Secretaries of State, Defense and Energy"]
+    note: "The checker's corrected quote is the clause as amended, which is verbatim in neither document; the correction keeps the ANS's own text, says in the locator what Amdt 1 strikes (its instruction quoted from the archived amendment, S-3a0e2ec8c6), and adds sec. 6(11), on which the finding rests. Both fragments found in the archived ANS text (fuzzy, the PDF's line numbers)."
+  Q5-R2-039:
+    set:
+      quote: "the covered agency heads determine no country of concern produces in high volume and with capabilities comparable to those of the product sold by the global market leader"
+      page_or_figure: "ANS sec. 3(a); sec. 6(9)(A)(ii), quoted as introduced (Amdt 1: 'Page 20, line 18, strike ‘‘global market leader’’ and insert ‘‘United States and allied supplier countries’’', likewise p.3 l.19)"
+    note: "The checker's corrected quote is the clause as amended, which is verbatim in neither document; the correction keeps the ANS's own text (the row's quote) and says in the locator how Amdt 1 changes it (its instruction quoted from the archived amendment, S-3a0e2ec8c6). The claim (an agency determination, with a floor 'at a minimum') is unchanged."
+  # --- batch 11 ---
+  B21-015:
+    replace:
+      source_title:
+        - ["Hanmi 2025 results via Asia Economy (71.2% share)", "Hanmi 2025 results via Asia Economy (71.2% share; in no archived copy)"]
+        - ["Merrill Lynch via Asia Economy 2026-07 (search summary): Hanmi's new TC bonder exports to China estimated above its Korean sales",
+           "Merrill Lynch via Asia Economy 2026-07-15 (archived): China demand robust, and Hanmi's new TC bonder exports (to all destinations, not to China) estimated above its domestic sales"]
+        - ["KOR 14% (2024) and 13% (2025) = $121M and $133M", "KOR 13.7% (2024) and 13.3% (2025) = $118.8M and $135.6M"]
+    note: "The row's notes give the Korean value as $121-133M a year; on the customs data it is $118.8-135.6M."
+  Q4-2-011:
+    replace:
+      item:
+        - ["unspecified NVIDIA (production GPU platform)", "NVIDIA Hopper 80GB (8 per machine; Sec. 8.1)"]
+  # --- batch 12 ---
+  P4S-062:
+    accept: [value]
+    set:
+      quote: "The new HRE facility will have processing capacity to separate up to 5,000 tonnes per annum of HRE feedstock ... at a cost of approximately A$180 million (MYR500 million) ... It is not, and is not intended to be, a production target"
+    note: "The pair-ledger row had no quote, which the ingest needs for an A claim with a URL: the passages the value rests on, found in the archived announcement (S-80cc025c91)."
+  Q3-D-075:
+    replace:
+      quantity:
+        - ["(DDR 31.87% in FY2025, 13.26% in FY2024)", "(DDR 31.87% in FY2025 and 13.26% in FY2024 are from the prospectus, Q3-D-072, not from this report)"]
+  Q4-2-004:
+    replace:
+      quantity:
+        - ["(satellite/power based, downweighted; installed estimate)", "(satellite/power based; installed estimate; Epoch's note on these rows only assumes 910C: its downweighting note is on other sites' rows)"]
+  # --- batch 13 ---
+  B19-015:
+    drop: "Not applied under the rule (consistency): the Japan record (no export control given back under Chinese pressure, B19_episodes.csv) bears on the share given back; the checker itself wrote 'C if read as an inference from the record', which is how the other B19 rows were graded. C stays."
+  P4S-019:
+    accept: [value]
+    set:
+      quote: "Government Stockpile: Not available. ... China accounted for 99% of worldwide primary low-purity gallium production."
+    note: "The pair-ledger row had no quote, which the ingest needs for an A claim with a URL: the passages the correction rests on, found in the archived sheet (S-63b0211caa)."
+  Q4-3-026:
+    set:
+      as_of: "2026-09-21 (instance list) and 2026-09-15 (retired list)"
+    replace:
+      quantity:
+        - ["on a page updated 2026-04-14", "on a page updated 2026-09-21"]
+      derivation:
+        - ["page date 2026-04-14: 107 months = 35.7 quarters", "page date 2026-09-21: 112 months = 37.3 quarters"]
+    note: "The quote and the G1-only retired list are in the saved excerpt only (the retired-list page is not archived)."
+  # --- batch 14 ---
+  B18-015:
+    replace:
+      source_title:
+        - ["(CTS p. 41)", "(CTS p. 40)"]
+        - ["(CTS p. 55)", "(CTS pp. 54-55)"]
+  B20-004:
+    replace:
+      source_title:
+        - ["CTS pp. 33, 43-44, 82 (opened)", "CTS pp. 32, 42-43, 82 (opened)"]
+  B3-004:
+    set:
+      page_or_figure: "archive/recovered_scratchpad/43544470-ca20-4d43-a359-2d5b210f8d7c/research/west_minerals.md (the cited research/west_minerals.md is not at that path)"
+  Q6-2-025:
+    replace:
+      quantity:
+        - ["Two weeks before the US H20 licences were issued (8 Aug 2025).", "Eight days before the US H20 licences were issued (8 Aug 2025)."]
+  # --- batch 15 ---
+  Q3-D-023:
+    replace:
+      derivation:
+        - ["to 2027 earliest commercial use = about 12-14 months", "to 2027 earliest commercial use = at least 15 months"]
+    note: "The Oct 2025 HBM3-sample date is from another file (TechNews), not this article."
+  Q3-D-085:
+    set:
+      unit: "firms on the list (total); the partial lists of IC firms (at least 59; at least 62) are a subset, not a range of the total"
+      uncertainty_type: "point"
+  Q3-D-093:
+    replace:
+      quantity:
+        - ["'roughly one year after' purchase.", "'roughly one year after' purchase (this page gives only these two; Micron, US$900m, the Oct 2021 closing and the tools in place and 'refreshed' are from eeNews per the saved excerpt, and the closing date was not opened)."]
+  Q7-C-099:
+    set:
+      unit: "um TTV (the capability of thinning equipment as the filing describes the category, not a Hwatsing spec); >20 units cumulative"
+    replace:
+      quantity:
+        - ["Vendor performance claim: thinning of stacked wafers to below 5 um with total thickness deviation (TTV) within 0.2 um;",
+           "What thinning equipment achieves, as the filing describes the category (not a Hwatsing spec): stacked wafers thinned to below 5 um with total thickness deviation (TTV) within 0.2 um;"]
+  # --- batch 16 ---
+  B10-007:
+    set:
+      value: ""
+    note: "The central 8 rested on the same inversion (the checker), so the correction states none: both sources put the replacement of the volume beyond 8 quarters and give no central. The high 12 is the row's own (Cignal: 'years')."
+  B18-001:
+    replace:
+      source_title:
+        - ["CTS 2026 pp. 11 and 51 (opened)", "CTS 2026 pp. 10 and 50 (opened)"]
+  W1-212:
+    set:
+      as_of: "2011-06-27 (filing date; priority: provisional 61/362,901 of 2010-07-09; granted 2015-11-03)"
+  # --- batch 17 ---
+  B13b-001:
+    replace:
+      source_title:
+        - ["(Brown and Khan 2026, p.43, local)", "(Brown and Khan 2026, p.42, local)"]
+  P1S-026:
+    set:
+      value_text: "covered SME: equipment or components that are applicable items and that no country of concern makes in high volume at comparable capability, plus at a minimum all items already licensed to countries of concern, DUVi/TSV/cryo-etch/cobalt tools and, presumptively, 3B001/3B002/3B993 equipment or components; all servicing (in-person or remote) to covered facilities: license with policy of denial; zero-percent de minimis; FDPR-like reach; 150-day ally window (+90 one-time); 5-yr sunset"
+      quote: "(B) includes, at a minimum— (i) all semiconductor manufacturing equipment, materials, and software that at the date of passage of this Act require a license for export ... (ii) all deep ultraviolet immersion photolithography machines, through silicon via deposition and etch tools, cryogenic etch equipment, and cobalt deposition equipment ... (iii) presumptively, all semiconductor manufacturing equipment or components specified in Export Control Classification Number 3B001, 3B002, or 3B993"
+    note: "The pair-ledger row had no quote, which the ingest needs for an A claim with a URL: sec. 3(i)(9)(B), the clause the correction rests on, found in the archived bill text (S-9fe5cf7958)."
+  Q4-2-026:
+    replace:
+      item:
+        - ["(Atlas 900 A3 SuperPoD, 384 NPUs each)", "(Atlas 900 A3 SuperPoD, up to 384 NPUs each)"]
+      derivation:
+        - ["300 x 384 = 115,200 910C packages minimum (derived, C); each pod 300 PFLOPS dense BF16 per Huawei -> 90 EFLOPS total BF16-class at 300 pods (derived).",
+           "300 x 384 = 115,200 910C packages if every pod were full (pods hold up to 384; derived, C); each pod up to 300 PFLOPS per Huawei (precision not stated) -> up to about 90 EFLOPS at 300 pods (derived)."]
+  # --- batch 18 ---
+  B21-019:
+    replace:
+      source_title:
+        - ["customs 84864029 USA 5-8%", "customs 84864029: USA 7.9% (2023, $70.9m), 4.5% (2024, $39.2m), 0.9% (2025, $8.9m) of China's imports by value"]
+  P4S-057:
+    set:
+      value_text: "Taiwanese-owned PCB output ~62% made in mainland China, ~35% in Taiwan (2024, TPCA, this article). Combined with mainland-owned makers' 34.9% (2024) / 37.6% (2025) share of global output (P4S-046, not this article) and a Taiwanese-owned share of about 0.30 (P4S-026: Taiwan-HQ firms 29.7% of 2025 value; not this article), nearly all China-made: China-located output >= ~0.35 + 0.30x0.62 ~= 53-56% of global PCB value (calc; excludes Japanese/Korean China plants, so a lower bound on that axis)"
+      depends_on: "P4S-026;P4S-046"
+      quote: "在生產布局部分，台商PCB產業的主要生產基地仍集中於中國，產值比重約為62%；其次為台灣，約占35.2%"
+      quote_en: "In production layout, the Taiwanese-owned PCB industry's main production base is still in China, about 62% of output value; next is Taiwan, about 35.2%"
+    note: "The row's notes cite the Taiwanese share as P4S-025; the row that gives 29.7% is P4S-026 (P4S-025 is indium). The pair-ledger row had no quote, which the ingest needs for a B claim with a URL: the article's sentence, found in the archived copy (S-34e052f013)."
+  Q3-I-107:
+    set:
+      depends_on: "Q3-I-025;Q3-I-034;Q3-I-037;Q3-I-042;Q3-I-103;Q3-I-093"
+  Q6-2-040:
+    note: "The derivation already gives 0.15 ('[verifier-corrected]'); only the row's value had not followed."
+  # --- batch 19 ---
+  B13b_subsystems-015.1:
+    set:
+      grade: D
+    replace:
+      source_title:
+        - ["FT 2025-12-19 via CTS p.43 (local)", "FT 2025-12-19 via CTS p.42 (local)"]
+    note: "Also regraded C -> D under the rule: a drift rate for which the row says no measured rate was found (the checker: 'own reasoning, no measured rate'); graded like the other B13b drift rates (B13b_subsystems-001.1, -004.1, -018.1)."
+  B13b_subsystems-015.2:
+    replace:
+      source_title:
+        - ["FT 2025-12-19 via CTS p.43 (local)", "FT 2025-12-19 via CTS p.42 (local)"]
+  # --- batch 20 ---
+  Q4-3-036:
+    set:
+      as_of: "Oct 2022 to Mar 2025 (A100); Oct 2024 to Mar 2025 (H100, 146 days)"
+  Q4-3-039:
+    replace:
+      quantity:
+        - ["Effect on 2024 net profit: +2,559.96 (10^4 yuan, i.e. +25.6m yuan).", "Effect on 2024 net profit of the whole change (servers lengthened, assembly and test equipment shortened): -2,559.96 (10^4 yuan, i.e. -25.6m yuan)."]
+  Q5-R1-038:
+    set:
+      low: ""
+      high: ""
+      value_text: "2025-10"
+    note: "low 10 and high 2025 were the migration's parse of the date '2025-10'; the source and research/Q5/claims.csv give one month."
+  Q6-3-011:
+    replace:
+      derivation:
+        - ["2025Q4/2025Q2 = 0.73 => -0.08 per quarter over two quarters (my arithmetic).", "2025Q4/2025Q2 = 0.73 => ln(0.73)/2 = -0.16 per quarter over two quarters (my arithmetic; -0.08 before the census)."]
+  # --- added under the rule (verdict correct or unverifiable) ---
+  B13b_subsystems-022.2:
+    add: "Regraded C -> D under the rule: the row cites no fact, only an analogy to B13b's etch rows, and says no measured value exists; the other china_recal rows that cite nothing (B13b_subsystems-013.2, -020.2, -024.2) were regraded D by their checker."
+    set:
+      grade: D
+  B13c-011:
+    add: "Regraded C -> D under the rule: the row carries B13b's etch-chamber drift rate (B13b_subsystems-019.1, 'no measured drift rate found'; the checker: 'no measured unserviced drift rate exists'), and the clean intervals it adds do not measure a drift rate; the alike rows B13c-012, -013, -014 and -016 were graded D by their checker."
+    set:
+      grade: D
+  B13c-015:
+    add: "Regraded C -> D under the rule: the row carries B13b's bonder drift rate (B13b_subsystems-023.1, 'no measured drift rate found'), and the BESI snippet it adds 'does not set the value' (the checker: 'at the C/D boundary'); the alike rows B13c-012, -013, -014 and -016 were graded D by their checker."
+    set:
+      grade: D
+  B15-015:
+    add: "Regraded C -> D under the rule: the source is own reasoning, and the one item cited, the FT report via chinastrategy.org, 'says nothing on how fast engineers can be redeployed' (the checker); alike to B15-010, regraded D by its checker."
+    set:
+      grade: D
+  B13b-003:
+    add: "Regraded C -> D under the rule: own reasoning; the checker found that the cited yield estimates do not bear on the service share and that 'the scale gives D', but marked the row unverifiable; the grade needs no source to be read (the alike B15-010 and B21-031, -033, -036, -038 were graded minor errors, D). The value itself is not checked."
+    set:
+      grade: D
+  B15-027:
+    add: "Regraded C -> D under the rule: the whole source is 'Own reasoning'; the checker found that 'the scale gives D' but marked the row unverifiable, while another checker graded the alike 'own reasoning' rows B21-031, -033, -036 and -038 minor errors, D. The value itself is not checked."
+    set:
+      grade: D
+  B15-035:
+    add: "Regraded C -> D under the rule: the whole source is 'Own reasoning' (B15.md: 'C, reasoning'); the checker found 'no source given for the share ... the scale gives D' but marked the row unverifiable; alike to B21-031, -033, -036 and -038, graded D. The value itself is not checked."
+    set:
+      grade: D
+  B18-003:
+    add: "Regraded C -> D under the rule: own reasoning, 'No source' and 'placeholders' (B18.csv, B18.md); the checker found D but marked the row unverifiable; alike to the own-reasoning rows graded D. The value itself is not checked."
+    set:
+      grade: D
+  B18-006:
+    add: "Regraded C -> D under the rule: own reasoning, 'No source' (B18.csv); the checker found that no source bears on the lag ('D') but marked the row unverifiable; alike to the own-reasoning rows graded D. The value itself is not checked."
+    set:
+      grade: D
+  B21-024:
+    add: "Regraded C -> D under the rule: the source is the extractor's recall of vendor names, and nothing gives the share (the checker: 'a share set from recall has no direct source; the scale gives D'), marked unverifiable; alike to the own-reasoning rows graded D. The value itself is not checked."
+    set:
+      grade: D
+  # === top-up: the rows step B made load-bearing (verdicts_21 to verdicts_25) ===
+  # --- batch 21 ---
+  B10-094:
+    replace:
+      source_title:
+        - ["sourcing/B3.md Nexperia episode (carmakers warned of line stops within weeks)",
+           "research/west_softeners.md, Episode 2 (Nexperia; the memo sourcing/B3_episodes.csv cites, while sourcing/B3.md names the episode only): carmakers' line stops came at 3.5-8 weeks, on stocks of 3.5-6 weeks"]
+  B10-125:
+    replace:
+      source_title:
+        - ["replaced in 2-4 quarters, no reported output loss", "about 0.85-1.0 of the loss replaced at 2-3 quarters, implied full_q about 3; no Samsung or SK hynix statement on output loss either way"]
+        - ["production targeted Q4 2026", "production targeted for Q4 (2026 implied)"]
+  B11-026:
+    replace:
+      source_title:
+        - ["Viet Nam News 2025-09 (officials: 'about 80%')",
+           "Viet Nam News 2025-09-30 (in the reporter's own voice, not attributed to officials: China 'accounting for 80 per cent of components and materials used in Việt Nam's electronics industry'; Viet Nam News customs data, Sep 2025: China $33.5bn of about $96bn, 35%)"]
+        - ["(about half of sector imports)", "(about half of sector imports; the census could not identify it)"]
+  B11-032:
+    replace:
+      source_title:
+        - ["Lynas and Molycorp output 2014 (13.6 kt) against the 2010 quota cut (about 20 kt)",
+           "Lynas and Molycorp output in calendar 2014 (about 11.9 kt; Molycorp about 4,769 t at Mountain Pass; the 13.6 kt added Lynas's 8,799 t of fiscal 2015, July 2014 to June 2015) against the 2010 quota cut (50,145 t to 30,258 t, about 20 kt)"]
+    notes: "The ratio for rare earths is about 0.60 (about 11.9 kt over about 19.9 kt), not the 0.68 of the original's notes; the range is unchanged (the checker)."
+  B13b_subsystems-015.4:
+    set:
+      grade: D
+    replace:
+      source_title:
+        - ["FT 2025-12-19 via CTS p.43 (local)", "FT 2025-12-19 via CTS p.42 (local)"]
+    note: "Also regraded C -> D under the rule: a node sensitivity that is the row's own reasoning, and the checker found the one item it cites 'does not bear on 4.0'; graded like the B13b node sensitivities whose cited items do not bear on them (B13b_subsystems-002.4, -004.4, -016.4, -017.4, ...)."
+  B21-023:
+    set:
+      as_of: "2026-03 (20-F FY2025); 2026-08 (Q2 2026 call)"
+    replace:
+      source_title:
+        - ["2025 Q2: >20% of orders from HBM customers, >50% OSATs (call summary, C)", "Q2 2026 call (August 2026): >20% of orders from HBM customers, >50% OSATs (call summary, C)"]
+  TD-013:
+    set:
+      value_text: "Q2 2026: 66.5% of tonnage (215.9 kt total), 40.8% of value; Korea 9.9%, Japan 7.1%, Malaysia 4.1%, Vietnam 3.4% of tonnage. Tonnage share by quarter 2025: 84.7; 77.0; 80.6; 80.2. 2026: 60.3 (Q1); 66.5 (Q2); 59.9 (Jul-Aug). Value share by year: 70.7% (2023); 69.1% (2024); 59.3% (2025); ~39% (Jan-Aug 2026). Declared value per kg 2026: China $12.7, others $33.2"
+      quote: "[computed from the cached pull] HTS10 8507.60.00xx, US general imports, sums of the monthly values, China / all countries: 2023 $13,197,315,323 / $18,661,409,829 (70.7%); 2024 $16,316,928,237 / $23,609,047,729 (69.1%); 2025 $11,697,088,776 / $19,727,586,939 (59.3%); Jan-Aug 2026 $4,309,164,202 / $11,027,617,843 (39.1%); Q2 2026, China 66.5% of 215.9 kt (KG)"
+    note: "The trade-data row had no quote, which the ingest needs for an A claim with a URL, and the API is not archived as a page: the quote gives the sums of the cached pull (trade_data/clean/census_us_imports, partners CHINA and WORLD) behind the corrected shares, recomputed by the review (the same figures as the checker's); it opens with a bracketed note, so the quote check reports it as not verbatim."
+  # --- batch 22 ---
+  B11-028:
+    replace:
+      source_title:
+        - ["Sangdong 7 q (Almonty 6-K 2026-09-29); Perpetua about 18 q",
+           "Sangdong about 7 q (the extractor's reckoning: the Almonty 6-K of 2026-09-29 reports the first concentrate and Phase II in 2027, with no quarter count); Perpetua about 18 q (the cited article gives no production date)"]
+  P3S-019:
+    accept: [value]
+    set:
+      quote: "took effect immediately on 7 November 2025 and will remain in force until 10 November 2026"
+    note: "No archived copy (hsfkramer.com returns 403; no Wayback capture). The pair-ledger row had no quote, which the ingest needs for a B claim with a URL: the quote is the note's sentence as the checker read it in the note's Mondaq repost of 21 Nov 2025, and cannot be checked against the raw layer."
+  # --- batch 23 ---
+  B10-002:
+    replace:
+      source_title:
+        - ["non-Chinese suppliers 'lack the throughput'", "non-Chinese suppliers 'don't have the manufacturing throughput to fill the void'"]
+  B13b-016:
+    replace:
+      source_title:
+        - ["CTS 2026 (local, pp.17-18 and Appendix)", "CTS 2026 (local, p.17 n.31, pp.45-46 and Appendix C pp.77-78)"]
+        - ["ASML illustrative 7 nm flow uses a 4 nm on-product budget", "ASML's illustrative flow at 1x (DRAM) uses a 4 nm on-product overlay budget, and on-product overlay at 7 nm is 2.5-3.5 nm (n.113)"]
+  TD-012:
+    accept: [value]
+    set:
+      quote: "[computed from the cached pull] US imports of HS 8504.40 (reporter USA), sums of the monthly tariff-line values, China / all partners: 2023 $3,196,921,595 / $17,947,362,472 (17.8%); 2024 $2,879,321,938 / $17,446,154,854 (16.5%); 2025 $2,389,960,735 / $18,162,794,288 (13.2%); Jan-Jul 2026 $1,427,521,258 / $11,766,217,753 (12.1%). 8504.40.6018 in 2025: China 22.2%, Thailand 27.4%, Taiwan 26.6% of $1,972,916,435"
+    note: "The trade-data row had no quote, which the ingest needs for an A claim with a URL, and the API is not archived as a page: the quote gives the sums of the cached pull (trade_data/clean/comtrade_tl, reporter USA, every partner) behind the corrected value, recomputed by the review (the same figures as the checker's); it opens with a bracketed note, so the quote check reports it as not verbatim."
+  # --- batch 24 ---
+  P3A-012:
+    set:
+      value_text: "Deficit 30% power transformers and 10% distribution (2025, WoodMac 14 Aug 2025) -> est. 15% power-transformer shortage and 8% substation shortage (2026, WoodMac Aug 2026). Transformer PPI +91.4% vs Jan 2020 (Jul 2026), +8.7% y/y; switchgear PPI +89.4% vs Jan 2020, +13.3% y/y (Aug 2026)"
+      quote: "According to Wood Mackenzie research, power transformers and substations are already in an estimated market shortage of 15% and 8%, respectively, in 2026"
+    note: "The pair-ledger row had no quote, which the ingest needs for a B claim with a URL: the sentence of the 31 Aug 2026 release (the URL; archived, S-b5a07dc409) with the 2026 shortages, found there. The 2025 deficits are in the 14 Aug 2025 release (archived, S-be1c8a4ab4): 'Power transformers and distribution transformers will face supply deficits of 30% and 10% in 2025'."
+  # --- batch 25 ---
+  B13b-002:
+    replace:
+      source_title:
+        - ["Fulede 301297.SZ 2025 results (snippet): revenue RMB 2.87bn from precision cleaning, part regeneration and equipment repair, up 7.5%",
+           "Fulede 301297.SZ 2025 annual report summary (cninfo, 29 Apr 2026): consolidated revenue RMB 2.87bn, up 7.46%, after the same-control merger with Fulehua (copper-clad ceramic substrates), so not all from precision cleaning, part regeneration and equipment repair (Fulede's 2024 revenue before the merger: RMB 780.5m)"]
+  P3A-013:
+    accept: [value]
+    set:
+      quote: "Large power transformers that took 12–18 months now take about 30–36 months, up to about 60 months for extra-high-voltage units ... Power transformer, Q2 2025 About 128 weeks Wood Mackenzie survey Switchgear, Q2 2025 About 44 weeks Wood Mackenzie survey Some large transformers, customer-reported (Apr 2026 testimony) 120–210 weeks"
+    note: "The pair-ledger row had no quote, which the ingest needs for a B claim with a URL: passages of the cited NextMSC page (archived, S-74d3ed8836), found there. NextMSC prints the GSU lead time as about 143 weeks; the 144 is POWER's (read live by the checker, not archived)."
+  Q3-D-051:
+    replace:
+      quantity:
+        - ["the NXT family was designed around field extensions on one stage/metrology architecture",
+           "the NXT family was designed around extensions on one stage/metrology architecture (that they are field upgrades is the extractor's reading: the abstract says 'Several extensions are offered')"]
+    note: "The corrected quote is verbatim in the research agent's saved excerpt (raw/legacy/research_excerpts/Q3/D2-017.txt); the archived payload is a block page."
+  # --- top-up, added under the rule (verdict correct) ---
+  B13b_subsystems-003.1:
+    add: "Regraded C -> D under the rule: a drift rate for which the row says no measured rate was found, and the checker found that the one item cited, CTS note 94, gives none (beam pointing must hold 'despite mechanical and thermal drift'); graded like the other B13b drift rates (B13b_subsystems-001.1, -004.1, -005.1, -007.1, -008.1 to -011.1, -015.1 to -018.1). The value itself is not contested."
+    set:
+      grade: D
+  B13b_subsystems-006.1:
+    add: "Regraded C -> D under the rule: a drift rate for which the row says no measured rate was found, and the checker found that the JM3 2007 abstract it cites gives none ('no rate given, as the row says'); graded like the other B13b drift rates (B13b_subsystems-001.1, -004.1, -005.1, -007.1, -008.1 to -011.1, -015.1 to -018.1). The value itself is not contested."
+    set:
+      grade: D
+# Step 3 (`python -m pipeline.validation.census carry`): why each parameter whose values the range rule carries a correction into,
+# or keeps against one, stands as it does (why: added to the derivation's reason; note: appended to the parameter's note, with the
+# before-range; question: put to Quinn in docs/phase7/questions.yaml; inputs: the row a computed derivation reads a number from when
+# the correcting row does not write it). Rows read by a handoff parameter are left to the blocks.
+parameters:
+  west.gate0:
+    why: "Carried (the range rule): the census corrected the low of B9-007, from which the values are adopted, to 0.08 (B9-007-c1, grade B: west_gate.md gives the gate at 2027Q1 as 0.08 to 0.20 on Epoch's chip-sales series and Goldman's US capacity, two independent secondary sources; the 0.03 was the old all-data-centre low, which no cited source gives). A narrowing on grade A/B evidence carries: 0.03 | 0.13 | 0.2 -> 0.08 | 0.13 | 0.2."
+    note: "[phase 7, C.1: range was 0.03|0.13|0.2; low raised to 0.08 by the census correction of B9-007 (B9-007-c1, B, west_gate.md: 0.08-0.20 on two independent secondary sources)]"
+    question:
+      title: "carried: low 0.03 -> 0.08"
+      text: "The census found that the low 0.03 of B9-007, from which west.gate0 is adopted, is given by none of its sources: west_gate.md, the row's source, puts the gate at 2027Q1 at 0.08 to 0.20 (central 0.13) on Epoch's chip-sales series and Goldman's US capacity. The range rule carries a narrowing on grade A/B evidence, so west.gate0 is now 0.08 | 0.13 | 0.2. The 2026-10-12 session had raised the central and the high on the same research but kept the low at 0.03 'because the company statements that would raise it could not be opened'. Should the low stay at 0.08 (the two secondary sources), or go back to 0.03 until the company statements are read?"
+  retal.R2.depth:
+    why: "Carried (the range rule): the census corrected the low of B3-009, from which the values are adopted, to 0.81 (B3-009-c1, grade A: China's antimony exports -80.6% (oxide) and -89.4% (unwrought) in 2025, its gallium exports -94%, the December 2024 US ban -100% on paper; the 0.6 had no basis). A narrowing on grade A evidence carries: 0.6 | 0.9 | 1 -> 0.81 | 0.9 | 1."
+    note: "[phase 7, C.1: range was 0.6|0.9|1; low raised to 0.81 by the census correction of B3-009 (B3-009-c1, A)]"
+  litho.service_tau_q:
+    why: "Carried (the range rule): the census corrected the high of B13-002 from 20 to 80 (B13-002-c1, grade C: the Russian and Iranian airline fleets the row cites give time constants of 33-38 quarters and 80 or more; Triolo's 'weeks or months' supports only the low end). A correction that widens the evidence carries, so the widened range's high goes from 40 to 80; the central 11 is kept (the checker: no source)."
+    note: "[phase 7, C.1: range was 1|11|40; high widened to 80, the top of the airline analogues B13-002 cites (B13-002-c1)]"
+    question:
+      title: "carried: high 40 -> 80"
+      text: "The census corrected B13-002 (litho.service_tau_q, the fade's time constant in the decay service mode): the airline analogues it cites give time constants of 33-38 quarters and 80 or more, above its stated high of 20 and above the parameter's 40, which the 2026-10-13 sourcing pass had chosen as 'weak support' from the same analogues. A widening always carries, so the range is now 1 | 11 | 80. Keep 80, or hold the high at 40 as a judgement?"
+  litho.light_src.us_share:
+    why: "Judgement (phase 7, C.1, the range rule): the values stay 0.2 | 0.6 | 0.9. They were adopted from B17-059, whose central the census corrected to 0.3 (B17-059-c1, grade C: Gigaphoton's 2018 claim of 70% of China's light sources, all types, puts Cymer near 0.3; the 0.6 had no source). A central may move only on grade A/B evidence (CONVENTIONS.md, section 2), so the parameter keeps its range, informed by B17-059-c1 and P2A-052."
+    note: "[phase 7, C.1: kept at 0.2|0.6|0.9 by the range rule, now a judgement: the census corrected the central of B17-059, from which it was adopted, to 0.3 (B17-059-c1, C)]"
+    question:
+      title: "kept by the range rule at 0.2 | 0.6 | 0.9"
+      text: "The census corrected the central of B17-059, from which litho.light_src.us_share (Cymer's share of the light sources) was adopted, from 0.6 to 0.3: its source, Gigaphoton's 2018 release, claims 70% of China's light sources (all types; 'estimation based on Gigaphoton analysis'), and nothing supports 0.6. The range rule moves a central only on grade A/B evidence and this is C, so the parameter keeps 0.2 | 0.6 | 0.9 as a judgement (C.1's brief lists 'a correction that moves the evidence within the parameter's range' among those that carry; C.1 read the range rule of CONVENTIONS.md as binding here). Should the central move to 0.3?"
+  west.germanium.china_share:
+    why: "Judgement (phase 7, C.1, the range rule): the values stay 0.2 | 0.5 | 0.9. They were adopted from B4-011, which the census corrected to 0.23 | 0.23 | 0.41 and regraded C (B4-011-c1: USGS gives China 41% of US germanium-metal imports and 23% of all germanium imports in 2021-24; the 0.5 central and 0.9 high rested on an unquantified sub-tier share, via Belgian and German refiners). A narrowing on grade C evidence does not carry, so the parameter keeps its range, informed by B4-011-c1, P4S-021 and P4A-010; the sub-tier share the wider range allows for is unmeasured."
+    note: "[phase 7, C.1: kept at 0.2|0.5|0.9 by the range rule, now a judgement: the census corrected B4-011, from which it was adopted, to 0.23|0.23|0.41, direct US imports only (B4-011-c1, C)]"
+    question:
+      title: "kept by the range rule at 0.2 | 0.5 | 0.9"
+      text: "The census corrected B4-011, from which west.germanium.china_share was adopted, to 0.23 | 0.23 | 0.41 (China's share of US germanium imports, all forms to metal, 2021-24, USGS) and regraded it A -> C: the 0.5 central and 0.9 high rested on an unquantified share of Chinese feed in Belgian and German refining. The range rule does not narrow on grade C evidence, so the parameter keeps 0.2 | 0.5 | 0.9 as a judgement. Should the sub-tier share be researched, or the range narrowed toward the direct share?"
+  west.optics_module.soften_full_q:
+    why: "B10-007-c1 corrects the reading of Counterpoint (Western makers cannot absorb the volume within 12-24 months) and Cignal ('years'): both put the replacement of the volume beyond 8 quarters (low 4 -> 8, no central; grade C). A narrowing on grade C evidence does not carry, so the judgement keeps 4 | 8 | 12."
+    note: "[phase 7, C.1: kept at 4|8|12 by the range rule; the census corrected B10-007 to replacement beyond 8 quarters (B10-007-c1, C)]"
+    question:
+      title: "kept by the range rule at 4 | 8 | 12"
+      text: "The census found that B10-007 inverted Counterpoint: Western optical-module makers cannot absorb the Chinese volume within 12-24 months, and Cignal says 'years'; both put replacement beyond 8 quarters, against the judgement's 4 | 8 | 12 (quarters to replace Chinese-owned supply). On grade C evidence the range rule keeps the range. Should the low and central rise (for example to 8 | 12 | 20)?"
+  conv.import_share:
+    why: "The values come from B9-004, the derivation's first row; B9b-017-c1 (0.30 | 0.82 | 2.6, the sum of B9b's component rows, regraded B -> C) narrows the evidence on grade C and does not carry; its grade now bounds the parameter's."
+  conv.import_growth_q:
+    why: "The values come from B9-005, the derivation's first row; B9b-018-c1 states what its source computes (-0.065 | 0.03 | 0.11, the flow-weighted mean of B9b's component rows), within 0.005 of the range at the low end, and does not move it."
+  svc.scanner.sensors.node_x:
+    why: "B13c-023-c1 states Q2's computed low (2.7, not 1.8; high 50.8); a narrowing on grade C evidence does not carry, so the judgement keeps 1.8 | 3.5 | 8.8, as B13c's own note did ('Q2 low 2.7 would narrow -> keep 1.8')."
+  svc.scanner.stages.node_x:
+    why: "B13c-022-c1 states Q2's computed low (3.2, not 1.7); a narrowing on grade C evidence does not carry, so the judgement keeps 1.7 | 3.4 | 8.5, as B13c's own note did ('Q2 low 3.2 would narrow -> keep 1.7')."
+  retal.TC.depth:
+    why: "B3-009-c1 (0.81 | 0.9 | 1, grade A) lies inside the widened range 0.1 | 0.9 | 1, which stands."
+  # --- the top-up (verdicts_21 to verdicts_25) ---
+  svc.scanner.lens.recal:
+    why: "The drift weights are now read from the four lens drift rows, which state them as their values (B13b_subsystems-003.1-c1, -004.1-c1, -005.1-c1 and -006.1-c1: 0.005, 0.01, 0.005 and 0.005): the census's correcting rows of the china_recal rows state only the share, where the rows they supersede also carried the drift columns of the split B13b row. Formula and values unchanged."
+    inputs: {d3: B13b_subsystems-003.1-c1, d4: B13b_subsystems-004.1-c1, d5: B13b_subsystems-005.1-c1, d6: B13b_subsystems-006.1-c1}

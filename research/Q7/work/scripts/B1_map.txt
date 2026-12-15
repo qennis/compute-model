@@ -1,0 +1,34 @@
+B1-001: S_g10, S_c1, S_c3, S_g7 | Reading (B1): the sufficiency exception appears only in clause (iii); clauses (i) and (ii) carry none.
+B1-002: S_g10, E_3B001d | B2-004 (ECCN side): no ECCN names TSV liner/barrier/seed tools; only 3B001.d.1, d.4.d, d.6 shown above.
+B1-003: S_g10, E_3B001d | EAR itself calls cobalt electroplating a "deposition process" (3B001.d.1), the textual hook for reading TSV Cu plating as "deposition".
+B1-004: N_i9, N_c2, E_3B001c, N_i7
+B1-005: H_i9, H_c3, H_i3
+B1-006: A_6_9, A_amd1, A_f3, E_3B001c, E_3B001ctl
+B1-007: S_g10, S_g5, S_g12_13, E_3B991, E_3B993 | Bonders (TC-NCF, MR-MUF mass reflow, hybrid) are not named in clause (B)(ii) and no ECCN route exists (3B991.b.3 is AT-only; see also B2-006).
+B1-008: S_g10, E_3B991 | Thinning/debond under 3B991.b.1.k.1 is AT-only (B2-005). CMP, dicing, temp bond have no ECCN entry found in 3B001/3B993 keyword search (searched: bond, thinn, grind, singulat, dicing, saw, chemical mechanical, planari, polish, lapping).
+B1-009: S_g10, E_3B993q, E_3B992 | 3B993.q.1 requires patterned-wafer defect detection at or below 21 nm; back-end tools (bump/TSV/stack inspection) are not described there.
+B1-010: N_i9, E_3B991 | Clause (B)(ii) of SA 6691 names 3B001, 3B002 and 3B993.f.1 only; generic 3B993 (incl. q inspection/metrology) is out of the floor.
+B1-011: A_6_9, A_amd1, E_3B991, E_3B993
+B1-012: H_i9, E_3B991, E_3B993
+B1-013: S_g10, S_g5, S_g12_13
+B1-014: A_6_9, A_amd1, A_3b
+B1-015: H_i9
+B1-016: N_i9, N_i11_12
+B1-017: S_g9, S_c1, S_c2, S_c3, P_5949
+B1-018: N_i8, N_c2
+B1-019: A_6_8, A_f3, A_amd1, P_5949, R_micron
+B1-020: H_i8, H_c3, P_5949, H_sc
+B1-021: P_5949 | CXMT is named in 5949(j)(3)(B) with "any subsidiary, affiliate, or successor"; S. 4281 sec. 3(g)(9)(B)(i) and H.R. 8170 sec. 3(i)(8)(B)(i) cite "subparagraphs (A) or (B) of section 5949(j)(3)".
+B1-022: E_772, S_g9, N_i8, A_6_8, H_i8 | Derivation in the candidate: HBM stacks meet 772.1(3)(ii) and (iii).
+B1-023: S_g2_3, S_c3
+B1-024: N_i3, N_c2
+B1-025: A_6_3, A_f3
+B1-026: H_i3, H_c3
+B1-027: E_734_4, S_g2_3, A_6_3
+B1-028: S_c3, S_g7, S_g12_13, S_c2
+B1-029: N_c2, N_i7, N_i11_12
+B1-030: A_f3, A_6_3, A_amd1, A_6_12
+B1-031: H_c3, H_i3, H_sc
+B1-032: S_g7, S_defs_list, N_defs_note
+B1-033: A_6_5, P_4872
+B1-034: R_micron

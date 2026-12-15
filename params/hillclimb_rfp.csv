@@ -1,0 +1,2 @@
+param,block,value_low,value_central,value_high,unit,placeholder,ledger_id,note
+etch.rf_gen.dom_pace,hillclimb_rfp,0,0.025,0.08,share per year,n,,"New row (block RFP, convergence round 3). Read under model.rf_ramp pace (china.dom_pace_share): the share points a year by which the domestic share of replacement RF generators for China's Western etch fleet, without a cut, rises from etch.rf_gen.dom_share0 after etch.rf_gen.dom_start_yr, up to etch.rf_gen.dom_share_end (etch.rf_gen.dom_end_yr is then unread). The response to a cut stays in etch.rf_gen.alpha / delta_q."

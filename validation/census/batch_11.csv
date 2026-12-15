@@ -1,0 +1,1534 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B13b-006","read by a derivation","B13b","","service.domestic_capacity_ceiling.litho","0.3|0.7|0.95","0.3","0.7","0.95","","2024-04-04","","","","C","","","T-e8f4228c75","Reuters 2024-04-04 (opened in B13): 'Chinese engineers know how to operate their machines, and could be rehired'; but for lenses and lasers 'no known alternatives'","","","","","",""
+"B13b_subsystems-004.1","read by a derivation","B13b","scanner / projection lens: aberration drift and ageing (compaction, manipulator range)","drift_q","0|0.01|0.04","0.0","0.01","0.04","1/quarter","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. CTS 2026 note 95 (local): compaction, rarefaction and colour centres 'distort the wavefront over billions of pulses'; ASML NXT:1980Di page (opened in B13): PARIS sensor measures aberrations across the slit; Reuters 2024-04-04 (opened in B13): for lenses 'no known alternatives'","","","","","",""
+"B13b_subsystems-004.2","read by a derivation","B13b","scanner / projection lens: aberration drift and ageing (compaction, manipulator range)","china_recal","0.3|0.6|0.9","0.3","0.6","0.9","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. CTS 2026 note 95 (local): compaction, rarefaction and colour centres 'distort the wavefront over billions of pulses'; ASML NXT:1980Di page (opened in B13): PARIS sensor measures aberrations across the slit; Reuters 2024-04-04 (opened in B13): for lenses 'no known alternatives'","","","","","",""
+"B13c-006","read by a derivation","B13c","","svc.scanner.immersion.drift_q","0|0.01|0.04","0.0","0.01","0.04","share per quarter","2026-10-14","","","","D","","","T-78c74b1e64","Q1 row immersion hood and water (uptime 0.005 + yield 0.005, highs 0.02 each)","","","","","",""
+"B13c-021","read by a derivation","B13c","","svc.scanner.lens.node_x","1.5|6.6|17.7","1.5","6.6","17.7","multiple","2026-10-14","","","","C","","","T-44706a23cc","Q2 node_factor.csv, harmonic drift-weighted over lens rows (CD: illuminator, WELLE; overlay+focus: ageing; focus: heating)","","","","","",""
+"B13c-022","read by a derivation","B13c","","svc.scanner.stages.node_x","1.7|8.8|64.5","1.7","8.8","64.5","multiple","2026-10-14","","","","C","","","T-fdedc68003","Q2 node_factor.csv, harmonic over grid, table (half overlay, half focus), reticle stage","","","","","",""
+"B17-027","cited by a handoff proposal","B17","","ally.leakage.NL.ban_4q","0.2|0.45|0.75","0.2","0.45","0.75","","2023-09 to 2024-08","","","","C","","","S-4f61078466","House Select Committee on the CCP, Selling the Forges of the Future (https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/selling-the-forges-of-the-future.pdf) via sourcing/CTS_DUV_2026.pdf (Brown and Khan 2026); ASML 2023 20-F; ASML results 6-Ks on SEC EDGAR (https://www.sec.gov/Archives/edgar/data/937966/), opened by subagent; accession folders 000093796622000016 ... 000162828026048235","https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/selling-the-forges-of-the-future.pdf","raw/sources/S-4f61078466","build/source_text/S-4f61078466-a50868537e-v3.txt","","",""
+"B17-032","read by a derivation","B17","","ally.leakage.JP","0.2|0.9|1.0","0.2","0.9","1.0","share","2023Q3-2025Q2","","","","C","","","S-4f61078466","China customs via UN Comtrade tariff-line (trade_data/clean/comtrade_tl.csv; scratchpad/B12/china_imports_long.csv) and GACC Jan-Aug 2026 (trade_data/clean/gacc.csv); tables scratchpad/B17/work/nl_china_import_shares.csv; e-Stat via sourcing/B12.md 2d; House Select Committee on the CCP, Selling the Forges of the Future (https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/selling-the-forges-of-the-future.pdf)","https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/selling-the-forges-of-the-future.pdf","raw/sources/S-4f61078466","build/source_text/S-4f61078466-a50868537e-v3.txt","","",""
+"B18-005","read by a derivation","B18","","brick.teardown.rate_mult","1.0|1.15|1.5","1.0","1.15","1.5","multiple","2026-07-27","","","","C","","","","Own reasoning; Reuters Dec 2025: the prototype lags mainly for want of Zeiss-class optics; Bloomberg Jul 2026 via AI Weekly (opened): Yuliangsheng immersion tool, about 5 systems in 2026 and 20 in 2027","","","","","",""
+"B18-024","read by a derivation","B18","","fold.depth","0.2|0.6|1.0","0.2","0.6","1.0","","2025-11-10","","","","C","","","T-c5c0f623bd","Affiliates Rule suspended in full for one year (BIS final rule 10 Nov 2025, via law-firm notes, opened); May 2025 EDA, ethane and engine letters withdrawn in full (B3); H20 licences granted but flow near zero (B9b)","","","","","",""
+"B19-002","read by a derivation","B19","","allyfold.JP.follow_prob","0.1|0.4|0.85","0.1","0.4","0.85","share","2023-07 to 2026-10","","","","C","","","T-093c867d37","B19.md sections 2 and 3; B17 sec. 4d-4e; CSIS 2026-04-15 (opened); TrendForce DataTrack (opened)","","","","","",""
+"B2-005","read by a derivation","B2","","west.dy_magnet.origin_share","0.80|0.92|0.97","0.8","0.92","0.97","share","2026-10-12","","","","A","","","T-6557197169","US Census HTS-10: China share of US sintered NdFeB import tonnes 0.889 (2024) 0.903 (2025) 0.824 (Jan-Aug 2026); DOE 2022 0.92; IEA 2025 0.94","","","","","",""
+"B21-015","cited by a handoff proposal","B21","","hbm.bond.share_kr","0.2|0.45|0.75","0.2","0.45","0.75","","2026-07","","","","C","","","T-e05d369a97","Hana Securities CXMT report 2026-07-03 (opened, B): Hanmi >70% global TC bonder share, 90% for HBM3E; Hanmi 2025 results via Asia Economy (71.2% share); Merrill Lynch via Asia Economy 2026-07 (search summary): Hanmi's new TC bonder exports to China estimated above its Korean sales; customs 84864029 (assembly machines n.e.s.) KOR 14% (2024) and 13% (2025) = $121M and $133M","","","","","",""
+"B5-015","read by a derivation","B5","","logic.pre_cut.NL","|0|","","0.0","","share of fleet","2024-09","","","","B","","","T-a0ac497ed8","Wennink AGM 2024-04-24 (The Register, opened); Reuters via AJOT Sept 2024 (opened); CNAS and ChinaTalk 2026 (earlier memo)","","","","","",""
+"B9-010","cited by a handoff proposal; read by a derivation","B9","","west.perf_per_watt_growth_q (new)","0.02|0.05|0.09","0.02","0.05","0.09","","2026-10","","","","B","","","T-50029679c3","Epoch chip-sales CSV 8 Oct 2026 summed by B9: H100e per kW sold 1.29 (2023Q4) to 1.99 (2026Q2) = 0.043/q; AI 2027 x1.35/yr = 0.078 (opened); Epoch insight x1.4/yr = 0.085 (snippet)","","","","","",""
+"B9-012","read by a derivation","B9","","conv.use_share_2030 (new)","0.5|0.75|0.95","0.5","0.75","0.95","","2026","","","","C","","","T-956492ec5c","Direction only: rents up 20-30%, subleasing of scattered GPUs, Huawei supply short of demand (snippets)","","","","","",""
+"P2A-040","read by a derivation","pair2_china_litho_materials","Domestic DUVi: Japanese component dependence (wording)","substitution","Tom's Hardware: 'Many of the critical components needed for the machines are still imported from Japan'; delays at local suppliers capped 2026 output at ~5. Implicator (The Information): 'Most components... are domestic, but some critical parts still come from Japan'; 'Neither account described the machines as production-qualified'","","","","qualitative","2026-07-30","","","","B","","","S-faa596059a","Tom's Hardware; Implicator.ai summarizing The Information/Reuters","https://www.implicator.ai/china-begins-immersion-duv-production-for-2026-deliveries-report-says/","raw/sources/S-faa596059a","","","",""
+"Q3-D-067","cited by a handoff proposal","Q3","product_mix / NEW_ALL_SMIC","SMIC company-wide wafer revenue share of the advanced row (28nm alone 1Q19-3Q19; 14nm+28nm 4Q19 onward; labelled '14/28nm' 2Q20-1Q21 and 'FinFET/28nm' from 2Q21), by quarter 1Q19-4Q21. Revenue share, not wafer share; whole company, not fab-specific; 14nm FinFET not separable from 28nm in the row after 4Q19.","1Q19 3.0; 2Q19 3.8; 3Q19 4.3; 4Q19 6.0 (1.0 14nm + 5.0 28nm); 1Q20 7.8 (1.3+6.5); 2Q20 9.1; 3Q20 14.6; 4Q20 5.0; 1Q21 6.9; 2Q21 14.5; 3Q21 18.2; 4Q21 18.6 (percent of wafer revenue)","5.0","","18.6","% of wafer revenue","1Q19-4Q21","4Q20: By Technology 4Q20 3Q20 4Q19 14/28 nm 5.0% 14.6% 6.0% 40/45 nm 14.8% 17.2% 16.2% 55/65 nm 34.0% 25.8% 31.0%","same (pdf.js text, whitespace normalised)","each release, 'Wafer Revenue Analysis By Technology' table (p.4-5); release URLs in local_copy","A","Quarter values read from each release's own current-quarter column; 1Q20 and 1Q21 values cross-checked against the comparator column of the 2Q20/2Q21 releases and 1Q21 comparator in its own release.","","S-64029e94c7","SMIC quarterly earnings releases 1Q19-4Q21 (12 PDFs)","https://www.smics.com/en/site/company_financialSummary?year=2020","raw/sources/S-64029e94c7","build/source_text/S-64029e94c7-bc2f373ea6-v3.txt","mismatch","archived source (live capture)","        
+ 
+ 
+ 
+ 
+                                            SMIC School
+                                         
+ 
+ 
+ 
+ 
+ 
+ Care for Environment 
+ 
+ 
+ 
+                                            Environment Protection Measures
+                                         
+ 
+ 
+ 
+ 
+                                            Cleaner Production
+                                         
+ 
+ 
+ 
+ 
+                                            Water Conservation
+                                         
+ 
+ 
+ 
+ 
+                                            Greenhouse Gas and Energy Management
+                                         
+ 
+ 
+ 
+ 
+                                            Air Pollution Prevention and Control
+                                         
+ 
+ 
+ 
+ 
+                                            Waste Management
+                                         
+ 
+ 
+ 
+ 
+ 
+ Care for Society 
+ 
+ 
+ 
+                                            Public Benefit Activities
+                                         
+ 
+ 
+ 
+ 
+                                            Social Donations
+                                         
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ About Us 
+ 
+ 
+ 
+ 
+ Our Vision&Values 
+ 
+ 
+ 
+ 
+ Our Management 
+ 
+ 
+ 
+ 
+ Quality & Reliability 
+ 
+ 
+ 
+ 
+ Risk Management 
+ 
+ 
+ 
+ 
+ Health, Safety & Environment  
+ 
+ 
+ 
+ 
+ Vendor Management 
+ 
+ 
+ Vendor Management
+                                            Policy 
+ 
+ 
+ 
+ Announcements 
+ 
+ 
+ 
+ 
+ Documents Download 
+ 
+ 
+ 
+ Supply Portal 
+ 
+ 
+ 
+ Contact Us 
+ 
+ 
+ 
+ 
+ 
+ Co"
+"Q3-D-071","cited by a handoff keep row; cited by a handoff proposal","Q3","product_mix / CXMT_HBM_BE","CXMT final STAR-market prospectus (published 2026-07-22, 410 pdf pages) and listing announcement (2026-07-24, 98 pp): no HBM, TSV or 硅通孔 anywhere; products stated as DDR and LPDDR series only; no advanced-packaging business. Upgrades the draft-prospectus finding (D1-014 / Q3-D-017, 365 pp, draft of 2025-12-30) to the final text.","0 hits for HBM / TSV / 硅通孔 in 410 pages; 2 hits of '高带宽' both generic (glossary MRDIMM, LPDDR4X)","","","","count of keyword hits","2026-07-22","公司主要 DRAM 产品包括 DDR 系列及 LPDDR 系列产品","The company's main DRAM products are the DDR series and the LPDDR series.","whole document; p.16 and p.154 (high-bandwidth hits), p.187 (product revenue table)","A","Keyword search over all 410 pages of extracted text (HBM, TSV, 硅通孔, 堆叠, 先进封装, 闲置, 搬迁); a text search cannot see image-only pages, but the prospectus is fully text-extractable (410 of 410 pages returned text).","Q3-D-017;Q3-D-023","S-8b6a7b24dc","长鑫科技首次公开发行股票并在科创板上市招股说明书","https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF","raw/sources/S-8b6a7b24dc","build/source_text/S-8b6a7b24dc-cd6aa0a5a3-v3.txt","normalised","archived source (live capture)",""
+"Q3-D-072","cited by a handoff keep row; cited by a handoff proposal","Q3","product_mix / NEW_CXMT_ALL","CXMT consolidated capacity utilisation FY2025 and the product mix shift DDR vs LPDDR 2023-25 (revenue share). All capacity is 12-inch.","Utilisation 87.06% (2023), 92.46% (2024), 95.73% (2025); production-to-sales ratio 99.45 / 97.94 / 90.67%. DDR series share of main-business revenue 20.16% (2023) -> 13.26% (2024) -> 31.87% (2025), i.e. +18.6 pp in one year; LPDDR 74.54 -> 82.74 -> 66.43%. Revenue RMB 9.06bn -> 23.93bn -> 61.28bn.","87.06","","95.73","% utilisation; % of revenue","2023-2025","产能方面，报告期内，公司产能均来自 12 英寸晶圆制造生产线，整体产能和产量快速增长，产能利用率稳步提升，各期产能利用率分别为 87.06%、92.46%和 95.73%。","All capacity is from 12-inch lines; utilisation rose steadily, 87.06%, 92.46% and 95.73% in the three periods.","p.187 (pdf p.187): 第五节 四、(一) and (二)","A","DDR share change = 31.87 - 13.26 = +18.61 pp (2025 vs 2024).","Q3-D-015;Q3-D-016","S-8b6a7b24dc","长鑫科技招股说明书 (final)","https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF","raw/sources/S-8b6a7b24dc","build/source_text/S-8b6a7b24dc-cd6aa0a5a3-v3.txt","exact","research agent's saved excerpt"," 
+ 
+ 
+长鑫科技集团股份有限公司 
+CXMT Corporation 
+（安徽省合肥市经济技术开发区空港工业园兴业大道 388 号） 
+首次公开发行股票并在科创板上市 
+招股说明书 
+保荐人（主承销商） 
+  
+北京市朝阳区建国门外大街 1 号 
+国贸大厦 2 座 27 层及 28 层 北京市朝阳区安立路 66 号 4 号楼 
+联席主承销商 
+  
+中国（上海）自由贸易试验区商城路 618 号 安徽省合肥市梅山路 18 号 
+  
+深圳市前海深港合作区南山街道桂湾五路 128
+号前海深港基金小镇 B7 栋 401 深圳市福田区福田街道福华一路 111 号 
+ 
+（以上排名不分先后）
+本次股票拟在科创板上市，科创板公司具有研发投入大、经营风险高、业绩不稳定、
+退市风险高等特点，投资者面临较大的市场风险。投资者应充分了解科创板的投资
+风险及本公司所披露的风险因素，审慎作出投资决定。 
+
+长鑫科技集团股份有限公司            招股说明书 
+1 
+声明 
+中国证监会、 上海证券交易所对本次发行所作的任何决定或意见， 均不表明其对发
+行人注册申请文件及所披露信息的真实性、 准确性、 完整性作出保证， 也不表明其对发
+行人的盈利能力、 投资价值或者对投资者的收益作出实质性判断或保证。 任何与之相反
+的声明均属虚假不实陈述。 
+根据《证券法》的规定，股票依法发行后，发行人经营与收益的变化，由发行人自
+行负责； 投资者自主判断发行人的投资价值， 自主作出投资决策， 自行承担股票依法发
+行后因发行人经营与收益变化或者股票价格变动引致的投资风险。 
+ 
+长鑫科技集团股份有限公司            招股说明书 
+2 
+致投资者的声明 
+一、发行人上市的目的 
+（一）增强公司研发创新能力，加快技术迭代和产品布局的完善 
+自设立以来，公司始终专注于 DRAM 产品的研发、设计、生产及销售。DRAM 行
+业技术迭代快， 目前DDR5 和 LPDDR5/5X 等产品正加速渗透下游市场， 技术和产品先
+发优势、持续的研发投入以及高效的技术迭代能力对于公司构建市场竞争力至关重要。
+同时， 集成电路又是典型的人才密集型行业， 吸引、 留住高端人才是行业和公司持续发
+展的先决条件。 本次发行上市一"
+"Q3-D-073","cited by a handoff keep row","Q3","line_qualification / CXMT_HF","CXMT's two in-place technology-upgrade projects in the final prospectus: project 1 RMB 7.5bn (equipment and installation 4.666bn), project 2 RMB 18.0bn (equipment 17.4bn, on the 示范线 'demonstration line'); both at existing sites of subsidiaries; both 3-year build, tools moved in in batches through end-2027, completion acceptance 1H2028; project 2 buying starts 4Q2025. Time frame is the conversion time for an existing DRAM line to the next process platform (not HBM).","3 years (12 quarters) from preliminary design (before 3Q2025) to completion acceptance (1H2028); tool move-in and commissioning in batches over about 8 quarters (2026-end 2027); equipment RMB 4.67bn + 17.4bn = 22.1bn of 25.5bn total","10.0","","12.0","quarters (project start to acceptance)","2025Q3-2028H1","本项目建设周期为 3 年，于 2025 年三季度前，完成项目前期工作，包括项目的初步设计、产能规划和设备需求规划，从 2025 年第四季度开始启动设备购买计划，计划于 2026 年到 2027 年底前分批实施设备搬入、设备调试等工作，于 2028 年上半年前完成竣工验收。","The project's build period is 3 years; project preparation (preliminary design, capacity planning, equipment demand planning) is done by 3Q2025; equipment purchase starts 4Q2025; tools are moved in and commissioned in batches from 2026 to end-2027; completion acceptance by 1H2028.","pp.407-408 (pdf pp.408-409)","A","Quarters: 3Q2025 (design complete) to 1H2028 (acceptance) = 10-11 quarters; plan label '3 years' = 12 quarters.","Q3-D-020","S-8b6a7b24dc","长鑫科技招股说明书 (final), 第九节 募集资金运用","https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF","raw/sources/S-8b6a7b24dc","build/source_text/S-8b6a7b24dc-cd6aa0a5a3-v3.txt","exact","research agent's saved excerpt"," 
+ 
+ 
+长鑫科技集团股份有限公司 
+CXMT Corporation 
+（安徽省合肥市经济技术开发区空港工业园兴业大道 388 号） 
+首次公开发行股票并在科创板上市 
+招股说明书 
+保荐人（主承销商） 
+  
+北京市朝阳区建国门外大街 1 号 
+国贸大厦 2 座 27 层及 28 层 北京市朝阳区安立路 66 号 4 号楼 
+联席主承销商 
+  
+中国（上海）自由贸易试验区商城路 618 号 安徽省合肥市梅山路 18 号 
+  
+深圳市前海深港合作区南山街道桂湾五路 128
+号前海深港基金小镇 B7 栋 401 深圳市福田区福田街道福华一路 111 号 
+ 
+（以上排名不分先后）
+本次股票拟在科创板上市，科创板公司具有研发投入大、经营风险高、业绩不稳定、
+退市风险高等特点，投资者面临较大的市场风险。投资者应充分了解科创板的投资
+风险及本公司所披露的风险因素，审慎作出投资决定。 
+
+长鑫科技集团股份有限公司            招股说明书 
+1 
+声明 
+中国证监会、 上海证券交易所对本次发行所作的任何决定或意见， 均不表明其对发
+行人注册申请文件及所披露信息的真实性、 准确性、 完整性作出保证， 也不表明其对发
+行人的盈利能力、 投资价值或者对投资者的收益作出实质性判断或保证。 任何与之相反
+的声明均属虚假不实陈述。 
+根据《证券法》的规定，股票依法发行后，发行人经营与收益的变化，由发行人自
+行负责； 投资者自主判断发行人的投资价值， 自主作出投资决策， 自行承担股票依法发
+行后因发行人经营与收益变化或者股票价格变动引致的投资风险。 
+ 
+长鑫科技集团股份有限公司            招股说明书 
+2 
+致投资者的声明 
+一、发行人上市的目的 
+（一）增强公司研发创新能力，加快技术迭代和产品布局的完善 
+自设立以来，公司始终专注于 DRAM 产品的研发、设计、生产及销售。DRAM 行
+业技术迭代快， 目前DDR5 和 LPDDR5/5X 等产品正加速渗透下游市场， 技术和产品先
+发优势、持续的研发投入以及高效的技术迭代能力对于公司构建市场竞争力至关重要。
+同时， 集成电路又是典型的人才密集型行业， 吸引、 留住高端人才是行业和公司持续发
+展的先决条件。 本次发行上市一方面能够通过募集资金有效增强公司持续研发投入的能
+力， 另一方面能够提升自身品牌影响力， 吸引全球顶尖人才加入公司， 增强公司研发团
+队技术创新能力。 
+（二）加快公司产能建设和升级，增强公司市场竞争力和盈利能力 
+公司产能规模已位居中国第一、全球第四，但距离 DRAM 行业前三家国际头部厂
+商仍有一定差距， 且产能规模亦远低于国内庞大的市场需求。 随着本次上市募集资金建
+设项目的稳步推进， 公司将加速工艺升级， 从而实现更低的单位成本， 更强的市场竞争
+力及盈利能力，更有效地满足未来全球下游市场旺盛的需求，助力公司在全球 DRAM
+市场中占据更有利的地位。 
+（三）把握广阔的市场成长空间，加快市场拓展并推动产业发展 
+集成电路是支撑经济社会发展的战略性、 基础性和先导性产业， 是引领新一轮科技
+革命和产业变革的关键力量。DRAM 作为集成电路产业发展的战略基础性产品，是数
+字经济时代的核心芯片之一， 也是国家信息基础设施战略安全的重要基石。 我国是全球
+主要 DRAM 消费市场，但本土品牌 DRAM 产品自给率仍较低，未来发展空间广阔。 
+经过多年发展，公司突破了 DRAM 关键核心技术并顺利实现产品自主研发、设计
+和商业化量产，填补了中国大陆 DRAM 产品在全球市场上的长期空白。本次发行上市
+能够有效加速公司产能规模的建设、 工艺技"
+"Q3-D-076","cited by a handoff keep row","Q3","whole_tools / CXMT_HF","What happened to tools CXMT removed in its 2024 production-line technology upgrade (the question left open in Q3-D-021): the final prospectus books them as scrapped. 'Asset scrapping loss' RMB 92.32m in 2024 (RMB 6.81m in 2023, RMB 26.94m in 2025), 'mainly because the company disposed of related machinery and equipment due to technological transformation'; tool-removal (拆机) fees for the upgrade sat in 2024 admin expenses. No text about transfer of removed tools to another CXMT line or site, sale of used tools, or storage.","RMB 92.32m scrapping loss in 2024 (13.6x 2023; 3.4x 2025)","","","","RMB m (book loss on disposal)","2024","其中，2024 年的资产报废损失主要系公司因技术改造处置相关的机器设备。","Of which, the 2024 asset scrapping loss is mainly because the company disposed of related machinery and equipment in its technical transformation.","pp.260 and 265 of the prospectus (pdf pp.261, 266)","A","Ratios: 9,231.73/680.70 = 13.6; 9,231.73/2,693.59 = 3.4. Scrap loss RMB 92.3m is the book value of disposed tools net of proceeds, about 0.05% of the RMB 181.6bn fixed assets at 2026-06-30 (D1-109), so disposal volume was small.","Q3-D-021","S-8b6a7b24dc","长鑫科技招股说明书 (final), 第八节 财务会计信息与管理层分析, 营业外支出","https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF","raw/sources/S-8b6a7b24dc","build/source_text/S-8b6a7b24dc-cd6aa0a5a3-v3.txt","exact","research agent's saved excerpt"," 
+ 
+ 
+长鑫科技集团股份有限公司 
+CXMT Corporation 
+（安徽省合肥市经济技术开发区空港工业园兴业大道 388 号） 
+首次公开发行股票并在科创板上市 
+招股说明书 
+保荐人（主承销商） 
+  
+北京市朝阳区建国门外大街 1 号 
+国贸大厦 2 座 27 层及 28 层 北京市朝阳区安立路 66 号 4 号楼 
+联席主承销商 
+  
+中国（上海）自由贸易试验区商城路 618 号 安徽省合肥市梅山路 18 号 
+  
+深圳市前海深港合作区南山街道桂湾五路 128
+号前海深港基金小镇 B7 栋 401 深圳市福田区福田街道福华一路 111 号 
+ 
+（以上排名不分先后）
+本次股票拟在科创板上市，科创板公司具有研发投入大、经营风险高、业绩不稳定、
+退市风险高等特点，投资者面临较大的市场风险。投资者应充分了解科创板的投资
+风险及本公司所披露的风险因素，审慎作出投资决定。 
+
+长鑫科技集团股份有限公司            招股说明书 
+1 
+声明 
+中国证监会、 上海证券交易所对本次发行所作的任何决定或意见， 均不表明其对发
+行人注册申请文件及所披露信息的真实性、 准确性、 完整性作出保证， 也不表明其对发
+行人的盈利能力、 投资价值或者对投资者的收益作出实质性判断或保证。 任何与之相反
+的声明均属虚假不实陈述。 
+根据《证券法》的规定，股票依法发行后，发行人经营与收益的变化，由发行人自
+行负责； 投资者自主判断发行人的投资价值， 自主作出投资决策， 自行承担股票依法发
+行后因发行人经营与收益变化或者股票价格变动引致的投资风险。 
+ 
+长鑫科技集团股份有限公司            招股说明书 
+2 
+致投资者的声明 
+一、发行人上市的目的 
+（一）增强公司研发创新能力，加快技术迭代和产品布局的完善 
+自设立以来，公司始终专注于 DRAM 产品的研发、设计、生产及销售。DRAM 行
+业技术迭代快， 目前DDR5 和 LPDDR5/5X 等产品正加速渗透下游市场， 技术和产品先
+发优势、持续的研发投入以及高效的技术迭代能力对于公司构建市场竞争力至关重要。
+同时， 集成电路又是典型的人才密集型行业， 吸引、 留住高端人才是行业和公司持续发
+展的先决条件。 本次发行上市一方面能够通过募集资金有效增强公司持续研发投入的能
+力， 另一方面能够提升自身品牌影响力， 吸引全球顶尖人才加入公司， 增强公司研发团
+队技术创新能力。 
+（二）加快公司产能建设和升级，增强公司市场竞争力和盈利能力 
+公司产能规模已位居中国第一、全球第四，但距离 DRAM 行业前三家国际头部厂
+商仍有一定差距， 且产能规模亦远低于国内庞大的市场需求。 随着本次上市募集资金建
+设项目的稳步推进， 公司将加速工艺"
+"Q3-I-087","cited by a handoff proposal","Q3","idle_unqualified / NEW_SMIC_SHANGHAI_SITE / all_tools","SMIC 上海工厂扩建工程 (Shanghai site group = SMIC_SN + SMIC_SH + SMIC_LG, cannot be split): CIP closing balance RMB 16.2bn (2022), 40.3bn (2023), 66.4bn (2024), 69.0bn (2025); transfers to fixed assets 7.75 / 10.42 / 9.33 / 36.86bn; budget 121.7 / 158.0 / 189.1 / 211.3bn; progress 81 / 80 / 83 / 89%. Includes buildings and tools (value, not counts).","69.04","16.2","69.04","69.04","RMB bn closing CIP","2022-12 to 2025-12","上海工厂扩建工程 211,293,734 66,416,984 40,968,807 36,858,543 -1,485,340 - 69,041,908 89 89","Shanghai factory expansion: budget RMB 211.3bn, opening 66.4bn, additions 41.0bn, transferred to fixed assets 36.9bn, FX -1.5bn, closing 69.0bn, 89% complete (2025).","2025 AR p.171; 2024 AR p.163; 2023 AR p.174; 2022 AR p.183","A","Roll-forward checked in work/scripts/I2b_cip_sites.py. Average-balance/transfer dwell: 17.4 months (2022), 32.6 (2023), 68.6 (2024), 22.1 (2025); closing balance / same-year transfers 25 / 46 / 85 / 22 months. Unspent budget (budget x (1-progress)) RMB 23.1 / 31.6 / 32.2 / 23.2bn.","Q3-I-037","S-1472fa3760","中芯国际 2022-2025 年年度报告 (A-share) 重要在建工程项目本期变动情况","https://static.cninfo.com.cn/finalpage/2026-03-27/1225037057.PDF","raw/sources/S-1472fa3760","build/source_text/S-1472fa3760-76db75ccec-v3.txt","exact","archived source (live capture)","用 √不适用
+22.在建工程
+项目列示
+√适用 □不适用
+单位：千元 币种：人民币
+项目 期末余额 期初余额
+在建工程 92,619,139 88,275,170
+工程物资 - -
+合计 92,619,139 88,275,170
+其他说明：
+□适用 √不适用
+在建工程
+(1)在建工程情况
+√适用 □不适用
+单位：千元 币种：人民币
+项目
+期末余额 期初余额
+账面余额 减值准备 账面价值 账面余额 减值准备 账面价值
+上海工厂扩建工程 69,041,908 52,257 68,989,651 66,416,984 53,403 66,363,581
+北京工厂扩建工程 19,733,607 - 19,733,607 14,931,062 - 14,931,062
+天津工厂扩建工程 3,034,973 - 3,034,973 3,187,917 - 3,187,917
+深圳工厂扩建工程 862,668 1,760 860,908 3,794,409 1,799 3,792,610
+合计 92,673,156 54,017 92,619,139 88,330,372 55,202 88,275,170
+中芯国际集成电路制造有限公司2025 年年度报告
+171 / 232
+(2)重要在建工程项目本期变动情况
+√适用 □不适用
+单位：千元 币种：人民币
+-项目名称 预算数 期初余额 本期增加金额 本期转入固定资产金额 外币报表折算差异 本期其他减少金额 期末余额 工程累计投入占预算比例(%) 工程进度(%) 利息资本化累计金额 其中：本期利息资本化金额 本期利息资本化率(%) 资金来源
+上海工厂扩建工程 211,293,734 66,416,984 40,968,807 36,858,543 -1,485,340 - 69,041,908 89 89 - - - 自有资金
+北京工厂扩建工程 135,200,237 14,931,062 15,852,364 10,651,771 -398,048 - 19,733,607 92 92 - - - 自有资金
+天津工厂扩建工程 33,016,685 3,187,917 691,303 777,199 -67,048 - 3,034,973 95 95 - - - 自有资金
+深圳工厂扩建工程 29,668,364 3,794,409 236,757 3,130,557 -37,941 - 862,668 94 94 - - - 自有资金
+合计 409,179,020 88,330,372 57,749,231 51,418,070 -1,988,377 - 92,673,156 / / / /
+(3)本期计提在建工程减值准备情况
+√适用 □不适用
+单位：千元 币种：人民币
+项目 期初余额 本期增加 本期减少 外币报表折算差异 期末余额 计提原因
+上海工厂扩建工程—部分机器设备 53,403 - - -1,146 52,257 市场发生变化
+深圳工厂扩建工程—部分机器设备 1,799 - - -39 1,760 市场发生变化
+合计 55,202 - - -1,185 54,017 /
+(4)在建工程的减值测试情况
+□适用 √不适用
+其他说明
+□适用 √不适用
+工程物资
+(1)工程物资情况
+□适用 √不适用
+中芯国际集成电路制造有限公司2025 年年度报告
+172 / 232
+23.生产性生物资产
+(1)采用成本计量模式的生产性生物资产
+□适用 √不适用
+(2)采用成本计量模式的生产"
+"Q3-I-088","cited by a handoff proposal","Q3","idle_unqualified / NEW_SMIC_BEIJING_SITE / all_tools","SMIC 北京工厂扩建工程 (Beijing site group = SMIC_BJ B1 + 中芯北方 B2 + 中芯京城 Jingcheng; not split): CIP closing RMB 20.0bn (2022), 28.4bn (2023), 14.9bn (2024), 19.7bn (2025); transfers to fixed assets 10.48 / 2.50 / 26.88 / 10.65bn; budget 93.1 / 107.3 / 127.5 / 135.2bn; progress 87 / 91 / 87 / 92%.","19.73","14.93","19.73","28.42","RMB bn closing CIP","2022-12 to 2025-12","北京工厂扩建工程 135,200,237 14,931,062 15,852,364 10,651,771 -398,048 - 19,733,607 92 92","Beijing factory expansion (2025): budget RMB 135.2bn, opening 14.9bn, additions 15.9bn, transferred 10.7bn, closing 19.7bn, 92% complete.","2025 AR p.171; 2024 AR p.163; 2023 AR p.174; 2022 AR p.183","A","Dwell (avg balance/transfers x12): 18.3 months (2022), 116 (2023, transfers only 2.5bn), 9.7 (2024), 19.5 (2025). The 2024 transfer of 26.9bn matches the 2024-11 Beijing expansion acceptance; 2023 shows 28.4bn parked in CIP with 91% progress, i.e. tools in CIP ~1 year before the 2024 transfer.","","S-1472fa3760","中芯国际 2022-2025 年年度报告 重要在建工程项目本期变动情况","https://static.cninfo.com.cn/finalpage/2026-03-27/1225037057.PDF","raw/sources/S-1472fa3760","build/source_text/S-1472fa3760-76db75ccec-v3.txt","exact","archived source (live capture)","2,619,139 88,275,170
+其他说明：
+□适用 √不适用
+在建工程
+(1)在建工程情况
+√适用 □不适用
+单位：千元 币种：人民币
+项目
+期末余额 期初余额
+账面余额 减值准备 账面价值 账面余额 减值准备 账面价值
+上海工厂扩建工程 69,041,908 52,257 68,989,651 66,416,984 53,403 66,363,581
+北京工厂扩建工程 19,733,607 - 19,733,607 14,931,062 - 14,931,062
+天津工厂扩建工程 3,034,973 - 3,034,973 3,187,917 - 3,187,917
+深圳工厂扩建工程 862,668 1,760 860,908 3,794,409 1,799 3,792,610
+合计 92,673,156 54,017 92,619,139 88,330,372 55,202 88,275,170
+中芯国际集成电路制造有限公司2025 年年度报告
+171 / 232
+(2)重要在建工程项目本期变动情况
+√适用 □不适用
+单位：千元 币种：人民币
+-项目名称 预算数 期初余额 本期增加金额 本期转入固定资产金额 外币报表折算差异 本期其他减少金额 期末余额 工程累计投入占预算比例(%) 工程进度(%) 利息资本化累计金额 其中：本期利息资本化金额 本期利息资本化率(%) 资金来源
+上海工厂扩建工程 211,293,734 66,416,984 40,968,807 36,858,543 -1,485,340 - 69,041,908 89 89 - - - 自有资金
+北京工厂扩建工程 135,200,237 14,931,062 15,852,364 10,651,771 -398,048 - 19,733,607 92 92 - - - 自有资金
+天津工厂扩建工程 33,016,685 3,187,917 691,303 777,199 -67,048 - 3,034,973 95 95 - - - 自有资金
+深圳工厂扩建工程 29,668,364 3,794,409 236,757 3,130,557 -37,941 - 862,668 94 94 - - - 自有资金
+合计 409,179,020 88,330,372 57,749,231 51,418,070 -1,988,377 - 92,673,156 / / / /
+(3)本期计提在建工程减值准备情况
+√适用 □不适用
+单位：千元 币种：人民币
+项目 期初余额 本期增加 本期减少 外币报表折算差异 期末余额 计提原因
+上海工厂扩建工程—部分机器设备 53,403 - - -1,146 52,257 市场发生变化
+深圳工厂扩建工程—部分机器设备 1,799 - - -39 1,760 市场发生变化
+合计 55,202 - - -1,185 54,017 /
+(4)在建工程的减值测试情况
+□适用 √不适用
+其他说明
+□适用 √不适用
+工程物资
+(1)工程物资情况
+□适用 √不适用
+中芯国际集成电路制造有限公司2025 年年度报告
+172 / 232
+23.生产性生物资产
+(1)采用成本计量模式的生产性生物资产
+□适用 √不适用
+(2)采用成本计量模式的生产性生物资产的减值测试情况
+□适用 √不适用
+(3)采用公允价值计量模式的生产性生物资产
+□适用 √不适用
+其他说明
+□适用 √不适用
+24.油气资产
+(1)油气资产情况
+□适用 √不适用"
+"Q3-I-089","cited by a handoff proposal","Q3","idle_unqualified / SMIC_TJ / all_tools","SMIC 天津工厂扩建工程 (SMIC_TJ; 中芯西青 included): CIP closing RMB 4.35bn (2022), 4.19bn (2023), 3.19bn (2024), 3.03bn (2025); transfers 4.26 / 5.23 / 1.90 / 0.78bn; budget 30.6 / 31.2 / 32.0 / 33.0bn; progress 83 / 97 / 98 / 95%. And 深圳工厂扩建工程 (SMIC_SZ): CIP 5.24 / 4.10 / 3.79 / 0.86bn; transfers 5.53 / 4.04 / 3.95 / 3.13bn; budget 24.5-29.7bn; progress 90 / 85 / 98 / 94%.","3.03","0.86","3.03","5.24","RMB bn closing CIP (Tianjin 3.03, Shenzhen 0.86 at 2025-12)","2022-12 to 2025-12","天津工厂扩建工程 33,016,685 3,187,917 691,303 777,199 -67,048 - 3,034,973 95 95; 深圳工厂扩建工程 29,668,364 3,794,409 236,757 3,130,557 -37,941 - 862,668 94 94","Tianjin: budget 33.0bn, closing CIP 3.0bn, 95%. Shenzhen: budget 29.7bn, closing CIP 0.9bn, 94% (2025). Both have an impairment provision on 'some machinery' only for Shenzhen (RMB 1.8m) and Shanghai.","2025 AR p.171; 2024 AR p.163; 2023 AR p.174; 2022 AR p.183","A","Dwell months (avg balance/transfers): Tianjin 10.7 / 9.8 / 23.4 / 48.0 (2022-25); Shenzhen 9.9 / 13.9 / 12.0 / 8.9. Tianjin and Shenzhen are 8-inch + 12-inch mature donor sites with low new CIP: nothing sits in CIP beyond ~1 year of transfers except Tianjin 2025 (transfers collapsed to 0.78bn).","","S-1472fa3760","中芯国际 2022-2025 年年度报告 重要在建工程项目本期变动情况","https://static.cninfo.com.cn/finalpage/2026-03-27/1225037057.PDF","raw/sources/S-1472fa3760","build/source_text/S-1472fa3760-76db75ccec-v3.txt","fuzzy","archived source (live capture)","余额 减值准备 账面价值
+上海工厂扩建工程 69,041,908 52,257 68,989,651 66,416,984 53,403 66,363,581
+北京工厂扩建工程 19,733,607 - 19,733,607 14,931,062 - 14,931,062
+天津工厂扩建工程 3,034,973 - 3,034,973 3,187,917 - 3,187,917
+深圳工厂扩建工程 862,668 1,760 860,908 3,794,409 1,799 3,792,610
+合计 92,673,156 54,017 92,619,139 88,330,372 55,202 88,275,170
+中芯国际集成电路制造有限公司2025 年年度报告
+171 / 232
+(2)重要在建工程项目本期变动情况
+√适用 □不适用
+单位：千元 币种：人民币
+-项目名称 预算数 期初余额 本期增加金额 本期转入固定资产金额 外币报表折算差异 本期其他减少金额 期末余额 工程累计投入占预算比例(%) 工程进度(%) 利息资本化累计金额 其中：本期利息资本化金额 本期利息资本化率(%) 资金来源
+上海工厂扩建工程 211,293,734 66,416,984 40,968,807 36,858,543 -1,485,340 - 69,041,908 89 89 - - - 自有资金
+北京工厂扩建工程 135,200,237 14,931,062 15,852,364 10,651,771 -398,048 - 19,733,607 92 92 - - - 自有资金
+天津工厂扩建工程 33,016,685 3,187,917 691,303 777,199 -67,048 - 3,034,973 95 95 - - - 自有资金
+深圳工厂扩建工程 29,668,364 3,794,409 236,757 3,130,557 -37,941 - 862,668 94 94 - - - 自有资金
+合计 409,179,020 88,330,372 57,749,231 51,418,070 -1,988,377 - 92,673,156 / / / /
+(3)本期计提在建工程减值准备情况
+√适用 □不适用
+单位：千元 币种：人民币
+项目 期初余额 本期增加 本期减少 外币报表折算差异 期末余额 计提原因
+上海工厂扩建工程—部分机器设备 53,403 - - -1,146 52,257 市场发生变化
+深圳工厂扩建工程—部分机器设备 1,799 - - -39 1,760 市场发生变化
+合计 55,202 - - -1,185 54,017 /
+(4)在建工程的减值测试情况
+□适用 √不适用
+其他说明
+□适用 √不适用
+工程物资
+(1)工程物资情况
+□适用 √不适用
+中芯国际集成电路制造有限公司2025 年年度报告
+172 / 232
+23.生产性生物资产
+(1)采用成本计量模式的生产性生物资产
+□适用 √不适用
+(2)采用成本计量模式的生产性生物资产的减值测试情况
+□适用 √不适用
+(3)采用公允价值计量模式的生产性生物资产
+□适用 √不适用
+其他说明
+□适用 √不适用
+24.油气资产
+(1)油气资产情况
+□适用 √不适用
+(2)油气资产的减值测试情况
+□适用 √不适用
+25.使用权资产
+(1)使用权资产情况
+√适用 □不适用
+单位：千元 币种：人民币
+项目 房屋及建筑物 机器设备 合计
+一、账面原值
+1.期初余额 23,896 1,124,933 1,148,829
+2.本期增加金额 4,602 - 4,602
+(1)购置 4,602 - 4,6"
+"Q4-2-011","cited by a handoff proposal","Q4","cluster_size / unspecified NVIDIA (production GPU platform) / licensed","GPUs in a three-month training job (ByteRobust, 2025)","9600","9600.0","9600.0","","GPUs","2025 (paper Sep 2025)","achieving 97% ETTR for a three-month training job on 9,600 GPUs","same","Abstract","A","","","S-7013433c64","Robust LLM Training Infrastructure at ByteDance (ByteRobust), arXiv 2509.16293","https://arxiv.org/html/2509.16293","raw/sources/S-7013433c64","build/source_text/S-7013433c64-519f5e4745-v3.txt","exact","archived source (live capture)","erance to enable highly efficient continuous training.
+This paper presents ByteRobust, a large-scale GPU infrastructure management system tailored for robust and stable training of LLMs. It exploits the uniqueness of LLM training process and gives top priorities to detecting and recovering failures in a routine manner. Leveraging parallelisms and characteristics of LLM training, ByteRobust enables high-capacity fault tolerance, prompt fault demarcation, and localization with an effective data-driven approach, comprehensively ensuring continuous and efficient training of LLM tasks.
+ByteRobust is deployed on a production GPU platform
+and advances the state of the art in training robustness by achieving 97% ETTR for a three-month training job on 9,600 GPUs. 
+ 
+ 
+ Keywords:  LLM Training, Fault Tolerance, Fault Diagnosis
+ † † cc-license:  by 
+ 
+ 1.  Introduction 
+ 
+ Large Language Models (LLMs)  ( Achiam et al., 2023 ;  Dubey et al., 2024 ;  Team et al., 2024 )  have elevated generative artificial intelligence to an unprecedented level.
+They are being applied in a wide range of domains such as chatbots  ( OpenAI, 2022 ;  Anthropic, 2023 )  and programming assistants  ( Github, 2022 ;  Roziere et al., 2023 ) , spawn various speculation on future applications  ( OpenAI, 2024 ;  Gallotta et al., 2024 ) , and are exerting profound impacts on people’s life and work styles. 
+ 
+ 
+ Training an LLM demands huge amounts of resources and long training ti"
+"Q4-2-041","cited by a handoff proposal","Q4","idle_capacity / not stated / mixed","Utilisation (实际利用率) of installed servers in a ~1,000-card centre: below 30%; rack fill (上架率) below 50%; annual operating cost above RMB 30M; insider estimate that some small/medium centres in 3rd-4th-tier cities run below 30% overall","0.3","","0.3","0.3","share of capacity used (upper bound 'less than 30%')","2025-07-17 (article date)","不愿具名的业内知情人士告诉记者，这座千卡规模的智算中心，上架率不足50%。即便已上架的服务器，实际利用率不足30%，而年运营成本则超过3000万元。","An unnamed industry insider told the reporter that this thousand-card intelligent computing centre has a rack fill below 50%; even for servers already installed, real utilisation is below 30%, and annual operating cost exceeds RMB 30 million.","paragraphs 2 and 5","C","Rack fill 0.5 x utilisation 0.3 = at most ~0.15 of nameplate capacity effectively used in the case (if both bounds applied multiplicatively; derived, upper bound).","","S-3a1ed60f5f","深瞳丨利用率仅三成，“沉睡”的算力如何激活 (科技日报 Science and Technology Daily)","https://www.stdaily.com/web/gdxw/2025-07/17/content_371093.html","raw/sources/S-3a1ed60f5f","build/source_text/S-3a1ed60f5f-6a23c14d5b-v3.txt","exact","archived source (live capture)","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+			
+				深瞳丨利用率仅三成，“沉睡”的算力如何激活
+
+		 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 时政 
+ 
+ 
+ 热点 
+ 
+ 
+ 政务 
+ 
+ 
+ 深瞳 
+ 
+ 
+ 访谈 
+ 
+ 
+ 视频 
+ 
+ 
+ 国际 
+ 
+ 
+ 地方 
+ 
+ 
+ 专题 
+ 
+ 
+ English 
+ 
+ 
+ 滚动 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+							所在位置：
+																	 中国科技网首页  >
+									 滚动  >
+正文
+						 
+ 
+ 
+ 
+									深瞳丨利用率仅三成，“沉睡”的算力如何激活
+								 
+ 
+									2025-07-17 07:47:45
+									 来源: 
+ 
+										科技日报
+									 
+ 点击数： 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 科技日报记者 都芃 策划 刘恕 李坤 沿出城公路行驶20余公里，在植被覆盖的山脚下，一处灰白色的现代建筑藏身于此。这是西部某城于2022年开工建设的智算中心。 这座西部小城夏季平均气温仅有23摄氏度，凉爽的气候、较低的土地价格，以及丰富的清洁能源，吸引了大量算力企业来此投资。 不愿具名的业内知情人士告诉记者，这座千卡规模的智算中心，上架率不足50%。即便已上架的服务器，实际利用率不足30%，而年运营成本则超过3000万元。 在全国，这样的智算中心不是个例。 截至2024年11月，全国已投运的智算中心项目近150个，在建和规划建设的智算中心项目近400个。据浪潮人工智能研究院测算，我国智算中心平均算力使用率仅为30%。 人工智能技术的飞速发展，催生智能算力建设热潮。但在这股热潮下，不少盲目上马的智算中心正在空转，大量闲置算力等待激活。 高质量需求遭遇低质量扩张 算力是计算机处理数据能力的统称。如果把大模型等人工智能产品看作一辆高速行驶的汽车，数据是汽油燃料，算力则是发动机。根据运算精度、效率等指标的不同，算力大致可分为通用算力、智能算力、超算算力等。其中，平衡精度与效率、能够执行复杂机器学习算法的智能算力，是当下市场抢手资源。 工信部数据显示，截至2024年底，我国算力总规模达280EFLOPS（EFLOPS表示每秒百亿亿次浮点运算），其中智能算力规模达90EFLOPS，占比32%。 赛迪顾问曾发布报告估计，2023年，中国智能算力需求达到123.6EFLOPS，但供给仅为57.9EFLOPS，有超过50%的智算需求未得到满足。随着大模型等人工智能技术的发展，这一缺口不断扩大。 智算需求高涨的同时，部分已经建设完成的智算资源却长期处于闲置状态。 上述知情人士告诉记者，目前对于各地智算中心的闲置率没有准确统计数字，但据他估算，部分三四线城市中小规模的智算中心，整体利用率不足三成。 脱离实际需求的盲目建设是导致部分算力闲置的重要原因。人工智能技术快速发展初期，部分地区为了培育和支撑当地数字经济产业，通常鼓励建设算力中心等数字基础设施，并予以现金补贴等优惠政策。 例如，2023年云南昆明出台10条措施加"
+"Q4-3-025","cited by a handoff proposal","Q4","physical_failure / A100 PCIe 40GB (10,000-GPU Fire-Flyer 2; PCIe cards with NVLink bridges) / licensed","GPU Xid error events logged over one year (the 'past year' before the paper, roughly 2023-24) on a 10,000-A100 production cluster: 12,970 total; NVLink 5,521; software-caused 7,114; GPU memory ECC (Xid 63/64/94/95) 277; uncorrectable/fell-off-bus (Xid 44/48/61/62/69/79) 57; GSP failure 1. Events, not replaced cards.","0.00143","0.00143","0.00143","0.0084","hardware Xid events per GPU per quarter: low 0.00143 = uncorrectable Xids only (57); high 0.0084 = uncorrectable + GPU memory ECC + GSP (335). NVLink-bridge events (5,521) add 0.138 per GPU-quarter but are connector faults.","approx. 2023-04 to 2024-03 (Table VIII dates run 2023/4 to 2024/3; Table VII Oct 2023 - Mar 2024)","Xid74, also known as NVLink errors, account for a significant proportion, comprising 42.57% of the total. This high frequency is due to the inherent fault rate of NVLink Bridge connectors","(same; quote is English in the original)","Sec VII-C, Table V-VI, appendix","A","Uncorrectable: (1+2+13+3+1+37)=57 events /10,000 GPUs /4 quarters = 0.00143 per GPU-quarter. Add ECC 277 and GSP 1 = 335 events -> 335/10,000/4 = 0.0084. NVLink 5,521/10,000/4 = 0.138 (bridge connector events: a reseat or bridge swap, not a lost GPU). Year assumed to be the 12 months before submission; cluster size treated as constant 10,000.","","S-96e776614a","Fire-Flyer AI-HPC: A Cost-Effective Software-Hardware Co-Design for Deep Learning, Table VI","https://arxiv.org/html/2408.14158v2","raw/sources/S-96e776614a","build/source_text/S-96e776614a-2e76e0fb95-v3.txt","exact","archived source (live capture)","reset or node reboot is needed to clear this error. 
+ 
+ 
+ 
+ 
+ Other Failures: Xid 119 
+ 
+ 
+ 
+ Xid119 means GPU GSP module failed.
+These failures need to do fieldiag test, and most need to
+RMA. 
+ 
+ 
+ 
+ 
+ 
+ VII-C 1  GPU Xid Error 
+ 
+ An Xid error [ 88 ]  is a general GPU fault message that originates from the NVIDIA driver, logged into the kernel or event log of the operating system. We have categorized various types of Xid errors and analyzed the potential causes that may lead to such errors, as shown in the Table  V . 
+ 
+ 
+ Table  VI  in  Appendix: Supplementary Characterization  shows the Xid errors that have occurred in our Fire-Flyer 2 AI-HPC over the past year. In our PCIe-based system, Xid74, also known as NVLink errors, account for a significant proportion, comprising 42.57% of the total. This high frequency is due to the inherent fault rate of NVLink Bridge connectors, amplified by our extensive use of thousands of GPUs. 
+ 
+ 
+ Software-related errors such as Xid13, Xid31, Xid43, and Xid45 suggest possible illegal memory access or instructions in user code. Notably, illegal memory access (Xid 43) accounts for 33.48%, highlighting the need for improved memory management. However, these errors may also result from memory data corruption, so hardware faults should be considered if software bugs are ruled out. 
+ 
+ 
+ Additionally, GPU Memory ECC Errors, such as Xid63, Xid64, Xid94, and Xid95, require special attention as they represent about 2% of the total. Figure  10  illustrates the statistics related to ECC errors in our production cluster over the past si"
+"Q4-3-035","cited by a handoff proposal","Q4","refresh_cycle / M40 (gn4), P100 (gn5), V100 SCC clusters (sccgn6/6e/6ne), T4 virtualised (vgn6i), 8x80GB A100 bare metal (ebmgn7vx) / licensed","Dated stop-sale windows for Alibaba Cloud GPU instance families, from Wayback snapshots of its retired-families page: gn5 (P100) already retired by 2024-05-24; sccgn6/sccgn6e (V100) and vgn6i/vgn5i retired by 2024-05-24; sccgn6ne and gn4 (M40) appear between 2024-05-24 and 2025-02-13; ebmgn7vx (8x A100 80GB bare metal) and ebmgn6ia appear between 2025-02-13 and 2025-10-14. V100 gn6v/gn6e and A100 gn7* families remain on sale in 2026 (R3-007).","","","","","chip age at SKU stop-sale, quarters after the chip's launch (Nvidia launch dates from memory, not opened): M40 (2015-11) 35-40; P100 (2016-06) at least 31; A100 (2020-05) 19-22 for the ebmgn7vx SKU","2024-05-24 to 2025-10-14 (stop-sale windows)","GPU计算型弹性裸金属服务器实例规格族ebmgn7vx","GPU compute-optimised elastic bare-metal instance family ebmgn7vx (listed among retired families in the 2025-10-14 snapshot, absent in the 2025-02-13 snapshot)","h2/h3 headings per snapshot","B","ebmgn7vx absent 2025-02-13, present 2025-10-14: stop-sale between those dates. A100 launch 2020-05; to 2025-02-13 = 4.75 years = 19 quarters; to 2025-10-14 = 5.4 years = 21.7 quarters. M40 2015-11 to 2024-05/2025-02 = 8.5-9.25 years = 34-37 quarters (gn4 appears 2024-05..2025-02). P100 2016-06 to 2024-05 = 7.9 years = 31.5 quarters.","","S-e1f54cadb1","Alibaba Cloud GPU云服务器 已停售实例规格族 page, Wayback snapshots 2024-05 to 2026-03","https://web.archive.org/web/20251014043057/https://help.aliyun.com/zh/egs/retired-gpu-accelerated-instance-types","raw/sources/S-e1f54cadb1","","exact","research agent's saved excerpt",""
+"Q4-4-022","cited by a handoff proposal","Q4","chip_spec / Ascend 950DT (in Atlas 950 SuperPoD, 64-NPU config) / domestic","Atlas 950 SuperPoD product spec, 64 x 950DT: mxFP4 114.1, mxFP8/HiF8 58.8, FP16/BF16 31.1 PFLOPS; 96 GB each, 4.0 TB/s; up to 1,024 NPUs per SuperPoD","per NPU: 1.78 PFLOPS FP4, 0.919 PFLOPS FP8, 0.486 PFLOPS BF16","","","","PFLOPS (pod) / 64","page accessed 2026-10-15 (Q4 2026 availability)","NPU 64 × 950DT NPU ... On-chip Memory 64 × 96 GB total, 4.0 TB/s peak memory bandwidth ... AI Performance 114.1 PFLOPS @ mxFP4 | 58.8 PFLOPS @ mxFP8/HiF8 | 31.1 PFLOPS @ FP16/BF16","","Product Specifications table","A","58.8/64 = 0.919 PFLOPS FP8 (H100e 0.46 on Epoch's 1979 basis); BF16 31.1/64 = 0.486 (910C ~0.78-0.80: ratio 0.61)","","S-87d324883d","Huawei Ascend (hiascend.com): Atlas 950 SuperPoD","https://www.hiascend.com/en/hardware/cluster?tag=950","raw/sources/S-87d324883d","build/source_text/S-87d324883d-96b2ecfad4-v3.txt","exact","research agent's saved excerpt","
+ 
+ Atlas 950 SuperPoD 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 华为计算微信公众号 昇腾AI开发者公众号 华为计算微博 华为计算今日头条 Home Products Solutions Developers More SuperPoD Atlas 950 SuperPoD Atlas 850E SuperPoD Server AI Server Atlas 650E Cluster O&M CCAE Industry Applications Internet Telecom Urban Data Center Finance Education Energy Transportation Manufacturing Healthcare Solutions MoE EP Solution Atlas Foundation Model Solution Development Model Training Model Inference Recommendation Development Operator Development Heterogeneous Compute Architecture CANN AI Frameworks MindSpore Ascend for PyTorch TensorFlow Adaptation Application Enablement MindSpeed MindIE MindCluster MindEdge MindSDK Full-Pipeline Development Toolchains MindStudio Development Resources Resource Download Center Image Repository Open-Source Software Model Query Assistant Documentation Documentation Learn Learning Paths Online Courses Documentation Download Atlas 950 SuperPoD More Products Project Consulting SuperPoD  Designed for large-scale AI data centers, the best choice for trillion-parameter model training & inference Atlas 950 SuperPoD Atlas 850E SuperPoD Server Product Features SuperPoD Architecture The largest SuperPoD, supporting up to 1,024 NPUs with 1.72 PB/s UB Link bandwidth Support 256 TB unified global memory addressing & memory semantics Support 64-NPU or 1,024-NP"
+"Q4-D-004","cited by a handoff keep row","Q4","scarcity_keep","Net retirement hazard under full scarcity = h_e x (1 - keep_share) + h_p","0.028","0.0105","0.028","0.053","per quarter","","","","","C","0.025 x 0.4 + 0.0005; 0.036 x 0.75 + 0.001; 0.05 x 1 + 0.003.","Q4-3-001","L-bbce5d254b","Verifier derivation (retirement.csv)","research/Q4/retirement.csv","research/Q4/retirement.csv","","","",""
+"Q5-R1-024","cited by a handoff proposal","Q5","reversal / E14","TikTok USDS JV acquisition completed (qualified divestiture implemented); non-enforcement period ends in statutory exit","2026-01-22","","","","date","2026-01-21","completed the acquisition of 80.10% stake in U.S. Assets of TikTok Inc on January 22, 2026.","","","C","","","S-2692930c0f","JV ... completed the acquisition of 80.10% stake in U.S. Assets of TikTok Inc. (MarketScreener / S&P Capital IQ)","https://www.marketscreener.com/news/a-joint-venture-between-oracle-corporation-silver-lake-technology-management-l-l-c-and-mgx-fund-m-ce7e58d3de80f020","raw/sources/S-2692930c0f","","not checkable","none",""
+"Q5-R2-018","cited by a handoff proposal","Q5","legal: waiver / SA6691","One-time national-security waiver of the 150-day deadline for BOTH US-equipment and allied regulations, max 90 days; BIS and State only","max 90 days; no Defense/Energy concurrence","","","","","2026-07-14","The Under Secretary of Commerce for Industry and Security and the Secretary of State may jointly grant a one-time waiver to extend the 150-day deadline for the issuing of controls pursuant to paragraph (1) or paragraph (2) by not more than 90 days","","sec. 6040(c)(3)","A","","","S-8f2e81c00e","SA 6691 (Wicker) to S. 4784, FY2027 NDAA, Div. E sec. 6040, Cong. Rec. 14 Jul 2026 pp. S3971-S3972","https://www.govinfo.gov/content/pkg/CREC-2026-07-14/html/CREC-2026-07-14-pt1-PgS3947.htm","raw/sources/S-8f2e81c00e","build/source_text/S-8f2e81c00e-a63e92e7e5-v3.txt","normalised","archived source (live capture)","ibed in clause (ii), is removed from any 
+     manifest signed, produced, delivered, or electronically 
+     transmitted under this section before access to the manifest 
+     is provided to the public.
+       ``(ii) The information described in this clause includes 
+     the following:
+       ``(I) Social Security numbers.
+       ``(II) Passport numbers.
+       ``(III) The following names and addresses appearing in the 
+     manifest in the names and addresses associated with a 
+     shipper, consignee, or notify party:
+       ``(aa) Names of individuals who are end consumers.
+       ``(bb) Residential addresses (excluding zip codes) that are 
+     not primary addresses of a trade or business.
+       ``(iii) Nothing in this paragraph may be construed to 
+     permit the removal of the name, address, or identification 
+     number of a business from a manifest signed, produced, 
+     delivered or electronically transmitted under this 
+     section.''.
+       (C) by redesignating paragraph (3) as paragraph (4); and
+       (D) by inserting after paragraph (2) the following:
+       ``(3) In the case of a manifest required by subsection 
+     (a)(3) for a vehicle departing from the United States, when 
+     the manifest is provided to the Automated Commercial 
+     Environment system of U.S. Customs and Border Protection, 
+     U.S. Customs and Border Protection shall process the manifest 
+     and provide the information in the manifest described in 
+     paragraph (1) and not excluded from disclosure under 
+     paragraph (2) to the appropriate parties.''.
+       (b) Applicability.--The amendments made by subsection (a) 
+"
+"Q5-R2-019","cited by a handoff proposal","Q5","legal: licensing policy / SA6691","Countrywide controls: presumption of denial for export AND servicing; pre-existing foreign-owned fab carve-out reaches servicing too","presumption of denial","","","","","2026-07-14","a licensing requirements, with a policy of presumption of denial, for the export, reexport, or in-country transfer of the item to or in a country of concern, and a licensing requirement, with a policy of presumption of denial, for the servicing of the item located in a country of concern, excluding exports, reexports, in-country transfers or servicing where the destination is a fabrication facility that existed as of the date of the enactment of this Act and remains owned and operated by a company headquartered, and the ultimate parent company of which is headquartered, outside of any country of concern.","","sec. 6040(i)(7)","A","","","S-8f2e81c00e","SA 6691 (Wicker) to S. 4784, FY2027 NDAA, Div. E sec. 6040, Cong. Rec. 14 Jul 2026 pp. S3971-S3972","https://www.govinfo.gov/content/pkg/CREC-2026-07-14/html/CREC-2026-07-14-pt1-PgS3947.htm","raw/sources/S-8f2e81c00e","build/source_text/S-8f2e81c00e-a63e92e7e5-v3.txt","normalised","archived source (live capture)","epartment of 
+     Justice'' and inserting ``, the Department of Justice, and 
+     the Supreme Court Police'';
+       (5) in subsection (g)--
+       (A) in paragraph (1), by striking ``and the Attorney 
+     General'' and inserting ``, the Attorney General, and the 
+     Marshal of the Supreme Court'';
+       (B) in paragraph (3)--
+       (i) by inserting ``the Marshall of the Supreme Court,'' 
+     after ``the Attorney General,'' each place the term appears; 
+     and
+       (ii) in subparagraph (E), by striking ``or the Department 
+     of Homeland Security'' and inserting ``, the Department of 
+     Homeland Security, or the Supreme Court Police''; and
+       (C) in paragraph (5), by striking ``and the Attorney 
+     General'' and inserting ``, the Attorney General, and the 
+     Marshal of the Supreme Court'';
+       (6) in subsection (h)(1), by striking ``or the Attorney 
+     General'' and inserting ``, the Attorney General, or the 
+     Marshal of the Supreme Court''; and
+       (7) in subsection (j), by adding at the end the following:
+       ``(3) Marshal of the united states supreme court.--The 
+     authority of the Marshal of the Supreme Court to carry out 
+     actions with respect to subsection (a)(3) shall terminate on 
+     September 30, 2031.''.
+
+     SEC. 6034. LIST OF ENTITIES HOLDING FCC AUTHORIZATIONS, 
+                   LICENSES, OR OTHER GRANTS OF AUTHORITY AND 
+                   HAVING CERTAIN FOREIGN OWNERSHIP.
+
+       (a) Definitions.--In this section:
+       (1) Appropriate national security agency.--The term 
+     ``appropriate national security agency'' has the meaning 
+     given such term in section 9 of the Secure and Trusted 
+     Communications Networks Act of 2019 (47 U.S.C. 1608).
+       (2) Commission.--The term ``Commission'' means the Federal 
+     Communications Commission.
+       (3) Covered country.--The term ``covered country'' means a 
+     country specified in section 4872(f)(2) of title 10, United 
+     States Code.
+       (4) C"
+"Q5-R2-020","cited by a handoff proposal","Q5","legal: licensing policy / SA6691","Servicing at covered facilities: licence requirement subject to presumption of denial, applicable to any applicable item, not limited to the certified ally","presumption of denial","","","","","2026-07-14","a license requirement, subject to a presumption of denial, for the servicing of any applicable item located in a covered facility;","","sec. 6040(c)(2)(A)(ii)(II)","A","","","S-8f2e81c00e","SA 6691 (Wicker) to S. 4784, FY2027 NDAA, Div. E sec. 6040, Cong. Rec. 14 Jul 2026 pp. S3971-S3972","https://www.govinfo.gov/content/pkg/CREC-2026-07-14/html/CREC-2026-07-14-pt1-PgS3947.htm","raw/sources/S-8f2e81c00e","build/source_text/S-8f2e81c00e-a63e92e7e5-v3.txt","normalised","archived source (live capture)","on (c)--
+       (A) in paragraph (1)--
+       (i) in the matter preceding subparagraph (A), by striking 
+     ``subparagraph (2)'' and all that follows through ``public 
+     disclosure'' and inserting ``paragraph (2) or (3), when 
+     included in a vessel, vehicle, or aircraft manifest, the 
+     following information shall be available for public 
+     disclosure'';
+       (ii) in subparagraph (D), by striking ``vessel, aircraft, 
+     or carrier'' and inserting ``vessel, vehicle, or aircraft''; 
+     and
+       (iii) by striking subparagraphs (E) and (F) and inserting 
+     the following:
+       ``(E) In the case of a vessel or aircraft--
+       ``(i) the seaport or airport of loading; and
+       ``(ii) the seaport or airport of discharge.
+       ``(F) In the case of a vehicle, the port of entry.'';
+       (B) by amending paragraph (2)(B) to read as follows:
+       ``(B)(i) The Secretary shall ensure that any personally 
+     identifiable information of individuals, such as the 
+     information described in clause (ii), is removed from any 
+     manifest signed, produced, delivered, or electronically 
+     transmitted under this section before access to the manifest 
+     is provided to the public.
+       ``(ii) The information described in this clause includes 
+     the following:
+       ``(I) Social Security numbers.
+       ``(II) Passport numbers.
+       ``(III) The following names and addresses appearing in the 
+     manifest in the names and addresses associated with a 
+     shipper, consignee, "
+"Q5-R2-021","cited by a handoff proposal","Q5","legal: enforcement / SA6691","Covered SME: joint BIS-State determination that China cannot produce comparable volumes; floor list incl. 3B001/3B002/3B993.f.1 but exceptions by joint determination","joint determination","","","","","2026-07-14","the Under Secretary of Commerce for Industry and Security and the Secretary of State jointly determine that no country of concern produces in sufficient volumes and with capabilities comparable to those of the product sold by the global market leader, as of the date of the enactment of this Act","","sec. 6040(i)(9)","A","","","S-8f2e81c00e","SA 6691 (Wicker) to S. 4784, FY2027 NDAA, Div. E sec. 6040, Cong. Rec. 14 Jul 2026 pp. S3971-S3972","https://www.govinfo.gov/content/pkg/CREC-2026-07-14/html/CREC-2026-07-14-pt1-PgS3947.htm","raw/sources/S-8f2e81c00e","build/source_text/S-8f2e81c00e-a63e92e7e5-v3.txt","normalised","archived source (live capture)","9 of the Secure and Trusted 
+     Communications Networks Act of 2019 (47 U.S.C. 1608).
+       (2) Commission.--The term ``Commission'' means the Federal 
+     Communications Commission.
+       (3) Covered country.--The term ``covered country'' means a 
+     country specified in section 4872(f)(2) of title 10, United 
+     States Code.
+       (4) Covered entity.--The term ``covered entity'' means--
+       (A) the government of a covered country;
+       (B) an entity organized under the laws of a covered 
+     country; and
+       (C) a subsidiary of an entity described in subparagraph 
+     (B), regardless of whether the subsidiary is organized under 
+     the laws of a covered country.
+       (b) Publication of List.--Not later than 120 days after the 
+     date of the enactment of this Act, the Commission shall 
+     publish on the internet website of the Commission a list of 
+     each entity--
+       (1) that holds a license issued by the Commission pursuant 
+     to--
+       (A) section 309(j) of the Communications Act of 1934 (47 
+     U.S.C. 309(j)); or
+       (B) the Act of May 27, 1921 (47 U.S.C. 34 et seq.; commonly 
+     known as the ``Cable Landing Licensing Act'') and Executive 
+     Order 10530 (3 U.S.C. 301 note; relating to the performance 
+     of certain functions vested in or subject to the approval of 
+     the President); and
+       (2) with respect to which--
+       (A) a covered entity holds an equity or voting interest 
+     that is required to be reported to the Commission under the 
+     ownership rules of the Commission; or
+       (B) an appropriate national security agency has determined 
+     that a covered entity exerts control, regardles"
+"Q5-R2-022","cited by a handoff proposal","Q5","legal: enforcement / SA6691","US-equipment regulations: ""update"" United States countrywide controls and facility restrictions, 150 days and annually","150 days, annually; verb ""update""","","","","","2026-07-14","Not later than 150 days after the date of the enactment of this Act, and annually thereafter, the Under Secretary of Commerce for Industry and Security shall issue regulations that-- (A) update United States countrywide controls to covered semiconductor manufacturing equipment produced in the United States; and (B) update comprehensive United States end-user or end-use restrictions to all covered facilities located in a country of concern.","","sec. 6040(c)(1)","A","","","S-8f2e81c00e","SA 6691 (Wicker) to S. 4784, FY2027 NDAA, Div. E sec. 6040, Cong. Rec. 14 Jul 2026 pp. S3971-S3972","https://www.govinfo.gov/content/pkg/CREC-2026-07-14/html/CREC-2026-07-14-pt1-PgS3947.htm","raw/sources/S-8f2e81c00e","build/source_text/S-8f2e81c00e-a63e92e7e5-v3.txt","normalised","archived source (live capture)","ry of Defense determines 
+     necessary.
+
+                       Subtitle G--Other Matters
+
+     SEC. 6031. PUBLIC DISCLOSURE OF VEHICLE AND AIRCRAFT MANIFEST 
+                   INFORMATION.
+
+       (a) In General.--Section 431 of the Tariff Act of 1930 (19 
+     U.S.C. 1431) is amended--
+       (1) by amending subsection (a) to read as follows:
+       ``(a) In General.--Each of the following shall have a 
+     manifest that complies with the requirements prescribed under 
+     subsection (d):
+       ``(1) Every vessel required to make entry under section 434 
+     or obtain clearance under section 60105 of title 46, United 
+     States Code.
+       ``(2) Every aircraft required to make entry and obtain 
+     clearance under section 644(a).
+       ``(3) Every commercial vehicle arriving in or departing 
+     from the United States that is--
+       ``(A) transporting merchandise for importation into or 
+     exportation from the United States; and
+       ``(B) required to transmit advance electronic information 
+     under section 343(a) of the Trade Act of 2002 (19 U.S.C. 
+     1415(a)).''; and
+       (2) in subsection (c)--
+       (A) in paragraph (1)--
+       (i) in the matter preceding subparagraph (A), by striking 
+     ``subparagraph (2)'' and all that follows through ``public 
+     disclosure'' and inserting ``paragraph (2) or (3), when 
+     included in a vessel, vehicle, or aircraft manifest, the 
+     following information shall be available for public 
+     disclosure'';
+       (ii) in subparagraph (D), by striking ``vessel, aircraft, 
+     or carrier'' and inserting ``vessel, vehicle, or aircraft''; 
+     and
+       (iii) by striking subparagraphs (E) and (F) and inserting 
+     the following:
+       ``(E) In the case of a vessel or aircraft--
+       ``(i) the seaport or airport of loading; and
+    "
+"Q5-R2-023","cited by a handoff proposal","Q5","legal: congressional / SA6691","Nonpublication: certifications and reports may be submitted confidentially","executive election","","","","","2026-07-14","The Under Secretary of Commerce for Industry and Security and the Secretary of State, as applicable, may elect to submit to the appropriate congressional committees any certification and report described in subsection (a), (c), or (d) in a confidential manner.","","sec. 6040(e)","A","","","S-8f2e81c00e","SA 6691 (Wicker) to S. 4784, FY2027 NDAA, Div. E sec. 6040, Cong. Rec. 14 Jul 2026 pp. S3971-S3972","https://www.govinfo.gov/content/pkg/CREC-2026-07-14/html/CREC-2026-07-14-pt1-PgS3947.htm","raw/sources/S-8f2e81c00e","build/source_text/S-8f2e81c00e-a63e92e7e5-v3.txt","normalised","archived source (live capture)"," section 46502 of title 49, United 
+     States Code, or sections 32, 1030, 1367 and chapters 119 and 
+     206 of title 18, United States Code, notwithstanding the laws 
+     of any particular State, local, Tribal, or territorial 
+     jurisdiction, and after completing the training required 
+     under subsection (d)(4), the Marshal of the Supreme Court may 
+     take and may authorize personnel with assigned duties that 
+     include the security or protection of the Chief Justice or 
+     any Associate Justice of the Supreme Court to take such 
+     actions as are described in subsection (b)(1)(A) that are 
+     necessary to detect, identify, monitor, or track a credible 
+     threat that an unmanned aircraft system or unmanned aircraft 
+     poses to the safety or security of the Chief Justice or any 
+     Associate Justice of the Supreme Court on the grounds of the 
+     Supreme Court, property leased for use by the Supreme Court, 
+     or at the residence of the Chief Justice or any Associate 
+     Justice.'';
+       (2) in subsection (b)--
+       (A) in paragraph (2)--
+       (i) by striking ``The Secretary'' and inserting:
+       ``(A) In general.--The Secretary''; and
+       (ii) by adding at the end the following:
+       ``(B) Marshal of the supreme court.--The Marshal of the 
+     Supreme Court shall develop for the Supreme Court Police the 
+     actions described in paragraph (1) in coordination with the 
+     Secretary of Transportation.'';
+       (B) in paragraph (3), by striking ``and the Attorney 
+     General'' and inserting ``, the Attorney General, and the 
+     Marshal of the Supreme Court''; and
+       (C) in p"
+"Q5-R2-025","cited by a handoff proposal","Q5","legal: other / SA6691","ECRA sec. 1762 applies: APA notice-and-comment and judicial review (5 U.S.C. 551, 553-559, 701-706) do not apply to MATCH functions","APA exempt","","","","","2026-07-14","The provisions of section 1762 of the Export Control Reform Act of 2018 (50 U.S.C. 4821) shall apply to this section in the same manner and to the same extent as such provisions apply to the Export Control Reform Act of 2018 (50 U.S.C. 4801 et seq.).","","sec. 6040(h)","A","","","S-8f2e81c00e","SA 6691 (Wicker) to S. 4784, FY2027 NDAA, Div. E sec. 6040, Cong. Rec. 14 Jul 2026 pp. S3971-S3972","https://www.govinfo.gov/content/pkg/CREC-2026-07-14/html/CREC-2026-07-14-pt1-PgS3947.htm","raw/sources/S-8f2e81c00e","build/source_text/S-8f2e81c00e-a63e92e7e5-v3.txt","normalised","archived source (live capture)","n the respective areas 
+     of the Secretary, the Attorney General, or the Secretary of 
+     Transportation to carry out this section, including guidance 
+     relating to actions carried out by any State, local, Tribal, 
+     or territorial law enforcement or correctional agency under 
+     this section.
+       ``(B) Supreme court.--The Marshal of the Supreme Court 
+     shall prescribe regulations and issue guidance, in 
+     coordination with the Secretary, the Attorney General, and 
+     the Secretary of Transportation, that are consistent with 
+     regulations prescribed and guidance issued by the Secretary, 
+     Attorney General, or Secretary of Transportation under 
+     subparagraph (A).'';
+       (B) in paragraph (3)--
+       (i) in subparagraph (A), by striking ``and the Attorney 
+     General'' and inserting ``, the Attorney General, and the 
+     Marshal of the Supreme Court''; and
+       (ii) in subparagraph (B), by striking ``and the Attorney 
+     General'' and inserting ``, the Attorney General, and the 
+     Marshal of the Supreme Court''; and
+       (C) by adding at the end the following:
+       ``(4) Marshal of the supreme court training and 
+     certification.--The Marshal of the Supreme Court and any 
+     personnel of the Marshal of the Supreme Court shall be 
+     subject to the same training and certification requirements 
+     relating to the detection, identification, monitoring, and 
+     tracking of unmanned aircraft as personnel of the Department 
+     of Homeland Security.'';
+       (4) in subsection (e)--
+       (A) in the matter preceding paragraph (1), by striking 
+     ``each Secretar"
+"Q5-R2-026","cited by a handoff proposal","Q5","legal: congressional / SA6691","Annual report must certify servicing/export is prohibited or licensed ""subject to a presumption of denial""; may carry a classified annex","180 days, annually","","","","","2026-07-14","a country of concern, the export of any applicable items to any covered facility, and the servicing of any such item located in a country of concern is prohibited or requires a license issued by the United States or an allied supplier country, subject to a presumption of denial.","","sec. 6040(d)(1)(C), (d)(2)","A","","","S-8f2e81c00e","SA 6691 (Wicker) to S. 4784, FY2027 NDAA, Div. E sec. 6040, Cong. Rec. 14 Jul 2026 pp. S3971-S3972","https://www.govinfo.gov/content/pkg/CREC-2026-07-14/html/CREC-2026-07-14-pt1-PgS3947.htm","raw/sources/S-8f2e81c00e","build/source_text/S-8f2e81c00e-a63e92e7e5-v3.txt","normalised","archived source (live capture)"," 
+     and Emergency Assistance Act (42 U.S.C. 5151(a)) is amended 
+     by striking ``or economic status'' and inserting ``economic 
+     status, or political affiliation''.
+
+[[Page S3969]]
+
+  
+
+
+     SEC. 6033. COUNTER-UAS AUTHORITY.
+
+       Section 210G of the Homeland Security Act of 2002 (6 U.S.C. 
+     124n) is amended--
+       (1) in subsection (a), by adding at the end the following:
+       ``(3) Authority of the marshal of the united states supreme 
+     court.--Notwithstanding section 46502 of title 49, United 
+     States Code, or sections 32, 1030, 1367 and chapters 119 and 
+     206 of title 18, United States Code, notwithstanding the laws 
+     of any particular State, local, Tribal, or territorial 
+     jurisdiction, and after completing the training required 
+     under subsection (d)(4), the Marshal of the Supreme Court may 
+     take and may authorize personnel with assigned duties that 
+     include the security or protection of the Chief Justice or 
+     any Associate Justice of the Supreme Court to take such 
+     actions as are described in subsection (b)(1)(A) that are 
+     necessary to detect, identify, monitor, or track a credible 
+     threat that an unmanned aircraft system or unmanned aircraft 
+     poses to the safety or security of the Chief Justice or any 
+     Associate Justice of the Supreme Court on the grounds of the 
+     Supreme Court, property leased for use by the Supreme Court, 
+     or at the residence of the Chief Justice or any Associate 
+     Justice.'';
+       (2) in subsection (b)--
+       (A) in paragraph (2)--
+       (i) by striking ``The Secretary'' and inserting:
+       ``(A) In general.--The Secretar"
+"Q5-V-002","cited by a handoff proposal","Q5","other / S4281","S. 4281 cosponsors as of 15 Oct 2026 (BILLSTATUS)","11","","11.0","","senators","2026-10-15","Sen. Kim, Andy [D-NJ]; Sen. Risch, James E. [R-ID]; Sen. Schumer, Charles E. [D-NY]; Sen. Crapo, Mike [R-ID]; Sen. Shaheen, Jeanne [D-NH]; Sen. Cotton, Tom [R-AR]; Sen. Coons, Christopher A. [D-DE]; Sen. Banks, Jim [R-IN]; Sen. Warren, Elizabeth [D-MA]; Sen. Britt, Katie Boyd [R-AL]; Sen. Schatz, Brian [D-HI]","","cosponsors","A","count of cosponsors/item, none withdrawn","","S-caabcdb166","BILLSTATUS-119s4281.xml","https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4281.xml","raw/sources/S-caabcdb166","build/source_text/S-caabcdb166-f2a7670078-v3.txt","mismatch","archived source (live capture)","ngress/senate-bill/4281 
+ 
+ 
+ ssbk00 
+ Banking, Housing, and Urban Affairs Committee 
+ Senate 
+ Standing 
+ 
+ 
+ Referred To 
+ 2026-04-13T22:14:35Z 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2026-04-13 
+ 
+ 
+ ssbk00 
+ Banking, Housing, and Urban Affairs Committee 
+ 
+ 
+ 
+ Senate 
+ 
+ Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. 
+ IntroReferral 
+ 
+ 
+ 2026-04-13 
+ Introduced in Senate 
+ IntroReferral 
+ 10000 
+ 
+ 9 
+ Library of Congress 
+ 
+ 
+ 
+ 
+ 
+ R000618 
+ Sen. Ricketts, Pete [R-NE] 
+ Pete 
+ Ricketts 
+ R 
+ NE 
+ N 
+ 
+ 
+ 
+ 
+ K000394 
+ Sen. Kim, Andy [D-NJ] 
+ Andy 
+ Kim 
+ D 
+ NJ 
+ 2026-04-13 
+ True 
+ 
+ 
+ R000584 
+ Sen. Risch, James E. [R-ID] 
+ James 
+ Risch 
+ R 
+ ID 
+ E. 
+ 2026-04-13 
+ True 
+ 
+ 
+ S000148 
+ Sen. Schumer, Charles E. [D-NY] 
+ Charles 
+ Schumer 
+ D 
+ NY 
+ E. 
+ 2026-04-13 
+ True 
+ 
+ 
+ C000880 
+ Sen. Crapo, Mike [R-ID] 
+ Mike 
+ Crapo 
+ R 
+ ID 
+ 2026-04-22 
+ False 
+ 
+ 
+ S001181 
+ Sen. Shaheen, Jeanne [D-NH] 
+ Jeanne 
+ Shaheen 
+ D 
+ NH 
+ 2026-04-22 
+ False 
+ 
+ 
+ C001095 
+ Sen. Cotton, Tom [R-AR] 
+ Tom 
+ Cotton 
+ R 
+ AR 
+ 2026-04-22 
+ False 
+ 
+ 
+ C001088 
+ Sen. Coons, Christopher A. [D-DE] 
+ Christopher 
+ Coons 
+ D 
+ DE 
+ A. 
+ 2026-04-22 
+ False 
+ 
+ 
+ B001299 
+ Sen. Banks, Jim [R-IN] 
+ Jim 
+ Banks 
+ R 
+ IN 
+ 2026-05-18 
+ False 
+ 
+ 
+ W000817 
+ Sen. Warren, Elizabeth [D-MA] 
+ Elizabeth 
+ Warren 
+ D 
+ MA 
+ A. 
+ 2026-05-18 
+ False 
+ 
+ 
+ B001319 
+ Sen. Britt, Katie Boyd [R-AL] 
+ Katie 
+ Britt 
+ R 
+ AL 
+ 2026-09-14 
+ False 
+ 
+ 
+ S001194 
+ Sen. Schatz, Brian [D-HI] 
+ Brian 
+ Schatz 
+ D 
+ HI 
+ 2026-09-14 
+ False 
+ 
+ 
+ 
+ Foreign Trade and International Finance 
+ 
+ 
+ 
+ 
+ Advanced technology and technological innovations 
+ 2026-09-14T15:09:39Z 
+ 
+ 
+ Asia 
+ 2026-09-14T15:09:39Z 
+ 
+ 
+ Car"
+"Q6-2-032","cited by a handoff keep row; cited by a handoff proposal","Q6","beijing_policy / licensed","Beijing's conditional approval (reported 28 Jan 2026) for ByteDance, Alibaba and Tencent to buy more than 400,000 H200 in total; other firms in queue; conditions undecided; a fifth source: licences too restrictive, approvals not yet converted to purchase orders","400000","400000.0","400000.0","","H200 chips (approved to purchase, total, 'more than')","2026-01-28","ByteDance, Alibaba and Tencent have been approved to purchase more than 400,000 H200 chips in total, with other firms now joining a queue for subsequent approvals, the sources said","","paras 1-3","C","By 19 Aug 2026 deliveries were ~20,000 (Q6R2-003): 5% of the January approval, 7 months later (my arithmetic). Alibaba not among the August recipients.","","S-52299c1645","Exclusive-China gives nod to ByteDance, Alibaba and Tencent to buy Nvidia's H200 chips - sources (Reuters via Yahoo Finance)","https://finance.yahoo.com/news/exclusive-china-gives-green-light-034839096.html","raw/sources/S-52299c1645","build/source_text/S-52299c1645-a4ba4c6f57-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Exclusive-China gives nod to ByteDance, Alibaba and Tencent to buy Nvidia's H200 chips - sources     
+ 
+ 
+ 
+         Oops, something went wrong             Skip to navigation     Skip to main content     Skip to right column             Yahoo Finance   
+ 
+ 
+                           Home     News     Finance     Sports       More        News      US      Politics      World      Tech      Science      Originals      Weather      Newsletters          Finance      My portfolio      News      Markets      Research      Community      Personal finance      Videos          Sports      Fantasy Football 2026      NFL      College football      NBA      MLB      NHL      College basketball      Soccer      Fantasy      Sports Betting      NFL Odds      Yahoo Sports AM          Shopping      Style      Beauty      Health     "
+"Q7-A-094","cited by a handoff keep row; cited by a handoff proposal","Q7","capacity / CXMT_HF / DRAM wafer allocation to HBM","CXMT DRAM wafer capacity allocated to HBM, kwspm (thousand wafer starts per month of the 12-inch DRAM front end; allocation, not stacked output), SemiAnalysis memory model: end-2025 ~5 of ~265 kwspm total; end-2026 ~30; end-2027 ~55; end-2028 ~100. The 2027-28 path is explicitly built with an assumed Chinese government push.","30","5.0","30.0","100.0","kwspm (end-2025 5; end-2026 30; end-2027 55; end-2028 100)","end-2025 to end-2028 (model, published 2026-06-23)","By the end of 2025, we believe only ~5 kwspm of CXMT’s ~265 kwspm of capacity is allocated to HBM. We think this figure will increase to nearly ~30 kwspm and ~55kwspm by the end of 2026 and 2027 respectively.","(same)","section 'What the wafer allocation...' (free part)","C","","Q7-A-034;Q7-A-035;Q7-A-036;Q7-A-037","S-ae66d55e9e","SemiAnalysis, China's CXMT Is Set to Challenge DRAM Incumbents (free section)","https://newsletter.semianalysis.com/p/chinas-cxmt-is-set-to-challenge-dram","raw/sources/S-ae66d55e9e","build/source_text/S-ae66d55e9e-3857a1f380-v3.txt","exact","archived source (live capture)","w providing an extremely favorable pricing environment because fab construction timelines are so long. This pricing backdrop has been the primary driver of the company’s explosive earnings growth–which the company hopes to see it continues.  Based on the fab buildout we are tracking, we also not yet see the sign of this possibility although we would like to stress that the total wafer capacity of Shanghai site could have over 400kwspm of wafer capacity in a full-ramp status. Specifically on its wafer capacity, we see quite limited wafer allocation toward HBM. By reconciling with CXMT’s IPO-related filings to date, we find that wafer allocation to HBM has been very limited, even until today. By the end of 2025, we believe only ~5 kwspm of CXMT’s ~265 kwspm of capacity is allocated to HBM. We think this figure will increase to nearly ~30 kwspm and ~55kwspm by the end of 2026 and 2027 respectively. This capacity trajectory seems better align with CXMT’s filings indicate that roughly 99% of revenue consists of DDR and LPDDR products in 2025, as discussed earlier. Source:  SemiAnalysis Memory Model  -  sales@semianalysis.com This wafer allocation dynamics could change, however. We believe China’s broader push for self-sufficiency in AI compute could conflict the company’s strategic priorities, and we believe this push could intensify over time, given the HBM supply constraints discussed earlier and government’s determination to address this issue. To that end, in our estimates, we factor in government influence for CXMT to allocate more wafer capacity to HBM overtime. As a result, we ex"
+"Q7-A-095","cited by a handoff keep row; cited by a handoff proposal","Q7","bottleneck / CXMT_HF / yield stages, 8-high HBM3 (model)","SemiAnalysis modelled CXMT HBM3 8-hi yield: front-end (wafer-sort yield of the core DRAM die) ~35%; back-end (die stacking and bonding) ~70%; overall ~25% (product 24.5%). Model assumption, mid-2026.","35","24.5","35.0","35.0","% (front 35; back 70; overall ~25)","2026-06-23","Given these existing manufacturing challenges, we model CXMT’s HBM3 8-hi’s front-end and back-end yields at roughly 35% and 70%, respectively, implying an overall yield of only around 25%.","(same)","back-end paragraph","C","","Q7-A-049","S-ae66d55e9e","SemiAnalysis, China's CXMT Is Set to Challenge DRAM Incumbents (free section)","https://newsletter.semianalysis.com/p/chinas-cxmt-is-set-to-challenge-dram","raw/sources/S-ae66d55e9e","build/source_text/S-ae66d55e9e-3857a1f380-v3.txt","exact","archived source (live capture)","s driven by two factors: 1) customer demand for more competitive HBM products in ’27 timeframe, and 2) mainstream accelerators will equip with HBM3E, HBM4, and HBM4E. Source:  SemiAnalysis Memory Model  -  sales@semianalysis.com On the back end, while it remains debatable whether CXMT is using MR-MUF or TC-NCF, we believe the packaging challenge should be relatively more manageable, as the company and its back-end partners face fewer export control constraints. CXMT has been working closely with leading OSATs such as Tongfu Microelectronics for some time, and we believe its back-end capabilities should have gradually improved, though a gap likely remains versus leading memory manufacturers. Given these existing manufacturing challenges, we model CXMT’s HBM3 8-hi’s front-end and back-end yields at roughly 35% and 70%, respectively, implying an overall yield of only around 25%. We think this number should be lower when company attempts to produce HBM3 12hi or HBM3E 12hi given higher difficulty in die stacking and bonding. At these yield levels, CXMT’s HBM output would be even more limited on the same DRAM wafer capacity than leading memory suppliers. More importantly, the resulting HBM would likely carry very low margins, especially compared with commodity DRAM in the current pricing environment. CXMT’s HBM struggles continue to be reflected in its limited product presence and slow penetration within China’s AI accelerator market. We think only Huawei, Cambricon, and select emerging Chinese AI chip startups are likely to adopt CXMT’s HBM, though we suspect adoptio"
+"Q7-A-115","cited by a handoff proposal","Q7","throughput / GLOBAL / TCB with NCF: tack + gang/collective bond, vs per-die TCB; TC-CUF dual-head","K&S view of HBM stacking throughput (3D ASIP Dec 2017, relayed by P. Garrou): tacking could move machine UPH from 1,700 to 3,500 for a 4-die stack with NCF if a separate gang process is used; TC-CUF (capillary underfill) typically lower throughput (flux dip <100C) but 'UPH >1000' still possible on a dual-head machine. UPH here counts die placements per hour of the placement machine, not finished stacks","","1000.0","","3500.0","UPH (die placements per hour): 1,000+ TC-CUF dual head; 1,700 to 3,500 tack+gang NCF","2018-02","Tacking has the potential to move machine UPH from 1700 to 3500 for a 4 die stacked process using NCF if a separate gang process is used.","","body text","C","","","S-a79132a7e6","IFTLE 370: 3D-ASIP Part 3, Bonding and Assembly in HBM Memory Stacks (P. Garrou, Semiconductor Digest)","https://sst.semiconductor-digest.com/insights-from-leading-edge/2018/02/iftle-370-3d-asip-part-3-bonding-and-assembly-in-hbm-memory-stacks","raw/sources/S-a79132a7e6","build/source_text/S-a79132a7e6-058b117080-v3.txt","exact","archived source (live capture)","d using C2W compression bonding. Production is mostly done by memory suppliers as opposed to OSATS. HBM 3 is projected for 2019. 
+ 
+ There are two prominent stacked die process flows: 
+ 
+ 
+ TC-CUF (Thermocompression with Capillary Underfill)
+ 
+ Die by die stacked using TCB 
+ Die stack tacked followed by mass reflow 
+ 
+ 
+ TC-NCF (Thermocompression with Non-Conductive Film)
+ 
+ Stacked die by die using TCB 
+ Die stack tacked followed by Collective Bond 
+ Die stack tacked followed by Gang Bond 
+ 
+ 
+ 
+ 
+ Cost reduction has focused on units/hr for the TCB process: 
+ 
+ 
+ Bondhead temperature ramp speed 
+ Target and die material handling systems 
+ Number of bondheads and accuracy requirements 
+ 
+ 
+ Tacking has the potential to move machine UPH from 1700 to 3500 for a 4 die stacked process using NCF if a separate gang process is used. 
+ 
+   
+ TSV Die Stress and Warpage 
+ 
+ Silicon thinned to 50 microns during the via reveal process then has backside dielectrics and UBM applied 
+ Imbalanced stress resulting from the dielectrics, metals and pillars on the front of the wafer as compared to the back of the wafer causes warpage in the thinned silicon wafer 
+ Stress remains after dicing, resulting in die bowing that can be as much as 40um in a 9x9mm die 
+ 
+ TCB with CUF Process 
+ 
+ TC-CUF processes have been used for stacked die production in HVM. Flux dip before placement followed by capillary underfill is a mature process. 
+ Typically lower throughput because the flux dip must be done below 100ºC to avoid premature activatio"
+"Q7-C-085","cited by a handoff keep row; cited by a handoff proposal","Q7","ramp_rate / CN_ALL / China wafer-fab equipment (WFE), all categories (Bernstein report 2026-05-28)","Bernstein WFE localisation: 16% (2024) to 21% (2025), +5 pp, 'fastest annual rise since 2019'; etch 31%, deposition 27%; doping and process control (metrology/inspection) crossed 10% for the first time in 2025","21","16.0","21.0","21.0","% domestic share of China WFE (2024 to 2025)","2025","2025年中国半导体设备整体自给率（国产化率）从2024年的16%提升至21%，提升幅度达5个百分点，是自2019年以来年度提升最快的一年","China's overall semiconductor equipment self-sufficiency rate rose from 16% in 2024 to 21% in 2025, up 5 percentage points, the fastest annual rise since 2019","paras 1-2","B","","","S-156b347f91","国产化率跃升，自主替代加速，半导体设备ETF国泰（159516）大涨4% (每日经济新闻)","https://www.nbd.com.cn/articles/2026-06-11/4423339.html","raw/sources/S-156b347f91","build/source_text/S-156b347f91-07c15256ef-v3.txt","exact","archived source (live capture)"," 丨 
+ 基金 丨 
+ 汽车 丨 
+ 房产 丨 
+ 新文化 丨 
+ 未来商业 丨 
+ 文创通 丨 
+ 城市 丨 
+ 每经商学院 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 基金快讯 
+ 
+ 每经网首页 
+        >
+         基金快讯 
+        >
+        正文
+       
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+            国产化率跃升，自主替代加速，半导体设备ETF国泰（159516）大涨4%
+         
+ 
+ 
+ 
+            每日经济新闻
+           
+ 
+            2026-06-11 13:32:45
+           
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Bernstein最新发布的2025年中国晶圆制造设备（WFE）竞争格局报告显示，2025年中国半导体设备整体国产化率从2024年的16%跃升至21%，刻蚀、薄膜沉积、掺杂、过程控制等关键环节均实现显著突破。其中，刻蚀国产化率达31%，薄膜沉积达27%，掺杂和过程控制首次突破10%大关。国产替代从“去美化”迈入“全链路自主”新阶段，半导体设备正迎来份额提升与需求扩张的双击。 
+ 半导体设备ETF国泰（159516）大涨4% ，覆盖刻蚀、薄膜沉积、清洗、测试等核心环节，是布局国产替代加速与存储扩产红利的核心工具。 
+ 
+ 【国产化率跃升至21%，刻蚀/沉积双龙头格局强化】 
+ Bernstein于5月28日发布中国WFE竞争格局报告，报告显示，2025年中国半导体设备整体自给率（国产化率）从2024年的16%提升至21%，提升幅度达5个百分点，是自2019年以来年度提升最快的一年。这背后是刻蚀、薄膜沉积、掺杂、过程控制等核心环节的集体突破。 
+ 
+ 刻蚀与薄膜沉积仍是国产替代主力，国产化率分别达31%和27%。  刻蚀领域，中微公司（AMEC）与北方华创（NAURA）共同占据了国内厂商约95%的份额，两者份额稳定在47%和48%，中微在CCP领域持续领先，北方在ICP领域优势稳固。薄膜沉积领域，北方华创和拓荆科技（Piotech）是两大主力，北方在PVD领域保持垄断地位，并积极拓展CVD/ALD；拓荆在PECVD领域领先，ALD快速成长。值得注意的是， 中微公司已开始在LPCVD/ALD领域确认收入，成为沉积赛道的新兴力量 ，进一步加剧国产龙头的平台化竞争。 
+ 掺杂与过程控制首次突破10%国产化率，边际改善最显著。  报告显示，掺杂（离子注入等）和过程控制（量检测）环节2025年国产化率分别达到13%和10%，同比增速高达86%和63%，是增长最快的细分领域。北方华创首次在掺杂领域确认收入，已跻身国内第二。过程控制环节，中科飞测、精测电子、上海睿励等企业持续突破，在无图形晶圆检测、薄膜量测等领域逐步实现批量供货。 低国产化率环节的加速追赶，意味着替代空间被进一步打开。 
+ 光刻和涂胶显影仍是“最后的堡垒”。  光刻环节自给率仍低于1%，上海微电子（SMEE）等企业虽已出货，但主要集中在后道封装领域，前道光刻仍需数年突破。涂胶显影（Track）国产化率同样极低，芯源微是国内唯一具备量产能力的厂商，但份额提升尚需时间。这也恰恰说明，一旦这些环节取得突破，将释放巨大的替代弹性。 
+ 【存储超级周期+先进封装，设备需求刚性释放】 
+ Bernstein在报告"

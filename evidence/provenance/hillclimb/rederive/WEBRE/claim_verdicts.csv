@@ -1,0 +1,25 @@
+claim_id,verdict,notes
+RWEBRE-001,accept,"Exact match in C-da0cfe539199ac93 (Item 4, Held for Future Development). 6 months = 2 q, over 2 years = 8+ q. Grade A right."
+RWEBRE-002,accept,"Exact match; the 20-F also states 73.9% / 73.8% / 75.5% for 2023-25. Headroom arithmetic right. low/high are the 2024 and 2025 values (2023's 73.9% lies inside), acceptable with uncertainty_type point."
+RWEBRE-003,accept,"Found after whitespace folding in the Huawei PDF (35f10cbb...); the document is the 2020年年度报告 (绿色数据中心 section). Translation faithful; 6 months = 2 q, 20 months = 6.7 q."
+RWEBRE-004,accept,"Normalised match in C-aa9911d7edd840fb (slide 3, 'as of March 26, 2026', with 87.6%). 0.87 x 410 = 357. Grade A (grid operator board document) right."
+RWEBRE-005,accept,"Exact match in C-441c4ab6b1612bf8; the 43 -> 25 GW pipeline, 4 GW signed and 474 GW / about 90% / Aug. 3 audit are in the same section. low 4 and high 18 are different quantities (signed load; pre-cut figure), as the quantity text says; grade C right."
+RWEBRE-006,accept,Exact match in the SK hynix Q3 2024 transcript (filings index c4fbff18...); 'will more than triple the conversion rate' in the next answer. Grade A right; the ambiguity of the interpreted wording is recorded in notes.
+RWEBRE-007,accept,Exact match in C-138e0ca8dca427c1 (Memory section). 1/3 and 1/4 right. Grade B right.
+RWEBRE-008,accept,Exact match in C-4630f3f34249ac7b. 26 pp / 4 q = 6.5 pp. Grade C right (press relay).
+RWEBRE-009,accept,"Exact match in C-980f7b8670a49bcf (Appendix 5, Imports in 2027). 500k/4/0.30M = 0.42x; 179k -> 0.15x; 1.18M -> 0.98x right."
+RWEBRE-010,accept,"Exact match. 200k -> 0.17x, 875k -> 0.73x right. Recorded as IFP's assumption, grade B."
+RWEBRE-011,accept,Exact match. H200 = 1.0 H100e right (same dense FP8 rate as H100).
+RWEBRE-012,accept,Normalised match (curly apostrophe folded) in the Legal imports section. 975k/75k = 13 buyers right.
+RWEBRE-013,accept,"Exact match (Appendix 5, Imports in 2026). Shipments began July 2026 per the same paragraph; 20k by mid-August (ByteDance and Tencent 10k each, FT). 0.067x and 0.17x right."
+RWEBRE-014,accept,Exact match. The same passage states about 1 million cards (0 to 2 million) and 0.30 H100e per card. 0.25x (0-0.5x) right.
+RWEBRE-015,accept,Exact match. The same passage states 1.2 million cards (1.0 to 1.5 million) and 0.29 (0.19-0.30) H100e per card. Right.
+RWEBRE-016,accept,"Normalised match in C-e17d519e35b68c20 (Chip Observer October 2026, dated 10-23-2026, item on NVIDIA in China). 500k x 0.30 = 0.15M H100e a quarter = 0.5x right; the per-card value is IFP's, declared."
+RWEBRE-017,accept,"Exact match (Smuggling section). 341k -> 0.28x; 87k -> 0.07x; 1.3M -> 1.08x right. Low = 82% decline held flat, high = 2.97% of US production, both in the text."
+RWEBRE-018,accept,Exact match. 568k -> 0.47x; 3.7M -> 3.08x right.
+RWEBRE-019,accept,"Exact match (Appendix 6). Malaysia's July 2025 permit requirement is in the Smuggling section. Grade B right (customs data compiled by Epoch, replicated by IFP)."
+RWEBRE-020,accept,Exact match in C-02e1ae18bf83007d (Executive Summary); the 56 chips / USD 1.7m and Megaspeed USD 4.6bn are in the same passage.
+RWEBRE-021,accept,"Exact match in the ACM Shanghai SSE roadshow JSON (7e8744b0...), answer audited 2022-06-23 16:09; '目前已100%复工复产' in the same answer. Translation faithful. Grade A right."
+RWEBRE-022,accept,Exact match in C-0293de16ab2c1328; 'Over the past three years' and 'five-month sequence' in the text. Grade C right.
+RWEBRE-023,accept,Exact match in C-56b391727279a16a (passage 0); the article relays Reuters and Chinese media on the 29 June 2023 SEMICON China speech. Translation faithful. Grade C right.
+RWEBRE-024,amend,"Exact match in the CXMT SSE roadshow JSON (8789f3e3...), audited 2026-09-07. Corrected: the question this answer replies to asks about HBM3/HBM3E volume production progress and the expected 2027 revenue share; no question in the record asks about wafers allocated to HBM. Notes amended."

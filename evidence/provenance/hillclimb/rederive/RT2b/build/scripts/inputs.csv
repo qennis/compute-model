@@ -1,0 +1,41 @@
+input_id,case,name,hs6,hs6_us_2022,usgs_commodity,note
+re_compounds,TCB;TAI,"Rare-earth compounds and oxides (Nd, Pr, Dy, Tb, Y oxides; ceria; yttria)",2846.10;2846.90,,Yttrium,"USGS mapping exists for yttrium only; applied to the yttrium/yttria reading of this input, see re_yttrium"
+re_metals,TCB;TAI,"Rare-earth metals, scandium and yttrium (Nd, Pr, Dy, Tb metal)",2805.30,,,
+re_yttrium,TAI,"Yttrium and yttria (turbine hot-section coatings, fab ceramics)",2846.90;2805.30,,Yttrium,same HS lines as rare-earth compounds and metals; kept apart because USGS states its end uses
+magnets,TCB;TAI,"Permanent magnets of metal (NdFeB, SmCo) and articles to become magnets",8505.11,,,HS 8505.11 holds all metal permanent magnets
+gallium,TCB;TAI,"Gallium metal (unwrought, powders) and gallium oxide",8112.92;2825.90,,Gallium,"HS 8112.92 also holds Ge, In, Nb, V, Hf unwrought; 2825.90 other metal oxides"
+germanium,TCB,Germanium metal and germanium dioxide,8112.92;2825.60,,Germanium,
+antimony,TCB,"Antimony metal, oxide and ore",8110.10;8110.90;2825.80;2617.10,,Antimony,
+superhard,TCB,"Superhard materials (synthetic diamond, dust and powder)",7104.20;7105.10,7104.21;7104.29;7105.10,,Ann. 46 names superhard materials; scope fixed by RT1
+graphite_natural,TCB,"Natural graphite (flake, spherical)",2504.10;2504.90,,Graphite,
+graphite_artificial,TCB;TAI,Artificial graphite and graphite anode material; isostatic graphite,3801.10;3801.90,,Graphite,USGS mapping is for natural graphite; applied as the nearest stated end-use set
+discretes,TCB;TAI,Diodes and transistors (Nexperia-type discrete semiconductors),8541.10;8541.21;8541.29;8541.30,,,
+chips,TAI,Integrated circuits (legacy chips; chips assembled and tested in China),8542.31;8542.32;8542.33;8542.39,,,back-end assembly and test is a service embodied in the chip: no HS line of its own
+compound_wafers,TAI,"Doped wafers for electronics (InP, GaAs, other compound-semiconductor substrates)",3818.00,,,HS 3818.00 also holds silicon wafers
+indium,TAI,Indium metal (unwrought),8112.92,,Indium,same HS line as gallium and germanium
+optical_modules,TAI,Optical transceivers and parts (machines for the transmission of data; parts),8517.62;8517.70,8517.62;8517.79,,coarse: 8517.62 holds all data transmission apparatus
+pcb,TAI,Printed circuits (HDI and high-layer PCB),8534.00,,,
+ccl,TAI,Copper-clad laminate (backed copper foil),7410.21,,,
+glass_fabric,TAI,Woven glass-fibre fabric (T-glass and other electronic glass cloth),7019.51;7019.52;7019.59,7019.63;7019.64;7019.65;7019.66,,
+mlcc,TAI,Multilayer ceramic capacitors,8532.24,,,
+power_supplies,TAI,Static converters (server power supplies),8504.40,,,
+transformers,TAI,Power transformers (liquid dielectric; dry over 16 kVA),8504.21;8504.22;8504.23;8504.33;8504.34,,,
+switchgear,TAI,Switchgear over 1 kV and boards over 1 kV,8535.21;8535.29;8535.30;8537.20,,,
+hv_cable,TAI,Electric conductors over 1 kV,8544.60,,,
+gensets,TAI,"Generating sets (diesel, gas, other)",8502.11;8502.12;8502.13;8502.20;8502.39,,,
+turbine_parts,TAI,Parts of gas turbines (hot-section parts),8411.99,,,
+cooling,TAI,"Chillers, heat-exchange units and other cooling equipment",8418.69;8419.50;8415.82,,,cold plates and quick disconnects have no HS line of their own
+storage_cells,TAI,Lithium-ion accumulators (storage cells),8507.60,,,
+hf,TAI,Hydrogen fluoride (hydrofluoric acid),2811.11,,Fluorspar,USGS fluorspar mapping used as the nearest stated end-use set (acid-grade fluorspar is made into HF)
+fluorspar,TAI,Fluorspar (acid and metallurgical grade),2529.21;2529.22,,Fluorspar,
+tungsten,TAI,"Tungsten powder, tungstates (APT), tungsten carbide",8101.10;2841.80;2849.90,,Tungsten,
+wf6,TAI,Tungsten hexafluoride (other fluorides),2826.19,,,HS 2826.19 holds all other simple fluorides
+neon,TAI,Neon and other rare gases except argon,2804.29,,,USGS (helium chapter) states neon end uses; no NAICS mapping
+photoresist,TAI,Photographic chemical preparations (photoresist and ancillaries),3707.90,,,
+phosphoric_acid,TAI,Phosphoric and polyphosphoric acids,2809.20,,,
+tantalum,TAI,Tantalum unwrought and powders,8103.20,,,
+quartzware,TAI,Other articles of glass (fused-quartz ware),7020.00,,,
+vacuum_pumps,TAI,Vacuum pumps,8414.10,,,
+lasers,TAI,Lasers other than laser diodes,9013.20,,,
+optics,TAI,"Mounted and unmounted optical elements (lenses, prisms, mirrors)",9002.90;9001.90,,,
+tool_parts,TAI,Parts and accessories of semiconductor manufacturing machines,8486.90,,,

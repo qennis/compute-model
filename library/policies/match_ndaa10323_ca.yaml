@@ -1,0 +1,24 @@
+# FY27 NDAA Sec. 10323, named state "allies harmonized" (D-RS-ADD237-09; blind-read diff BR-065): every allied supplier country certified
+# under (b)(2)(A), p. 3874 (controls harmonized, (k)(10), pp. 3887-3888), so no US jurisdiction over its items: the ally's own controls
+# from the US cut (lag 0), on the mirror rows (ca_layer mirror, inherited), servicing case by case (service_cbc, inherited; (g)(1),
+# p. 3881). Reported beside the central, not drawn: the central is C-B (every ally unmatched, under US jurisdiction).
+id: match_ndaa10323_ca
+kind: policy
+label: "FY27 NDAA Sec. 10323 with every ally certified as harmonized ((b)(2)(A)): allies' own controls, no US jurisdiction"
+status: example
+sources: [D-RS-ADD237-09, D-RS-P1NDAA-01]
+base: match_ndaa10323
+field_sources:
+  hits.china: D-RS-ADD237-09
+hits:
+  china:
+    cert_fixed: null
+    imposed:NL: null
+    imposed:JP: null
+    imposed:KR: null
+    imposed:SG: null
+    lag:NL: 0
+    lag:JP: 0
+    lag:KR: 0
+    lag:SG: 0
+    cert_scenario: C-A

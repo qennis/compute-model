@@ -1,0 +1,23 @@
+{
+ "source_id": "S-8533e168fe",
+ "url": "https://www.federalregister.gov/api/v1/documents.json?conditions",
+ "url_normalized": "https://www.federalregister.gov/api/v1/documents.json?conditions=",
+ "retrieved_at": "2026-10-16T03:53:25Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.federalregister.gov/api/v1/documents.json?conditions",
+ "redirects": [],
+ "content_type": "application/json; charset=utf-8",
+ "bytes": 32020,
+ "sha256": "842db973e7209d08fcc14cc8500ea02168e46f3cedcc72dbb38d9a7a80d24d74",
+ "payload": "raw/sources/S-8533e168fe/payload.json",
+ "warc": "raw/sources/S-8533e168fe/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "http://web.archive.org/web/20261011104847/https://www.federalregister.gov/api/v1/documents.json?conditions",
+ "wayback_timestamp": "20261011104847",
+ "wayback_status": "",
+ "wayback_lookup": "ok",
+ "cdx_lookup": "ok",
+ "wayback_mime": "application/json"
+}

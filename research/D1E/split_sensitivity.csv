@@ -1,0 +1,10 @@
+variant,domestic,smuggled,licensed,admitted,note
+"CTS, shipped, the lane's mapping",0.5434,0.3218,0.1349,True,"A40 median + sums of A26 / A27 centrals, RTX out"
+"CTS, shipped, with smuggled RTX 5090s",0.5237,0.3463,0.13,True,"RTX 5090s are smuggled, not licence-free"
+"CTS, shipped, smuggled at CTS's installed median scaled (550k / 432k)",0.4995,0.3766,0.124,True,median-consistent: CTS's smuggled median is above the sum of its centrals
+"CTS, installed (Table A23 as published)",0.4315,0.3767,0.1918,False,incl. RTX; 65% of a year's sales; not admitted to the ranges (D-RS-D1E-06): installed basis (65% of a year's sales) incl. RTX: another definition
+"CTS, installed, legal RTX out",0.4545,0.3968,0.1487,False,legal RTX removed (2026 at 65%); not admitted to the ranges (D-RS-D1E-06): installed basis (65% of a year's sales): another definition
+"IFP, the lane's mapping",0.5345,0.3104,0.1552,True,"RTX out, H200 1.0 H100e"
+"IFP, pre-control A100s out",0.5383,0.3126,0.1492,True,"72,696 A100s, 22.9k H100e"
+"Q4 (Q4-D-001-c1, the prior)",0.61,0.27,0.12,True,research/Q4/vintage_stock.csv centrals
+"Epoch only, end-2025 (primary rows)",0.414,0.3678,0.2182,False,"D1E-P-001, D1E-EPO-001, D1E-P-003: Huawei + Cambricon only; end-2025, not end-2026; not admitted to the ranges (D-RS-D1E-06): end-2025, Huawei + Cambricon only: another date and coverage"

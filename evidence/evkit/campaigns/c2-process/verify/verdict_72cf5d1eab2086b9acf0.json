@@ -1,0 +1,16 @@
+{
+ "packet_id": "72cf5d1eab2086b9acf0",
+ "status": "accepted",
+ "grade": "C",
+ "primary": false,
+ "independence_key": "QYResearch press release for 'Electrostatic Chuck (ESC) Refurbishment and Repair Services - Global Market Share and Ranking ... 2026-2032' (case cites an unnamed 'fab maintenance report, November 2025')",
+ "mapping_expr": "x",
+ "mapped_low": 1.5,
+ "mapped_high": 1.5,
+ "source_title": "QYResearch ESC refurbishment and repair services market release (posted on foriio by zozo lin)",
+ "source_date": "2025-11-30",
+ "better_original": "https://www.qyresearch.com/reports/5745286/electrostatic-chuck--esc--refurbishment-and-repair-services",
+ "notes": "Packet cites corpus source SRC:S-f233d41948; the gate's capture C-93b08b8674fdf90e is the same payload (sha256 61edfa23...b37b46, byte-identical to raw/sources/S-f233d41948/payload.html). Quote exact. Context: user case of one large Taiwan logic fab (28/40 nm, 50k wspm): new OEM ESCs on 300 mm etchers average 18 months of life; refurbished ones 15 months. Internal arithmetic consistent (9,500 vs 28,000 = 66% saving; 15/18 = 83%; 340 x 18,500 = 6.3 m), and the same document says a 12-24 month ESC replacement interval generally. Definition: mean calendar life of an etch-tool ESC, so 18 months / 12 = 1.5 yr, mapping x. Caveats: a single fab, mature logic nodes, life as practised (replacement interval) rather than failure. The QYResearch report page (better_original) did not return content when fetched; the researcher cannot re-file against it unless the case is shown there. Grade C: a market-research publisher's press release relayed on a portfolio site, single anonymous case, no method. Packet notes it is the same document as evidence row P1A-049, so not independent of it. Source date: release undated on the page; case cites November 2025, date given as that month's end.",
+ "packet_sha": "72cf5d1eab2086b9acf0",
+ "matched_independent_copy": false
+}

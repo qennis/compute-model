@@ -1,0 +1,22 @@
+{
+ "parameter": "capture_sweep.factcheck_2026_11_20",
+ "current": {"capture_sweep.factcheck_2026_11_20": "none: capture and extract only, for the rule-article fact-check (FACTCHECK.csv, NEW_EVENTS.csv) and the q3block capture list; no parameter is changed by this campaign"},
+ "narrows_if": "Not applicable: a capture sweep for a fact-check. Claims are extracted verbatim and dry-run only.",
+ "widens_if": "Not applicable.",
+ "queries": [
+  "list: Federal Register FR Doc. 2026-23529 (91 FR 74970): API record, published text, govinfo PDF, HTML page",
+  "list: BIS press release 16 Nov 2026 on the remote-access IFR; bis.gov news list",
+  "list: MOFCOM spokesperson 17 Nov 2026 on the US remote-access measures (and reprints)",
+  "list: MFA regular briefings 17, 18 and 19 Nov 2026 (transcripts)",
+  "list: Xinhua readout of the Xi-Trump meeting, Shenzhen, 19 Nov 2026; MFA English readout",
+  "list: MOFCOM Ann. 2025 No. 72, Ann. 2024 No. 46, Ann. 2026 No. 58 and related MOFCOM texts",
+  "list: Silicon Data H100 rental index (SDH100RT) page and blog posts",
+  "web: FT Oracle cancels Tencent chip lease November 2026 (FT or TNW relay)",
+  "list: SemiAnalysis posts (Chinese AI infrastructure boom; Nvidia and the world without Jensen: 1.5 GW, IT vs facility power)",
+  "web: Reuters 5 Nov 2026 about 600,000 H200 in Hong Kong awaiting import approval (Reuters or relay)",
+  "web: source of the $27,000 H200 unit price for Chinese customers",
+  "list: remaining URLs of CAPTURE_LIST.csv and CAPTURE_NEEDED.csv (relays and context)"
+ ],
+ "source_classes": ["Federal Register / govinfo", "agency press releases (BIS, MOFCOM, MFA, White House, HFAC, MDDI)", "state media (Xinhua)", "index publisher (Silicon Data)", "analyst newsletters (SemiAnalysis, Epoch)", "wire relays (Reuters, Bloomberg, FT via relays)"],
+ "stop_rule": "Stop when every non-duplicate URL of the two lists has been tried once (and refused primaries once more through the unblock tier, within 150 credits), and each priority item has a captured primary or a recorded refusal."
+}

@@ -1,0 +1,26 @@
+{
+ "queries": 46,
+ "unplanned_queries": 6,
+ "results": 414,
+ "seen": 367,
+ "captured": 32,
+ "packets": 1,
+ "packets_passed": 1,
+ "by_direction": {
+  "unclear": 1
+ },
+ "queries_per_packet": 46.0,
+ "direction_seen": {
+  "unclear": 10,
+  "confirms": 8,
+  "none": 9
+ },
+ "widen_filed_vs_seen": null,
+ "preregistered": "yes",
+ "zero_hit_queries_by_param": {
+  "litho.light_src.delta_q": 3,
+  "litho.light_src.k": 1,
+  "svc.scanner_q1.handling.drift_q": 1
+ },
+ "notes": 12
+}

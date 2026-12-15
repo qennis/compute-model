@@ -1,0 +1,722 @@
+# Questions for Quinn from phase 7 (TOY_MODEL_PHASE7.md, Rules: "Pick the reading closest to the handoff's text, log it, and list it as a
+# question"). Each was settled by the reading recorded in docs/phase7/READINGS.md (or the commit named), which is what the model does now;
+# the question is whether to keep it. PHASE7_STATUS.md lists them (pipeline.reports.phase7_status).
+questions:
+  - title: Decision 10 and the range rule.
+    text: >-
+      The handoffs' proposals are adopted with their own values (decision 10), including those the range rule alone would have kept
+      at their widen-only union (evidence/tables/proposals.csv, column range_rule_alone). Confirm, or name those to put back to their
+      widen-only form.
+  - title: ally.cert_q's high end.
+    text: >-
+      Linked to B17-036/037/038 (decision 11) with its values unchanged (0 | 1 | 4 quarters). The range rule would allow widening the
+      high to B17's slowest lag, 4.9 quarters (grade A), but that record is voluntary alignment, not certification under a statutory
+      deadline. Widen it?
+  - title: Licensed flows, Q5 against Q6.
+    text: >-
+      Q5 keeps concession.licensed_add and _ration; Q6 proposes 0 / 0.02 / 0.07 for both on its own measurements. Q6's are adopted (the
+      handoff that studied the quantity). Keep?
+  - title: Q7's donor reach on the B21 rows.
+    text: >-
+      Q7 weighs its reach proposals against B15's common row (0 | 0.1 | 0.4), but the model reads B21's per-group rows (decision 7);
+      its values are put on those rows, which lowers TSV etch and deposition reach (hbm_thin 0.15 | 0.5 | 0.9, hbm_tsv 0.05 | 0.3 |
+      0.65, hbm_depo 0.05 | 0.25 | 0.55 before). Keep?
+  - title: Q3's qualification lag on all imports.
+    text: >-
+      The handoff asks for "a lag of about 2-8 quarters on ai_inflow"; the model has no separate AI inflow, so the lag applies to all
+      of a group's Western imports (import_qual: pipeline; old rule a variant). Keep?
+  - title: Q3's HBM mix yield.
+    text: >-
+      1/3-1/4 of a wafer's commodity bits is applied to the mix channel only (it converts DRAM wafers), not to parts, consumables or
+      whole tools, and CXMT's own HBM yield is not applied on top. Keep?
+  - title: etch.headroom's central.
+    text: >-
+      0.45 | 1.1 | 1.6. The Q3 handoff says "keep (B14's 0.45 / 0.75 / 1.15 remains the best estimate ...)", read as keeping the row;
+      the B-grade direction (CSIS, CTS) is that etch, not litho, binds at SMIC's advanced lines, which means a headroom below 1. Move
+      the central to 0.75 (B14's level, grade C)?
+  - title: The SMIC backtest and the import pipeline.
+    text: >-
+      The SMIC and YMTC backtests keep the rules before the blocks (their configs do not set the new flags). Should the SMIC backtest
+      carry Q3's qualification pipeline too?
+  - title: Q5's written values against its own rule.
+    text: >-
+      Some of Q5's values differ from its own stated rule (the SA 6691 and House-substitute relief centrals 0.05 below "min(record
+      central 0.6, the ceiling's central)"; fold.prob 0.45 where its arithmetic gives 0.44; concession.relief_goods' low 0.05 for the
+      other texts against S. 4281's 0). The written values are used. Replace them with the rule's numbers?
+  - title: RUNLOG.md and ASSUMPTIONS.md moved to docs/.
+    text: >-
+      Step F says the root holds only the README, CONVENTIONS.md, the build files and the latest status file, so the run log and the
+      assumptions log moved to docs/ (the run log is still appended to, and the phase-7 pointer is in docs/RUNLOG.md). Keep them there?
+  - title: Save Page Now.
+    text: >-
+      Decision 4's copy pass and Save Page Now did not run: the archive refused this machine's first copy request (HTTP 429). Re-run
+      the commands in docs/phase7/READINGS.md when it serves this machine again?
+  - title: The value-of-information ranking.
+    text: >-
+      The decisions are weighed as two compound decisions (all the claim assertions, losses 9 for a false assertion and 1 for a missed
+      one; and the policy choice), averaged (deviation D139: an equal-weight mean over single decisions, tried first on the phase-6
+      run's draws, was dominated by decisions with almost nothing at stake). Are the losses and the weighting what you want?
+  - title: The frontier-usable stock as the outcome.
+    text: >-
+      The headline's installed compute now counts the frontier-usable chip stock (clusters of 2,000+ accelerators; Q4), not all chips;
+      the old count is the variant stock_all and the 1,000 and 10,000 thresholds are variants too. Accept the changed outcome definition?
+  - title: Q4's scarcity term.
+    text: >-
+      The handoff does not define s_t in "L_e x (1 + lambda s_t)"; it is read as the shortfall of the chip stock against the baseline
+      at the step before, max(0, 1 - N_Z/N_Z_baseline), with the life capped by conv.life_max_q at every step. Right?
+  - title: The leased part of the starting stock.
+    text: >-
+      rent_stock0 includes offshore compute, which Q4 counts as frontier-usable; under the frontier-usable stock it is kept as
+      rent_stock0 x N_Z0_all x rented.fu_share / the frontier-usable stock, capped at 1. Right?
+  - title: The licensed cap and concessions.
+    text: >-
+      Q6's cap "rises only with US sales", so a concession adds licensed chips within its state but never raises the cap. Should a
+      concession raise it?
+  - title: The remote-access rule's timing.
+    text: >-
+      Q6 gives "P(in force by end-2027)" and "2 / 4 / 8 quarters from enactment to effect", which do not fit together; read as
+      enactment within 2027 (0 | 2 | 4 quarters) and effect after the lag. Right?
+  - title: Q4's deferred stock readings.
+    text: >-
+      Q4-P03 and Q4-P07 (the in-China-only stock readings) are deferred: no structure reads them and the headline includes offshore
+      rental. Adopt them as a variant?
+  - title: HBM tools counted fractionally.
+    text: >-
+      With Q7's tool counts, whole-tool floors made the HBM groups lose 4-20% of their Western tools at baseline (up to 61% in a draw);
+      Q7 counts HBM tools fractionally (hbm_whole_tools: false), as the SMIC backtest counts its ten-scanner fleet; whole tools stay a
+      variant, outside the robustness set. Keep it, revert it, or count every group fractionally (under 1% on the logic groups)?
+  - title: Korea and Singapore in the fold and the other scenarios.
+    text: >-
+      Q7's KR and SG levers are carried by the mirror scenario M only; the fold's certification slip, M-fold-p4's relief levers and
+      the S4281 scenario are not extended to them. Should they be?
+  - title: The bonders' heads by vendor.
+    text: >-
+      Only the Korean and Singaporean bonders' heads follow their vendors' levers; the US and Japanese bonders' heads stay in the uncut
+      remainder. Should they follow their vendors too?
+  # BEGIN C.1 (python -m pipeline.validation.census questions: each census correction that bears on a handoff parameter)
+  - title: 'C.1: west.gate0 carried: low 0.03 -> 0.08'
+    text: 'The census found that the low 0.03 of B9-007, from which west.gate0 is adopted, is given by none of its sources:
+      west_gate.md, the row''s source, puts the gate at 2027Q1 at 0.08 to 0.20 (central 0.13) on Epoch''s chip-sales series
+      and Goldman''s US capacity. The range rule carries a narrowing on grade A/B evidence, so west.gate0 is now 0.08 | 0.13
+      | 0.2. The 2026-10-12 session had raised the central and the high on the same research but kept the low at 0.03 ''because
+      the company statements that would raise it could not be opened''. Should the low stay at 0.08 (the two secondary sources),
+      or go back to 0.03 until the company statements are read?'
+  - title: 'C.1: litho.service_tau_q carried: high 40 -> 80'
+    text: 'The census corrected B13-002 (litho.service_tau_q, the fade''s time constant in the decay service mode): the airline
+      analogues it cites give time constants of 33-38 quarters and 80 or more, above its stated high of 20 and above the parameter''s
+      40, which the 2026-10-13 sourcing pass had chosen as ''weak support'' from the same analogues. A widening always carries,
+      so the range is now 1 | 11 | 80. Keep 80, or hold the high at 40 as a judgement?'
+  - title: 'C.1: litho.light_src.us_share kept by the range rule at 0.2 | 0.6 | 0.9'
+    text: 'The census corrected the central of B17-059, from which litho.light_src.us_share (Cymer''s share of the light sources)
+      was adopted, from 0.6 to 0.3: its source, Gigaphoton''s 2018 release, claims 70% of China''s light sources (all types;
+      ''estimation based on Gigaphoton analysis''), and nothing supports 0.6. The range rule moves a central only on grade A/B
+      evidence and this is C, so the parameter keeps 0.2 | 0.6 | 0.9 as a judgement (C.1''s brief lists ''a correction that
+      moves the evidence within the parameter''s range'' among those that carry; C.1 read the range rule of CONVENTIONS.md as
+      binding here). Should the central move to 0.3?'
+  - title: 'C.1: west.germanium.china_share kept by the range rule at 0.2 | 0.5 | 0.9'
+    text: 'The census corrected B4-011, from which west.germanium.china_share was adopted, to 0.23 | 0.23 | 0.41 (China''s share
+      of US germanium imports, all forms to metal, 2021-24, USGS) and regraded it A -> C: the 0.5 central and 0.9 high rested
+      on an unquantified share of Chinese feed in Belgian and German refining. The range rule does not narrow on grade C evidence,
+      so the parameter keeps 0.2 | 0.5 | 0.9 as a judgement. Should the sub-tier share be researched, or the range narrowed
+      toward the direct share?'
+  - title: 'C.1: west.optics_module.soften_full_q kept by the range rule at 4 | 8 | 12'
+    text: 'The census found that B10-007 inverted Counterpoint: Western optical-module makers cannot absorb the Chinese volume
+      within 12-24 months, and Cignal says ''years''; both put replacement beyond 8 quarters, against the judgement''s 4 | 8
+      | 12 (quarters to replace Chinese-owned supply). On grade C evidence the range rule keeps the range. Should the low and
+      central rise (for example to 8 | 12 | 20)?'
+  - title: 'C.1: B14-003 corrected by the census (minor error) (value); bears on fleet.logic.ai_fab_share, fleet.logic.ai_hbm_share'
+    text: 'The correction changes what the claim states (low 0.26 -> 0.27; high 0.5 -> 0.48). Finding: Table 33: 2100i 6; 2050i
+      13/15/17; 1980i 74/101/142. Over 343: 93/343 = 0.27, 122/343 = 0.36, 165/343 = 0.48. Central matches; low 0.26 and high
+      0.50 are not reproduced (p.120 gives 27/38/53% for 1980i only). Correction: B14-003-c1. It bears on: fleet.logic.ai_fab_share
+      (Q3-P01, keep, adopted; no values proposed, adopted 0.18|0.33|0.53); fleet.logic.ai_hbm_share (Q3-P04, existing, adopted;
+      proposed 0.33|0.5|0.65, adopted 0.33|0.5|0.65). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs
+      as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: B21_tools-001.1 corrected by the census (major error) (value); bears on hbm_tsv.N_W0'
+    text: 'The correction changes what the claim states (low '''' -> 0.6; high '''' -> 5; value text corrected). Finding: 10k/18k
+      = 0.6 to 60k/12k = 5.0 etchers, i.e. 1-5 tools, not 2-10. 2-10 reproduces only with an unstated factor of 2 (e.g. two
+      deep-Si etch passes per wafer: 10/9 -> 2, 60/6 = 10). Load-bearing: Q7-P06 uses ''B21''s own 2-10, widened''. Correction:
+      B21_tools-001.1-c1. It bears on: hbm_tsv.N_W0 (Q7-P06, existing, adopted; proposed 2|5|15, adopted 2|5|15). The handoff''s
+      values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should
+      the parameter change in the light of the correction?'
+  - title: 'C.1: Q3-D-018 corrected by the census (minor error) (value; quote); bears on realloc.parts.ceiling, realloc.parts.lag_q,
+      realloc.parts.ramp_q, realloc.parts.reach, realloc.parts.reach.etch, realloc.parts.reach.hbm, realloc.parts.yield'
+    text: 'The correction changes what the claim states (unit RMB 10,000 (spares); index -> RMB bn (spares, as in value_text);
+      in...; quote en corrected). Finding: D2-007: "备件 金额（万元） 195,941.46 (2025年1-6月) 533,710.98 (2024) 410,977.47 (2023) 271,948.26
+      (2022)"; index 97.29 / 156.53 / 148.26 / 100. Values, shares and index match, but quote_en renders 195,941.46 wan as "RMB
+      195.9m" (it is RMB 1,959.4m), and unit_text says RMB 10,000 while value_text is in RMB bn. Correction: Q3-D-018-c1. It
+      bears on: realloc.parts.reach (Q3-P19, keep, adopted; no values proposed, adopted 0.3|0.7|1); realloc.parts.lag_q (Q3-P20,
+      keep, adopted; no values proposed, adopted 0|1|2); realloc.parts.ramp_q (Q3-P21, keep, adopted; no values proposed, adopted
+      0|2|4); realloc.parts.ceiling (Q3-P22, keep, adopted; no values proposed, adopted 0.3|1|1); realloc.parts.yield (Q3-P23,
+      keep, adopted; no values proposed, adopted 0.2|0.5|0.9); realloc.parts.reach.etch (Q3-P24, keep, adopted; no values proposed,
+      adopted 0.05|0.3|0.7); realloc.parts.reach.hbm (Q3-P25, keep, adopted; no values proposed, adopted 0|0.1|0.4). The handoff''s
+      values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should
+      the parameter change in the light of the correction?'
+  - title: 'C.1: Q3-D-023 corrected by the census (minor error) (value); bears on fleet.hbm.ai_fab_share'
+    text: 'The correction changes what the claim states (derivation corrected). Finding: ''has begun small-scale production'';
+      ''aims to ramp up production next year''; commercial use ''as early as next year''. ~4 quarters fits. But derivation''s
+      ''Oct 2025 ... to 2027 ... = about 12-14 months'' is wrong: at least 15 months. Correction: Q3-D-023-c1. It bears on:
+      fleet.hbm.ai_fab_share (Q3-P03, keep, adopted; no values proposed, adopted 0.15|0.85|1). The handoff''s values are kept
+      (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter
+      change in the light of the correction?'
+  - title: 'C.1: Q3-D-068 corrected by the census (minor error) (value; locator); bears on realloc.mix.lag_q'
+    text: 'The correction changes what the claim states (high 4 -> 3; page_or_figure 4Q20 release p.3 (guidance text) and ..).
+      Finding: All nine share x revenue products reproduce (14.6% x 1,082.5 = 158.0). Quote is on p.2, not p.3. Share first
+      beats pre-shock (18.2%) in 3Q21, 3 quarters after the trough, as the derivation says; high 4 does not. Correction: Q3-D-068-c1.
+      It bears on: realloc.mix.lag_q (Q3-P12, existing, adopted; proposed 0|0|2, adopted 0|0|2). The handoff''s values are kept
+      (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter
+      change in the light of the correction?'
+  - title: 'C.1: Q3-D-075 corrected by the census (minor error) (value); bears on fleet.hbm.ai_fab_share, realloc.mix.lag_q.hbm,
+      realloc.mix.ramp_q.hbm'
+    text: 'The correction changes what the claim states (quantity corrected). Finding: p.144 DDR 69,471,819,759.21 / 150,310,076,758.00
+      = 46.2%, LPDDR 52.0%; p.128 CIP 22.77bn, transfers 12.09bn, 96-98%; no HBM/TSV/堆叠. But ''DDR 31.87% in FY2025, 13.26%
+      in FY2024'' are not in this report (prospectus, Q3-D-072). Correction: Q3-D-075-c1. It bears on: fleet.hbm.ai_fab_share
+      (Q3-P03, keep, adopted; no values proposed, adopted 0.15|0.85|1); realloc.mix.lag_q.hbm (Q3-P16, new, adopted; proposed
+      1|2|4, adopted 1|2|4); realloc.mix.ramp_q.hbm (Q3-P17, new, adopted; proposed 2|5|8, adopted 2|5|8). The handoff''s values
+      are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the
+      parameter change in the light of the correction?'
+  - title: 'C.1: Q3-D-080 corrected by the census (minor error) (value); bears on realloc.mix.ramp_q'
+    text: 'The correction changes what the claim states (unit pp of wafer revenue (1 and 3 quarters) -> pp of wafer revenue
+      (1 and 2 quarters); value text corrected). Finding: Geometry 14-28nm 14/18/20/20/19% and 28-40nm 23/22/20/18/18% (3Q20..3Q21);
+      shipments 2,254 -> 2,503 (+11.0%); capacity 2,308 -> 2,383 (+3.2%); ratio +7.6%. All match, but 3Q20 -> 1Q21 is 2 quarters,
+      not 3 (Q3-P13 reads it as ''1-3 quarters''). Correction: Q3-D-080-c1. It bears on: realloc.mix.ramp_q (Q3-P13, existing,
+      adopted; proposed 1|2|4, adopted 1|2|4). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written)
+      and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q3-D-085 corrected by the census (minor error) (value); bears on realloc.consumables.lag_q, realloc.consumables.ramp_q,
+      realloc.intensity, realloc.service.lag_q'
+    text: 'The correction changes what the claim states (low 59 -> 666; high 62 -> 666; unit firms on list (total); IC firms
+      in pa..). Finding: NBD: ''...生物医药等重点行业666家重点企业复工复产''; 芯智讯 ''至少有59家集成电路企业''; DRAMeXchange ''至少有62家企业进入白名单，包括...中芯国际、华虹宏力...''.
+      All supported, but low 59/high 62 count IC firms and do not bracket value 666. Correction: Q3-D-085-c1. It bears on: realloc.consumables.lag_q
+      (Q3-P26, keep, adopted; no values proposed, adopted 0|0|1); realloc.consumables.ramp_q (Q3-P27, keep, adopted; no values
+      proposed, adopted 0|1|2); realloc.service.lag_q (Q3-P33, keep, adopted; no values proposed, adopted 0|1|3); realloc.intensity
+      (Q3-P37, keep, adopted; no values proposed, adopted 0|0.5|1). The handoff''s values are kept (Quinn''s decision 10 adopts
+      the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q3-D-093 corrected by the census (minor error) (value); bears on realloc.tools.lag_q'
+    text: 'The correction changes what the claim states (unit months from purchase close (Oct 2021)..). Finding: TI: ''started
+      production ... roughly one year after our company''s purchase of the facility'' (6 DEC 2022); value 12 supported. The
+      page names no Micron, US$900m, Oct 2021 closing, tools in place or ''refreshed'' (eeNews per excerpt; closing date unopened).
+      Correction: Q3-D-093-c1. It bears on: realloc.tools.lag_q (Q3-P30, keep, adopted; no values proposed, adopted 1|3|8).
+      The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to
+      the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q3-I-041 corrected by the census (minor error) (value; quote); bears on idle.etch.share, idle.logic.share'
+    text: 'The correction changes what the claim states (value text corrected; quote en corrected). Finding: Table columns are
+      ''4Q 2025 | 4Q 2024 | 3Q 2025'': wafers ''1,448 1,213 1,400''; utilisation ''103.8 % 103.2 % 109.5 %''. The row and quote_en
+      swap 3Q25 and 4Q24 (3Q25 is 109.5% and 1,400k). 4Q25 values and the 2025 average 106.1% are right; the only consumer (Q3-P09,
+      small slack) is unaffected. Correction: Q3-I-041-c1. It bears on: idle.logic.share (Q3-P08, keep, adopted; no values proposed,
+      adopted 0|0.2|0.55); idle.etch.share (Q3-P09, existing, adopted; proposed 0|0.05|0.15, adopted 0|0.05|0.15). The handoff''s
+      values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should
+      the parameter change in the light of the correction?'
+  - title: 'C.1: Q3-I-107 corrected by the census (minor error) (value); bears on fleet.etch.ai_fab_share'
+    text: 'The correction changes what the claim states (depends on corrected). Finding: Shares recompute: 42.80/165.14 = 0.26,
+      49.88/150.14 = 0.33, 59.96/138.14 = 0.43 (CXMT 225.71/7.15 = 31.6; SMIC 40.81; Hua Hong 9.63). But Nexchip 5.1 = (26.36+1.67+3.20+5.49)/7.15
+      needs Q3-I-093''s transfers, missing from depends_on (Q3-I-025 alone gives 3.69). Correction: Q3-I-107-c1. It bears on:
+      fleet.etch.ai_fab_share (Q3-P02, existing, adopted; proposed 0.12|0.3|0.43, adopted 0.12|0.3|0.43). The handoff''s values
+      are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the
+      parameter change in the light of the correction?'
+  - title: 'C.1: Q3-I-108 corrected by the census (major error) (value); bears on fleet.logic.ai_inflow_share'
+    text: 'The correction changes what the claim states (high 0.3 -> 0.21; derivation corrected). Finding: Sums check: four
+      producers US$15.25bn = 0.30 of 50.34 (0.44 of 34.67); Shanghai group + CXMT 10.33 = 0.21; half Shanghai + CXMT 0.148.
+      But the script calls 0.21 the ''AI-located additions upper bound''; 0.30 is all four producers (incl. Hua Hong, Nexchip),
+      not ''the whole Shanghai group plus CXMT''. Q3 handoff: ''the claim''s own range is 0.15-0.21''. Import totals are not
+      in depends_on. Correction: Q3-I-108-c1. It bears on: fleet.logic.ai_inflow_share (Q3-P06, keep, adopted; no values proposed,
+      adopted 0.11|0.22|0.35). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1
+      leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q4-2-004 corrected by the census (minor error) (value); bears on conv.fu.share_new.T10k, conv.fu.share_new.T1k,
+      conv.fu.share_new.T2k'
+    text: 'The correction changes what the claim states (quantity corrected). Finding: Rows 2025-07 27,568; 2025-11 124,512;
+      2025-12 161,296; H100e 122,789; 221 MW; VNET #confident / ByteDance #speculative: all match. But ''downweighted'' is unsupported:
+      the downweighting note is on Huawei Horinger/Wuhu rows; VNET''s note only assumes 910C. Correction: Q4-2-004-c1. It bears
+      on: conv.fu.share_new.T1k (Q4-P08, new, adopted; proposed 0.4|0.6|0.8, adopted 0.4|0.6|0.8); conv.fu.share_new.T2k (Q4-P09,
+      new, adopted; proposed 0.35|0.5|0.7, adopted 0.35|0.5|0.7); conv.fu.share_new.T10k (Q4-P10, new, adopted; proposed 0.26|0.35|0.5,
+      adopted 0.26|0.35|0.5). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves
+      the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q4-2-011 corrected by the census (minor error) (value); bears on conv.fu_threshold, nonfab.licensed.fu_share.T10k,
+      nonfab.licensed.fu_share.T1k, nonfab.licensed.fu_share.T2k'
+    text: 'The correction changes what the claim states (item corrected). Finding: Abstract: ''achieving 97% ETTR for a three-month
+      training job on 9,600 GPUs'' (exact). But Sec. 8.1: ''These pretraining jobs were run on a GPU cluster comprising 9,600
+      Hopper GPUs'' (8 NVIDIA Hopper 80GB per machine), so the item''s ''unspecified NVIDIA'' should read NVIDIA Hopper 80GB.
+      Correction: Q4-2-011-c1. It bears on: conv.fu_threshold (Q4-P01, structural, adopted; no values proposed, adopted ||);
+      nonfab.licensed.fu_share.T1k (Q4-P24, new, adopted; proposed 0.7|0.85|0.95, adopted 0.7|0.85|0.95); nonfab.licensed.fu_share.T2k
+      (Q4-P25, new, adopted; proposed 0.6|0.8|0.9, adopted 0.6|0.8|0.9); nonfab.licensed.fu_share.T10k (Q4-P26, new, adopted;
+      proposed 0.25|0.45|0.65, adopted 0.25|0.45|0.65). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs
+      as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q4-2-026 corrected by the census (minor error) (value); bears on conv.fu.share_new.T10k, conv.fu.share_new.T1k,
+      conv.fu.share_new.T2k'
+    text: 'The correction changes what the claim states (unit SuperPoDs (each 384 910C packages) -> SuperPoDs (each up to 384
+      Ascend 910C...; item corrected; derivation corrected). Finding: ''...launched the Atlas 900 A3 SuperPoD, which packs up
+      to 384 Ascend 910C chips... up to 300 PFLOPS... we''ve deployed more than 300 Atlas 900 A3 SuperPoDs to serve over 20
+      customers''. Count, quote, date right; ''each 384'' and ''115,200 minimum'' overstate ''up to 384''; ''dense BF16'' not
+      stated. Correction: Q4-2-026-c1. It bears on: conv.fu.share_new.T1k (Q4-P08, new, adopted; proposed 0.4|0.6|0.8, adopted
+      0.4|0.6|0.8); conv.fu.share_new.T2k (Q4-P09, new, adopted; proposed 0.35|0.5|0.7, adopted 0.35|0.5|0.7); conv.fu.share_new.T10k
+      (Q4-P10, new, adopted; proposed 0.26|0.35|0.5, adopted 0.26|0.35|0.5). The handoff''s values are kept (Quinn''s decision
+      10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light
+      of the correction?'
+  - title: 'C.1: Q4-2-047 corrected by the census (minor error) (value; source description); bears on conv.use_share_scattered'
+    text: 'The correction changes what the claim states (quantity corrected; source title corrected). Finding: 10jqka: ''据中国信息通信研究院数据显示，2025年我国智能算力供应量约38亿卡时'';
+      ChinaTalk: ''TMTPost estimates that in H1 2024 ... 1.7 billion card-hours''. Arithmetic right (433,790; 387,067; 19.7%;
+      8.7-14.5%), but inputs are uncited and the H1 2024 figure is TMTPost''s, not CAICT''s. Correction: Q4-2-047-c1. It bears
+      on: conv.use_share_scattered (Q4-P20, new, adopted; proposed 0.2|0.3|0.4, adopted 0.2|0.3|0.4). The handoff''s values
+      are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the
+      parameter change in the light of the correction?'
+  - title: 'C.1: Q4-3-001 corrected by the census (minor error) (value; quote); bears on conv.rho, conv.rho_phys'
+    text: 'The correction changes what the claim states (high 0.0259 -> 0.027; quantity corrected; derivation corrected; quote
+      en corrected). Finding: Table 5: ''Faulty GPU 148 30.1% | GPU HBM3 Memory 72 17.2% | GPU SRAM Memory 19 4.5% | GPU System
+      Processor 17 4.1% | ... GPU Thermal Interface + Sensor 6 1.4%''. Row has System Processor 6: five GPU rows sum to 262,
+      high = 262/16,384 x 91.25/54 = 0.0270, not 0.0259. Quote, low and central right. Correction: Q4-3-001-c1. It bears on:
+      conv.rho_phys (Q4-P13, new, adopted; proposed 0.0005|0.001|0.003, adopted 0.0005|0.001|0.003); conv.rho (Q4-P15, existing,
+      adopted; no values proposed, adopted 0.01|0.03|0.083). The handoff''s values are kept (Quinn''s decision 10 adopts the
+      handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q4-3-006 corrected by the census (minor error) (value); bears on conv.life_econ_q, conv.life_max_q, conv.rho'
+    text: 'The correction changes what the claim states (unit qualitative: Pascal/Volta families st..). Finding: Excerpt: ''在售:
+      ... GN10X (NVIDIA V100) ...; GN8 (NVIDIA P40) 广州、上海、北京、成都、重庆、中国香港、硅谷; GN6/GN6S (NVIDIA P4)''; 主售 GT4 (A100), GN10Xp (V100),
+      GN7 (T4). Listing claim and grade fit; but the unit''s ''~38-40 quarters'' contradicts the row''s own arithmetic (P4/P40
+      38, V100 35). Correction: Q4-3-006-c1. It bears on: conv.life_econ_q (Q4-P14, new, adopted; proposed 20|28|40, adopted
+      20|28|40); conv.rho (Q4-P15, existing, adopted; no values proposed, adopted 0.01|0.03|0.083); conv.life_max_q (Q4-P17,
+      keep, adopted; no values proposed, adopted 35|40|60). The handoff''s values are kept (Quinn''s decision 10 adopts the
+      handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q4-3-007 corrected by the census (major error) (value; quote; locator); bears on conv.life_econ_q, conv.rho'
+    text: 'The correction changes what the claim states (page_or_figure family list header -> family table at top of page (columns
+      ...; value text corrected; quantity corrected; item corrected; quote corrected; quote en corrected). Finding: The table
+      has three columns: ''GPU虚拟化型'' | ''GPU计算型'' | ''不推荐（如果以下规格售罄，建议使用前面的规格）''. gn6v, gn6e, gn6i (and gn7e/gn7i/gn7/gn7r) sit
+      in the GPU计算型 column; only gn7s is under 不推荐. The row''s tier claim, and its gloss ''use only if the above are sold out'',
+      misread flattened text. Listing on 2026-08-05 and gn5''s absence are right; A100 is not named on the page. Correction:
+      Q4-3-007-c1. It bears on: conv.life_econ_q (Q4-P14, new, adopted; proposed 20|28|40, adopted 20|28|40); conv.rho (Q4-P15,
+      existing, adopted; no values proposed, adopted 0.01|0.03|0.083). The handoff''s values are kept (Quinn''s decision 10
+      adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of
+      the correction?'
+  - title: 'C.1: Q4-3-026 corrected by the census (minor error) (value; source description); bears on conv.life_econ_q, conv.rho'
+    text: 'The correction changes what the claim states (unit qualitative: V100 instance family (ch..). Finding: Archive: ''主售：
+      计算加速型P2s ... 计算加速型P2vs 计算加速型P2s （主售） 计算加速型P2v 计算加速型P1'', but the page reads ''更新时间： 2026-09-21'', not 2026-04-14 (V100
+      age ~37 quarters, not ~35). Quote and the G1-only retired list are in the excerpt only. Correction: Q4-3-026-c1. It bears
+      on: conv.life_econ_q (Q4-P14, new, adopted; proposed 20|28|40, adopted 20|28|40); conv.rho (Q4-P15, existing, adopted;
+      no values proposed, adopted 0.01|0.03|0.083). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs
+      as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q4-3-032 corrected by the census (major error) (value); bears on conv.life_econ_q, conv.rho'
+    text: 'The correction changes what the claim states (low -0.049 -> -0.059). Finding: ''营业收入11,438.14 10,305.66 8,649.43
+      6,769.81 6,437.74 5,966.04''; operating-profit row verbatim. Central -0.032 and high -0.013 recompute, but the low -0.049
+      matches no rate: the steepest quarterly equivalent is -5.9% (2028-29), as the row''s own derivation says. Handoff Q4-P14
+      uses only the profit break-even. Correction: Q4-3-032-c1. It bears on: conv.life_econ_q (Q4-P14, new, adopted; proposed
+      20|28|40, adopted 20|28|40); conv.rho (Q4-P15, existing, adopted; no values proposed, adopted 0.01|0.03|0.083). The handoff''s
+      values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should
+      the parameter change in the light of the correction?'
+  - title: 'C.1: Q4-3-035 corrected by the census (minor error) (value); bears on conv.life_econ_q, conv.rho'
+    text: 'The correction changes what the claim states (unit chip age at SKU stop-sale, quarters a..). Finding: Snapshots:
+      20240524 lists gn5, sccgn6/6e, vgn6i/5i; 20250213 adds sccgn6ne and gn4; 20251014 adds ebmgn7vx and ebmgn6ia (quote present).
+      Windows correct. But unit_text gives M40 35-40 quarters; Nov 2015 to 24 May 2024-13 Feb 2025 is 34-37, as the row''s own
+      derivation says. Correction: Q4-3-035-c1. It bears on: conv.life_econ_q (Q4-P14, new, adopted; proposed 20|28|40, adopted
+      20|28|40); conv.rho (Q4-P15, existing, adopted; no values proposed, adopted 0.01|0.03|0.083). The handoff''s values are
+      kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter
+      change in the light of the correction?'
+  - title: 'C.1: Q4-3-039 corrected by the census (minor error) (value); bears on conv.life_econ_q, conv.rho'
+    text: 'The correction changes what the claim states (quantity corrected). Finding: p.75: ''2.服务器的折旧年限由 3 年变更为 7 年 ... 第三届董事会第二十二次会议
+      2024 年1 月1 日 ... 净利润 -2,559.96''; p.138: 净利润 -25,599,599.68. Server life 12 to 28 quarters is right. The net-profit effect
+      of the whole change (servers lengthened, assembly and test equipment shortened) is -2,559.96, not +2,559.96. Correction:
+      Q4-3-039-c1. It bears on: conv.life_econ_q (Q4-P14, new, adopted; proposed 20|28|40, adopted 20|28|40); conv.rho (Q4-P15,
+      existing, adopted; no values proposed, adopted 0.01|0.03|0.083). The handoff''s values are kept (Quinn''s decision 10
+      adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of
+      the correction?'
+  - title: 'C.1: Q4-4-042 corrected by the census (minor error) (value); bears on conv.chip_growth_q'
+    text: 'The correction changes what the claim states (derivation corrected). Finding: Quote verbatim; ''performance increased
+      by up to 17% in just 6 months on the same hardware''. 989/312 = 3.17 and ln(3.1)/10.5 = 10.8%/q check, but ln(2.22)/7
+      = 11.4%/q (12.1% compounded), not 11.9%/q (= ln(2.3)/7). Correction: Q4-4-042-c1. It bears on: conv.chip_growth_q (Q4-P18,
+      existing, adopted; proposed 0.03|0.1|0.2, adopted 0.03|0.1|0.2). The handoff''s values are kept (Quinn''s decision 10
+      adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of
+      the correction?'
+  - title: 'C.1: Q4-D-001 corrected by the census (minor error) (value); bears on conv.N_Z0_quarters, conv.N_Z0_quarters.in_china,
+      conv.fu.N_Z0_quarters.T10k, conv.fu.N_Z0_quarters.T1k, conv.fu.N_Z0_quarters.T2k, conv.fu.N_Z0_quarters.T2k.in_china,
+      conv.stock_growth_q'
+    text: 'The correction changes what the claim states (value text corrected; derivation corrected). Finding: Reproduced: P50
+      2.30/2.91/4.15/4.66M, central sums 2.14/2.71M, shares 61/27/12%, vintages. But offshore high 1.37 + 5/12 x 1.3 = 1.91M,
+      not 2.34M; with 1.91 the all-in P50 is 6.18M, not 6.32M. Correction: Q4-D-001-c1. It bears on: conv.N_Z0_quarters (Q4-P02,
+      existing, adopted; proposed 9|16|28, adopted 9|16|28); conv.N_Z0_quarters.in_china (Q4-P03, new, deferred; proposed 7|12|22);
+      conv.fu.N_Z0_quarters.T2k (Q4-P04, new, adopted; proposed 5|10|20, adopted 5|10|20); conv.fu.N_Z0_quarters.T1k (Q4-P05,
+      new, adopted; proposed 6|11|22, adopted 6|11|22); conv.fu.N_Z0_quarters.T10k (Q4-P06, new, adopted; proposed 4|8|15, adopted
+      4|8|15); conv.fu.N_Z0_quarters.T2k.in_china (Q4-P07, new, deferred; proposed 3|6|13); conv.stock_growth_q (Q4-P12, existing,
+      adopted; proposed 0.12|0.17|0.24, adopted 0.12|0.17|0.24). The handoff''s values are kept (Quinn''s decision 10 adopts
+      the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q4-D-005 corrected by the census (minor error) (value); bears on conv.chip_growth_q'
+    text: 'The correction changes what the claim states (value text corrected). Finding: Summary rows: per package ''0.03 /
+      0.10 / 0.19 per quarter''; per die / per wafer ''0.00 / 0.05 / 0.09 per quarter''. The row gives per die 0.04 (high 0.08
+      in its legacy fields). Q4-P18 uses 0.05, so no range is affected. Correction: Q4-D-005-c1. It bears on: conv.chip_growth_q
+      (Q4-P18, existing, adopted; proposed 0.03|0.1|0.2, adopted 0.03|0.1|0.2). The handoff''s values are kept (Quinn''s decision
+      10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light
+      of the correction?'
+  - title: 'C.1: Q5-R1-003 corrected by the census (minor error) (value); bears on concession.q, fold.prob, fold.prob.HSUB,
+      fold.q, fold.q_fast'
+    text: 'The correction changes what the claim states (quantity corrected). Finding: ''On June 7, 2018, the US Department
+      of Commerce announced...'' is verbatim and the date is right. But the article says ZTE ''remains subject to the existing
+      restrictions until certain steps are taken'': no limited authorisations granted at once. Correction: Q5-R1-003-c1. It
+      bears on: fold.prob (Q5-P01, existing, adopted; proposed 0.2|0.45|0.8, adopted 0.2|0.45|0.8); fold.prob.HSUB (Q5-P02,
+      new, adopted; proposed 0.25|0.5|0.85, adopted 0.25|0.5|0.85); fold.q (Q5-P03, existing, adopted; no values proposed, adopted
+      0.25|0.5|2); fold.q_fast (Q5-P04, new, adopted; proposed 0.15|0.4|0.75, adopted 0.15|0.4|0.75); concession.q (Q5-P35,
+      existing, adopted; proposed 0.25|1|6, adopted 0.25|1|6). The handoff''s values are kept (Quinn''s decision 10 adopts the
+      handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q5-R1-010 corrected by the census (minor error) (value); bears on concession.q, fold.prob, fold.prob.HSUB,
+      fold.q, fold.q_fast'
+    text: 'The correction changes what the claim states (quantity corrected). Finding: "will be effective through February 16,
+      2020. The extension does not make any changes to the scope"; Aug 2019: "extended through November 18". Dates match, but
+      the Aug 2019 revision also widened scope ("BIS expanded the current authorization ... ''personal consumer electronic devices''",
+      plus CPE), so "narrowed not widened" overstates; the 2020 dates are not in this source. Correction: Q5-R1-010-c1. It bears
+      on: fold.prob (Q5-P01, existing, adopted; proposed 0.2|0.45|0.8, adopted 0.2|0.45|0.8); fold.prob.HSUB (Q5-P02, new, adopted;
+      proposed 0.25|0.5|0.85, adopted 0.25|0.5|0.85); fold.q (Q5-P03, existing, adopted; no values proposed, adopted 0.25|0.5|2);
+      fold.q_fast (Q5-P04, new, adopted; proposed 0.15|0.4|0.75, adopted 0.15|0.4|0.75); concession.q (Q5-P35, existing, adopted;
+      proposed 0.25|1|6, adopted 0.25|1|6). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written)
+      and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q5-R1-013 corrected by the census (minor error) (value); bears on concession.q, fold.prob, fold.prob.HSUB,
+      fold.q, fold.q_fast'
+    text: 'The correction changes what the claim states (value text corrected; quantity corrected). Finding: Key Points: ''Nvidia
+      says it''s getting the green light from the U.S. government to apply for an export license for H20 chips.'' Byline Jul
+      15, 2025. Quote exact, but the article never dates the announcement: the 2025-07-14 value is from recall. Source supports
+      2025-07-15 (one day; immaterial). Correction: Q5-R1-013-c1. It bears on: fold.prob (Q5-P01, existing, adopted; proposed
+      0.2|0.45|0.8, adopted 0.2|0.45|0.8); fold.prob.HSUB (Q5-P02, new, adopted; proposed 0.25|0.5|0.85, adopted 0.25|0.5|0.85);
+      fold.q (Q5-P03, existing, adopted; no values proposed, adopted 0.25|0.5|2); fold.q_fast (Q5-P04, new, adopted; proposed
+      0.15|0.4|0.75, adopted 0.15|0.4|0.75); concession.q (Q5-P35, existing, adopted; proposed 0.25|1|6, adopted 0.25|1|6).
+      The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to
+      the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q5-R1-029 corrected by the census (minor error) (value); bears on concession.q, fold.q, fold.q_fast'
+    text: 'The correction changes what the claim states (low 8 -> ''''; high 2020 -> ''''). Finding: "Director Ratcliffe''s
+      August memorandum delayed its policy effects. Today, Director Ratcliffe issued another memorandum signed September 29,
+      2020, that extends the DOD''s waiver through September 30, 2022." Supports 2020-08 and the rest of the claim, but low
+      8.0 and high 2020.0 are a parse of "2020-08": the research table had no range. Correction: Q5-R1-029-c1. It bears on:
+      fold.q (Q5-P03, existing, adopted; no values proposed, adopted 0.25|0.5|2); fold.q_fast (Q5-P04, new, adopted; proposed
+      0.15|0.4|0.75, adopted 0.15|0.4|0.75); concession.q (Q5-P35, existing, adopted; proposed 0.25|1|6, adopted 0.25|1|6).
+      The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to
+      the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q5-R1-038 corrected by the census (minor error) (value); bears on concession.q, fold.prob, fold.prob.HSUB,
+      fold.q, fold.q_fast'
+    text: 'The correction changes what the claim states (low 10 -> ''''; high 2025 -> ''''). Finding: ''The US has not posted
+      any additions to its Entity List since October''; ''Since late 2025, Jeffrey Kessler ... has sought to avoid listing Chinese
+      parties''. Quote and the month (October 2025) check. But low 10 and high 2025 parse ''2025-10'' as a range; the source
+      and research/Q5/claims.csv give one month. Correction: Q5-R1-038-c1. It bears on: fold.prob (Q5-P01, existing, adopted;
+      proposed 0.2|0.45|0.8, adopted 0.2|0.45|0.8); fold.prob.HSUB (Q5-P02, new, adopted; proposed 0.25|0.5|0.85, adopted 0.25|0.5|0.85);
+      fold.q (Q5-P03, existing, adopted; no values proposed, adopted 0.25|0.5|2); fold.q_fast (Q5-P04, new, adopted; proposed
+      0.15|0.4|0.75, adopted 0.15|0.4|0.75); concession.q (Q5-P35, existing, adopted; proposed 0.25|1|6, adopted 0.25|1|6).
+      The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to
+      the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q5-R1-044 corrected by the census (minor error) (value); bears on allyfold.NL.follow_lag_q, allyfold.NL.follow_prob,
+      allyfold.NL.solo_after_us_q, allyfold.NL.solo_prob, allyfold.NL.solo_prob_fold, allyfold.NL.solo_prob_fold.sens'
+    text: 'The correction changes what the claim states (value text corrected). Finding: ''Just Auto GlobalData November 21,
+      2025 ... Dutch Ministry of Economic Affairs has suspended the use of the Goods Availability Act at Nexperia''. Quote and
+      the other facts are verbatim, but the article gives no date for the suspension: 19 Nov 2025 is not in this source, which
+      supports only ''on or before 21 Nov''. Correction: Q5-R1-044-c1. It bears on: allyfold.NL.follow_prob (Q5-P26, keep, adopted;
+      proposed 0.15|0.5|0.9, adopted 0.15|0.5|0.9); allyfold.NL.follow_lag_q (Q5-P27, keep, adopted; proposed 0.1|0.5|3, adopted
+      0.1|0.5|3); allyfold.NL.solo_prob (Q5-P29, keep, adopted; proposed 0.02|0.1|0.35, adopted 0.02|0.1|0.35); allyfold.NL.solo_prob_fold
+      (Q5-P31, keep, adopted; proposed 0.2|0.55|0.9, adopted 0.2|0.55|0.9); allyfold.NL.solo_after_us_q (Q5-P32, keep, adopted;
+      proposed 0.05|0.1|1, adopted 0.05|0.1|1); allyfold.NL.solo_prob_fold.sens (its derivation reads Q5-R1-044). The handoff''s
+      values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should
+      the parameter change in the light of the correction?'
+  - title: 'C.1: Q5-R2-031 corrected by the census (minor error) (value; quote; locator); bears on fold.cert_extra_q, fold.cert_extra_q.HSUB'
+    text: 'The correction changes what the claim states (page_or_figure sec). Finding: 60 days is right, and Amdt 1 (p.10 l.19-21)
+      does strike the concurrence; the quote is the ANS text before that strike. But sec. 6(11): ''the term "Secretary" means
+      the Secretary of Commerce, in coordination with Secretary of State, Secretary of Defense, and Secretary of Energy''. As
+      amended, the waiver is not Commerce ''alone''. Correction: Q5-R2-031-c1. It bears on: fold.cert_extra_q (Q5-P21, existing,
+      adopted; no values proposed, adopted 0|1|4); fold.cert_extra_q.HSUB (Q5-P23, new, adopted; proposed 0|0.66|4, adopted
+      0|0.66|4). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation
+      to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q5-R3-001 corrected by the census (minor error) (value); bears on fold.prob, fold.prob.HSUB'
+    text: 'The correction changes what the claim states (value 0.0155 -> 0.031; unit probability (last pre-close daily pri..).
+      Finding: Rules text is verbatim in the payload (the automatic check missed it); id 2169753, outcomePrices ["0","1"], closedTime
+      2026-05-23T06:14:24Z, volume 39,093.64. CLOB matches all eleven listed values, but they are 00:00 UTC samples; the next
+      one (23 May 00:00 UTC = 22 May 20:00 ET, inside the window) is 0.031, the last pre-close price. Low and high hold. Correction:
+      Q5-R3-001-c1. It bears on: fold.prob (Q5-P01, existing, adopted; proposed 0.2|0.45|0.8, adopted 0.2|0.45|0.8); fold.prob.HSUB
+      (Q5-P02, new, adopted; proposed 0.25|0.5|0.85, adopted 0.25|0.5|0.85). The handoff''s values are kept (Quinn''s decision
+      10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light
+      of the correction?'
+  - title: 'C.1: Q5-R3-027 corrected by the census (minor error) (value); bears on fold.prob, fold.prob.HSUB'
+    text: 'The correction changes what the claim states (value 54 -> 48; unit filings (2026 Q1-Q2 LD-2) naming MATC..). Finding:
+      AMAT Q2 2026 expenses 680000.00, description verbatim; 54 filings, 34 clients per excerpt. But Cure SMA (3) cite the ''ABLE
+      MATCH Act'', McGraw Hill (2) and LinkedIn (1) H.R. 8183 ''MATCH Act of 2026'': about 48 name H.R. 8170. Correction: Q5-R3-027-c1.
+      It bears on: fold.prob (Q5-P01, existing, adopted; proposed 0.2|0.45|0.8, adopted 0.2|0.45|0.8); fold.prob.HSUB (Q5-P02,
+      new, adopted; proposed 0.25|0.5|0.85, adopted 0.25|0.5|0.85). The handoff''s values are kept (Quinn''s decision 10 adopts
+      the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q6-2-025 corrected by the census (minor error) (value); bears on concession.licensed_add, concession.licensed_add_ration'
+    text: 'The correction changes what the claim states (quantity corrected). Finding: ''国家互联网信息办公室于 2025 年 7 月 31 日约谈了英伟达公司，要求英伟达公司就对华销售的
+      H20 算力芯片漏洞后门安全风险问题进行说明并提交相关证明材料''. Verbatim; date and grade B right. But the row''s ''Two weeks before the US H20 licences
+      were issued (8 Aug 2025)'': 31 Jul to 8 Aug is 8 days. Correction: Q6-2-025-c1. It bears on: concession.licensed_add_ration
+      (Q6-P22, existing, adopted; proposed 0|0.02|0.07, adopted 0|0.02|0.07); concession.licensed_add (Q6-P23, existing, adopted;
+      proposed 0|0.02|0.07, adopted 0|0.02|0.07). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as
+      written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q6-2-039 corrected by the census (major error) (value); bears on nonfab.licensed.share_fill'
+    text: 'The correction changes what the claim states (high 12.6 -> 10.5). Finding: Excerpt: ''The BIS rule caps exports at
+      approximately 850,000 H200-equivalent chips''. 850/(0.55x300) = 5.2 and 850/(0.825x300) = 3.4 match. At the named low
+      of 0.27, 850/81 = 10.5, not 12.6. 12.6 uses 0.225, which no named input gives. Correction: Q6-2-039-c1. It bears on: nonfab.licensed.share_fill
+      (Q6-P12, existing, adopted; proposed 0.1|0.4|0.83, adopted 0.1|0.4|0.83). The handoff''s values are kept (Quinn''s decision
+      10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light
+      of the correction?'
+  - title: 'C.1: Q6-2-040 corrected by the census (minor error) (value; quote); bears on nonfab.licensed.fill_prob'
+    text: 'The correction changes what the claim states (value 0.12 -> 0.15; quote corrected). Finding: Derivation as written:
+      0.75 x 0.2 = 0.15, but the row''s central is 0.12 (no step lowers it). Yahoo quotes the 10-K: ''As of the end of fiscal
+      year 2026, we were effectively foreclosed from competing in China''s data center computing/compute market''; the row has
+      ''We are''. Correction: Q6-2-040-c1. It bears on: nonfab.licensed.fill_prob (Q6-P10, existing, adopted; proposed 0.03|0.12|0.3,
+      adopted 0.03|0.12|0.3). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves
+      the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q6-3-011 corrected by the census (minor error) (value); bears on nonfab.smuggled.share'
+    text: 'The correction changes what the claim states (derivation corrected). Finding: Chart ''Estimated AI compute smuggled
+      into China each quarter'': 28k, 36k, 43k, 52k (2024); 70k, 131k, 117k, 96k (2025). Value, quote and the sum 414k check.
+      Derivation slip: 96/131 = 0.73 over two quarters is ln(0.73)/2 = -0.16 a quarter, not -0.08. Correction: Q6-3-011-c1.
+      It bears on: nonfab.smuggled.share (Q6-P17, existing, adopted; proposed 0.1|0.3|0.8, adopted 0.1|0.3|0.8). The handoff''s
+      values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should
+      the parameter change in the light of the correction?'
+  - title: 'C.1: Q6-3-030 corrected by the census (minor error) (value); bears on nonfab.smuggled.fu_share.T10k, nonfab.smuggled.fu_share.T1k,
+      nonfab.smuggled.fu_share.T2k, nonfab.smuggled.growth_q, nonfab.smuggled.growth_q_near, nonfab.smuggled.reach, nonfab.smuggled.share'
+    text: 'The correction changes what the claim states (quantity corrected). Finding: ''agree to sell 130 servers''; ''a second
+      transaction involving 64 servers''; ''a third transaction involving another 64 servers, eight were shipped ... The remaining
+      56 were seized''. 56 seized, 74 delivered (2+64+8) and 2+64+64 = 130 handled are right, but ''ordered 130 + 64'' in the
+      quantity misstates the transactions. Correction: Q6-3-030-c1. It bears on: nonfab.smuggled.fu_share.T1k (Q4-P27, new,
+      adopted; proposed 0.25|0.5|0.75, adopted 0.25|0.5|0.75); nonfab.smuggled.fu_share.T2k (Q4-P28, new, adopted; proposed
+      0.2|0.4|0.65, adopted 0.2|0.4|0.65); nonfab.smuggled.fu_share.T10k (Q4-P29, new, adopted; proposed 0.05|0.15|0.35, adopted
+      0.05|0.15|0.35); nonfab.smuggled.share (Q6-P17, existing, adopted; proposed 0.1|0.3|0.8, adopted 0.1|0.3|0.8); nonfab.smuggled.growth_q
+      (Q6-P18, existing, adopted; no values proposed, adopted -0.08|0|0.08); nonfab.smuggled.growth_q_near (Q6-P19, new, adopted;
+      proposed -0.1|-0.02|0.06, adopted -0.1|-0.02|0.06); nonfab.smuggled.reach (Q6-P21, existing, adopted; proposed 0.15|0.3|0.55,
+      adopted 0.15|0.3|0.55). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves
+      the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q7-A-100 corrected by the census (minor error) (value; quote); bears on hbm.headroom'
+    text: 'The correction changes what the claim states (unit kwspm (packaging wafers/month, report..). Finding: All figures
+      and the quoted sentences are in the article; 7.736bn/(30,000x12) = RMB 21,489. But the article never names Bloomberg (it
+      cites ''上海政府公布的官方文件'' and the trading-centre notice), and the quote drops the financing paragraph (108亿) without an ellipsis.
+      Correction: Q7-A-100-c1. It bears on: hbm.headroom (Q7-P26, keep, adopted; proposed 0.15|0.6|1.6, adopted 0.15|0.6|1.6).
+      The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to
+      the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q7-C-099 corrected by the census (minor error) (value); bears on hbm_thin.alpha_tool'
+    text: 'The correction changes what the claim states (unit um TTV (vendor claim); >20 units cumu..). Finding: p.11: ''减薄装备是先进封装等工艺制造所需的超精密加工设备，可将堆叠晶圆厚度减薄至5μm以下，总厚度偏差达到0.2微米以内''
+      describes thinning equipment generally; Hwatsing''s own claim (GH300) is sub-micron precision, ''industry-leading'' TTV.
+      Units >20, 2023/2025 dates correct. Correction: Q7-C-099-c1. It bears on: hbm_thin.alpha_tool (Q7-P35, existing, adopted;
+      proposed 0.6|0.85|1, adopted 0.6|0.85|1). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as
+      written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: B13-008 corrected by the census (minor error) (grade); bears on conv.use_share_scattered'
+    text: 'The correction changes the claim''s grade (B -> C), not its values. Finding: ''算力实际使用率约36.8%'' (CAICT, 2025); ''全国智算中心GPU平均利用率约30%''
+      (Inspur, 2026Q1); ''a utilization rate of 32%'' (TMTPost, H1 2024); ''around 20%-30%'' (Reuters). All inputs confirmed,
+      but they support only the 0.3 low end; the 0.55 central and 1.0 high are the memo''s unpublished compute-weighted inference
+      (memo: ''C for the compute-weighted figure''), so C, not B. Correction: B13-008-c1. It bears on: conv.use_share_scattered
+      (Q4-P20, new, adopted; proposed 0.2|0.3|0.4, adopted 0.2|0.3|0.4). The handoff''s values are kept (Quinn''s decision 10
+      adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of
+      the correction?'
+  - title: 'C.1: B13b_subsystems-012.2 corrected by the census (minor error) (grade; locator; source description); bears on
+      svc.scanner.immersion.recal'
+    text: 'The correction changes the claim''s grade (C -> D), not its values. Finding: CTS printed p.65 (not p.66): ''The immersion
+      hood ... must eliminate bubbles, escaped droplets, contamination, thermal non-uniformity, and wafer-edge defects, without
+      sacrificing throughput.'' Quote is there but bears on requirements, not on China''s recalibration share; 0.5/0.8/1.0 is
+      a judgement with no direct source: D, not C (one step). Correction: B13b_subsystems-012.2-c1. It bears on: svc.scanner.immersion.recal
+      (its derivation reads B13b_subsystems-012.2). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs
+      as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: B14_fabs-002.5 corrected by the census (major error) (grade; locator; source description); bears on fleet.logic.ai_use_share'
+    text: 'The correction changes the claim''s grade (B -> C), not its values. Finding: Tables 29/40 give scanner counts, not
+      an AI share. p.120: Epoch''s 30,000 HBM wafer starts by end-2026 of ~350,000 give ''advanced-node share for HBM is 9–17%''.
+      Central 0.09 and high 0.17 match; low 0.03 is nowhere in CTS. Correction: B14_fabs-002.5-c1. It bears on: fleet.logic.ai_use_share
+      (Q3-P05, keep, adopted; no values proposed, adopted 0.05|0.1|0.33). The handoff''s values are kept (Quinn''s decision
+      10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light
+      of the correction?'
+  - title: 'C.1: B14_fabs-003.5 corrected by the census (major error) (grade; locator; source description); bears on fleet.logic.ai_use_share'
+    text: 'The correction changes the claim''s grade (B -> C), not its values. Finding: Tables 29/40 give scanner counts only
+      (Beijing 8/10/15 matches the immersion columns). AI share is p.120: ''advanced-node share for HBM is 9–17%'' (Epoch, end-2026).
+      Central 0.09 and high 0.17 match; low 0.03 is nowhere in CTS. Correction: B14_fabs-003.5-c1. It bears on: fleet.logic.ai_use_share
+      (Q3-P05, keep, adopted; no values proposed, adopted 0.05|0.1|0.33). The handoff''s values are kept (Quinn''s decision
+      10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light
+      of the correction?'
+  - title: 'C.1: B15-010 corrected by the census (minor error) (grade); bears on realloc.parts.reach.etch'
+    text: 'The correction changes the claim''s grade (C -> D), not its values. Finding: Source field: ''Own reasoning; Lam FY2026
+      10-K ... (third-party and domestic spare-part makers in China); CSIS''. Neither bears on cross-generation part compatibility;
+      the 0.05/0.3/0.7 is a judgement with no direct source: D, not C. Correction: B15-010-c1. It bears on: realloc.parts.reach.etch
+      (its derivation reads B15-010). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and
+      C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: B15-015 corrected by the C.1 consistency review (grade); bears on realloc.service.lag_q'
+    text: 'The correction changes the claim''s grade (C -> D), not its values. Finding: FT mirror reports third-party on-site
+      engineering on NXT:1980i tools but says nothing on how fast engineers can be redeployed. 0/1/3 quarters is labelled own
+      reasoning; C is at the weak end but acceptable for a labelled inference. Correction: B15-015-c1. It bears on: realloc.service.lag_q
+      (its derivation reads B15-015). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and
+      C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: B15-027 corrected by the C.1 consistency review (grade); bears on realloc.consumables.lag_q'
+    text: 'The correction changes the claim''s grade (C -> D), not its values. Finding: B15.csv: source ''Own reasoning''; note
+      ''Allocation is an order book decision. One quarter if requalification of a different lot or grade is needed.'' Values
+      0/0/1 quarters, 2026-10-13, C transcribed exactly. Nothing to check the value against; judgement with no direct source:
+      the scale gives D, one step below C. Correction: B15-027-c1. It bears on: realloc.consumables.lag_q (its derivation reads
+      B15-027). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation
+      to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: B15-035 corrected by the C.1 consistency review (grade); bears on realloc.parts.reach.hbm, realloc.tools.reach.b21.hbm_bond,
+      realloc.tools.reach.b21.hbm_depo, realloc.tools.reach.b21.hbm_metro, realloc.tools.reach.b21.hbm_thin, realloc.tools.reach.b21.hbm_tsv'
+    text: 'The correction changes the claim''s grade (C -> D), not its values. Finding: B15.md s6: ''HBM back-end tools... Mature
+      logic and power fabs barely use them. Partial pools at CIS makers, YMTC (wafer-level hybrid bonding) and packaging houses...
+      | C, reasoning''. Values 0/0.1/0.4 transcribed exactly. No source given for the share; judgement with no direct source:
+      the scale gives D. Correction: B15-035-c1. It bears on: realloc.tools.reach.b21.hbm_bond (Q7-P53, existing, adopted; proposed
+      0|0.15|0.5, adopted 0|0.15|0.5); realloc.tools.reach.b21.hbm_thin (Q7-P54, existing, adopted; proposed 0.05|0.2|0.5, adopted
+      0.05|0.2|0.5); realloc.tools.reach.b21.hbm_metro (Q7-P55, existing, adopted; proposed 0.05|0.2|0.5, adopted 0.05|0.2|0.5);
+      realloc.tools.reach.b21.hbm_tsv (Q7-P56, existing, adopted; proposed 0|0.1|0.4, adopted 0|0.1|0.4); realloc.tools.reach.b21.hbm_depo
+      (Q7-P57, existing, adopted; proposed 0|0.1|0.4, adopted 0|0.1|0.4); realloc.parts.reach.hbm (its derivation reads B15-035).
+      The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to
+      the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: B21-024 corrected by the C.1 consistency review (grade); bears on hbm.metro.share_jp'
+    text: 'The correction changes the claim''s grade (C -> D), not its values. Finding: B21.csv: source ''Lasertec, Toray Engineering,
+      Hitachi High-Tech (recall)'', no note. Values 0.03/0.1/0.25 transcribed exactly; the six metrology centrals sum to 1.
+      A share set from recall has no direct source; the scale gives D, one step below the C given. Correction: B21-024-c1. It
+      bears on: hbm.metro.share_jp (Q7-P20, existing, adopted; proposed 0.05|0.1|0.2, adopted 0.05|0.1|0.2). The handoff''s
+      values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should
+      the parameter change in the light of the correction?'
+  - title: 'C.1: B9-001 corrected by the census (minor error) (grade); bears on conv.chip_growth_q'
+    text: 'The correction changes the claim''s grade (B -> C), not its values. Finding: Goldman (Deep News, 26 Sep): ''domestic
+      AI chip shipments will grow from 1.1 million units in 2025 to 2.4 million units in 2026, 4.8 million units in 2027, and
+      reach 11 million units by 2030''. Those are units, not per-chip growth. 0.01/0.07/0.13 is chip_growth.md''s own product
+      of components: an inference, C rather than B. Correction: B9-001-c1. It bears on: conv.chip_growth_q (Q4-P18, existing,
+      adopted; proposed 0.03|0.1|0.2, adopted 0.03|0.1|0.2). The handoff''s values are kept (Quinn''s decision 10 adopts the
+      handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: B9b-001 corrected by the census (minor error) (grade); bears on nonfab.licensed.cap'
+    text: 'The correction changes the claim''s grade (B -> C), not its values. Finding: 10-Q: H200 sales "restricted by the
+      PRC government", shipments "less than 1% of Data Center revenue"; TNW/FT: ByteDance and Tencent "each received about 10,000";
+      Introl: cap "approximately 850,000 H200-equivalent". Inputs check, but 0.07 and 0.75 divide by a fab output the row does
+      not give (about 285k a quarter implied): a derivation, C fits, one step below B. Correction: B9b-001-c1. It bears on:
+      nonfab.licensed.cap (Q6-P13, new, adopted; proposed 0.4|0.85|1, adopted 0.4|0.85|1). The handoff''s values are kept (Quinn''s
+      decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in
+      the light of the correction?'
+  - title: 'C.1: B9b-002 corrected by the census (minor error) (grade); bears on nonfab.licensed.growth_q'
+    text: 'The correction changes the claim''s grade (C -> D), not its values. Finding: Source field: ''No source. Own reasoning:
+      low = Beijing''s domestic-sourcing policy; high = cap of 0.9M H100e a year reached over 16 quarters''. A judgement with
+      no direct source is D on the project scale, not C. Correction: B9b-002-c1. It bears on: nonfab.licensed.growth_q (its
+      derivation reads B9b-002). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1
+      leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: W1-120 corrected by the census (minor error) (grade); bears on svc.scanner_q1.loop_stop.overlay_mult'
+    text: 'The correction changes the claim''s grade (A -> B), not its values. Finding: Background: ''drives the system towards
+      a pre-defined baseline approximately each day''; description: ''on a regular basis (typically every few days)''. Quote
+      and date (granted 2015-02-03) check. A overstates: 2010 priority, approximate wording, and the 3-day top is the extractor''s
+      reading. B fits. Correction: W1-120-c1. It bears on: svc.scanner_q1.loop_stop.overlay_mult (Q1-P01, new, deferred; proposed
+      1.1||2.1). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation
+      to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: B18-001 corrected by the census (minor error) (locator; source description); bears on brick.possible'
+    text: 'The correction is to the claim''s quote, locator or source description only; its values are unchanged, so it gives
+      no reason by itself to change the parameter. Finding: CTS p.10: ''ASML has allegedly assured the Dutch government that
+      it can disable TSMC''s EUV systems if China were to invade Taiwan.[10]'', repeated p.50 [154]; both notes cite Bloomberg
+      21 May 2024. The Register: ''as part of a software update applied during maintenance, remotely force a shutdown''. Facts
+      hold, but the CTS pages are 10 and 50, not 11 and 51. Judgement range; C fits. Correction: B18-001-c1. It bears on: brick.possible
+      (its derivation reads B18-001). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and
+      C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: B20-004 corrected by the census (minor error) (locator; source description); bears on fleet.etch.ai_fab_share'
+    text: 'The correction is to the claim''s quote, locator or source description only; its values are unchanged, so it gives
+      no reason by itself to change the parameter. Finding: CTS p.32 (cited as p.33): ''At SMIC, limited access to advanced
+      deposition, etch, and DUVi systems has constrained expansion of 7nm capacity''. CSIS: enough DUV ''to produce 85,000 FinFET
+      wafers per month''; bottleneck ''not lithography but rather U.S. tools for etching, deposition''. Values match; page off
+      by one (SN2 diversion is on p.42). Correction: B20-004-c1. It bears on: fleet.etch.ai_fab_share (Q3-P02, existing, adopted;
+      proposed 0.12|0.3|0.43, adopted 0.12|0.3|0.43). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs
+      as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: B21-015 corrected by the census (minor error) (source description); bears on hbm.bond.share_kr'
+    text: 'The correction is to the claim''s quote, locator or source description only; its values are unchanged, so it gives
+      no reason by itself to change the parameter. Finding: Asia Economy: ''중국발 수요도 견조한 것으로 파악되며, 신규 TC 본더 수출이 국내 판매를 넘어선 것으로
+      추정'' (China demand robust; total new TC bonder exports exceeded domestic sales), not exports to China. Hana ''70% 이상(HBM3E용
+      점유율 90%)'' matches. Customs KOR 13.7% ($118.8M, 2024), 13.3% ($135.6M, 2025). Correction: B21-015-c1. It bears on: hbm.bond.share_kr
+      (Q7-P09, new, adopted; proposed 0.1|0.4|0.85, adopted 0.1|0.4|0.85). The handoff''s values are kept (Quinn''s decision
+      10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light
+      of the correction?'
+  - title: 'C.1: B21-019 corrected by the census (minor error) (source description); bears on hbm.bond.share_us'
+    text: 'The correction is to the claim''s quote, locator or source description only; its values are unchanged, so it gives
+      no reason by itself to change the parameter. Finding: US share of China''s 84864029 imports by value: 7.9% (2023, $70.9m),
+      4.5% (2024, $39.2m), 0.9% (2025, $8.9m), not ''USA 5-8%''. The range 0/0.03/0.1 and grade C still hold (B21.md: ''The
+      US share of bonders is about 0.03 (K&S)''). Correction: B21-019-c1. It bears on: hbm.bond.share_us (Q7-P12, existing,
+      adopted; proposed 0|0.1|0.3, adopted 0|0.1|0.3). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs
+      as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q3-D-087 corrected by the census (minor error) (locator); bears on realloc.tools.lag_q'
+    text: 'The correction is to the claim''s quote, locator or source description only; its values are unchanged, so it gives
+      no reason by itself to change the parameter. Finding: PDF p. 235 table (2025H1 / 2024 / 2023 / 2022): 平均发货周期 99.00 / 175.81
+      / 132.26 / 148.41; 安装调试及验收 96.53 / 169.49 / 190.17 / 174.59; 销售周期 189.50 / 323.66 / 301.76 / 322.71. Quote exact; values,
+      range 97 / 150 / 190 and grade fit. The passage is in the reply to question 6.1, item (四), not "question 4(4)". Correction:
+      Q3-D-087-c1. It bears on: realloc.tools.lag_q (Q3-P30, keep, adopted; no values proposed, adopted 1|3|8). The handoff''s
+      values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should
+      the parameter change in the light of the correction?'
+  - title: 'C.1: Q3-I-065 corrected by the census (minor error) (locator); bears on realloc.tools.lag_q, realloc.tools.lag_q.etch'
+    text: 'The correction is to the claim''s quote, locator or source description only; its values are unchanged, so it gives
+      no reason by itself to change the parameter. Finding: ''公司专用设备的平均验收周期一般为4-6个月，新客户拓展或新产品推广时发出的首台设备验收周期相对较长，一般为1-2年'' is
+      on PDF p.196, whose footer reads 1-1-195 (1-1-196 is PDF p.197). Values (4-24 months), dates and grade A fit. Correction:
+      Q3-I-065-c1. It bears on: realloc.tools.lag_q (Q3-P30, keep, adopted; no values proposed, adopted 1|3|8); realloc.tools.lag_q.etch
+      (Q3-P31, existing, adopted; proposed 1|2|8, adopted 1|2|8). The handoff''s values are kept (Quinn''s decision 10 adopts
+      the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q4-2-043 corrected by the census (minor error) (locator); bears on conv.fu.share_new.T10k, conv.fu.share_new.T1k,
+      conv.fu.share_new.T2k'
+    text: 'The correction is to the claim''s quote, locator or source description only; its values are unchanged, so it gives
+      no reason by itself to change the parameter. Finding: Quote verbatim: ''...打造四个全国产化万卡智算集群...“自有+接入”智算总规模超118.8EFLOPS''.
+      Lingang cluster opened 2024-03-22; article dated 2026-09-16. But the quote is in the 5th body paragraph, not the 3rd.
+      The derivation checks: 40,000 x 0.3 PFLOPS = 12 EFLOPS, about 10%. Correction: Q4-2-043-c1. It bears on: conv.fu.share_new.T1k
+      (Q4-P08, new, adopted; proposed 0.4|0.6|0.8, adopted 0.4|0.6|0.8); conv.fu.share_new.T2k (Q4-P09, new, adopted; proposed
+      0.35|0.5|0.7, adopted 0.35|0.5|0.7); conv.fu.share_new.T10k (Q4-P10, new, adopted; proposed 0.26|0.35|0.5, adopted 0.26|0.35|0.5).
+      The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the derivation to
+      the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q4-3-036 corrected by the census (minor error) (locator; source description); bears on conv.rho, conv.rho_phys'
+    text: 'The correction is to the claim''s quote, locator or source description only; its values are unchanged, so it gives
+      no reason by itself to change the parameter. Finding: Sec 4.1, finding (i): ''the per GPU MTBE is 3.2× lower on H100 GPUs
+      at 88,768 hours versus 283,271 hours for A100 GPUs''. Quote, figures and 2,184 h arithmetic check. Locator is Sec 4.1,
+      not Sec 5. Data run Oct 2022 to Mar 2025 (A100) and Oct 2024 to Mar 2025 (H100, 146 days), not ''to about 2024''. Correction:
+      Q4-3-036-c1. It bears on: conv.rho_phys (Q4-P13, new, adopted; proposed 0.0005|0.001|0.003, adopted 0.0005|0.001|0.003);
+      conv.rho (Q4-P15, existing, adopted; no values proposed, adopted 0.01|0.03|0.083). The handoff''s values are kept (Quinn''s
+      decision 10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in
+      the light of the correction?'
+  - title: 'C.1: Q4-4-016 corrected by the census (minor error) (quote); bears on conv.chip_growth_q'
+    text: 'The correction is to the claim''s quote, locator or source description only; its values are unchanged, so it gives
+      no reason by itself to change the parameter. Finding: Spec table, columns A100 80GB PCIe / SXM: ''BFLOAT16 Tensor Core
+      312 TFLOPS | 624 TFLOPS*'', ''INT8 Tensor Core 624 TOPS | 1248 TOPS*'', ''GPU Memory Bandwidth 1,935 GB/s 2,039 GB/s'',
+      ''Max Thermal Design Power (TDP) 300W 400W''. SXM values right; the quote abbreviates the TDP label and adds ''|'' between
+      columns. Correction: Q4-4-016-c1. It bears on: conv.chip_growth_q (Q4-P18, existing, adopted; proposed 0.03|0.1|0.2, adopted
+      0.03|0.1|0.2). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written) and C.1 leaves the
+      derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q5-R2-039 corrected by the census (minor error) (locator); bears on concession.relief_goods, concession.relief_goods.HSUB,
+      fold.relief_goods, fold.relief_goods.HSUB'
+    text: 'The correction is to the claim''s quote, locator or source description only; its values are unchanged, so it gives
+      no reason by itself to change the parameter. Finding: The ANS 6(9)(A)(ii) reads ''sold by the global market leader'',
+      but Amdt 1 says: ''Page 20, line 18, strike "global market leader" and insert "United States and allied supplier countries"''
+      (likewise p.3 l.19). The quote, under an ''as amended'' locator, is the pre-amendment text. The claim (agency determination;
+      floor ''at a minimum'') stands. Correction: Q5-R2-039-c1. It bears on: fold.relief_goods (Q5-P10, existing, adopted; no
+      values proposed, adopted 0.2|0.6|1.0); fold.relief_goods.HSUB (Q5-P14, new, adopted; proposed 0.05|0.3|0.75, adopted 0.05|0.3|0.75);
+      concession.relief_goods (Q5-P36, existing, adopted; no values proposed, adopted 0|0.3|1); concession.relief_goods.HSUB
+      (Q5-P40, new, adopted; proposed 0.05|0.3|0.75, adopted 0.05|0.3|0.75). The handoff''s values are kept (Quinn''s decision
+      10 adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light
+      of the correction?'
+  - title: 'C.1: Q6-1-009 corrected by the census (minor error) (quote); bears on nonfab.rented.share'
+    text: 'The correction is to the claim''s quote, locator or source description only; its values are unchanged, so it gives
+      no reason by itself to change the parameter. Finding: Values match: 34,400 H100; 97,870 and 217,467 B300; 583,836.8 H100e;
+      473 MW; timeline 662 MW. But the archived Owner field on all three rows is ''ByteDance #likely, Oracle #likely''; the
+      quote drops Oracle without an ellipsis. Correction: Q6-1-009-c1. It bears on: nonfab.rented.share (Q6-P01, existing, adopted;
+      proposed 0.25|0.55|1.1, adopted 0.25|0.55|1.1). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs
+      as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q6-1-010 corrected by the census (minor error) (quote); bears on nonfab.rented.share'
+    text: 'The correction is to the claim''s quote, locator or source description only; its values are unchanged, so it gives
+      no reason by itself to change the parameter. Finding: Values match: B300 36,179, 100,714, 145,475, 190,237; H100e 480,638.7;
+      421.69 MW; timeline 590 MW and H100e path. But the archived Owner field is ''ByteDance #likely, Oracle #likely'' on every
+      row; the quote gives ''ByteDance #likely'' only. Correction: Q6-1-010-c1. It bears on: nonfab.rented.share (Q6-P01, existing,
+      adopted; proposed 0.25|0.55|1.1, adopted 0.25|0.55|1.1). The handoff''s values are kept (Quinn''s decision 10 adopts the
+      handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  - title: 'C.1: Q6-1-038 corrected by the census (minor error) (quote); bears on nonfab.rented.termination_yr'
+    text: 'The correction is to the claim''s quote, locator or source description only; its values are unchanged, so it gives
+      no reason by itself to change the parameter. Finding: The quote is present but concerns export rules, not the value. The
+      value rests on: ''ByteDance brought in nearly 75% of Nscale''s 2025 sales, the UK cloud firm''s filings showed.'' Value,
+      unit and date are supported; the quote should be that sentence. Correction: Q6-1-038-c1. It bears on: nonfab.rented.termination_yr
+      (Q6-P25, new, adopted; proposed 0|0.03|0.15, adopted 0|0.03|0.15). The handoff''s values are kept (Quinn''s decision 10
+      adopts the handoffs as written) and C.1 leaves the derivation to the block. Should the parameter change in the light of
+      the correction?'
+  - title: 'C.1: Q7-C-132 corrected by the census (minor error) (quote); bears on hbm_bond.alpha_tool'
+    text: 'The correction is to the claim''s quote, locator or source description only; its values are unchanged, so it gives
+      no reason by itself to change the parameter. Finding: The page (2025-03-28) reads ''...异质整合 2D、2.5D 及 3D；  实时主动倾斜控制系统(Active
+      Tip Tilt)，可以精确调节脉冲热器的共面度；  精准力控...''. The quote drops the tip-tilt clause with no ellipsis. The specs (±1μm@3σ, 300N,
+      0.05N, 12-inch) match. Correction: Q7-C-132-c1. It bears on: hbm_bond.alpha_tool (Q7-P30, existing, adopted; proposed
+      0.3|0.6|0.9, adopted 0.3|0.6|0.9). The handoff''s values are kept (Quinn''s decision 10 adopts the handoffs as written)
+      and C.1 leaves the derivation to the block. Should the parameter change in the light of the correction?'
+  # END C.1
+  - title: The common factor in the value-of-information ranking.
+    text: >-
+      The copula group china_soften moves China's response parameters together through one factor; each member's draws correlate about
+      0.65 with it, so a member's own EVPPI includes the factor's signal, and below the top two the ranking (and the elicitation targets)
+      mostly reflects that factor. D.2 is met as written (the factor reported apart as structural, the group's signal attributed to its
+      members, only learnable quantities ranked). Rank instead on each member's value with the factor held fixed?
+  - title: Two primary filings to ingest.
+    text: >-
+      Zhenbao's and CXMT's replies to their exchanges' inquiries are cited in parameter notes (docs/history/SOURCING_LEADS.md lines 627
+      and 610) but have no evidence rows; ingested, they would be the nearest evidence for etch.sic_ring.delta_q and etch.alpha_tool.
+  - title: C.2's five errors.
+    text: >-
+      The fresh audit's five errors (two major: B3_episodes-010.2, B14-020) are recorded in validation/audit_phase7/; none is in a row
+      that feeds a parameter, and the prompt asks only for the rate, so they are not corrected. Correct them as superseding rows?
+  - title: E.1's full run on Linux.
+    text: >-
+      The full make reproduce in Docker (linux/arm64, colima's VM with 10 GiB on this 16 GiB Mac) stopped in the robustness step: the
+      VM's out-of-memory killer ended the model's process at 8.0 GB resident (2026-10-17 07:15 UTC). Before that its checks and its
+      headline step (all six slices) finished, and its log equals macOS's line for line. E.1 is met by the prompt's alternative (the
+      registered reduced-draw replications, the full run started and logged). Rerun the full pipeline on a Linux machine with 16 GB or
+      more, or accept it as it stands?
+  - title: Comparisons at a threshold across platforms.
+    text: >-
+      On Linux one draw in 1,000 falls on the other side of a comparison in ally_levers5.csv's share_at_least_the_other
+      (((mine >= theirs) & (mine > 1)), model/p5out.py; the same in model/p4out.py), moving four values at three slices by 0.001
+      (FIX-017's cause; within the tolerance). Compare with a tolerance (for example 1e-9 months) so that ties count the same on every
+      platform? It changes the model's code, so the canonical run (about five hours) and the replications would be redone.

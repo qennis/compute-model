@@ -1,0 +1,18 @@
+[
+ {
+  "param_id": "west.src.solar_storage.share",
+  "name": "west.src.solar_storage.share",
+  "current": "0.02|0.12|0.4",
+  "current_method": "judgement",
+  "action": "re-base",
+  "proposed_method": "judgement",
+  "function": "pipeline.derivations.methods:judgement",
+  "evidence_ids": "RWSR-101;RWSR-102;RWSR-103;RWSR-104;RWSR-105;RWSR-106;RWSR-107;RWSR-108;RWSR-109;RWSR-110;B11-049",
+  "args": "{\"value_low\": \"0.02\", \"value_central\": \"0.12\", \"value_high\": \"0.4\"}",
+  "proposed": "0.02|0.12|0.4",
+  "range_rule_basis": "No change of values. A narrowing to about 0.03|0.08|0.22 (the worker's reading) would rest on RWSR-108 (grade C, a count of announced projects with one assumed size) and B rows that measure neighbouring quantities (sites not MW, on-site generation only, batteries not data-centre MW): no grade-A row and no two independent B rows measure the quantity, so the range rule forbids it.",
+  "definition_fit": "model/west.py _sites (and bwest.py): gate0[k] = gate0 x P_W0 x share_k / sum over {grid, gas, solar_storage}; west.sites_p3.sources.solar_storage = [battery, pv]; grid and gas carry no Chinese inputs by default (model.west_grid_inputs, west_gas_inputs false). Quantity: share of new data-centre MW whose energisation waits on new dedicated solar plus storage. RWSR-101 (sites with co-located solar or battery) and RWSR-102 (non-gas on-site generation) bound parts of it; RWSR-108 counts it from announcements; virtual PPAs are outside it (RWSR-101's own text).",
+  "reason": "Values 0.02|0.12|0.4 kept, re-based on evidence (before: judgement with no evidence row, grade none). The row is a weight over grid, gas and solar_storage, normalised (model/west.py _sites), close to the share itself at the other rows' centrals (0.12/1.02): the share of the West's new data-centre power whose energisation depends on new dedicated solar plus storage (the source needs new cells and PV). Low side: Wood Mackenzie, under 6% of tracked data-centre sites (over 92 GW) had any co-located solar or battery in early 2025 (RWSR-101); Enverus, behind-the-meter power is about 36% of US data-centre additions 2026-30, 29.6 of its 31.6 GW of new generation gas, so non-gas on-site about 0.02 of additions (RWSR-102); Cleanview, 75% of identified on-site equipment gas and 'virtually none' of the developers planning renewables in the short term (RWSR-103). Named projects that do depend on new solar and storage (Google's co-located sites, nearly 2 GW in 2027-28, RWSR-107; SB Energy's 1.2 GW Milam site for OpenAI, RWSR-109; DTE's storage for a 1.4 GW Oracle site, RWSR-106; Google's Meitner site, size undisclosed) sum to about 5-6 GW of about 62.5 GW of additions: 0.05-0.10 (RWSR-108, grade C), below the central. High side: storage-conditioned grid connections (the row's 'storage that makes an interconnection firm') began in 2025 (RWSR-110) and no source gives their MW; BNEF expects 4.9 GW of on-site data-centre batteries in 2026, at 1.5 hours mostly for ramping and backup (RWSR-105), a third of them beside gas (RWSR-106). The record leans to a central near 0.08 and a high near 0.2, but every number that would move them is a count of announcements or a bound (grade C, or B rows that measure neighbouring quantities), so the range rule keeps 0.02|0.12|0.4. What would settle it: the MW share of new US large-load interconnection agreements that require on-site storage or generation (ERCOT/PUCT large-load filings, PJM's bring-your-own-capacity and FERC RM26-4 outcomes), or BNEF's/Cleanview's site-level lists split by pairing type (solar plus storage, gas plus storage, grid).",
+  "confidence": "medium"
+ }
+]

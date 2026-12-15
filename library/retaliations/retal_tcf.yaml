@@ -1,0 +1,14 @@
+# Months model (configs/toy.yaml TCf): the truce collapse, eased if the executive folds (the headline's fold regime; D108). The fold is
+# a per-draw event inside the West block (relief where fold.u < fold.prob, from fold.q on); the headline pairs it with M-fold.
+id: retal_tcf
+kind: retaliation
+label: "truce collapse, eased if the executive folds (fold)"
+status: example
+base: retal_tc
+sources: [fold.q, fold.prob, D108]
+hits:
+  west:
+    end_q: fold.q
+    relief: fold.retal_relief
+    relief_u: fold.u
+    relief_prob: fold.prob

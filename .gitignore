@@ -1,0 +1,73 @@
+comtradeapikey.txt
+censusapikey.txt
+estatapikey.txt
+edinetapikey.txt
+datagovapikey.txt
+*apikey.txt
+.env
+__pycache__/
+.venv/
+.pytest_cache/
+.DS_Store
+trade_data/raw/
+trade_data/clean/
+.caffeinate.pid
+runs/*/robustness_draws.csv
+runs/*/stress_removal_draws.csv
+runs/*/ensemble_draws.csv
+runs/*/regime_maps.csv
+# Phase 5: the robustness draw files are 1.5-2 GB each (phases 2-4 committed theirs); from phase 5 they stay local
+runs/*/p5_robustness_draws.csv
+runs/*/p6_robustness_draws.csv
+runs/*/p*_robustness_draws.parquet
+# Reorganisation (2026-10-16): the uv environment; the raw layer's large payloads stay local (manifests are committed)
+.venv-uv/
+evidence/match.duckdb
+evidence/match.duckdb.wal
+build/
+.snakemake/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+runs/*/outputs/
+validation/results/*.parquet
+# The pipeline's marker that a run finished on this machine (a fresh clone redoes the run)
+runs/*/.complete
+runs/*/.p6.complete
+
+# dependency caches that survive a cold make reproduce (docs/perf): extracted texts of the raw sources
+.cache/
+*.egg-info/
+# evkit: warcprox's crawl WARCs (imported into the capture store with `evkit import-warc`); the capture store's payloads (its
+# hash-chained index.jsonl is tracked)
+raw/crawl/
+evidence/evkit/store/*
+!evidence/evkit/store/index.jsonl
+# Systematic corpus pull (2026-10-26): filings, calls and IR records stay local (manifests committed); extracted text is regenerable
+raw/filings/
+raw/trade_v2/*
+!raw/trade_v2/gacc/
+build/corpus_text/
+# Licensed papers the owner supplied (IEEE/SPIE PDFs): never in git; copied to raw/filings/papers/ (gitignored), manifest committed
+MATCH_papers/
+
+# CNKI/Wanfang thesis full texts fetched by hand (licensed copies; ingested into the raw layer, never committed)
+docs/hillclimb/readings/cnki_manual_*/*.pdf
+docs/hillclimb/readings/cnki_manual_*/*.caj
+# Cleanup 2026-11-16 (D-HC-71): owner notes never enter the repo; root build/check logs stay local; licensed thesis intake
+*Notes by Gemini*.txt
+/build_*.log
+/build_*.time
+/build_*.start
+/build_*.pid
+/check_*.log
+/check_*.pid
+/check_*.start
+raw/intake/
+data_ext/
+.match-local.cfg
+
+# Release 1.0.0: grid/GRID.csv is unpacked from grid/GRID.csv.gz by `make setup` (GitHub's 100 MB per-file limit);
+# reproduction outputs go to build/
+grid/GRID.csv
+data/grid_scratch_*/

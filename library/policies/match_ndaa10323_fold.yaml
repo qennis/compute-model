@@ -1,0 +1,22 @@
+# FY27 NDAA Sec. 10323, named exit state "fold" (D-RS-P1NDAA-03, debate ii): the (i) rule of construction (p. 3882, "may not be
+# construed to direct") is legal cover inside an executive fold, not an exit of its own (odds outside a fold ndaa10323.roc_prob,
+# recorded). The fold library's keys, as match_fold writes them: the US concession drawn on fold.u < fold.prob, relief and the
+# allies' certification slip at the FINAL text's legal ceilings (rows ndaa10323.fold_*, D-RS-FIX237-04; not the July .SA6691 rows). The grid pairs it with retal_tcf.
+id: match_ndaa10323_fold
+kind: policy
+label: "FY27 NDAA Sec. 10323 with the executive fold drawn (the rule-of-construction route), US fold only"
+status: example
+sources: [D-RS-P1NDAA-03, D-RS-FIX237-04, D108, D114, D182]
+base: match_ndaa10323
+hits:
+  china:
+    concession_q: fold.q
+    concession_u: fold.u
+    concession_prob: fold.prob
+    relief_levers: US
+    relief:goods: ndaa10323.fold_relief_goods
+    relief:service: ndaa10323.fold_relief_service
+    cert_extra:NL: ndaa10323.fold_cert_extra_q
+    cert_extra:JP: ndaa10323.fold_cert_extra_q
+    cert_extra:KR: ndaa10323.fold_cert_extra_q
+    cert_extra:SG: ndaa10323.fold_cert_extra_q

@@ -1,0 +1,19 @@
+pair,side,q,old_p50,new_p50,old_mean,new_mean,diff_p05,diff_p50,diff_p95,median_move,flag_over_0p3,share_sign_flip,n,seed,slice,git
+M x TC,china,8,0.936889,0.927565,1.36672,1.35055,-0.0547041,-0.00844779,-0.00148463,-0.00932427,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M x TC,china,16,8.49052,8.44144,8.67215,8.59657,-0.215319,-0.0519488,-0.0102329,-0.0490796,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M x TC,china,28,19.9634,19.9023,20.2555,20.1347,-0.40881,-0.0686197,-0.0035221,-0.0610842,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M x TC,west,8,0,0,0.166887,0.166887,0,0,0,0,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M x TC,west,16,0,0,0.207235,0.207235,0,0,0,0,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M x TC,west,28,0,0,0.179959,0.179959,0,0,0,0,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M x TC,relative,8,0.858869,0.850641,1.19984,1.18366,-0.0547041,-0.00844779,-0.00148463,-0.00822829,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M x TC,relative,16,8.3292,8.27421,8.46492,8.38934,-0.215319,-0.0519488,-0.0102329,-0.0549886,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M x TC,relative,28,19.8368,19.7604,20.0755,19.9547,-0.40881,-0.0686197,-0.0035221,-0.0763796,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M-fold x TCf,china,8,0.546315,0.538288,1.02427,1.01203,-0.0448579,-0.00550878,-0.000164228,-0.00802747,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M-fold x TCf,china,16,7.71128,7.62969,8.0125,7.94258,-0.200424,-0.0469516,-0.00859327,-0.0815899,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M-fold x TCf,china,28,19.2471,19.1574,19.4633,19.3492,-0.384483,-0.0656589,-0.0034596,-0.0896337,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M-fold x TCf,west,8,0,0,0.0793191,0.0793191,0,0,0,0,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M-fold x TCf,west,16,0,0,0.0919274,0.0919274,0,0,0,0,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M-fold x TCf,west,28,0,0,0.0823366,0.0823366,0,0,0,0,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M-fold x TCf,relative,8,0.501477,0.496491,0.944954,0.93271,-0.0448579,-0.00550878,-0.000164228,-0.00498626,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M-fold x TCf,relative,16,7.643,7.57319,7.92057,7.85066,-0.200424,-0.0469516,-0.00859327,-0.0698134,False,0,1000,1,"lead (p central, defect)",f4f7bf01
+M-fold x TCf,relative,28,19.1463,19.0354,19.381,19.2668,-0.384483,-0.0656589,-0.0034596,-0.11088,False,0,1000,1,"lead (p central, defect)",f4f7bf01

@@ -1,0 +1,12 @@
+part,group,run,draws,leaves,values,leaves_differ,largest_diff,status,first_paths,keys_missing
+kernel_vs_numpy,0,baseline,200,370,2694800,0,0.0,exact,,
+kernel_vs_numpy,0,match_s4281+retal_tc+realloc_floor,200,369,2637200,0,0.0,exact,,
+kernel_vs_numpy,0,match_s4281+retal_tc+realloc_full,200,369,2637200,0,0.0,exact,,
+kernel_vs_numpy,0,match_s4281+retal_tc+realloc_mix,200,369,2637200,0,0.0,exact,,
+kernel_vs_numpy,0,match_s4281+retal_tc+realloc_none,200,369,2637200,0,0.0,exact,,
+kernel_vs_numpy,0,match_fold+retal_tcf+realloc_floor,200,369,2637200,0,0.0,exact,,
+kernel_vs_numpy,0,match_fold+retal_tcf+realloc_full,200,369,2637200,0,0.0,exact,,
+kernel_vs_numpy,0,match_fold+retal_tcf+realloc_mix,200,369,2637200,0,0.0,exact,,
+kernel_vs_numpy,0,match_fold+retal_tcf+realloc_none,200,369,2637200,0,0.0,exact,,
+kernel_vs_numpy,0,_noshock,200,369,2637200,0,0.0,exact,,
+noshock_identity,0,wear_util,200,8,57600,8,6.661338147750939e-16,DIFFERS,wear_util.litho; wear_util.etch; wear_util.track; wear_util.hbm_tsv; wear_util.hbm_depo,

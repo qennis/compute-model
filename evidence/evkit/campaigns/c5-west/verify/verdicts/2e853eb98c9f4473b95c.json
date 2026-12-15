@@ -1,0 +1,16 @@
+{
+ "packet_id": "2e853eb98c9f4473b95c",
+ "status": "needs-human",
+ "grade": "B",
+ "primary": false,
+ "independence_key": "Fluence Energy Form 10-Q quarter ended 30 Jun 2026 (SEC EDGAR 0001868941-26-000029)",
+ "mapping_expr": "",
+ "mapped_low": 3.81,
+ "mapped_high": 3.81,
+ "source_title": "Fluence Energy, Inc. Form 10-Q for the quarter ended June 30, 2026",
+ "source_date": "2026-08-05",
+ "notes": "Checked: 'Inventory, net 783,031 455,015' (30 Jun 2026, 30 Sep 2025) and three-month 'Cost of goods and services 616,607' (Q3 FY2026); 783,031/616,607 x 3 = 3.810 months; note 5 (integrated systems, batteries and other equipment 761,724 net; spare parts 21,307); advances to suppliers 226,390 rightly excluded. One quarter's cost of goods (gross margin 5.1% that quarter) as the use rate. Same company as the 10-K packets: a different document, but not an independent view of the population. Definition (model/west.py _sites, line ~353-358; bwest 472): west.battery.stock_months is the West builders' own stock of battery cells in months of their whole use of cells (X = months/3 x baseline quarterly demand). Fit problems that a unit factor cannot fix: (1) the ratio is by value over two aggregates both wider than cells (note 5: 'Integrated systems, enclosures, batteries and other equipment' plus spare parts; cost of goods includes shipping, warranty, personnel, services); it equals the cell months only if cells are the same share of inventory and of cost of goods - a share-of-a-share judgement; (2) Fluence's policy moves goods out of inventory into cost of goods 'when they are restricted to a specific customer's project', so cells already bought and assigned to a project but not installed are not in inventory (understates physical stock); (3) one grid-storage integrator, not the West population of builders (data-centre UPS/BESS and solar-plus-storage), with Chinese-sourced modules; (4) the series 0.93 (Sep 2024) -> 2.78 (Sep 2025) -> 3.81 (Jun 2026) shows a build-up the filings attribute to 'cash expenditures on inventory' (+$278.7m FY2025, +$321.4m 9M FY2026) during tariff changes, so a single date is not a steady norm. Mapping if a person accepts the proxy: identity (x already in months). Grade B: the producer's own audited filing, but of a proxy, not of the quantity; primary false because the number is the extractor's ratio. Needs a person to decide whether a one-firm, by-value inventory/COGS ratio may stand for cell stock months.",
+ "packet_sha": "2e853eb98c9f4473b95c",
+ "better_original": "",
+ "matched_independent_copy": false
+}

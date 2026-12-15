@@ -1,0 +1,1392 @@
+{
+ "draws": 1000,
+ "items": [
+  {
+   "name": "p_match",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "measures": []
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    }
+   },
+   "pairs": [
+    [
+     "M",
+     "R0"
+    ],
+    [
+     "M-mix",
+     "R0"
+    ],
+    [
+     "M-full",
+     "R0"
+    ],
+    [
+     "M-mix-wd",
+     "R0"
+    ],
+    [
+     "M-wd",
+     "R0"
+    ],
+    [
+     "Moff",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ]
+  },
+  {
+   "name": "p_match_cnone",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "measures": []
+    },
+    {
+     "cert_scenario": {
+      "NL": "C-none",
+      "JP": "C-none",
+      "rest": "as_NL"
+     }
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    }
+   },
+   "pairs": [
+    [
+     "M",
+     "R0"
+    ],
+    [
+     "M-mix",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ]
+  },
+  {
+   "name": "p_csaov",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "measures": [
+      "CSA",
+      "OVERWATCH"
+     ]
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    }
+   },
+   "pairs": [
+    [
+     "Moff",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ]
+  },
+  {
+   "name": "p_csaov_fold",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "measures": [
+      "CSA",
+      "OVERWATCH"
+     ]
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    }
+   },
+   "pairs": [
+    [
+     "Moff-sun",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ],
+   "overrides": {
+    "scenario.sunset_q": [
+     1,
+     2,
+     4
+    ]
+   }
+  },
+  {
+   "name": "s_goods",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "measures": []
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    },
+    "M-wdc": {
+     "label": "MATCH withdrawn and chip licences reopened by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0,
+     "licensed_add": "concession.licensed_add"
+    },
+    "M-mix-wdc": {
+     "label": "wdc; mix",
+     "base": "M-wdc",
+     "realloc": "mix"
+    },
+    "M-full-wdc": {
+     "label": "wdc; full",
+     "base": "M-wdc",
+     "realloc": "full"
+    },
+    "M-full-execignore": {
+     "label": "execignore; full",
+     "base": "M-execignore",
+     "realloc": "full"
+    },
+    "LADg": {
+     "label": "ladder rung 1: tool imports only (no parts, no servicing)",
+     "base": "M",
+     "off:part:bond_head_jp": true,
+     "off:part:bond_head_kr": true,
+     "off:part:bond_head_other": true,
+     "off:part:bond_head_sg": true,
+     "off:part:bond_head_us": true,
+     "off:part:depo_kit_jp": true,
+     "off:part:depo_kit_other": true,
+     "off:part:depo_kit_us": true,
+     "off:part:dom_jp_part": true,
+     "off:part:esc_jp": true,
+     "off:part:esc_us": true,
+     "off:part:gen_spares": true,
+     "off:part:light_src_jp": true,
+     "off:part:light_src_us": true,
+     "off:part:metro_module": true,
+     "off:part:rf_gen": true,
+     "off:part:sic_ring": true,
+     "off:part:stage_optics": true,
+     "off:part:tsv_chamber_kit_jp": true,
+     "off:part:tsv_chamber_kit_other": true,
+     "off:part:tsv_chamber_kit_us": true,
+     "off:part:wheel_blade": true,
+     "off:part:dom_litho": true,
+     "off:part:dom_etch": true,
+     "off:part:dom_track": true,
+     "off:part:dom_hbm_tsv": true,
+     "off:part:dom_hbm_depo": true,
+     "off:part:dom_hbm_bond": true,
+     "off:part:dom_hbm_thin": true,
+     "off:part:dom_hbm_metro": true
+    },
+    "LADg-mix": {
+     "label": "ladder rung 1; mix",
+     "base": "LADg",
+     "realloc": "mix"
+    },
+    "LADg-full": {
+     "label": "ladder rung 1; full",
+     "base": "LADg",
+     "realloc": "full"
+    }
+   },
+   "pairs": [
+    [
+     "LADg-mix",
+     "R0"
+    ],
+    [
+     "LADg",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ],
+   "overrides": {
+    "reach.us.us_firm": 0.0,
+    "reach.us.a5_us": 0.0,
+    "reach.us.us_firm_nonus": 0.0,
+    "reach.us.third_party": 0.0,
+    "reach.us.remote": 0.0,
+    "reach.cb.us_firm": 0.0,
+    "reach.cb.a5_us": 0.0,
+    "reach.cb.ally_home": 0.0,
+    "reach.cb.ally_china_sub": 0.0,
+    "reach.cb.third_party": 0.0,
+    "reach.cb.remote": 0.0,
+    "reach.cb.us_firm.SA6691": 0.0,
+    "reach.cb.ally_home.SA6691": 0.0,
+    "reach.cb.ally_china_sub.SA6691": 0.0,
+    "reach.cb.third_party.SA6691": 0.0,
+    "reach.ca.a5_us": 0.0,
+    "NL.service_reach_if_NL_adopts_denial": 0.0,
+    "JP.service_reach_if_JP_acts": 0.0
+   }
+  },
+  {
+   "name": "s_parts",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "measures": []
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    },
+    "M-wdc": {
+     "label": "MATCH withdrawn and chip licences reopened by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0,
+     "licensed_add": "concession.licensed_add"
+    },
+    "M-mix-wdc": {
+     "label": "wdc; mix",
+     "base": "M-wdc",
+     "realloc": "mix"
+    },
+    "M-full-wdc": {
+     "label": "wdc; full",
+     "base": "M-wdc",
+     "realloc": "full"
+    },
+    "M-full-execignore": {
+     "label": "execignore; full",
+     "base": "M-execignore",
+     "realloc": "full"
+    },
+    "LADg": {
+     "label": "ladder rung 1: tool imports only (no parts, no servicing)",
+     "base": "M",
+     "off:part:bond_head_jp": true,
+     "off:part:bond_head_kr": true,
+     "off:part:bond_head_other": true,
+     "off:part:bond_head_sg": true,
+     "off:part:bond_head_us": true,
+     "off:part:depo_kit_jp": true,
+     "off:part:depo_kit_other": true,
+     "off:part:depo_kit_us": true,
+     "off:part:dom_jp_part": true,
+     "off:part:esc_jp": true,
+     "off:part:esc_us": true,
+     "off:part:gen_spares": true,
+     "off:part:light_src_jp": true,
+     "off:part:light_src_us": true,
+     "off:part:metro_module": true,
+     "off:part:rf_gen": true,
+     "off:part:sic_ring": true,
+     "off:part:stage_optics": true,
+     "off:part:tsv_chamber_kit_jp": true,
+     "off:part:tsv_chamber_kit_other": true,
+     "off:part:tsv_chamber_kit_us": true,
+     "off:part:wheel_blade": true,
+     "off:part:dom_litho": true,
+     "off:part:dom_etch": true,
+     "off:part:dom_track": true,
+     "off:part:dom_hbm_tsv": true,
+     "off:part:dom_hbm_depo": true,
+     "off:part:dom_hbm_bond": true,
+     "off:part:dom_hbm_thin": true,
+     "off:part:dom_hbm_metro": true
+    },
+    "LADg-mix": {
+     "label": "ladder rung 1; mix",
+     "base": "LADg",
+     "realloc": "mix"
+    },
+    "LADg-full": {
+     "label": "ladder rung 1; full",
+     "base": "LADg",
+     "realloc": "full"
+    }
+   },
+   "pairs": [
+    [
+     "M-mix",
+     "R0"
+    ],
+    [
+     "M",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ],
+   "overrides": {
+    "reach.us.us_firm": 0.0,
+    "reach.us.a5_us": 0.0,
+    "reach.us.us_firm_nonus": 0.0,
+    "reach.us.third_party": 0.0,
+    "reach.us.remote": 0.0,
+    "reach.cb.us_firm": 0.0,
+    "reach.cb.a5_us": 0.0,
+    "reach.cb.ally_home": 0.0,
+    "reach.cb.ally_china_sub": 0.0,
+    "reach.cb.third_party": 0.0,
+    "reach.cb.remote": 0.0,
+    "reach.cb.us_firm.SA6691": 0.0,
+    "reach.cb.ally_home.SA6691": 0.0,
+    "reach.cb.ally_china_sub.SA6691": 0.0,
+    "reach.cb.third_party.SA6691": 0.0,
+    "reach.ca.a5_us": 0.0,
+    "NL.service_reach_if_NL_adopts_denial": 0.0,
+    "JP.service_reach_if_JP_acts": 0.0
+   }
+  },
+  {
+   "name": "s_svc",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "measures": []
+    },
+    "service_facility"
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    },
+    "M-wdc": {
+     "label": "MATCH withdrawn and chip licences reopened by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0,
+     "licensed_add": "concession.licensed_add"
+    },
+    "M-mix-wdc": {
+     "label": "wdc; mix",
+     "base": "M-wdc",
+     "realloc": "mix"
+    },
+    "M-full-wdc": {
+     "label": "wdc; full",
+     "base": "M-wdc",
+     "realloc": "full"
+    },
+    "M-full-execignore": {
+     "label": "execignore; full",
+     "base": "M-execignore",
+     "realloc": "full"
+    },
+    "LADg": {
+     "label": "ladder rung 1: tool imports only (no parts, no servicing)",
+     "base": "M",
+     "off:part:bond_head_jp": true,
+     "off:part:bond_head_kr": true,
+     "off:part:bond_head_other": true,
+     "off:part:bond_head_sg": true,
+     "off:part:bond_head_us": true,
+     "off:part:depo_kit_jp": true,
+     "off:part:depo_kit_other": true,
+     "off:part:depo_kit_us": true,
+     "off:part:dom_jp_part": true,
+     "off:part:esc_jp": true,
+     "off:part:esc_us": true,
+     "off:part:gen_spares": true,
+     "off:part:light_src_jp": true,
+     "off:part:light_src_us": true,
+     "off:part:metro_module": true,
+     "off:part:rf_gen": true,
+     "off:part:sic_ring": true,
+     "off:part:stage_optics": true,
+     "off:part:tsv_chamber_kit_jp": true,
+     "off:part:tsv_chamber_kit_other": true,
+     "off:part:tsv_chamber_kit_us": true,
+     "off:part:wheel_blade": true,
+     "off:part:dom_litho": true,
+     "off:part:dom_etch": true,
+     "off:part:dom_track": true,
+     "off:part:dom_hbm_tsv": true,
+     "off:part:dom_hbm_depo": true,
+     "off:part:dom_hbm_bond": true,
+     "off:part:dom_hbm_thin": true,
+     "off:part:dom_hbm_metro": true
+    },
+    "LADg-mix": {
+     "label": "ladder rung 1; mix",
+     "base": "LADg",
+     "realloc": "mix"
+    },
+    "LADg-full": {
+     "label": "ladder rung 1; full",
+     "base": "LADg",
+     "realloc": "full"
+    }
+   },
+   "pairs": [
+    [
+     "M-mix",
+     "R0"
+    ],
+    [
+     "M",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ]
+  },
+  {
+   "name": "s_partial",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "measures": []
+    },
+    "cb_service_compliance"
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    },
+    "M-wdc": {
+     "label": "MATCH withdrawn and chip licences reopened by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0,
+     "licensed_add": "concession.licensed_add"
+    },
+    "M-mix-wdc": {
+     "label": "wdc; mix",
+     "base": "M-wdc",
+     "realloc": "mix"
+    },
+    "M-full-wdc": {
+     "label": "wdc; full",
+     "base": "M-wdc",
+     "realloc": "full"
+    },
+    "M-full-execignore": {
+     "label": "execignore; full",
+     "base": "M-execignore",
+     "realloc": "full"
+    },
+    "LADg": {
+     "label": "ladder rung 1: tool imports only (no parts, no servicing)",
+     "base": "M",
+     "off:part:bond_head_jp": true,
+     "off:part:bond_head_kr": true,
+     "off:part:bond_head_other": true,
+     "off:part:bond_head_sg": true,
+     "off:part:bond_head_us": true,
+     "off:part:depo_kit_jp": true,
+     "off:part:depo_kit_other": true,
+     "off:part:depo_kit_us": true,
+     "off:part:dom_jp_part": true,
+     "off:part:esc_jp": true,
+     "off:part:esc_us": true,
+     "off:part:gen_spares": true,
+     "off:part:light_src_jp": true,
+     "off:part:light_src_us": true,
+     "off:part:metro_module": true,
+     "off:part:rf_gen": true,
+     "off:part:sic_ring": true,
+     "off:part:stage_optics": true,
+     "off:part:tsv_chamber_kit_jp": true,
+     "off:part:tsv_chamber_kit_other": true,
+     "off:part:tsv_chamber_kit_us": true,
+     "off:part:wheel_blade": true,
+     "off:part:dom_litho": true,
+     "off:part:dom_etch": true,
+     "off:part:dom_track": true,
+     "off:part:dom_hbm_tsv": true,
+     "off:part:dom_hbm_depo": true,
+     "off:part:dom_hbm_bond": true,
+     "off:part:dom_hbm_thin": true,
+     "off:part:dom_hbm_metro": true
+    },
+    "LADg-mix": {
+     "label": "ladder rung 1; mix",
+     "base": "LADg",
+     "realloc": "mix"
+    },
+    "LADg-full": {
+     "label": "ladder rung 1; full",
+     "base": "LADg",
+     "realloc": "full"
+    }
+   },
+   "pairs": [
+    [
+     "M-mix",
+     "R0"
+    ],
+    [
+     "M",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ]
+  },
+  {
+   "name": "h_norel",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "measures": []
+    },
+    {
+     "licensed_cap_rise": "concession"
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    },
+    "M-wdc": {
+     "label": "MATCH withdrawn and chip licences reopened by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0,
+     "licensed_add": "concession.licensed_add"
+    },
+    "M-mix-wdc": {
+     "label": "wdc; mix",
+     "base": "M-wdc",
+     "realloc": "mix"
+    },
+    "M-full-wdc": {
+     "label": "wdc; full",
+     "base": "M-wdc",
+     "realloc": "full"
+    },
+    "M-full-execignore": {
+     "label": "execignore; full",
+     "base": "M-execignore",
+     "realloc": "full"
+    },
+    "LADg": {
+     "label": "ladder rung 1: tool imports only (no parts, no servicing)",
+     "base": "M",
+     "off:part:bond_head_jp": true,
+     "off:part:bond_head_kr": true,
+     "off:part:bond_head_other": true,
+     "off:part:bond_head_sg": true,
+     "off:part:bond_head_us": true,
+     "off:part:depo_kit_jp": true,
+     "off:part:depo_kit_other": true,
+     "off:part:depo_kit_us": true,
+     "off:part:dom_jp_part": true,
+     "off:part:esc_jp": true,
+     "off:part:esc_us": true,
+     "off:part:gen_spares": true,
+     "off:part:light_src_jp": true,
+     "off:part:light_src_us": true,
+     "off:part:metro_module": true,
+     "off:part:rf_gen": true,
+     "off:part:sic_ring": true,
+     "off:part:stage_optics": true,
+     "off:part:tsv_chamber_kit_jp": true,
+     "off:part:tsv_chamber_kit_other": true,
+     "off:part:tsv_chamber_kit_us": true,
+     "off:part:wheel_blade": true,
+     "off:part:dom_litho": true,
+     "off:part:dom_etch": true,
+     "off:part:dom_track": true,
+     "off:part:dom_hbm_tsv": true,
+     "off:part:dom_hbm_depo": true,
+     "off:part:dom_hbm_bond": true,
+     "off:part:dom_hbm_thin": true,
+     "off:part:dom_hbm_metro": true
+    },
+    "LADg-mix": {
+     "label": "ladder rung 1; mix",
+     "base": "LADg",
+     "realloc": "mix"
+    },
+    "LADg-full": {
+     "label": "ladder rung 1; full",
+     "base": "LADg",
+     "realloc": "full"
+    }
+   },
+   "pairs": [
+    [
+     "M-mix-wdc",
+     "R0"
+    ],
+    [
+     "M-mix-wd",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ]
+  },
+  {
+   "name": "h_rel_cap",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "measures": []
+    },
+    {
+     "licensed_cap_rise": "concession"
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    },
+    "M-wdc": {
+     "label": "MATCH withdrawn and chip licences reopened by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0,
+     "licensed_add": "concession.licensed_add"
+    },
+    "M-mix-wdc": {
+     "label": "wdc; mix",
+     "base": "M-wdc",
+     "realloc": "mix"
+    },
+    "M-full-wdc": {
+     "label": "wdc; full",
+     "base": "M-wdc",
+     "realloc": "full"
+    },
+    "M-full-execignore": {
+     "label": "execignore; full",
+     "base": "M-execignore",
+     "realloc": "full"
+    },
+    "LADg": {
+     "label": "ladder rung 1: tool imports only (no parts, no servicing)",
+     "base": "M",
+     "off:part:bond_head_jp": true,
+     "off:part:bond_head_kr": true,
+     "off:part:bond_head_other": true,
+     "off:part:bond_head_sg": true,
+     "off:part:bond_head_us": true,
+     "off:part:depo_kit_jp": true,
+     "off:part:depo_kit_other": true,
+     "off:part:depo_kit_us": true,
+     "off:part:dom_jp_part": true,
+     "off:part:esc_jp": true,
+     "off:part:esc_us": true,
+     "off:part:gen_spares": true,
+     "off:part:light_src_jp": true,
+     "off:part:light_src_us": true,
+     "off:part:metro_module": true,
+     "off:part:rf_gen": true,
+     "off:part:sic_ring": true,
+     "off:part:stage_optics": true,
+     "off:part:tsv_chamber_kit_jp": true,
+     "off:part:tsv_chamber_kit_other": true,
+     "off:part:tsv_chamber_kit_us": true,
+     "off:part:wheel_blade": true,
+     "off:part:dom_litho": true,
+     "off:part:dom_etch": true,
+     "off:part:dom_track": true,
+     "off:part:dom_hbm_tsv": true,
+     "off:part:dom_hbm_depo": true,
+     "off:part:dom_hbm_bond": true,
+     "off:part:dom_hbm_thin": true,
+     "off:part:dom_hbm_metro": true
+    },
+    "LADg-mix": {
+     "label": "ladder rung 1; mix",
+     "base": "LADg",
+     "realloc": "mix"
+    },
+    "LADg-full": {
+     "label": "ladder rung 1; full",
+     "base": "LADg",
+     "realloc": "full"
+    }
+   },
+   "pairs": [
+    [
+     "M-mix-wdc",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ],
+   "overrides": {
+    "concession.licensed_add_ration": [
+     0.1,
+     0.5,
+     1.23
+    ]
+   }
+  },
+  {
+   "name": "h_rel_nocap",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "measures": []
+    },
+    {
+     "licensed_cap_rise": "concession"
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    },
+    "M-wdc": {
+     "label": "MATCH withdrawn and chip licences reopened by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0,
+     "licensed_add": "concession.licensed_add"
+    },
+    "M-mix-wdc": {
+     "label": "wdc; mix",
+     "base": "M-wdc",
+     "realloc": "mix"
+    },
+    "M-full-wdc": {
+     "label": "wdc; full",
+     "base": "M-wdc",
+     "realloc": "full"
+    },
+    "M-full-execignore": {
+     "label": "execignore; full",
+     "base": "M-execignore",
+     "realloc": "full"
+    },
+    "LADg": {
+     "label": "ladder rung 1: tool imports only (no parts, no servicing)",
+     "base": "M",
+     "off:part:bond_head_jp": true,
+     "off:part:bond_head_kr": true,
+     "off:part:bond_head_other": true,
+     "off:part:bond_head_sg": true,
+     "off:part:bond_head_us": true,
+     "off:part:depo_kit_jp": true,
+     "off:part:depo_kit_other": true,
+     "off:part:depo_kit_us": true,
+     "off:part:dom_jp_part": true,
+     "off:part:esc_jp": true,
+     "off:part:esc_us": true,
+     "off:part:gen_spares": true,
+     "off:part:light_src_jp": true,
+     "off:part:light_src_us": true,
+     "off:part:metro_module": true,
+     "off:part:rf_gen": true,
+     "off:part:sic_ring": true,
+     "off:part:stage_optics": true,
+     "off:part:tsv_chamber_kit_jp": true,
+     "off:part:tsv_chamber_kit_other": true,
+     "off:part:tsv_chamber_kit_us": true,
+     "off:part:wheel_blade": true,
+     "off:part:dom_litho": true,
+     "off:part:dom_etch": true,
+     "off:part:dom_track": true,
+     "off:part:dom_hbm_tsv": true,
+     "off:part:dom_hbm_depo": true,
+     "off:part:dom_hbm_bond": true,
+     "off:part:dom_hbm_thin": true,
+     "off:part:dom_hbm_metro": true
+    },
+    "LADg-mix": {
+     "label": "ladder rung 1; mix",
+     "base": "LADg",
+     "realloc": "mix"
+    },
+    "LADg-full": {
+     "label": "ladder rung 1; full",
+     "base": "LADg",
+     "realloc": "full"
+    }
+   },
+   "pairs": [
+    [
+     "M-mix-wdc",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ],
+   "overrides": {
+    "concession.licensed_add_ration": [
+     0.1,
+     0.5,
+     1.23
+    ],
+    "concession.cap_rise": 20,
+    "concession.licensed_ramp_q": 1
+   }
+  },
+  {
+   "name": "h_rel_nocap_only",
+   "variant": "ndaa_text_measures",
+   "variants_also": [
+    {
+     "measures": []
+    },
+    {
+     "licensed_cap_rise": "concession"
+    }
+   ],
+   "allied_extra": {
+    "Moff": {
+     "label": "MATCH's cuts given back from the start (US lever on so the measures run; MATCH contributes nothing)",
+     "base": "M",
+     "concession_q": 0,
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "Moff-sun": {
+     "label": "Moff, and every measure ends scenario.sunset_q (= deal.q values) after the cut start: rental rule withdrawn by a deal",
+     "base": "Moff",
+     "sunset": true
+    },
+    "M-wd": {
+     "label": "MATCH withdrawn by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0
+    },
+    "M-mix-wd": {
+     "label": "withdrawn; mix",
+     "base": "M-wd",
+     "realloc": "mix"
+    },
+    "M-full-wd": {
+     "label": "withdrawn; full",
+     "base": "M-wd",
+     "realloc": "full"
+    },
+    "M-mix-wd-sun": {
+     "label": "MATCH withdrawn at deal.q and every measure ends at scenario.sunset_q (= deal.q values): the package withdrawn",
+     "base": "M-mix-wd",
+     "sunset": true
+    },
+    "M-mix-execignore": {
+     "label": "execignore; mix",
+     "base": "M-execignore",
+     "realloc": "mix"
+    },
+    "M-wdc": {
+     "label": "MATCH withdrawn and chip licences reopened by a deal after deal.q quarters",
+     "base": "M",
+     "concession_q": "deal.q",
+     "relief:goods": 1.0,
+     "relief:service": 1.0,
+     "licensed_add": "concession.licensed_add"
+    },
+    "M-mix-wdc": {
+     "label": "wdc; mix",
+     "base": "M-wdc",
+     "realloc": "mix"
+    },
+    "M-full-wdc": {
+     "label": "wdc; full",
+     "base": "M-wdc",
+     "realloc": "full"
+    },
+    "M-full-execignore": {
+     "label": "execignore; full",
+     "base": "M-execignore",
+     "realloc": "full"
+    },
+    "LADg": {
+     "label": "ladder rung 1: tool imports only (no parts, no servicing)",
+     "base": "M",
+     "off:part:bond_head_jp": true,
+     "off:part:bond_head_kr": true,
+     "off:part:bond_head_other": true,
+     "off:part:bond_head_sg": true,
+     "off:part:bond_head_us": true,
+     "off:part:depo_kit_jp": true,
+     "off:part:depo_kit_other": true,
+     "off:part:depo_kit_us": true,
+     "off:part:dom_jp_part": true,
+     "off:part:esc_jp": true,
+     "off:part:esc_us": true,
+     "off:part:gen_spares": true,
+     "off:part:light_src_jp": true,
+     "off:part:light_src_us": true,
+     "off:part:metro_module": true,
+     "off:part:rf_gen": true,
+     "off:part:sic_ring": true,
+     "off:part:stage_optics": true,
+     "off:part:tsv_chamber_kit_jp": true,
+     "off:part:tsv_chamber_kit_other": true,
+     "off:part:tsv_chamber_kit_us": true,
+     "off:part:wheel_blade": true,
+     "off:part:dom_litho": true,
+     "off:part:dom_etch": true,
+     "off:part:dom_track": true,
+     "off:part:dom_hbm_tsv": true,
+     "off:part:dom_hbm_depo": true,
+     "off:part:dom_hbm_bond": true,
+     "off:part:dom_hbm_thin": true,
+     "off:part:dom_hbm_metro": true
+    },
+    "LADg-mix": {
+     "label": "ladder rung 1; mix",
+     "base": "LADg",
+     "realloc": "mix"
+    },
+    "LADg-full": {
+     "label": "ladder rung 1; full",
+     "base": "LADg",
+     "realloc": "full"
+    }
+   },
+   "pairs": [
+    [
+     "M-mix-wdc",
+     "R0"
+    ]
+   ],
+   "series": [
+    "delay_china_installed"
+   ],
+   "overrides": {
+    "concession.licensed_add_ration": [
+     0.1,
+     0.5,
+     1.23
+    ],
+    "concession.cap_rise": 20
+   }
+  }
+ ],
+ "note": "D-HC-69 (16 Nov 2026): the state-table items on the rebuilt canonical rows (run p6-935d6759c35c). As items_v2/items_p_match/items_cal, but WITHOUT rented_rule none: Commerce's rule is in the baseline as derived (rented_rule drawn, rule_prob 0.8|1|1), and no nonfab.rented row is overridden. The remaining overrides are scenario definitions (staircase reach rows, sunset, concession rows)."
+}

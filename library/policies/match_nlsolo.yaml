@@ -1,0 +1,17 @@
+# the Netherlands eases alone under retaliation
+id: match_nlsolo
+kind: policy
+label: mirror, fade, the Netherlands eases alone under retaliation; no reallocation
+status: example
+sources:
+- D114
+- D129
+base: match_s4281
+hits:
+  china:
+    ease_q:NL: allyfold.NL.solo_lag_q
+    ease_u:NL: allyfold.NL.solo_u
+    ease_prob:NL: allyfold.NL.solo_prob
+    ease_goods:NL: allyfold.NL.solo_relief_goods
+    ease_service:NL: allyfold.NL.solo_relief_service
+note: Migrated from configs/toy.yaml phase6.allied['M-NLsolo'] (lane A1, D-RS-A1-01). the Netherlands eases alone under retaliation.

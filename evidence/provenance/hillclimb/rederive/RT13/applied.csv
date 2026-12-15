@@ -1,0 +1,4 @@
+param_id,before,after,status,why
+scenario.service_compliance.imposed,0.2|0.6|1,0.2|0.6|1,applied,keep
+scenario.service_denial.imposed,0.2|0.6|1,0.2|0.6|1,applied,keep
+model.cb_service_compliance,,,not applied: no such parameter,

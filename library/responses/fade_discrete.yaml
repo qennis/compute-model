@@ -1,0 +1,14 @@
+# D-RS-INT-FADE, the fade-form debate: validation/restructure/DEBATE_FADE_OPUS.csv, DEBATE_FADE_FABLE.csv: E2's
+# discrete fade (D-RS-E2-1: preventive maintenance held in-house; spare stockouts and stage hard-downs, no drift) as a NAMED SLICE
+# beside the headline, never drawn into it or averaged with it. The default stayed fade_form: continuous (kept by the evidence rule,
+# not vindicated) until D-RS-FADE-07 (reach, the strict tiers, since). A floor only early (D-RS-INT-FADE-a): the gap to no service fade is computed per run at q16 and q28 from the grid
+# (D-RS-GRID-14; seed-1 run, S4281 + TC realloc_none: 0.13 months at q16 but 1.49 at q28). Caveats that travel with every cell: the process-class
+# rows copy the scanner rows without a source; the stockout term overlaps the parts pools; a fixed hard-down counts as fully
+# restored. Show the no-fade figure beside it at 16 and 24 quarters. Batch engine only; rows in params_resp/.
+id: fade_discrete
+kind: response
+label: "Discrete fade (named slice; a floor only early: its gap to no service fade is reported per run at q16 and q28), not the headline"
+status: example
+sources: [D-RS-E2-1, D-RS-INT-FADE]
+hits: {}
+model_flags: {fade_form: discrete}

@@ -1,0 +1,9 @@
+# D-RS-INT-A3-03: service_local (D-RS-A3-05) under the certification reading C-B-fast (fast: SA 6691's statutory timing for the (c)(3) rules), as lithowar's sloc_f.
+id: resp_service_local_f
+kind: response
+label: "Local service, certification C-B-fast (lithowar sloc_f)"
+status: example
+base: service_local
+sources: [D-RS-INT-A3-03, D-HC-49]
+hits: {}
+model_flags: {cert_scenario: {NL: C-B-fast, JP: C-B-fast, rest: as_NL}}

@@ -1,0 +1,353 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B13b_subsystems-023.2","read by a derivation","B13b","bonder / bond head planarity, alignment optics and thermal profile","china_recal","0.4|0.7|0.95","0.4","0.7","0.95","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. CXMT HBM3 back-end yield about 70% (SemiAnalysis 2026-06-23 and ChosunBiz 2026-09-09, both via Xenospectrum, opened)","","","","","",""
+"B13c-005","read by a derivation","B13c","","svc.scanner.sensors.drift_q","0|0.015|0.07","0.0","0.015","0.07","share per quarter","2026-10-14","","","","D","","","T-06f553e146","Q1 rows level sensor (0.005/0.03) and alignment sensor (0.01/0.04)","","","","","",""
+"B20-006","cited by a handoff keep row","B20","","smic.adv_kwpm_2025Q4","20|38|50","20.0","38.0","50.0","","2025Q4","","","","C","","","T-d269ec518f","SemiAnalysis 2025-09-08 (opened in B14): 45k end-2025; CSIS 2025-03: target 50k; Tech Taiwan via Asia Tech Lens 2025-04-30 (opened): over 30k by early 2025; TD Cowen via Semiecosystem 2025-06-27 (opened): about 20k; Nikkei via TrendForce 2026-02-25 (opened in SOURCING_LEADS): all China under 20k","","","","","",""
+"B3-026","read by a derivation","B3","","retal.concession_flow_passthrough","0.0|0.6|1.0","0.0","0.6","1.0","","2026-10-12","","","","A","","","T-ad11fff9fc","After Busan: magnets to world +18% to +22% (full); magnets to US -15% to -37% in early 2026; gallium exports 600 kg in 8 months against 14,364 kg in 2024 (GACC, measured); Dy/Tb oxide to US about zero (Silverado)","","","","","",""
+"B4-009","read by a derivation","B4","","west.germanium.pre_cut","0.4|0.8|0.97","0.4","0.8","0.97","share","2026-08","","","","A","","","T-f2b6f01f96","USGS MCS 2026 germanium (opened); Japan e-Stat in trade_data/out (C5); Census 8112.99.1000 (C2)","","","","","",""
+"B4-014","read by a derivation","B4","","west.tungsten.reroute","0|0.4|1.0","0.0","0.4","1.0","share","2026-02","","","","A","","","T-e1ed9d088d","USGS MCS 2026 tungsten (opened); Sinolytics 2026-07-01 (earlier memo)","","","","","",""
+"B5-001","read by a derivation","B5","","litho.service_loss","0.05|0.5|1","0.05","0.5","1.0","share of throughput","2026-09","","","","C","","","T-70332e32e1","CTS DUVi report (techstatecraft.org/duv), read in full; McGuire testimony; Reuters 2024 (earlier memos)","","","","","",""
+"B5-012","read by a derivation","B5","","litho.gen_spares.r_keep","0.05|0.5|0.95","0.05","0.5","0.95","share","2026-02","","","","C","","","T-2a351d3baa","ASML 2025 annual report: Beijing centre works with local suppliers and specialized repair partners","","","","","",""
+"B9b-001","cited by a handoff proposal; read by a derivation","B9b","","nonfab.licensed.share","0.01|0.07|0.75","0.01","0.07","0.75","x fab output per quarter at 2027Q1","2026-08","","","","B","","","T-87e90ff1fb","Nvidia 10-Q quarter ended 26 Jul 2026 (sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm, opened): H200 shipments to China under 1% of Data Center revenue, sales 'restricted by the PRC government'; FT via thenextweb.com/news/nvidia-h200-china-shipments-bytedance-tencent-hong-kong (opened): about 20,000 H200 delivered by mid-Aug 2026; CNAS 16 Jan 2026 (opened): cap about 850,000 H200","","","","","",""
+"P1S-008","read by a derivation","pair1_china_tool_parts","ESCs for Lam tools (natural experiment)","natural_experiment","Naura developed ESCs to replace worn parts in Lam tools it could no longer service after 2023","","","","qualitative","2025-12-30","","","","B","","","S-60c402d4e2","Reuters: China mandates 50% domestic equipment rule (via AJOT)","https://www.ajot.com/news/exclusive-china-mandates-50-domestic-equipment-rule-for-chipmakers-sourcessay","raw/sources/S-60c402d4e2","","","",""
+"Q3-D-004","cited by a handoff keep row; cited by a handoff proposal","Q3","product_mix / SMIC_SN","SMIC whole-company wafer revenue share by application, 10 quarters 1Q24-2Q26 (see local_copy for full table). Smartphone 31.2 (1Q24), 32.0, 24.9, 24.2, 24.2, 25.2, 21.5, 21.5, 18.9, 16.9 (2Q26). Industrial+Auto 7.2 -> 16.5. Consumer 30.9 -> 44.2. Capacity (8-inch-eq wpm) 814,500 (1Q24) -> 1,096,500 (2Q26), +35% in 9 quarters; utilisation 80.8% -> 93.7%","smartphone share -15.1pp over 8 quarters; largest one-quarter change -7.1pp (2Q24 to 3Q24); capacity growth about 3.4% per quarter","","","","share of wafer revenue","1Q24-2Q26","Wafer Revenue Analysis By Application 3Q25 2Q25 3Q24 Smartphone 21.5% 25.2% 24.9% Computer and Tablet 15.2% 15.0% 16.4% Consumer Electronics 43.4% 41.0% 42.6% Connectivity and IoT 8.0% 8.2% 8.2% Industrial and Automotive 11.9% 10.6% 7.9%","same","Wafer Revenue Analysis By Application, p.5-6 of each release; quote is from the 3Q25 release (6915b489). Series from releases 663c9c80 (1Q24), 66b4a5b9 (2Q24), 672c8aa1 (3Q24), 67ab0dc6 (4Q24), 681c74b6 (1Q25), 689f075f (2Q25), 6915b489 (3Q25), 698ad7da (4Q25), 6a057e3f (1Q26), 6a7d7c4f (2Q26), all /uploads/<id>/ER_EN.pdf","A","Smartphone 31.2 -> 16.9 = -14.3 pp (1Q24 to 2Q26); peak 32.0 (2Q24) to 16.9 = -15.1pp. Capacity: 1,096,500/814,500 = 1.346 over 9 quarters = 3.4%/q compounded.","","S-4963974d5a","SMIC quarterly results announcements 1Q24-2Q26 (ten releases)","https://smic.cdn.shwebspace.com/uploads/6915b489/ER_EN.pdf","raw/sources/S-4963974d5a","build/source_text/S-4963974d5a-648ea2ddb1-v3.txt","normalised","archived source (live capture)","86 million (basic) 
+and 8,007 million (diluted) in 2Q25, and 7,960 million (basic) and 7,981 million (diluted) in 3Q24. 
+ 
+ Revenue was $2,381.8 million in 3Q25, an increase of 7.8% QoQ from $2,209.1 million in 2Q25. The 
+growth was mainly due to the increase in wafer shipment and product mix change in 3Q25. 
+  
+ Cost of sales was $1,859.0 million in 3Q25, compared to $1,759.3 million in 2Q25.  
+ 
+ Gross profit was $522.8 million in 3Q25, compared to $449.8 million in 2Q25.  
+ 
+ Gross margin was 22.0% in 3Q25, compared to 20.4% in 2Q25. 
+ 
+ Operating expenses were $171.7 million in 3Q25, compared to $299.1 million in 2Q25. The change 
+was mainly due to the reasons stated in Operating Expenses below. 
+ 
+ Other income, net was $14.0 million loss in 3Q25, compared to $9.7 million gain in 2Q25. The change 
+was mainly due to the reasons stated in Other Income, Net below. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+- 5 - 
+ 
+ 
+Analysis of Revenue 
+ 
+Revenue Analysis       
+By Geography 3Q25 2Q25 3Q24 
+China 86.2% 84.1% 86.4% 
+America 10.8% 12.9% 10.6% 
+Eurasia 3.0% 3.0% 3.0% 
+By Service Type 3Q25 2Q25 3Q24 
+Wafers 95.2% 94.6% 94.4% 
+Others 4.8% 5.4% 5.6% 
+Wafer Revenue Analysis       
+By Application 3Q25 2Q25 3Q24 
+Smartphone 21.5% 25.2% 24.9% 
+Computer and Tablet 15.2% 15.0% 16.4% 
+Consumer Electronics 43.4% 41.0% 42.6% 
+Connectivity and IoT 8.0% 8.2% 8.2% 
+Industrial and Automotive 11.9% 10.6% 7.9% 
+By Size 3Q25 2Q25 3Q24 
+8” wafers 23.0% 23.9% 21.5% 
+12” wafers 77.0% 76.1% 78.5% 
+ 
+Capacity 
+ 
+ Monthly capacity in creased to 1,022,750 standard logic 8 -inch equivalent wafers  in 3Q25 from 
+991,250 standard logic 8-inch equiva"
+"Q3-D-030","cited by a handoff proposal","Q3","qualification / CXMT_HBM_BE","Samsung HBM3E customer (Nvidia) qualification: audit late Sep 2024, qualification expected late May-early Jun 2025 (about 2-3 quarters after audit, longer from first samples), delayed by power/thermal redesign; incumbent with front-end and packaging already running","2-3 quarters audit-to-qualification (expected, not confirmed)","","","","quarters","2025-03","Samsung is likely to secure qualification from NVIDIA between late May and early June.","same","article body","C","","","S-901d7f722d","TrendForce News: Samsung Reportedly Scores High in Review, NVIDIA HBM3E Qualification Likely by Early June","https://www.trendforce.com/news/2025/03/18/news-samsung-reportedly-scores-high-in-review-with-nvidias-hbm3e-qualification-likely-by-early-june/","raw/sources/S-901d7f722d","build/source_text/S-901d7f722d-47f61bb73a-v3.txt","exact","archived source (live capture)","                                DataTrack
+                             
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ About TrendForce News 
+ TrendForce News operates independently from our research team, curating key semiconductor and tech updates to support timely, informed decisions. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ News 
+ 
+ 
+ 
+ 
+ 
+ 
+ [News] Samsung Reportedly Scores High in Review, with NVIDIA’s HBM3E Qualification Likely by Early June 
+ 
+ 
+ 2025-03-18 
+ 
+ Semiconductors 
+ 
+ 
+                    editor                 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ While Samsung continues to struggle with its foundry business, it finally has some good news in the memory sector. According to South Korean media outlet  Alpha Economy , Samsung is likely to secure qualification from NVIDIA between late May and early June. 
+ A source told Alpha Economy that Samsung’s DS division recently earned high marks in the post-processing review of its redesigned HBM. Last week,  The Financial News  reported that NVIDIA visited Samsung’s Cheonan packaging plant, suggesting that final quality testing for Samsung’s HBM3E supply to NVIDIA was underway. 
+ Prior to that, NVIDIA had audited Samsung’s HBM at its Pyeongtaek Campus in late September 2024, as per the report. While qualification was expected for both 8-layer and 12-layer HBM3E, approval was reportedly delayed due to power performance issues, the report adds. 
+ However, design modifications have since improved heat dissipation, the report adds. 
+ Notably, industry "
+"Q3-I-095","cited by a handoff keep row","Q3","whole_tools / NEW_DEHUAI / all_tools","荣芯半导体（淮安）有限公司 holds a current排污许可证 for 淮安市淮阴区长江东路599号 (the registered address of Dehuai/德淮半导体): first issued 2022-09-22 (about 13 months after Rongxin bought Dehuai's assets in 2021-08), re-applied 2024-06-19 and 2025-06-20, valid to 2030-06-19. Emission list includes arsine/phosphine/dioxin: a running 12-inch-type process fab with specialty chemistry, not a dormant shell. No tool counts, capacity or output are in the public permit pages.","","","","","","2025-06","荣芯半导体（淮安）有限公司 ... 淮安市淮阴区长江东路599号 ... 申领 1 2022-09-22 ... 重新申请 5 2025-06-20","Rongxin Semiconductor (Huai'an): permit applied 2022-09-22, re-applied 2024-06-19 and 2025-06-20, address Changjiang East Road 599, Huai'an.","search 单位名称=荣芯半导体（淮安）; detail version table","A","Site identity (Rongxin Huai'an permit address = Dehuai registered address 599 Changjiang East Road) is by address match from company directories (qcc, shuidi, aiqicha, cnisa; grade C for the match). Permit facts are A.","Q3-D-056","S-bebc8baa7e","全国排污许可证管理信息平台-公开端: 荣芯半导体（淮安）有限公司","https://permit.mee.gov.cn/perxxgkinfo/syssb/xkgg/xkgg!licenseInformation.action","raw/sources/S-bebc8baa7e","build/source_text/S-bebc8baa7e-d1891899b8-v3.txt","fuzzy","research agent's saved excerpt","
+ 
+ 
+ 
+ 许可信息公开 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+			温馨提示：警惕各类 App、小程序收费引流！本官方平台免费使用，直接登录即可。切勿轻信缴费跳转信息，谨防网络诈骗。法网恢恢，疏而不漏，违法必将追责。
+		 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 申请前信息公开 
+ 许可信息公开 
+ 限期整改 
+ 登记信息公开 
+ 许可注销公告 
+ 许可撤销公告 
+ 许可遗失声明 
+ 重要通知 
+ 法规标准 
+ 网上申报 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页 / 许可信息公开 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   省/直辖市： 
+ 
+ ==请选择省份== 
+ 
+         地市： 
+ 
+ ==请选择城市== 
+ 
+    管理类别： 
+ 
+ ==请选择管理类别== 
+ 重点管理 
+ 简化管理 
+ 
+  单位名称： 
+ 
+ 
+ 
+ 许可证编号： 
+ 
+ 行业类别： 
+ 
+ 
+ 发证日期： 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 省/直辖市 
+ 地市 
+ 许可证编号 
+ 单位名称 
+ 行业类别 
+ 有效期限 
+ 发证日期 
+ 管理类别 
+ 查看 
+ 
+ 
+ 上海市 
+ 市辖区 
+ 91310113832803199E001Q 
+ 上海城建道路工程有限公司第一分公司 
+ 其他非金属矿物制品制造 
+ 2026-10-16至2031-10-15 
+ 2026-10-16 
+ 简化管理 
+ 
+ 
+ 
+ 山东省 
+ 泰安市 
+ 91370921397339386C001X 
+ 山东明德磁窑能源有限公司 
+ 铅蓄电池制造 
+ 2026-10-16至2031-10-15 
+ 2026-10-16 
+ 重点管理 
+ 
+ 
+ 
+ 广东省 
+ 汕头市 
+ 91440500MA4WFUPL84001V 
+ 广东东方锆业科技股份有限公司汕头盐鸿分公司 
+ 其他基础化学原料制造 
+ 2025-07-03至2030-07-02 
+ 2025-07-03 
+ 重点管理 
+ 
+ 
+ 
+ 吉林省 
+ 长春市 
+ 912201017859287219001Z 
+ 吉林省德阳热力有限责任公司 
+ 热力"
+"Q4-3-010","cited by a handoff proposal","Q4","depreciation / electronic equipment (servers incl. GPU) / n/a","Useful life of 'Electronic equipment': 3-5 years in FY2025 20-F (filed 2026-04-23), up from 3-4 years in FY2024 20-F (filed 2025-04-15). Data center machinery and equipment 10 years.","16","12.0","16.0","20.0","quarters (accounting life); FY2024: 12-16","2025-12-31 (FY2025)","Electronic equipment 3-5 years","(English original); prior year: Electronic equipment 3-4 years","Note 2, property and equipment","A","3 yr=12q, 4 yr=16q, 5 yr=20q. Upper bound lengthened by 4 quarters in a year when GPU capex ramped.","","S-e91cdaf22c","Kingsoft Cloud Holdings Ltd Form 20-F FY2025 and FY2024, property and equipment note","https://www.sec.gov/Archives/edgar/data/1795589/000110465926047100/kc-20251231x20f.htm","raw/sources/S-e91cdaf22c","","exact","research agent's saved excerpt",""
+"Q4-3-028","cited by a handoff keep row; cited by a handoff proposal","Q4","rental_price / A100-80G (8-GPU complete machines), H100, H200, H20 96GB, Pro 6000D / mixed","Bare-metal monthly rent per 8-GPU server and per card-hour, VAT included, China: A100-80G Yangtze River Delta lowest 38,000 yuan/month (6.6 yuan/card-hr), average 39,000 (6.77), highest 40,000 (2026-10-09, up 8.6% in one day on the low end); H100 index top 87,000 yuan/month (about 14.9 yuan/card-hr), a buyer bid 88,000 (2026-10-12); H200 five-year closed 132,000 yuan/month (22.92 yuan/card-hr); Pro 6000D three-year 32,000 (5.56).","0.44","0.29","0.44","0.44","A100 rent as a fraction of H100 rent (6.6/14.9 = 0.44) and of H200 rent (6.6/22.92 = 0.29); compare dense-BF16 compute ratio A100/H100 = 312/989 = 0.315","2026-10-09 to 2026-10-12","The lowest monthly rent rose from 35,000 yuan to 38,000 yuan, an increase of 8.6%; the lowest per-card-hour price rose from 6.08 yuan to 6.6 yuan, an increase of 8.6%.","(English original, SMM English edition)","Market overview; A100-80G section; SMM View","B","A100: 38,000/8/720 h = 6.60 yuan/card-hr (SMM's own conversion 6.6; implies 8 cards and 720 h per month). H100: 87,000/8/720 = 15.1 (SMM index top; 14.9 using 730 h). H200: SMM states 22.92. A100/H100 = 6.6/15.1 = 0.44. A100/H200 = 6.6/22.92 = 0.29. Dense BF16: A100 312, H100 989 (so 0.315), H200 989. Price per unit of compute: A100 6.6/312 = 0.0212; H100 15.1/989 = 0.0153; H200 22.92/989 = 0.0232 (yuan per card-hour per dense TFLOP). So a 6-year-old A100 rents at 1.4x the H100 price per TFLOP and 0.9x the H200 price.","","S-fda4ac4e58","SMM Computing Power Midday Review (2026-10-09; 2026-10-12); SMM Computing Power Rental Composite Price Index notice (2026-09-18)","https://news.metal.com/newscontent/104148263-smm-computing-power-midday-review-a100-monthly-rental-prices-catch-up-h200-long-term-contract-leasing-exceeds-130000","raw/sources/S-fda4ac4e58","build/source_text/S-fda4ac4e58-821151f51a-v3.txt","exact","archived source (live capture)",", with quotes for compliance-restricted models probing the lower edge. Data center-grade existing cards tightened, long-term leasing agreements strengthened, and market stratification intensified. [Market Overview]  
+ Of the 19 indices collected this morning, 18 remained unchanged, with the only movement seen in the Yangtze River Delta A100-80G complete machines. Low-priced resources of existing N cards continued to be absorbed, and long-cycle closed prices broke through the upper bound again, presenting a divergent pattern of ""shrinking inventory and strengthening long-term contracts.""  
+ [A100-80G in the Yangtze River Delta: Low-priced supply cleared first, price center shifted upward]  
+ The lowest monthly rent rose from 35,000 yuan to 38,000 yuan, an increase of 8.6%; the lowest per-card-hour price rose from 6.08 yuan to 6.6 yuan, an increase of 8.6%. The average monthly rent rose from 37,500 yuan to 39,000 yuan, an increase of 4.0%; the average per-card-hour price rose accordingly from 6.51 yuan to 6.77 yuan. The highest price remained unchanged at 40,000 yuan. The low-price tier was absorbed first while the highest price remained unbroken, indicating that the overall price center shifted upward while the ceiling had yet to be opened.  
+ [H200 in Northwest China: Five-year closed price broke through 130,000 for the first time]  
+ 64 H200 units in Northwest China were offered for spot rental with a five-year closed contract, two months' deposit and two months' rent in advance, and IB networking, at a monthly rent of 132,000 yuan per unit"
+"Q5-R1-015","cited by a handoff proposal","Q5","fold event / E10","US rescinds EDA export restrictions and ethane licence requirement on China (letters imposed late May / June 2025); Synopsys/Cadence/Siemens restore access on 2 Jul","2025-07-02","","","","date","2025-07-03","Earlier in the day, the U.S. also sent letters to ethane producers to rescind a restrictive licensing requirement on exports to China imposed in late May and June.","","","C","","","S-ef9d1ba5c8","As trade war truce with China holds, US lifts curbs for chip design software and ethane (Reuters via The Standard HK)","https://www.thestandard.com.hk/world/article/305946/As-trade-war-truce-with-China-holds-US-lifts-curbs-for-chip-design-software-and-ethane","raw/sources/S-ef9d1ba5c8","build/source_text/S-ef9d1ba5c8-7bf499d249-v3.txt","exact","archived source (live capture)","ditorial Insights Games Crossword INTERNATIONAL WORLD As trade war truce with China holds, US lifts curbs for chip design software and ethane WORLD 03-07-2025 09:04 HKT The United States has lifted restrictions on exports to China for chip design software developers and ethane producers, a further sign of de-escalating U.S.-Sino trade tensions including concessions from Beijing over rare earths. ADVERTISEMENT SCROLL TO CONTINUE WITH CONTENT Synopsys SNPS.O, Cadence Design Systems CDNS.O and Siemens SIEGn.DE, three of the world's largest electronic design automation (EDA) software developers, said on Wednesday they are restoring access to their software and technology for customers in China. Earlier in the day, the U.S. also sent letters to ethane producers to rescind a restrictive licensing requirement on exports to China imposed in late May and June. The restrictions on EDA software developers and ethane producers were just some of many countermeasures imposed by U.S. President Donald Trump's administration in response to China's export suspension of rare earths and related magnets in April. Beijing's move on rare earths, part of retaliation against Trump's earlier tariffs this year, has upended supply chains central to automakers, aerospace manufacturers, semiconductor companies and military contractors. The issue threatened to scupper a bilateral trade deal. On Friday, China's commerce ministry said that following talks with the U.S., the two sides have confirmed a framework under which China will review export applications for contro"
+"Q5-R3-001","cited by a handoff proposal","Q5","market / polymarket-ai-export-relief-may2026","Polymarket: P(Trump/administration officially announces any relief from US export restrictions on AI chips, advanced computing chips, SME or other AI tech to China, 11 May-22 May 2026) - resolved NO","0.0155","0.0155","0.0155","0.72","probability (last pre-close daily price; low/high = range of daily closes)","2026-05-23","This market will resolve to “Yes” if Donald Trump or the Trump administration officially announces any reduction, suspension, exemption, or other relief from U.S. export restrictions on artificial intelligence chips, advanced computing chips, semiconductor manufacturing equipment, or other AI-related technology exports to China between market creation and May 22, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.","","market id 2169753; gamma-api.polymarket.com/events?slug=trump-xi-summit-what-will-trump-announce-by-may-22; CLOB prices-history","A","Daily closes (UTC) from CLOB prices-history, fidelity 1440: 05-12 0.295; 05-13 0.30; 05-14 0.56; 05-15 0.72; 05-16 0.235; 05-17 0.30; 05-18 0.11; 05-19 0.085; 05-20 0.045; 05-21 0.033; 05-22 0.0155; lastTradePrice 0.122 post-close. outcomePrices [""0"",""1""] = No; umaResolutionStatus resolved; closedTime 2026-05-23 06:14 UTC. Created 2026-05-11; end 2026-05-22; volume USD 39,094.","","S-3139728282","Polymarket: Will Trump announce AI export restrictions relief for China? (Trump-Xi Summit: What will Trump announce by May 22?)","https://polymarket.com/event/trump-xi-summit-what-will-trump-announce-by-may-22","raw/sources/S-3139728282","build/source_text/S-3139728282-593c7915ae-v3.txt","mismatch","archived source (live capture)","e odds shift as new information emerges. How will ""Trump-Xi Summit: What will Trump announce by May 22?"" be resolved? The resolution rules for ""Trump-Xi Summit: What will Trump announce by May 22?"" define exactly what needs to happen for each outcome to be declared a winner — including the official data sources used to determine the result. You can review the complete resolution criteria in the ""Rules"" section on this page above the comments. We recommend reading the rules carefully before trading, as they specify the precise conditions, edge cases, and sources that govern how this market is settled. Can I follow ""Trump-Xi Summit: What will Trump announce by May 22?"" without placing a trade? Yes. You don't need to trade to stay informed. This page serves as a live tracker for ""Trump-Xi Summit: What will Trump announce by May 22?."" The outcome probabilities update in real-time as new trades come in. You can bookmark this page and check the comments section to see what other traders are saying. You can also use the time-range filters on the chart to see how the odds have shifted over time. It's a free, real-time window into what the market expects to happen. Why are Polymarket's odds for ""Trump-Xi Summit: What will Trump announce by May 22?"" considered reliable? Polymarket odds are set by real traders putting real money behind their beliefs, which tends to surface accurate predictions. With $1.7 million traded on “Trump-Xi Summit: What will Trump announce by May 22?,” these prices aggregate the collective knowledge and conviction of thousands of participants — often outperforming polls, expert forecasts, and traditional surveys. Prediction markets like Polymarket have a strong track record of accuracy, especially as events approach their resolution date. For example, Polymarket has a one month accura"
+"Q6-2-009","cited by a handoff keep row; cited by a handoff proposal","Q6","licence_decision / licensed","Status of MI325 imports into China as of AMD's 10-Q for the quarter ended 27 Jun 2026: licences granted Feb 2026, still unknown whether imports allowed; 25% tariff on US inspection. No MI325 China revenue stated.","","","","","n/a","2026-06-27 (filed 2026-08-05)","In February 2026, the U.S. government granted us some export licenses authorizing us to ship our AMD Instinct MI325 products to certain China-based customers. We do not yet know whether any imports of MI325 products will be allowed into China.","","Risk factors / MD&A (export controls)","A","","","S-6948afd9ed","AMD Form 10-Q for the quarter ended June 27, 2026","https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm","raw/sources/S-6948afd9ed","","exact","research agent's saved excerpt",""
+"Q6-2-023","cited by a handoff keep row; cited by a handoff proposal","Q6","beijing_policy / licensed","Reported (The Information, 27 Sep 2026; Reuters could not verify) that China's MIIT asked ByteDance, Alibaba and others to report purchase quantities and use for the RTX Pro 5500 and told some it intends to approve; chip believed to fall outside current US export controls","","","","","n/a (qualitative; no volumes)","2026-09-27","The ministry has reportedly told some companies it intends to approve the purchases.","","Summary bullets","D","","","S-d3e89dd8e5","China may let Alibaba, ByteDance buy new Nvidia chips, The Information reports (investingLive, relaying The Information and Bloomberg)","https://investinglive.com/stocks/china-may-let-alibaba-bytedance-buy-new-nvidia-chips-the-information-reports","raw/sources/S-d3e89dd8e5","build/source_text/S-d3e89dd8e5-5875af5235-v3.txt","exact","archived source (live capture)","om Beijing or from Nvidia, would be the key catalyst for a bigger move either way. --- 
+China may be preparing to let Alibaba and ByteDance buy Nvidia's newest high-end chip, an unverified report says, in a move some industry executives think could sidestep existing US export rules. Summary: The Information reports, citing two people familiar with the matter, that China's government has signalled it could allow domestic firms including ByteDance and Alibaba to buy Nvidia's RTX Pro 5500 chip. China's Ministry of Industry and Information Technology has reportedly asked companies including ByteDance and Alibaba to detail their purchase plans for the chip, including quantities and intended use. The ministry has reportedly told some companies it intends to approve the purchases. Some industry executives are said to expect the RTX Pro 5500 to fall outside current US export restrictions. Reuters said it could not immediately verify The Information's report. An Nvidia spokesperson said US firms remain constrained by a mix of outdated US export controls covering older gaming-era products and by China's own limits on US imports. US equity index futures reopen for the week on CME Globex at 6pm US Eastern time (2200 GMT), the first point where markets can price in this and other weekend headlines. 
+China may be preparing to loosen its stance on Nvidia purchases, according to a report from The Information that has not been independently verified. Citing two people familiar"
+"Q6-3-022","cited by a handoff proposal","Q6","projection / smuggled","Chip Security Act status: House Foreign Affairs ordered reported 42-0 on 26 Mar 2026; Senate S.1705 never left committee; requires location verification 180 days after enactment","180","","180.0","","days from enactment to the location-verification requirement; not enacted as of 2026-10-15","2026-10-15","Not later than 180 days after the date of the enactment of this Act, the Secretary shall require any covered integrated circuit product to be outfitted with chip security mechanisms that implement location verification","","","A","[verifier] Applies to covered products before export, reexport or in-country transfer abroad, 180 days after enactment. Not enacted as of 2026-10-15.","","S-0a0f85812a","H.R.3447 and S.1705, Chip Security Act, Congress.gov actions and text","https://www.congress.gov/bill/119th-congress/house-bill/3447/all-actions","raw/sources/S-0a0f85812a","","exact","research agent's saved excerpt",""
+"Q7-A-037","cited by a handoff keep row","Q7","capacity / CXMT_HBM_BE / DRAM wafer starts into HBM (SemiAnalysis estimate via Epoch AI)","CXMT DRAM wafer starts/month into HBM in 2028: 100,000 (SemiAnalysis via Epoch). The 5k/30k/55k points of the same series are carried by A3-015/016/017; this row keeps only the 2028 point to avoid double counting. Epoch models Huawei taking 75% (2026) falling to 65% (2028) of CXMT HBM output.","100000","100000.0","100000.0","100000.0","DRAM wafers/month into HBM","2028","SemiAnalysis estimates that CXMT’s allocation of wafer starts per month to HBM will grow from 5,000 at the end of 2025 to 30,000 in 2026, 55,000 in 2027, and 100,000 in 2028.","same (English)","modelling section, para on CXMT and XMC","C","","","S-9a1892b28d","Epoch AI, Will Huawei catch up to Nvidia by 2030? (Huawei's roadmap to 2031)","https://epoch.ai/publications/huaweis-roadmap-to-2031","raw/sources/S-9a1892b28d","build/source_text/S-9a1892b28d-89ff5a9b1f-v3.txt","exact","research agent's saved excerpt","Latest Our work Featured Trends in AI Data on AI Capabilities & benchmarking Publications Papers & reports Data Insights Newsletter Podcast All publications Data explorers AI capabilities AI models AI data centers AI chip sales AI companies Polling on AI usage All data explorers Our benchmarks Epoch Capabilities Index MirrorCode FrontierMath: Open Problems Epoch Automation Reports Earthborne Rangers Topics AI progress Scaling Software progress Open models Capabilities & benchmarks Math Industry Leading companies Finances Geopolitics Infrastructure Chips Data centers Energy Impacts Adoption & use Economic impact Future of AI About Who we are About us Our team Transparency Engage with us Careers Press Work with our experts Donate Contact 
+ 
+ 
+ 
+ 
+ 
+ Latest Our work Featured Trends in AI Data on AI Capabilities & benchmarking Publications Papers & reports Data Insights Newsletter Podcast All publications Data explorers AI capabilities AI models AI data centers AI chip sales AI companies Polling on AI usage All data explorers Our benchmarks Epoch Capabilities Index MirrorCode FrontierMath: Open Problems Epoch Automation Reports Earthborne Rangers Navigate by topic AI progress Scaling Software progress Open models Capabilities & benchmarks Math Industry Leading companies Finances Geopolitics Infrastructure Chips Data centers Energy Impacts Adoption & use Economic impact Future of AI About Who we are About us Our team Transparency Engage with us Careers Press Work with our experts Donate Contact 
+ 
+ 
+ Publications 
+ 
+ 
+ Will Huawei catch up to Nvidia by "
+"Q7-C-022","cited by a handoff proposal","Q7","qualification / CN_ALL / 12-inch ultra-precision wafer thinning (grind + polish + clean) Versatile-GP300","First-unit acceptance (首台验证) of GP300 at an undisclosed customer's advanced process; units previously sent to memory, advanced-packaging and CIS customers for validation; filing itself says more validation and market development still needed","1","","1.0","","first unit accepted (2024-09)","2024-09-20","该机型已发往存储、先进封装、CIS等不同工艺的客户端进行验证。近日，公司12英寸超精密晶圆减薄机Versatile-GP300完成首台验证工作。","The model has been sent to customers in memory, advanced packaging, CIS and other processes for validation. Recently the 12-inch Versatile-GP300 completed its first-unit validation.","p.1","A","","","S-0e876d769e","华海清科股份有限公司关于12英寸超精密晶圆减薄机完成首台验证的自愿性披露公告 (2024-053)","https://static.cninfo.com.cn/finalpage/2024-09-20/1221244270.PDF","raw/sources/S-0e876d769e","build/source_text/S-0e876d769e-5f91bc0c0c-v3.txt","normalised","archived source (live capture)",""
+"Q7-C-080","cited by a handoff keep row; cited by a handoff proposal","Q7","ramp_rate / CN_ALL / all semiconductor equipment for new/expanded fab capacity (policy requirement)","Unpublished rule (reported Dec 2025): chipmakers adding capacity must show via procurement tenders that at least 50% of equipment is Chinese-made; flexible where supply is lacking; relaxed for advanced lines; authorities aim eventually for 100%. Scope (whether HBM/packaging lines are covered) not stated","50","","50.0","","% minimum domestic equipment share for new capacity","2025-12-30","China is requiring chipmakers to use at least 50% domestically made equipment for adding new capacity","(same)","paras 1-5","B","","","S-7c4db45fce","Exclusive: China mandates 50% domestic equipment rule for chipmakers, sources say (Reuters, via Yahoo Finance)","https://finance.yahoo.com/news/exclusive-china-mandates-50-domestic-090850539.html","raw/sources/S-7c4db45fce","build/source_text/S-7c4db45fce-6e70c699b8-v3.txt","exact","archived source (live capture)","           Russell 2000 Futures      2,789.80   +8.00   +0.29%             10-Yr Bond      5.09   -0.10   -1.95%             VIX      16.46   -0.41   -2.43%             Gold      4,201.80   +31.70   +0.76%             Bitcoin USD      81,885.83   +393.11   +0.48%             Crude Oil Nov 26      95.80   -0.70   -0.73%             US Private Equity      10,942.28   +14.10   +0.13%                                 ADVERTISEMENT                                Exclusive: China mandates 50% domestic equipment rule for chipmakers, sources say                 Reuters    Updated  December 30, 2025   4 min read                                                             SINGAPORE, Dec 30 (Reuters) - China is requiring chipmakers to use at least 50% domestically made equipment for adding new capacity, three people familiar with the matter said, as Beijing pushes to build a self-sufficient semiconductor supply chain.      The rule is not publicly documented, but chipmakers seeking state approval to build or expand their plants have been told ​by authorities in recent months that they must prove through procurement tenders that at least half their equipment will be Chinese-made, the people told Reuters.                The mandate is one of the most ‌significant measures Beijing has introduced to wean itself off reliance on foreign technology, a push that gathered pace after the U.S. tightened technology export restrictions in 2023, banning sales of advanced AI chips and semiconductor equi"
+"Q7-P28","a handoff proposal","Q7","proposed values for the model parameter hbm_bond.A_rel_start (Q7 handoff, 5. Domestic substitution)","hbm_bond.A_rel_start","0.02","0","0.02","0.1","multiple of baseline tool imports","2026-10-16","","","5. Domestic substitution","C","The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share of new tools. No domestic TC bonder on any HBM line: Quick is sampling (Q7-C-016). PrecixioNext claims volume production for CoWoS/EMIB, not HBM (Q7-C-086, C). China lost bonding-tool share (Q7-C-072). Lags 6-24+ months (Q7-C-107), a front-end deposition analogue.","Q7-C-016;Q7-C-086;Q7-C-072;Q7-C-107;Q7-C-080;Q7-C-134;Q7-C-109","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P29","a handoff proposal","Q7","proposed values for the model parameter hbm_bond.A_rel_end (Q7 handoff, 5. Domestic substitution)","hbm_bond.A_rel_end","0.3","0.05","0.3","1","multiple of baseline tool imports","2026-10-16","","","5. Domestic substitution","C","The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share of new tools. No domestic TC bonder on any HBM line: Quick is sampling (Q7-C-016). PrecixioNext claims volume production for CoWoS/EMIB, not HBM (Q7-C-086, C). China lost bonding-tool share (Q7-C-072). Lags 6-24+ months (Q7-C-107), a front-end deposition analogue.","Q7-C-016;Q7-C-086;Q7-C-072;Q7-C-107;Q7-C-080;Q7-C-134;Q7-C-109","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P30","a handoff proposal","Q7","proposed values for the model parameter hbm_bond.alpha_tool (Q7 handoff, 5. Domestic substitution)","hbm_bond.alpha_tool","0.6","0.3","0.6","0.9","share","2026-10-16","","","5. Domestic substitution","C","The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). No domestic TC bonder on any HBM line: Quick is sampling (Q7-C-016). PrecixioNext claims volume production for CoWoS/EMIB, not HBM (Q7-C-086, C). China lost bonding-tool share (Q7-C-072). Lags 6-24+ months (Q7-C-107), a front-end deposition analogue.","Q7-C-016;Q7-C-086;Q7-C-072;Q7-C-107;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-017;Q7-C-132;Q7-C-090;Q7-C-130;Q7-C-131","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P31","a handoff proposal","Q7","proposed values for the model parameter hbm_bond.delta_tool_q (Q7 handoff, 5. Domestic substitution)","hbm_bond.delta_tool_q","8","4","8","16","quarters","2026-10-16","","","5. Domestic substitution","C","No domestic TC bonder on any HBM line: Quick is sampling (Q7-C-016). PrecixioNext claims volume production for CoWoS/EMIB, not HBM (Q7-C-086, C). China lost bonding-tool share (Q7-C-072). Lags 6-24+ months (Q7-C-107), a front-end deposition analogue.","Q7-C-016;Q7-C-086;Q7-C-072;Q7-C-107;Q7-C-080;Q7-C-134;Q7-C-109","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P32","a handoff proposal","Q7","proposed values for the model parameter hbm_bond.qual_lag_q (Q7 handoff, 5. Domestic substitution)","hbm_bond.qual_lag_q","6","2","6","10","quarters","2026-10-16","","","5. Domestic substitution","C","No domestic TC bonder on any HBM line: Quick is sampling (Q7-C-016). PrecixioNext claims volume production for CoWoS/EMIB, not HBM (Q7-C-086, C). China lost bonding-tool share (Q7-C-072). Lags 6-24+ months (Q7-C-107), a front-end deposition analogue.","Q7-C-016;Q7-C-086;Q7-C-072;Q7-C-107;Q7-C-080;Q7-C-134;Q7-C-109","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P33","a handoff proposal","Q7","proposed values for the model parameter hbm_thin.A_rel_start (Q7 handoff, 5. Domestic substitution)","hbm_thin.A_rel_start","0.05","0.03","0.05","0.08","multiple of baseline tool imports","2026-10-16","","","5. Domestic substitution","C","The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share of new tools. 0.03 | 0.05 | 0.08: s = Hwatsing's 4.0-7.4% upper bound for its whole grinding/dicing line in China (Q7-C-102), not a share at HBM lines. GH300 shipped its first unit in H1-26 (Q7-C-023); first-unit acceptance takes 9-21 months (Q7-C-022). Hwatsing says its thinning delivery capacity ""no longer supports existing orders"": about 72/yr against 39 on order plus >60 intended (Q7-C-096, A). That limits early `alpha_tool`.","Q7-C-102;Q7-C-023;Q7-C-022;Q7-C-096;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P34","a handoff proposal","Q7","proposed values for the model parameter hbm_thin.A_rel_end (Q7 handoff, 5. Domestic substitution)","hbm_thin.A_rel_end","0.4","0.1","0.4","1.5","multiple of baseline tool imports","2026-10-16","","","5. Domestic substitution","C","The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share of new tools. GH300 shipped its first unit in H1-26 (Q7-C-023); first-unit acceptance takes 9-21 months (Q7-C-022). Hwatsing says its thinning delivery capacity ""no longer supports existing orders"": about 72/yr against 39 on order plus >60 intended (Q7-C-096, A). That limits early `alpha_tool`.","Q7-C-023;Q7-C-022;Q7-C-096;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P35","a handoff proposal","Q7","proposed values for the model parameter hbm_thin.alpha_tool (Q7 handoff, 5. Domestic substitution)","hbm_thin.alpha_tool","0.85","0.6","0.85","1","share","2026-10-16","","","5. Domestic substitution","C","The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). GH300 shipped its first unit in H1-26 (Q7-C-023); first-unit acceptance takes 9-21 months (Q7-C-022). Hwatsing says its thinning delivery capacity ""no longer supports existing orders"": about 72/yr against 39 on order plus >60 intended (Q7-C-096, A). That limits early `alpha_tool`.","Q7-C-023;Q7-C-022;Q7-C-096;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107;Q7-C-097;Q7-C-098;Q7-C-099;Q7-C-102;Q7-C-043","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P36","a handoff proposal","Q7","proposed values for the model parameter hbm_thin.delta_tool_q (Q7 handoff, 5. Domestic substitution)","hbm_thin.delta_tool_q","6","3","6","12","quarters","2026-10-16","","","5. Domestic substitution","C","GH300 shipped its first unit in H1-26 (Q7-C-023); first-unit acceptance takes 9-21 months (Q7-C-022). Hwatsing says its thinning delivery capacity ""no longer supports existing orders"": about 72/yr against 39 on order plus >60 intended (Q7-C-096, A). That limits early `alpha_tool`.","Q7-C-023;Q7-C-022;Q7-C-096;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P37","a handoff proposal","Q7","proposed values for the model parameter hbm_thin.qual_lag_q (Q7 handoff, 5. Domestic substitution)","hbm_thin.qual_lag_q","6","2","6","10","quarters","2026-10-16","","","5. Domestic substitution","C","GH300 shipped its first unit in H1-26 (Q7-C-023); first-unit acceptance takes 9-21 months (Q7-C-022). Hwatsing says its thinning delivery capacity ""no longer supports existing orders"": about 72/yr against 39 on order plus >60 intended (Q7-C-096, A). That limits early `alpha_tool`.","Q7-C-023;Q7-C-022;Q7-C-096;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P38","a handoff proposal","Q7","proposed values for the model parameter hbm_tsv.A_rel_start (Q7 handoff, 5. Domestic substitution)","hbm_tsv.A_rel_start","0.4","0.1","0.4","1","multiple of baseline tool imports","2026-10-16","","","5. Domestic substitution","C","The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share of new tools. Tools are in production elsewhere (Q7-C-033, Q7-C-011). National etch share is 31% (Q7-C-082, C). There is no HBM/CXMT qualification. AMEC stocks overseas parts (Q7-C-119).","Q7-C-033;Q7-C-011;Q7-C-082;Q7-C-119;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P39","a handoff proposal","Q7","proposed values for the model parameter hbm_tsv.A_rel_end (Q7 handoff, 5. Domestic substitution)","hbm_tsv.A_rel_end","1","0.3","1","3","multiple of baseline tool imports","2026-10-16","","","5. Domestic substitution","C","The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share of new tools. Tools are in production elsewhere (Q7-C-033, Q7-C-011). National etch share is 31% (Q7-C-082, C). There is no HBM/CXMT qualification. AMEC stocks overseas parts (Q7-C-119).","Q7-C-033;Q7-C-011;Q7-C-082;Q7-C-119;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P40","a handoff proposal","Q7","proposed values for the model parameter hbm_tsv.alpha_tool (Q7 handoff, 5. Domestic substitution)","hbm_tsv.alpha_tool","0.9","0.6","0.9","1","share","2026-10-16","","","5. Domestic substitution","C","The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). Tools are in production elsewhere (Q7-C-033, Q7-C-011). National etch share is 31% (Q7-C-082, C). There is no HBM/CXMT qualification. AMEC stocks overseas parts (Q7-C-119).","Q7-C-033;Q7-C-011;Q7-C-082;Q7-C-119;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107;Q7-C-095;Q7-C-118;Q7-C-125","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P41","a handoff proposal","Q7","proposed values for the model parameter hbm_tsv.delta_tool_q (Q7 handoff, 5. Domestic substitution)","hbm_tsv.delta_tool_q","4","2","4","10","quarters","2026-10-16","","","5. Domestic substitution","C","Tools are in production elsewhere (Q7-C-033, Q7-C-011). National etch share is 31% (Q7-C-082, C). There is no HBM/CXMT qualification. AMEC stocks overseas parts (Q7-C-119).","Q7-C-033;Q7-C-011;Q7-C-082;Q7-C-119;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P42","a handoff proposal","Q7","proposed values for the model parameter hbm_tsv.qual_lag_q (Q7 handoff, 5. Domestic substitution)","hbm_tsv.qual_lag_q","3","1","3","8","quarters","2026-10-16","","","5. Domestic substitution","C","Tools are in production elsewhere (Q7-C-033, Q7-C-011). National etch share is 31% (Q7-C-082, C). There is no HBM/CXMT qualification. AMEC stocks overseas parts (Q7-C-119).","Q7-C-033;Q7-C-011;Q7-C-082;Q7-C-119;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P43","a handoff proposal","Q7","proposed values for the model parameter hbm_depo.A_rel_start (Q7 handoff, 5. Domestic substitution)","hbm_depo.A_rel_start","0.35","0.1","0.35","0.8","multiple of baseline tool imports","2026-10-16","","","5. Domestic substitution","C","The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share of new tools. Q7-C-009, Q7-C-001, Q7-C-034, Q7-C-120. National deposition share is 27% (Q7-C-082).","Q7-C-009;Q7-C-001;Q7-C-034;Q7-C-120;Q7-C-082;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P44","a handoff proposal","Q7","proposed values for the model parameter hbm_depo.A_rel_end (Q7 handoff, 5. Domestic substitution)","hbm_depo.A_rel_end","1","0.3","1","3","multiple of baseline tool imports","2026-10-16","","","5. Domestic substitution","C","The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share of new tools. Q7-C-009, Q7-C-001, Q7-C-034, Q7-C-120. National deposition share is 27% (Q7-C-082).","Q7-C-009;Q7-C-001;Q7-C-034;Q7-C-120;Q7-C-082;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P45","a handoff proposal","Q7","proposed values for the model parameter hbm_depo.alpha_tool (Q7 handoff, 5. Domestic substitution)","hbm_depo.alpha_tool","0.9","0.6","0.9","1","share","2026-10-16","","","5. Domestic substitution","C","The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). Q7-C-009, Q7-C-001, Q7-C-034, Q7-C-120. National deposition share is 27% (Q7-C-082).","Q7-C-009;Q7-C-001;Q7-C-034;Q7-C-120;Q7-C-082;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107;Q7-C-012;Q7-C-127;Q7-C-041;Q7-C-071","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P46","a handoff proposal","Q7","proposed values for the model parameter hbm_depo.delta_tool_q (Q7 handoff, 5. Domestic substitution)","hbm_depo.delta_tool_q","5","2","5","10","quarters","2026-10-16","","","5. Domestic substitution","C","Q7-C-009, Q7-C-001, Q7-C-034, Q7-C-120. National deposition share is 27% (Q7-C-082).","Q7-C-009;Q7-C-001;Q7-C-034;Q7-C-120;Q7-C-082;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P48","a handoff proposal","Q7","proposed values for the model parameter hbm_metro.A_rel_start (Q7 handoff, 5. Domestic substitution)","hbm_metro.A_rel_start","0.1","0.05","0.1","0.2","multiple of baseline tool imports","2026-10-16","","","5. Domestic substitution","C","The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). A = s / (1 − s), where s is the domestic share of new tools. Q7-C-113 (A), Q7-C-085 (B), Q7-C-047.","Q7-C-113;Q7-C-085;Q7-C-047;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P50","a handoff proposal","Q7","proposed values for the model parameter hbm_metro.alpha_tool (Q7 handoff, 5. Domestic substitution)","hbm_metro.alpha_tool","0.6","0.35","0.6","0.85","share","2026-10-16","","","5. Domestic substitution","C","The verifier's bands are in `domestic_substitutes.csv` (VA_* columns). Q7-C-113 (A), Q7-C-085 (B), Q7-C-047.","Q7-C-113;Q7-C-085;Q7-C-047;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107;Q7-C-048;Q7-C-050;Q7-C-055","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P51","a handoff proposal","Q7","proposed values for the model parameter hbm_metro.delta_tool_q (Q7 handoff, 5. Domestic substitution)","hbm_metro.delta_tool_q","8","4","8","16","quarters","2026-10-16","","","5. Domestic substitution","C","Q7-C-113 (A), Q7-C-085 (B), Q7-C-047.","Q7-C-113;Q7-C-085;Q7-C-047;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""
+"Q7-P52","a handoff proposal","Q7","proposed values for the model parameter hbm_metro.qual_lag_q (Q7 handoff, 5. Domestic substitution)","hbm_metro.qual_lag_q","6","2","6","12","quarters","2026-10-16","","","5. Domestic substitution","C","Q7-C-113 (A), Q7-C-085 (B), Q7-C-047.","Q7-C-113;Q7-C-085;Q7-C-047;Q7-C-080;Q7-C-134;Q7-C-109;Q7-C-107","T-b2c6034391","research/Q7/model_handoff.md, section 5. Domestic substitution","","","","","",""

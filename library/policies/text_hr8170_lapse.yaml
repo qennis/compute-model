@@ -1,0 +1,13 @@
+# phase 2-3 text, variant: H.R. 8170 with controls lapsing at the five-year sunset
+id: text_hr8170_lapse
+kind: policy
+label: H.R. 8170 as introduced, controls lapse at the five-year sunset (variant)
+status: example
+sources:
+- D093
+base: text_hr8170
+hits:
+  china:
+    sunset: true
+note: 'Migrated from configs/toy.yaml phase2.allied[''HR8170-lapse''] (lane A1, D-RS-A1-01). phase 2-3 text, variant: H.R. 8170 with
+  controls lapsing at the five-year sunset.'

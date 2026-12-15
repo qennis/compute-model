@@ -1,0 +1,26 @@
+# phase 2-3 text: S. 4281, NL and JP adopt; alignment carries no servicing test
+id: text_s4281
+kind: policy
+label: S. 4281, NL and JP adopt; alignment carries no servicing test
+status: example
+sources:
+- D082
+- D092
+- D093
+field_sources:
+  hits.china: D082
+hits:
+  china:
+    US: 1
+    NL: 1
+    JP: 1
+    sunset: false
+    service:US: 1.0
+    eff:NL: scenario.eff.aligned
+    eff:JP: scenario.eff.aligned
+    service:NL: scenario.service_denial.aligned
+    service:JP: scenario.service_denial.aligned
+    lag:NL: scenario.waiver_q
+    lag:JP: scenario.waiver_q
+note: 'Migrated from configs/toy.yaml phase2.allied[''S4281''] (lane A1, D-RS-A1-01). phase 2-3 text: S. 4281, NL and JP adopt; alignment
+  carries no servicing test.'

@@ -1,0 +1,23 @@
+{
+ "source_id": "S-5fed2f1820",
+ "url": "https://www.neweastech.com/products?id=1",
+ "url_normalized": "https://www.neweastech.com/products?id=1",
+ "retrieved_at": "2026-10-16T03:51:49Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.neweastech.com/products?id=1",
+ "redirects": [],
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 43310,
+ "sha256": "5895c47a846f98075fe5f4822e93bf538735c4b006552b7449d42f6830255333",
+ "payload": "raw/sources/S-5fed2f1820/payload.html",
+ "warc": "raw/sources/S-5fed2f1820/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "http://web.archive.org/web/20260421010309/https://neweastech.com/products?id=1",
+ "wayback_timestamp": "20260421010309",
+ "wayback_status": "",
+ "wayback_lookup": "ok",
+ "cdx_lookup": "ok",
+ "wayback_mime": "text/html"
+}

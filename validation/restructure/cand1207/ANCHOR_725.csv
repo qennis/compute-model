@@ -1,0 +1,7 @@
+item,q16,q28,note
+12-05 candidate grid,7.2468,17.7089,"grid-20261205-acd398fc, built on acd398fc (cells identical to grid-20261205-fffbc899, D-RS-GRID-43b); GRID.csv sha256 04714fbfc381...; the grid/GRID.csv carried unchanged by integration from 3ca1e868 through 2d74d1ec and c1f7a5e0"
+acd398fc code re-run on the same draws,7.2468,17.7089,"reproduces the 12-05 grid exactly (grid path, seeds 1-5 x 2,000)"
+c1f7a5e0 code on the same draws (waterfall start),7.2159,17.6247,"differs from 7.2468 because px2b (04ac33e9) and px1b (2d74d1ec) merged after acd398fc was built and no grid was rebuilt; paired acd398fc -> c1f7a5e0: median -0.031 (p05 -0.083, p95 +0.009) q16, -0.066 q28"
+this build,7.7271,18.2982,"grid-20261207-8904cb49, GRID.csv sha256 2288db178bcf..."
+acd398fc -> 8904cb49 paired,"+0.320 (p05 -0.541, p95 +1.933)","+0.286 (p05 -1.354, p95 +3.442)",the 12-05 candidate to this build on the same draws; shift in medians +0.480 / +0.589; every draw moves
+c1f7a5e0 -> 8904cb49 paired,+0.354,+0.358,WATERFALL_CAND1207.csv (shift in medians +0.511 / +0.673)

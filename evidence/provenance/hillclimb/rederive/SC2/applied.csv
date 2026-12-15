@@ -1,0 +1,6 @@
+param_id,before,after,status,why
+ally.leakage.JP,0.2|0.6|1.0,0.2|0.9|1.0,applied,move central
+ally.leakage.KR,0.45|0.7|0.9,0.6|1|1,applied,move central
+west.nd_magnet.outbid,0|0.3|1,0|0.3|1,applied,keep
+west.dy_magnet.outbid,0|0.3|1,0|0.3|1,applied,keep
+scenario.cut_effectiveness.tool,0.2|0.85|1,0.2|0.85|1,applied,keep

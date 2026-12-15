@@ -1,0 +1,447 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B10-033","read by a derivation","B10","","west.ndfeb_magnet.stock_months","1|2.5|6","1.0","2.5","6.0","","2026-10-13","","","","C","","","L-268932b222","sourcing/B2.md (1.2 months of cumulative US import shortfall in 2025 with isolated stoppages)","","sourcing/B2.md","","","",""
+"B10-036","read by a derivation","B10","","west.ndfeb_magnet.substitute_lag_q","4|8|16","4.0","8.0","16.0","","2026-10-13","","","","C","","","L-268932b222","sourcing/B2.md section 5 (MP, eVAC, Neo, Noveon nameplates and dates)","","sourcing/B2.md","","","",""
+"B10-076","read by a derivation","B10","","west.pcb.allied_upstream_china.SEA","0.29|0.55|0.87","0.29","0.55","0.87","","2026-10-13","","","","A","","","T-96906562b2","UN Comtrade annual HS6 741021, Thailand, Malaysia imports by partner 2024 and 2025, pulled 2026-10-13: copper-clad laminate from China 60% of Thai (2025; 45% in 2024), 29% of Malaysian; UN Comtrade annual HS6 701963, Thailand, Malaysia imports by partner 2024 and 2025, pulled 2026-10-13: woven glass fabric from China 56% of Thai (4% in 2024), 87% of Malaysian","","","","","",""
+"B10-109","read by a derivation","B10","","west.pv.china_share_us_direct","0.0|0.001|0.01","0.0","0.001","0.01","","2026-10-13","","","","A","","","T-0d8fc3bec7","US Census intltrade imports API HS6 854143 (general imports value; 2024 / 2025 / Jan-Aug 2026), pulled 2026-10-13: modules China 0.4% / 0.9% / 0.1% of $14.4bn / $6.4bn / $2.8bn (8 months); top origins 2026 Philippines 28%, Ethiopia 15%, Kenya 13%, Indonesia 12%; cells 854142 China 0.0%","","","","","",""
+"B10-140","read by a derivation","B10","","west.tungsten.wf6_japan_world_share","0.2|0.24|0.25","0.2","0.24","0.25","","2026-08-22","","","","B","","","T-5443052521","Digital Today 2026-06-30 (opened): 'Japanese companies account for about 24 percent of global WF6 output'; Korea Times 2026-08-22 (opened): 'roughly one-quarter'","","","","","",""
+"B11-013","read by a derivation","B11","","node.JP.tungsten.upstream_china","0.6|0.85|0.95","0.6","0.85","0.95","","2026-10-13","","","","C","","","T-69a0e85caf","Sinolytics 2026-07-01 (opened); Fastmarkets and Kyodo on GACC (extracts)","","","","","",""
+"B11-018","read by a derivation","B11","","node.KR.germanium.upstream_china","0.1|0.3|0.75","0.1","0.3","0.75","","2026-10-13","","","","C","","","T-c249c14137","Business Korea via TrendForce (0.743 in 2022, extract); Argus 2026-06-19 (opened: Canada now dominant)","","","","","",""
+"B11-029","read by a derivation","B11","","sub.alt_supply.lag_q.magnet","1|2|4","1.0","2.0","4.0","","2026-10-13","","","","A","","","T-10a499669f","US Census HTS 8505.11.0070 monthly from Japan (queried)","","","","","",""
+"B11-051","read by a derivation","B11","","slack.ai_demand_share.electrical_equipment","0.1|0.3|0.4","0.1","0.3","0.4","","2026-10-13","","","","C","","","T-7d6004f1be","GE Vernova Q1 2026: $2.4bn of $7.1bn electrification orders (Power Engineering); Wood Mackenzie via Reuters 2026-07-09: up to 40% in accelerated scenarios, under 2% in 2020","","","","","",""
+"B12-039","read by a derivation","B12","","japan.service_share","0.17|0.23|0.36","0.17","0.23","0.36","","year to 2026-03","","","","A","","","T-2637d66bbb","TEL Q4 FY2026 deck; Kokusai 2026-08-06; SCREEN May 2026 deck; Disco data file 2026-07-23","","","","","",""
+"B12-042","read by a derivation","B12","","japan.sub_yr.track","2028|2030|2035","2028.0","2030.0","2035.0","","2026","","","","C","","","T-d4fbe3897c","Dongwu 2026-05-19; Founder Securities via gelonghui 2025-12-27; own reasoning","","","","","",""
+"B12-070","read by a derivation","B12","","japan.share.sic_ring","0.15|0.3|0.5","0.15","0.3","0.5","","2021-2022","","","","C","","P1S-053","T-f527572fe9","Zhicheng reply to SZSE inquiry 2023-11 (QY Research, China CVD-SiC parts 2022); TheElec 2021-03-15; ledger P1S-053","","","","","",""
+"B13b_subsystems-003.1","read by a derivation","B13b","scanner / illuminator and beam delivery (pupil shape, uniformity, pointing)","drift_q","0|0.005|0.02","0.0","0.005","0.02","1/quarter","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. CTS 2026 note 94 (local): beam pointing and alignment must hold 'over years of operation despite mechanical and thermal drift'","","","","","",""
+"B13b_subsystems-003.2","read by a derivation","B13b","scanner / illuminator and beam delivery (pupil shape, uniformity, pointing)","china_recal","0.3|0.6|0.9","0.3","0.6","0.9","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. CTS 2026 note 94 (local): beam pointing and alignment must hold 'over years of operation despite mechanical and thermal drift'","","","","","",""
+"B13b_subsystems-003.4","read by a derivation","B13b","scanner / illuminator and beam delivery (pupil shape, uniformity, pointing)","node_sensitivity","3.0","","3.0","","","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. CTS 2026 note 94 (local): beam pointing and alignment must hold 'over years of operation despite mechanical and thermal drift'","","","","","",""
+"B13b_subsystems-007.4","read by a derivation","B13b","scanner / wafer stage: position measurement (encoder heads, grid plates) and grid calibration","node_sensitivity","4.0","","4.0","","","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. ASML patent US9310698B2 (opened): 'over time, system performance parameters will drift'; sources include 'positioning drift in mirrors (XT) or grid plates and encoders (NXT)'; the stability module 'automatically resets the system to a pre-defined baseline each day' from a monitor wafer read on a scatterometer","","","","","",""
+"B13b_subsystems-017.1","read by a derivation","B13b","scanner / software: updates, bug fixes and new application options","drift_q","0|0|0.01","0.0","0.0","0.01","1/quarter","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found","","","","","",""
+"B13b_subsystems-017.4","read by a derivation","B13b","scanner / software: updates, bug fixes and new application options","node_sensitivity","1.0","","1.0","","","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found","","","","","",""
+"B13b_subsystems-024.4","read by a derivation","B13b","other_hbm / thinning, deposition and plating, inspection and metrology","node_sensitivity","1.0","","1.0","","","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found","","","","","",""
+"B18-028","read by a derivation","B18","","node.JP.wf6.stock_q","1.5|2|4","1.5","2.0","4.0","","2026-06-25","","","","B","","","T-356e695b2f","TrendForce 12 Jun 2026 citing ChemNet (opened): Japanese stocks last 'only through May-June' after the January 2026 feed cut; Central Glass notice 25 Jun 2026 (primary, opened): continuing to supply","","","","","",""
+"P2A-017","read by a derivation","pair2_china_litho_materials","Domestic DUVi qualification at SMIC","lead_time","SMIC testing Yuliangsheng tool since Sep 2025; production-line integration targeted from 2027 after qualification (FT)","","","","date","2026-07","","","","B","","","S-822ecb0a6f","Tom's Hardware (citing FT)","https://www.tomshardware.com/tech-industry/semiconductors/chinese-chipmaking-tool-roadmap-examined","raw/sources/S-822ecb0a6f","","","",""
+"P3A-010","read by a derivation","pair3_us_grid_power","North American transformer capex pipeline","substitution","~$1.8-2B committed since 2023 (WoodMac). Hitachi South Boston VA $457M LPT (groundbreaking Jun 2026, by 2028); Hitachi Gallman MS $528M (production 2029); Siemens Energy $1B US incl. MS switchgear (Feb 2026); Pennsylvania Transformer Raeford NC $102.5M (Dec 2025); Eaton SC $340M (2027); Hyosung 230B won Tennessee +50% by 2028; Hitachi Varennes QC CA$270M ~3x LPT","","","","US$; timeline","2025-2026","","","","B","","","S-72c3d9115b","POWER Magazine 'Transformers in 2026'; NextMSC (company releases); Asia Economy","https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/","raw/sources/S-72c3d9115b","","","",""
+"P3A-012","read by a derivation","pair3_us_grid_power","Transformer and substation shortage","flow","Deficit 30% power transformers and 6% distribution (2025, WoodMac Aug 2025) -> est. 15% power-transformer shortage and 8% substation shortage (2026, WoodMac Aug 2026). Transformer PPI +91.4% vs Jan 2020 (Jul 2026), +8.7% y/y; switchgear PPI +89.4% vs Jan 2020, +13.3% y/y (Aug 2026)","","","","% of demand unmet; PPI","2025-2026","","","","B","","","S-b5a07dc409","Wood Mackenzie press releases (Aug 2025; 31 Aug 2026); BLS PPI via NextMSC","https://www.woodmac.com/press-releases/us-executive-order-banning-chinese-bulk-power-equipment-set-to-worsen-critical-transformer-shortage/","raw/sources/S-b5a07dc409","","","",""
+"P3A-016","read by a derivation","pair3_us_grid_power","Li-ion batteries (BESS/UPS/other non-EV dominant)","share","China 66.5% of US Li-ion imports Q2 2026 (60.3% Q1 2026; 77% Q2 2025; 84.8% Q1 2025); Korea 9.9%, Japan 7.1%, Malaysia 4.1%, Vietnam 3.4%. Q2 2026 imports 215,942 t, of which ESS/non-EV 193,370 t (~89%)","","","","% of tonnage","Q2 2026","","","","B","","","S-4be68cc78c","S&P Global Market Intelligence (Census data), 24 Aug 2026","https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/082426-us-lithium-ion-battery-imports-rebound-in-q2-despite-trade-friction","raw/sources/S-4be68cc78c","","","",""
+"P4S-032","read by a derivation","pair4_us_minerals_components","HVLP4 copper foil","share","Only Mitsui Kinzoku, Furukawa (Japan) and Luxembourg suppliers reliably make HVLP4; projected HVLP4 gap 500-600 t/month from mid-2026; Japanese suppliers +5-10% price Q4 2025","","","","t/month","2025-12-15","","","","B","","","S-d2630f1b9c","Taiwan News on Co-tech HVLP copper foil","https://www.taiwannews.com.tw/news/6265089","raw/sources/S-d2630f1b9c","","","",""
+"Q3-I-002","read by a derivation","Q3","tool_count / HH_WX / track","Coater/developer tracks at Hua Hong Wuxi Fab 7: design 21, built 21 (unchanged). Tracks 21 vs scanners 17.","21","","21.0","","tracks","2022-08 (acceptance monitoring; whole-fab, 65k wpm)","36 涂布显影机 ACT12/Lithius 21 21 不变","Row 36 coater-developer, ACT12/Lithius, design 21, as built 21.","PDF p.12, 表2-2 row 36","A","","","S-905ab8f464","华虹半导体（无锡）有限公司扩产项目竣工环境保护验收监测报告表 (全厂主要生产设备一览表, 表2-2)","https://ash.qsyhbgj.com/1664279588%E9%AA%8C%E6%94%B6%E6%8A%A5%E5%91%8A-%E5%8D%8E%E8%99%B9%EF%BC%8865K%EF%BC%89.pdf","raw/sources/S-905ab8f464","build/source_text/S-905ab8f464-e83d44079c-v3.txt","fuzzy","archived source (live capture)","7 氮化钽及铜金属溅射设备 Endura series 5 5 不变 
+8 等离子去胶机 Suprema 14 14 不变 
+9 等离子体边缘刻蚀机 Coronus 1 1 不变 
+10 等离
+体深沟槽刻蚀机 Syndion/Twin star 3 3 不变 
+11 等离子增强化学沉积机 SPEED/Ultima series 9 9 不变 
+12 低介电层/氧化层/应力氮化硅/先进图案化膜化/浅沟道化学沉积机 Producer series/Vector series 19 19 不变 
+13 多晶硅刻蚀机 Kiyo/Nanova/612C/DRIE/Flex 28 28 不变 
+14 二氧化硅湿法蚀刻机 FC3xxx series 6 6 不变 
+15 高电流离子注入机 SAION/VII
+ta HC/SHX 22 22 不变 
+16 高能量离子注入机 Purion/UHE 5 5 不变 
+17 高温退火炉 INDY PLUS/A302 29 29 不变 
+1 烘烤炉 INDY PLUS/A302 12 12 不变 
+19 光刻机 NXT/XT Series/S3xx series 17 17 不变 
+20 化学机械研磨机 Reflexion series/Universal 28 28 不变 
+21 激光刻号机 ILC3xxx 2 2 不变 
+22 激光退火设备 SLD series 2 
+ 不变 
+23 介质刻蚀机 VIGUS 4 4 不变 
+24 金属溅射沉积机 Endura series/EXITIN 6 6 不变 
+ 
+华虹半导体（无锡）有限公司扩产项目扩产项目竣工环境保护验收监测报告表 
+第 12 页 / 共 214 页 
+表二（续） 
+2.2 生产设备： 
+表 2-2  全厂主要生产设备一览表（续） 
+序
+号 名称 规格型号 
+设备数量（台/套） 
+环评 
+设计 
+实际 
+建设 
+变化 
+情况 
+25 金属刻蚀机 2300 / 612G 14 14 不变 
+26 金属钛及氮化钛沉积机 AX30/Endura series 8 8 不变 
+27 金属钛及铝铜沉积机 Endura series 7 7 不变 
+28 金属铜制程机 Sabre series 3 3 不变 
+29 金属钨化学沉积机 C3 4 4 不变 
+30 晶圆清洗机 SS-3200/Ultra- 16 1 不变 
+31 快速热退火设备 Helios/Vantage 16 16 不变 
+32 清洗机 SU3xxx/ZETA 3 3 不变 
+33 深度等离子刻蚀机 D-RIE/FLEX series 11 11 不变 
+34 填空型钛氮化溅射设备 Extensa 1 1 不变 
+35 通孔孔刻刻蚀机 SCCM-JIN 5 5 不变 
+36 涂布显
+机 ACT12/Lithius 21 21 不变 
+37 外延层沉积机 Centura series/Intrepid 9 9 不变 
+38 在线水汽生成工艺装置 
+entura ACP 8 8 不变 
+39 中电流离子注入机 900XP/CIP9XX/MC3 17 17 不变 
+40 紫外光电荷清除设备 Producer series 3 3 不变 
+41 自动划片机 DFD6xxx 4 7 +3 
+42 自动撕膜机 HR93 series 2 4 +2 
+43 自动贴膜机 DR30 se"
+"Q3-I-004","read by a derivation","Q3","tool_count / HH_WX / dep_CVD","Thin-film deposition at Hua Hong Wuxi Fab 7 (design = built): PECVD SPEED/Ultima 9; low-k/oxide/stress-SiN/APF/STI CVD Producer/Vector 19; W CVD C3 4; PECVD SiN/oxide PF300/Producer/Vector 26 => CVD/PECVD 58; SiN/SiO2/poly furnace deposition FORMULA/INDY Plus 52; epitaxy Centura/Intrepid 9; PVD (backside Sigma 3, TaN/Cu Endura 5, metal Endura/EXITIN 6, Ti/TiN AX30/Endura 8, Ti/AlCu Endura 7, Ti/N fill Extensa 1) = 30; Cu electroplating Sabre 3. No ALD line item.","58","","58.0","","CVD/PECVD tools (台/套); plus 52 furnaces, 9 epi, 30 PVD, 3 Cu ECP","2022-08 (acceptance monitoring; whole-fab, 65k wpm)","11 等离子增强化学沉积机 SPEED/Ultima series 9 9; 12 低介电层/氧化层/应力氮化硅……化学沉积机 Producer series/Vector series 19 19; 29 金属钨化学沉积机 C3 4 4; 46 等离子增强氮化硅/氧化膜沉积机 PF300/Producer/Vector series 26 26","CVD rows 11/12/29/46: 9, 19, 4, 26 (design = built); furnace deposition 52; epitaxy 37: 9; PVD rows 2,7,24,26,27,34.","PDF p.11-12, 表2-2 rows 2,6,7,11,12,24,26,27,28,29,34,37,46","A","58 = 9+19+4+26; PVD 30 = 3+5+6+8+7+1","","S-905ab8f464","华虹半导体（无锡）有限公司扩产项目竣工环境保护验收监测报告表 (全厂主要生产设备一览表, 表2-2)","https://ash.qsyhbgj.com/1664279588%E9%AA%8C%E6%94%B6%E6%8A%A5%E5%91%8A-%E5%8D%8E%E8%99%B9%EF%BC%8865K%EF%BC%89.pdf","raw/sources/S-905ab8f464","build/source_text/S-905ab8f464-e83d44079c-v3.txt","mismatch","archived source (live capture)","
+罐 
+污泥暂存区 现有工程在废水处理站设置有污泥暂存区 本次扩建后依托现有，不新增。 
+废硫酸回收
+设施 / 
+本次扩建后在 FAB 废水地
+下提升站设置一套废硫酸
+回用设施。 
+事故应急设
+施 
+现有工程已设置 2 个事故应急池 （容积分别设
+置 1000m3、263m3） 用于接收事故情况下的消
+防废水，同时可作为生产废水事故应急使用。 
+本次扩建后依托现有工程
+已有，不新增。 
+有厂区设置雨水截止阀， 并设置收集系统， 能
+够保证在事故状态下， 能够将雨水收集至事故
+池。 
+本次
+建后依托现有工程
+已有，不新增。 
+现有工程对危险品库、 化学品库地面已全部进
+行防渗处理，同时设置经过防渗处理的地沟、
+围堰。 
+本次扩建后依托现有工程
+已有，不新增。 
+现有工程设置人员防护设备， 如： 自备式呼吸
+器、面罩、防护服等，并设有安全淋浴和洗眼
+器 
+本次扩建后依托现有工程
+已有，不新增。 
+现有工程在危险品库设置应急活性炭吸附装
+置、抽风装置，抽风至楼顶排放（3 根 9m 排
+气筒）。 
+本次扩建后依托现有工程
+已有，不新增。 
+现有工程已设置有毒有害气体、 易燃气体泄漏
+探测装置、截止阀。 
+本次扩建后依托现有工 程
+已有，不新增。 
+现有工程已针对易燃易爆化学品设置 防爆措
+施。 
+本次扩建后依托现有工程
+已有，不新增。 
+现有厂区设置消防报警系统，包括感烟系统、
+应急疏散系统、 室内外消防装置系统、 排烟系
+统和应急照明及疏散指示系统。 
+本次扩建后依托现有工程
+已有，不新增。 
+ 
+华虹半导体（无锡）有限公司扩产项目扩产项目竣工环境保护验收监测报告表 
+第 11 页 / 共 214 页 
+表二（续） 
+2.2 生产设备： 
+表 2-2  全厂主要生产设备一览表 
+序
+号 名称 规格型号 
+设备数量（台/套） 
+环评 
+设计 
+实际 
+建设 
+变化 
+情况 
+1 背面减薄设备 DTGX 4 4 不变 
+2 背面金属溅射设备 Sigma 3 3 不变 
+3 背面真空贴膜机 RAD-25 series 2 2 不变 
+4 常压退火/氧化炉 INDY PLUS 24 24 不变 
+5 单片式刻蚀清洗机 DV series/Ultra-C/SP series 14 14 不变 
+6 氮化硅/二氧化硅/多晶硅沉积炉 FORMULA/INDY Plus 52 52 不变 
+7 氮化钽及铜金属溅射设备 Endura series 5 5 不变 
+8 等离子去胶机 Suprema 14 14 不变 
+9 等离子体边缘刻蚀机 Coronus 1 1 不变 
+10 等离
+体深沟槽刻蚀机 Syndion/Twin star 3 3 不变 
+11 等离子增强化学沉积机 SPEED/Ultima series 9 9 不变 
+12 低介电层/氧化层/应力氮化硅/先进图案化膜化/浅沟道化学沉积机 Producer series/Vector series 19 19 不变 
+13 多晶硅刻蚀机 Kiyo/Nanova/612C/DRIE/Flex 28 28 不变 
+14 二氧化硅湿法蚀刻机 FC3xxx series 6 6 不变 
+15 高电流离子注入机 SAION/VII
+ta HC/SHX 22 22 不变 
+16 高能量离子注入机 Purion/UHE 5 5 不变 
+17 高温退火炉 INDY PLUS/A302 29 29 不变 
+1 烘烤炉 INDY PLUS/A302 12 12 不变 
+19 光刻机 NXT/XT Series/S3xx series 17 17 不变 
+20 化学机械研磨机 Reflexion series/Universal 28 28 不变 
+21 激光刻号机 ILC3xxx 2 2 不变 
+22 激光退火设备 SLD series 2 
+ 不变 
+23 介质刻蚀机 VIGUS 4 4 不变 
+24 金属溅射沉积机 Endura series/EXITIN 6 6 不变 
+ 
+华虹半导体（无锡）有限公司扩产项目扩产项目竣工环境保护验收监测报告表 
+第 12 页 / 共 214 页 
+表二（续） 
+2.2 生产设备： 
+表 2-2  全厂主要生产设备一览表（续） 
+序
+号 名称 规格型号 
+设备数量（台/套） 
+环评 
+设计 
+实际 
+建设 
+变化 
+情况 
+25 金属刻蚀机 2300 / 612G 14 14 不变 
+26 金属钛及氮化钛沉积机 AX30/Endura series 8 8 不变 
+27 金属钛及铝铜沉积机 Endura series 7 7 不变 
+28 金属铜制程机 Sabre series 3 3 不变 
+29 金属钨化学沉积机 C3 4 4 不变 
+30 晶圆清洗机 SS-3200/Ultra- 16 1 不变 
+31 快速热退火设备 Helios/Vantage 16 16 不变 
+32 清洗机 SU3xxx/ZETA 3 3 不变 
+33 深度等离子刻蚀机 D-RIE/FLEX series 11 11 不变 
+34 填空型钛氮化溅射设备 Extensa 1 1 不变 
+35 通孔孔刻刻蚀机 SCCM-JIN 5 5 不变 
+36 涂布显
+机 ACT12/Lithius 21 21 不变 
+37 外延层沉积机 Centura series/Intrepid 9 9 不变 
+38 在线水汽生成工艺装置 
+entura ACP 8 8 不变 
+39 中电流离子注入机 900XP/CIP9XX/MC3 17 17 不变 
+40 紫外光电荷清除设备 Producer series 3 3 不变 
+41 自动划片机 DFD6xxx 4 7 +3 
+42 自动撕膜机 HR93 series 2 4 +2 
+43 自动贴膜机 DR30 series 1 3 +2 
+44 氮化硅湿法去除机 FC3100 3 3 不变 
+45 硅片湿法去胶装置 DV series/Ultra-C 31 31 不变 
+46 等离子增强氮化硅/氧化膜沉积机 PF300/Producer/Vector series 26 26 不变 
+47 硅片清洗机 FC3100/Ultra-C 15 15 不变 
+48 12 寸硅片全自动探针台 Precio/UF3000 30 30 不变 
+ 
+华虹半导体（无锡）有限公司扩产项目扩产项目竣工环境保护验收监测报告表 
+第 13 页 / 共 214 页 
+表二（续） 
+2.2 生产设备： 
+表 2-2  全厂主要生产设备一览表（续） 
+序
+号 名称 规格型号 
+设备数量（台/套） 
+环评 
+设计 
+实际 
+建设"
+"Q3-I-005","read by a derivation","Q3","tool_count / HH_WX / implant","Ion implanters at Hua Hong Wuxi Fab 7 (design = built): high-current 22, high-energy 5, medium-current 17 = 44.","44","","44.0","","implanters (台/套)","2022-08 (acceptance monitoring; whole-fab, 65k wpm)","15 高电流离子注入机 SAION/VIITa HC/SHX 22 22; 16 高能量离子注入机 Purion/UHE 5 5; 39 中电流离子注入机 900XP/CIP9XX/MC3 17 17","Implanters: high-current 22, high-energy 5, medium-current 17, all as designed.","PDF p.11-12 rows 15,16,39","A","44 = 22+5+17","","S-905ab8f464","华虹半导体（无锡）有限公司扩产项目竣工环境保护验收监测报告表 (全厂主要生产设备一览表, 表2-2)","https://ash.qsyhbgj.com/1664279588%E9%AA%8C%E6%94%B6%E6%8A%A5%E5%91%8A-%E5%8D%8E%E8%99%B9%EF%BC%8865K%EF%BC%89.pdf","raw/sources/S-905ab8f464","build/source_text/S-905ab8f464-e83d44079c-v3.txt","mismatch","archived source (live capture)"," 
+有厂区设置雨水截止阀， 并设置收集系统， 能
+够保证在事故状态下， 能够将雨水收集至事故
+池。 
+本次
+建后依托现有工程
+已有，不新增。 
+现有工程对危险品库、 化学品库地面已全部进
+行防渗处理，同时设置经过防渗处理的地沟、
+围堰。 
+本次扩建后依托现有工程
+已有，不新增。 
+现有工程设置人员防护设备， 如： 自备式呼吸
+器、面罩、防护服等，并设有安全淋浴和洗眼
+器 
+本次扩建后依托现有工程
+已有，不新增。 
+现有工程在危险品库设置应急活性炭吸附装
+置、抽风装置，抽风至楼顶排放（3 根 9m 排
+气筒）。 
+本次扩建后依托现有工程
+已有，不新增。 
+现有工程已设置有毒有害气体、 易燃气体泄漏
+探测装置、截止阀。 
+本次扩建后依托现有工 程
+已有，不新增。 
+现有工程已针对易燃易爆化学品设置 防爆措
+施。 
+本次扩建后依托现有工程
+已有，不新增。 
+现有厂区设置消防报警系统，包括感烟系统、
+应急疏散系统、 室内外消防装置系统、 排烟系
+统和应急照明及疏散指示系统。 
+本次扩建后依托现有工程
+已有，不新增。 
+ 
+华虹半导体（无锡）有限公司扩产项目扩产项目竣工环境保护验收监测报告表 
+第 11 页 / 共 214 页 
+表二（续） 
+2.2 生产设备： 
+表 2-2  全厂主要生产设备一览表 
+序
+号 名称 规格型号 
+设备数量（台/套） 
+环评 
+设计 
+实际 
+建设 
+变化 
+情况 
+1 背面减薄设备 DTGX 4 4 不变 
+2 背面金属溅射设备 Sigma 3 3 不变 
+3 背面真空贴膜机 RAD-25 series 2 2 不变 
+4 常压退火/氧化炉 INDY PLUS 24 24 不变 
+5 单片式刻蚀清洗机 DV series/Ultra-C/SP series 14 14 不变 
+6 氮化硅/二氧化硅/多晶硅沉积炉 FORMULA/INDY Plus 52 52 不变 
+7 氮化钽及铜金属溅射设备 Endura series 5 5 不变 
+8 等离子去胶机 Suprema 14 14 不变 
+9 等离子体边缘刻蚀机 Coronus 1 1 不变 
+10 等离
+体深沟槽刻蚀机 Syndion/Twin star 3 3 不变 
+11 等离子增强化学沉积机 SPEED/Ultima series 9 9 不变 
+12 低介电层/氧化层/应力氮化硅/先进图案化膜化/浅沟道化学沉积机 Producer series/Vector series 19 19 不变 
+13 多晶硅刻蚀机 Kiyo/Nanova/612C/DRIE/Flex 28 28 不变 
+14 二氧化硅湿法蚀刻机 FC3xxx series 6 6 不变 
+15 高电流离子注入机 SAION/VII
+ta HC/SHX 22 22 不变 
+16 高能量离子注入机 Purion/UHE 5 5 不变 
+17 高温退火炉 INDY PLUS/A302 29 29 不变 
+1 烘烤炉 INDY PLUS/A302 12 12 不变 
+19 光刻机 NXT/XT Series/S3xx series 17 17 不变 
+20 化学机械研磨机 Reflexion series/Universal 28 28 不变 
+21 激光刻号机 ILC3xxx 2 2 不变 
+22 激光退火设备 SLD series 2 
+ 不变 
+23 介质刻蚀机 VIGUS 4 4 不变 
+24 金属溅射沉积机 Endura series/EXITIN 6 6 不变 
+ 
+华虹半导体（无锡）有限公司"
+"Q3-I-006","read by a derivation","Q3","tool_count / HH_WX / CMP","CMP tools at Hua Hong Wuxi Fab 7: design 28, built 28.","28","","28.0","","CMP tools (台/套)","2022-08 (acceptance monitoring; whole-fab, 65k wpm)","20 化学机械研磨机 Reflexion series/Universal 28 28 不变","Row 20 CMP, Reflexion series/Universal, design 28, built 28.","PDF p.11 row 20","A","","","S-905ab8f464","华虹半导体（无锡）有限公司扩产项目竣工环境保护验收监测报告表 (全厂主要生产设备一览表, 表2-2)","https://ash.qsyhbgj.com/1664279588%E9%AA%8C%E6%94%B6%E6%8A%A5%E5%91%8A-%E5%8D%8E%E8%99%B9%EF%BC%8865K%EF%BC%89.pdf","raw/sources/S-905ab8f464","build/source_text/S-905ab8f464-e83d44079c-v3.txt","exact","archived source (live capture)","4 不变 
+2 背面金属溅射设备 Sigma 3 3 不变 
+3 背面真空贴膜机 RAD-25 series 2 2 不变 
+4 常压退火/氧化炉 INDY PLUS 24 24 不变 
+5 单片式刻蚀清洗机 DV series/Ultra-C/SP series 14 14 不变 
+6 氮化硅/二氧化硅/多晶硅沉积炉 FORMULA/INDY Plus 52 52 不变 
+7 氮化钽及铜金属溅射设备 Endura series 5 5 不变 
+8 等离子去胶机 Suprema 14 14 不变 
+9 等离子体边缘刻蚀机 Coronus 1 1 不变 
+10 等离
+体深沟槽刻蚀机 Syndion/Twin star 3 3 不变 
+11 等离子增强化学沉积机 SPEED/Ultima series 9 9 不变 
+12 低介电层/氧化层/应力氮化硅/先进图案化膜化/浅沟道化学沉积机 Producer series/Vector series 19 19 不变 
+13 多晶硅刻蚀机 Kiyo/Nanova/612C/DRIE/Flex 28 28 不变 
+14 二氧化硅湿法蚀刻机 FC3xxx series 6 6 不变 
+15 高电流离子注入机 SAION/VII
+ta HC/SHX 22 22 不变 
+16 高能量离子注入机 Purion/UHE 5 5 不变 
+17 高温退火炉 INDY PLUS/A302 29 29 不变 
+1 烘烤炉 INDY PLUS/A302 12 12 不变 
+19 光刻机 NXT/XT Series/S3xx series 17 17 不变 
+20 化学机械研磨机 Reflexion series/Universal 28 28 不变 
+21 激光刻号机 ILC3xxx 2 2 不变 
+22 激光退火设备 SLD series 2 
+ 不变 
+23 介质刻蚀机 VIGUS 4 4 不变 
+24 金属溅射沉积机 Endura series/EXITIN 6 6 不变 
+ 
+华虹半导体（无锡）有限公司扩产项目扩产项目竣工环境保护验收监测报告表 
+第 12 页 / 共 214 页 
+表二（续） 
+2.2 生产设备： 
+表 2-2  全厂主要生产设备一览表（续） 
+序
+号 名称 规格型号 
+设备数量（台/套） 
+环评 
+设计 
+实际 
+建设 
+变化 
+情况 
+25 金属刻蚀机 2300 / 612G 14 14 不变 
+26 金属钛及氮化钛沉积机 AX30/Endura series 8 8 不变 
+27 金属钛及铝铜沉积机 Endura series 7 7 不变 
+28 金属铜制程机 Sabre series 3 3 不变 
+29 金属钨化学沉积机 C3 4 4 不变 
+30 晶圆清洗机 SS-3200/Ultra- 16 1 不变 
+31 快速热退火设备 Helios/Vantage 16 16 不变 
+32 清洗机 SU3xxx/ZETA 3 3 不变 
+33 深度等离子刻蚀机 D-RIE/FLEX series 11 11 不变 
+34 填空型钛氮化溅射设备 Extensa 1 1 不变 
+35 通孔孔刻刻蚀机 SCCM-JIN 5 5 不变 
+36 涂布显
+机 ACT12/Lithius 21 21 不变 
+37 外延层沉积机 Centura series/Intrepid 9 9 不变 
+38 在线水"
+"Q3-I-007","read by a derivation","Q3","tool_count / HH_WX / metrology","Metrology and inspection at Hua Hong Wuxi Fab 7 (design -> built; selected): CD-SEM (CG4000~5000/9380) 16/16; film thickness (Aleris/Atlas/FSM) 16 -> 17; overlay (A3xx series) 8/8; optical CD (SS8xxx/T500) 4 -> 5; defect review SEM 5/5; dark-field inspection (Puma) 6/6; bright-field (28xx) 3/3; surface particle (SPx) 9/9; e-beam inspection (Escan) 1/1; automatic visual inspection (Altair8/CV3XX/Eagle) 18/18; wafer probers 30/30. Only items that changed: 光学线宽测量仪 +1, 膜厚测量仪 +1, 手动外观检测机 +1, 宏观检自动包装机 +2, plus back-end dicing +3, tape removal +2, tape mounting +2.","n/a","","","","line items (see quantity)","2022-08 (acceptance monitoring; whole-fab, 65k wpm)","60 光学线宽测量仪 SS8xxx/T500 4 5 +1; 63 膜厚测量仪 Aleris/Atlas/FSM 16 17 +1; 68 线宽测量扫描电镜 CG4000~5000/9380 16 16 不变; 52 暗场缺陷检查机 Puma series 6 6 不变","Metrology/inspection line items (design/as built).","PDF p.12-13, 表2-2 rows 41-43, 48-72","A","","","S-905ab8f464","华虹半导体（无锡）有限公司扩产项目竣工环境保护验收监测报告表 (全厂主要生产设备一览表, 表2-2)","https://ash.qsyhbgj.com/1664279588%E9%AA%8C%E6%94%B6%E6%8A%A5%E5%91%8A-%E5%8D%8E%E8%99%B9%EF%BC%8865K%EF%BC%89.pdf","raw/sources/S-905ab8f464","build/source_text/S-905ab8f464-e83d44079c-v3.txt","mismatch","archived source (live capture)","离子刻蚀机 D-RIE/FLEX series 11 11 不变 
+34 填空型钛氮化溅射设备 Extensa 1 1 不变 
+35 通孔孔刻刻蚀机 SCCM-JIN 5 5 不变 
+36 涂布显
+机 ACT12/Lithius 21 21 不变 
+37 外延层沉积机 Centura series/Intrepid 9 9 不变 
+38 在线水汽生成工艺装置 
+entura ACP 8 8 不变 
+39 中电流离子注入机 900XP/CIP9XX/MC3 17 17 不变 
+40 紫外光电荷清除设备 Producer series 3 3 不变 
+41 自动划片机 DFD6xxx 4 7 +3 
+42 自动撕膜机 HR93 series 2 4 +2 
+43 自动贴膜机 DR30 series 1 3 +2 
+44 氮化硅湿法去除机 FC3100 3 3 不变 
+45 硅片湿法去胶装置 DV series/Ultra-C 31 31 不变 
+46 等离子增强氮化硅/氧化膜沉积机 PF300/Producer/Vector series 26 26 不变 
+47 硅片清洗机 FC3100/Ultra-C 15 15 不变 
+48 12 寸硅片全自动探针台 Precio/UF3000 30 30 不变 
+ 
+华虹半导体（无锡）有限公司扩产项目扩产项目竣工环境保护验收监测报告表 
+第 13 页 / 共 214 页 
+表二（续） 
+2.2 生产设备： 
+表 2-2  全厂主要生产设备一览表（续） 
+序
+号 名称 规格型号 
+设备数量（台/套） 
+环评 
+设计 
+实际 
+建设 
+变化 
+情况 
+49 12 寸自动晶圆可靠性探测仪 4080 Series/ETS Series 30 30 不变 
+50 X 射线电子能谱分析仪 Veraflex 1 1 不变 
+51 X 射线荧光分析仪 WX3xx 2 2 不变 
+52 暗场缺陷检查机 Puma series 6 6 不变 
+53 表面颗粒检测设备 SPx series 9 9 不变 
+54 电子束扫描机 Escan 1 1 不变 
+55 电阻率测量仪 QCV /SRP 2 2 不变 
+56 方块
+阻测量仪 RS 4 4 不变 
+57 傅里叶转换椭偏分析仪 EIR-3000 2 2 不变 
+58 光刻板检测机 X5 Series 3 3 不变 
+5 光刻对准精度测试仪 YieldStar 1 1 不变 
+60 光学线宽测量仪 SS8xxx/T500 4 5 +1 
+61 宏观检自动包装机 AFP300 1 3 +2 
+62 亮场缺陷检查机 28xx series 3 3 不变 
+63 膜厚测量仪 Aleris/Atlas/FSM 16 17 +1 
+64 缺陷检查扫描电镜 EDR/G4~6 ser
+es 5 5 不变 
+65 热波量测仪 TP680 1 1 不变 
+66 手动外观检测机 AFP/LH6xxx/OST 3 series 15 16 +1 
+67 套刻精度检测机 A3xx series 8 8 不变 
+68 线宽测量扫描电镜 CG4000~5000/9380 16 16 不变 
+69 氧化膜质量检测仪 Fast350 1 1 不变 
+70 原子力显微镜 NX wafer 2 2 不变 
+71 自动外观检测机 Altair8 series/CV3XX/Eagle series 18 18 不
+ 
+72 沉积镍钯金金属 XM-ENEPIG 1 1 不变 
+ 
+华虹半导体（无锡）有限公司扩产项目扩产项目竣工环境保护验收监测报告表 
+第 14 页 / 共 214 页 
+表二（"
+"Q3-I-008","read by a derivation","Q3","idle_warehoused / HH_WX / all_tools","Planned-vs-installed test at Hua Hong Wuxi Fab 7 at acceptance (2022-08): 72 line items; EIA-design count equals as-built count for 65 items; 7 items built above design (dicing +3, tape removal +2, tape mounting +2, optical CD +1, film thickness +1, manual visual inspection +1, macro inspection packaging +2 = 12 extra units); no item built below design. Design capacity 65k wpm = actual 65k wpm (eNVM 12k, analog/PMIC 17k, logic/RF 18k, power 18k); trial run May-Aug 2022.","0","","0.0","","front-end tools planned but not installed","2022-08 (acceptance monitoring; whole-fab, 65k wpm)","实际生产能力 6.5万片/月 …… 变化情况 不变","Actual production capacity 65k wafers/month 12-inch; equipment as-built equals EIA design for all front-end rows.","PDF p.1 (表一), p.11-13","A","extra units = 3+2+2+1+2+1+1 = 12","","S-905ab8f464","华虹半导体（无锡）有限公司扩产项目竣工环境保护验收监测报告表 (全厂主要生产设备一览表, 表2-2)","https://ash.qsyhbgj.com/1664279588%E9%AA%8C%E6%94%B6%E6%8A%A5%E5%91%8A-%E5%8D%8E%E8%99%B9%EF%BC%8865K%EF%BC%89.pdf","raw/sources/S-905ab8f464","build/source_text/S-905ab8f464-e83d44079c-v3.txt","normalised","archived source (live capture)",""
+"Q3-I-017","read by a derivation","Q3","idle_warehoused / CRMICRO / all_tools","CR Micro Chongqing 12-inch power fab (润西微) at acceptance (monitoring 2023-10, report 2023-12): all production equipment purchased, 90% installed (so ~10% purchased-not-installed: idle kind 1 by value or count, basis not stated); acceptance-period output 2.5万片/月 against 3万片/月 design (83%, ramp not steady-state utilisation); Cu process, metal deposition and some epi/implant/metrology/thermal tools deferred.","0.10","0.1","0.1","0.1","share of purchased production tools not yet installed (2023-10/12)","2023-12","本项目生产设备均已采购完毕，其中90%的设备已安装，根据验收阶段生产的产品及产量（2.5万片/月）","All production equipment for the project has been purchased, of which 90% is installed; based on the products and output during acceptance (25k wafers/month).","printed p.29 (3.2 实际用水平衡); p.3 表一; p.24","A","10% = 100% - 90% installed (stated); 2.5/3.0 = 83% of design output during acceptance","","S-0dbfbf987d","润西微电子（重庆）有限公司 华润微电子12吋功率半导体晶圆生产线项目 竣工环境保护验收监测报告表","https://www.ceedi.com.cn/gtdzy/rootimages/uploadimg/1705926336516222/1705926336516222.pdf","raw/sources/S-0dbfbf987d","build/source_text/S-0dbfbf987d-4bd901a515-v3.txt;raw/legacy/research_excerpts/Q3/VI-001.txt","exact","research agent's saved excerpt","516222.pdf  (accessed 2026-10-15, Chrome, same-origin pdf.js text; printed page numbers)
+润西微电子（重庆）有限公司 华润微电子12吋功率半导体晶圆生产线项目 竣工环境保护验收监测报告表 (CEEDI, 2023-12)
+
+p.3 表一: 主要产品名称 功率器件 设计生产能力 生产能力为3万片/月 实际生产能力 实际生产能力为3万片/月（验收期间实际生产量2.5万片/月） 建设项目环评时间 2021年12月 开工建设时间 2021年12月 调试时间 2022年12月 验收现场监测时间 2023年10月 ... 投资总概算 755...
+
+p.24: ...备66套，减少设备3套，拟纳入下阶段验收设备6套。设计产能不变 ... 本期铜制程、金属沉积工艺暂缓建设，本次验收阶段未建设铜制程、金属沉积工序包含的生产设备及若干外延、离子注入、检测、热氧化等设备，不纳入本次验收范围。待建设后另行验收。拟下一阶段验收设备情况见表13。 ... 表11 环评报告表及审批决定购置主要设备与实际购置设备情况一览表 序号 工序 设备名称 单位 环评时设备数量 验收时设备数量 变化情况 备注 [rows 1-122 numbered, body blank]
+
+p.27-29: 表12 验收阶段增加设备情况一览表 ... 合计66 ; 表13 减少/拟下阶段验收设备情况一览表 序号 [row ids 26 27 41 76 80 113 114 only; body blank]
+
+p.29: 3.2实际用水平衡 本项目生产设备均已采购完毕，其中90%的设备已安装，根据验收阶段生产的产品及产量（2.5万片/月），废水排放量为4537m3/d，因工艺调整，含铜废水处理系统、含镍废水处理系统、含金废水处理系统暂缓建设 ...
+
+p.16/p.19: 外延工艺环评阶段共建设12台外延EPI设备，实际建成8台，余下4台另行验收。
+"
+"TEXT_DIFF-003.1","read by a derivation","TEXT_DIFF","House substitute to H.R. 8170 (ANS as amended)","servicing_policy","Licence required; NO stated licensing policy. Sec. 3(f)(3)(B): ""require a license for all servicing of any applicable item located in any key semiconductor manufacturing facility, including by clarifying the application of section 764.2 or General Prohibition 10"". Countrywide layer, sec. 6(6): ""licensing requirements and a policy of presumption of denial for the export, reexport, or in-country transfer, and licensing requirements for servicing"". Sec. 3(i)(6) report certifies servicing licences ""are reviewed under the same standard"" (unclear referent).","","","","","Baumgartner amendment in the nature of a substitute (file stamp 20 Apr 2026) as amended by Baumgartner amendment no. 1 (stamp 21 Apr 2026, adopted by voice); ordered reported 22 Apr 2026, 36-8. Not yet reported: no H. Rept., no RH print on govinfo (status record updated 2026-10-02). Both PDFs read in full; 'as amended' text assembled by me.","","","","A","","","S-09bbdbd1cd","House substitute to H.R. 8170 (ANS as amended)","https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf","raw/sources/S-09bbdbd1cd","build/source_text/S-09bbdbd1cd-e47ef04c8f-v3.txt","","",""
+"TEXT_DIFF-003.5","read by a derivation","TEXT_DIFF","House substitute to H.R. 8170 (ANS as amended)","deadlines_and_waivers","Sec. 3(a) review: 90 days, then annually for five years. Sec. 3(e)(2) diplomacy report: 120 days. Sec. 3(f)(1) regulations: 240 days, annually. Sec. 3(f)(2) certify or list: 240 days. Sec. 3(f)(3) allied controls: no date of its own. Sec. 3(g): ""a one-time waiver to extend the 240-day deadline under subsection (f)(2) by not more than 60 days"" (Secretary of Commerce; the concurrence of State, Defense, Energy was struck by amendment no. 1). One waiver; maximum 300 days. Sec. 3(h) limits the waiver. Sec. 3(i) report: 180 days, annually for five years. Sec. 3(k)(2) reimposition: 60 days.","","","","","Baumgartner amendment in the nature of a substitute (file stamp 20 Apr 2026) as amended by Baumgartner amendment no. 1 (stamp 21 Apr 2026, adopted by voice); ordered reported 22 Apr 2026, 36-8. Not yet reported: no H. Rept., no RH print on govinfo (status record updated 2026-10-02). Both PDFs read in full; 'as amended' text assembled by me.","","","","A","","","S-09bbdbd1cd","House substitute to H.R. 8170 (ANS as amended)","https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf","raw/sources/S-09bbdbd1cd","build/source_text/S-09bbdbd1cd-e47ef04c8f-v3.txt","","",""
+"TEXT_DIFF-003.6","read by a derivation","TEXT_DIFF","House substitute to H.R. 8170 (ANS as amended)","sunset","Yes. Sec. 5(a): ""This Act shall cease to have effect beginning on the date that is five years after the date of the enactment of this Act."" Sec. 5(b): expiry ""shall not affect any action, proceeding, or obligation that was commenced or incurred prior to such expiration"". Clock runs from enactment, not from the controls.","","","","","Baumgartner amendment in the nature of a substitute (file stamp 20 Apr 2026) as amended by Baumgartner amendment no. 1 (stamp 21 Apr 2026, adopted by voice); ordered reported 22 Apr 2026, 36-8. Not yet reported: no H. Rept., no RH print on govinfo (status record updated 2026-10-02). Both PDFs read in full; 'as amended' text assembled by me.","","","","A","","","S-09bbdbd1cd","House substitute to H.R. 8170 (ANS as amended)","https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf","raw/sources/S-09bbdbd1cd","build/source_text/S-09bbdbd1cd-e47ef04c8f-v3.txt","","",""
+"TEXT_DIFF-004.5","read by a derivation","TEXT_DIFF","H.R. 8170 (House, as introduced)","deadlines_and_waivers","Sec. 3(a) list: 60 days, annually. Sec. 3(b)(2) briefing: 90 days. Sec. 3(c)(1) regulations: 150 days, annually. Sec. 3(c)(2) certify or list: 150 days. Sec. 3(c)(3) allied controls: no date of its own. Sec. 3(d): ""a one-time waiver to extend the 150-day deadline under subsection (c) by not more than 90 days"", with concurrence of Defense and Energy. One waiver; maximum 240 days. Sec. 3(e) report: 180 days, annually. Sec. 3(f)(2) reimposition: 60 days.","","","","","Introduced in House (IH), 2 Apr 2026, Baumgartner; referred to Foreign Affairs. Superseded in committee by the substitute on 22 Apr 2026. Read in full.","","","","A","","","S-90558c05f1","H.R. 8170 (House, as introduced)","https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/xml/BILLS-119hr8170ih.xml","raw/sources/S-90558c05f1","build/source_text/S-90558c05f1-36d8749627-v3.txt","","",""
+"TEXT_DIFF-004.6","read by a derivation","TEXT_DIFF","H.R. 8170 (House, as introduced)","sunset","Yes. Sec. 3(h)(1): ""This Act shall cease to have effect on the date that is 5 years after the date of the enactment of this Act."" Sec. 3(h)(2): expiry ""shall not affect any action, proceeding, or obligation that was commenced or incurred prior to such expiration"".","","","","","Introduced in House (IH), 2 Apr 2026, Baumgartner; referred to Foreign Affairs. Superseded in committee by the substitute on 22 Apr 2026. Read in full.","","","","A","","","S-90558c05f1","H.R. 8170 (House, as introduced)","https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/xml/BILLS-119hr8170ih.xml","raw/sources/S-90558c05f1","build/source_text/S-90558c05f1-36d8749627-v3.txt","","",""

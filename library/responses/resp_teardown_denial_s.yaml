@@ -1,0 +1,11 @@
+# D-RS-INT-A3-03: resp_teardown_denial under the certification reading C-B-slow (slow: the (B) rules from cert.rule_q.slow), as lithowar's tdn_s.
+# The cert reading overrides the policy text's cert_scenario (as the lithowar items layer it); combine it only with a policy whose
+# own reading it is meant to replace.
+id: resp_teardown_denial_s
+kind: response
+label: "Teardown under denial, certification C-B-slow (lithowar tdn_s)"
+status: example
+base: resp_teardown_denial
+sources: [D-RS-INT-A3-03, D-HC-49]
+hits: {}
+model_flags: {cert_scenario: {NL: C-B-slow, JP: C-B-slow, rest: as_NL}}

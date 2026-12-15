@@ -1,0 +1,5 @@
+depth,semantics,role,passes_bar,verdict,median_q3,median_q7,share_gt1_q3,share_gt1_q7
+H,A,headline (D341a); primary,True,"WEAK PASS (against 'no loss reported ex post', grade C; not a validation)",0.0000,0.0000,0.0000,0.0400
+H,B,"headline (D341a); C2 semantics, reported",True,"WEAK PASS (against 'no loss reported ex post', grade C; not a validation)",0.0000,0.0000,0.0000,0.0800
+R,A,as registered (D341); primary,False,FAIL (the gas channel is overstated against the record),0.0000,0.8344,0.0200,0.4200
+R,B,"as registered (D341); C2 semantics, reported",False,FAIL (the gas channel is overstated against the record),0.0000,0.9213,0.0200,0.4600

@@ -1,0 +1,31 @@
+case,version,method,country,input,table,industry,industry_name,va_bn_mean,va_bn_median,depth,k,shortfall_share,use_share,ai_dc_industry,industry_go_bn,industry_va_bn,share_of_case
+TAI-dc,v1,kint,US,optics_module,BEA2017_detail,518200,"Data processing, hosting, and related services",28.1008,25.7061,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.489103,0.597244,True,227.23,115.729,0.132668
+TAI-dc,v1,kint,KR,optics_module,ICIO2023,C26,,20.7407,19.1765,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.479695,0.686277,True,254.203,106.187,0.0979197
+TAI-dc,v1,kint,TW,optics_module,ICIO2023,C26,,13.9026,12.6812,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.397626,0.891029,True,261.682,92.2077,0.0656363
+TAI-dc,v1,kint,US,wf6,BEA2017_detail,334413,Semiconductor and related device manufacturing,8.42573,6.49005,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.318624,1,True,83.221,58.8189,0.0397791
+TAI-dc,v1,kint,KR,optics_module,ICIO2023,C28,,7.72651,7.24202,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.479695,0.0256333,False,120.173,36.9268,0.0364779
+TAI-dc,v1,kint,US,neon,BEA2017_detail,334413,Semiconductor and related device manufacturing,7.71363,5.63678,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.318955,0.32,True,83.221,58.8189,0.0364171
+TAI-dc,v1,kint,NL,optics_module,ICIO2023,J62_63,,6.70481,6.22489,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.517081,0.0832441,True,70.3045,32.5213,0.0316544
+TAI-dc,v1,kint,KR,optics_module,ICIO2023,J62_63,,5.31434,4.92579,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.479695,0.0249919,True,44.5521,29.1321,0.0250897
+TAI-dc,v1,kint,TW,pcb,ICIO2023,C26,,4.73631,3.41406,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.149171,0.843831,True,261.682,92.2077,0.0223608
+TAI-dc,v1,kint,NL,optics_module,ICIO2023,C28,,4.25489,3.94855,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.517081,0.0452698,False,49.3237,17.7911,0.020088
+TAI-dc,v1,kint,TW,germanium,ICIO2023,C26,,3.7341,2.58371,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.245112,0.363862,True,261.682,92.2077,0.0176292
+TAI-dc,v1,kint,TW,tantalum,ICIO2023,C26,,3.68884,3.4294,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.64567,1,True,261.682,92.2077,0.0174155
+TAI-dc,v1,kint,US,neon,BEA2017_detail,33441A,Other electronic component manufacturing,3.60517,2.65731,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.318955,0.12,True,38.9738,25.5382,0.0170205
+TAI-dc,v1,kint,JP,optics_module,JP2020_basic,301701,,3.30035,3.0771,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.53466,0.00804081,False,25.3803,13.8916,0.0155814
+TAI-dc,v1,kint,TW,ceria,ICIO2023,C26,,3.28834,3.08635,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.576478,1,True,261.682,92.2077,0.0155247
+TAI-dc,v1,kint,KR,pcb,ICIO2023,C26,,3.08332,1.38383,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.0799749,0.564039,True,254.203,106.187,0.0145568
+TAI-dc,v1,kint,KR,neon,ICIO2023,C26,,2.58377,1.89375,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.27109,0.526038,True,254.203,106.187,0.0121983
+TAI-dc,v1,kint,KR,phosphoric_acid,ICIO2023,C26,,2.57269,2.20721,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.409196,1,True,254.203,106.187,0.012146
+TAI-dc,v1,kint,US,yttrium,BEA2017_detail,33441A,Other electronic component manufacturing,2.4424,1.55418,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.220317,0.04942,True,38.9738,25.5382,0.0115309
+TAI-dc,v1,kint,KR,chips,ICIO2023,C26,,2.42078,1.33117,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.0712394,0.500592,True,254.203,106.187,0.0114288
+TAI-dc,v1,kint,KR,germanium,ICIO2023,C26,,2.33508,1.19075,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.131266,0.349864,True,254.203,106.187,0.0110242
+TAI-dc,v1,kint,TW,neon,ICIO2023,C26,,2.12507,1.61396,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.272694,0.523144,True,261.682,92.2077,0.0100327
+TAI-dc,v1,kint,TW,chips,ICIO2023,C26,,2.10037,1.39906,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.0731449,0.755384,True,261.682,92.2077,0.00991616
+TAI-dc,v1,kint,KR,wf6,ICIO2023,C26,,2.06944,1.62734,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.313465,1,True,254.203,106.187,0.00977012
+TAI-dc,v1,kint,JP,optics_module,JP2020_basic,321102,,2.06285,1.8168,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.53466,0.062952,True,26.406,12.2451,0.009739
+TAI-dc,v1,kint,TW,power_supply,ICIO2023,C26,,1.98608,1.27221,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.0641843,0.372055,True,261.682,92.2077,0.00937659
+TAI-dc,v1,kint,KR,hf,ICIO2023,C26,,1.9707,1.5716,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.201844,0.0390879,True,254.203,106.187,0.00930396
+TAI-dc,v1,kint,TW,hf,ICIO2023,C26,,1.9123,1.5691,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.231164,0.0394479,True,261.682,92.2077,0.00902823
+TAI-dc,v1,kint,TW,phosphoric_acid,ICIO2023,C26,,1.85872,1.57424,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.352964,1,True,261.682,92.2077,0.00877529
+TAI-dc,v1,kint,TW,optics_module,ICIO2023,C28,,1.81404,1.66668,rc.depth.tai.loc=1; rc.depth.tai.own=1 x rc.own_abroad,0.5,0.397626,0.007883,False,39.5288,10.6767,0.00856433

@@ -1,0 +1,50 @@
+# EVKIT 3.1 (evkit prompt items 3.1 and 3.4): the rows whose re-check needed a person. Read by
+# `python -m pipeline.evkit.recheck claims` (pipeline/evkit/recheck.py: build_claims). Every quote below is the capture's own text,
+# copied from the capture named in validation/evkit/recheck_evk31.csv (or `capture_id` here), and is checked against it again by
+# evkit's locator, and once more by the ingest, before any row is written. docs/evkit/readings/EVKIT_3.1.md says what was read.
+rows:
+  Q4-3-013:
+    capture_id: C-ff346581ea2cb189
+    url: https://www.sec.gov/Archives/edgar/data/1549802/000119312526157870/d53690d20f.htm
+    quote: "Category Estimated useful lives Electronic equipment 3 - 5 years"
+    change: >-
+      url corrected from the EDGAR folder of the filing (a directory listing, which holds no text of the 20-F) to the 20-F document in
+      it (d53690d20f.htm, JD.com's Form 20-F for FY2025, filed 2026-04-16), and the quote given as the document prints it (the
+      estimated useful lives table of the property, equipment and software note); the value is as before
+  W2-001:
+    quote: "Total net sales and long-lived assets by geographic region were as follows: ... China 7,251.8 48.6 10,195.1 72.7 9,519.7 70.9 ... Total 27,558.5 5,799.8 28,262.9 7,234.0 32,667.3 8,234.8"
+    change: >-
+      quote given as the capture prints the table rows (the copier's year labels and separators left out; the long-lived assets
+      column of the Total row added); the value is the declared derivation 9,519.7 / 32,667.3, as before
+  W2-002:
+    quote: "Total net sales and long-lived assets by geographic region were as follows: ... China 7,251.8 48.6 10,195.1 72.7 9,519.7 70.9 ... Total 27,558.5 5,799.8 28,262.9 7,234.0 32,667.3 8,234.8"
+    change: >-
+      quote given as the capture prints the table rows (the copier's year labels and separators left out; the long-lived assets
+      column of the Total row added); the value is the declared derivation 10,195.1 / 28,262.9, as before
+  W2-003:
+    quote: "Total net sales and long-lived assets by geographic region were as follows: ... China 7,251.8 48.6 10,195.1 72.7 9,519.7 70.9 ... Total 27,558.5 5,799.8 28,262.9 7,234.0 32,667.3 8,234.8"
+    change: >-
+      quote given as the capture prints the table rows (the copier's year labels and separators left out; the long-lived assets
+      column of the Total row added); the value is the declared derivation 7,251.8 / 27,558.5, as before
+  W2-004:
+    quote: "Net system sales 21,768.7 77.0 24,474.3 74.9 12.4 Net service and field option sales 6,494.2 23.0 8,193.0 25.1 26.2 Total net sales 28,262.9 100.0 32,667.3 100.0 15.6 ... Consolidated statements of operations Year ended December 31 (€, in millions, except per share data) Notes 2023 2024 2025 Net system sales 21,938.6 21,768.7 24,474.3 Net service and field option sales 5,619.9 6,494.2 8,193.0 Total net sales 2, 3 27,558.5 28,262.9 32,667.3"
+    change: >-
+      quote given as the capture prints the two tables (cells spaced; the statement of operations' header and its Notes column
+      as printed); every number as before
+  W2-027:
+    quote: "Net system sales 6,424.4 8,259.1 8,996.2 Net service and field option sales 2,538.3 2,684.9 2,823.8"
+    change: >-
+      quote given as the capture prints the statement of operations (cells spaced, the copier's notes in brackets and a footnote
+      marker run into the last number left out); the second passage (the operating results table's shares, 24.5% and 23.9%, which
+      the row's value does not use) left out, because the text between the two holds a negation and evkit's locator refuses such an
+      elision; every number of the value as before
+  W2-030:
+    quote: "2019 Japan 463.2 6.5 Korea 2,202.1 24.1 Singapore 120.0 1.6 Taiwan 5,357.0 131.6 China 1,377.7 21.3 Rest of Asia 2.6 0.5 Netherlands 2.6 1,396.0 EMEA 314.6 4.3 United States 1,980.2 413.4 Total 11,820.0 1,999.3 ... Taiwan 1,989.5 96.5 China 1,842.8 16.2 Rest of Asia 1.9 0.4 Netherlands 1.2 1,113.8 EMEA 631.7 5.1 United States 1,961.7 323.6 Total 10,944.0 1,589.5 2017 Japan 404.3 3.4 Korea 3,031.4 23.2 Singapore 163.7 0.8 Taiwan 2,096.7 88.1 China 919.5 4.1 Rest of Asia 3.5 3.0 Netherlands 4.0 1,186.0 EMEA 921.5 5.0 United States 1,418.1 287.2 Total 8,962.7 1,600.8"
+    change: >-
+      quote given as the capture prints the geographic table (cells spaced, whole rows where the copier elided parts of them, which
+      left fragments too short to place); every number as before
+  W3-034:
+    quote: "1、负责半导体设备（光刻机）的维修改造工作； 2、半导体设备（光刻机）的改造升级，设备性能优化提升工作； ... 上海探跃半导体设备有限公司【TYRON】专注尼康光刻机的高新技术企业，深耕于潜力巨大的光刻机市场，主要从事机台的再制造，维修、升级改造等技术服务。"
+    change: >-
+      quote given as the page prints it (the list numbers it carries, and the company's own name where the copier wrote a note,
+      "(company description)"); the claim is as before

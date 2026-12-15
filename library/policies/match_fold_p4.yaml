@@ -1,0 +1,13 @@
+# phase 4's fold: every lever eased together
+id: match_fold_p4
+kind: policy
+label: 'phase 4''s fold: every lever eased together by the US decision'
+status: example
+sources:
+- D114
+- D182
+base: match_fold
+hits:
+  china:
+    relief_levers: US,NL,JP,KR,SG
+note: 'Migrated from configs/toy.yaml phase6.allied[''M-fold-p4''] (lane A1, D-RS-A1-01). phase 4''s fold: every lever eased together.'

@@ -1,0 +1,36 @@
+claim_id,verdict,notes
+RDR-001,accept,Quote in 5dad71a9 #1; 4.6B/12.7k x 0.15 = 0.054M H100e = 0.18x; 7.1B -> 0.28x; H20 price 12.7k = 4.6B / Epoch's 362k (B9b-013).
+RDR-002,accept,"Quote in 22cb530f #23 (CFO: 'orders that we had planned for H20 in Q2, and that was $8 billion'); 8.0B -> 0.094M H100e = 0.31x. Orders, not deliveries, as stated."
+RDR-003,accept,Quote in 2db59fe1 #5 verbatim including the transcript's '(sic) [could]'; 2-5B -> 0.08-0.20x.
+RDR-004,accept,Quote in 4933728a #7 (sentence continues 'geopolitical issues and the increasingly competitive market in China'); 50M -> 0.002x; 10-Q 029cf0d0 #50 confirms 'approximately $50 million'.
+RDR-005,amend,Quote in 6e8f3865 #35. Arithmetic corrected: 60 - 50 = 10M in Q4 FY2026 is 10M / 12.7k = about 790 chips x 0.15 = 0.00012M H100e = 0.0004x a quarter (the claim wrote 0.0001x). Conclusion unchanged.
+RDR-006,accept,Quote in 7951e99b #90 (10-Q to 27 Jul 2025).
+RDR-007,accept,Quote in 029cf0d0 #107: 'restricted'.
+RDR-008,accept,Quote in 6e8f3865 #112: 'discouraged'; the same sentence confirmed in 5caf7c51 #97 and e3423e1d #100.
+RDR-009,accept,Quote in 5caf7c51 #43 (10-Q to 26 Apr 2026).
+RDR-010,accept,"Table row in 5caf7c51 #36 (HQ basis): 4,550 / 9,659. Series arithmetic checked: 17,230 - 8,142 = 9,088; 25,048 - 17,230 = 7,818; 19,677 - 16,617 = 3,060."
+RDR-011,accept,"Table row in 029cf0d0 #42; 16,617 - 2,973 = 13,644 matches RCC-002."
+RDR-012,accept,"Table row in 6e8f3865 #246 (HQ basis, prior periods recast)."
+RDR-020,accept,"Headline quoted; the Reuters body ('have placed at least $16 billion in orders for Nvidia's H20') is present in the page only inside an escaped HTML attribute, as the note says. 16B -> 1.26M chips -> 0.19M H100e = 0.63x. Grade B (The Information via Reuters) fine."
+RDR-021,accept,"Quote verbatim in the BusinessDay page (Reuters, 29 Jul 2025); inventory 600-700k also there. 300k x 0.15 = 0.045M = 0.15x."
+RDR-022,accept,"Quote verbatim (The Standard, 12 Aug 2025, Bloomberg relay); notices 'to a range of firms' also there."
+RDR-023,accept,Quote verbatim (the page's own truncated 'the sources.'); 'have not been ordered to stop buying' also there.
+RDR-024,accept,Quote verbatim; grade C right for an unconfirmed second-hand account.
+RDR-025,accept,"Quote verbatim; the page attributes 'the statement' to Nvidia ('Nvidia said on Tuesday ...'), so the claim's reading is right."
+RDR-026,accept,"Quote verbatim (Tom's Hardware paraphrasing the FT); the causal 'trigger' reading is the article's framing, stated as such."
+RDR-027,accept,"Quote verbatim (The Standard, 10 Oct 2025); the Tom's Hardware mid-September sentence is in C-ae23c4295fbc0681."
+RDR-028,accept,Quote verbatim; page datePublished 2025-12-09 (updated Mar 2026). Grade C right.
+RDR-029,accept,"Quote verbatim (Silicon UK, 8 Jan 2026)."
+RDR-030,accept,"Quote verbatim; 'over 200,000 H200 chips, respectively' also there."
+RDR-031,accept,"Quote verbatim; the 'special circumstances, like for university research labs' sentence is on the page."
+RDR-032,accept,"Quote verbatim (The Standard, 14 Jan 2026); 'basically a ban for now' and 'de facto blocked those sales from around August' on the page."
+RDR-033,accept,Quote verbatim; 2.0M x 1.0 H100e = 6.7x; 2.0 / 0.85 = 2.4x the cap central; 0.7M = 2.3x. 'sources said last month' = Dec 2025 from a 14 Jan 2026 article.
+RDR-034,accept,Quote verbatim (28 Jan 2026).
+RDR-035,accept,Quote verbatim; the bundling proposal and 'only purchase chips when necessary' on the page. 20k / 400k = 5%.
+RDR-036,accept,"Korean quote verbatim; quote_en is a faithful translation (the preceding sentence attributes to 업계, industry). Grade C right (analysis)."
+RDR-037,accept,Chinese quote verbatim; quote_en faithful (MOFCOM approved the four firms; conditions to be set by the NDRC).
+RDR-038,accept,"Quote verbatim (NST, 8 Jul 2026); 'computing capacity crunch' sentence on the page. <200k -> 0.2M H100e = 0.67x; 0.2 / 0.85 = 0.24."
+RDR-039,accept,"Quote verbatim (AI Weekly TL;DR, relaying The Information); grade C right (aggregator, single-sourced)."
+RDR-040,accept,Quote verbatim (Startup Fortune relaying SCMP); grade C right; SCMP original not opened.
+RDR-041,accept,"Quote verbatim (Irish Times, FT syndication, 27 Nov 2025)."
+RDR-042,accept,Quote verbatim; the next sentence ('training needs to remain in China') supports the reading.

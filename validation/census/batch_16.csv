@@ -1,0 +1,1068 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B10-007","read by a derivation","B10","","west.optics_module.substitute_lag_q","4|8|12","4.0","8.0","12.0","","2026-10-13","","","","C","","","T-2959bd18cf","Counterpoint (snippet): 12 to 24 months for Western suppliers to absorb the volume; Cignal (opened): 'years'","","","","","",""
+"B15-028","read by a derivation","B15","","realloc.intensity","0.1|0.5|0.95","0.1","0.5","0.95","share","2025-2026","","","","C","","","S-be3e39e356","sourcing/CTS_DUV_2026.pdf (Brown and Khan 2026; App. E and pp. 38-44, 120-121); https://newsletter.semianalysis.com/p/huawei-ascend-production-ramp; https://www.csis.org/analysis/deepseek-huawei-export-controls-and-future-us-china-ai-race","https://newsletter.semianalysis.com/p/huawei-ascend-production-ramp","raw/sources/S-be3e39e356","build/source_text/S-be3e39e356-7d17869712-v3.txt","","",""
+"B17-037","read by a derivation","B17","","ally.cert_lag_q.NL","1.3|3.5|4.9","1.3","3.5","4.9","","2022-2025","","","","A","","","T-726d7a318c","as above","","","","","",""
+"B18-001","read by a derivation","B18","","brick.possible","0|0.2|0.6","0.0","0.2","0.6","probability","2024-05-21","","","","C","","","T-5fb598ae7d","Bloomberg 21 May 2024 via The Register (opened): anonymous sources say ASML can remotely disable EUV tools at TSMC through a software update applied during maintenance; CTS 2026 pp. 11 and 51 (opened) cites only that story; five searches found nothing on DUV tools in China","","","","","",""
+"B18-009","read by a derivation","B18","","idle.etch.share","0|0.1|0.25","0.0","0.1","0.25","share of fleet","2026-08-17","","","","C","","","T-c05cf4ebfc","SMIC utilisation 93.7% and Hua Hong 102.8% in 2026Q2 (TrendForce 17 Aug 2026, opened); SEMI Mar 2025 (snippet): China fab equipment spending $50bn in 2024, $38bn in 2025","","","","","",""
+"B18-014","read by a derivation","B18","","surge.multiple","1.0|1.4|2.0","1.0","1.4","2.0","multiple of baseline pace","2026-10-13","","","","C","","","L-4a1e111c84","Reference: trade_data/out/A3_litho_from_NL_monthly.csv (repo): units 37 a quarter (2022) to 64 and 75 (2023Q3, Q4) = x1.7-2.0; value $637m to $2.68bn and $2.59bn = x4.1-4.2. ASML Oct 2023 (TrendForce, opened): other customers' deferrals raised China's fill rate. Yicai 27 Apr 2026 (opened): capacity is ASML's main challenge","","trade_data/out/A3_litho_from_NL_monthly.csv","","","",""
+"B19-013","read by a derivation","B19","","allyfold.NL.solo_relief_goods","0|0.3|0.8","0.0","0.3","0.8","share","2025","","","","C","","","T-d835345e12","Nexperia (instrument 1.0, substance kept); B17 sec. 4b","","","","","",""
+"B20-011","cited by a handoff keep row","B20","","ai.inflow_q","2.2|3.9|8.5","2.2","3.9","8.5","","2023Q1-2025Q4","","","","C","","","T-b17c8a23f9","Sum of smic.inflow_q, cxmt.inflow_q, huawei_fabs.inflow_q (B20_inflow.csv); cross-check CTS Table 33 (opened)","","","","","",""
+"B21-031","read by a derivation","B21","","realloc.parts.reach.hbm_depo","0.05|0.3|0.6","0.05","0.3","0.6","","2026","","","","C","","","","own reasoning","","","","","",""
+"B21-033","read by a derivation","B21","","realloc.parts.reach.hbm_thin","0.2|0.5|0.9","0.2","0.5","0.9","","2026","","","","C","","","","own reasoning","","","","","",""
+"B21-036","read by a derivation","B21","","realloc.parts.reach.hbm_bond","0|0.1|0.3","0.0","0.1","0.3","","2026","","","","C","","","","own reasoning","","","","","",""
+"B21-038","read by a derivation","B21","","realloc.parts.reach.hbm_metro","0.05|0.3|0.6","0.05","0.3","0.6","","2026","","","","C","","","","own reasoning","","","","","",""
+"B4-007","read by a derivation","B4","","west.gallium.china_share","0.3|0.7|0.98","0.3","0.7","0.98","share","2026-08","","","","A","","","T-69c19e22f3","as above; USGS MCS 2026","","","","","",""
+"B5-010","read by a derivation","B5","","litho.light_src.r_keep","0.05|0.5|0.95","0.05","0.5","0.95","share","2026-10","","","","C","","","T-311abc714c","earlier memo (ELRC stops at XLA-100); Chinese searches this pass found no XLR-class rebuilder","","","","","",""
+"B9b-004","read by a derivation","B9b","","nonfab.smuggled.growth_q","-0.08|0|0.08","-0.08","0.0","0.08","per quarter","2026-09","","","","C","","","","Own reasoning. Evidence used: Epoch, epoch.ai/data-insights/malaysia-china-chip-smuggling (17 Sep 2026, opened): Malaysian-origin server imports $250M a month to $50M after Malaysia's July 2025 permit rule; Epoch per-chip gain (B200 = 2.53 H100e)","","","","","",""
+"B9b-013","cited by a handoff keep row","B9b","","target.licensed_cut_speed_q","1|1|2","1.0","1.0","2.0","","2025","","","","A","","","T-98758a62f3","Nvidia 10-Qs (opened): H20 sales $4.6bn in the April 2025 quarter, none in the July 2025 quarter; Epoch: 362k, 153k, 17k, 0 units by quarter in 2025","","","","","",""
+"Q3-D-010","cited by a handoff keep row","Q3","product_mix / SMIC_SN","Share of SMIC 7nm-class capacity allocated to Ascend (2025): described as a 'relatively low percentage'; baseline needs at most 20k wspm of SMIC advanced capacity (45k wspm end-2025 -> 60k 2026 -> 80k 2027) for millions of die; 'single digit percentages' suffices for >1M die; Huawei phone SoCs shift/others at TSMC would free SMIC allocation","at most 20k of 45k wspm (<=44%) end-2025 baseline; single-digit % can already yield >1M die","","","","wspm / share of advanced capacity","2025-09 (forecast for end-2025 to 2027)","Thus a relatively low percentage of SMIC's overall capacity is allocated to producing Ascend die, since smaller mobile processors just make better business sense at this point. But this can change quickly.","same","free section 'Huawei Production Numbers and SMIC's Ramp'","C","20/45 = 0.44 upper bound at end-2025 capacity; 20/60 = 0.33 at 2026 capacity; 20/80 = 0.25 at 2027","","S-be3e39e356","Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck","https://newsletter.semianalysis.com/p/huawei-ascend-production-ramp","raw/sources/S-be3e39e356","build/source_text/S-be3e39e356-7d17869712-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Subscribe Sign in Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck H20 Shipments, Blackwell B30A, Bottlenecks to Chinese Chip Production, Export Controls, CXMT, SMIC, Cambricon Dylan Patel ,  AJ ,  and   Myron Xie Sep 08, 2025 ∙  Paid 17 1 Share Compute is the lifeblood of AI. He who controls  the spice controls the universe  the compute will control the production of tokens and reap the benefits of AI. Without compute you do not have a seat at the table. The United States technology community is all in on compute and AI as the next platform and is now adding compute at a staggering pace. There is competition, and it not only comes from companies but from  countries , and the US government has placed a series of export controls to limit China’s rising compute. Today the US controls and is the undisputed leader in compute  with more than 70% of the worlds deployed FLOPs . One way to stay ahead is to keep going full steam while hindering your competition. Limiting your competitor nation state from compute, which will limit them from intelligence, is the current policy to stay ahead in the AI race. These moves have led to backlash, including with China cutting rare earth minerals and magnets off from the US. Secretary of Commerce  Howard Lutnick says  the resumption of Nvidia "
+"Q3-D-035","cited by a handoff keep row; cited by a handoff proposal","Q3","priority_policy / SMIC_SN","Reuters (Feb 2024, three sources): Huawei uses one facility for both Ascend AI chips and Kirin phone chips; has prioritised Ascend over Kirin, slowing Mate 60 production; low yield; arrangement hoped to be short term; MDC 810 (Ascend-based auto computing unit) also affected","qualitative","","","","","2024-02","Huawei has prioritised production of Ascend chips over Kirin chips and so has slowed manufacturing for Mate 60 smartphones, the people said, without disclosing when the arrangement began.","same","article body","C","","","S-d8b4b39e77","Huawei Smartphone Output Hit, As Demand Soars For AI Chips (Reuters via Asia Financial)","https://www.asiafinancial.com/huawei-smartphone-output-hit-as-demand-soars-for-ai-chips","raw/sources/S-d8b4b39e77","build/source_text/S-d8b4b39e77-7da9f5e69d-v3.txt","exact","archived source (live capture)"," a security risk, and it declined to comment on these latest claims. 
+ It also illustrates the impact of  US restrictions on sales of AI processing chips  to China, a market that was 90% controlled by US giant Nvidia before the latest curbs in October pushed Chinese customers to domestic alternatives. 
+ The government has launched an initiative to improve China’s position in computing power. That has spurred local authorities to announce data centre projects while bolstering public and private demand for Huawei’s Ascend series in particular, according to two of the people and public tenders. 
+ The Ascend 910B is widely considered the most competitive non-Nvidia AI chip available in China. 
+ Huawei has prioritised production of Ascend chips over Kirin chips and so has slowed manufacturing for Mate 60 smartphones, the people said, without disclosing when the arrangement began. 
+ The firm is also working to improve its yield rate – the number of usable chips per wafer – and hoping their production arrangement is short term, the people said, declining to be identified as they were not authorised to speak with media. 
+   
+ Kirin phone chips made via laborious process 
+ Huawei has been low-key on its chip manufacturing capability and ambition, and there is little public information on its progress or how it has managed to produce advanced chips. 
+ Its advancements became apparent after it surprised market watchers with an  unflagged August launch of the Mate 60 series  during US Commerce Secretary Gina Raimondo’s visit to China. 
+ Online tear-downs found the phones t"
+"Q3-I-056","cited by a handoff proposal","Q3","idle_unqualified / NEW_OEM_GLOBAL / clean","Count of ACM tools shipped to customers more than 2 years before 2024-09-30 and still not accepted (itemised by ship month, with reason). Customer names withheld ('已申请豁免披露'). Mostly wet clean/plating, some PECVD (company does not split by tool type).","19 tools shipped 2020-11 to 2022-09 still unaccepted at 2024-09-30; reasons: process problems 8, customer new requirement/chamber upgrade 3, hardware rework 3, in acceptance process or ready to accept 4, customer changed mass-production plan 1","","","","tools (shipped, not accepted, age > 2 years)","2024-09-30","截至2024年9月30日，公司已发出2年以上未验收的产品及原因如下 ... 存在工艺问题，正在进行工艺改进改造 ... 设备已调试结束，但由于客户量产计划改变，等待验收中","As of 2024-09-30, products shipped more than 2 years ago and not accepted: ... process problems under rework ... tool commissioned but customer changed mass-production plan, awaiting acceptance","pp.73-75 (printed 7-1-73/74), 一、(二) 表","A","Tally of the 19 itemised rows: process issue rows 2,3,4,9,16,17,18,19 = 8; new requirement/upgrade rows 6,7,8 = 3; hardware/other rework rows 10,14,15 = 3; acceptance submitted or technically ready rows 1,5,12,13 = 4; plan change row 11 = 1.","","S-6c271da270","关于盛美半导体设备（上海）股份有限公司向特定对象发行股票申请文件的审核问询函的回复（修订稿）","https://static.cninfo.com.cn/finalpage/2025-01-25/1222431278.PDF","raw/sources/S-6c271da270","build/source_text/S-6c271da270-6c36245399-v3.txt","exact","research agent's saved excerpt","二〇二五年一月 
+ 
+
+ 
+7-1-1 
+上海证券交易所： 
+贵所于 2024 年 11 月 22 日出具的《关于盛美半导体设备（上海）股份有限
+公司向特定对象发行股票申请文件的审核问询函》 （以下简称 “审核问询函” ） 已
+收悉。盛美半导体设备 （上海） 股份有限公司（以下简称 “盛美上海” 、 “发行人”
+或“公司” ）与海通证券股份有限公司（以下简称“保荐机构”或“保荐人” ） 、
+立信会计师事务所 （特殊普通合伙）（以下简称 “申报会计师” ） 等相关方已就审
+核问询函中提到的问题进行了逐项落实并回复。 
+本审核问询函回复中所使用的术语、 名称、 缩略语， 除特别说明外， 与其在
+《盛美半导体设备（上海）股份有限公司 2024 年度向特定对象发行 A 股股票募
+集说明书》中的含义相同。 
+本回复中若出现总计数尾数与所列数值总和尾数不符的情况， 均为四舍五入
+所致。 
+本回复中的字体代表以下含义： 
+问询函所列问题 黑体（不加粗） 
+申请文件补充披露或修改的内容 楷体（加粗） 
+对问询函所列问题的回复 宋体（不加粗） 
+  
+ 
+7-1-2 
+目录 
+问题 1.关于募投项目.................................................................................................... 3 
+问题 2.关于融资规模.................................................................................................. 33 
+问题 3.关于经营情况.................................................................................................. 71 
+问题 4.关于应收账款及存货...................................................................................... 88 
+问题 5.关于财务性投资............................................................................................ 109 
+保荐机构总体意见.................................................................................................... 119 
+ 
+ 
+ 
+7-1-3 
+问题 1.关于募投项目 
+根据申报材料： （1） 本次募集资金拟用于研发和工艺测试平台建设项目、 高
+端半导体设备迭代研发项目以及补充流动资金； （2）公司前次募集资金项目中，
+盛美半导体设备研发与制造中心项目达到预计可使用状态的时间从 2023 年两次
+延期至 2025 年 6 月，盛美韩国半导体设备研发与制造中心项目尚未进行投入。 
+请发行人说明： （1） 结合公司产业布局规划、 同行业上下游公司研发测试分
+工模式、 下游客户对自主研发和工艺测试平台的认可度等， 说明建设自有工艺测
+试试验产线的考虑及必要性， 是否符合行业惯例， 是否符合投向主业的要求， 是
+否投向科技创新领域； （2） 前次募投相关研发项目和本次募投“高端半导体设备
+迭代研发项目”的区别与联系， 并结合公司研发规划、 具体研发内容及其技术先
+进性、 前次研发是否已经达到研发目标等情况， 说明实施本次“高端半导体设备
+迭代研发项目”的考虑及必要性， 是否存在重复性投资； （3） 结合相关技术及人
+员储备、 当前研发进展及后续安排、 拟采购设备的供应情况等， 说明实施本次募
+投项目的可行性； （4） 前次募投项目“盛美半导体设备研发与制造中心项目”延
+期、“盛美韩国半导体设备研发与制造中心”项目尚未实际投入资金的原因及合
+理性， 后续建设安排， 目前进展是否符合预期， 以及对本次募投项目实施的影响。 
+请保荐机构发表明确核查意见。 
+回复： 
+发行人说明： 
+半导体专用设备企业的研发能力是其核心竞争力的关键。随着半导体技术
+的快速发展，半导体工艺制程不断缩小，半导体芯片结构越来越复杂，制造工
+艺的"
+"Q3-I-106","cited by a handoff proposal","Q3","idle_unqualified / NEW_OEM_GLOBAL / all_tools","Domestic-OEM year-end inventory in units (stated as mainly shipped-awaiting-acceptance for Piotech and Mattson; supported by value elsewhere): Piotech 391, Kingsemi 199, Hwatsing 324, Skyverse 324, Mattson 110 (2025), ACM 201 (2024) = 1,549 tools, plus AMEC 1,010 chambers (2025). All customers worldwide; includes some finished-unshipped units. Upper bound on domestic tools installed-or-delivered but not yet accepted (kind 2) at any one time.","1549","1300.0","1549.0","1549.0","tools (plus 1,010 AMEC chambers)","2024-12/2025-12","(derivation)","","work/scripts/VI_fleet_split.py section F","C","sum of stated 库存量 (units): 391+199+324+324+110+201 = 1,549; low 1,300 allows ~15% unshipped finished goods (AMEC 2025: 产成品 RMB 480m vs 发出商品 3,569m = 12%). Mainland share not stated (Mattson 67% of revenue).","Q3-I-069;Q3-I-070;Q3-I-071;Q3-I-072;Q3-I-073;Q3-I-074;Q3-I-086","T-f4a75eed12","Derived from OEM annual-report production/sales/inventory tables","see depends_on","","","not checkable","none",""
+"Q4-2-020","cited by a handoff proposal","Q4","analyst_segment / accelerated servers (all) / mixed","Share of China accelerated-server market (by sales value, H1 2025) bought by the Internet industry: ~69%; market size $16bn in H1 2025, more than double H1 2024","0.69","","0.69","","share of market value (approx; 'nearly 69%')","2025-H1","从行业看，互联网依然是最大的采购行业，占整体加速服务器市场近69%的份额，此外金融、教育、运营商和医疗健康等多数行业均有超过一倍以上的增涨。","By industry, the Internet remains the largest purchasing industry, accounting for nearly 69% of the overall accelerated-server market; finance, education, telecom operators and healthcare mostly more than doubled.","press release body","B","Remaining ~31% = finance, education, telecom operators, healthcare, government, other. IDC's 'Internet' industry includes cloud providers that resell compute (so 69% is an upper bound for frontier-lab-owned, since cloud customers include non-frontier users).","","S-c33a804fa9","IDC：AI服务器同比增长超一倍，市场环境深化本土化进程 (IDC China press release)","https://www.idc.com/?p=104194","raw/sources/S-c33a804fa9","build/source_text/S-c33a804fa9-4f86da9814-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ IDC：AI服务器同比增长超一倍，市场环境深化本土化进程 - IDC 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ Skip to main 
+ Skip to search 
+ Skip to footer 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+ 
+ 
+ 
+ 
+				Research			 
+ 
+ 
+ 
+				Data & Analytics			 
+ 
+ 
+ 
+				IDC Quanta			 
+ 
+ 
+ 
+							IDC Quanta Overview						 
+ 
+ 
+ 
+							For Tech Suppliers						 
+ 
+ 
+ 
+							For Tech Leaders						 
+ 
+ 
+ 
+							Use Cases						 
+ 
+ 
+ 
+ 
+ 
+				Custom Solutions			 
+ 
+ 
+ 
+				Events			 
+ 
+ 
+ 
+ 
+ All Events 
+ 
+ 
+ 
+ 
+ Upcoming Events 
+ 
+ 
+ 
+ 
+ IDC Directions 
+ 
+ 
+ 
+ 
+ 
+ 
+ Become a Sponsor 
+ 
+ 
+ 
+ 
+ CIO Summit 
+ 
+ 
+ 
+ 
+ IT Security Summit 
+ 
+ 
+ 
+ 
+ AI Leadership Summit 
+ 
+ 
+ 
+ 
+ Single Sponsor Event 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+				Our Analysts			 
+ 
+ 
+ 
+				About IDC			 
+ 
+ 
+ 
+							Press Room						 
+ 
+ 
+ 
+							Careers						 
+ 
+ 
+ 
+							Offices						 
+ 
+ 
+ 
+ 
+ 
+				Resources			 
+ 
+ 
+ 
+ 
+ All Resources 
+ 
+ 
+ 
+ 
+ Resource Center 
+ 
+ 
+ 
+ 
+ Executive Insights 
+ 
+ 
+ 
+ 
+ Blogs 
+ 
+ 
+ 
+ 
+ Webinars 
+ 
+ 
+ 
+ 
+ Customer Stories 
+ 
+ 
+ 
+ 
+ 
+ 
+ AI Hub 
+ 
+ 
+ 
+"
+"Q4-2-022","cited by a handoff proposal","Q4","analyst_segment / accelerated servers / cards (all) / mixed","IDC 2024: China accelerated-server market $22.1bn (+134%); Internet industry >65% of market value; accelerator cards >2.7M; domestic AI-chip brands >820k","0.65","0.65","0.65","","share of market value (lower bound 'over 65%')","2024","从行业的角度看，互联网依然是最大的采购行业，占整体加速服务器市场超过65%的份额，其余行业均有不同幅度的增长。 ... 2024年，中国加速芯片的市场规模增长迅速，超过270万张。... 中国本土人工智能芯片品牌的出货量已超过82万张。","By industry the Internet remains the largest purchasing sector at over 65% of the accelerated-server market. China accelerator chip market exceeded 2.7M cards in 2024; domestic AI chip brands shipped over 820k.","press release paragraphs 1-2, last paragraph","B","2024 + 2025 IDC cards: 2.7M (2024) + ~4.0M (2025, R2-013) = ~6.7M cards sold into China, plus 2.0M in H1 2026 (R2-042) = ~8.7M. Epoch units for the same period (B9b): H20 1.49M + A800/H800 ~0.24M (2022-23 of which not all in window) + Huawei 2024-25 450k+800k = 1.25M (R1-027/028) + Cambricon 0.135M + smuggled ~0.47M units = ~3.4M units to end-2025 (derived from R1-027..030). Ratio IDC/Epoch ~ 2x.","","S-431c8736b9","IDC：中国加速计算服务器市场规模将突破千亿美元，行业生态即将全面重塑 (IDC China press release)","https://www.idc.com/?p=104362","raw/sources/S-431c8736b9","build/source_text/S-431c8736b9-21521116a8-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ IDC：中国加速计算服务器市场规模将突破千亿美元，行业生态即将全面重塑 - IDC 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ Skip to main 
+ Skip to search 
+ Skip to footer 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+ 
+ 
+ 
+ 
+				Research			 
+ 
+ 
+ 
+				Data & Analytics			 
+ 
+ 
+ 
+				IDC Quanta			 
+ 
+ 
+ 
+							IDC Quanta Overview						 
+ 
+ 
+ 
+							For Tech Suppliers						 
+ 
+ 
+ 
+							For Tech Leaders						 
+ 
+ 
+ 
+							Use Cases						 
+ 
+ 
+ 
+ 
+ 
+				Custom Solutions			 
+ 
+ 
+ 
+				Events			 
+ 
+ 
+ 
+ 
+ All Events 
+ 
+ 
+ 
+ 
+ Upcoming Events 
+ 
+ 
+ 
+ 
+ IDC Directions 
+ 
+ 
+ 
+ 
+ 
+ 
+ Become a Sponsor 
+ 
+ 
+ 
+ 
+ CIO Summit 
+ 
+ 
+ 
+ 
+ IT Security Summit 
+ 
+ 
+ 
+ 
+ AI Leadership Summit 
+ 
+ 
+ 
+ 
+ Single Sponsor Event 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+				Our Analysts			 
+ 
+ 
+ 
+				About IDC			 
+ 
+ 
+ 
+							Press Room						 
+ 
+ 
+ 
+							Careers						 
+ 
+ 
+ 
+							Offices						 
+ 
+ 
+ 
+ 
+ 
+				Resources			 
+ 
+ 
+ 
+ 
+ All Resources 
+ 
+ 
+ 
+ 
+ Resource Center 
+ 
+ 
+ 
+ 
+ Executive Insights 
+ 
+ 
+ 
+ 
+ Blogs 
+ 
+ 
+ 
+ 
+ Webinars 
+ 
+ 
+ 
+ 
+ Customer Stories 
+ 
+ 
+ 
+ 
+ 
+ 
+ AI Hub 
+ 
+ 
+ 
+ 
+ AI Resource Center 
+ 
+ 
+ 
+ 
+ Agentic AI 
+ 
+ 
+ 
+ 
+ 
+ 
+ Trending Topics 
+ 
+ 
+ 
+ 
+ Fu"
+"Q4-2-036","cited by a handoff proposal","Q4","tender / NPU, 313 TFLOPS FP16, 64GB (Ascend 910B-class by spec; vendor not named) / domestic","Rented AI compute servers: 2 servers x 8 training NPUs = 16 NPUs; award RMB 710,000; notice 2026-08-05","16","16.0","16.0","16.0","NPUs (2 servers x 8)","2026-08","服务范围：租赁AI算力服务器 2台 ... ★3.NPU：训练型NPU卡8颗，单卡FP16算力313T，显存64GB ... ★10.单台支持235B参数规模推理部署","Lease of 2 AI compute servers; 8 training NPU cards each, 313 TFLOPS FP16 and 64GB per card; each server must support 235B-parameter inference.","四、主要标的信息","A","2 x 8 = 16 NPUs; RMB 710,000 / 16 = RMB 44,400 per NPU for the lease term (term not captured).","","S-36ef50aec4","中国医科大学附属盛京医院租赁AI算力服务器项目中标公告","http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202608/t20260805_27076923.htm","raw/sources/S-36ef50aec4","build/source_text/S-36ef50aec4-5947090d0d-v3.txt","exact","archived source (live capture)","平区三好街36号 采购单位联系方式  024-96615-13599   代理机构名称 辽宁中成建正工程管理咨询有限公司 代理机构地址 沈阳市沈河区长青街35号花鸟鱼市场3层（盛京银行万泉支行东侧院门）　　 代理机构联系方式 024-31675717 附件： 附件1 中小企业声明函 
+ 
+ 
+ 
+   公告信息                                                   中国医科大学附属盛京医院租赁AI算力服务器项目结果公告                     撰写单位:   辽宁中成建正工程管理咨询有限公司    发布时间:   2026-08-05                                        中标(成交)结果公告         一     、     项目编号         ：JH25-210000-51353       二     、     项目名称：中国医科大学附属盛京医院租赁AI算力服务器项目       三、中标（成交）信息     包组编号：001   包组名称：租赁AI算力服务器服务   供应商名称：辽宁新辽通科技有限公司   供应商地址：辽宁省抚顺市新抚区辽宁省沈抚示范区金枫街75-1号1402    中标（成交）金额：710,000（元）   评审总得分：94.77（分）        四、主要标的信息     包组编号：001   包组名称：租赁AI算力服务器服务   服务类   名称：中国医科大学附属盛京医院租赁AI算力服务器项目（C16089900其他运营服务）   服务范围：租赁AI算力服务器 2台   服务要求：1.机箱模式：风冷机箱 ★2.CPU配置：4颗，单核主频3.0GHz，物理核心64核64线程（提供产品彩页或技术白皮书或承诺函并加盖供应商公章） ★3.NPU：训练型NPU卡8颗，单卡FP16算力313T，显存64GB（提供产品彩页或技术白皮书或承诺函并加盖供应商公章） ★4.主板内存槽数量32（提供产品彩页或技术白皮书或承诺函并加盖供应商公章） ★5.内存：1024GB（提供产品彩页或技术白皮书或承诺函并加盖供应商公章） ★6.硬盘：2*960GB SATA SSD，2*3840GB NVME SSD（提供产品彩页或技术白皮书或承诺函并加盖供应商公章） 7.提供RAID卡，支持RAID 0、 1、 5、 10 ★8.网络接口：4个1G端口，4个25G端口（提供产品彩页或技术白皮书或承诺函并加盖供应商公章） ★9.电源：4个2600W（提供产品彩页或技术白皮书或承诺函并加盖供应商公章） ★10.单台支持235B参数规模推理部署（提供承诺函并加盖供应商公章） 11.GPUNPU间支持fullmesh全互联，互联带宽最大不低于392GBs 12.加速卡兼容性:支持主流AI框架(TensorFlowPyTorch)    服务时间：履约期限：合同签订之日起1年,意向三年，1年合同服务期满，对上一年的服务满意，续签下一年合同，总合同服务期不超过3年   服务标准：★13.合同签订之日起 7 天内安装调试完成，并根据配合软件厂商进行模型初始化配置、兼容性测试、模型优化、异常问题修正等（提供承诺函并加盖供应商公章） 14.若单台设备无法满足需求，提供包含满足多台设备运行的配套网络设备、模块耗材（满足冗余要求，不可配置单节点设备）等。 ★15.我公司承诺服务响应时间：一般情况（服务器宕机等）下 30 分钟，一般问题（软件版本迭代升级）在 1周内解决，重大问题或其它无法迅速解决的问题在 1 月内解决或提出明确解决方案，以上响应超时的情况下，我公司赔偿相应损失（按照国家超算互联网裸金属服务器价格的 1.5 倍计算赔偿价格）。（提供承诺函并加盖供应商公章） 16.提供2名专职人员，负责本项目的运维服务工作，并建立每周定期回访用户制度，为确保服务的及时性，在同城市设有技术支持的运维服务基地（数据中心基地）作为增援保障，并承诺其人员在 1 小时内到达采购人现场。（提供承诺函并加盖供应商公章） 17.提供专业团队 7*24 小时持续对机房环境（供配电、温湿度、消防等）进行实时监控，对各类故障及时响应。（提供承诺函并加盖供应商公章） 18.算力服务器的运营管理模式，凡涉及采购人的各类维护和变更操作应至少提前 15 个工作日通知"
+"Q4-3-030","cited by a handoff keep row; cited by a handoff proposal","Q4","scarcity_keep / foreign AI chips (Nvidia H20, H200, A-series) in state-funded new data-centre projects / licensed","Policy: new state-funded data-centre projects must use domestic AI chips; projects under 30% complete must remove installed foreign chips or cancel purchases; more advanced projects case by case (Reuters, 2025-11-05, two unnamed sources).","","","","","qualitative: forced removal in a subset (state-funded, under 30% complete); no unit count","2025-11-05","ordered such data centres that are less than 30% complete to remove all installed foreign chips, or cancel plans to purchase them, while projects in a more advanced stage will be decided on a case-by-case basis","(English original)","paras 1-2","C","none","","S-8def6fd94e","China bans foreign AI chips from state-funded data centres, sources say (Reuters via The Standard HK)","https://www.thestandard.com.hk/china/article/316018/China-bans-foreign-AI-chips-from-state-funded-data-centres-sources-say","raw/sources/S-8def6fd94e","build/source_text/S-8def6fd94e-3a98bb1e1a-v3.txt","exact","archived source (live capture)","ll Tennis Opinion Editorial Insights Games Crossword INTERNATIONAL CHINA China bans foreign AI chips from state-funded data centres, sources say CHINA 05-11-2025 16:36 HKT A Chinese flag is displayed next to a ""Made in China"" sign seen on a printed circuit board with semiconductor chips, in this illustration picture taken February 17, 2023. REUTERS/Florence Lo/Illustration The Chinese government has issued guidance requiring new data centre projects that have received any state funds to only use domestically-made artificial intelligence chips, two sources familiar with the matter told Reuters. ADVERTISEMENT SCROLL TO CONTINUE WITH CONTENT In recent weeks, Chinese regulatory authorities have ordered such data centres that are less than 30% complete to remove all installed foreign chips, or cancel plans to purchase them, while projects in a more advanced stage will be decided on a case-by-case basis, the sources said. The move could represent one of China's most aggressive steps yet to eliminate foreign technology from its critical infrastructure amid a pause in trade hostilities between Washington and Beijing, and achieve its quest for AI chip self-sufficiency. China's access to advanced AI chips, including those made by Nvidia, has been a key point of friction with the U.S., as the two wrestle for dominance in high-end computing power and AI. U.S. President Donald Trump said in an interview aired on Sunday following talks with Chinese President Xi Jinping last week that Washington will ""let them deal with Nvidia but not in terms of the most advanced"" chips. The latest move by Beijing"
+"Q4-4-023","cited by a handoff proposal","Q4","chip_spec / Ascend 950DT (Atlas 850E SuperPoD Server, 8-NPU) / domestic","Atlas 850E server, 8 x 950DT: mxFP4 14.27, mxFP8/HiF8 7.35, FP16/BF16 3.88 PFLOPS; 96 GB each, 4.0 TB/s; air-cooled SuperPoD of 96 or 768 NPUs","per NPU: 1.78 PFLOPS FP4, 0.919 PFLOPS FP8, 0.485 PFLOPS BF16","","","","PFLOPS (server) / 8","page accessed 2026-10-15","NPU 8 × 950DT NPU | *AI Performance 14.27 PFLOPS @ mxFP4 | 7.35 PFLOPS @ mxFP8/HiF8 | 3.88 PFLOPS @ FP16/BF16 | On-chip Memory 8 × 96 GB total, 4.0 TB/s peak memory bandwidth","","Product Specifications table","A","7.35/8 = 0.919; 3.88/8 = 0.485","","S-81d2c9b711","Huawei Ascend (hiascend.com): Atlas 850E SuperPoD Server","https://www.hiascend.com/en/hardware/cluster?tag=850e","raw/sources/S-81d2c9b711","build/source_text/S-81d2c9b711-7b152773a3-v3.txt","exact","research agent's saved excerpt","
+ 
+ Atlas 950 SuperPoD 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 华为计算微信公众号 昇腾AI开发者公众号 华为计算微博 华为计算今日头条 Home Products Solutions Developers More SuperPoD Atlas 950 SuperPoD Atlas 850E SuperPoD Server AI Server Atlas 650E Cluster O&M CCAE Industry Applications Internet Telecom Urban Data Center Finance Education Energy Transportation Manufacturing Healthcare Solutions MoE EP Solution Atlas Foundation Model Solution Development Model Training Model Inference Recommendation Development Operator Development Heterogeneous Compute Architecture CANN AI Frameworks MindSpore Ascend for PyTorch TensorFlow Adaptation Application Enablement MindSpeed MindIE MindCluster MindEdge MindSDK Full-Pipeline Development Toolchains MindStudio Development Resources Resource Download Center Image Repository Open-Source Software Model Query Assistant Documentation Documentation Learn Learning Paths Online Courses Documentation Download Atlas 950 SuperPoD More Products Project Consulting SuperPoD  Designed for large-scale AI data centers, the best choice for trillion-parameter model training & inference Atlas 950 SuperPoD Atlas 850E SuperPoD Server Product Features SuperPoD Architecture The largest SuperPoD, supporting up to 1,024 NPUs with 1.72 PB/s UB Link bandwidth Sup"
+"Q5-P35","a handoff proposal","Q5","proposed values for the model parameter concession.q (Q5 handoff, Concession variants (`concession.*`))","concession.q","1","0.25","1","6","quarters after the cuts begin","","","","Concession variants (`concession.*`)","C","0.25 / 1 / 6. US concessions in the record fell 0.2–1.3 q from the trigger (A/B). The current high of 12 q rested on China's own suspension of its December 2024 ban, which was a Chinese concession. The high is kept long for statute slow-walks: Turkey/CAATSA ran 17 months, about 5.7 q (Q5-R2-069).","Q5-R1-001;Q5-R1-002;Q5-R1-003;Q5-R1-004;Q5-R1-007;Q5-R1-008;Q5-R1-009;Q5-R1-010;Q5-R1-012;Q5-R1-013;Q5-R1-014;Q5-R1-015;Q5-R1-016;Q5-R1-017;Q5-R1-018;Q5-R1-019;Q5-R1-020;Q5-R1-025;Q5-R1-026;Q5-R1-029;Q5-R1-030;Q5-R1-035;Q5-R1-038;Q5-R1-039;Q5-R1-043;Q5-R2-069","T-d08835d3a7","research/Q5/model_handoff.md, section Concession variants (`concession.*`)","","","","","",""
+"Q5-P37","a handoff proposal","Q5","proposed values for the model parameter concession.relief_goods.S4281 (Q5 handoff, Concession variants (`concession.*`))","concession.relief_goods.S4281","0.25","0","0.25","0.7","share","","","","Concession variants (`concession.*`)","C","0 / 0.25 / 0.7 (S. 4281). Same cap as the fold rows. Above 0.7 needs legislation.","Q5-R2-006;Q5-R2-008;Q5-R2-009;Q5-R2-013;Q5-R2-051;Q5-R2-053","T-d08835d3a7","research/Q5/model_handoff.md, section Concession variants (`concession.*`)","","","","","",""
+"Q5-P38","a handoff proposal","Q5","proposed values for the model parameter concession.relief_goods.HR8170 (Q5 handoff, Concession variants (`concession.*`))","concession.relief_goods.HR8170","0.25","0.05","0.25","0.7","share","","","","Concession variants (`concession.*`)","C","as `fold.relief_goods` for the other texts. Same cap as the fold rows. Above 0.7 needs legislation. (fold.relief_goods: S. 4281 and H.R. 8170: 0.05 / 0.25 / 0.7.)","Q5-R2-043;Q5-R2-044;Q5-R2-046;Q5-R2-047;Q5-R2-048;Q5-R2-050","T-d08835d3a7","research/Q5/model_handoff.md, section Concession variants (`concession.*`)","","","","","",""
+"Q5-P39","a handoff proposal","Q5","proposed values for the model parameter concession.relief_goods.SA6691 (Q5 handoff, Concession variants (`concession.*`))","concession.relief_goods.SA6691","0.35","0.05","0.35","0.75","share","","","","Concession variants (`concession.*`)","C","as `fold.relief_goods` for the other texts. Same cap as the fold rows. Above 0.7 needs legislation. (fold.relief_goods: SA 6691: 0.05 / 0.35 / 0.75.)","Q5-R2-018;Q5-R2-019;Q5-R2-021;Q5-R2-022;Q5-R2-023;Q5-R2-025","T-d08835d3a7","research/Q5/model_handoff.md, section Concession variants (`concession.*`)","","","","","",""
+"Q5-P40","a handoff proposal","Q5","proposed values for the model parameter concession.relief_goods.HSUB (Q5 handoff, Concession variants (`concession.*`))","concession.relief_goods.HSUB","0.3","0.05","0.3","0.75","share","","","","Concession variants (`concession.*`)","C","as `fold.relief_goods` for the other texts. Same cap as the fold rows. Above 0.7 needs legislation. (fold.relief_goods: House substitute: 0.05 / 0.3 / 0.75.)","Q5-R2-030;Q5-R2-032;Q5-R2-036;Q5-R2-038;Q5-R2-039;Q5-R2-040","T-d08835d3a7","research/Q5/model_handoff.md, section Concession variants (`concession.*`)","","","","","",""
+"Q5-P42","a handoff proposal","Q5","proposed values for the model parameter concession.relief_service.S4281 (Q5 handoff, Concession variants (`concession.*`))","concession.relief_service.S4281","0.2","0","0.2","0.8","share","","","","Concession variants (`concession.*`)","C","0 / 0.2 / 0.8 (S. 4281). As above (same cap as the fold rows).","Q5-R2-006;Q5-R2-007;Q5-R2-011;Q5-R2-012","T-d08835d3a7","research/Q5/model_handoff.md, section Concession variants (`concession.*`)","","","","","",""
+"Q5-P43","a handoff proposal","Q5","proposed values for the model parameter concession.relief_service.HSUB (Q5 handoff, Concession variants (`concession.*`))","concession.relief_service.HSUB","0.7","0.3","0.7","0.95","share","","","","Concession variants (`concession.*`)","C","0.3 / 0.7 / 0.95 (House substitute). As above (same cap as the fold rows).","Q5-R2-029;Q5-R2-030;Q5-R2-066","T-d08835d3a7","research/Q5/model_handoff.md, section Concession variants (`concession.*`)","","","","","",""
+"Q5-R1-007","cited by a handoff proposal","Q5","trigger / E03","Huawei + 68 affiliates added to Entity List, effective date; presumption of denial; TGL issued","2019-05-16","","","","date","2019-07-12","the U.S. Department of Commerce’s Bureau of Industry and Security (“BIS”) added Chinese telecommunications giant Huawei Technologies Co. Ltd. (“Huawei”) and sixty-eight of its affiliate companies to the BIS Entity List effective May 16, 2019.","","","C","","","S-7a3765a9df","Trump Administration and BIS Announce Willingness to Issue Huawei Export Licenses (Husch Blackwell)","https://www.internationaltradeinsights.com/2019/07/trump-administration-and-bis-announce-willingness-to-issue-huawei-export-licenses-criteria-for-issuing-such-licenses-still-unclear/","raw/sources/S-7a3765a9df","build/source_text/S-7a3765a9df-1f260126d9-v3.txt","exact","archived source (live capture)","Services Contact us Subscribe 
+   Search 
+ 
+   Close 
+ 
+ 
+ 
+ Enter Search Terms 
+ 
+ 
+ 
+ 
+ 
+ 
+ Search  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Tariffs & Trade Trade Remedies Export Controls & Sanctions Transportation & Supply Chain  All Topics Trade Newsletter   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ International Trade & Supply Chain Insights 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Trump Administration and BIS Announce Willingness to Issue Huawei Export Licenses; Criteria for Issuing Such Licenses Still Unclear 
+ 
+ 
+ By  Grant Leach  &  Cortney Morgan  on  July 12, 2019 
+ Posted in  Export Controls & Economic Sanctions ,  Trade Newsletter 
+ 
+ 
+   Listen to this post 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ As  previously reported   in our International Trade Insights blog, the U.S. Department of Commerce’s Bureau of Industry and Security (“BIS”) added Chinese telecommunications giant Huawei Technologies Co. Ltd. (“Huawei”) and sixty-eight of its affiliate companies to the BIS Entity List effective May 16, 2019. This designation prohibits anyone inside or outside of the United States from exporting, re-exporting or making an in-country transfer of commodities, software or technology that is subject to the U.S. Export Administration Regulations (“EAR”) to any of the listed Huawei companies without an appropriate license from BIS.  Commodities, software and technology are “subject to the EAR” when they are of U.S. origin (regardless of whether they are located inside or outside the U.S.), physically present in the U.S., moving in transit through the U.S. or produced outside of the U.S. with qualifying amounts of controlled U.S.-origin content.  The BIS designations for these Huawei companies require "
+"Q5-R1-008","cited by a handoff proposal","Q5","fold event / E03","Trump at Osaka G20: agrees to allow US firms to keep selling to Huawei where no national emergency problem","2019-06-29","","","","date","2019-07-12","And I’ve agreed — and pretty easily — I’ve agreed to allow them to continue to sell that product so American companies will continue.","","","C","","","S-7a3765a9df","Trump Administration and BIS Announce Willingness to Issue Huawei Export Licenses (Husch Blackwell)","https://www.internationaltradeinsights.com/2019/07/trump-administration-and-bis-announce-willingness-to-issue-huawei-export-licenses-criteria-for-issuing-such-licenses-still-unclear/","raw/sources/S-7a3765a9df","build/source_text/S-7a3765a9df-1f260126d9-v3.txt","exact","archived source (live capture)","mpanies under certain contracts that existed on or before May 16, 2019.  This Temporary General License is currently scheduled to expire on August 19, 2019. 
+ U.S. President Donald Trump announced his willingness to authorize additional transactions with Huawei in a  press conference  at the G20 Summit in Osaka, Japan on June 29, 2019.  President Trump mentioned the significant quantity of U.S. origin content that is incorporated into Huawei devices and stated that “And in some cases, we’re the ones that do it and we’re the only ones that do it.  We’re the only ones with the technology.  What we’ve done in Silicon Valley is incredible actually.  And nobody has been able to compete with it.  And I’ve agreed — and pretty easily — I’ve agreed to allow them to continue to sell that product so American companies will continue.”  He also stated that “I’m talking about equipment where there is no great national emergency problem with it.”  However, President Trump’s comments were unclear on whether Huawei and its affiliated companies would be removed from or remain on the Entity List.  On July 9, 2019, U.S. Commerce Secretary Wilbur Ross provided some clarity in a  speech  delivered to the BIS Annual Conference on Export Controls and Security:  “To implement the President’s G-20 Summit directive two weeks ago, Commerce will issue licenses where there is no threat to U.S. national security. . . . Huawei itself remains on the Entity List, and the announcement does not change the scope of items requiring licenses from"
+"Q5-R1-035","cited by a handoff proposal","Q5","fold event / E09","Nvidia statement: US government assured licences will be granted; filing applications to sell H20 again (Tuesday 15 Jul 2025)","2025-07-15","","","","date","2025-07-15","""The US government has assured Nvidia that licences will be granted, and Nvidia hopes to start deliveries soon,"" the statement said.","","","B","","","S-4e884d0514","Nvidia says it will resume sales of H20 AI chips to China (AFP via edition.mv)","https://edition.mv/world/42625","raw/sources/S-4e884d0514","build/source_text/S-4e884d0514-86abe1d96b-v3.txt","exact","archived source (live capture)"," of its H20 artificial intelligence chips to China, after Washington pledged to remove licensing curbs that had put a stop to exports. The California-based firm produces some of the world's most advanced semiconductors but is not allowed to ship its most cutting-edge chips to China owing to concerns that Beijing could use them to boost its military capabilities. It developed the H20 -- a less powerful version of its AI processing units -- specifically for export to China, although that plan hit the skids when the Trump administration firmed up export licence requirements in April. The company said in a statement on Tuesday that it was ""filing applications to sell the Nvidia H20 GPU again"". ""The US government has assured Nvidia that licences will be granted, and Nvidia hopes to start deliveries soon,"" the statement said. Nvidia CEO Jensen Huang said in a video published by Chinese state broadcaster CCTV on Tuesday ""the US government has approved for us (to file) licences to start shipping H20s, and so we will start to sell H20s to the Chinese market"". ""I'm looking forward to shipping H20s very soon, and so I'm very happy with that very, very good news,"" Huang, wearing his trademark black leather jacket, told a group of reporters. CCTV said in a separate report that Huang would attend a major supply chain gathering on Wednesday. The Taiwan-born executive ""will be present at the opening ceremony of the 3rd China International Supply Chain Expo on July 16 and will participate in related activities"", the broadc"
+"Q5-R3-030","cited by a handoff proposal","Q5","other / greer-export-controls-off-table-2026-09","USTR Greer (CNBC, Fri 25 Sep 2026): US took ""off the table"" all export controls ""that are national security issues"" in the trade talks around the Xi state visit (23-25 Sep 2026)","qualitative","","","","n/a","2026-09-27","On Friday, U.S. Trade Representative Jamieson Greer told CNBC that the U.S. side had taken “off the table” all the export controls “that are national security issues” during trade talks this week.","","paras 6-7","C","","","S-678502e8df","Why US chip controls took a back seat at Xi-Trump summit (SCMP via Korea Times)","https://www.koreatimes.co.kr/world/20260927/why-us-chip-controls-took-a-back-seat-at-xi-trump-summit","raw/sources/S-678502e8df","build/source_text/S-678502e8df-0f38a21097-v3.txt","exact","archived source (live capture)","emiconductor chip export controls do not seem to have been a major sticking point during Chinese President Xi Jinping’s historic state visit to Washington this week, despite most of the restrictions still being in place. Early indications suggest that export controls were not a significant topic of debate during the talks, with no direct mention of them in the readouts so far from both Beijing and Washington summarising the achievements of the Xi–Trump summit. “This is especially strange considering that export controls were brought up regularly by Xi during his talks with [President Joe] Biden,” said Kyle Chan, a fellow at Washington think tank Brookings specialising in Chinese technology. On Friday, U.S. Trade Representative Jamieson Greer told CNBC that the U.S. side had taken “off the table” all the export controls “that are national security issues” during trade talks this week. China’s Ministry of Foreign Affairs on Saturday did not mention export controls or Beijing’s usual references to U.S. tech restrictions in its announcement of eight deliverables from the summit, including the launch of a China-U.S. dialogue on AI risks. But if export controls have become less of a sticking point, it is not because they have gone away. The Trump administration has largely kept intact restrictions first introduced by the Biden administration in October 2022 on China’s ability to obtain advanced chips and chipmaking equipment. Some areas were even tightened at the start of Trump’s second term, including a ban on exporting Nvidia’s H20 chip to China, which the company had devel"
+"Q5-R3-032","cited by a handoff keep row","Q5","other / h200-china-beijing-caps-nvidia-charge","Nvidia took a USD 400 million charge for excess H200 inventory in H1 2026 after delayed Chinese approval; Beijing allowed a small number of firms to buy H200 with capped quantities","400","","400.0","","USD million","2026-09-27","Meanwhile, the delayed approval caused Nvidia to take a $400 million charge due to excess H200 inventory in the first half of the year.","","section ""A temporary stalemate""","C","","","S-678502e8df","Why US chip controls took a back seat at Xi-Trump summit (SCMP via Korea Times)","https://www.koreatimes.co.kr/world/20260927/why-us-chip-controls-took-a-back-seat-at-xi-trump-summit","raw/sources/S-678502e8df","build/source_text/S-678502e8df-0f38a21097-v3.txt","exact","archived source (live capture)","ket this year. Nvidia, AMD and other foreign suppliers’ share is set to fall to 21 percent in 2026 from 34 percent last year, according to the Taipei-based research firm. Domestic chip substitution is expected to further ramp up in the coming years as tech self-reliance remains a central pillar of China’s 15th Five-Year Plan. Earlier this year, Beijing resisted efforts by both President Donald Trump and Nvidia’s Huang to push for the U.S. chip giant’s less powerful H200 chips to be allowed back into the Chinese market. Beijing has since allowed a small number of Chinese tech companies to purchase the chip with the quantities capped, as it continues to promote domestic chip adoption instead. Meanwhile, the delayed approval caused Nvidia to take a $400 million charge due to excess H200 inventory in the first half of the year. United States Trade Representative Jamieson Greer walks at the White House in Washington, D.C., U.S., Aug. 26. Reuters-Yonhap Spanner in the works Still, talk of an export control impasse might still be premature. That is because Beijing is likely to push back forcefully against any new restrictions the U.S. introduces, with some already on the horizon, according to Triolo. A major area of concern is U.S. congressional efforts to bolster its export controls regime. One of these is the Match Act, which would require U.S. allies such as Japan and the Netherlands to more closely align with U.S. restrictions on selling advanced semiconductor equipment to China, such as Dutch firm ASML’s deep ul"
+"Q6-1-019","cited by a handoff proposal","Q6","provider_policy / rented","Nvidia 'white list' of approved regional buyers in Singapore, Malaysia, Japan: more than half of previous customers excluded (July 2026); excluded firms can reapply with changes; number remaining not reported","50","","50.0","","percent of previous buyers excluded ('more than half')","2026-07-13/14","The tightened vetting excluded more than half of Nvidia's previous customers there. Excluded firms can reapply, provided they make changes.","","paras 1-3","C","","","S-94984e44bd","Nvidia builds a white list: more than half of its Asian customers are off it (TNW, relaying FT)","https://thenextweb.com/news/nvidia-halves-asia-buyer-list-china-crackdown","raw/sources/S-94984e44bd","build/source_text/S-94984e44bd-d6ba21e1ec-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ Nvidia builds a white list: more than half of its Asian customers are off it 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to content 
+ 
+ 
+ 
+ 
+ 
+ Toggle Navigation 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ News 
+ 
+ 
+ Events 
+ 
+ 
+ 
+ TNW Conference 
+ 
+ 
+ 
+ 
+ All Events 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Newsletters 
+ 
+ 
+ 
+ 
+ Advertise with us 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Jobs 
+ Contact 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ News 
+ 
+ News 
+ News 
+ News 
+ 
+ 
+ 
+ 
+ 
+ Latest 
+ 
+ 
+ Deep tech 
+ 
+ 
+ Sustainability 
+ 
+ 
+ Ecosystems 
+ 
+ 
+ Data and security 
+ 
+ 
+ Fintech and ecommerce 
+ 
+ 
+ Future of work 
+ 
+ 
+ More 
+ 
+ 
+ 
+ Startups and technology 
+ 
+ 
+ 
+ 
+ Investors and funding 
+ 
+ 
+ 
+ 
+ Government and policy 
+ 
+ 
+ 
+ 
+ Corporates and innovation 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ This article was published on  July 14, 2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ Nvidia 
+ 
+ 
+ Nvidia builds a white list: more than half of its Asian customers are off it 
+ A new white list, tougher vetting in Singapore, Malaysia, and Japan, and more than half of the company’s previous regional customers no longer cleared to buy. 
+ 
+ July 14, 2026 - 7:17 am 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Nvidia has more than halved the num"
+"Q6-1-020","cited by a handoff keep row; cited by a handoff proposal","Q6","concession_response / rented","Xi Jinping state visit to Washington (24 Sep 2026): export controls not in readouts; USTR Greer says the US 'took off the table' national-security export controls in trade talks; Busan detente (Oct 2025) extended to January 2027; analyst: Beijing views any new US controls as Busan violation and would retaliate with rare-earth controls","","","","","qualitative","2026-09-24/27","Chinese officials view any new controls as a violation of the Busan agreement, and [would] retaliate strongly via expanded controls on rare earths and related production equipment","","paras 4-6, 'Spanner in the works'","B","","","S-678502e8df","Why US chip controls took a back seat at Xi-Trump summit (SCMP via The Korea Times)","https://www.koreatimes.co.kr/world/20260927/why-us-chip-controls-took-a-back-seat-at-xi-trump-summit","raw/sources/S-678502e8df","build/source_text/S-678502e8df-0f38a21097-v3.txt","exact","archived source (live capture)","asse might still be premature. That is because Beijing is likely to push back forcefully against any new restrictions the U.S. introduces, with some already on the horizon, according to Triolo. A major area of concern is U.S. congressional efforts to bolster its export controls regime. One of these is the Match Act, which would require U.S. allies such as Japan and the Netherlands to more closely align with U.S. restrictions on selling advanced semiconductor equipment to China, such as Dutch firm ASML’s deep ultraviolet (DUV) immersion lithography machines. The bill has been folded into the National Defence Authorisation Act (NDAA) in the U.S. Senate, improving its chances of becoming law. “Chinese officials view any new controls as a violation of the Busan agreement, and [would] retaliate strongly via expanded controls on rare earths and related production equipment,” said Triolo, referring to the economic detente reached in October 2025 between the two countries that paused escalating tit-for-tat tariffs and export controls, which the two leaders agreed to extend to January. “Beijing likely sought assurances on this [this week],” he said. Even as the official readouts of the two presidents’ meeting have largely focused on trade and investment, senior Chinese officials have referenced U.S. technological restrictions on China in statements elsewhere. On Saturday, Chinese Foreign Minister Wang Yi said in a post-meeting statement that China and the U.S. should not “adopt a defensive posture towards each other” in the emerging field of AI. The relative qui"
+"Q6-2-024","cited by a handoff proposal","Q6","domestic_preference / licensed","Guidance (reported 5 Nov 2025) requiring new data-centre projects with any state funds to use only domestic AI chips; projects <30% complete must remove installed foreign chips or cancel purchases; later-stage case by case. AI data-centre projects drew >$100bn state funding since 2021 (Reuters tender review).","100","","100.0","","USD billion state funding to AI data-centre projects since 2021 (Reuters review of tenders); share of projects affected unknown","2025-11-05","The Chinese government has issued guidance requiring new data centre projects that have received any state funds to only use domestically-made artificial intelligence chips, two sources familiar with the matter told Reuters.","","paras 1-2, 'Nvidia the biggest casualty'","C","","","S-8def6fd94e","China bans foreign AI chips from state-funded data centres, sources say (Reuters via The Standard HK)","https://www.thestandard.com.hk/china/article/316018/China-bans-foreign-AI-chips-from-state-funded-data-centres-sources-say","raw/sources/S-8def6fd94e","build/source_text/S-8def6fd94e-3a98bb1e1a-v3.txt","exact","archived source (live capture)","Hong Kong News Explorer Politics Health Education Business Finance Property Innovation ESG International China World Racing Hong Kong Racing World Racing Analysis Racecourse Entertainment Lifestyle Arts & Culture Wellness Food & Wine Leisure Showbiz Entertainment Gossip Screen & Music Sport Sports Updates Football Basketball Tennis Opinion Editorial Insights Games Crossword INTERNATIONAL CHINA China bans foreign AI chips from state-funded data centres, sources say CHINA 05-11-2025 16:36 HKT A Chinese flag is displayed next to a ""Made in China"" sign seen on a printed circuit board with semiconductor chips, in this illustration picture taken February 17, 2023. REUTERS/Florence Lo/Illustration The Chinese government has issued guidance requiring new data centre projects that have received any state funds to only use domestically-made artificial intelligence chips, two sources familiar with the matter told Reuters. ADVERTISEMENT SCROLL TO CONTINUE WITH CONTENT In recent weeks, Chinese regulatory authorities have ordered such data centres that are less than 30% complete to remove all installed foreign chips, or cancel plans to purchase them, while projects in a more advanced stage will be decided on a case-by-case basis, the sources said. The move could represent one of China's most aggressive steps yet to eliminate foreign technology from its critical infrastructure amid a pause in trade hostilities between Washington and Beijing, and achieve its quest for AI chip self-sufficiency. China's access to advanced AI chips, including those made by Nvidia, has been a key point of friction with the U.S., as t"
+"Q6-2-034","cited by a handoff keep row","Q6","nvidia_revenue / licensed","Nvidia China data-centre compute market share: 'dropped to zero' (CEO, 30 Apr 2026); H200 licence granted Feb 2026 but no revenue and no assurance of Chinese import licence; Q1 FY27 guide: no China revenue; FY2026 China incl. HK revenue $19.67bn","","","","","share of China data-centre compute market; USD bn","2026-04-30","Today, in China, we have now dropped to zero.","","paras 1-3, 9-10","B","","","S-a114f0c63c","Nvidia CEO Jensen Huang says company now has zero market share in China (Yahoo Finance)","https://finance.yahoo.com/sectors/technology/article/nvidia-ceo-jensen-huang-says-company-now-has-zero-market-share-in-china-150805330.html","raw/sources/S-a114f0c63c","build/source_text/S-a114f0c63c-3be839bbd4-v3.txt","exact","archived source (live capture)","isclosure            Trading disclosure    The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for certain activity generated through this link. Prices displayed are informational.       Learn more           Nvidia ( NVDA ) CEO Jensen Huang said the company's market share in China has dropped to zero. Huang made the comment during an interview on an episode of the Special Competitive Studies Project's  Memos to the President  on April 30.     ""Nvidia had, you know, call it 90-some odd percent of the world's market share,"" Huang said in the interview. ""Today, in China, we have now dropped to zero.""               The US has vacillated between allowing Nvidia and rival AMD ( AMD ) to ship chips to China and prohibiting the sale of their high-powered processors to the country. More recently, President Trump said he would allow certain shipments of Nvidia's H200 chip, but Commerce Secretary Howard Lutnick said the company hasn't sent any to the country yet.     Skeptics of allowing sales to China say the chips will inevitably help the country's military develop and run AI software that could be used against the US.      ( NVDA   )            Go deeper with AlphaSpace              217.23    -4.07    (-1.84%)      At close: October 15 at 4:00:00 PM EDT          218.56    +1.33    (+0.61%) "
+"Q7-A-055","cited by a handoff keep row","Q7","headroom / CXMT_HF / front-end test: HBM wafer starts as share of CXMT total DRAM capacity","Share of CXMT DRAM wafer capacity allocated to HBM: 1.9% (end-2025, 5k/265k), 8.6% (end-2026, 30k/350k), 13.1% (end-2027, 55k/420k); other paths: 14% (50k/350k, Aug 2025 report), 20% (60k/300k, MK), 2.9% (10k/350k if Morgan Stanley 10k is used; MS figure not opened)","8.6","1.9","8.6","20.0","% of total DRAM wafer capacity","2025-12 to 2027-12","","","","C","HBM wafer starts (A3-015/016/017: 5k, 30k, 55k per month) divided by total capacity (A3-022: Hana 265k end-2025, 350k end-2026 [SemiAnalysis], 420k end-2027). 60k/300k is the MK figure as reported (A3-027); 50k/350k uses Aug-2025 report's 50k with Hana's 350k.","","T-136109dc16","Derived from A3-015, A3-016, A3-017, A3-022, A3-027, A3-031","","","","","",""
+"Q7-C-034","cited by a handoff keep row; cited by a handoff proposal","Q7","readiness / CN_ALL / Ultra ECP 3d: 3D stacked-chamber Cu plating for TSV and 2.5D interposer","qualitative: TSV plating tool 'fills a gap in the China market and has formed volume sales'; aspect ratio >10:1 void-free Cu; no unit count or customer in AR","","","","","","2025-12-31","依托上述多项核心技术，公司成功开发了先进封装电镀设备、三维 TSV 电镀设备和高速电镀设备，填补中国市场空白并形成批量销售。","Building on these core technologies, the company has developed advanced-packaging plating tools, 3D TSV plating tools and high-speed plating tools, filling a gap in the China market and forming volume sales. (Ultra ECP 3d: fills 3D TSV and 2.5D interposer; void-free Cu at aspect ratios above 10:1; stacked chambers to cut consumables and footprint.)","printed p.26/248","A","","","S-024411a01f","盛美半导体设备（上海）股份有限公司 2025年度报告","https://static.cninfo.com.cn/finalpage/2026-02-27/1224986438.PDF","raw/sources/S-024411a01f","build/source_text/S-024411a01f-a90adc76cb-v3.txt","exact","research agent's saved excerpt","盛美半导体设备（上海）股份有限公司2025 年年度报告
+1/248
+公司代码：688082 公司简称：盛美上海
+盛美半导体设备（上海）股份有限公司
+2025 年年度报告
+盛美半导体设备（上海）股份有限公司2025 年年度报告
+2/248
+重要提示
+一、本公司董事会及董事、高级管理人员保证年度报告内容的真实性、准确性、完整性，不存在
+虚假记载、误导性陈述或重大遗漏，并承担个别和连带的法律责任。
+二、公司上市时未盈利且尚未实现盈利
+□是 √否
+三、重大风险提示
+报告期内，不存在对公司生产经营产生实质性影响的特别重大风险。公司已在本报告中详细
+描述可能存在的相关风险，敬请查阅“第三节 管理层讨论与分析”之“四、风险因素”部分内容。
+四、公司全体董事出席董事会会议。
+五、立信会计师事务所（特殊普通合伙）为本公司出具了标准无保留意见的审计报告。
+六、公司负责人HUI WANG、主管会计工作负责人LISA YI LU FENG及会计机构负责人（会计
+主管人员）王岚声明：保证年度报告中财务报告的真实、准确、完整。
+七、董事会决议通过的本报告期利润分配预案或公积金转增股本预案
+经第三届董事会第三次会议决议，公司2025年度拟以实施权益分派股权登记日登记的总股本
+扣减公司回购专用证券账户中股份为基数进行利润分配。本次利润分配方案如下：截至2025年12
+月31日，公司总股本为480,164,789股，以剔除已回购股份443,400股后的总股本为基准，拟每10股
+派发现金红利6.233元（含税），共计派发现金红利299,010,341.76元（含税），本次利润分配现金
+分红金额占2025年合并报表归属于母公司股东净利润的21.42%。本次利润分配不送红股，不进行
+资本公积转增股本。公司于2025年6月至8月期间，通过集中竞价交易方式实施股份回购金额
+50,012,340.46元，现金分红和回购金额合计349,022,682.22元，占2025年合并报表归属于母公司股
+东净利润25.00%。如在本报告披露之日起至实施权益分派股权登记日期间，公司总股本发生增减
+变动的，公司维持分配总额不变，相应调整每股分配比例。如后续总股本发生变化，将另行公告
+具体调整情况。
+母公司存在未弥补亏损
+□适用 √不适用
+八、是否存在公司治理特殊安排等重要事项
+□适用 √不适用
+盛美半导体设备（上海）股份有限公司2025 年年度报告
+3/248
+九、前瞻性陈述的风险声明
+√适用 □不适用
+本报告所涉及的公司规划、发展战略等非既成事实的前瞻性陈述，不构成公司对投资者的实
+质承诺，敬请投资者注意相关风险。
+十、是否存在被控股股东及其他关联方非经营性占用资金情况
+否
+十一、 是否存在违反规定决策程序对外提供担保的情况
+否
+十二、 是否存"
+"W1-127","read by a derivation","Q1","wafer stage","Recovery time added by recalibrating production control loops after wafer table swap","up to 160 hours for an average wafer table swap","","","160.0","hours","2023-10-03","For scanner recovery after Wafer Table swap, recalibrating the scanner clamping grid results in significant recovery time. Additional to this, the scanner grid content can add time for re-calibrating production control loops. This additional time may be up to 160 hours for an average wafer table swap.","","Description > Background","A","","","S-658b5e9371","US11774861B2 Calibration method for a lithographic system (ASML)","https://patents.google.com/patent/US11774861B2/en","raw/sources/S-658b5e9371","build/source_text/S-658b5e9371-1ea8e98fc3-v3.txt","exact","archived source (live capture)","ter a wafer table exchange or otherwise). 
+ 
+ 
+ 
+ the subsequent layers 
+ will have a different wafer alignment reference then the original exposure map in the first layer L 1 , and different subsequent exposure maps, also. Errors will be introduced when the calibration wafers clamp differently from the product wafer, which is often the case. 
+ 
+ 
+ 
+ a clamping fingerprint or component 
+ is integral part of the grid; such a clamping fingerprint will be present in both the expose grid and measure grid. Under many conditions it cancels out and has no performance impact. However if grid content changes (drift control, scanner recovery, or matching between scanners) it causes an overlay impact. For scanner recovery after Wafer Table swap, recalibrating the scanner clamping grid results in significant recovery time. Additional to this, the scanner grid content can add time for re-calibrating production control loops. This additional time may be up to 160 hours for an average wafer table swap. 
+ 
+ 
+ 
+ Calibration 
+ currently requires expensive machine matched calibration wafers, with a wafer error correction file being determined for each calibration wafer for calibration wafer matching (e.g., such that all calibration wafers look similar). This wafer error correction is major overhead (both monetarily and temporally) in this calibration. 
+ 
+ 
+ 
+ the scanner 
+ may be reset back to a ‘zero’ calibration error. This may be done even when the system had already drifted before the intervention, and the recovery update is not connected to any sudden system change resultant from the intervention. 
+ 
+ 
+ 
+ Wafers in Process 
+ WIP 
+ 
+ 
+ 
+ Such a method 
+ may comprise determining a wafer po"
+"W1-130","read by a derivation","Q1","software and calibration","When reference-wafer setup calibration is performed","at installation and after any major interruption in operation; setup takes hours","","","","n/a","2015-11-03 (published; priority 2010-07-09)","perform initial calibration of the tool when it is installed, and after any major interruption in operation","","Description > Background; Detailed Description (set-up process 600)","A","","","S-b757af07db","US9177219B2 Method of calibrating a lithographic apparatus ... (ASML)","https://patents.google.com/patent/US9177219B2/en","raw/sources/S-b757af07db","build/source_text/S-b757af07db-7a95368444-v3.txt","exact","archived source (live capture)","ayer on the monitor wafers (in this case the scanner stability module will drive the system towards minimal overlay on the monitor wafers) or indirectly by a combination of the reference layer on the wafers and the target overlay fingerprint (in this case the scanner stability module will drive the system towards defined target overlay fingerprint on the stability monitor wafers). The lithography system then converts these correction sets into specific corrections for each exposure on subsequent production wafers. 
+ While the scanner stability module using monitor wafers attends to stability of performance of a lithography tool, and may be performed daily, there remains the separate need to perform initial calibration of the tool when it is installed, and after any major interruption in operation. This calibration is done by conventional processes using specially manufactured reference wafers. After an interruption in operation, the calibration to reference wafers is performed again, after which the scanner stability module is reset by exposing and monitoring a stability monitor wafer. Given that any interruption of production using these expensive tools is very costly, users currently have to weigh up the benefits of the stability module against the cost of this extra calibration step. Another loss in productivity arises when the monitor wafer wears out and a new monitor wafer must be made with high accuracy. Further, there is the overhead and risk attached to the need for monitor "
+"W1-212","read by a derivation","Q1","software and calibration","stability-module reset after interruption requires reference-wafer calibration first","","","","","","2011-06-27 (Google Patents date; family priority 2010-02-19 per WS1 verifier notes)","After an interruption in operation, the calibration to reference wafers is performed again, after which the scanner stability module is reset by exposing and monitoring a stability monitor wafer.","","Background","A","","","S-b757af07db","US9177219B2 Method of calibrating a lithographic apparatus (ASML Netherlands BV)","https://patents.google.com/patent/US9177219B2/en","raw/sources/S-b757af07db","build/source_text/S-b757af07db-7a95368444-v3.txt","exact","archived source (live capture)","and the target overlay fingerprint (in this case the scanner stability module will drive the system towards defined target overlay fingerprint on the stability monitor wafers). The lithography system then converts these correction sets into specific corrections for each exposure on subsequent production wafers. 
+ While the scanner stability module using monitor wafers attends to stability of performance of a lithography tool, and may be performed daily, there remains the separate need to perform initial calibration of the tool when it is installed, and after any major interruption in operation. This calibration is done by conventional processes using specially manufactured reference wafers. After an interruption in operation, the calibration to reference wafers is performed again, after which the scanner stability module is reset by exposing and monitoring a stability monitor wafer. Given that any interruption of production using these expensive tools is very costly, users currently have to weigh up the benefits of the stability module against the cost of this extra calibration step. Another loss in productivity arises when the monitor wafer wears out and a new monitor wafer must be made with high accuracy. Further, there is the overhead and risk attached to the need for monitor wafers to be made and maintained with specific tools, in a facility where several tools may be operating side-by-side. 
+ SUMMARY 
+ Embodiments of the present invention aim to enable improved calibration of lithographic apparatus of the type described above, for example to reduce the throughput "

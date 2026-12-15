@@ -1,0 +1,10 @@
+flag,meaning
+ALL_ORIGINS,the table does not separate origins: domestic and imported supply together; imported inputs treated as made with the home technology
+MULTI_ROW,the input falls in several rows of the table; the rows' shares are weighted (see input_rows.csv for the weights and their basis)
+W_RT3,HS lines weighted by RT3's verified import values (trade_values.csv)
+W_COUNT,HS lines weighted by count: RT3 holds no import value for at least one of the input's lines for this country
+NO_WHOLESALE,BEA rows 334413 and 33441A: the wholesale columns (42xxxx) are excluded and the shares renormalised (RT2 verification: column 424200 held 37% of the semiconductor row's direct use and is not a chip user)
+MAGNET_BAG,"magnets at BEA detail: row 332999 only (the ceramic-magnet line to 327100 dropped); 332999 is a mixed bag of other fabricated metal products, NOT a magnet split"
+US_PATTERN,"ASSUMPTION (D290): the ICIO row's use by each industry is scaled by the US detailed pattern (BEA 2017: the share of the ICIO row's use by that industry that is the input's BEA detail row), applied to every country's users; the country has no own split of the product here"
+ICIO_ROW,"the whole ICIO row, unsplit: wider than the input; beside only"
+JP_HAND,"Japan: the input's row was assigned by hand from the row names (jp_rows.csv), not by an official HS concordance"

@@ -1,0 +1,10 @@
+# D-RS-A3-04: China's demand-side response to the cut (model.demand_response "on", block DR, D268; china.demand_setup): in a
+# scenario (never the baseline) Beijing lifts its rationing of licensed purchases and smuggled additions rise with the relative
+# shortfall in China's own chip output (params/hillclimb_dr.csv). The config default, so a combo without the entry already has it.
+id: demand_response
+kind: response
+label: "Demand response: rationing lifted, smuggling up with the shortfall (default)"
+status: example
+sources: [D268]
+hits: {}
+model_flags: {demand_response: "on"}

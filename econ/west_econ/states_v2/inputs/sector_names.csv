@@ -1,0 +1,99 @@
+user_key,code,code_table,countries,inputs,sector,reason
+abrasives_327910,327910,US BEA2017 detail,US,diamond_powder_710510,cutting tools & abrasives,US BEA 327910 abrasive products; buys industrial diamond
+aero_engines_336412,336412,US BEA2017 detail,US,yttrium,aerospace,US BEA 336412 aircraft engines and engine parts (yttria thermal-barrier coatings)
+aircon_332101,332101,JP IO 2020 basic,JP,magnets_DyTb_SmCo,HVAC & cooling,JP IO 332101 air conditioners (magnet compressor motors)
+aircraft_359201,359201,JP IO 2020 basic,JP,magnets;magnets_DyTb_SmCo;yttrium,aerospace,JP IO 359201 aircraft
+aircraft_parts_336413,336413,US BEA2017 detail,US,magnets_DyTb_SmCo,aerospace,US BEA 336413 other aircraft parts and auxiliary equipment
+ammo_33299A,33299A,US BEA2017 detail,US,antimony,ammunition,"US BEA 33299A ammunition, arms, ordnance; antimony in primers and hardened lead; not a prime contractor line"
+auto_parts_3363A0_336320,3363A0_336320,US BEA2017 detail,US,magnets_civil,autos,US BEA 3363A0/336320 motor vehicle parts and electrical equipment
+auto_parts_353102,353102,JP IO 2020 basic,JP,heavy_re_dy_tb;magnets;magnets_DyTb_SmCo,autos,JP IO 353102 motor vehicle parts and accessories
+autos_336111_336112,336111_336112,US BEA2017 detail,US,magnets_civil,autos,US BEA 336111/336112 automobiles and light trucks
+autos_c29,c29,OECD ICIO2023 ISIC4,KR;NL,magnets,autos,"ICIO ISIC C29 motor vehicles, trailers and semi-trailers"
+basic_metals_c24,c24,OECD ICIO2023 ISIC4,KR;TW,ann58_anode_lfp;graphite,steel,ICIO ISIC C24 basic metals (iron and steel the bulk; graphite electrodes / anode-grade carbon users)
+batteries_335911,335911,US BEA2017 detail,US,graphite,batteries,US BEA 335911 storage batteries
+batteries_339903,339903,JP IO 2020 basic,JP,ann58_anode_lfp;graphite,batteries,JP IO 339903 batteries
+batteries_c27,c27,OECD ICIO2023 ISIC4,KR,graphite,batteries,"ICIO ISIC C27 electrical equipment, keyed batteries in the state (graphite anode buyers)"
+brakes_3363A0,3363A0,US BEA2017 detail,US,graphite,autos,US BEA 3363A0 motor vehicle brake and other parts (graphite in friction materials)
+carbon_graphite_259901,259901,JP IO 2020 basic,JP,ann58_anode_lfp;graphite,refractories & carbon,JP IO 259901 carbon and graphite products
+cars_351102,351102,JP IO 2020 basic,JP,magnets,autos,"JP IO 351102 trucks, buses and other cars"
+ceramics_253101,253101,JP IO 2020 basic,JP,diamond_powder_710510;yttrium,ceramics & glass,JP IO 253101 ceramic products
+ceramics_327100,327100,US BEA2017 detail,US,yttrium,ceramics & glass,US BEA 327100 clay products (yttria-stabilised ceramics)
+chemicals_c20,c20,OECD ICIO2023 ISIC4,TW,ann58_anode_lfp,chemicals,ICIO ISIC C20 chemicals and chemical products
+components_329909,329909,JP IO 2020 basic,JP,gallium;heavy_re_dy_tb;yttrium,electronic components,"JP IO 329909 other electronic components (MLCC, phosphors, discretes)"
+computer_periph_342103,342103,JP IO 2020 basic,JP,magnets_DyTb_SmCo,HDD / storage,JP IO 342103 computer peripherals; the state notes HDD / peripherals as the magnet use
+cutting_tools_33351b,33351b,US BEA2017 detail,US,diamond_powder_710510,cutting tools & abrasives,US BEA 33351B cutting and machine tool accessories
+dc_cooling_hvac_333415,333415,US BEA2017 detail,US,magnets_civil,HVAC & cooling,"US BEA 333415 AC, refrigeration and warm-air heating (incl. data-centre cooling)"
+dc_pumps_333914,333914,US BEA2017 detail,US,magnets_civil,pumps & compressors,US BEA 333914 pumps; key marks data-centre cooling pumps
+drilling_333130,333130,US BEA2017 detail,US,diamond_powder_710510,drilling & mining equipment,US BEA 333130 mining and oil and gas field machinery (PDC bits)
+eaf_steel_261104,261104,JP IO 2020 basic,JP,ann58_anode_lfp,steel,JP IO 261104 electric-furnace steel (graphite electrodes)
+electrical_c27,c27,OECD ICIO2023 ISIC4,KR;NL;TW,ann57_HoErTmEuYb;ann58_anode_lfp;magnets;magnets_DyTb_SmCo,electrical equipment,"ICIO ISIC C27 electrical equipment (motors, generators, appliances)"
+electronics_c26,c26,OECD ICIO2023 ISIC4,KR;NL;TW,ann57_HoErTmEuYb;diamond_powder_710510;magnets;magnets_DyTb_SmCo,electronics,"ICIO ISIC C26 computer, electronic and optical products"
+eo_ir_radar_334511,334511,US BEA2017 detail,US,magnets_defence,defence electronics,"US BEA 334511 search, detection, navigation and guidance instruments (EO/IR, radar)"
+fibre_335920,335920,US BEA2017 detail,US,ann57_HoErTmEuYb;germanium,telecom & fibre,US BEA 335920 communication and energy wire and cable (Ge-doped optical fibre)
+foundries_331510,331510,US BEA2017 detail,US,graphite,steel,US BEA 331510 ferrous metal foundries
+glass_251109,251109,JP IO 2020 basic,JP,yttrium,ceramics & glass,JP IO 251109 other glass products
+hdd_334112,334112,US BEA2017 detail,US,magnets_DyTb_SmCo;magnets_civil,HDD / storage,US BEA 334112 computer storage devices
+hdd_peripherals_342103,342103,JP IO 2020 basic,JP,magnets,HDD / storage,"JP IO 342103 computer peripherals, keyed HDD"
+hi_value,,US BEA2017 detail,US,testinput,test (smoke state),SMOKE.yaml synthetic user; not a sector
+highways_2332c0,2332c0,US BEA2017 detail,US,diamond_powder_710510,construction,"US BEA 2332C0 highways, streets and bridges (diamond saw blades)"
+hvac_291401,291401,JP IO 2020 basic,JP,heavy_re_dy_tb;magnets,HVAC & cooling,JP IO 291401 air conditioning and refrigeration equipment
+hvac_dc_cooling_333415,333415,US BEA2017 detail,US,magnets_DyTb_SmCo,HVAC & cooling,US BEA 333415 AC and refrigeration (incl. data-centre cooling)
+hybrids_351101,351101,JP IO 2020 basic,JP,heavy_re_dy_tb;magnets,autos,JP IO 351101 passenger motor cars (hybrid / EV traction motors)
+ics_321102,321102,JP IO 2020 basic,JP,diamond_powder_710510;gallium,chips,JP IO 321102 integrated circuits
+industrial_mach_33329a,33329a,US BEA2017 detail,US,magnets_DyTb_SmCo,industrial machinery,US BEA 33329A other industrial machinery
+inorganic_202909,202909,JP IO 2020 basic,JP,yttrium,chemicals,JP IO 202909 other inorganic chemical basic products
+ir_334511,334511,US BEA2017 detail,US,germanium,defence electronics,"US BEA 334511 search, detection and navigation instruments; Ge IR optics for thermal imaging / targeting"
+lasers_33329a,33329a,US BEA2017 detail,US,ann57_HoErTmEuYb,optics,US BEA 33329A other industrial machinery; key marks Yb fibre lasers
+lcd_321103,321103,JP IO 2020 basic,JP,ann57_HoErTmEuYb,displays & lighting,JP IO 321103 liquid crystal elements
+lighting_335120,335120,US BEA2017 detail,US,ann57_HoErTmEuYb,displays & lighting,US BEA 335120 lighting fixtures
+lighting_339902,339902,JP IO 2020 basic,JP,ann57_HoErTmEuYb,displays & lighting,JP IO 339902 electric bulbs and lighting
+lighting_phosphor_335120,335120,US BEA2017 detail,US,yttrium,displays & lighting,US BEA 335120 lighting fixtures (phosphors)
+lo_value,,US BEA2017 detail,US,testinput,test (smoke state),SMOKE.yaml synthetic user; not a sector
+machine_tools_301603,301603,JP IO 2020 basic,JP,diamond_powder_710510,industrial machinery,JP IO 301603 metal machine tools
+machinery_c28,c28,OECD ICIO2023 ISIC4,KR;NL;TW,ann57_HoErTmEuYb;diamond_powder_710510;magnets;magnets_DyTb_SmCo,industrial machinery,ICIO ISIC C28 machinery and equipment n.e.c.
+magnet_makers_332999,332999,US BEA2017 detail,US,heavy_re_dy_tb,magnet makers,US BEA 332999 misc fabricated metal products; key marks magnet makers buying Dy/Tb
+medical_311401,311401,JP IO 2020 basic,JP,magnets_DyTb_SmCo,medical,JP IO 311401 medical instruments
+medical_334510,334510,US BEA2017 detail,US,magnets_DyTb_SmCo,medical,"US BEA 334510 electromedical and electrotherapeutic apparatus (MRI, SmCo)"
+medical_339112,339112,US BEA2017 detail,US,ann57_HoErTmEuYb,medical,US BEA 339112 surgical and medical instruments (Ho/Er/Tm lasers)
+mil_aircraft_336411,336411,US BEA2017 detail,US,magnets_defence,defence primes,US BEA 336411 aircraft; key marks military aircraft
+mil_vehicles_336120,336120,US BEA2017 detail,US,magnets_defence,defence primes,US BEA 336120 heavy-duty trucks; key marks military vehicles
+missiles_336414,336414,US BEA2017 detail,US,magnets_DyTb_SmCo;magnets_defence,defence primes,US BEA 336414 guided missiles and space vehicles
+motor_vehicles_c29,c29,OECD ICIO2023 ISIC4,KR;NL,magnets_DyTb_SmCo,autos,ICIO ISIC C29 motor vehicles
+motors_335312,335312,US BEA2017 detail,US,magnets_DyTb_SmCo;magnets_civil,industrial motors,US BEA 335312 motors and generators
+mv_electrical_336320,336320,US BEA2017 detail,US,magnets_DyTb_SmCo,autos,US BEA 336320 motor vehicle electrical and electronic equipment
+mv_powertrain_336350,336350,US BEA2017 detail,US,magnets_DyTb_SmCo,autos,US BEA 336350 motor vehicle transmission and power train parts
+mv_steering_3363a0,3363a0,US BEA2017 detail,US,magnets_DyTb_SmCo,autos,US BEA 3363A0 motor vehicle steering (EPS motors)
+non_metallic_c23,c23,OECD ICIO2023 ISIC4,KR,diamond_powder_710510,ceramics & glass,ICIO ISIC C23 other non-metallic mineral products
+nonmetal_minerals_c23,c23,OECD ICIO2023 ISIC4,KR,graphite,ceramics & glass,ICIO ISIC C23 other non-metallic mineral products
+optical_fibre_272102,272102,JP IO 2020 basic,JP,ann57_HoErTmEuYb,telecom & fibre,JP IO 272102 optical fibre cables
+optics_311501,311501,JP IO 2020 basic,JP,ann57_HoErTmEuYb,optics,JP IO 311501 optical instruments and lenses
+optics_333314,333314,US BEA2017 detail,US,germanium,optics,US BEA 333314 optical instruments and lenses
+opto_33441A,33441A,US BEA2017 detail,US,gallium,electronic components,"US BEA 33441A other electronic components (LEDs, laser diodes, detectors)"
+other_208909,208909,JP IO 2020 basic,JP,graphite,chemicals,JP IO 208909 other final chemical products
+other_3259A0,3259A0,US BEA2017 detail,US,graphite;yttrium,chemicals,US BEA 3259A0 all other chemical products
+other_329909,329909,JP IO 2020 basic,JP,magnets,electronic components,JP IO 329909 other electronic components
+other_335999,335999,US BEA2017 detail,US,magnets_civil,electrical equipment,US BEA 335999 all other misc electrical equipment (state: consumer / medical / audio / misc)
+other_transport_c30,c30,OECD ICIO2023 ISIC4,KR;NL,magnets_DyTb_SmCo,ships & other transport,"ICIO ISIC C30 other transport equipment (ships, rail, aircraft)"
+other_uses,,US BEA2017 detail,US,antimony,other,"C0 antimony residual uses, no single industry"
+pumps_333914,333914,US BEA2017 detail,US,magnets_DyTb_SmCo,pumps & compressors,US BEA 333914 pumps and pumping equipment
+pumps_comp_291201,291201,JP IO 2020 basic,JP,magnets_DyTb_SmCo,pumps & compressors,JP IO 291201 pumps and compressors
+refractories_259101,259101,JP IO 2020 basic,JP,graphite,refractories & carbon,JP IO 259101 refractories
+refractories_327100,327100,US BEA2017 detail,US,ann58_anode_lfp;graphite,refractories & carbon,"US BEA 327100 clay products, keyed refractories (graphite)"
+resins_325211,325211,US BEA2017 detail,US,antimony,chemicals,"US BEA 325211 plastics material and resins (Sb flame retardants, PET catalyst)"
+robots_301903,301903,JP IO 2020 basic,JP,magnets_DyTb_SmCo,industrial machinery,JP IO 301903 industrial robots
+room_ac_332101,332101,JP IO 2020 basic,JP,magnets,HVAC & cooling,JP IO 332101 room air conditioners
+rotating_elec_331101,331101,JP IO 2020 basic,JP,magnets_DyTb_SmCo,industrial motors,JP IO 331101 rotating electrical equipment
+rotating_machines_331101,331101,JP IO 2020 basic,JP,heavy_re_dy_tb;magnets,industrial motors,JP IO 331101 rotating electrical equipment
+semi_equipment_301701,301701,JP IO 2020 basic,JP,diamond_powder_710510;magnets_DyTb_SmCo,chip equipment,JP IO 301701 semiconductor manufacturing equipment
+semi_equipment_333242,333242,US BEA2017 detail,US,magnets_DyTb_SmCo;yttrium,chip equipment,US BEA 333242 semiconductor machinery
+semis_334413,334413,US BEA2017 detail,US,diamond_powder_710510;gallium;germanium,chips,US BEA 334413 semiconductors and related devices
+semis_discrete_321101,321101,JP IO 2020 basic,JP,gallium,chips,JP IO 321101 semiconductor devices (discretes)
+sensors_336320_336390,336320_336390,US BEA2017 detail,US,yttrium,autos,US BEA 336320/336390 motor vehicle electrical and other parts (Y in O2 sensors)
+ships_c30,c30,OECD ICIO2023 ISIC4,NL,magnets,ships & other transport,"ICIO ISIC C30 other transport equipment, keyed ships"
+steel_331110,331110,US BEA2017 detail,US,ann58_anode_lfp;graphite,steel,US BEA 331110 iron and steel mills (EAF graphite electrodes)
+steel_eaf_261104,261104,JP IO 2020 basic,JP,graphite,steel,JP IO 261104 electric-furnace steel
+storage_battery_335911,335911,US BEA2017 detail,US,ann58_anode_lfp,batteries,US BEA 335911 storage batteries
+telecom_334210,334210,US BEA2017 detail,US,ann57_HoErTmEuYb,telecom & fibre,US BEA 334210 telephone apparatus (Er-doped amplifiers)
+tools_289903,289903,JP IO 2020 basic,JP,diamond_powder_710510,cutting tools & abrasives,"JP IO 289903 tools (machine-tool accessories, diamond tooling)"
+weapons_311601,311601,JP IO 2020 basic,JP,magnets_DyTb_SmCo,defence primes,JP IO 311601 weapons
+wind_333611,333611,US BEA2017 detail,US,magnets_DyTb_SmCo;magnets_civil,wind,US BEA 333611 turbines and turbine generator sets (wind PM generators)

@@ -1,0 +1,58 @@
+param,block,value_low,value_central,value_high,unit,placeholder,ledger_id,note
+tm.asml.china_rev,toolmaker_revenue,5766,8900,9519.7,EUR million a year,n,,"ASML: China net sales (customer-facility location), no-shock base"
+tm.asml.svc_share,toolmaker_revenue,,0.2508,,share of revenue,n,,"ASML: net service and field option sales over total net sales, 2025"
+tm.asml.svc_china_rel,toolmaker_revenue,0.378,0.619,0.687,ratio,n,,ASML: China's share of the service line over China's share of all net sales
+tm.asml.sys_rev,toolmaker_revenue,,24474.3,,EUR million a year,n,,ASML: net system sales 2025 (all customers; knock-on denominator)
+tm.asml.w.litho,toolmaker_revenue,0.331,0.573,0.891,share of China system sales,n,,ASML: ArF immersion share of its China system sales (the core's litho group)
+tm.asml.backlog_years,toolmaker_revenue,1.0,1.59,2,years of system sales,n,,ASML: system backlog in years of system sales (displacement clock)
+tm.asml.displace_bl,toolmaker_revenue,0.3,0.8,1.0,share,n,,ASML: share of lost China system sales re-sold to others while the backlog binds
+tm.amat.china_rev,toolmaker_revenue,7247,8529,10117,USD million a year,n,,"AMAT: net revenue from China, no-shock base"
+tm.amat.svc_share,toolmaker_revenue,,0.2251,,share of revenue,n,,"AMAT: Applied Global Services over net revenue, FY2025"
+tm.amat.sys_rev,toolmaker_revenue,,20798,,USD million a year,n,,AMAT: Semiconductor Systems net revenue FY2025
+tm.amat.w.etch,toolmaker_revenue,0.12,0.19,0.25,share of China system sales,n,,AMAT: etch share of its system sales (the core's etch group)
+tm.amat.backlog_years,toolmaker_revenue,,0.34,,years of system sales,n,,AMAT: Semiconductor Systems backlog over FY2025 system revenue
+tm.amat.displace_bl,toolmaker_revenue,0,0.2,0.5,share,n,,AMAT: share of lost China system sales re-sold while the backlog binds
+tm.lam.china_rev,toolmaker_revenue,6205.1,7859.8,7859.8,USD million a year,n,,"Lam: revenue from China (customer-facility location), no-shock base"
+tm.lam.svc_share,toolmaker_revenue,,0.3593,,share of revenue,n,,"Lam: customer support-related revenue and other over revenue, FY2026"
+tm.lam.sys_rev,toolmaker_revenue,,14885.5,,USD million a year,n,,Lam: systems revenue FY2026
+tm.lam.w.etch,toolmaker_revenue,0.45,0.6,0.7,share of China system sales,n,,Lam: etch share of its system sales (the core's etch group)
+tm.lam.backlog_years,toolmaker_revenue,0.1,0.25,0.5,years of system sales,n,,Lam: backlog in years of system sales
+tm.lam.displace_bl,toolmaker_revenue,0,0.1,0.4,share,n,,Lam: share of lost China system sales re-sold while the backlog binds
+tm.kla.china_rev,toolmaker_revenue,4042.6,4048.4,4196.7,USD million a year,n,,"KLA: revenue from China (ship-to), no-shock base"
+tm.kla.svc_share,toolmaker_revenue,,0.2302,,share of revenue,n,,"KLA: service revenue over revenue, FY2026"
+tm.kla.sys_rev,toolmaker_revenue,,10453.5,,USD million a year,n,,KLA: product revenue FY2026
+tm.kla.backlog_years,toolmaker_revenue,,1.2,,years of system sales,n,,KLA: order backlog over product revenue
+tm.kla.displace_bl,toolmaker_revenue,0.2,0.5,0.8,share,n,,KLA: share of lost China system sales re-sold while the backlog binds
+tm.tel.china_rev,toolmaker_revenue,813307,832555,1.01506e+06,JPY million a year,n,,"TEL: net sales to China (customer location; incl. Field Solutions), no-shock base"
+tm.tel.svc_share,toolmaker_revenue,,0.1784,,share of revenue,n,,"TEL: Field Solutions parts and services over net sales, FY to Mar 2026"
+tm.tel.sys_rev,toolmaker_revenue,,2.00725e+06,,JPY million a year,n,,"TEL: new equipment + used equipment and modifications, FY to Mar 2026"
+tm.tel.w.track,toolmaker_revenue,0.27,0.28,0.28,share of China system sales,n,,TEL: coater/developer share of SPE new equipment (the core's track group)
+tm.tel.w.etch,toolmaker_revenue,0.35,0.36,0.36,share of China system sales,n,,TEL: etch share of SPE new equipment (the core's etch group)
+tm.tel.backlog_years,toolmaker_revenue,0.2,0.4,0.8,years of system sales,n,,TEL: backlog in years of system sales
+tm.tel.displace_bl,toolmaker_revenue,0,0.2,0.5,share,n,,TEL: share of lost China system sales re-sold while the backlog binds
+tm.screen.china_rev,toolmaker_revenue,180875,193451,230681,JPY million a year,n,,"SCREEN SPE: segment sales to China, no-shock base"
+tm.screen.svc_share,toolmaker_revenue,,0.2042,,share of revenue,n,,"SCREEN SPE: post-sales over segment sales, FY to Mar 2026"
+tm.screen.sys_rev,toolmaker_revenue,,386252,,JPY million a year,n,,SCREEN SPE: new equipment sales FY to Mar 2026
+tm.screen.w.track,toolmaker_revenue,0,0.025,0.075,share of China system sales,n,,SCREEN SPE: coater/developer share (the core's track group)
+tm.screen.backlog_years,toolmaker_revenue,,0.22,,years of system sales,n,,SCREEN: contract liabilities over SPE new equipment sales (backlog proxy)
+tm.screen.displace_bl,toolmaker_revenue,0,0.2,0.5,share,n,,SCREEN: share of lost China system sales re-sold while the backlog binds
+tm.kokusai.china_rev,toolmaker_revenue,83282,90597,111901,JPY million a year,n,,"Kokusai: revenue by destination, China, no-shock base"
+tm.kokusai.svc_share,toolmaker_revenue,0.19,0.19,0.4047,share of revenue,n,,Kokusai: service share of revenue
+tm.kokusai.sys_rev,toolmaker_revenue,,139950,,JPY million a year,n,,Kokusai: product (equipment) sales FY to Mar 2026
+tm.kokusai.backlog_years,toolmaker_revenue,,1.18,,years of system sales,n,,Kokusai: order backlog over equipment sales
+tm.kokusai.displace_bl,toolmaker_revenue,0,0.2,0.5,share,n,,Kokusai: share of lost China system sales re-sold while the backlog binds
+tm.asmi.china_rev,toolmaker_revenue,952.0,1331.6,1434.1,EUR million a year,n,,"ASM International: China revenue, no-shock base"
+tm.asmi.svc_share,toolmaker_revenue,,0.2255,,share of revenue,n,,"ASM International: spares & services over revenue, 2025"
+tm.asmi.sys_rev,toolmaker_revenue,,2457.5,,EUR million a year,n,,ASM International: equipment revenue 2025
+tm.asmi.backlog_years,toolmaker_revenue,,0.51,,years of system sales,n,,ASM International: backlog over equipment revenue
+tm.asmi.displace_bl,toolmaker_revenue,0,0.2,0.5,share,n,,ASM International: share of lost China system sales re-sold while the backlog binds
+tm.amat.svc_china_rel,toolmaker_revenue,0.4,0.62,1.0,ratio,n,,amat: China's share of the service line over China's share of all revenue
+tm.lam.svc_china_rel,toolmaker_revenue,0.4,0.62,1.0,ratio,n,,lam: China's share of the service line over China's share of all revenue
+tm.kla.svc_china_rel,toolmaker_revenue,0.4,0.62,1.0,ratio,n,,kla: China's share of the service line over China's share of all revenue
+tm.tel.svc_china_rel,toolmaker_revenue,0.4,0.62,1.0,ratio,n,,tel: China's share of the service line over China's share of all revenue
+tm.screen.svc_china_rel,toolmaker_revenue,0.4,0.62,1.0,ratio,n,,screen: China's share of the service line over China's share of all revenue
+tm.kokusai.svc_china_rel,toolmaker_revenue,0.4,0.62,1.0,ratio,n,,kokusai: China's share of the service line over China's share of all revenue
+tm.asmi.svc_china_rel,toolmaker_revenue,0.4,0.62,1.0,ratio,n,,asmi: China's share of the service line over China's share of all revenue
+tm.displace_lr,toolmaker_revenue,0,0.1,0.3,share,n,,Long-run share of lost China system sales re-sold elsewhere (after the backlog drains)
+tm.price_uplift,toolmaker_revenue,0,0.05,0.15,share of displaced revenue,n,,"Revenue uplift on re-sold tools while the backlog binds (mix shift to a better tool, or a premium)"
+tm.svc_parts_share,toolmaker_revenue,0.3,0.5,0.7,share of service revenue,n,,"Spare parts in the toolmakers' service lines (follow the parts cut, not the servicing cut)"

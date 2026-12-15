@@ -1,0 +1,16 @@
+{
+ "packet_id": "1fa545744ba4828d4096",
+ "status": "needs-human",
+ "grade": "C",
+ "primary": false,
+ "independence_key": "ChinaIRN (智研咨询), 中国涂胶显影设备行业市场发展态势及产业前景研判报告",
+ "mapping_expr": "x",
+ "mapped_low": 0.17,
+ "mapped_high": 0.17,
+ "source_title": "2025年中国涂胶显影设备行业全景分析及行业发展趋势研判 (智研咨询)",
+ "source_date": "2025-03-23",
+ "better_original": "",
+ "notes": "Quote exact (summary paragraph; elided text is the 2025 forecast). Arithmetic checks: 18.26/(125.9-18.26) = 0.170. Context changes the fit: the page says the market covers IC, OLED, LED, compound/power devices and both front-end and back-end tracks (1,775 sets for 12.59 bn yuan = ~7.1 m yuan a set, far below front-end track prices, so the set count is dominated by low-end tools); domestic 'output value' (产值) may include exports and display tools. So it is a domestic/non-domestic ratio for a much wider population than wafer-fab tracks, and front-end domestic share is likely lower (Bernstein's WFE figure 6%). No unit-factor mapping fixes the scope; human to judge whether it is usable as an upper-side cross-check. Year 2024. Grade C: consultancy content-marketing page, method not stated.",
+ "packet_sha": "1fa545744ba4828d4096",
+ "matched_independent_copy": false
+}

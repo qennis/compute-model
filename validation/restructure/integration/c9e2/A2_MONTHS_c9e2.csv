@@ -1,0 +1,28 @@
+check,item,passed,detail
+input_identity,retal_r0 (R0),True,"c_Z equal in phase2, phase4, phase5, phase6"
+input_identity,retal_r1 (R1),True,c_Z equal in phase2
+input_identity,retal_r2 (R2),True,c_Z equal in phase2
+input_identity,retal_r2w (R2w),True,"c_Z equal in phase2, phase4, phase5, phase6"
+input_identity,retal_r2w6 (R2w6),True,"c_Z equal in phase2, phase4, phase5, phase6"
+input_identity,retal_r3 (R3),True,"c_Z equal in phase2, phase4, phase5, phase6"
+input_identity,retal_tc (TC),True,"c_Z equal in phase4, phase5, phase6"
+input_identity,retal_tcf (TCf),True,"c_Z equal in phase4, phase5, phase6"
+input_identity,retal_r4 (R4),True,"c_Z equal in phase2, phase4, phase5, phase6"
+canonical_cfg,west_delay5 R2w,False,310 cells equal as floats; 31 csv lines equal as text: False
+canonical_cfg,west_delay5 R2w6,False,310 cells equal as floats; 31 csv lines equal as text: False
+canonical_cfg,west_delay5 R3,False,310 cells equal as floats; 31 csv lines equal as text: False
+canonical_cfg,west_delay5 TC,False,310 cells equal as floats; 31 csv lines equal as text: False
+canonical_cfg,west_delay5 R4,False,310 cells equal as floats; 31 csv lines equal as text: False
+canonical_cfg,headline_table5 TCf west,False,"7 rows x ['p05', 'p25', 'p50', 'p75', 'p95']; max |diff| 0.214"
+current_cfg,library == config R2w,True,"(1000, 31) per-draw delay array"
+current_cfg,library == config R2w6,True,"(1000, 31) per-draw delay array"
+current_cfg,library == config R3,True,"(1000, 31) per-draw delay array"
+current_cfg,library == config TC,True,"(1000, 31) per-draw delay array"
+current_cfg,library == config R4,True,"(1000, 31) per-draw delay array"
+current_cfg,library == config TCf,True,"(1000, 31) per-draw delay array"
+current_vs_canonical,R2w,,draws differing 0 of 1000; max |diff| 0 months; identical
+current_vs_canonical,R2w6,,draws differing 0 of 1000; max |diff| 0 months; identical
+current_vs_canonical,R3,,draws differing 0 of 1000; max |diff| 0 months; identical
+current_vs_canonical,TC,,draws differing 0 of 1000; max |diff| 0 months; identical
+current_vs_canonical,R4,,draws differing 0 of 1000; max |diff| 0 months; identical
+trigger_evaluator,p=fold.prob u=fold.u,True,473 of 1000 draws fire; canonical info.fold 473

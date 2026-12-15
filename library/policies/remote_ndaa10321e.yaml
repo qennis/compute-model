@@ -1,0 +1,24 @@
+# FY27 NDAA Sec. 10321, new ECRA 1758A(e): licence for remote access to covered / restricted ICs (H.R. 11244 pp. 3848-3849)
+id: remote_ndaa10321e
+kind: policy
+label: "FY27 NDAA Sec. 10321 §1758A(e) remote access"
+status: example
+sources: [D-RS-P2NDAA-01, D-RS-P2NDAA-01a, P2N-004, P2N-D02, RT16-006, IFR-03]
+field_sources:
+  hits.china: D-RS-P2NDAA-01
+hits:
+  china:
+    # the rented stream; the baseline already carries the 19 Nov 2026 IFR (rented_rule drawn, rule_prob 1) at rule_reach b. The row
+    # is a = 0.1 + 0.9 b on b's draw (core.tied_rows), so the engine's 1 - (1 - max(a, b)) / (1 - b) cuts exactly 0.1 of what the IFR
+    # leaves: no double count
+    CHIPS_rented: 1
+    # Sec. 10321 has no sunset (ECRA 1758A is permanent law; the 5-year sunset is Sec. 10323 MATCH's): the lever runs to the end
+    sunset: false
+    reach:CHIPS_rented: nonfab.rented.reach.NDAA10321e
+    # final rules at enactment + 60 days; the engine starts the lever at the cut start (enactment + day 150) at the earliest: clamped
+    lag:CHIPS_rented: 0
+note: >-
+  Lane P2NDAA (D-RS-P2NDAA-01 item 4, -01a iii). Named state same threshold (central): Commerce keeps the IFR's 12M aggregate TPP,
+  but the statute licenses access itself, on a negligence standard, by persons located in a CoC too, reaching the installed base.
+  Sibling remote_ndaa10321e_lowthr (lower threshold, i 0.25). AI chips only (covered / restricted ICs). Supersedes nothing: the old
+  RASA entries stay as history.

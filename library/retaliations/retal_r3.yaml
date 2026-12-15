@@ -1,0 +1,10 @@
+# Months model (configs/toy.yaml phase4-6 R3): aimed at Japan, a cut on everything Japan makes from Chinese upstream (D098 redefined
+# R3 from phase 2's; the phase-2 R3 key is the same node:JP cut).
+id: retal_r3
+kind: retaliation
+label: "aimed at Japan: its Chinese upstream cut"
+status: example
+sources: [retal.R3.depth, D098, D-RS-A2-01]
+hits:
+  west:
+    node:JP: retal.R3.depth

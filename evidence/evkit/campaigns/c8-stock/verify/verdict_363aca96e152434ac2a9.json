@@ -1,0 +1,16 @@
+{
+ "packet_id": "363aca96e152434ac2a9",
+ "packet_sha": "363aca96e152434ac2a9",
+ "status": "rejected",
+ "grade": "B",
+ "primary": false,
+ "independence_key": "YMTC (CCSH Corporation, 长江存储控股) STAR Market IPO prospectus (draft), SSE, 21 Aug 2026",
+ "mapping_expr": "x",
+ "mapped_high": 6.41,
+ "matched_independent_copy": false,
+ "source_title": "长江存储控股股份有限公司 首次公开发行股票并在科创板上市招股说明书（申报稿）",
+ "source_date": "2026-08-21",
+ "better_original": "",
+ "kind": "upper_bound",
+ "notes": "Read PDF p.111 (2025 备品备件 采购额 840,647.54 万元) and p.187 (2025.12.31 原材料 账面余额 448,756.97 万元); same consolidated entity, period and unit, 448,756.97/840,647.54*12 = 6.41 checks. Rejected because the claimed upper bound does not follow from the record. The bound needs the denominator to be at most gross tool-part failures, but the filing states right under the table (p.110) that the 备品备件 purchase amount and share rose over 2023-2025 mainly because of 系统级产品材料 (system-level product materials) purchases, i.e. the line contains non-tool-part materials, and much of its growth (369,271 in 2023 to 840,648 in 2025) may be those; a growing fab's purchases also exceed consumption. Both inflate the denominator and can push the true cover above 6.41 (the packet itself concedes the first lowers the bound). Repairs push the other way. Direction is therefore not established; not repairable by unit-factor arithmetic. A re-file would need the spare-part share of the line or of the inventory."
+}

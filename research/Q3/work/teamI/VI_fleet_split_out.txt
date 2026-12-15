@@ -1,0 +1,58 @@
+== A. Scanners (DUVi), CTS Table 24/33 via B14; Chinese-owned total 312/343/383 ==
+  low    : documented SMIC Shanghai+CXMT =  54 -> share 0.141; +Guangdong  57 -> 0.149; CTS advanced allocation 93 -> 0.243; +ambiguous fabs 60 -> 0.157
+  central: documented SMIC Shanghai+CXMT =  73 -> share 0.213; +Guangdong  79 -> 0.230; CTS advanced allocation 122 -> 0.356; +ambiguous fabs 106 -> 0.309
+  high   : documented SMIC Shanghai+CXMT =  89 -> share 0.285; +Guangdong 111 -> 0.356; CTS advanced allocation 165 -> 0.529; +ambiguous fabs 179 -> 0.574
+  working-on-AI low: 25x0.05 + 29x0.03 + 3x0.5 = 3.6 scanners -> 0.009 of fleet
+  working-on-AI central: 31x0.1 + 42x0.09 + 6x0.8 = 11.7 scanners -> 0.034 of fleet
+  working-on-AI high: 36x0.33 + 53x0.17 + 22x1.0 = 42.9 scanners -> 0.137 of fleet
+  CXMT share of documented AI scanners (fleet.logic.ai_hbm_share): low 0.51, central 0.53, high 0.48 | cross (low CXMT vs high others): 0.33 0.65
+
+== B. Dutch litho vintages vs CTS (A3, 2019-25) ==
+  A3 implied_immersion_Pi70_Pd10: 406
+  A3 implied_immersion_Pi75_Pd12: 348
+  A3 implied_immersion_Pi85_Pd20: 197
+  CTS Table 25 Chinese-owned 2019-25 (sum of annual quantiles): 280/301/328; + foreign-fab share ~6% (B14) -> ~298/321/349 same universe
+
+== C. Hua Hong Wuxi Fab 7 whole-fab table (Q3-I-001..007), as built, 65k wpm 12-inch ==
+  all 72 rows 718 units; front-end (excl. backside/probe/pack rows) 615 units = 9.5 per k wpm
+  scanner                  17  per scanner 1.00  per k wpm 0.26
+  track                    21  per scanner 1.24  per k wpm 0.32
+  dry_etch                 66  per scanner 3.88  per k wpm 1.02
+  dep_CVD                  58  per scanner 3.41  per k wpm 0.89
+  dep_furnace              52  per scanner 3.06  per k wpm 0.80
+  dep_PVD                  30  per scanner 1.76  per k wpm 0.46
+  dep_EPI                   9  per scanner 0.53  per k wpm 0.14
+  implant                  44  per scanner 2.59  per k wpm 0.68
+  CMP                      28  per scanner 1.65  per k wpm 0.43
+  clean_wet_strip          90  per scanner 5.29  per k wpm 1.38
+  thermal                  91  per scanner 5.35  per k wpm 1.40
+  metrology_inspection    107  per scanner 6.29  per k wpm 1.65
+  (rows 22 and 30 have a missing digit in the text layer; taken as 2 and 1)
+
+== D. Equipment value located at AI fabs (etch/deposition proxy; no tool counts exist) ==
+  low    : AI = CXMT 31.6 + SN 10.2 + Huawei-linked 1 = 42.8 US$bn of 165.1 -> 0.259
+  central: AI = CXMT 31.6 + SN 14.3 + Huawei-linked 4 = 49.9 US$bn of 150.1 -> 0.332
+  high   : AI = CXMT 31.6 + SN 18.4 + Huawei-linked 10 = 59.9 US$bn of 138.1 -> 0.434
+
+== E. Flow check, 2025: company capex vs China equipment imports (where the sum-of-fabs fails) ==
+  China 8486 imports US$bn: 2019 26.4, 2020 31.6, 2021 41.0, 2022 34.7, 2023 39.6, 2024 47.1, 2025 50.3 | front-end 84862x: 2019 10.4, 2020 13.6, 2021 21.2, 2022 18.7, 2023 27.4, 2024 33.5, 2025 34.7
+  SMIC (CIP additions, all sites): 8.10
+  CXMT (3 lines CIP additions RMB 32.89bn): 4.60
+  Hua Hong (CIP additions): 1.46
+  Nexchip (equipment awaiting install additions RMB 7.79bn): 1.09
+  four listed producers 2025 capex-type additions 15.2 US$bn vs 2025 imports 50.3 (8486) / 34.7 (front-end) -> 0.30 / 0.44
+  AI-located additions upper bound (SMIC Shanghai site group RMB 40.97bn incl. Lingang + CXMT RMB 32.89bn) 10.3 US$bn -> 0.21 of 8486 imports
+
+== F. Idle pools (kinds 1+2 by value; kind 3 by utilisation) ==
+  SMIC 2025 (US$bn): CIP 13.19 / (machinery 40.81 + CIP) = 0.244
+  CXMT 2025 (RMB bn): CIP 31.79 / (machinery 225.71 + CIP) = 0.123
+  Hua Hong 2025 (US$bn): CIP 2.08 / (machinery 9.63 + CIP) = 0.178
+  Nexchip 2025 equipment only (RMB bn): CIP 11.69 / (machinery 36.72 + CIP) = 0.241
+  (SMIC/CXMT/Hua Hong CIP includes buildings -> upper bounds; Nexchip is equipment-only and machinery is approximated from 2022 gross + later transfers)
+  Domestic-OEM year-end inventory (mainly shipped-awaiting-acceptance), all customers: {'Piotech (2025, tools)': 391, 'Kingsemi (2025, tools)': 199, 'Hwatsing (2025, tools)': 324, 'Skyverse (2025, tools)': 324, 'Mattson (2025, tools)': 110, 'ACM (2024, tools)': 201} sum 1549 + AMEC 1,010 chambers (2025)
+  kind-3 slack SMIC 2Q26: 0.063
+  kind-3 slack SMIC 4Q25: 0.043
+  kind-3 slack SMIC 2023 annual: 0.250
+  kind-3 slack CXMT 1H25: 0.054
+  kind-3 slack Hua Hong 2025: 0.000
+  kind-3 slack CanSemi 2025: 0.036

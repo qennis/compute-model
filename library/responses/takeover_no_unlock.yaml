@@ -1,0 +1,17 @@
+# (D-RS-INT-TAKEOVER; the takeover debate, validation/restructure/DEBATE_TAKEOVER_FABLE.csv a6faef69 and
+# DEBATE_TAKEOVER_OPUS.csv ac004e48): the takeover's cover + reverse-engineered-parts legs as ONE named spec, without the reallocation
+# unlock. Built (D-RS-INT-A3-01) as model.takeover_legs: no_unlock under the two filed deviations: D-RS-INT-TAKEOVER-GATE (the
+# takeover acts through its cover and parts legs only; the combo's own realloc_* policy and its floor stand) and
+# D-RS-INT-TAKEOVER-ALPHA (in takeover draws a spares part's domestic share is max(takeover.re_spares ramp, alpha), not their
+# product; stage/optics parts keep E2's product). The engine refuses service_local (and so mechanisms_all): cover is additive and
+# clipped. Goes through the D-HC-11 gate like any mechanism variant. Every cell carries: variant, default off, results seen; one
+# pseudonymous expert, grade C, internal use; "conditional on a takeover; its probability is not estimated"; never "certain", never
+# the expert's name. Published text says "ChinaTalk compute model". Needs params/ + params_resp/ (the takeover.* rows); batch engine.
+id: takeover_no_unlock
+kind: response
+label: "Takeover legs without the unlock: local cover + reverse-engineered parts, conditional on a takeover (variant, default off)"
+status: example
+sources: [D-RS-E2-2, D-RS-INT-TAKEOVER, D-RS-INT-TAKEOVER-ALPHA, D-RS-INT-TAKEOVER-GATE, D-RS-INT-A3-01, takeover.local_cover,
+          takeover.local_lag_q, takeover.re_spares_max, takeover.re_optics_max]
+hits: {}
+model_flags: {fleet_takeover: true, takeover_legs: no_unlock}

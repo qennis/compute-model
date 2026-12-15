@@ -1,0 +1,41 @@
+input_id,jp_rows,note
+re_compounds,2029099,rare-earth oxides and compounds: other inorganic chemicals
+re_metals,2711099,rare-earth metals: other non-ferrous metal ingots (row excludes copper lead zinc aluminium)
+re_yttrium,2029099;2711099,as rare-earth compounds and metals
+magnets,3399099,permanent magnets fall in JSIC 2999 (other electrical machinery) by my reading; the table has no magnet row
+gallium,2711099;2029099,metal: other non-ferrous ingots; oxide: other inorganic chemicals
+germanium,2711099;2029099,as gallium
+antimony,2711099;2029099;0629092,metal; oxide; ore (non-ferrous metal ores)
+superhard,2599021,synthetic diamond grit: abrasives
+graphite_natural,0629099,natural graphite: minerals not elsewhere classified
+graphite_artificial,2599011,carbon and graphite products
+discretes,3211011,semiconductor devices (discretes): a row of their own
+chips,3211021,integrated circuits: a row of their own
+compound_wafers,,row not identified (wafers are not named in the table); falls back to the ICIO row split by the US pattern
+indium,2711099,other non-ferrous metal ingots
+optical_modules,3411011,wired telecommunication equipment (optical transmission equipment); modules sold as parts may sit in 3299099
+pcb,3299021,electronic circuits (printed circuits): a row of their own
+ccl,,row not identified; falls back to the ICIO row split by the US pattern
+glass_fabric,2511021,glass fibre and its products
+mlcc,3299099,other electronic components
+power_supplies,3299099,power-supply units are electronic components in JSIC (2823); large static converters would be 3311099
+transformers,3311021,transformers: a row of their own
+switchgear,3311031,switchgear and switchboards: a row of their own
+hv_cable,2721011,electric wires and cables
+gensets,3311011,generators (row 3311011; its column is rotating electrical machinery 331101)
+turbine_parts,2911021,turbines
+cooling,2914011,refrigerators and air-conditioning apparatus (non-household)
+storage_cells,3399031,batteries (all chemistries)
+hf,2029099,other inorganic chemicals
+fluorspar,0629099,minerals not elsewhere classified
+tungsten,2711099;2029099,powder: other non-ferrous ingots; tungstates and carbide: other inorganic chemicals
+wf6,2029099,other inorganic chemicals
+neon,2029021,compressed and liquefied gases
+photoresist,2089021;2089099,photosensitive materials or other final chemical products: not settled which; equal weights
+phosphoric_acid,2029099,other inorganic chemicals
+tantalum,2711099,other non-ferrous metal ingots
+quartzware,2511099,glass products not elsewhere classified
+vacuum_pumps,3019021,vacuum equipment and apparatus
+lasers,3331011,applied electronic equipment
+optics,3115011,optical machinery and lenses
+tool_parts,3017011,semiconductor manufacturing equipment: a row of its own

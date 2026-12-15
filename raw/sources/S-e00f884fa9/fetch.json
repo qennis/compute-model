@@ -1,0 +1,18 @@
+{
+ "source_id": "S-e00f884fa9",
+ "url": "https://api.edinet-fsa.go.jp/api/v2/documents/S100JYSX?type=2",
+ "url_normalized": "https://api.edinet-fsa.go.jp/api/v2/documents/S100JYSX?type=2",
+ "retrieved_at": "2020-10-27",
+ "method": "corpus pull, raw/manifests/filings_west.csv (filing); not re-fetched",
+ "http_status": 200,
+ "final_url": "https://api.edinet-fsa.go.jp/api/v2/documents/S100JYSX?type=2",
+ "redirects": [],
+ "content_type": "",
+ "bytes": 96257,
+ "sha256": "f876718e0bd5fae7033d5d3e0439c6e08ed61887a57dae1eb015e6ebc851132c",
+ "body_sha256": "f876718e0bd5fae7033d5d3e0439c6e08ed61887a57dae1eb015e6ebc851132c",
+ "payload": "raw/filings/west/disco/edinet/f876718e0bd5_S100JYSX.pdf",
+ "warc": "",
+ "access_status": "ok (corpus: filings_west)",
+ "error": ""
+}

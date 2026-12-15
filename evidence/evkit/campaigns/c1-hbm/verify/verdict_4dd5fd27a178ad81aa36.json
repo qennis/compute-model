@@ -1,0 +1,16 @@
+{
+ "packet_id": "4dd5fd27a178ad81aa36",
+ "status": "rejected",
+ "grade": "B",
+ "primary": false,
+ "independence_key": "SemiAnalysis Memory Model (CXMT HBM wafer allocation estimate)",
+ "source_title": "China's CXMT Is Set to Challenge DRAM Incumbents (SemiAnalysis newsletter)",
+ "source_date": "2026-06-23",
+ "notes": "Quote exact in the capture (free section); context: SemiAnalysis's own model estimate (end-2025 ~5 kwspm, end-2026 ~30, end-2027 ~55 kwspm of CXMT DRAM wafer capacity allocated to HBM), a forecast that they say already factors in assumed government pressure to allocate more wafers to HBM. Definition fit fails on two counts. (1) Population/quantity: growth of DRAM wafer capacity allocated to HBM at one firm is not the rate of Western TSV-tool imports per acquired TSV tool; wafer allocation can rise by re-assigning existing front-end capacity and its TSV/back-end tools can be domestic, so capacity growth is not an import rate. (2) Mapping: hbm_tsv.M0_rel enters the model as m0 = M0_rel x litho.M0 / litho.N_W0 x N_W0 (model/china.py:285), so turning a per-tool import rate into M0_rel requires dividing by litho.M0/litho.N_W0, a model parameter value, not unit-factor arithmetic; the extractor left that division open. Not mappable with unit factors, and the proxy itself needs a judgement (capacity growth as import rate). Grade B as a named analyst firm with a stated model, not primary.",
+ "packet_sha": "4dd5fd27a178ad81aa36",
+ "mapping_expr": "",
+ "mapped_low": null,
+ "mapped_high": null,
+ "matched_independent_copy": false,
+ "better_original": ""
+}

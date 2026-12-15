@@ -1,0 +1,6 @@
+probe,F_cut,F_base,ratio_F,delay_F_q35,C_cut,C_base,ratio_C,delay_C_q16,delay_C_q28
+all theirs (the reference),32.2077,113.599,0.28885,60.1646,139.641,380.124,0.372317,7.33991,23.4871
+imports productive on arrival (no qualification pipeline),28.7068,113.599,0.25573,61.7245,123.17,380.124,0.327836,9.06816,26.0014
+"no part failures (mean lives 1,000 years)",32.2077,113.599,0.28885,60.1646,139.641,380.124,0.372317,7.33991,23.4871
+"no idle or warehoused-tool pool, no AI inflow rule",32.3239,113.599,0.28952,60.1257,139.278,380.124,0.373426,7.31726,23.429
+arrival and no part failures,28.7068,113.599,0.25573,61.7245,123.17,380.124,0.327836,9.06816,26.0014

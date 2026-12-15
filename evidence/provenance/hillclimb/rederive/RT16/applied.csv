@@ -1,0 +1,6 @@
+param_id,before,after,status,why
+nonfab.rented.wind_q,0.33|1.33|4,0.33|1.04|4,applied,move central
+nonfab.rented.runoff_gf_prob,0.1|0.3|0.5,0.1|0.3|0.5,applied,"keep (values); meaning changed, approved by main 2026-11-17"
+model.rented_wind_shape,,,not applied: no such parameter,
+nonfab.rented.cut_lag_q,0|0|1,0|0|0,applied,narrow
+nonfab.rented.cut_lag_q.RASA,0|0|1,0|0|0,applied,narrow

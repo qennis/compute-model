@@ -1,0 +1,24 @@
+{
+ "source_id": "S-ac47154743",
+ "url": "https://www.linkedin.com/company/asml/people/?facetGeoRegion=102890883&keywords=cymer",
+ "url_normalized": "https://www.linkedin.com/company/asml/people/?facetGeoRegion=102890883&keywords=cymer",
+ "retrieved_at": "2026-10-16T04:03:00Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fasml%2Fpeople%2F%3FfacetGeoRegion%3D102890883%26keywords%3Dcymer",
+ "redirects": [
+  "https://www.linkedin.com/company/asml/people/?facetGeoRegion=102890883&keywords=cymer"
+ ],
+ "content_type": "text/html",
+ "bytes": 431234,
+ "sha256": "7c73999564caafea7e86876bc22b8ba49c310cbeaa13fb12bf14daa7cca4ffe0",
+ "payload": "raw/sources/S-ac47154743/payload.html",
+ "warc": "raw/sources/S-ac47154743/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "",
+ "wayback_timestamp": "",
+ "wayback_status": "",
+ "wayback_lookup": "ok",
+ "cdx_lookup": "ok, no capture with status 200"
+}

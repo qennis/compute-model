@@ -1,0 +1,932 @@
+# The census-correction rule (phase 8; CONVENTIONS.md section 2), applied by `python -m pipeline.validation.census_rule apply` to
+# every correction of collections CEN7 (the census, C.1), AUD7 (the first audit) and AUD8 (the fresh audit, C.2; question 98).
+#
+# `corrections`: a value correction that reaches a derivation the code cannot recompute itself (a judgement, a handoff's proposal,
+#   a row the derivation cites without computing from it), where the derivation used no number the correction changed: why.
+# `parameters`: a parameter whose values the rule moves, or whose correction needs its own reasoning (the prompt's checks, the major
+#   errors): `corrections` (the old ids), `before` (the values before phase 8), `recomputed` (what the derivation gives with the
+#   corrected number, or `unchanged`), `grade` (of the evidence the recomputed values rest on), `central_unsupported` (the old
+#   central had no support in the cited evidence: an error, not a judgement), `points` (the rule's points applied), `outcome` and
+#   `outcome_of` where phase 8's prompt states the result (with `outcome_why` where the general rule gives something else), `why`
+#   (for the derivation's reason) and `note` (for the parameter's note; no grade letters, which the grade rules would read).
+
+corrections:
+  B9b-020: >-
+    (hill-climb 2026-10-29, after block TT) the correcting row B9b-020-q1 (collection QA, D-HC-46) adds the verbatim 10-Q quote, page,
+    source title and URL with the same values. nonfab.licensed.reach.NDAA (block BILLS, D-HC-54) cites it as context for AI OVERWATCH's
+    small reach (a judgement on the licence-review text, 0 | 0 | 0.1) and computes from no number in it; values unchanged.
+  CU1-001: >-
+    (hill-climb FX1, FIX-052; collection AR1) the correcting row halves lithography's 2024 quarters, which counted each month from both
+    Comtrade and GACC, and their 2023-2025 mean; its annual counts and its value (2025) are unchanged. etch.M0_rel cites the row as context
+    beside its measure (CU1-011, from the annual counts) and reads no quarter; values unchanged.
+  CU1-010: >-
+    (hill-climb FX1, FIX-052; collection AR1) the correcting row halves Dutch lithography's 2024 quarters (the same double count) and
+    their 2023-2025 mean; its annual counts and value are unchanged. etch.M0_rel cites it as context (its readings read the annual
+    counts) and litho.N_W0's judgement cites its annual counts and cumulative 2019-2025 (1,210), not its quarters; values unchanged.
+  Q5-R1-012: >-
+    (EVKIT 3.1) the correcting row re-checks the quote against a complete capture of its filing; its text value, which the claims
+    template has no column for, is kept word for word in its notes ("Value as written in Q5-R1-012"); no number changed; values unchanged.
+  Q7-B-113: >-
+    (EVKIT 3.1) the correcting row re-checks the quote against a complete capture of its filing; its text value, which the claims
+    template has no column for, is kept word for word in its notes ("Value as written in Q7-B-113"); no number changed; values unchanged.
+  Q7-B-114: >-
+    (EVKIT 3.1) the correcting row re-checks the quote against a complete capture of its filing; its text value, which the claims
+    template has no column for, is kept word for word in its notes ("Value as written in Q7-B-114"); no number changed; values unchanged.
+  Q7-B-115: >-
+    (EVKIT 3.1) the correcting row re-checks the quote against a complete capture of its filing; its text value, which the claims
+    template has no column for, is kept word for word in its notes ("Value as written in Q7-B-115"); no number changed; values unchanged.
+  Q7-B-118: >-
+    (EVKIT 3.1) the correcting row re-checks the quote against a complete capture of its filing; its text value, which the claims
+    template has no column for, is kept word for word in its notes ("Value as written in Q7-B-118"); no number changed; values unchanged.
+  Q5-P11: >-
+    (phase 8b) Q8-LC-01 supersedes the Q5 handoff's proposal with the same values (fold.relief_goods.S4281 0.05 | 0.25 | 0.7) and Q8's
+    reading of the legal ceiling; t.apa_overlay names Q5-P11 only in its reason: its values are Q8's stated rule (0 | 0 | 1 month over
+    three, research/Q8 timing), which use no number of Q5-P11; values unchanged.
+  B13c-022: >-
+    the judgement's low 1.7 is its own rule (0.5 times the central, the proportions of B13b-016's overlay row), not the row's low;
+    the corrected low 3.2 narrows the range on grade C evidence, which the rule does not carry (point 3 moves only an unsupported
+    central); values unchanged.
+  B13c-023: >-
+    the judgement's low 1.8 is its own rule (0.5 times the central), not the row's low; the corrected low 2.7 narrows on grade C
+    evidence and the high 50.8 is the N+2-against-28 nm case, which the judgement's 8.8 does not read; values unchanged.
+  B14-003: >-
+    the corrected ends (0.27 and 0.48 for CTS's three scanner types, against 0.26 and 0.5) are not numbers the derivation used:
+    fleet.logic.ai_fab_share is the Q3 handoff's kept judgement (0.18 | 0.33 | 0.53), and Q3-P04 takes only Guangdong's 3/6/22
+    from this row's notes (its central 0.36 is unchanged); values unchanged.
+  B9b-017: >-
+    the values come from B9-004 (0 | 1 | 4, which the census found correct: two independent secondary estimates, 0.9x output in
+    2026); B9b-017-c1's component sum (0.30 | 0.82 | 2.6) narrows the range on grade C evidence and the central 1.0 has support in
+    B9-004, so no point of the rule moves it; values unchanged (the regrade reaches the grade).
+  P1A-057: >-
+    the corrections (the filing date and 'may' for 'often') change no number the derivations read; values unchanged.
+  P1S-026: >-
+    the corrected scope wording ('includes, at a minimum') changes no number the derivations read; values unchanged.
+  P3A-012: >-
+    the corrected distribution-transformer shortfall (10%, not 6%) is not the number the judgement reads (the 30% and 15%
+    power-transformer deficits); values unchanged.
+  P3A-013: >-
+    the corrected lead times (GSUs 144 weeks; 'GS: 18-30 months' unsourced) leave the judgements' ranges covering every sourced lead
+    time; no number they used changed; values unchanged.
+  P3A-020: >-
+    the corrected source and figures (116 GW, 125 GW planned; 83 GW and the 2031 slots from the earnings call) change no number the
+    judgement used; values unchanged.
+  P3A-055: >-
+    '49 GWh in 2025' is a forecast, not an installed figure; the judgements do not read it; values unchanged.
+  P4A-017: >-
+    the corrected wording (USGS ties the indium fall to the restrictions) changes no number the derivation reads; values unchanged.
+  P4S-019: >-
+    'Government stockpile: not available' (not 'no stockpile') changes no number the derivation reads; values unchanged.
+  P4S-057: >-
+    the 34.9% / 37.6% mainland-owned shares come from P4S-046 and the 0.30 Taiwanese share is unsourced here; the judgement's range
+    (0.15 | 0.45 | 0.8) holds every sourced share; no number it used changed; values unchanged.
+  P4S-062: >-
+    the A$294M figure is not in the announcement; the judgement does not read it; values unchanged.
+  Q3-D-018: >-
+    the correction is to the unit and the English gloss (RMB 1,959.4m, not 195.9m); the values, shares and index the handoff's keep
+    rows read are unchanged; values unchanged.
+  Q3-D-023: >-
+    the lag from small-scale production to 2027 is at least 15 months, not 12-14; the handoff's kept fleet.hbm.ai_fab_share reads
+    the ramp's direction, not the month count; values unchanged.
+  Q3-D-051: >-
+    the corrected quote order changes no number (175 and 200 wafers an hour stand); values unchanged.
+  Q3-D-068: >-
+    the corrected high (3 quarters, not 4) lies inside the handoff's 0 | 0 | 2 reading only where the share first beats its pre-shock
+    level; the handoff's values (0 | 0 | 2) do not use the 4; values unchanged.
+  Q3-D-075: >-
+    the FY2025/FY2024 DDR shares come from the prospectus (Q3-D-072), not this report; the numbers the handoff used are unchanged;
+    values unchanged.
+  Q3-D-080: >-
+    UMC's mix moved in 1-2 quarters, not 1-3; the handoff's judgement (1 | 2 | 4, 'neither measures wafers moved') does not compute
+    from the 3: its central 2 is inside the corrected 1-2, and narrowing its high on grade C evidence is not carried; values
+    unchanged.
+  Q3-D-085: >-
+    the firm counts (59 and 62 IC firms, 666 firms in all) are context for the keep rows' lags, not a number they compute from;
+    values unchanged.
+  Q3-D-093: >-
+    the corrected unit (12 months from the purchase, without the unsourced Micron details) leaves the value 12 the keep row reads;
+    values unchanged.
+  Q3-I-041: >-
+    the swapped 3Q25 and 4Q24 figures are not numbers the derivations used (4Q25 and the 2025 average stand; the census found the
+    only consumer, Q3-P09, unaffected); values unchanged.
+  Q3-I-107: >-
+    the corrected depends_on (Q3-I-093's transfers) leaves every share the handoff used (0.26 / 0.33 / 0.43) as it was; values
+    unchanged.
+  Q4-2-004: >-
+    'downweighted' is not supported for VNET's row; every count the handoff's Huawei stream shares read (27,568; 124,512; 161,296)
+    stands; values unchanged.
+  Q4-2-011: >-
+    the item names the GPUs (NVIDIA Hopper 80GB); the 9,600 and the 97% the handoff used stand; values unchanged.
+  Q4-2-026: >-
+    'up to 384' chips a SuperPoD, not 'each 384': the handoff's stream shares already read 'x up to 384' (research/Q4/stock_split.csv,
+    route B), so they did not use the erroneous minimum; values unchanged.
+  Q4-2-047: >-
+    the H1 2024 figure is TMTPost's, not CAICT's; the arithmetic the handoff used is right; values unchanged.
+  Q4-3-001: >-
+    the corrected high (0.027, five GPU fault rows) is not used: conv.rho_phys reads Llama 3's central fault rate 0.0227 with
+    Delta's repair share, and conv.rho is the handoff's kept judgement; values unchanged.
+  Q4-3-006: >-
+    the corrected ages (P4 and P40 38 quarters, V100 35, against '~38-40') are censored observations (still on sale) that the
+    ranges hold (conv.life_max_q 35 | 40 | 60; conv.life_econ_q's high 40); no end was computed from '38-40'; values unchanged.
+  Q4-3-026: >-
+    the V100 family's age at the page's date is about 37 quarters, not 35: a censored observation the ranges already hold; values
+    unchanged.
+  Q4-3-035: >-
+    the M40's age at stop-sale is 34-37 quarters, as the row's own derivation says, not 35-40; the handoff reads the A100 SKU's 19-22
+    quarters and the M40 only as context; values unchanged.
+  Q4-3-039: >-
+    the net-profit effect's sign is corrected (-2,559.96); the server life 12 to 28 quarters the handoff used stands; values
+    unchanged.
+  Q4-4-042: >-
+    Nvidia's per-generation rate is 11.4% a quarter (ln 2.22 / 7), not 11.9%: a comparison the handoff gives beside its range, which
+    adds Ascend's per-die design rate to the yield terms; values unchanged.
+  Q4-D-001: >-
+    recomputed with the corrected offshore high (1.91M H100e, not 2.34M): the all-in P50 is 6.18M, not 6.32M, so the stock is about
+    16.0 quarters of 2027Q1 output against 16.4; the handoff's judgements between the Monte Carlo and the envelope (9 | 16 | 28 and
+    the FU readings) round to the same values, and the high end of the envelope (about 33.5 quarters) still lies above them; values
+    unchanged.
+  Q4-D-005: >-
+    the per-die rate is 0.05 (as Q4-P18 uses), not the row's stale 0.04; no range is affected; values unchanged.
+  Q5-R1-003: >-
+    ZTE stayed restricted until conditions were met (no limited authorisation at once): a dated episode the Kaplan-Meier base rates
+    count by its date, which stands; values unchanged.
+  Q5-R1-010: >-
+    the August 2019 revision also widened the authorisation; the dates the base rates read stand; values unchanged.
+  Q5-R1-013: >-
+    the source dates the announcement 15 July 2025, not 14 July: one day, inside a quarter; values unchanged.
+  Q5-R1-029: >-
+    low 8 and high 2020 were a parse of '2020-08', not a range; the date the episodes read stands; values unchanged.
+  Q5-R1-038: >-
+    low 10 and high 2025 were a parse of '2025-10'; the month the handoff read stands; values unchanged.
+  Q5-R1-044: >-
+    the suspension's date is 'on or before 21 November 2025', not 19 November: inside the same quarter; values unchanged.
+  Q5-R2-031: >-
+    the waiver is the Secretary of Commerce in coordination with State, Defense and Energy (sec. 6(11)), not Commerce alone; the
+    60 days the derivations use stand; values unchanged.
+  Q5-R3-001: >-
+    the market's last pre-close price was 0.031, not 0.0155: a signal inside the structured judgement's 0.35, not an input to its
+    arithmetic (the market resolved NO either way); values unchanged.
+  Q5-R3-027: >-
+    about 48 LD-2 filings name H.R. 8170, not 54: a lobbying signal inside the structured judgement, not an input to its arithmetic;
+    values unchanged.
+  Q6-2-025: >-
+    the interview came 8 days, not two weeks, before the licences; no number the derivations read; values unchanged.
+  Q6-2-040: >-
+    the row's central is now 0.15 (0.75 x 0.2), but the handoff's 0.12 is not a transcription of it: Q6-P10 computes 0.15 and
+    rounds it down, with its reasons stated (Nvidia's zero China data-centre guide, the 24 September summit with no chip deal). A
+    stated judgement, not an error (point 3), so the central stays; values unchanged.
+  Q6-2-036: >-
+    (AUD7) the 0 counts enacted revocations, not the revocation risk, which the pending bill makes non-zero; Q6-P10 already reads it
+    as the bill's status inside the judged P(US licences hold), 0.75, and uses no number from it; values unchanged.
+  Q6-3-011: >-
+    the decline rate (-0.16 a quarter over 2025Q2-Q4, not -0.08) is in the row's derivation only; Q6-P17 reads the quarterly levels
+    (the level at 2027Q1), not the rate; values unchanged.
+  Q6-3-030: >-
+    the transactions are 130, 64 and 64 servers, not '130 + 64 ordered'; the 56 seized that the handoff cites stands; values
+    unchanged.
+  Q7-A-100: >-
+    the article cites Shanghai's official documents, not Bloomberg; RMB 21,489 a wafer-month and the figures stand; values unchanged.
+  Q7-C-099: >-
+    the 0.2 um TTV describes thinning equipment in general, not Hwatsing's tool; the handoff's alpha reads the units shipped (more than
+    20) and the dates, which stand; values unchanged.
+  TD-012: >-
+    the 2025 total is $18.16bn ($11.77bn in January-July 2026); the shares the judgement reads stand; values unchanged.
+  # EVKIT 3.2 (numbers not in their own quote, collection EVK32): quote and derivation corrections, no value changed
+  B13b_subsystems-007.1-c1: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-B13b_subsystems-007.1-c1 derivation declared (the drift rate is a
+    judgement; no number in the quote); values, quote and grade (D) unchanged. It changes no number the derivation used (value,
+    low and high as before); values unchanged.
+  Q3-D-032: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q3-D-032 declares that 3-6 are the quote's number words 'three to six
+    months', and quotes the passage whole (the old ellipsis dropped the sentence with 'Without'); values, grade unchanged. It
+    changes no number the derivation used (value, low and high as before); values unchanged.
+  Q3-D-051-c1: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q3-D-051-c1 quote now includes the sentence stating 175 wafers per hour
+    (the low); values, grade unchanged. It changes no number the derivation used (value, low and high as before); values
+    unchanged.
+  Q3-D-053: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q3-D-053 declares the 1-2 quarters as computed from the quoted Q4 2024 and
+    Q1 2025; quote, values, grade unchanged. It changes no number the derivation used (value, low and high as before); values
+    unchanged.
+  Q3-I-035: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q3-I-035 declares 0 as the coding of the quoted 'no significant temporarily
+    idle fixed assets'; quote, value, grade unchanged. It changes no number the derivation used (value, low and high as before);
+    values unchanged.
+  Q3-I-065: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q3-I-065-c1 declares the high of 24 months as the quoted 2 years converted;
+    quote, values, grade unchanged. It changes no number the derivation used (value, low and high as before); values unchanged.
+  Q3-I-065-c1: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q3-I-065-c1 declares the high of 24 months as the quoted 2 years converted;
+    quote, values, grade unchanged. It changes no number the derivation used (value, low and high as before); values unchanged.
+  Q5-R1-009: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q5-R1-009 the value 0 is a coding of the quoted statement (no specific
+    licences granted), now declared as a derivation; quote, value and grade unchanged. It changes no number the derivation used
+    (value, low and high as before); values unchanged.
+  Q5-R1-023: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q5-R1-023 the value 1.0 is a coding of the quoted full non-enforcement
+    direction, now declared as a derivation; quote, value and grade unchanged. It changes no number the derivation used (value,
+    low and high as before); values unchanged.
+  Q6-1-019: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q6-1-019 declares the derivation of 50 from 'more than half' (a floor,
+    coded mechanically); value and grade (C) unchanged. It changes no number the derivation used (value, low and high as before);
+    values unchanged.
+  Q6-2-036-c1: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q6-2-036-c1 the value 0 (US-side licence revocations enacted) is an
+    inference from the bill's pending status, not a number the source writes; declared as a derivation. It changes no number the
+    derivation used (value, low and high as before); values unchanged.
+  Q7-A-032: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q7-A-032 declares the derivation of low = 2 (the coding of '복수', multiple,
+    as at least 2); quote, value and grade unchanged. It changes no number the derivation used (value, low and high as before);
+    values unchanged.
+  Q7-A-058: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q7-A-058 declares low = 1 as the minimum implied by 'Up to 8'; quote,
+    values and grade unchanged. It changes no number the derivation used (value, low and high as before); values unchanged.
+  Q7-A-081: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q7-A-081 quote extended to the sentence that states 20 to 50 percent;
+    values and grade unchanged. It changes no number the derivation used (value, low and high as before); values unchanged.
+  Q7-C-022: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q7-C-022 value 1 declared as the coding of 首台 (first unit) (derivation
+    added); quote, value and grade unchanged. It changes no number the derivation used (value, low and high as before); values
+    unchanged.
+  Q7-C-077: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q7-C-077 central 45 declared as the midpoint of the quoted 40-50%
+    (derivation added); quote, values and grade unchanged. It changes no number the derivation used (value, low and high as
+    before); values unchanged.
+  Q7-C-097: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q7-C-097 value declared as a unit conversion of the quoted 12,100.20 万元
+    (2025) (derivation added) and the quote now includes the table's unit and column header; value and grade unchanged. It
+    changes no number the derivation used (value, low and high as before); values unchanged.
+  Q7-C-125: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q7-C-125 quote now includes the 25% headline the value reports, and the low
+    end (21 = 30% x 70%) is declared (derivation added); values and grade unchanged. It changes no number the derivation used
+    (value, low and high as before); values unchanged.
+  Q8-R2-048: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q8-R2-048 quote taken from the rule's body DATES text in the archived copy
+    (the old quote's 'Sec.' form of b and c is not in it; the header's 'Dates Text' stops after a) plus the filing line that
+    dates the release; the three day counts declared as a derivation; values unchanged and checked. It changes no number the
+    derivation used (value, low and high as before); values unchanged.
+  Q8-R2-049: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q8-R2-049 the 31 days run from the announcement date 2023-10-17, which this
+    source does not state (it came from the Q8 brief, grade B); declared as a derivation with that input, and the grade capped at
+    B (was A) by the input; value unchanged (arithmetic checked). It changes no number the derivation used (value, low and high
+    as before); values unchanged. The grade moves from A to B (point 4 carries it).
+  Q8-R2-050: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q8-R2-050 quote extended to the two compliance dates the counts use (the
+    old quote only said compliance dates are 'specified below'); the counts declared as a derivation; values unchanged and
+    checked. It changes no number the derivation used (value, low and high as before); values unchanged.
+  Q8-R2-051: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q8-R2-051 quote extended to the publication date the count runs from; the
+    count declared as a derivation; value unchanged and checked. It changes no number the derivation used (value, low and high as
+    before); values unchanged.
+  Q8-R2-052: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q8-R2-052 the start date 2025-09-29 is the Affiliates Rule's effective date
+    from Q5-R1-018 (FR API, grade A), not in this source; declared as a derivation with that input; value unchanged and checked.
+    It changes no number the derivation used (value, low and high as before); values unchanged.
+  Q8-R2-053: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q8-R2-053 the old quote (50 U.S.C. It changes no number the derivation used
+    (value, low and high as before); values unchanged.
+  Q8-R2-066: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q8-R2-066 quote extended to the DATES paragraph's effective date (written
+    'January 13. It changes no number the derivation used (value, low and high as before); values unchanged.
+  Q8-R2-067: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q8-R2-067 the duration in months declared as a derivation from the two
+    quoted dates; value unchanged and checked. It changes no number the derivation used (value, low and high as before); values
+    unchanged.
+  Q8-R3-033: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q8-R3-033 quote extended to the publication date; the lag declared as a
+    derivation; values unchanged and checked. It changes no number the derivation used (value, low and high as before); values
+    unchanged.
+  Q8-R3-034: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q8-R3-034 quote extended to the publication date in the Staatscourant
+    header; the lag declared as a derivation; values unchanged and checked. It changes no number the derivation used (value, low
+    and high as before); values unchanged.
+  Q8-R3-035: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q8-R3-035 quote extended to the regulation's date; both lags declared as a
+    derivation, the high's start date from Q8-V-006 (grade A); values unchanged and checked. It changes no number the derivation
+    used (value, low and high as before); values unchanged.
+  Q8-R3-048: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q8-R3-048 quote replaced by the schedule line that states the date (the
+    cover's month is cited in the derivation); the lag declared as a derivation (Reiwa 7 = 2025); values and grade (B) unchanged.
+    It changes no number the derivation used (value, low and high as before); values unchanged.
+  Q8-R3-049: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q8-R3-049 quote extended to the two dates the low uses; both lags declared
+    as a derivation, the high's start date a stated unarchived input; values and grade (C) unchanged and checked. It changes no
+    number the derivation used (value, low and high as before); values unchanged.
+  Q8-R3-057: >-
+    EVKIT 3.2 (numbers not in their own quote): EVK32-Q8-R3-057 neither count is in this blog; both declared as a derivation from
+    the primary rows Q8-V-006 and Q8-R3-035 (grade A), and the quote extended to the Kamerbrief sentence the blog cites; values
+    unchanged and checked. It changes no number the derivation used (value, low and high as before); values unchanged.
+
+  # hill-climb 2026-10-27 D-HC-46 (QAA): QA's quotes (collection QA) and downgrades (QAG); values unchanged.
+  B12-041: >-
+    (hill-climb D-HC-46, QA quote pass; collections QA and QAG) B12-041-q1 quotes TEL's 92.6% world share of resist processing tools
+    (the China netting by Kingsemi's 7.9% rests on Dongwu Securities, not archived; QA verifier) and B12-041-n1 restores B12-041's
+    notes, which QA's row dropped; values, unit and grade (B) as before; the track rows read the same range 0.85 | 0.9 | 0.95; no
+    number changed; values unchanged.
+  P1A-018: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P1A-018-q1 attaches the verbatim passage from the archived source to P1A-018,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  B9b-013: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) B9b-013-q1 attaches the verbatim passage from the archived source to B9b-013,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P1S-053: >-
+    (hill-climb D-HC-46, QA's accepted downgrades; collection QAG) P1S-053-g1 lowers P1S-053's grade from B to C (source unreachable;
+    QA's downgrade, accepted by its verifier) with the same values; no number changed; the grade carries to the parameter's grade
+    (point 4); values unchanged.
+  P1S-008: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P1S-008-q1 attaches the verbatim passage from the archived source to P1S-008,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  Q3-I-085: >-
+    (retaliation build, 2026-11-17; L9 for the lead, so that the census rule can run after D339/D334; to be confirmed by L8 or the
+    lead) EVK32-Q3-I-085 extends Q3-I-085's quote to the strip share '90%以上' (the high) and lithography's 'expected breakthrough
+    from zero' (the low, coded 0); values and grade unchanged. etch.dom_n0_share and track.dom_n0_share (D339, judgements) already cite
+    the correcting row and compute from no number in it; values unchanged.
+  P1A-007: >-
+    (retaliation build, 2026-11-17; L9 for the lead, after D334 registered the DTP rows and D339a) P1A-007-q1 (collection QA, D-HC-46)
+    corrects P1A-007's page reference, value text and quote (Japan about 85% of world electrostatic-chuck production; Guojin
+    Securities ESC report) with the same values and grade. The rows reading it are judgements that cite it as context and compute from
+    no number in it: etch.dom_imp.JP, hbm_tsv.dom_imp.JP, hbm_depo.dom_imp.JP (block DTP) and etch.dom_esc.jp_share (D339a); values
+    unchanged.
+  P1A-010: >-
+    (retaliation build, 2026-11-17; L9 for the lead, after D334) P1A-010's notes restored (QAA, D-HC-46; successors P1A-010-q1 and
+    -n1) with values, quote and grade unchanged. etch.dom_imp.US (block DTP), a judgement, cites it as context and computes from no
+    number in it; values unchanged.
+  P1A-039: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P1A-039-q1 attaches the verbatim passage from the archived source to P1A-039,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P1A-008: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P1A-008-q1 attaches the verbatim passage from the archived source to P1A-008,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P1S-049: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P1S-049-q1 attaches the verbatim passage from the archived source to P1S-049,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  B17-036: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) B17-036-q1 attaches the verbatim passage from the archived source to B17-036,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  B17-037: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) B17-037-q1 attaches the verbatim passage from the archived source to B17-037,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  Q5-R1-025: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) Q5-R1-025-q1 attaches the verbatim passage from the archived source to
+    Q5-R1-025, with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column
+    for is kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  Q5-R1-049: >-
+    (hill-climb D-HC-46, QA's accepted downgrades; collection QAG) Q5-R1-049-g1 lowers Q5-R1-049's grade from A to B (memo quote; QA's
+    downgrade, accepted by its verifier) with the same values; no number changed; the grade carries to the parameter's grade (point
+    4); values unchanged.
+  Q5-R1-050: >-
+    (hill-climb D-HC-46, QA's accepted downgrades; collection QAG) Q5-R1-050-g1 lowers Q5-R1-050's grade from B to C (memo quote; QA's
+    downgrade, accepted by its verifier) with the same values; no number changed; the grade carries to the parameter's grade (point
+    4); values unchanged.
+  TEXT_DIFF-001.5: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) TEXT_DIFF-001.5-q1 attaches the verbatim passage from the archived source to
+    TEXT_DIFF-001.5, with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no
+    column for is kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  Q3-D-016: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) Q3-D-016-q1 attaches the verbatim passage from the archived source to Q3-D-016,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  W4-060: >-
+    (evkit EVK32, carried late under D-HC-46: block MK (2026-10-27) cited W4-060 after EVK32-W4-060 had corrected it) the correcting
+    row declares the value (1) as read from 'a year', with the value unchanged; the judgements quote the sentence ('a machine can
+    break down after only a year') as context and set no value from it; values unchanged.
+  Q5-R1-045: >-
+    (hill-climb D-HC-46, QA's accepted downgrades; collection QAG) Q5-R1-045-g1 lowers Q5-R1-045's grade from B to C (memo quote; QA's
+    downgrade, accepted by its verifier) with the same values; no number changed; the grade carries to the parameter's grade (point
+    4); values unchanged.
+  Q5-R1-048: >-
+    (hill-climb D-HC-46, QA's accepted downgrades; collection QAG) Q5-R1-048-g1 lowers Q5-R1-048's grade from A to B (memo quote; QA's
+    downgrade, accepted by its verifier) with the same values; no number changed; the grade carries to the parameter's grade (point
+    4); values unchanged.
+  Q5-R1-046: >-
+    (hill-climb D-HC-46, QA's accepted downgrades; collection QAG) Q5-R1-046-g1 lowers Q5-R1-046's grade from B to C (memo quote; QA's
+    downgrade, accepted by its verifier) with the same values; no number changed; the grade carries to the parameter's grade (point
+    4); values unchanged.
+  Q5-R1-047: >-
+    (hill-climb D-HC-46, QA's accepted downgrades; collection QAG) Q5-R1-047-g1 lowers Q5-R1-047's grade from A to B (memo quote; QA's
+    downgrade, accepted by its verifier) with the same values; no number changed; the grade carries to the parameter's grade (point
+    4); values unchanged.
+  Q5-R2-035: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) Q5-R2-035-q1 attaches the verbatim passage from the archived source to
+    Q5-R2-035, with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column
+    for is kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P2S-001: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P2S-001-q1 attaches the verbatim passage from the archived source to P2S-001,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P2S-017: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P2S-017-q1 attaches the verbatim passage from the archived source to P2S-017,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P2S-019: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P2S-019-q1 attaches the verbatim passage from the archived source to P2S-019,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P2A-016: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P2A-016-q1 attaches the verbatim passage from the archived source to P2A-016,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P2A-017: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P2A-017-q1 attaches the verbatim passage from the archived source to P2A-017,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P2A-032: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P2A-032-q1, -q2 and -q3 attach three verbatim passages, one per figure, from
+    the archived source to P2A-032, with the same values, unit, grade and date (checked by the QA verifier); the derivation reads all
+    three; no number changed; values unchanged.
+  P2A-045: >-
+    (hill-climb D-HC-46, QA's accepted downgrades; collection QAG) P2A-045-g1 lowers P2A-045's grade from B to C (source unreachable;
+    QA's downgrade, accepted by its verifier) with the same values; no number changed; the grade carries to the parameter's grade
+    (point 4); values unchanged.
+  P2S-068: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P2S-068-q1 attaches the verbatim passage from the archived source to P2S-068,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P2S-021: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P2S-021-q1 quotes CTS's sentence on the domestic ArF laser (6 kHz / 60 W,
+    comparable to the XLR 500i of 2007), which is what these judgements read; the RSLaser 2018 shipment and the 4 kHz prototype, which
+    this source does not state (QA verifier), are read by none of them; values unchanged.
+  P2A-040: >-
+    (hill-climb D-HC-46, QA's accepted downgrades; collection QAG) P2A-040-g1 lowers P2A-040's grade from B to C (source unreachable;
+    QA's downgrade, accepted by its verifier) with the same values; no number changed; the grade carries to the parameter's grade
+    (point 4); values unchanged.
+  P2S-066: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P2S-066-q1 attaches the verbatim passage from the archived source to P2S-066,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  TEXT_DIFF-003.5: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) TEXT_DIFF-003.5-q1 quotes the House substitute's deadlines
+    (90/240/240+60/120/180 days); scenario.cut_start_q reads the bill's legislative record and its deadlines, not the statement that
+    amendment no. 1 struck the State/Defense/Energy concurrence (not supported by the archived text, QA verifier); values unchanged.
+  P2S-048: >-
+    (hill-climb D-HC-46, QA's accepted downgrades; collection QAG) P2S-048-g1 lowers P2S-048's grade from B to C (source unreachable;
+    QA's downgrade, accepted by its verifier) with the same values; no number changed; the grade carries to the parameter's grade
+    (point 4); values unchanged.
+  TEXT_DIFF-003.1: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) TEXT_DIFF-003.1-q1 attaches the verbatim passage from the archived source to
+    TEXT_DIFF-003.1, with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no
+    column for is kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  TEXT_DIFF-002.1: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) TEXT_DIFF-002.1-q1 attaches the verbatim passage from the archived source to
+    TEXT_DIFF-002.1, with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no
+    column for is kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  TEXT_DIFF-004.5: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) TEXT_DIFF-004.5-q1 attaches the verbatim passage from the archived source to
+    TEXT_DIFF-004.5, with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no
+    column for is kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P3S-048: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P3S-048-q1 attaches the verbatim passage from the archived source to P3S-048,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P3S-031: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P3S-031-q1 attaches the verbatim passage from the archived source to P3S-031,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P3A-009: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P3A-009-q1 attaches the verbatim passage from the archived source to P3A-009,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P3A-060: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P3A-060-q1 attaches the verbatim passage from the archived source to P3A-060,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P3S-026: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P3S-026-q1 attaches the verbatim passage from the archived source to P3S-026,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P3A-029: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P3A-029-q1 attaches the verbatim passage from the archived source to P3A-029,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4S-050: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-050-q1 attaches the verbatim passage from the archived source to P4S-050,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4S-028: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-028-q1 attaches the verbatim passage from the archived source to P4S-028,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4S-065: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-065-q1 attaches the verbatim passage from the archived source to P4S-065,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P3A-011: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P3A-011-q1 attaches the verbatim passage from the archived source to P3A-011,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P3A-027: >-
+    (hill-climb D-HC-46, QA's accepted downgrades; collection QAG) P3A-027-q1 quotes the NLR PDF (37,000 t a year of imports
+    2015-2023; South Korea, China and Japan the largest sources) and P3A-027-g1 lowers the row from A to B (QAA, from the QA
+    verifier's amendment): the 2024 shares (Korea 45%, Japan 41%) and the ~90% high-grade import reliance that west.goes.alpha (86% =
+    45% + 41%) and west.goes.supply_own (about 90%) read are NextMSC's summary (P3S-026-q1, grade B), with the same numbers; the
+    judgements keep their values; the grade carries (point 4); values unchanged.
+  P4A-018: >-
+    (hill-climb D-HC-46, QA's accepted downgrades; collection QAG) P4A-018-g1 lowers P4A-018's grade from B to C (source unreachable;
+    QA's downgrade, accepted by its verifier) with the same values; no number changed; the grade carries to the parameter's grade
+    (point 4); values unchanged.
+  P4S-025: >-
+    (hill-climb D-HC-46, QA's accepted downgrades; collection QAG) P4S-025-g1 lowers P4S-025's grade from B to C (source unreachable;
+    QA's downgrade, accepted by its verifier) with the same values; no number changed; the grade carries to the parameter's grade
+    (point 4); values unchanged.
+  P4S-020: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-020-q1 attaches the verbatim passage from the archived source to P4S-020,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4S-038: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-038-q1 attaches the verbatim passage from the archived source to P4S-038,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4A-040: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4A-040-q1 attaches the verbatim passage from the archived source to P4A-040,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4A-009: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4A-009-q1 attaches the verbatim passage from the archived source to P4A-009,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4A-048: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4A-048-q1 attaches the verbatim passage from the archived source to P4A-048,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4A-010: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4A-010-q1 attaches the verbatim passage from the archived source to P4A-010,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4S-022: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-022-q1 attaches the verbatim passage from the archived source to P4S-022,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4S-023: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-023-q1 attaches the verbatim passage from the archived source to P4S-023,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4S-013: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-013-q1 quotes Reuters: the 29 t shipped to the US in July 2026 is all rare-
+    earth compounds and metals under the April 2025 controls (driven primarily by yttrium oxide), not yttrium oxide alone (QA
+    verifier). west.faraday.pre_cut reads only that US Dy/Tb supply from China was near zero (11 t of Dy, all to South Korea, as
+    quoted) and west.dy_magnet.pre_cut adopts B2-004-c1's values; neither uses the 29 t; values unchanged.
+  P4S-011: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-011-q1 attaches the verbatim passage from the archived source to P4S-011,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4A-060: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4A-060-q1 quotes Metalnomist (3 kg in April 2026 against 4,777 kg a year
+    earlier; 16,353 kg in Jan-Apr; 42 t to Japan in 2025), the volumes the reroute rows read; the June 2026 zero exports to Japan are
+    not in this source (IDNFinancials/Reuters; QA verifier) and set no value: the reroute rows adopt their first rows' values (B4-003,
+    B4-006-c2, B4-010, B4-014-c1) or are judgements; values unchanged.
+  P4S-051: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-051-q1 attaches the verbatim passage from the archived source to P4S-051,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4S-021: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-021-q1 attaches the verbatim passage from the archived source to P4S-021,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P3A-028: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P3A-028-q1 attaches the verbatim passage from the archived source to P3A-028,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P3S-011: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P3S-011-q1 attaches the verbatim passage from the archived source to P3S-011,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P3S-040: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P3S-040-q1 attaches the verbatim passage from the archived source to P3S-040,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P3S-067: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P3S-067-q1 attaches the verbatim passage from the archived source to P3S-067,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4S-042: >-
+    (hill-climb D-HC-46, QA's accepted downgrades; collection QAG) P4S-042-q1 quotes the MLCC value per rack ($1,530 -> $4,320) and
+    demand above 4x against ~10% a year of capacity; P4S-042-g1 lowers the row from B to C (QAA, from the QA verifier's amendment)
+    because the '20+ weeks' lead times these judgements read are not in the archived copy. The judgements keep their values (they are
+    lead-time judgements the range already holds); the grade carries (point 4); values unchanged.
+  P4S-030: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-030-q1 attaches the verbatim passage from the archived source to P4S-030,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4S-032: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-032-q1 attaches the verbatim passage from the archived source to P4S-032,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4S-031: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-031-q1 attaches the verbatim passage from the archived source to P4S-031,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P3S-010: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P3S-010-q1 quotes the lead times west.transformer.stock_own reads (LPT 30-36
+    months, from 12-18; EHV up to 60 months); the OLTC ~80-90 weeks, not in the quoted passages (QA verifier), is not used; values
+    unchanged.
+  P4A-061: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4A-061-q1 quotes the 8-K: Sumter 2,000 t a year, scalable to 12,000, which
+    west.nd_magnet.supply_own reads; Hanau 1,000 t and Ulvila 500 t are not in the quoted passage (QA verifier) and neither derivation
+    uses them (node.EU.dy_magnet.share is a judgement that most of VAC's output serves Europe, with no tonnage); values unchanged.
+  P4A-052: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4A-052-q1 attaches the verbatim passage from the archived source to P4A-052,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4S-055: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-055-q1 quotes the 10-Q (Stillwater commissioned; no commercial production
+    or magnet sales). The Moog MOU that west.nd_magnet.exposure's reason cites at grade A is not in this 10-Q (SMM, not archived; QA
+    verifier): it is one of the considerations that lean the judgement toward its high end, and the judgement (C at best) keeps its
+    values; the row's grade stays A for the 10-Q content, which west.nd_magnet.sub_cover reads (no stated output); values unchanged.
+  P4A-063: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4A-063-q1 attaches the verbatim passage from the archived source to P4A-063,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P1S-039: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P1S-039-q1 quotes Tom's Hardware: two Wuhan fabs at 200,000 wpm, built largely
+    on Western equipment before the 2022 Entity List, which is what ymtc.us_share's reason reads; the TechInsights 'complete
+    withdrawal' leg, not in this source (QA verifier), is not used; values unchanged.
+  Q3-I-007: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) Q3-I-007-q1 attaches the verbatim passage from the archived source to Q3-I-007,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+  P4A-023: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4A-023-q1 quotes the 10-K: Independence 3,000 t a year from December 2025 and
+    10X 7,000 t a year from 2028, 10,000 t in all, which west.nd_magnet.supply_own reads; the Q4 2026 commercial shipments (from the
+    Q2 2026 call, not the 10-K; QA verifier) are not used; values unchanged.
+  P4S-016: >-
+    (hill-climb D-HC-46, QA quote pass; collection QA) P4S-016-q1 attaches the verbatim passage from the archived source to P4S-016,
+    with the same values, unit, grade and date (checked by the QA verifier); a text value the claims template has no column for is
+    kept word for word in its notes; no number the derivation uses changed; values unchanged.
+
+  B3_episodes-004.4: >-
+    (retaliation build S3, 2026-11-17) the correcting row fixes the page reference, value text, quote and source title of the US 2025
+    gallium-import record. rc.reroute.gallium.us (block RT4, a judgement 0 | 0.35 | 1.0) cites it as context beside the measure its
+    central rests on (RT4-028, the origin-traceable share) and computes from no number the correction changed; values unchanged.
+  B14-002: >-
+    (lane PT, D-RS-PT-04, 2026-12-05) the correcting row B14-002-g1 (collection QAG) lowers the grade to C (a CTS passage, CTS model
+    output or relay of a paywalled article) with the same values; the derivations that read or cite it compute nothing from a
+    changed number; values unchanged, the grade carries.
+  B14-002-q1: >-
+    (lane PT, D-RS-PT-04, 2026-12-05) the correcting row B14-002-q1-g1 (collection QAG) lowers the grade to C (a CTS passage, CTS model
+    output or relay of a paywalled article) with the same values; the derivations that read or cite it compute nothing from a
+    changed number; values unchanged, the grade carries.
+  B14-005-q1: >-
+    (lane PT, D-RS-PT-04, 2026-12-05) the correcting row B14-005-q1-g1 (collection QAG) lowers the grade to C (a CTS passage, CTS model
+    output or relay of a paywalled article) with the same values; the derivations that read or cite it compute nothing from a
+    changed number; values unchanged, the grade carries.
+  B14-006-q1: >-
+    (lane PT, D-RS-PT-04, 2026-12-05) the correcting row B14-006-q1-g1 (collection QAG) lowers the grade to C (a CTS passage, CTS model
+    output or relay of a paywalled article) with the same values; the derivations that read or cite it compute nothing from a
+    changed number; values unchanged, the grade carries.
+  B14-017-q1: >-
+    (lane PT, D-RS-PT-04, 2026-12-05) the correcting row B14-017-q1-g1 (collection QAG) lowers the grade to C (a CTS passage, CTS model
+    output or relay of a paywalled article) with the same values; the derivations that read or cite it compute nothing from a
+    changed number; values unchanged, the grade carries.
+  B17-023-q1: >-
+    (lane PT, D-RS-PT-04, 2026-12-05) the correcting row B17-023-q1-g1 (collection QAG) lowers the grade to C (a CTS passage, CTS model
+    output or relay of a paywalled article) with the same values; the derivations that read or cite it compute nothing from a
+    changed number; values unchanged, the grade carries.
+  B17-057-q1: >-
+    (lane PT, D-RS-PT-04, 2026-12-05) the correcting row B17-057-q1-g1 (collection QAG) lowers the grade to C (a CTS passage, CTS model
+    output or relay of a paywalled article) with the same values; the derivations that read or cite it compute nothing from a
+    changed number; values unchanged, the grade carries.
+  P2S-001-q1: >-
+    (lane PT, D-RS-PT-04, 2026-12-05) the correcting row P2S-001-q1-g1 (collection QAG) lowers the grade to C (a CTS passage, CTS model
+    output or relay of a paywalled article) with the same values; the derivations that read or cite it compute nothing from a
+    changed number; values unchanged, the grade carries.
+  P2S-021-q1: >-
+    (lane PT, D-RS-PT-04, 2026-12-05) the correcting row P2S-021-q1-g1 (collection QAG) lowers the grade to C (a CTS passage, CTS model
+    output or relay of a paywalled article) with the same values; the derivations that read or cite it compute nothing from a
+    changed number; values unchanged, the grade carries.
+  P2S-066-q1: >-
+    (lane PT, D-RS-PT-04, 2026-12-05) the correcting row P2S-066-q1-g1 (collection QAG) lowers the grade to C (a CTS passage, CTS model
+    output or relay of a paywalled article) with the same values; the derivations that read or cite it compute nothing from a
+    changed number; values unchanged, the grade carries.
+  RS1-005: >-
+    (lane PT, D-RS-PT-04, 2026-12-05) the correcting row RS1-005-g1 (collection QAG) lowers the grade to C (a CTS passage, CTS model
+    output or relay of a paywalled article) with the same values; the derivations that read or cite it compute nothing from a
+    changed number; values unchanged, the grade carries.
+  EVK32-Q7-C-076: >-
+    (lane AUDITFIX-CARRY, D-RS-AUD-01, BUG-12, 2026-12-08) the correcting row EVK32-Q7-C-076-bo1 (collection EVK32, copied from the
+    release's evidence tables) drops low | high 15 | 30, the domestic-equipment share across Chinese fabs overall (para 6, another
+    quantity), not a range of the Fab 3 value 50 (a lower bound); value, quote, capture, grade and status unchanged.
+    etch.dom_n0_share cites it in a judgement that computes nothing from the row's numbers; values unchanged.
+parameters:
+  # --- the prompt's checks (phase 8, questions 22-28) -------------------------------------------------------------------------
+  west.gate0:
+    corrections: [B9-007]
+    before: [0.08, 0.13, 0.2]
+    recomputed: [0.08, 0.13, 0.34]
+    grade: C
+    outcome: [0.08, 0.13, 0.34]
+    outcome_of: D-RS-C2-G0 (after Q22)
+    why: >-
+      phase 7 carried B9-007-c1 (grade B: west_gate.md's 0.08 to 0.20 on Epoch's chip-sales series and Goldman's US capacity, two
+      independent secondary sources); the rule gives the same (point 1, on A/B evidence), and the low stays 0.08 (question 22).
+    outcome_why: >-
+      Q22 gave 0.08 | 0.13 | 0.2. The census correction (B9-007 -> B9-007-c1) moved only the low and is untouched. Lane C2's re-derivation
+      (deviation D-RS-C2-G0, 2026-12-04; decision D-RS-C2-11) then widened the high end only, to 0.34, on C1's 2027 upper reading
+      (SemiAnalysis via DCF, CM1-011, one secondary, x CTS's shares, USC1-CTS-030/026): a widening, which the range rule allows on
+      any grade (CONVENTIONS section 2: "otherwise widen only"); the low and the central stay (the row is grade C since QAG's
+      B9-007-c1-g1). Recorded here, as D-HC-45 is for litho.light_src.us_share, so that the rule, re-applied, keeps the widened
+      values: `recomputed` is the widened range with grade C, so general() (point 2, a widening carries) returns it (D-RS-C2-13).
+  litho.service_tau_q:
+    corrections: [B13-002]
+    before: [1, 11, 80]
+    recomputed: unchanged
+    outcome: [1, 11, 80]
+    outcome_of: Q23
+    why: >-
+      phase 7 carried B13-002-c1's high of 80 (a widening); the rule gives the same (point 2), and the high stays 80 (question 23).
+  litho.light_src.us_share:
+    corrections: [B17-059]
+    before: [0.2, 0.6, 0.9]
+    recomputed: [0.2, 0.3, 0.9]
+    grade: C
+    central_unsupported: true
+    points: [1, 3]
+    outcome: [0.15, 0.525, 0.9]
+    outcome_of: D-HC-45 (after Q24)
+    outcome_why: >-
+      Q24 kept the width around the moved central by widening the low to 0.15, half the new central (the old low, 0.2, would sit
+      two thirds of the way to the central), giving 0.15 | 0.3 | 0.9. The lead's D-HC-45 (2026-10-27) then found the 0.3 itself
+      unsupported (Gigaphoton's 2018 self-estimate counts all source types and scanner makers, not China's ASML immersion fleet)
+      and moved the central to the range's midpoint, 0.525, drawn uniform over 0.15-0.9; recorded here by QAA (D-HC-46) so that
+      the rule, re-applied when QA's downgrades of P2A-052 and P2A-044 reach the row, keeps D-HC-45's values.
+    why: >-
+      the values were adopted from B17-059, whose central 0.6 has no support: Gigaphoton's 2018 claim of 70% of China's light
+      sources (all types) puts Cymer near 0.3 (B17-059-c1). An unsupported central moves whatever the grade (point 3).
+    note: the central 0.6 had no support (B17-059-c1, Gigaphoton's 70% claim puts Cymer near 0.3); the central moves to 0.3, the low widens to 0.15
+  west.germanium.china_share:
+    corrections: [B4-011]
+    before: [0.2, 0.5, 0.9]
+    recomputed: [0.23, 0.23, 0.41]
+    grade: C
+    central_unsupported: true
+    points: [1, 3]
+    outcome: [0.23, 0.4, 0.9]
+    outcome_of: Q25
+    outcome_why: >-
+      the direct share 0.23 (China's share of all US germanium imports, 2021-24, USGS) is a floor on Chinese content, since
+      sub-tier Chinese feed through Belgian and German refiners can only add to it, so the low rises to 0.23; the central moves to
+      0.4, about China's 41% of germanium-metal imports, between the floor and the unmeasured sub-tier content; the high 0.9 stays,
+      as the sub-tier share is unmeasured (an open question, evidence/tables/open_questions.csv).
+    why: >-
+      the values were adopted from B4-011, whose central 0.5 and high 0.9 rested on an unquantified sub-tier share (B4-011-c1:
+      USGS gives China 23% of all US germanium imports and 41% of germanium-metal imports, 2021-24; regraded C). An unsupported
+      central moves whatever the grade (point 3).
+    note: the central 0.5 had no support (B4-011-c1, USGS 23% of all imports, 41% of metal); the direct share is a floor, the central moves to 0.4
+  west.optics_module.soften_full_q:
+    corrections: [B10-007]
+    before: [4, 8, 12]
+    recomputed: [8, 12, 20]
+    grade: C
+    central_unsupported: true
+    points: [1, 3]
+    outcome: [8, 12, 20]
+    outcome_of: Q26
+    outcome_why: >-
+      the low 4 rested on the same inversion as the central (Counterpoint read as absorption within 12-24 months, when it says not
+      within 12-24 months), so the prompt moves it to 8 as an error, not as a narrowing on weak evidence.
+    why: >-
+      the judgement's 4 | 8 | 12 were B10-007's values, which inverted Counterpoint (Western makers cannot absorb the Chinese
+      volume within 12-24 months) and missed Cignal ('years'): both put the replacement of the volume beyond 8 quarters
+      (B10-007-c1). Recomputed: from 8 quarters, central 12 (beyond the 12-24 months Counterpoint excludes at its short end), high
+      20 ('years'). An unsupported central moves whatever the grade (point 3).
+    note: the low 4 and central 8 inverted Counterpoint (B10-007-c1, replacement beyond 8 quarters, 'years' per Cignal); moved to 8 | 12 | 20
+  hbm_tsv.N_W0:
+    corrections: [B21_tools-001.1]
+    before: [2, 5, 15]
+    recomputed: [1, 4, 15]
+    grade: D
+    central_unsupported: true
+    points: [1, 2, 3]
+    outcome: [1, 4, 15]
+    outcome_of: Q28
+    why: >-
+      the Q7 handoff took 'B21's own 2-10, widened' to 15 for 60k wafers a month at the slow end; the census recomputed B21's count
+      from its own inputs as 0.6 to 5 etchers, i.e. 1-5 tools (2-10 needs an unstated factor of two, such as two deep-silicon etch
+      passes a wafer: B21_tools-001.1-c1). Recomputed with the corrected count: low 1 (a widening, point 2), central 4 (the 5 was the
+      erroneous range's, point 3), high 15 (the handoff's widening for the slow end, kept: no narrowing on grade D evidence).
+    note: B21's 2-10 tools are 1-5 from its own inputs (B21_tools-001.1-c1); recomputed 1 | 4 | 15
+  # --- widenings of judgements that copied an erroneous high --------------------------------------------------------------
+  hbm_tsv.service_tau_q: &tau
+    corrections: [B13-002]
+    before: [1, 11, 20]
+    recomputed: [1, 11, 80]
+    grade: C
+    points: [1, 2]
+    why: >-
+      the judgement took B13-002's 1 | 11 | 20 by analogy (scanners and etch); the census corrected B13-002's high to 80 (the
+      airline analogues it cites give 33-38 quarters and 80 or more), so the analogy's high is 80: a widening always carries
+      (point 2), as it did for litho.service_tau_q (question 23).
+    note: the judgement copied B13-002's high 20, which the census corrected to 80 (B13-002-c1); a widening carries
+  hbm_depo.service_tau_q: *tau
+  hbm_bond.service_tau_q: *tau
+  hbm_thin.service_tau_q: *tau
+  hbm_metro.service_tau_q: *tau
+  conv.import_growth_q:
+    corrections: [B9b-018]
+    before: [-0.06, 0, 0.12]
+    recomputed: [-0.065, 0.03, 0.11]
+    grade: C
+    central_unsupported: false
+    points: [2]
+    why: >-
+      the values come from B9-005 (which the census found correct: its central 0 and low -0.06 are judgement); B9b-018-c1, which
+      the derivation also reads, now states what its own basis computes, -0.065 | 0.03 | 0.11 (the flow-weighted mean of B9b's
+      component rows). Its low widens the range: a widening always carries (point 2). The central 0 is B9-005's judgement, not an
+      error, so it stays; the high 0.11 would narrow on grade C evidence and does not carry.
+    note: B9b-018-c1's computed low -0.065 widens the range (a widening carries); central and high kept
+  # --- the other major errors (questions 38, 45, 47, 63, 71, 72) -----------------------------------------------------------
+  fleet.logic.ai_inflow_share:
+    corrections: [Q3-I-108]
+    before: [0.11, 0.22, 0.35]
+    recomputed: unchanged
+    why: >-
+      recomputed (question 38): the corrected high (0.21, Shanghai group plus CXMT; 0.30 was all four producers) is not a number the
+      derivation used: the parameter is phase 5's judgement, kept by the Q3 handoff with Q3-I-108 as a value check ('the claim's
+      own range 0.15-0.21', an upper bound on AI-located additions); its central 0.22 rests on B20's 30% -> 22% -> 11% (B20-011),
+      and narrowing its high 0.35 on grade C evidence is not carried. Values unchanged.
+  conv.life_econ_q:
+    corrections: [Q4-3-006, Q4-3-007, Q4-3-026, Q4-3-032, Q4-3-035, Q4-3-039]
+    before: [20, 28, 40]
+    recomputed: unchanged
+    why: >-
+      recomputed (questions 45 and 47): Q4-3-032's low margin (-5.9% a quarter at the steepest, not -4.9%) is not used, as the
+      handoff reads only the year operating profit turns negative (year 5), which stands; Q4-3-007's V100 and T4 families sit among
+      the regular GPU families, not in the 'use only if sold out' tier, which strengthens the censored observation (still on sale
+      9-10 years after launch) without changing a number; the other corrections move censored ages by 1-2 quarters inside the
+      range. Values unchanged.
+  conv.rho:
+    corrections: [Q4-3-001, Q4-3-006, Q4-3-007, Q4-3-026, Q4-3-032, Q4-3-035, Q4-3-039]
+    before: [0.01, 0.03, 0.083]
+    recomputed: unchanged
+    why: >-
+      recomputed (questions 45 and 47): the Q4 handoff keeps the retirement rate as it stands (a judgement); none of the corrected
+      numbers (Q4-3-032's low margin, Q4-3-007's tier, the censored ages, Q4-3-001's high fault rate) is one it computes from.
+      Values unchanged.
+  nonfab.licensed.share_fill:
+    corrections: [Q6-2-039]
+    before: [0.1, 0.4, 0.83]
+    recomputed: [0.13, 0.4, 0.83]
+    grade: C
+    central_unsupported: false
+    points: [1]
+    why: >-
+      recomputed (question 63): the slowest fill takes 10.5 quarters at the named low share 0.27, not 12.6 (which used an unnamed
+      0.225); the handoff's low (the low cap of 0.4M H100e over the slowest fill, 0.4 / (12 x 0.30M) = 0.11, written 0.1) becomes
+      0.4 / (10.5 x 0.30M) = 0.13. That narrows the range on grade C evidence, which the rule does not carry (point 3 moves only an
+      unsupported central; the central 0.4 is the handoff's judgement); the high (3.4 quarters) is unchanged. Values unchanged.
+  fleet.logic.ai_use_share:
+    corrections: [B14_fabs-002.5, B14_fabs-003.5]
+    before: [0.05, 0.1, 0.33]
+    recomputed: unchanged
+    why: >-
+      recomputed (questions 71 and 72): the corrections regrade the CTS AI shares of CXMT's Hefei and Beijing fabs (0.03 | 0.09 |
+      0.17) from B to C (CTS's tables give scanner counts; the share is p.120's 9-17%, and the low 0.03 is nowhere in CTS) without
+      changing the numbers; the Q3 handoff's keep row cites them for the CXMT end of the parameter's range, which they do not break.
+      Values unchanged; the regrade reaches the parameter's grade (point 4).
+  west.nd_magnet.soften_full_q:
+    corrections: [P4S-035]
+    before: [6, 28, 60]
+    recomputed: unchanged
+    why: >-
+      recomputed (block MGR, 2026-11-02): the correction (P4S-035-q1) fixes the VAC press release's page reference and quote
+      (nameplate about 2,000 t a year, commercial output since fall 2025) without changing the date the row uses (eVAC Sumter at 7-8
+      quarters from announcement, with RMGR-010); the row is a judgement on its own evidence (6 | 28 | 60), which the corrected
+      text does not break. Values unchanged.
+  etch.rf_gen.dom_end_yr:
+    corrections: [P1A-010]
+    before: [2029, 2031, 2040]
+    recomputed: unchanged
+    why: >-
+      recomputed (block ETR, 2026-11-02): the correction restores P1A-010's notes (QAA, D-HC-46) with its values, quote and grade
+      unchanged; the row is ETR's widen-only judgement (2029 | 2031 | 2040: the observed domestic pace, about 2.7 points a year and flat
+      in 2025, RETR-016), which the restored notes do not touch. Values unchanged.
+  rc.clock.sub_full_q.magnet:
+    corrections: [P4S-035]
+    before: [6, 28, 60]
+    recomputed: unchanged
+    why: >-
+      (retaliation build S3, 2026-11-17) a verbatim copy of west.nd_magnet.soften_full_q's derivation (S3 audit fix G1); the decision
+      recorded for that row applies: the correction fixes the VAC press release's page reference and quote without changing the date
+      the row uses; values unchanged.
+  rc.clock.sub_full_q.magnet.loo_rb1:
+    corrections: [P4S-035]
+    before: [6, 28, 60]
+    recomputed: unchanged
+    why: >-
+      (retaliation build S5, 2026-11-17) the RB1 leave-one-out twin of rc.clock.sub_full_q.magnet (that row's derivation without RMGR-020; values unchanged); the decision
+      recorded for that row applies: the correction fixes the VAC press release's page reference and quote without changing the date
+      the row uses; values unchanged.
+  rc.clock.sub_full_q.optics_module:
+    corrections: [B10-007]
+    before: [8, 12, 20]
+    recomputed: unchanged
+    why: >-
+      (retaliation build S3, 2026-11-17) a verbatim copy of west.optics_module.soften_full_q's derivation, which already carries the
+      census rule's recomputation (4 | 8 | 12 -> 8 | 12 | 20, central unsupported; recorded under west.optics_module.soften_full_q);
+      the copy takes the corrected values, so nothing further moves.

@@ -1,0 +1,41 @@
+# R4 round-2 notes (WS4, gap items 3-10)
+
+Method: Chrome (DuckDuckGo HTML fetched in-page for search; document text from innerText/textContent; PDF text via pdf.js loaded from cdnjs in an eastmoney page). 22 candidates in `r4_candidates.jsonl` (W4R4-001..022; 20-F service text is 002-003, Dutch gov release 022). Helper files: `r4_lib.py` (writer), `r4_ucsb_data.txt` (UCSB series as transcribed). Search budget used: about 30 queries. Russian domains (.ru, hh.ru) are DNS-blocked from this browser; WebFetch is robots-blocked for hh.ru.
+
+## Results by gap-list item
+
+**Item 1 (FT corroboration; gap list 3). No independent source found.** Queries (EN and ZH, incl. Nikkei, DigiTimes, SCMP, 36Kr, 界面, 集微, 半导体行业观察) return only relays of the FT piece (Sohu, Sputnik, on.cc, FT Chinese, Tech in Asia, Biggo, chinastrategy.org). None names the third-party firms or subsystems beyond FT's "stages, lenses, alignment sensors", and none gives an overlay or yield number. Chinese commercial refurbishers exist (Dongguan i-micro, Qingdao Jiading, Shanghai Tyron, Shanghai Xinkuang for Nikon, BNE) but all advertise dry PAS 5500 / Nikon KrF/i-line only; Jiading's site has an invalid TLS certificate (not bypassed). FT Sept 2026 Huawei/SiCarrier piece is behind a barrier. Lead: FT Chinese edition ftchinese.com/story/001108489 (translation of the same FT story).
+
+**Item 2 (Russia; gap list 4).**
+- Trouw original: blocked by DPG consent/privacy gate (not clicked). Omroep Brabant relay opened (W4R4-018): ASML spokesperson says no machines, parts or maintenance services to Russia; no "breaks down after a year" sentence and no importer list there. techpulse.be: Cloudflare challenge (stopped).
+- Kommersant 2023-02-02 (doc/5799109, W4R4-019, WebFetch only): the re-tuning was Gosznak's account of Mikron responding to a surge of passport demand; "shortage of equipment spare parts, purchase extremely complicated by sanctions" comes from an anonymous supplier-side source. So the verifier lead should be read as a capacity response, not a degradation signal.
+- Mikron/NM-Tech lithography service job ads: not retrievable (hh.ru blocked). One related find: Moscow Photonics Center (Zelenograd, 2026-05-22) service-engineer ad via dreamjob.ru (WebFetch): fleet list includes "фотолитография (Litho)", no ASML/stepper wording. Not used.
+
+**Item 3/9 (Jinhua after 2018).**
+- Bloomberg 2018-11-25 opened (W4R4-014/015): ASML engineers were on site before the ban; "Even Dutch giant ASML ... pulled out within days, abandoning work on a second assembly line"; "ASML's defection is a serious blow because it makes the photo-lithography machines essential to wafer-making". This reinstates the exact phrase W4-055 could not find in SCMP; Electronics Weekly 2018-11-26 relays it.
+- Conflicting report: MIT Technology Review China, 2019-01-17 (W4R4-012/013): ASML told DT君 it would "support customers as normal within regulations" and had not withdrawn; US vendors left, "some non-US vendors" stayed; Jinhua kept the tools running without US-vendor staff.
+- Which scanners run Jinhua's 40k wpm line after 2018: NOT found. 36Kr/Huxiu/Toutiao 2026 features discuss etch/deposition domestication only. Pilot line at the ban was 5,000 usable 12-inch wafers/month.
+
+**Item 4 (EOTS; gap list 6). Confirmed (W4R4-001, grade A).** ASML 20-F FY2024 (R21.htm): "During 2023 we concluded the acquisition of EO Technical Solutions, LLC, which functions as a parts repair and rebuild services company." Goodwill EUR 33.0m is shared with Philips Engineering Solutions activities.
+
+**Item 5 (UCSB / university SPC; gap list 7). Obtained (W4R4-009..011).** The public Google Sheet behind the UCSB Stepper 3 wiki (PAS 5500/300 KrF, ASML quarterly PM): 168 usable runs, 2023-02-10 to 2026-09-29. Lot-to-lot SD of mean test-circle CD 25 nm (6.9% of 366 nm); within-wafer SD 14.6 nm; linear trend +6 nm/yr, not significant; step shifts of order 10% after interventions (2024-05-30 "first cal after optics upgrade": 416 nm, then 330-350 nm Jun-Sep 2024). Discrete event: alignment-laser fault, ~12-day data gap 6 to 18 Sep 2024 ("ASML is up now ... fixed alignment laser"). Gaps with no stated reason: 172 days (2023-05-18 to 2023-11-06), 35-44-day gaps several times. Use as a noise ceiling, not a drift rate: the monitor mixes wafer type (prime/reclaim), resist lot, operator errors (documented in notes), and the tool is a dry KrF stepper. Particle column holds images only, no counts. No university fab was found running an ASML/Nikon/Canon tool without a service contract with logged data. Cornell CNF / Stanford SNF pages were not opened this round (search engine rate-limited).
+
+**Item 6 (YMTC prospectus; gap list 8). Obtained (W4R4-004..008).** SSE STAR prospectus (申报稿, 2026-08-21, 303 pp.). Spares (备品备件): RMB 3.69bn (2023), 5.95bn (2024), 8.41bn (2025), 3.17bn (2026Q1) = 41%, 49%, 52%, 59% of raw-material purchases; top spares suppliers are traders from 2024; spare price index falls (2023=100: 116, 77, 72). Capacity utilisation 94.4%, 95.4%, 97.9%, 98.0% (2023 to 2026Q1). Write-downs of aged spares RMB 693m (2025) and 249m (2026Q1). Not in the prospectus: any split by tool class; any mention of ASML or of foreign OEM service after Oct 2022; suppliers are anonymised. Risk text is generic ("地缘政治摩擦风险"). The prospectus is the first official figure showing YMTC output near capacity three years after the US-person withdrawal, but lithography service was never cut, so it does not speak to unserviced scanners.
+
+**Item 7 (licence lapse; gap list 10). No evidence either way.** Searched: ASML 20-F FY2025 (whole text; no statement of lapsed or denied service licences; US-person-support limits are the only service-related text), ASML Q3-2026 call transcript (no mention), Dutch government releases of 2024-09-06 (case-by-case, "not an export ban") and 2025-01-15 (metrology/inspection from 1 Apr 2025; no servicing). Bloomberg 2024-08-29 original opened (W4R4-021) for the end-2024 expiry claim. Dutch parliamentary answers (rijksoverheid, 2024-10-04, Dassen/Volt, "exportvergunningen voor reserveonderdelen") exist as PDF at open.overheid.nl/documenten/4704f2d5-0021-4d5f-9227-5173aee37e04/file but I could only reach the questions document, not decode its text (CID fonts); the answers are on the rijksoverheid page linked from there (not read). Another agent was querying the Tweede Kamer open-data API in a shared tab; I did not duplicate that.
+
+**Item 8 (other fleets). Nothing with measured uptime/yield.** No usable source for Iran, North Korea, Venezuela, Qimonda or X-FAB post-OEM operation. Related government data: NIST Boulder service contracts (W4R4-016/020): EOTS (third party) USD 409,750 obligated for PAS 5500/80 periodic maintenance and emergency repair, 2020-2024; ASML US LLC USD 992,353 for 2024-2027 incl. an illumination-lift-column replacement.
+
+## Dead ends and blocked
+- Trouw (DPG consent gate; not clicked), techpulse.be (Cloudflare), FT 2026 Huawei piece (barrier), hh.ru (DNS + robots), abnews.ru, zelenograd.hh.ru (DNS), qdjiading.com (cert error), thesiliconandsteel Substack "DUV Countdown" (404).
+- open.overheid.nl Dassen PDF: only the questions document; text not decodable in-browser.
+- DDG HTML rate-limits after about 6 consecutive queries; pause 3 s between.
+
+## Items that change earlier verifier decisions
+1. W4-055 (rejected): the Bloomberg phrase "pulled out within days" is verbatim in the Bloomberg original (paywall banner but text in DOM). Suggest re-grade to C (Bloomberg, anonymous sources) and record the ASML counter-statement of 2019-01-17 (also C).
+2. W4-056 ("even European suppliers skipped town"): 2026 Chinese retrospective; contemporaneous 2019 reporting says some non-US vendors stayed and ASML claimed to support.
+3. W4-042: now has an A-grade primary (the prospectus) for the 40.99% to 58.99% figures; the trader/OEM supplier split is new.
+
+## Interview leads added
+- UCSB Nanofab (Demis D. John): which operations explain the Sept 2024 outage and the 2023 gap; how long ASML took; whether the "optics upgrade" of May 2024 changed the CD baseline.
+- YMTC IR / sponsor CITIC Securities: spare-parts split by tool class (SSE inquiry letter replies will follow the prospectus; watch sse.com.cn 审核问询函 for this).

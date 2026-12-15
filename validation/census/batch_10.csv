@@ -1,0 +1,944 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B11-005","read by a derivation","B11","","node.JP.magnet.upstream_china.hre","0.6|0.75|0.95","0.6","0.75","0.95","","2026-10-13","","","","B","","","T-794b854948","Reuters 2026-05-22 via StratNews (opened): 14 t/month Dy+Tb from China in 2024, none since Dec 2025; Lynas output 62 t in year to Jun 2026 (SMM opened, Reuters); Sojitz '30% of demand' (Argus, extract)","","","","","",""
+"B13b_subsystems-001.1","read by a derivation","B13b","scanner / light source: discharge chambers and gas (ArF excimer, master oscillator and power amplifier)","drift_q","0|0.01|0.04","0.0","0.01","0.04","1/quarter","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. Intervals: Cymer release 2017-06-21 via EE Journal (opened): 30 Bp = one service event every 7-8 months at high-volume fabs, 40 Bp with new chamber; Cymer 2020 release (snippet): about one year between scheduled maintenance on XLR 960ix; Gigaphoton SPIE abstract (snippet): chamber 60 to 80 Bpls","","","","","",""
+"B13b_subsystems-001.2","read by a derivation","B13b","scanner / light source: discharge chambers and gas (ArF excimer, master oscillator and power amplifier)","china_recal","0.5|0.8|0.95","0.5","0.8","0.95","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. Intervals: Cymer release 2017-06-21 via EE Journal (opened): 30 Bp = one service event every 7-8 months at high-volume fabs, 40 Bp with new chamber; Cymer 2020 release (snippet): about one year between scheduled maintenance on XLR 960ix; Gigaphoton SPIE abstract (snippet): chamber 60 to 80 Bpls","","","","","",""
+"B13c-012","read by a derivation","B13c","","svc.etch.rf.drift_q","0|0.01|0.04","0.0","0.01","0.04","share per quarter","2026-10-14","","","","C","","","T-10224bba4d","B13b (C)","","","","","",""
+"B13c-013","read by a derivation","B13c","","svc.etch.software.drift_q","0|0.01|0.03","0.0","0.01","0.03","share per quarter","2026-10-14","","","","C","","","T-10224bba4d","B13b (C)","","","","","",""
+"B13c-014","read by a derivation","B13c","","svc.tsv.profile.drift_q","0|0.02|0.06","0.0","0.02","0.06","share per quarter","2026-10-14","","","","C","","","T-10224bba4d","B13b (C)","","","","","",""
+"B13c-016","read by a derivation","B13c","","svc.hbm_other.process.drift_q","0|0.02|0.06","0.0","0.02","0.06","share per quarter","2026-10-14","","","","C","","","T-10224bba4d","B13b (C)","","","","","",""
+"B13c-017","read by a derivation","B13c","","svc.scanner.lens.recal","0.3|0.6|0.89","0.3","0.6","0.89","share","2026-10-14","","","","C","","","T-92f9e9aa89","B13b china_recal per row, re-weighted by Q1 central drifts","","","","","",""
+"B13c-023","read by a derivation","B13c","","svc.scanner.sensors.node_x","1.8|8.8|50.7","1.8","8.8","50.7","multiple","2026-10-14","","","","C","","","T-fe1a515d17","Q2 node_factor.csv, harmonic over level (focus) and alignment (overlay)","","","","","",""
+"B13c-028","read by a derivation","B13c","","svc.gate.coupling_q","0|0.25|1.25","0.0","0.25","1.25","per quarter","2026-10-14","","","","D","","W1-130;W1-191;W1-212","T-500d811d7f","Q1 bracket.md 1b: coupling adds U r t to the loop-dependent rows; U 0.3/0.5/1, r 0/0.02/0.05 (D); 0.01 t / 0.04 = 0.25 t central, 0.05 t / 0.04 = 1.25 t high","","","","","",""
+"B17-026","read by a derivation","B17","","ally.leakage.NL","0.05|0.4|0.95","0.05","0.4","0.95","share","2023-2026","","","","C","","","T-cbc9fcdf5a","This note section 4 (composite of rows below)","","","","","",""
+"B18-018","read by a derivation","B18","","service.local_takeover_lag_q","1|3|8","1.0","3.0","8.0","","2026-10-13","","","","C","","","","Own reasoning; Reuters explainer Apr 2024 (in B13): engineers 'could be rehired'; CXMT and YMTC after Oct 2022 (B5, B13)","","","","","",""
+"B19-014","read by a derivation","B19","","allyfold.NL.solo_relief_service","0|0.5|1.0","0.0","0.5","1.0","share","2023-2026","","","","C","","","T-e908f78b0c","B17 sec. 4c; Sjoerdsma 2026; B1 ambiguities 10 and 19","","","","","",""
+"B20-003","read by a derivation","B20","","smic.divert_q","0|0.6|2.5","0.0","0.6","2.5","","2023Q1-2025Q4","","","","C","","","T-37dfe2de47","CTS pp. 41-44 (opened): 'diversion in place' (SMIC's 12nm built as an extension of 14nm); CSIS, Allen, 2025-03-07 (opened via B14/B15); CTS Table 28 and footnote 48 (opened)","","","","","",""
+"B6-014","read by a derivation","B6","","mem.cap_b.ramp_q","6|12|24","6.0","12.0","24.0","","2026-10-12","","","","C","","","T-180eccb337","Judgement by analogy with HBM ramp (CXMT HBM2 to HBM3 in about 8-10 quarters)","","","","","",""
+"P1A-010","read by a derivation","pair1_china_tool_parts","Plasma RF power systems localization (China semi)","localization","<12 (2024); 恒运昌 6.1% of semi segment, 3.8% of total China plasma RF market","","","","% domestic","2024 (pub. 2025-10)","","","","B","","","S-269d321dfe","Jiemian IPO雷达 on 恒运昌 STAR prospectus (citing Frost & Sullivan)","https://m.jiemian.com/article/13524067.html","raw/sources/S-269d321dfe","","","",""
+"P1A-057","read by a derivation","pair1_china_tool_parts","RF generator failure mode and field replacement","other","High-power RF generators have 'undesirably low' MTBF because a single sub-module component fault shuts the unit; removing and replacing a failed generator is 'expensive, time-consuming and/or technically challenging'; good units often returned misdiagnosed","","","","qualitative","2015 (patent)","","","","C","","","S-a793a51d22","MKS patent US9214909B2 background","https://patents.google.com/patent/US9214909","raw/sources/S-a793a51d22","","","",""
+"P2S-001","read by a derivation","pair2_china_litho_materials","ASML DUVi installed base in Chinese-owned fabs","stock","~343 (report text: 'over 330'): ~270 NXT:1980i, ~22 NXT:2050i, 6 NXT:2100i, ~45 NXT:1970i-and-older","","","","immersion systems","2026Q1","","","","B","","","S-5cdfb0ec5e","CTS (Brown & Khan), The case for a China-wide ban on DUV immersion exports","https://techstatecraft.org/duv/","raw/sources/S-5cdfb0ec5e","","","",""
+"P2S-003","read by a derivation","pair2_china_litho_materials","China share of ASML DUVi shipments","share","26% (2022) -> 60-70% (2024Q1-2026Q1)","","","","% of ASML immersion units","2026Q1","","","","B","","","S-5cdfb0ec5e","CTS report","https://techstatecraft.org/duv/","raw/sources/S-5cdfb0ec5e","","","",""
+"P2S-021","read by a derivation","pair2_china_litho_materials","Domestic ArF light source","localization","Yuliangsheng's ArF laser: 6 kHz / 60 W, comparable to Cymer XLR 500i (2007). RSLaser (科益虹源) shipped a high-power excimer laser in 2018 (02 Project); 4 kHz prototype targeted 90/65nm","","","","spec","2026-09","","","","B","","","S-5cdfb0ec5e","CTS report; Tom's Hardware 2026-07-30","https://techstatecraft.org/duv/","raw/sources/S-5cdfb0ec5e","","","",""
+"P3S-001","read by a derivation","pair3_us_grid_power","Large power transformers (>100 MVA, HTS 8504.23.0080)","share","China = 2.2% of US import units (~50 of 2,268); Mexico 630, Brazil 343, Korea 323 units (57% of units together)","","","","% of units","2025","","","","B","","","S-74d3ed8836","NextMSC, US Transformer & Switchgear Prices/Lead Times (Census-derived)","https://www.nextmsc.com/industry-deep-dive/us-transformer-switchgear-prices-lead-times-2026","raw/sources/S-74d3ed8836","","","",""
+"P3S-026","read by a derivation","pair3_us_grid_power","Grain-oriented electrical steel (US imports)","share","High-grade GOES ~90% import reliance; 2024 US GOES imports 45% Korea, 41% Japan; core steel + copper ~50% of LPT cost","","","","%","2024","","","","B","","","S-74d3ed8836","NextMSC citing NLR LPT Supply Chain Gap Analysis (May 2026)","https://www.nextmsc.com/industry-deep-dive/us-transformer-switchgear-prices-lead-times-2026","raw/sources/S-74d3ed8836","","","",""
+"P3S-063","read by a derivation","pair3_us_grid_power","Safe-harbored BESS inventory (stock)","stock","Greenflash Infrastructure has safe-harbored >10 GWh of Li-ion storage (+1 GWh for near-term deployment, 2 GWh delivering Mar 2026); cell origin undisclosed","","","","GWh","Jan 8 2026","","","","B","","","S-e24734b120","Energy-Storage.news","https://www.energy-storage.news/?p=92933","raw/sources/S-e24734b120","","","",""
+"P4A-017","read by a derivation","pair4_us_minerals_components","Indium (US)","flow","US refined indium consumption ~220 t/yr (2024-25); China ~69% of world refinery output (760 of 1,100 t) but only 12% of US imports 2021-24 (Korea 25%, Japan 22%, Canada 11%); China unwrought indium exports -72% YoY Sep-24 to Sep-25 without a metal control","","","","t/yr","2025e","","","","A","","","S-54c37e0e15","USGS Mineral Commodity Summaries 2026: Indium","https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-indium.pdf","raw/sources/S-54c37e0e15","","","",""
+"P4A-018","read by a derivation","pair4_us_minerals_components","InP substrates for DC optics (cross-ref)","natural_experiment","AXT's China subsidiary Tongmei got no export permits until Jun 2025 and still none to US; six-inch InP wafer prices +250% since Feb-2025 control; JX Advanced Metals ¥120bn program to expand InP capacity 7-10x","","","","various","2026-09","","","","B","","","T-c7667ad995","Quinn Ennis, 'China, the FCC, and the Logic of Transceivers' (ChinaTalk) - _shared/transceivers_piece.pdf","_shared/transceivers_piece.pdf","","","","",""
+"Q3-D-025","cited by a handoff proposal","Q3","product_mix / FOREIGN_MICRON","Micron: HBM3E consumes 3x the silicon of DDR5 per bit; trade ratio expected to rise with HBM4 and exceed 4:1 with HBM4E; HBM ramp and its trade ratio 'constraining non-HBM DRAM supply'","3","3.0","3.0","4.0","wafer-trade ratio (wafer area per bit, HBM : DDR5)","2025-03-20","As noted before, HBM3E consumes three times the amount of silicon compared to D5 to produce the same number of bits. Looking ahead, we expect the trade ratio to increase with HBM4 and then again with HBM4E when we expect it to exceed 4-to-1.","same","prepared remarks, DRAM section","C","","","S-7339736991","Micron Technology (MU) Q2 2025 Earnings Call Transcript","https://www.fool.com/earnings/call-transcripts/2025/03/20/micron-technology-mu-q2-2025-earnings-call-transcr/","raw/sources/S-7339736991","build/source_text/S-7339736991-b9b7f2f8aa-v3.txt","exact","archived source (live capture)","D technology transitions provide a significant increase in overall bit output.   Sustained NAND industry supply demand balance can result from increasing the time between node transitions, along with sustained reductions in NAND industry capex and wafer capacity. NAND industry wafer capacity underutilization can help to improve the near-term dynamics in the NAND market. We expect Micron's supply growth in calendar 2025 to be lower than industry demand growth for both DRAM and NAND. We expect our inventory days to decline as we move through calendar 2025.   We expect to maintain our bit share in DRAM and NAND in calendar 2025. In DRAM, we expect a strong ramp of HBM throughout calendar 2025. As noted before, HBM3E consumes three times the amount of silicon compared to D5 to produce the same number of bits. Looking ahead, we expect the trade ratio to increase with HBM4 and then again with HBM4E when we expect it to exceed 4-to-1.   The sustained and significant increase in silicon intensity for the foreseeable future contributes to tightness for industry leading-edge node supply and constraints capacity for non-HBM products. In NAND, we continue to underutilize our fabs, and our wafer output is down mid-teens percentage from prior levels. We plan to reuse a portion of our underutilized NAND equipment to support capital-efficient conversions to leading-edge nodes. This strategy results in over 10% structural reduction of NAND wafer capacity exiting fiscal 2025 compared to levels exiting fiscal 2024.   We will continue to prudently manage our NAND supply, including the levels of our capital investment, the pace of ram"
+"Q3-D-049","cited by a handoff keep row","Q3","parts / all_tools","Usable-fraction evidence for secondary-market parts (qualitative): dealer says 'a large percentage' of parts sold online do not work or do not fit; used-tool trade ~10% of WFE (~$3bn in 2014); fabs run tools >15 years on spares","qualitative; used tools ~10% of WFE","","","","","2014-09","There are a large percentage of parts that are sold on the Internet today that don't work or don't fit.","","sections 'Avoiding a nightmare', 'Other sources'","C","","","S-9760012cf8","Navigating The Used Equipment Market (Semiconductor Engineering, Mark LaPedus)","https://semiengineering.com/navigating-the-used-equipment-market/","raw/sources/S-9760012cf8","build/source_text/S-9760012cf8-66d6e7a21e-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Navigating The Used Equipment Market 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+     
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ Submit 
+   Subscribe 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ Systems & Design 
+ Low Power - High Performance 
+ Manufacturing, Packaging & Materials 
+ Test, Measurement & Analytics 
+ Auto, Security and AI 
+ 
+ 
+ 
+ 
+ Special Reports 
+ 
+ Business & Startups 
+ Jobs 
+ Knowledge Center 
+ Technical Papers  
+ 
+ Home ';
+				 AI/ML/DL Architectures Automotive/ Aerospace Communication/Data Movement Design & Verification Lithography Manufacturing Materials Memory Optoelectronics / Photonics Packaging Power & Performance Quantum Security Test, Measurement, Analytics tech papers Transistors Z-End Applications 
+ 
+ 
+ Events & Webinars  
+ 
+ Events 
+ Webinars 
+ 
+ 
+ 
+ Videos & Research  
+ 
+ Videos 
+ Industry Research 
+ 
+ 
+ 
+ 
+ Newsletters & Store  
+ 
+ Newsletters 
+ Store 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ MENU  
+ 
+ Home 
+ Special Reports 
+ Systems & Design 
+ Low Power-High Performance 
+ Manufacturing, Packaging & Materials 
+ Test, Measurement & Analytics 
+ Auto, Security and AI 
+ Knowledge Center 
+ Videos 
+ Startup Corner 
+ Business & Startups 
+ Jobs 
+ Technical Papers  
+ Events 
+ Webinars 
+ Industry Research 
+ Newsletters  
+ Store  
+ Special Reports 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ "
+"Q3-D-082","cited by a handoff proposal","Q3","product_mix / FOREIGN_UMC","UMC management on 28 Jul 2021 (2Q21 call): asked whether idle 45nm capacity could be converted to 28nm, answered that all nodes were 'fully loaded', 'no vacancy in the fab', 'all nodes are running over 100%'; capacity growth in 2021 came from 'debottleneck type of capacity increase for selected sets' (2021 capex US$2.3bn); older 8-inch and 12-inch nodes face ROI challenges for new capacity.","qualitative: no idle pool to convert; capacity +3.2% over 4 quarters by debottlenecking (D1-113)","","","","","2021-07-28","By this time, there is no vacancy in the fab. In fact, all nodes are running over 100%.","same","Q&A, answer to Citigroup question on 45nm","C","","","S-cbc84e6507","UMC 2Q21 earnings call transcript (Motley Fool)","https://www.fool.com/earnings/call-transcripts/2021/07/28/united-microelectronics-corporation-umc-q2-2021-ea/","raw/sources/S-cbc84e6507","build/source_text/S-cbc84e6507-337f8715a1-v3.txt","exact","archived source (live capture)"," Hi, good afternoon. Thanks for taking my question. Now your 28-nanometer is the biggest node in revenue. I would like to know how about the -- does that 28-nanometer is contributed to the upside to your total profit? And also for your 45-nanometer, the revenue actually continued declining from 3Q last year. And is there any empathy or idle capacity for 45-nanometer? Or are you convert this 45-nanometer capacity to 28-nanometer or others? That's my first question. Jason S. Wang  --  Co-President & Representative Director Yes. All our nodes are actually fully loaded. And keeping a different mix of wafer out in different quarters, you will see some variables in the mix of the technology node. By this time, there is no vacancy in the fab. In fact, all nodes are running over 100%. The question about the 28 expansion going forward for the -- to the gross margin. And our unique 28 logic and specialty technology offering will enhance the customers' competitiveness. As a result, as in the customer's reliance on our 28 capacity is in great demand. This competitiveness will allow us to enjoy a healthier EBITDA margin in the longer term. In the longer term, we actually expect the 28-nanometer capacity expansion will play as a catalyst to further drive our gross margin expansion. Roland Shu  --  Citigroup Inc -- Analyst Understood. So even for your 3Q gross margin guidance, mid-30 percentage points, did also have a big contribution from 28-nanometer? Jason S. Wang  --  Co-Pr"
+"Q4-2-043","cited by a handoff proposal","Q4","cluster_size / all-domestic accelerators (model not stated) / domestic","Four all-domestic wan-ka (万卡, ~10,000-card) intelligent computing clusters in Beijing-Tianjin-Hebei, Yangtze River Delta and Greater Bay Area; 'own + access' intelligent compute total over 118.8 EFLOPS (mid-Sept 2026); first single-pool 10k-card liquid-cooled cluster at Shanghai Lingang opened 2024-03-22","4","4.0","4.0","","clusters of ~10k cards each (count; card total not stated)","2026-09-16","目前，中国电信在算力供给方面，持续加大智能算力建设，在京津冀、长三角、粤港澳等区域打造四个全国产化万卡智算集群，在300余个重点城市部署行业算力节点，“自有+接入”智算总规模超118.8EFLOPS。","China Telecom has built four fully domestic 10k-card clusters in Beijing-Tianjin-Hebei, Yangtze River Delta and Greater Bay Area, and deploys industry compute nodes in 300+ key cities; 'own + access' intelligent compute exceeds 118.8 EFLOPS.","paragraph 3","C","4 clusters x ~10,000 = ~40,000 cards in the named wan-ka clusters; 118.8 EFLOPS total vs 43 EFLOPS 'own' in H1 2025 (R2-015): the 'own+access' figure is bigger than own. If 40,000 cards at ~0.3 PFLOPS FP16 (910B-class) = ~12 EFLOPS, i.e. ~10% of the total scale sits in the four wan-ka clusters; remainder in 300+ city nodes (derived, C).","","S-162e938af8","总投资约21.8亿元：中国电信临港信息园启动新一轮工程可研招标 (C114)","https://www.c114.com.cn/news/117/a1317680.html","raw/sources/S-162e938af8","build/source_text/S-162e938af8-32040d21d4-v3.txt","exact","archived source (live capture)","     公众号矩阵 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 投稿  |
+                             举报 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 量子大观 
+ 
+ 
+ 
+ 通信人家园 
+ 
+ 
+ 
+ C114通信网 
+ 
+ 
+ 
+ 光通信观察 
+ 
+ 
+ 
+ DVBCN中广5G 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 资讯 
+ 
+ 
+ 
+ 
+ 
+ 视频 
+ 6G 
+ 光通信 
+ 物联网 
+ 量子通信 
+ 卫星互联网 
+ 数智低空 
+ Cloud&AI 
+ 政策 
+ 运营商 
+ 设备商 
+ 终端 
+ 财经 
+ 市场 
+ 会展 
+ 直播 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2026/9/16 10:50 
+ 总投资约21.8亿元：中国电信临港信息园启动新一轮工程可研招标 
+ C114通信网  水易 
+ 
+ 
+ 
+ 
+ 
+ 
+ 0 
+ 
+ 
+ 
+ 0 
+ 
+ 
+ 
+ 
+ 
+ 
+ C114讯 9月16日消息（水易）来自 中国电信 阳光采购网消息，中国电信临港信息园区2026-2027年可研编制服务框架可研编制集中 招标 项目正式启动。项目招标人为临港算力（上海）科技有限公司，是中国电信全资控股公司。 公告显示，本项目招标内容为临港公司2026-2027年第一批工程项目建设背景、现状需求分析、建设方案、工程建设进度、投资估算等的可研编制。 本项目为总投资估算218000万元，预估可研编制费用为309.6万元。 据了解，早在2024年3月22日，中国电信天翼云在上海临港智算园区投建的全国首个国产单池万卡液冷算力集群正式启用。 目前，中国电信在算力供给方面，持续加大智能算力建设，在京津冀、长三角、粤港澳等区域打造四个全国产化万卡智算集群，在300余个重点城市部署行业算力节点，“自有+接入”智算总规模超118.8EFLOPS。 2026中国算力大会期间，中国电信总经理刘桂清表示，一是深化算电协同。加强算力与电力产业在规划、建设、运营方面深度 融合 ，联合推动绿电直供、源网荷储等新型供电模式应用，实现多样化清洁能源高效供给。 二是加快算力互联互通。协同攻关异构算力接入、全域 监测 、跨域调度、算网融合等关键技术，共建统一算力标识与计量交易体系，有力服务全国算力的高效调度与协同发展。 三是提升国产算力效能。联合产业链上下游，加快国产算力与模型的深度适配，构建Token生产与分发的全栈优化能力，持续提升Token产出效能。   
+ 
+ 
+ 版权说明：C114刊载的内容，凡注明来源为“C114通信网”或“C114原创”皆属C114版权所有，未经允许禁止转载、摘编，违者必究。对于经过授权可以转载我方内容的单位，也必须保持转载文章、图像、音视频的完整性，并完整标注作者信息和本站来源。编译类文章仅出于传递更多信息之目的，不代表证实其描述或赞同其观点；翻译质量问题 请指正 。 
+ 
+ 
+ 
+ 给作者点赞 
+ 
+ 0 
+                                        VS
+                                         0 
+ 
+ 写得不太好 
+ 
+ 
+ 
+ 
+ 
+ 
+ 总投资约21.8亿元：中国电信临港信息园启动新一轮工程可研招标 
+ 
+ 
+ 
+ 
+ 
+ 
+ 相关链接 
+ 
+ 中国电信 招标 融合 监测 
+ 
+ 
+ 
+ 中国电信副总经理李云庄：AI重塑运营商转型新范式 C114通信网  09:37 109亿元，18家入围：中国电信室外光缆集采结果出炉"
+"Q5-R1-017","cited by a handoff keep row; cited by a handoff proposal","Q5","fold depth / E11","H200 deliveries to China stalled after Trump-Xi Beijing summit despite licences for 10 approved buyers; controls not on summit agenda (Greer)","10","","10.0","","approved buyers","2026-05-15","Trump's Beijing summit with Xi Jinping closed without a chip-export breakthrough, leaving Nvidia's H200 deliveries to China stalled despite licenses for 10 approved buyers.","","","C","","","S-e9c74f6180","Nvidia H200 Deliveries to China Remain Stalled After Trump-Xi Summit (Implicator.ai, 15 May 2026)","https://www.implicator.ai/nvidia-h200-deliveries-to-china-remain-stalled-after-trump-xi-summit/","raw/sources/S-e9c74f6180","","not checkable","none",""
+"Q5-R2-029","cited by a handoff proposal","Q5","legal: licensing policy / HSUB","Servicing at key facilities: licence required, no licensing policy stated","licence requirement only","","","","","2026-04-22","(B) require a license for all servicing of any applicable item located in any key semiconductor manufacturing facility, including by clarifying the application of section 764.2 or General Prohibition 10 of section 736.2 of the Export Administration Regulations; and","","sec. 3(f)(3)(B)","A","","","S-09bbdbd1cd","Amendment in the Nature of a Substitute to H.R. 8170 (Baumgartner), stamp 20 Apr 2026, as amended by Amendment no. 1 (stamp 21 Apr 2026)","https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf ; https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8170-B001322-Amdt-1.pdf","raw/sources/S-09bbdbd1cd","build/source_text/S-09bbdbd1cd-e47ef04c8f-v3.txt","fuzzy","archived source (live capture)","rols directly, or indi-15
+rectly, such as by restricting the end-uses of es-16
+sential components of such equipment that are 17
+already subject to United States jurisdiction, 18
+removing existing license exemptions for key 19
+chokepoint semiconductor manufacturing equip-20
+ment and components for allied supplier coun-21
+tries in the Export Administration Regulations, 22
+clarifying the application of section 764.2 or 23
+General Prohibition 10 of section 736.2 of the 24
+VerDate Nov 24 2008 08:59 Apr 20, 2026 Jkt 000000 PO 00000 Frm 00009 Fmt 6652 Sfmt 6201 C:\USERS\MSJOYNER\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\H8170_AN
+April 20, 2026 (8:58 a.m.)
+G:\CMTE\FA\19\H8170_ANS.XML
+g:\V\H\042026\H042026.005.xml           (1054902|6)
+10 
+Export Administration Regulations, or other 1
+methods; 2
+(B) require a license for all servicing of 3
+any applicable item located in any key semicon-4
+ductor manufacturing facility, including by 5
+clarifying the application of section 764.2 or 6
+General Prohibition 10 of section 736.2 of the 7
+Export Administration Regulations; and 8
+(C) establish jurisdiction over, and apply 9
+end-user or end-use controls prohibiting, the ex-10
+port or re-export from countries identified by 11
+the covered agency heads under paragraph 12
+(2)(B) and countries of concern of all applicable 13
+items to any key semiconductor manufacturing 14
+facility. 15
+(g) N ATIONAL SECURITY WAIVER.—The Secretary 16
+may grant a one-time waiver to extend the 240-day dead-17
+line under subsection (f)(2) by not more than 60 days, 18
+if the Secretary, with concurrence of the Secretary of 19
+State, the Secretary of Defense, and the Secretary of En-20"
+"Q5-R2-030","cited by a handoff proposal","Q5","legal: licensing policy / HSUB","Countrywide controls: presumption of denial for export; BARE licence requirement for servicing; foreign-owned pre-existing manufacturing facility carve-out","licence requirement (servicing); presumption of denial (export)","","","","","2026-04-22","The term ``countrywide controls'' means licensing requirements and a policy of presumption of denial for the export, reexport, or in-country transfer, and licensing requirements for servicing, of all specified items to any destination within any country of concern, excluding exports where the destination is a manufacturing facility that existed as of the date of the enactment of this Act and remains owned and operated by a company headquartered, and having an ultimate parent headquartered, outside of any country of concern.","","sec. 6(6)","A","","","S-09bbdbd1cd","Amendment in the Nature of a Substitute to H.R. 8170 (Baumgartner), stamp 20 Apr 2026, as amended by Amendment no. 1 (stamp 21 Apr 2026)","https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf ; https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8170-B001322-Amdt-1.pdf","raw/sources/S-09bbdbd1cd","build/source_text/S-09bbdbd1cd-e47ef04c8f-v3.txt","fuzzy","archived source (live capture)","a, includ-16
+ing the Hong Kong and Macau Special Admin-17
+istrative Regions; 18
+(B) the Islamic Republic of Iran; 19
+(C) the Democratic People’s Republic of 20
+Korea; 21
+(D) the Russian Federation; and 22
+(E) any other foreign country listed in the 23
+Country Group D:5 under Supplement No. 1 to 24
+part 740 of the Export Administration Regula-25
+VerDate Nov 24 2008 08:59 Apr 20, 2026 Jkt 000000 PO 00000 Frm 00017 Fmt 6652 Sfmt 6201 C:\USERS\MSJOYNER\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\H8170_AN
+April 20, 2026 (8:58 a.m.)
+G:\CMTE\FA\19\H8170_ANS.XML
+g:\V\H\042026\H042026.005.xml           (1054902|6)
+18 
+tions, as published on January 1, 2026, that is 1
+designated by the Secretary of State as a coun-2
+try of concern for purposes of this section and 3
+for which notice of such designation has been 4
+published in the Federal Register. 5
+(6) C OUNTRYWIDE CONTROLS .—The term 6
+‘‘countrywide controls’’ means licensing require-7
+ments and a policy of presumption of denial for the 8
+export, reexport, or in-country transfer, and licens-9
+ing requirements for servicing, of all specified items 10
+to any destination within any country of concern, ex-11
+cluding exports where the destination is a manufac-12
+turing facility that existed as of the date of the en-13
+actment of this Act and remains owned and operated 14
+by a company headquartered, and having an ulti-15
+mate parent headquartered, outside of any country 16
+of concern. 17
+(7) COVERED AGENCY HEADS .—The term ‘‘cov-18
+ered agency heads’’ means the Under Secretary of 19
+Commerce for Industry and Security and the Sec-20
+retary of State, in coordination with the Secretary of 21
+Energy and the Secretary of Defense, or their des-22
+ignees. 23
+VerDate Nov 24 2008 08:59 Apr 20, 2026 Jkt 000000 PO 00000 Frm 00018 Fmt 6652 Sfmt 6201 C:\USERS\MSJOYNER\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\H8170_AN
+April 20, 2026 (8:58 a.m.)
+G:\CMTE\FA\19\H8170_ANS.XML"
+"Q5-R2-031","cited by a handoff proposal","Q5","legal: waiver / HSUB","One-time waiver of the 240-day certification deadline, max 60 days; as amended the Secretary of Commerce alone (concurrence of State, Defense, Energy struck)","max 60 days","","","","","2026-04-22","The Secretary may grant a one-time waiver to extend the 240-day deadline under subsection (f)(2) by not more than 60 days, if the Secretary, with concurrence of the Secretary of State, the Secretary of Defense, and the Secretary of Energy, jointly-- (1) determine and certify to the appropriate congressional committees that-- (A) the extension is in the national security interest of the United States","","sec. 3(g) as amended by Amdt 1","A","","","S-09bbdbd1cd","Amendment in the Nature of a Substitute to H.R. 8170 (Baumgartner), stamp 20 Apr 2026, as amended by Amendment no. 1 (stamp 21 Apr 2026)","https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf ; https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8170-B001322-Amdt-1.pdf","raw/sources/S-09bbdbd1cd","build/source_text/S-09bbdbd1cd-e47ef04c8f-v3.txt","fuzzy","archived source (live capture)","pril 20, 2026 (8:58 a.m.)
+G:\CMTE\FA\19\H8170_ANS.XML
+g:\V\H\042026\H042026.005.xml           (1054902|6)
+10 
+Export Administration Regulations, or other 1
+methods; 2
+(B) require a license for all servicing of 3
+any applicable item located in any key semicon-4
+ductor manufacturing facility, including by 5
+clarifying the application of section 764.2 or 6
+General Prohibition 10 of section 736.2 of the 7
+Export Administration Regulations; and 8
+(C) establish jurisdiction over, and apply 9
+end-user or end-use controls prohibiting, the ex-10
+port or re-export from countries identified by 11
+the covered agency heads under paragraph 12
+(2)(B) and countries of concern of all applicable 13
+items to any key semiconductor manufacturing 14
+facility. 15
+(g) N ATIONAL SECURITY WAIVER.—The Secretary 16
+may grant a one-time waiver to extend the 240-day dead-17
+line under subsection (f)(2) by not more than 60 days, 18
+if the Secretary, with concurrence of the Secretary of 19
+State, the Secretary of Defense, and the Secretary of En-20
+ergy, jointly— 21
+(1) determine and certify to the appropriate 22
+congressional committees that— 23
+(A) the extension is in the national secu-24
+rity interest of the United States, despite the 25
+VerDate Nov 24 2008 08:59 Apr 20, 2026 Jkt 000000 PO 00000 Frm 00010 Fmt 6652 Sfmt 6201 C:\USERS\MSJOYNER\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\H8170_AN
+April 20, 2026 (8:58 a.m.)
+G:\CMTE\FA\19\H8170_ANS.XML
+g:\V\H\042026\H042026.005.xml           (1054902|6)
+11 
+risk that countries of concern may take advan-1
+tage of the delay to further stockpile key 2
+chokepoint semiconductor manufacturing equip-3
+ment; and 4
+(B) the governments of an allied supplier 5
+country or countries are taking concrete, 6
+verifiable steps, pursuant to their domestic laws 7
+and regulat"
+"Q5-R2-032","cited by a handoff proposal","Q5","legal: waiver / HSUB","Waiver prohibition: waiver may not result in allied controls lacking the same practical effect, or harm US companies' technology leadership relative to allied-country companies","prohibition","","","","","2026-04-22","The Secretary may not exercise the waiver authority under subsection (g) in a manner that would result in or allow allied suppler countries' controls or licensing policies to not have the same practical effect as United States controls or in a manner that would harm the technology leadership of United States companies in relation to companies from allied supplier countries.","","sec. 3(h)","A","","","S-09bbdbd1cd","Amendment in the Nature of a Substitute to H.R. 8170 (Baumgartner), stamp 20 Apr 2026, as amended by Amendment no. 1 (stamp 21 Apr 2026)","https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf ; https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8170-B001322-Amdt-1.pdf","raw/sources/S-09bbdbd1cd","build/source_text/S-09bbdbd1cd-e47ef04c8f-v3.txt","mismatch","archived source (live capture)","he 10
+controls that would otherwise be imposed under 11
+subsection (f)(3); and 12
+(2) submit to the appropriate congressional 13
+committees a report describing— 14
+(A) the details justifying the national secu-15
+rity interest determination and progress that is 16
+intended to be achieved by the extension; and 17
+(B) the concrete and verifiable interim 18
+steps the covered agency heads have taken to 19
+prevent stockpiling of key chokepoint semicon-20
+ductor manufacturing equipment by countries 21
+of concern. 22
+(h) W AIVER PROHIBITION.—The Secretary may not 23
+exercise the waiver authority under subsection (g) in a 24
+manner that would result in or allow allied suppler coun-25
+VerDate Nov 24 2008 08:59 Apr 20, 2026 Jkt 000000 PO 00000 Frm 00011 Fmt 6652 Sfmt 6201 C:\USERS\MSJOYNER\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\H8170_AN
+April 20, 2026 (8:58 a.m.)
+G:\CMTE\FA\19\H8170_ANS.XML
+g:\V\H\042026\H042026.005.xml           (1054902|6)
+12 
+tries’ controls or licensing policies to not have the same 1
+practical effect as United States controls or in a manner 2
+that would harm the technology leadership of United 3
+States companies in relation to companies from allied sup-4
+plier countries. 5
+(i) REPORT.—Not later than 180 days after the date 6
+of the enactment of this Act, and annually thereafter, the 7
+covered agency heads shall submit to the appropriate con-8
+gressional committees a report that includes— 9
+(1) a list of all key chokepoint semiconductor 10
+manufacturing equipment; 11
+(2) a list of all key semiconductor manufac-12
+turing facilities and all entities that own or operate 13
+any key semiconductor manufacturing facility; 14
+(3) the scope of the controls described in sub-15
+section (b)(1) imposed by the United States and al-16
+lied suppli"
+"Q5-R2-035","cited by a handoff keep row","Q5","legal: congressional / HSUB","Termination/modification of US controls on an ally's items only after notifying committees with evidence and monitoring mechanisms; reimposition within 60 days if licensing practice weakens","notification required","","","","","2026-04-22","the covered agency heads may, upon notifying the appropriate congressional committees of such determination, including with such notification the evidence supporting the determination and details on the mechanisms for ensuring ongoing monitoring to ensure sufficient ability to exercise the reimposition actions described in paragraph (2), terminate or modify any United States control imposed under subsection (f)(3) for items exported from that allied supplier country.","","sec. 3(k)(1)-(2)","A","","","S-09bbdbd1cd","Amendment in the Nature of a Substitute to H.R. 8170 (Baumgartner), stamp 20 Apr 2026, as amended by Amendment no. 1 (stamp 21 Apr 2026)","https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf ; https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8170-B001322-Amdt-1.pdf","raw/sources/S-09bbdbd1cd","build/source_text/S-09bbdbd1cd-e47ef04c8f-v3.txt","fuzzy","archived source (live capture)"," in allied supplier countries and in countries 20
+of concern describing the controls issued pursuant to sub-21
+section (f)(3), the legal obligations imposed by the controls 22
+described, and the penalties described in section 1760 of 23
+the Export Control Reform Act of 2018 (50 U.S.C. 4819) 24
+for potential violation of the controls. 25
+VerDate Nov 24 2008 08:59 Apr 20, 2026 Jkt 000000 PO 00000 Frm 00013 Fmt 6652 Sfmt 6201 C:\USERS\MSJOYNER\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\H8170_AN
+April 20, 2026 (8:58 a.m.)
+G:\CMTE\FA\19\H8170_ANS.XML
+g:\V\H\042026\H042026.005.xml           (1054902|6)
+14 
+(k) TERMINATION AND REIMPOSITION OF CONTROLS 1
+UPON ALLIED ACTION.— 2
+(1) T ERMINATION OR MODIFICATION .—If the 3
+covered agency heads determine that an allied sup-4
+plier country has implemented all the controls in 5
+(f)(2)(A)(i) and (ii), the covered agency heads may, 6
+upon notifying the appropriate congressional com-7
+mittees of such determination, including with such 8
+notification the evidence supporting the determina-9
+tion and details on the mechanisms for ensuring on-10
+going monitoring to ensure sufficient ability to exer-11
+cise the reimposition actions described in paragraph 12
+(2), terminate or modify any United States control 13
+imposed under subsection (f)(3) for items exported 14
+from that allied supplier country. 15
+(2) R EIMPOSITION.—If, after terminating or 16
+modifying a control under paragraph (1), the cov-17
+ered agency heads determine that the allied supplier 18
+country has materially weakened, including through 19
+licensing administration policies or practices, sus-20
+pended, or revoked the control or respective licensing 21
+policy of presumption of denial that justified the ter-22
+mination or modification under paragraph (1), the 23
+covered agency heads shall, not later than 60 days 24
+after making such determination—"
+"Q5-R2-036","cited by a handoff proposal","Q5","legal: enforcement / HSUB","Judicial review/APA: ECRA sec. 1762 applies, so no APA review","APA exempt","","","","","2026-04-22","The provisions of section 1762 of the Export Control Reform Act of 2018 (50 U.S.C. 4821) shall apply to this section in the same manner and to the same extent as such provisions apply to the Export Control Reform Act of 2018.","","sec. 3(l)","A","","","S-09bbdbd1cd","Amendment in the Nature of a Substitute to H.R. 8170 (Baumgartner), stamp 20 Apr 2026, as amended by Amendment no. 1 (stamp 21 Apr 2026)","https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf ; https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8170-B001322-Amdt-1.pdf","raw/sources/S-09bbdbd1cd","build/source_text/S-09bbdbd1cd-e47ef04c8f-v3.txt","fuzzy","archived source (live capture)","
+licensing administration policies or practices, sus-20
+pended, or revoked the control or respective licensing 21
+policy of presumption of denial that justified the ter-22
+mination or modification under paragraph (1), the 23
+covered agency heads shall, not later than 60 days 24
+after making such determination— 25
+VerDate Nov 24 2008 08:59 Apr 20, 2026 Jkt 000000 PO 00000 Frm 00014 Fmt 6652 Sfmt 6201 C:\USERS\MSJOYNER\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\H8170_AN
+April 20, 2026 (8:58 a.m.)
+G:\CMTE\FA\19\H8170_ANS.XML
+g:\V\H\042026\H042026.005.xml           (1054902|6)
+15 
+(A) notify the appropriate congressional 1
+committees of such determination; and 2
+(B) reimpose the United States control 3
+under subsection (f)(2) that was terminated or 4
+modified under paragraph (1). 5
+(l) ADMINISTRATIVE PROCEDURE ACT RULEMAKING 6
+AND JUDICIAL REVIEW.—The provisions of section 1762 7
+of the Export Control Reform Act of 2018 (50 U.S.C. 8
+4821) shall apply to this section in the same manner and 9
+to the same extent as such provisions apply to the Export 10
+Control Reform Act of 2018. 11
+SEC. 4. RULES OF CONSTRUCTION. 12
+Nothing in this Act may be construed to direct the 13
+covered agency heads to enact unilateral controls or licens-14
+ing policies in which any allied supplier country’s controls 15
+or licensing policies do not have the same practical effect 16
+as United States controls. 17
+SEC. 5. SUNSET. 18
+(a) EXPIRATION.—This Act shall cease to have effect 19
+beginning on the date that is five years after the date of 20
+the enactment of this Act. 21
+(b) C ONTINUATION OF PRIOR OBLIGATIONS.—The 22
+expiratio"
+"Q5-R2-038","cited by a handoff proposal","Q5","legal: other / HSUB","Sunset: the Act ceases to have effect five years after enactment; pending actions and obligations preserved","5 years (1826 days)","","","","","2026-04-22","This Act shall cease to have effect beginning on the date that is five years after the date of the enactment of this Act. (b) CONTINUATION OF PRIOR OBLIGATIONS.--The expiration of this Act under subsection (a) shall not affect any action, proceeding, or obligation that was commenced or incurred prior to such expiration.","","sec. 5(a)-(b)","A","","","S-09bbdbd1cd","Amendment in the Nature of a Substitute to H.R. 8170 (Baumgartner), stamp 20 Apr 2026, as amended by Amendment no. 1 (stamp 21 Apr 2026)","https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf ; https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8170-B001322-Amdt-1.pdf","raw/sources/S-09bbdbd1cd","build/source_text/S-09bbdbd1cd-e47ef04c8f-v3.txt","fuzzy","archived source (live capture)","fy the appropriate congressional 1
+committees of such determination; and 2
+(B) reimpose the United States control 3
+under subsection (f)(2) that was terminated or 4
+modified under paragraph (1). 5
+(l) ADMINISTRATIVE PROCEDURE ACT RULEMAKING 6
+AND JUDICIAL REVIEW.—The provisions of section 1762 7
+of the Export Control Reform Act of 2018 (50 U.S.C. 8
+4821) shall apply to this section in the same manner and 9
+to the same extent as such provisions apply to the Export 10
+Control Reform Act of 2018. 11
+SEC. 4. RULES OF CONSTRUCTION. 12
+Nothing in this Act may be construed to direct the 13
+covered agency heads to enact unilateral controls or licens-14
+ing policies in which any allied supplier country’s controls 15
+or licensing policies do not have the same practical effect 16
+as United States controls. 17
+SEC. 5. SUNSET. 18
+(a) EXPIRATION.—This Act shall cease to have effect 19
+beginning on the date that is five years after the date of 20
+the enactment of this Act. 21
+(b) C ONTINUATION OF PRIOR OBLIGATIONS.—The 22
+expiration of this Act under subsection (a) shall not affect 23
+any action, proceeding, or obligation that was commenced 24
+or incurred prior to such expiration. 25
+VerDate Nov 24 2008 08:59 Apr 20, 2026 Jkt 000000 PO 00000 Frm 00015 Fmt 6652 Sfmt 6201 C:\USERS\MSJOYNER\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\H8170_AN
+April 20, 2026 (8:58 a.m.)
+G:\CMTE\FA\19\H8170_ANS.XML
+g:\V\H\042026\H042026.005.xml           (1054902|6)
+16 
+SEC. 6. DEFINITIONS. 1
+In this Act: 2
+(1) A DVANCED-NODE INTEGRATED CIRCUITS .— 3
+The term ‘‘advanced-node integrated circuits’’ has 4
+the meaning given that term in section 772.1 of the 5
+Export Administration Regulations (as in effect on 6
+January 1, 2026). 7
+("
+"Q5-R2-039","cited by a handoff proposal","Q5","legal: enforcement / HSUB","Executive discretion over what is ""key chokepoint"" equipment and which facilities are ""key"": review, with floor ""at a minimum""","agency determination; floor list","","","","","2026-04-22","the covered agency heads determine no country of concern produces in high volume and with capabilities comparable to those of the product sold by the global market leader","","sec. 3(a); sec. 6(9)(A)(ii) as amended","A","","","S-09bbdbd1cd","Amendment in the Nature of a Substitute to H.R. 8170 (Baumgartner), stamp 20 Apr 2026, as amended by Amendment no. 1 (stamp 21 Apr 2026)","https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf ; https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8170-B001322-Amdt-1.pdf","raw/sources/S-09bbdbd1cd","build/source_text/S-09bbdbd1cd-e47ef04c8f-v3.txt","fuzzy","archived source (live capture)","led ‘‘Implementation 23
+of Additional Due Diligence Measures for Ad-24
+vanced Computing Integrated Circuits; Amend-25
+VerDate Nov 24 2008 08:59 Apr 20, 2026 Jkt 000000 PO 00000 Frm 00019 Fmt 6652 Sfmt 6201 C:\USERS\MSJOYNER\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\H8170_AN
+April 20, 2026 (8:58 a.m.)
+G:\CMTE\FA\19\H8170_ANS.XML
+g:\V\H\042026\H042026.005.xml           (1054902|6)
+20 
+ments and Clarifications; and Extension of 1
+Comment Period’’ (90 Fed. Reg. 5298); or 2
+(C) of any producer or manufacturer of 3
+semiconductor manufacturing equipment that is 4
+headquartered in, or has an ultimate parent 5
+headquartered in, a country of concern. 6
+(9) K EY CHOKEPOINT SEMICONDUCTOR MANU -7
+FACTURING EQUIPMENT .—The term ‘‘key 8
+chokepoint semiconductor manufacturing equip-9
+ment’’— 10
+(A) means semiconductor manufacturing 11
+equipment or a component therefor that— 12
+(i) is an applicable item; and 13
+(ii) the covered agency heads deter-14
+mine no country of concern produces in 15
+high volume and with capabilities com-16
+parable to those of the product sold by the 17
+global market leader; and 18
+(B) includes, at a minimum— 19
+(i) all semiconductor manufacturing 20
+equipment, software, subsystems, parts, 21
+and components that enable production of 22
+or are incorporated into the semiconductor 23
+manufacturing equipment that as of the 24
+date of the enactment of this Act require 25
+VerDate Nov 24 2008 08:59 Apr 20, 2026 Jkt 000000 PO 00000 Frm 00020 Fmt 6652 Sfmt 6201 C:\USERS\MSJOYNER\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\H8170_AN
+April 20, 202"
+"Q5-R2-040","cited by a handoff proposal","Q5","legal: enforcement / HSUB","Regulations for US-origin key chokepoint equipment and key facilities: 240 days, annually; verb ""publish regulations that ensure""","240 days, annually","","","","","2026-04-22","Not later than 240 days after the date of the enactment of this Act, and annually thereafter, the Secretary shall publish regulations that-- (A) ensure all United States countrywide controls include all United States-origin key chokepoint semiconductor manufacturing equipment; and (B) ensure all key semiconductor manufacturing facilities in countries of concern are subject to comprehensive United States restrictions.","","sec. 3(f)(1)","A","","","S-09bbdbd1cd","Amendment in the Nature of a Substitute to H.R. 8170 (Baumgartner), stamp 20 Apr 2026, as amended by Amendment no. 1 (stamp 21 Apr 2026)","https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf ; https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8170-B001322-Amdt-1.pdf","raw/sources/S-09bbdbd1cd","build/source_text/S-09bbdbd1cd-e47ef04c8f-v3.txt","fuzzy","archived source (live capture)","se controls; and 25
+VerDate Nov 24 2008 08:59 Apr 20, 2026 Jkt 000000 PO 00000 Frm 00006 Fmt 6652 Sfmt 6201 C:\USERS\MSJOYNER\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\H8170_AN
+April 20, 2026 (8:58 a.m.)
+G:\CMTE\FA\19\H8170_ANS.XML
+g:\V\H\042026\H042026.005.xml           (1054902|6)
+7 
+(E) identifies— 1
+(i) allied supplier countries that have 2
+not adopted the controls described in para-3
+graph (1)(A); 4
+(ii) allied supplier countries that have 5
+not adopted the controls described in para-6
+graph (1)(B); and 7
+(iii) measures that the United States 8
+has taken or plans to take to implement 9
+the controls described in paragraph (1). 10
+(f) E XHAUSTION OF DIPLOMATIC RECOURSE AND  11
+APPLICATION OF CONTROLS.— 12
+(1) A PPLICATION OF CONTROLS .—Not later 13
+than 240 days after the date of the enactment of 14
+this Act, and annually thereafter, the Secretary shall 15
+publish regulations that— 16
+(A) ensure all United States countrywide 17
+controls include all United States-origin key 18
+chokepoint semiconductor manufacturing equip-19
+ment; and 20
+(B) ensure all key semiconductor manufac-21
+turing facilities in countries of concern are sub-22
+ject to comprehensive United States restric-23
+tions. 24
+VerDate Nov 24 2008 08:59 Apr 20, 2026 Jkt 000000 PO 00000 Frm 00007 Fmt 6652 Sfmt 6201 C:\USERS\MSJOYNER\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\H8170_AN
+April 20, 2026 (8:58 a.m.)
+G:\CMTE\FA\19\H8170_ANS.XML
+g:\V\H\042026\H042026.005.xml           (1054902|6)
+8 
+(2) E XHAUSTION OF DIPLOMATIC RECOURSE .— 1
+By not later than the date that is 240 days after the 2
+date of the enactment of this Act, the covered agen-3
+cy heads shall jointly either— 4
+(A) certify to the appropriate congressional 5
+committees that all allied supplier countries 6
+have implemented— 7
+(i) countrywide controls over all key "
+"Q6-1-021","cited by a handoff proposal","Q6","rented_growth / rented","Malaysia AI data-centre IT capacity: ~1 GW operating (May 2026), ~4.5 GW announced; ~3 GW of the 4.5 GW planned is foreign-owned with no US persons involved in cloud sales (transaction category 3, outside BIS US-persons control)","1000","","1000.0","4500.0","MW IT (operating 1,000; announced 4,500)","2026-05-22","As it stands, Malaysian data centers running AI compute total about 1 GW of power. Announced plans across a range of companies—US hyperscalers, neoclouds, and many foreign-owned firms—total about 4.5 GW.","","section 'Buildout in Malaysia'; 'Concluding thoughts'","C","Author: 1 GW -> ~400,000 B200 = 1M H100e at 40% GPU share of power; 4.5 GW -> 4.5M H100e (an 'extreme upper bound on what could theoretically be available to China, not a forecast'). My check: Epoch DayOne Johor alone is already 895 MW IT (Q6R1-009/010) by Oct 2026, so the 'operating 1 GW' at May 2026 is consistent only if counted loosely.","","S-3d2217cdca","How much US compute is China renting from the cloud? (The Substrate, Cassia King)","https://www.the-substrate.net/p/how-much-us-compute-is-china-renting","raw/sources/S-3d2217cdca","build/source_text/S-3d2217cdca-c373aaa54c-v3.txt","exact","archived source (live capture)"," buzz about the data center build-out in Johor and Kuala Lumpur. I’ve estimated Malaysia’s operational and planned AI data center capacity in IT megawattage below. 17 By collecting press releases and media reports on operational data centers and planned construction, one can get a sense of Malaysia’s current AI compute power and what will come online in the coming years. It’s difficult to get AI chip types and counts for each data center, but for many of them, it’s easy to find the megawattage required to run the data center or how much MW is planned for the future. Still, I don’t have MW estimates for every data center in my dataset, so these numbers could be lower than they should be. 18  As it stands, Malaysian data centers running AI compute total about 1 GW of power. Announced plans across a range of companies—US hyperscalers, neoclouds, and many foreign-owned firms—total about 4.5 GW. Out of the additional 100 GW estimated to be built out between this year and 2030, this might not seem like much, but it accounts for almost 20% of the capacity planned outside the United States. 19 It’s hard to translate megawattage into chip counts, but consider what this wattage could support, assuming GPUs account for approximately 40% of data center power usage. 20  If B200s use 1 kW each, 1 GW could house about 400,000 B200s (1 million H100-equivalents), and 4.5 GW of capacity could host about 1.8 million B200s (4.5 million H100-equivalents). To put this into context, 1 GW alone could increase China’s access to compute by 90% to 430%, depending on how many H200s the US exports to Chin"
+"Q6-1-029","cited by a handoff proposal","Q6","rule_us / rented","Competing readings of BIS 31 May 2026 guidance: AI Weekly (relaying SCMP) says 'Chinese AI firms lose Nvidia compute access through Southeast Asian data centers'; trade lawyers cited by SCMP call it a clarification of existing rules with limited real-world impact; BIS text itself does not mention cloud/leasing","","","","","qualitative","2026-06-07","Trade lawyers told SCMP the guidance clarifies existing rules, suggesting real-world impact may be more limited than the geopolitical reaction implies.","","Summary; 'What we don't know yet'","C","","","S-88b238f444","BIS Closes Overseas AI Compute Route for Chinese Firms (AI Weekly, relaying SCMP)","https://aiweekly.co/alerts/bis-closes-overseas-ai-compute-route-for-chinese-firms","raw/sources/S-88b238f444","build/source_text/S-88b238f444-30d27a1191-v3.txt","exact","archived source (live capture)","se Firms 
+ 
+ 
+      By  Alexis Dufresne 
+ · 
+      Published
+       June 7, 2026 at 20:06 UTC 
+ · 
+        Updated
+         June 7, 2026 at 20:10 UTC 
+ 
+ 
+ China AI 
+ Chips 
+ NVIDIA 
+ us-china 
+ export-controls 
+ chips 
+ 
+ 
+ 
+ 
+ AI Weekly Pro 
+ Want only the AI that hits your stack? 
+ Build an agent that tracks your companies and topics, and skips everything else. 
+ Build your agent → 
+ 
+ 
+ Key insights 
+ 
+ BIS guidance issued May 31 requires export licenses for advanced computing items sold to China-parented entities even when operating outside Chinese territory. 
+ China's Ministry of Commerce accused the US of abusing export controls and disrupting the global semiconductor supply chain. 
+ Trade lawyers told SCMP the guidance clarifies existing rules, suggesting real-world impact may be more limited than the geopolitical reaction implies. 
+ 
+ 
+ 
+ Why this matters 
+ 
+            Any Chinese-parented entity worldwide now needs a US export license to purchase advanced compute hardware including Nvidia's top-tier silicon, meaning the offshore subsidiary architecture that powered China's AI buildout faces direct regulatory pressure. The guidance signals Washington's willingness to extend extraterritorial reach to close structural workarounds rather than waiting for new legislation. For data center investors and operators in Southeast Asia, the compliance overhead from licensing requirements reshapes the risk calculus around serving Chinese parent-company clients.
+           
+ 
+ 
+ AI Weekly Pro 
+ We scan all of AI. You track a sli"
+"Q6-2-039","cited by a handoff proposal","Q6","projection / licensed","Arithmetic of the 'cap fills' state: how fast 850,000 H100e of aggregate cap would be consumed at share_fill rates, and why a flat rate fits badly (step to cap, then stop unless the cap grows)","5.2","3.4","5.2","12.6","quarters to exhaust the 850k cap at 0.55 / 0.825 / 0.27 x 0.30M per quarter","2027Q1","The BIS rule caps exports at approximately 850,000 H200-equivalent chips, limited to 50% of cumulative U.S. sales of roughly 1.7 million units.","","n/a","C","Base 0.30M H100e per quarter (domestic fab output). share_fill 0.55 -> 165k H100e/qtr -> 850k / 165k = 5.2 qtrs; 0.825 -> 247.5k/qtr -> 3.4 qtrs; 0.27 -> 81k/qtr -> 10.5 qtrs (0.225 low would be 12.6). Per-company limits 75-100k x ~10 firms = 0.75-1.0M (Q6R2-004) are the same order. Hence in the fill state the licensed stream is a STEP to the cumulative cap (about 0.85M H100e) reached over 4-12 quarters, not a perpetual 0.55/qtr; a rate of 0.55 held to 2034 would be 22M H100e, 26x the cap. Cap is 50% of cumulative US sales (Q6R2-035) so it rises only if US sales rise.","","T-a23194c8be","Derived from Q6R2-035, Q6R2-004, B9b","derived: see derivation (inputs are opened sources Q6R2-035/004)","","","mismatch","research agent's saved excerpt",""
+"Q7-A-091","cited by a handoff keep row","Q7","tool_count / CN_ALL / Korean-origin TC bonders imported into China, unit-price bracket applied to customs value (derived)","Derived upper bound on Korean-origin TC-bonder-class units imported by China in 2025: customs value of Korean-origin HS 84864029 (US$135.6m, Q7-A-025) divided by a unit-price bracket of US$0.7m (SEMES: ~KRW 100bn sales on 'nearly 100' units, A1-003) to US$3.4m (Hanmi: KRW 2tn revenue capacity vs 420 bonders/yr, A1-011); mid-bracket US$1-2m per analyst figure (A1-022). All 84864029 'other assembly' value is assumed to be bonders, so this is an upper bound","","40.0","","190.0","units (bonder-equivalents, 2025, upper bound)","2025","n/a derived","","","C","Arithmetic re-run: 135.6/3.40 = 39.9; 135.6/0.714 = 189.8; 135.6/2 = 68; 135.6/1 = 136. Verifier caveats: (1) the US$3.4m 'Hanmi price' is a 2026 sales TARGET (KRW 2tn) divided by a CAPACITY claim (420/yr) and includes non-bonder revenue: not a price, so the 40 floor is weak; (2) the customs line itself reports 251 Korean-origin units in 2025 at an average US$0.54m/unit, below any TCB price bracket, so 84864029 from Korea is a mix of cheaper machines plus some TCBs; (3) best-supported statement: Korean TCBs into China in 2025 were fewer than 136 (US$1m floor price) and fewer than 251 (unit count).","Q7-A-019;Q7-A-025","L-c4a5e5e6b4","Derived from A1-003, A1-011, A1-022 and China customs (Q7-A-025)","file://research/Q7/work/teamA/verdicts_r1.jsonl","research/Q7/work/teamA/verdicts_r1.json","","mismatch","research agent's saved excerpt",""
+"Q7-C-132","cited by a handoff proposal","Q7","performance_gap / CN_ALL / TCB thermal-compression bonder (Loong), C2W/multi-die stacking","Vendor spec listing (SEMI China product page dated 2025-03-28): placement accuracy +/-1 um @3 sigma; angle accuracy +/-0.01 deg @3 sigma (die 10-33 mm) and +/-0.05 deg (die 2-10 mm); wafers up to 12 inch; maximum bond force 300 N with 0.05 N control resolution; active tip-tilt coplanarity control; inert environment for 'LPC' process; described for multi-layer die stacking and 2D/2.5D/3D heterogeneous integration. No UPH, no HBM or TC-NCF mention, no stack height, no customer.","1","","1.0","","um placement accuracy (3 sigma), vendor spec","2025-03-28","贴装精度：±1μm@3σ；角度精度：±0.01°@3σ(33mm>die>=10mm), ±0.05°@3σ(10mm>die>2mm)；专门处理多层叠Die，异质整合 2D、2.5D 及 3D；精准力控，可提供最大300N的贴片压力，0.05N压力控制精度","Placement accuracy +/-1 um @3 sigma; angle accuracy +/-0.01 deg @3 sigma (die 10-33 mm); designed for multi-layer stacked die and 2D/2.5D/3D heterogeneous integration; precise force control, max 300 N bond force, 0.05 N resolution.","product listing page","B","","Q7-C-086","S-63cf664ca0","东莞普莱信智能技术有限公司——Loong TCB热压键合机 (SEMI大半导体产业网)","https://www.semi.org.cn/site/semi/article/23877e8e63c2499b8350c7a4d370dd01.html","raw/sources/S-63cf664ca0","build/source_text/S-63cf664ca0-1e79736405-v3.txt","mismatch","archived source (live capture)","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 东莞普莱信智能技术有限公司——Loong TCB热压键合机 - SEMI大半导体产业网 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 热点新闻 
+ SEMI活动 
+ 
+ 汽车电子 
+ 
+ 杂志 
+ 
+ SEMICON China 
+ FPD China 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                您的位置： 首页 
+ 设备材料 
+ 
+ 
+ 
+ 
+ 
+ 东莞普莱信智能技术有限公司——Loong TCB热压键合机 
+ 
+ 
+ 
+ 来源： 大半导体产业网      2025-03-28 
+ 
+ 
+ 
+ 
+ 
+ 
+ 适用于12英寸及以下晶圆，专门处理多层叠Die，异质整合 2D、2.5D 及 3D。 
+ 
+ 适用于12英寸及以下晶圆；  贴装精度：±1μm@3σ； 角度精度：  ±0.01°@3σ(33mm>die>=10mm), ±0.05°@3σ(10mm>die>2mm)； 专门处理多层叠Die，异质整合 2D、2.5D 及 3D；  实时主动倾斜控制系统(Active Tip Tilt)，可以精确调节脉冲热器的共面度；  精准力控，可提供最大300N的贴片压力，0.05N压力控制精度；  惰性环境, 实现独有的 LPC工艺制程。 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 相关文章 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ https://www.semi.org.cn/site//file/2025-03/ [email protected] 
+ afef9fb7e4d343088384b96905bb0f0d 
+ 东莞普莱信智能技术有限公司——Loong TCB热压键合机 
+ 
+ 
+ 
+ 
+ 
+ 
+ SEMI简介  |
+         About SEMI  |
+         联系我们  |
+         Privacy Policy  |
+         semi.org 
+ 
+ 
+ Copyright ©
+           
+          All rights reserved  
+ 沪ICP备06022522号   
+ 沪公网安备31011502000679号 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ "
+"W1-188","cited by a handoff proposal","Q1","software and calibration","Spec context quoted by IBM+ASML for 22 nm product on 1.35NA immersion tools: overlay requirement and focus capability requirement","overlay <=~10; focus ~100 TIR","","","10.0","nm (overlay, most critical levels); nm total included range (focus)","2011","The overlay performance requirements for a 22 nm product design is typically on the order of 10 nm or less for the most critical levels of a high performance product design. The tool focus capability requirements for such a product would be on the order of 100 nm total included range (TIR).","","Sec. I Introduction","A","","","S-3dd26a3613","Wiltshire, Ausschnitt, Felix, Hwang, Pike, Gabor (IBM) with Preil, Couraudon, Schreiber, Fliervoet, Simons, Rottenkolber (ASML), Advanced Overlay Control in Volume Manufacturing, 2011 IEEE/SEMI ASMC","https://ieeexplore.ieee.org/document/5898173","raw/sources/S-3dd26a3613","build/source_text/S-3dd26a3613-fbeb42018e-v3.txt","not checkable","archived source (live capture)",""
+"W1-189","cited by a handoff proposal","Q1","software and calibration","Monitor-wafer overlay residual and wafer-to-wafer mean variation on two 1.35NA immersion scanners with and without Scanner Baseline Constant (BaseLiner) corrections","OVres X/Y 3sigma: Tool A 6.1/5.3 -> 5.1/4.8; Tool B 8.2/5.1 -> 5.3/4.1; OVmvar X/Y: A 3.3/3.8 -> 1.5/4.3; B 2.1/3.4 -> 1.7/2.9","1.5","","8.2","nm (3 sigma)","2011","The data for Tool B show significant improvements in both residual overlay and in overlay mean control when SBC corrections are applied. The data for Tool A also show measurable improvements in overall residual overlay when SBC corrections are applied but most of that residual overlay improvement is from the wafer residual.","","Sec. IV.A, Table I, Fig.4","A","","","S-3dd26a3613","Wiltshire, Ausschnitt, Felix, Hwang, Pike, Gabor (IBM) with Preil, Couraudon, Schreiber, Fliervoet, Simons, Rottenkolber (ASML), Advanced Overlay Control in Volume Manufacturing, 2011 IEEE/SEMI ASMC","https://ieeexplore.ieee.org/document/5898173","raw/sources/S-3dd26a3613","build/source_text/S-3dd26a3613-fbeb42018e-v3.txt","not checkable","archived source (live capture)",""

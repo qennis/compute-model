@@ -1,0 +1,26 @@
+{
+ "source_id": "S-fed5ac3be7",
+ "url": "https://alphabiz.co.kr/news/view/1065591111350280",
+ "url_normalized": "https://alphabiz.co.kr/news/view/1065591111350280",
+ "retrieved_at": "2026-10-16T04:05:20Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "http://www.alphabiz.co.kr/news/articleView.html?idxno=129439",
+ "redirects": [
+  "https://alphabiz.co.kr/news/view/1065591111350280",
+  "https://www.alphabiz.co.kr/news/view/1065591111350280",
+  "http://www.alphabiz.co.kr/news/oldArticleViewRedirect.html?oldNo=1065591111350280"
+ ],
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 144320,
+ "sha256": "ae5a5dc3e9ad9290c65654226870a685e99216b048506738e4d7a256e56e9df6",
+ "payload": "raw/sources/S-fed5ac3be7/payload.html",
+ "warc": "raw/sources/S-fed5ac3be7/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "",
+ "wayback_timestamp": "",
+ "wayback_status": "",
+ "wayback_lookup": "ok",
+ "cdx_lookup": "ok, no capture with status 200"
+}

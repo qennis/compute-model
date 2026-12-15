@@ -1,0 +1,32 @@
+claim_id,verdict,notes
+RPAP-001,accept,"Quote verbatim (footnote 2, p.4 of SPIE 6924). 87.7 Mp/day x 365 = 32.0 Bp/yr. Measured on a production laser: A."
+RPAP-002,accept,"Verbatim (footnote 4, p.5). 111.6 x 365 = 40.7 -> 41. A."
+RPAP-003,accept,"Verbatim (footnote 5, p.6). 48.1 x 365 = 17.6; the paper rounds to 17; value as the paper writes it. A."
+RPAP-004,accept,"Verbatim (footnote 7, p.8). Typical figure, not a measurement: B correct. Footnote also gives 15 Bp/yr for 4 kHz, in the notes."
+RPAP-005,accept,"Verbatim (p.5). 'often accumulate 40 billion pulses in a year on a light source': OEM statement, B correct."
+RPAP-006,accept,"Verbatim (abstract). Midpoint 12.5; 9/8760 = 0.103%, 16/8760 = 0.183%. 'typically require': OEM typical, B correct."
+RPAP-007,accept,Verbatim (p.4). 'approximately one hour'. B fine.
+RPAP-008,accept,Verbatim (p.5). Qualitative. B fine.
+RPAP-009,accept,"Verbatim (p.6). Cymer's reading of its own field data ('typically an indication'): direction only; A acceptable for the measurement, the inference is the author's."
+RPAP-010,accept,Verbatim (p.7). Fleet measurement (>300 light sources): A.
+RPAP-011,accept,"Verbatim (p.3). Nine field systems, simulated exposure firing pattern (2250 dies). A. Fields value 3 / high 12 hold two different statistics (mean band, extreme in die); unit text says so."
+RPAP-012,accept,"Verbatim (Table 1, p.6). Laser row 0.91 / 0.07 / 0.44 (Line A / Line B / Space), totals 3.05 / 2.78 / 2.30. Simulation: B correct."
+RPAP-013,amend,"Verbatim (p.4). The 2 nm is the 3sigma of the trend of mean+3sigma values with correction. CORRECTED notes: the next sentence gives the loop-off counterpart, 'Comparing to the results without correction applied, the variation of exposure state within 4 nm was reached' (the figure the coupling.U derivation also uses)."
+RPAP-014,accept,"Verbatim (p.4). Fig. 3(a), scanner A: average of the mean+3sigma states drifted to 5 nm without correction, trending up. Serviced tool, Baseliner correction off. A."
+RPAP-015,accept,Verbatim (p.4). 'maintained at 4 nm with feedback correction' (two spaces in the stored text preserved). A.
+RPAP-016,accept,Verbatim (p.2). TSMC's own recommendation from its practice; A acceptable.
+RPAP-017,accept,"Verbatim (p.7). About a month; value 4 (with control) and high 12 (without) are two statistics in one row, unit text says so. A."
+RPAP-018,accept,Verbatim (p.5). Baseline set at about 6 and 7 nm for chucks 1 and 2; after an intervention raw overlay deviates more than 6 nm from it. A.
+RPAP-019,accept,"Verbatim (p.4). Monitor (reference-wafer) overlay after wafer alignment, SBC off. Figure text verified in the stored text: X 7.69/7.82/7.89/6.91, Y 9.32/10.23/10.35/10.23 nm (monitors 2-5, SBC off); SBC on 2.60/2.79... A."
+RPAP-020,accept,Verbatim (p.4). A.
+RPAP-021,accept,Verbatim (p.4). A.
+RPAP-022,amend,"Verbatim (p.8). CORRECTED unit: the paper does not state a confidence level; 'matched machine overlay' (figure: per-day [X,Y] from (4.7,5.0) to (4.2,5.6), 6 days [4.7, 5.6]). Factory/demo tool matched to an XT:1450 reference. A."
+RPAP-023,accept,Verbatim (p.4). Common error terms removed; two machines both <3 nm over five days. A.
+RPAP-024,accept,"Verbatim (p.3). 30 weeks, weekly monitor, imec tool under ASML support. A (independent institute's own measurement)."
+RPAP-025,accept,"Verbatim (p.10). Lens-heating correction off, horizontal lines, isolated pitches ~10 nm. A."
+RPAP-026,accept,"Verbatim (p.10). Correction on, <1.5 nm. A."
+RPAP-027,accept,"Verbatim (p.11). Simulation on measured material data, material B only: B correct."
+RPAP-028,accept,"Verbatim (p.8). Measured on fused-silica samples, 193 nm, up to 40 Bp. A."
+RPAP-029,accept,Verbatim (p.7). Review citing its ref. 14: B correct.
+RPAP-030,accept,"Verbatim (p.9). NXE:3300B matched to NXT:1960Bi, >50 days. A."
+RPAP-031,amend,"Verbatim (p.4). CORRECTED grade A -> B: 'typically one or two times a week' is ASML's statement of typical customer practice, not a measurement (the lead's grading: OEM typical = B)."

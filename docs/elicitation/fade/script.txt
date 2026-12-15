@@ -1,0 +1,30 @@
+FADE ELICITATION SCRIPT (DRAFT, not registered). Read word for word. CONVENTIONS.md section 2 (c) 4: blind, no priming.
+
+Rules for the interviewer
+- Before any question: record the expert's stance on the policy (export controls on servicing of lithography tools in China) in
+  their own words, and their first-hand basis (which tools, which years, which role). Do not comment on either.
+- Never show or mention, before every answer of this session is recorded: any project value, range or position; any other
+  expert's answer; any published estimate (including the FT of 19 Dec 2025 and CTS); the words "MATCH", "model", "fade" or
+  "headline". No framing of the policy as sensible or not.
+- Ask the seed questions (seeds.csv) first, in the order given, in the same low / most likely / high form.
+- For each question, ask for the low (a value you are 95% sure the true value is above), the most likely value, and the high (a
+  value you are 95% sure the true value is below), in that order. Record exactly what is said. Do not suggest numbers, round them,
+  or ask the expert to reconsider. If the expert has not seen the quantity first-hand, record the answer as second-hand.
+- If the expert declines a question, record "declined" and move on.
+- Record the time each answer is given (answered_at, UTC).
+
+Opening (read)
+"Thank you for your time. I will ask about things you have seen yourself on ArF immersion scanners in volume production. For
+each, I will ask for three numbers: a low value you are 95% sure the true value is above, your most likely value, and a high value
+you are 95% sure the true value is below. There are no right answers I am looking for, and I will not tell you any numbers of
+ours or anyone else's until we are done. If you have not seen something yourself, please say so, and we can skip it or note it
+as second-hand."
+
+Seeds (read each from seeds.csv, then): "Low, most likely, high?"
+
+Questions (read each from questions.yaml, observable, unit and basis, then): "Low, most likely, high? And have you seen this
+yourself?"
+
+Closing (read)
+"That is everything. Thank you. Is there anything about how these quantities behave that I did not ask and you think matters?"
+(Record the answer as text; it is never mapped to a value.)

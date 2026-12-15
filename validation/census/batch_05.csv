@@ -1,0 +1,1109 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B13-003","read by a derivation","B13","","etch.service_loss","0.05|0.3|0.6","0.05","0.3","0.6","share of throughput","2025-05","","","","B","","","T-ca7410ac33","SMIC call relay (SMM, opened) and SMIC Q1 2025 announcement (HKEX, opened); YMTC chairman via cmmedia/Yahoo (opened); RUNLOG YMTC backtest","","","","","",""
+"B13c-001","read by a derivation","B13c","","svc.scanner.light_source.drift_q","0|0.005|0.0175","0.0","0.005","0.0175","share per quarter","2026-10-14","","","","D","","W1-004;W1-005;W1-045;W2-109;W2-112;W2-114","L-b4c02b06a7","research/Q1/drift_estimates.csv row 'light source: chamber, gas, beam delivery' (local); OnPulse >99% uptime banner W2-109; gas loops class (a) W1-004/W1-005/W1-045 (A); Cymer 30-40 Bp service interval W2-112/W2-114 (A)","","research/Q1/drift_estimates.csv","","","",""
+"B13c-015","read by a derivation","B13c","","svc.bond.alignment.drift_q","0|0.03|0.08","0.0","0.03","0.08","share per quarter","2026-10-14","","","","C","","","T-6cf39a3ae4","B13b (C). BESI Datacon 8800 TC: co-planarity +/-2 um @ 10 mm, automatic co-planarity set-up, auto calibration and accuracy self-check (search snippet; product page 404)","","","","","",""
+"B15-012","read by a derivation","B15","","realloc.parts.harvest_yield","0.2|0.5|0.9","0.2","0.5","0.9","","2001-05-22","","","","C","","","S-d09a1ad3dd","https://www.gao.gov/assets/gao-01-693t.pdf; B13 chamber reasoning","https://www.gao.gov/assets/gao-01-693t.pdf","raw/sources/S-d09a1ad3dd","","","",""
+"B17-036","read by a derivation","B17","","ally.cert_lag_q","1.3|3.6|4.9","1.3","3.6","4.9","","2022-2025","","","","A","","","L-f971569cf3","Stcrt. 2023-18212, 2024-29008, 2025-1894 (opened by subagent); 88 FR 73424; 89 FR 96790; sourcing/B1.md; sourcing/B12.md","","sourcing/B1.md","","","",""
+"B19-017","read by a derivation","B19","","allyfold.solo_us_reimpose_prob","0.2|0.6|0.95","0.2","0.6","0.95","","2026","","","","C","","","T-a8736c68c6","B1.md (no recurring per-ally certification in S. 4281; 60-day reimposition clause in the House substitute sec. 3(k), only for allies whose US controls were once terminated); CTS pp. 48-50 (Options 2B and 3: existing de minimis and FDPR authority); B18 fold record","","","","","",""
+"B21-030","read by a derivation","B21","","realloc.tools.reach.hbm_depo","0.05|0.25|0.55","0.05","0.25","0.55","","2025-11","","","","C","","","","own reasoning on: SJ Semi has China's largest 12-inch bumping capacity and adds 80k wpm bumping (prospectus via Huaan, B); bumping lines run PVD and ECP (ACM, AMAT, Ebara, Lam)","","","","","",""
+"B21_tools-001.1","cited by a handoff proposal","B21","CXMT (Hefei; Shanghai packaging from 2026) / TSV deep-silicon etch","tool count","2-10 implied (not observed)","","","","systems","","","","","C","","","T-543eb1e6e7","Implied from 10-60k HBM wpm at ~12-18k wafers/month per 4-chamber etcher (own reasoning); vendors: TrendForce 2023, Nikkei via TrendForce 2024, AMEC H1 2025","","","","","",""
+"B3-010","read by a derivation","B3","","retal.R3.depth","0.5|0.85|1.0","0.5","0.85","1.0","share","2026-10-12","","","","A","","","T-f104c89752","Japan Customs (e-Stat, in trade_data/out): yttrium oxide -84% to -100% in Feb-Aug 2026; other rare-earth compounds -36% to -84%; gallium-holding line about -90% in four of seven months; Dy -82% in H1 2026 (Skillings/Nikkei). Rare-earth metals line not cut; finished magnets 0 to -42%","","","","","",""
+"B4-010","read by a derivation","B4","","west.germanium.reroute","0|0.2|1.0","0.0","0.2","1.0","share","2026-08","","","","A","","","T-3ea7195097","Census 8112.99.1000 (trade_data/out C2); USGS MCS 2026; e-Stat","","","","","",""
+"B6-019","read by a derivation","B6","","mem.inference_share_2035","0.6|0.8|0.92","0.6","0.8","0.92","","2026-10-12","","","","C","","","T-07ada51a9f","Extrapolation of the two forecasts above","","","","","",""
+"B9b-018","read by a derivation","B9b","","conv.import_growth_q","-0.06|0|0.12","-0.06","0.0","0.12","per quarter","2026-10","","","","C","","","T-7ec31255a6","Flow-weighted mean of the component growth rows (weights 0.08 / 0.40 / 0.50): -0.065 / 0.03 / 0.11","","","","","",""
+"P2A-015","read by a derivation","pair2_china_litho_materials","Domestic immersion DUV (Aishengna/Yuliangsheng) output","substitution","~5 units 2026, ~20 units 2027; first deliveries to SMIC, Hua Hong, CXMT; 'far from matching' ASML","","","","units/yr","2026-07-28","","","","A","","","S-5e60c51774","Reuters (Potkin) via The Standard HK, citing The Information","https://www.thestandard.com.hk/innovation/article/338440/China-starts-production-of-home-grown-immersion-DUV-chipmaking-tools","raw/sources/S-5e60c51774","","","",""
+"P2S-048","read by a derivation","pair2_china_litho_materials","Revised MATCH text (Apr 2026)","policy","Substitute text: servicing licences still required for covered facilities but 'no longer face a policy of denial'; countrywide DUVi restriction retained; countrywide cryogenic etch curb removed; foreign firms barred from selling to CXMT/YMTC/SMIC facilities barred from US tools","","","","qualitative","2026-04-16","","","","B","","","S-65c92fa9dc","Reuters via Stockopedia","https://www.stockopedia.com/share-prices/semiconductor-manufacturing-international-HKG:981/news/u-s-lawmakers-scale-back-bill-targeting-chinese-chipmaking-019e6a1d-05ab-7d66-9954-20cc6270d06e/","raw/sources/S-65c92fa9dc","","","",""
+"P3A-018","read by a derivation","pair3_us_grid_power","US LFP ESS cell capacity","substitution","LGES Lansing MI started production Aug 2026, >35 GWh/yr at full scale (LFP ESS + NMC); LGES target >50 GWh North American LFP by end-2026; US ESS cell capacity projected ~50 GWh by end-2026; Tesla, Canadian Solar entering","","","","GWh/yr","Aug 2026","","","","B","","","S-d6ac0e4d2d","ESS News, 19 Aug 2026; SolarAcademy citing Energy-Storage.news","https://www.ess-news.com/2026/08/19/lg-energy-solution-starts-battery-production-at-new-lansing-facility/","raw/sources/S-d6ac0e4d2d","","","",""
+"Q1-DRIFT-001","read by a derivation","Q1","light source: chamber, gas, beam delivery","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-004;W1-005;W1-010;W1-045;W1-048;W1-052;W2-109;W2-110;W2-112;W2-113;W2-114;W4-023","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-002","read by a derivation","Q1","light source: line narrowing and bandwidth metrology","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-013;W1-022;W1-025;W1-030;W1-033;W1-051;W1-241","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-003","read by a derivation","Q1","illumination and dose (incl. energy monitor)","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-018;W1-021;W1-054;W1-055","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-004","read by a derivation","Q1","projection lens: ageing and manipulators","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-070;W1-089;W1-173;W1-174","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-005","read by a derivation","Q1","projection lens: heating (and reticle-heating models)","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-069;W1-095;W1-111;W1-177","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-006","read by a derivation","Q1","projection lens: contamination (WELLE)","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-087;W1-088;W1-098","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-007","read by a derivation","Q1","wafer stage: grid and encoders","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-084;W1-120;W1-142;W1-158;W1-169;W1-187","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-008","read by a derivation","Q1","wafer stage: wafer table and burls","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-134;W1-171","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-009","read by a derivation","Q1","wafer stage: clamp ancillaries (CTC wafers, E-pins, edge vacuum)","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-229;W1-230;W1-232","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-010","read by a derivation","Q1","reticle stage","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-133;W1-137;W1-177;W1-240","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-011","read by a derivation","Q1","level sensor","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-063;W1-132;W1-139;W1-185","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-012","read by a derivation","Q1","alignment sensor","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-160;W1-170","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-013","read by a derivation","Q1","immersion hood and water","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-091;W1-098;W1-116;W1-117;W1-230;W1-237;W1-238","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-014","read by a derivation","Q1","wafer and reticle handling","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-035","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-015","read by a derivation","Q1","software: set-up calibration after major interruption (event-driven)","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-082;W1-127;W1-129;W1-130;W1-142;W1-171;W1-174;W1-212;W2-125;W4-023;W4-031","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-016","read by a derivation","Q1","software: fleet matching","table row (all columns in legacy_fields)","","","","","","","","","","D","","W1-144;W1-167","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q1-DRIFT-018","read by a derivation","Q1","software: remote diagnostics and escalation","table row (all columns in legacy_fields)","","","","","","","","","","D","","W2-117;W2-125;W2-167","L-b4c02b06a7","Q1 synthesis table: drift by scanner subsystem (from the Q1 claims it cites)","","research/Q1/drift_estimates.csv","","","",""
+"Q3-D-080","cited by a handoff proposal","Q3","product_mix / FOREIGN_UMC","UMC (company-wide, 8-inch and 12-inch), 3Q20-3Q21 during the 2021 shortage: revenue share of 14<x<=28nm 14% -> 18% -> 20% -> 20% -> 19%; 28<x<=40nm 23% -> 22% -> 20% -> 18% -> 18%; wafer shipments 2,254k -> 2,503k 8-inch-equivalent per quarter (+11.0%); total capacity 2,308k -> 2,383k (+3.2%); utilisation 97% -> 99% -> 100% -> 100%+ -> 100%+; management credits gross-margin gains (not output) to 'optimizing capacity productivity and product mix'","22/28nm revenue share +4 pp in the first quarter (3Q20 -> 4Q20) and +6 pp in 3 quarters (to 1Q21), then flat at 19-20%; shipments +11.0% on capacity +3.2% over 4 quarters","4.0","","6.0","pp of wafer revenue (1 and 3 quarters)","3Q20-3Q21","Wafer Shipments (8'' K equivalents) 2,503 2,440 2,372 2,293 2,254 ... Total Capacity (8'' K equivalents) 2,383 2,370 2,280 2,311 2,308","same","tables 'Revenue Breakdown by Geometry' and 'Shipment and Utilization Rate'","C","Shipments 2,503/2,254-1 = +11.0%; capacity 2,383/2,308-1 = +3.2%; implied shipments per unit of capacity +7.6% (utilisation 97% -> 100%+ explains about +3%, rest is wafer-size/mix). Revenue share deltas read directly.","","S-8d6464a1e1","UMC Reports Third Quarter 2021 Results (BusinessWire release as mirrored)","https://markets.financialcontent.com/pennwell.cabling/article/bizwire-2021-10-27-umc-reports-third-quarter-2021-results","raw/sources/S-8d6464a1e1","build/source_text/S-8d6464a1e1-51a62af308-v3.txt","exact","research agent's saved excerpt","About Us | Cabling Installation & Maintenance - UMC Reports Third Quarter 2021 Results 
+ 
+ 
+ 
+ 
+ 
+ Skip to main content     Save the Date  for ISE EXPO 2027, August 24-26 Data Center Cable Design Install Testing Wireless      Sections  Data Center Cable Design Install Testing Wireless Standards Connectivity IP AV  Special  Innovators Recognition Technical Papers and White Papers Innovators Awards Entry Info Webinars Magazine  Contact  About Our Coverage Contact Us Newsletter Subscription Privacy Policy Advertise With Us  Affiliated Brands  DATA CENTER FRONTIER ISE LIGHTWAVE DIGITAL INFRASTRUCTURE GROUP  Follow us on  http://www.facebook.com/pages/Cabling-Installation-and-Maintenance/298118662118   https://www.instagram.com/cim_magazine/   https://www.linkedin.com/company/3962332   http://twitter.com/CABLINGMAG   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Recent Quotes 
+ 
+ View Full List 
+ 
+ 
+ 
+ My Watchlist 
+ 
+ Create Watchlist 
+ 
+ 
+ 
+ Indicators 
+ 
+ DJI 
+ Nasdaq Composite 
+ SPX 
+ Gold 
+ Crude Oil 
+ 
+ 
+ 
+ 
+ Cabling Market Index 
+ Markets 
+ Stocks 
+ ETFs 
+ Tools 
+ 
+ 
+ 
+ Markets: 
+ 
+ Overview 
+ 
+ 
+ News 
+ 
+ 
+ Currencies 
+ 
+ 
+ International 
+ 
+ 
+ Treasuries 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ UMC Reports Third Quarter 2021 Results 
+ 
+  By:
+   United Microelectronics Corporation  via
+   Business Wire 
+ 
+ October 27, 2021 at 04:35 AM EDT 
+ ⓘ This article is third-party content and does not "
+"Q3-I-065","cited by a handoff keep row; cited by a handoff proposal","Q3","line_qualification / NEW_OEM_GLOBAL / etch_unspecified","Stated average acceptance cycle for Mattson dry strip/RTP/dry etch tools, and for the first tool at a new customer or of a new product","average 4-6 months; first tool at a new customer or new product 1-2 years","4.0","","24.0","months (shipment to acceptance)","2022-2024","公司专用设备的平均验收周期一般为4-6个月，新客户拓展或新产品推广时发出的首台设备验收周期相对较长，一般为1-2年","average acceptance cycle generally 4-6 months; the first tool shipped when winning a new customer or launching a new product takes longer, generally 1-2 years","p.196 (printed 1-1-196)","A","","","S-f50e58ddc6","北京屹唐半导体科技股份有限公司首次公开发行股票并在科创板上市招股说明书","https://static.cninfo.com.cn/finalpage/2025-07-03/1224068769.PDF","raw/sources/S-f50e58ddc6","build/source_text/S-f50e58ddc6-c5d220d61d-v3.txt","normalised","archived source (live capture)",""
+"Q3-P09","a handoff proposal","Q3","proposed values for the model parameter idle.etch.share (Q3 handoff, 2. Idle tools (`model.idle_tools`))","idle.etch.share","0.05","0","0.05","0.15","share of fleet","2026-10-15","","","2. Idle tools (`model.idle_tools`)","C","Wafer-level slack is small at every producer that discloses; the one documented idle etch pool (CSIS, single source) was absorbed in 2025Q1; the rest is a qualification pipeline. Caveat: none of this counts idle etch tools, and nothing is known for SN, YMTC or the Huawei-linked fabs.","Q3-I-038;Q3-I-040;Q3-I-036;Q3-D-016;Q3-D-072;Q3-I-041;Q3-I-028;Q3-I-035;Q3-D-053;Q3-I-044;Q3-I-048;Q3-I-037;Q3-I-042;Q3-I-034;Q3-I-093;Q3-I-049;Q3-I-106","T-2d15591e72","research/Q3/model_handoff.md, section 2. Idle tools (`model.idle_tools`)","","","","","",""
+"Q4-4-042","cited by a handoff proposal","Q4","nvidia_spec / NVIDIA A100 -> H100 (MLPerf Training v2.1 -> v3.0) / n/a","Measured per-accelerator MLPerf Training performance, H100 (v3.0, June 2023) vs A100 (v2.1, Nov 2022), max across benchmarks","up to 3.1x per accelerator; of which up to 17% from software gains in 6 months on the same H100 hardware","","","","x per accelerator (max over workloads)","MLPerf Training v3.0, 2023-06","Compared to the NVIDIA A100 Tensor Core GPU submission in MLPerf Training v2.1, the latest H100 submission delivered up to 3.1x more performance per accelerator.","same","Figure 1 text","A","Peak ratio: BF16 dense 989/312 = 3.17x; 8-bit 1,979/624 = 3.17x. So measured 'up to 3.1x' ~ peak ratio. Generation interval A100 volume (2020Q3-Q4) to H100 volume (2023Q2): ~10-11 quarters => ln(3.1)/10.5 = 10.8%/q; Hopper->Blackwell training 2.22x per GPU (R4-026) over 2023Q2->2025Q1 (7 quarters) => 11.9%/q.","","S-4514b019ae","Breaking MLPerf Training Records with NVIDIA H100 GPUs (NVIDIA Technical Blog)","https://developer.nvidia.com/blog/breaking-mlperf-training-records-with-nvidia-h100-gpus","raw/sources/S-4514b019ae","build/source_text/S-4514b019ae-1efd7be974-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ Breaking MLPerf Training Records with NVIDIA H100 GPUs | NVIDIA Technical Blog 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DEVELOPER 
+ 
+ 
+ 
+ Home Blog Forums Docs Downloads Training 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+        Join
+       
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Technical Blog 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+            Subscribe
+             
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+    Related Resources  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Data Center / Cloud 
+ 
+ 
+ 
+ English 한국어 
+ 
+ 
+ Breaking MLPerf Training Records with NVIDIA H100 GPUs 
+ 
+ 
+ 
+            Jun 27, 2023
+           
+ 
+            By  Ashraf Eassa  and  Sukru Burc Eryilmaz   
+ 
+ 
+     
+ 
+  Like
+ 
+ 
+ 
+ 
+  Discuss (0)
+               
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ L 
+ T 
+ F 
+ R 
+ E 
+   
+ 
+ 
+ 
+ 
+ 
+ AI-Generated Summary 
+ 
+ 
+ 
+ 
+ 
+ 
+ The  NVIDIA AI  platform powered by  NVIDIA H100 Tensor Core GPU  set new per-accelerator performance records across all MLPerf Training v3.0 workloads. Software optimizations alone incr"
+"Q5-R1-021","cited by a handoff proposal","Q5","fold event / E14","EO 14166 delays PAFACA enforcement (Act effective 19 Jan 2025; EO signed 20 Jan 2025, 75-day delay to 5 Apr 2025)","2025-01-20","","","","date","2025-09-25","Under section 2(a), the Act’s prohibitions with respect to these entities became effective on January 19, 2025. On January 20, 2025, I issued Executive Order 14166 (Application of Protecting Americans from Foreign Adversary Controlled Applications Act to TikTok), delaying the Act’s enforcement until April 5, 2025.","","Sec. 1","A","","","S-4a33a4da0b","EO 14352 Saving TikTok While Protecting National Security, Sec. 1 (recital of prior EOs)","https://www.whitehouse.gov/presidential-actions/2025/09/saving-tiktok-while-protecting-national-security/","raw/sources/S-4a33a4da0b","build/source_text/S-4a33a4da0b-de8b7baf06-v3.txt","normalised","archived source (live capture)","t Vance 
+ 
+ 
+   365 Days of Wins 
+ 
+ 
+   Official White House App 
+ 
+ 
+   The Great Healthcare Plan 
+ 
+ 
+   INVESTMENT ANNOUNCEMENTS 
+ 
+ 
+   White House Wire 
+ 
+ 
+   First Year in Office 
+ 
+ 
+   America's Founding 
+ 
+ 
+   East Wing Expansion 
+ 
+ 
+   View Full Video 
+ 
+ 
+   Contact The White House 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ X 
+ 
+ 
+ Instagram 
+ TikTok 
+ 
+ 
+ 
+ 
+ Share Icon 
+ 
+ 
+ Share Icon 
+ 
+ 
+ Facebook 
+ 
+ 
+ 
+ YouTube 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Presidential Actions 
+ 
+ 
+   
+ 
+					SAVING TIKTOK WHILE PROTECTING NATIONAL SECURITY				 
+ 
+ 
+ 
+ Executive Orders 
+ 
+ 
+ September 25, 2025   
+ 
+ 
+ 
+ 
+ 
+		Executive Order 14352	 
+ By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: 
+ Section   1 .   Background .  The Protecting Americans from Foreign Adversary Controlled Applications Act (the “Act”) (Public Law 118-50, Div. H) regulates “foreign adversary controlled applications,” specifically those operated by TikTok and any other subsidiary of its China-based parent company, ByteDance Ltd., on national security grounds. 
+ Section 2(a) of the Act prohibits entities from distributing, maintaining, or updating certain defined foreign adversary controlled applications within the territory of the United States by providing (1) services for such distribution, maintenance, or updates by means of an online mobile application store or other marketplace; or (2) internet hosting services to enable the distribution, maintenance, or updating of such applications.  Section 2(g) of the Act defines “foreign adversary controlled application” to include websites, desktop applications, mobile applications, and augmen"
+"Q5-R1-023","cited by a handoff proposal","Q5","fold depth / E14","EO 14352 Sec.3(a): DOJ will not enforce the Act for 120 days AND will not penalise any conduct from 19 Jan 2025 even after the period ends","1.0","","1.0","","share of statute bite suspended (non-enforcement)","2025-09-25","In light of this direction, even after the expiration of the above-specified period, the Department of Justice shall not take any action to enforce the Act or impose any penalties against any entity for any conduct that occurred during the above-specified period or any period prior to the issuance of this order, including the period of time from January 19, 2025, to the issuance of this order.","","Sec. 3(a)","A","","","S-4a33a4da0b","EO 14352 Sec. 3(a), (c), (d)","https://www.whitehouse.gov/presidential-actions/2025/09/saving-tiktok-while-protecting-national-security/","raw/sources/S-4a33a4da0b","build/source_text/S-4a33a4da0b-de8b7baf06-v3.txt","exact","archived source (live capture)","cations, any other application or website duly operated by the new joint venture, and their associated or affiliated websites. 
+ Sec .  3 .   Action .  (a)  To permit the contemplated divestiture to be completed, the Attorney General shall not take any action on behalf of the United States to enforce the Act for 120 days from the date of this order.  During this period, the Department of Justice shall take no action to enforce the Act or impose any penalties against any entity for any noncompliance with the Act, including for distributing, maintaining, or updating (or enabling the distribution, maintenance, or updating of) any foreign adversary controlled application as defined in the Act.  In light of this direction, even after the expiration of the above-specified period, the Department of Justice shall not take any action to enforce the Act or impose any penalties against any entity for any conduct that occurred during the above-specified period or any period prior to the issuance of this order, including the period of time from January 19, 2025, to the issuance of this order. 
+ (b)  The Attorney General shall take all appropriate action to issue written guidance to implement the provisions of subsection (a) of this section. 
+ (c)  The Attorney General shall issue a letter to appropriate providers stating that there has been no violation of the Act and that there is no liability for any conduct that occurs during the 120-day period specified in subsection (a) of this section, as well as for any conduct from the effective date of the Act until the issuance of this order. 
+ (d)  Because of the national security interests at stake and because section 2(d) of the Act vests the sole authority for investigations and enforcement of the Act in the Attorney General, attem"
+"Q7-A-021","cited by a handoff proposal","Q7","customs / CN_ALL / tariff-line definitions 8486.10 / 8486.40 (China 8-digit)","Definition of China tariff lines used for HBM-relevant customs proxies","","","","","","2026 tariff","84861020.00 Grinding machines for the manufacture of boules or wafers; 84861030.00 Sawing machines for the manufacture of boules or wafers; 84861040.00 Chemical mechanical polishers(CMP) for the manufacture of boules or wafers; 84864022.00 Other types of lead bonding device; 84864029.00 Other machines solely or principally of a kind used for assembling or encapsulating semiconductor devices or electronic integrated circuits; 84864021.00 Plastics encapsulating machines","same (English on the page)","search pages 84864 and 84861","B","","","S-1bd3cfde00","HTSHub, China HS code search 84864 and 84861 (transcription of China Customs Import Tariff, updated 2026-10-09)","https://www.htshub.com/cn-hs/search/84864","raw/sources/S-1bd3cfde00","build/source_text/S-1bd3cfde00-a2de8c4976-v3.txt","mismatch","archived source (live capture)","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2026 China HS CODE | China Import Tariff & Tax China HS Code Classification (January 18, 2026) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ htshub © 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+     
+ 
+ 
+ 
+ 
+ 
+ Navigation  
+ 
+ 
+ HTS CODE FIND 
+ 
+ USA HTS 
+ 
+ HS CODE(China HTS) 
+ Japan HTS 
+ Canada HTS Customs Tariff 
+ 
+ 
+ 
+ HTS CODE Compare 
+ 
+ USA HTS Compare 
+ 
+ HS CODE(China HTS) Compare 
+ Japan HTS  Compare 
+ Canada HTS  Compare 
+ 
+ 
+ US HTS 
+ 
+ HS CODE(China HTS) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2026 China HS CODE | China Import Tariff & Tax China HS Code Classification (January 18, 2026) 
+ Search Key:84864 
+ 
+ 
+ 
+ 
+ HS CODE 
+ Commodity Name 
+ Unit 
+ Duty 
+ Regulations 
+ Quarantine 
+ 
+ 
+ 
+ 
+ 84864 010.00 
+ Apparatus solely or principally of a kind used for the manufacture or repair of masks and reticles 
+ set/kilogram 
+ 70%  
+ 
+ 
+ 
+ 
+ 84864 021.00 
+ Plastics encapsulating machines (mainly or exclusively used for assembling and encapsulating semiconductor devices and integrated circuit devices) 
+ set/kilogram 
+ 30%  
+ 
+ 
+ 
+ 
+ 84864 022.00 
+ Other types of lead bonding device (mainly or exclusively used for assembling and encapsulating semiconductor devices and integrated circuit devices) 
+ set/kilogram 
+ 30%  
+ 
+ 
+ 
+ 
+ 84864 029.00 
+ Other machines solely or principally of a kind used for assembling or encapsulating semiconductor devices or electronic integrated circuits 
+ set/kilogram 
+ 17%  
+ 
+ 
+ 
+ 
+ 84864 031.00 
+ Automated material handling machines solely or principally of a kind used in the electronic integrated circuits factories 
+ set/kilogram 
+ 20%  
+ 
+ 
+ 
+ 
+ 84864 039.00 
+ Other machines for lifting, handling, loading or unloading of electronic integrated circuits (apparatus used for lifting, handling, loading or unloading of boules, wafers, semiconductor devices, electronic integrated circuits and flat panel displays) 
+ set/kilogram 
+ 30%  
+ 
+ 
+ 
+ 
+"
+"Q7-A-100","cited by a handoff keep row","Q7","site_identity / CXMT_HBM_BE / CXMT Shanghai (Pudong Tang Town) site: 芯浦天英 project","Relay (国际电子商情 via LED之家, 2024-07-02, citing Shanghai government documents and Bloomberg): CXMT parent Ruili (睿力集成) took a ~130,000 m2 Pudong industrial plot in June 2024 via a Shanghai subsidiary; land-planning permit holder 芯浦天英智能科技（上海）有限公司 ('wholly owned subsidiary of 长鑫科技' per business-registration lookup); advanced packaging plant for TSV memory stacking / HBM; packaging capacity 'estimated' 30k wafers/month; start within 1 month of land handover (by 2024-08-02), production within 24 months (by 2026-07-02); fixed-asset investment floor RMB 17.141bn and target-year sales RMB 7.736bn per the Shanghai Public Resource Trading Centre notice. Plan as of 2024-07; no evidence of completion.","30","","30.0","","kwspm (packaging wafers/month, reported plan, Bloomberg via relay); fixed-asset investment RMB 17.141bn floor","2024-06/07 (plan); production deadline 2026-07-02","该工厂预估封装产能达3万片/月。 在建设用地规划许可证上的用地点位芯浦天英智能科技（上海）有限公司，经查询公开工商资料，为长鑫科技的全资子公司。 项目进度方面，开工时间将会是在正式交地后的1个月内（即2024年8月2日之前），投产时间为交地后的24个月内（即2026年7月2日之前）。 据上海市公共资源交易中心网站公示文件，芯浦天英产线建设项目，固定资产总投资下限达171.41亿元，达产年销售收入预计为77.36亿元。","The plant's packaging capacity is estimated at 30,000 wafers/month. The land-use point on the construction land planning permit is Xinpu Tianying (Shanghai), which public business records show is a wholly owned subsidiary of CXMT. Construction must start within 1 month of handover (before 2 Aug 2024); production within 24 months of handover (before 2 Jul 2026). Per the Shanghai Public Resources Exchange notice, the project's fixed-asset investment floor is RMB 17.141bn and expected sales in the capacity-attainment year RMB 7.736bn.","article body","C","implied revenue per packaged wafer at full capacity = RMB 7.736bn / (30,000 wafers/month x 12) = about RMB 21,500 per wafer (cross-check only)","Q7-A-010;Q7-A-011","S-07117794e2","国际电子商情 via LED之家, 长鑫得浦东13万平工业用地，投171亿造封装厂","https://www.ledjia.com/article/pid-3786.html","raw/sources/S-07117794e2","build/source_text/S-07117794e2-496de38825-v3.txt","normalised","research agent's saved excerpt","
+ 
+ 
+ 长鑫得浦东13万平工业用地，投171亿造封装厂 - LED之家 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  首页 
+ 
+ 
+ 专题 
+ 
+ 
+ 公告 
+ 
+ 
+ 在线投稿 
+ 
+ 
+ 
+ 
+ 
+  2026年10月16日 
+  星期五 
+ 登录 
+ 注册 
+ 
+ 
+ 
+ 
+ 
+ 
+       
+ 
+ 
+ 
+ 
+ 
+ 
+ 搜索 
+ 
+ 
+ 
+ 
+ 手机版 
+ 
+ 
+ 扫一扫打开手机网站   
+ 
+ 
+ 
+ 
+ 公众号 
+ 
+ 
+ 微信扫一扫关注我们   
+ 
+ 
+ 
+   微博   
+ 
+ 
+ 菜单 
+ 菜单 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页 
+ 
+ 
+ 新闻资讯 
+ 
+ 
+ 展会信息 
+ 
+ 北京 
+ 上海 
+ 广州 
+ 深圳 
+ 宁波 
+ 
+ 
+ 
+ 求购 
+ 
+ 
+ 电子元器件 
+ 
+ IC芯片 
+ 制造商名录 
+ 
+ 
+ 
+ 科技知识 
+ 
+ 
+ 企业招聘 
+ 
+ 
+ 资源交流 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页 
+ 
+ 
+ 新闻资讯 
+ 
+ 
+ 求购 
+ 
+ 
+ 科技知识 
+ 
+ 
+ 企业招聘 
+ 
+ 
+ 资源交流 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 展会信息 
+ 
+ 
+ 北京 
+ 
+ 
+ 上海 
+ 
+ 
+ 广州 
+ 
+ 
+ 深圳 
+ 
+ 
+ 宁波 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 电子元器件 
+ 
+ 
+ IC芯片 
+ 
+ 
+ 制造商名录 
+ 
+ 
+ 
+ 
+ 
+ 
+       
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页 
+ 资讯 
+ 新闻资讯 
+                         长鑫得浦东13万平工业用地，投171亿造封装厂         
+ 
+ 
+ 
+ 
+ 长鑫得浦东13万平工业用地，投171亿造封装厂 
+ 
+ 
+ 来源： 
+ 胡安 
+ 
+ 2024-07-02 11:50 
+ 新闻资讯 
+  阅读(1,777) 
+ 
+  评论(0) 
+ 
+     
+ 
+ 
+ 
+ 预估2026 年中投产。 
+ 
+ 
+ 国际电子商情讯，根据上海政府公布的官方文件，今年 6 月，长鑫科技的母公司睿力集成透过一家上海子公司与当地政府签署一份合约以获得土地。  最新消息显示睿力集成计划投资至少171亿人民币在这块土地上建造一座先进封装厂，新工厂位于浦东，预估将于 2026 年中投产。该新厂将专注于各种先进封装技术，如用硅穿孔（TSV）互联实现内存堆栈，制造应用在人工智能 (AI) 的高频宽存储器。该工厂预估封装产能达3万片/月。  在建设用地规划许可证上的用地点位芯浦天英智能科技（上海）有限公司，经查询公开工商资料，为长鑫科技的全资子公司。    项目进度方面，开工时间将会是在正式交地后的1个月内（即2024年8月2日之前），投产时间为交地后"
+"Q7-C-071","cited by a handoff proposal","Q7","localisation_share / CN_ALL / All-China fab-tool market share (global sales dataset, 2019-2024): CMP and deposition (PVD/CVD/ALD); not HBM-specific","China share of global deposition tool market 2% (2019) to 7% (2024); NAURA PVD share 1% to 10%; China CMP share +8pp 2019-2024, 1.5% (2022) to almost 11% (2023); US CMP share still 60% (AMAT lead)","","","","","","2025-07-14","By 2024, Chinese suppliers increased their overall market share in deposition to 7%, up from only 2% in 2019. The progress rests on state-backed champions NAURA, Piotech, and AMEC, with NAURA jumping from 1% to 10% market share over five years in the PVD market.","By 2024, Chinese suppliers increased their overall market share in deposition to 7%, up from only 2% in 2019. The progress rests on state-backed champions NAURA, Piotech, and AMEC, with NAURA jumping from 1% to 10% market share over five years in the PVD market.","Deposition Tools; CMP Tools sections","B","","","S-f6fb0c6ad8","Inside Beijing's Chipmaking Offensive (CSET)","https://cset.georgetown.edu/article/inside-beijings-chipmaking-offensive/","raw/sources/S-f6fb0c6ad8","build/source_text/S-f6fb0c6ad8-ceb04816cb-v3.txt","exact","archived source (live capture)","ased firm acquired by Beijing E-Town in 2016 (which has since been added to the Entity List 12 ), is the leading supplier of dry stripping tools, followed by Japan’s Kokusai. NAURA, the Chinese equipment supplier, also entered the market for the first time in 2024, already accounting for 7% of the market. While China and Japan both gained market share, the United States (Lam Research) and South Korea (PSK) both lost almost 13 pp. 
+ 
+ Deposition Tools 
+ China’s push to develop indigenous deposition equipment is starting to show progress, though U.S. companies maintain a firm grip on most deposition subsegments, particularly physical vapor deposition (PVD) and chemical vapor deposition (CVD). By 2024, Chinese suppliers increased their overall market share in deposition to 7%, up from only 2% in 2019. The progress rests on state-backed champions NAURA, Piotech, and AMEC, with NAURA jumping from 1% to 10% market share over five years in the PVD market. Though the United States’ position remains strong, if Beijing is able to capitalize on progress made to develop more advanced tools, U.S. companies may soon face stronger headwinds. 
+ Generally speaking, deposition tools coat the wafer with ultra-thin layers of materials. Fabrication of every chip relies on deposition tools, but the most advanced nodes (i.e., 14nm and below) demand especially precise techniques. At the cutting edge, subsegments such as atomic layer deposition (ALD) layer films atom-by-atom—which is critical to achieve chip performance for the most advanced fabrication processes. 13 
+ The United States remains the top supplier of deposition tools, accounting for 61% of the m"
+"Q7-C-072","cited by a handoff proposal","Q7","localisation_share / GLOBAL / fab tools for advanced packaging (etch/clean, deposition, litho, CMP for AP) and bonding/assembly tools","Global revenue share of China-HQ vendors in 'advanced packaging tools' (fab tools used in advanced packaging) in 2024: 7% (US 65%, Japan 15%). Change 2019-2024: etch & clean for AP +10 pp, deposition for AP +3 pp, AP litho -2 pp, AP CMP -2 pp. In other assembly/packaging tools incl. bonding, China LOST share since 2019","7","","7.0","","% of global vendor revenue (advanced-packaging fab tools), 2024","2024","In the advanced packaging tools segment (i.e., fabrication tools for advanced packaging), China accounts for 7% of the market, trailing the United States (65%) and Japan (15%).","(same)","section Assembly and Packaging Tools","B","","","S-f6fb0c6ad8","Inside Beijing's Chipmaking Offensive: Where Is China Gaining Ground? (CSET)","https://cset.georgetown.edu/article/inside-beijings-chipmaking-offensive/","raw/sources/S-f6fb0c6ad8","build/source_text/S-f6fb0c6ad8-ceb04816cb-v3.txt","exact","archived source (live capture)","ls (+4 pp) and test tools (+5 pp), while it lost market share in the other (conventional) assembly and packaging tool segments.  
+ Assembly and Packaging Tools 
+ China is positioning itself to be an important player in the supply chain for advanced packaging—technology needed to tightly integrate chiplets. Chinese companies are gaining some market share in advanced packaging tools, particularly in etch and clean tools for advanced packaging. As of 2024, however, U.S. and Japanese firms maintain significant leads, mirroring their positions in fabrication tools. In other assembly and packaging segments, including tools for bonding and packaging chips, China has lost market share since 2019. 
+ In the advanced packaging tools segment (i.e., fabrication tools for advanced packaging), China accounts for 7% of the market, trailing the United States (65%) and Japan (15%). Within the subsegments, China gained market share in etch and clean tools for advanced packaging (+10 pp) and deposition tools for advanced packaging (+3 pp), but lost market share in both lithography tools for advanced packaging (-2 pp) and CMP tools for advanced packaging (-2 pp).  
+ 
+ In the etch and clean tools for advanced packaging segment, China trails the United States and Japan, though appears to be catching up to Japan quickly. This is driven by AMEC and NAURA, the latter of which entered the market for the first time in 2024. In deposition tools for advanced packaging, China has already surpassed Japan and is now the second leading supplier, though it remains significantly behind"
+"Q7-C-086","cited by a handoff proposal","Q7","shipments / CN_ALL / TCB thermal-compression bonder (Loong; C2W/C2S, fluxless-capable)","Company claim (June 2026): batch purchase orders from several advanced-packaging and CPO leaders, 'scale volume shipment'; no unit count, no named customer; CoWoS/EMIB C2W and C2S and CPO EIC-on-PIC are the named applications, HBM only named as the 3D context","±1","","","","um placement accuracy (claimed)","2026-06","是目前唯一实现量产出货的国产TCB设备，贴装精度可达±1μm，实现在450℃高温，升温速率150℃/s，降温速率50℃/s，支持 150×150mm超大芯片键合，支持CoWoS、EMIB等先进封装中芯片到晶圆（C2W）、芯片到基板（C2S）的高可靠性键合","the only domestic TCB tool in volume shipment; placement accuracy up to ±1um, 450C, 150C/s heating, 50C/s cooling, supports 150x150mm large die, supports C2W and C2S bonding in CoWoS and EMIB","article body","C","","","S-2d38a250de","普莱信TCB设备连续斩获龙头企业订单，率先实现国产设备规模出货 (company release, Sohu repost; original iccsz.com 2026-06-10)","https://www.sohu.com/a/1034663515_121948415","raw/sources/S-2d38a250de","build/source_text/S-2d38a250de-33fd2e74fe-v3.txt","exact","archived source (live capture)"," 科技 
+ 财经 
+ 娱乐 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+                    普莱信TCB设备连续斩获龙头企业订单，率先实现国产设备规模出货                 
+ 
+ 
+ 
+ 2026-06-10 12:05 
+ 
+                                    来源:
+                                 90说科技 
+ 
+ 
+ 
+ 
+ 
+ 
+ 近日，国内高端半导体封装设备企业普莱信智能技术有限公司（以下简称“普莱信”）宣布，公司自主研发的热压键合（TCB）设备已正式斩获多家先进封装领域和光电共封装（CPO）头部企业的批量采购订单，率先实现规模化量产出货。这一里程碑标志着国产高端键合设备在AI芯片与光电集成等前沿赛道上实现了从技术突破到产业化交付的关键跨越。 
+ 据悉，普莱信的TCB设备已全面通过客户的工艺验证与长周期稳定性测试，正式进入大批量生产状态。该设备的量产交付，不仅解决了先进封装大厂在2.5D的CoWoS，3D的HBM领域的高端设备卡脖子的供应链隐患，也极大加速了国产CPO、NPO及OCS的大规模商用落地进程。 
+ 随着AI算力需求的急剧攀升，基于2.5D/3D堆叠的先进封装工艺成为延续摩尔定律的核心路径。热压键合设备作为实现微凸块（Micro-bump）与高密度互连的关键装备，长期被国外厂商主导。普莱信TCB设备的量产，彻底打破了这一垄断格局。 
+ 
+ 据普莱信技术负责人介绍，此次量产出货的TCB设备采用自研“超精密高温纳米运动平台”和“多光谱视觉定位系统”，是目前唯一实现量产出货的国产TCB设备，贴装精度可达±1μm，实现在450℃高温，升温速率150℃/s，降温速率50℃/s，支持 150×150mm超大芯片键合，支持CoWoS、EMIB等先进封装中芯片到晶圆（C2W）、芯片到基板（C2S）的高可靠性键合，全面满足前沿封装对超细间距、低翘曲与洁净度的苛刻要求。在CPO、NPO及OCS的应用中，设备成功解决了硅光引擎的电芯片（EIC）与光芯片（PIC）微米级堆叠的键合挑战，有力支撑了下一代数据中心的光电集成。 
+ 
+ 普莱信智能成立于2017年，总部位于东莞，普莱信是一家专注于高端先进封装设备的国家级专精特新“小巨人”企业，一直深耕光电封装、先进封装、IC封装、巨量转移等前沿技术领域，合作伙伴覆盖国内外CPO、先进封装等领域的头部客户。此次TCB设备的规模出货，进一步夯实了普莱信在高端半导体封装装备领域的领先地位。 返回搜狐，查看更多   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 阅读 ( ) 
+ 
+ 
+ 
+ 
+ 平台声明 
+ 该文观点仅代表作者本人，搜狐号系信息发布平台，搜狐仅提供信息存储空间服务。 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+"
+"Q7-C-090","cited by a handoff proposal","Q7","shipments / CN_ALL / TC bonder (Hanmi)","Per multiple industry sources: 'multiple' Hanmi TC bonders delivered to one Chinese chip company in 2024, 'not large-scale', no re-order in 2025, so the customer is apparently still testing; headline says Chinese volume is small","","","","","","2025-06-23","한미반도체가 중국에 TC본더를 대규모로 납품한 것은 아니지만 국내 특허기술 등을 활용해 기술 복제를 시도할 우려는 만만치 않다","Hanmi has not delivered TC bonders to China on a large scale, but concern is not small that [Chinese firms] may try to copy the technology using domestic patents.","article body","C","","","S-b48cf94b10","[단독] 한미반도체 中 공략···HBM 핵심장비 공급 (Seoul Economic Daily, via Nate)","https://news.nate.com/view/20250623n15397","raw/sources/S-b48cf94b10","build/source_text/S-b48cf94b10-fa3dd0ed11-v3.txt","exact","archived source (live capture)"," 장비인 TC본더를 납품한 것으로 확인됐다. SK하이닉스(000660)가 HBM(고대역폭메모리) 제조에 필수인 TC본더 공급처 다변화에 나서자 한미반도체의 맞대응 전략으로 해석되지만 해외 기술 유출 우려가 제기되고, 중국을 향한 미국의 반도체 기술 제재와 결을 달리하는 것이어서 리스크로 꼽힌다. 23일 복수의 반도체 업계 관계자는 “한미반도체가 지난해 중국 반도체 기업에 복수의 TC본더를 납품했다”고 전했다. 이 업체는 올해 한미반도체에 추가 발주를 하지는 않은 것으로 파악돼 여전히 장비를 테스트 중인 것으로 알려졌다. TC본더는 서버용 인공지능(AI) 가속기의 핵심 부품인 HBM을 제조할 때 필수 장비로 10여개 이상의 D램을 수직으로 쌓을 때 열과 압력을 가해 고정하는 역할을 한다. 한미반도체 관계자는 이 사안에 TC본더를 납품했는지에 대해 “고객사 관련 정보는 밝힐 수 없다”고 말했다. 한미반도체가 중국 메모리칩 업체로 판로 확대에 나선 것은 세계 최대 HBM 생산업체인 SK하이닉스가 벤더 다변화에 나서자 맞불을 놓은 것으로 해석된다. SK하이닉스는 지난해 6월 한화세미텍에서 TC본더 2대를 납품 받은 뒤 올 들어선 한미반도체보다 더 많은 장비를 한화세미텍으로부터 공급받고 있다. 지난해 TC본더 매출의 대부분을 SK하이닉스에 의존한 한미반도체도 올 4월 SK하이닉스에 파견한 엔지니어들을 철수시키며 강한 불만을 제기한 바 있다. 한미반도체가 중국에 TC본더를 대규모로 납품한 것은 아니지만 국내 특허기술 등을 활용해 기술 복제를 시도할 우려는 만만치 않다. 반도체업계 한 전문가는 “중국에 반도체 장비를 수출하는 기업들은 중국 업체가 유사한 장비를 개발할 가능성을 염두에 둔다”며 “중국 시장이 커 매력적이지만 기술이 유출될 것이라는 점은 부담”이라고 말했다. 미국 정부가 날로 대중국 반도체 제재를 강화하는 것도 문제다. 미국 정부는 지난해 12월 HBM 수출 규제를 강화하고, 수출 금지 반도체 장비·소프트웨어를 추가한 바 있다. TC본더가 현재 중국 수출금지 품목은 아니지만 첨단 HBM을 중국이 만드는데 일조했다는 분석에 힘이 실리면 미국의 제재와 압력이 가해질 수 있다는 지적이다. 허진 기자 hjin@sedaily.com강해령 기자 hr@sedaily.com [서울경제 관련뉴스] 일부러 모기 4000만 마리 뿌린다···'특단의 조치' 내린 '이곳' ""출소하면 떵떵?""···여친한테 100억 사기친 20대, 70억 소재는 ""하루 30분 OK, 살 '쭉쭉' 빠지네""···최근 유행하는 '이 운동' 'AV 배우 만남' 주학년 ""20억 위약금 부당"" 주장 왜 ""화면 가리더니 '후'""···온라인 수업 중 전담 피운 선생님 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 최고예요 
+ 0 
+ 
+ 
+ 
+ 
+ 
+ 훈훈해요 
+ 0 
+ 
+ 
+ 
+ 
+ 
+ 어이없어요 
+ 0 
+ 
+ 
+ 
+ 
+ 
+ 속상해요 
+ 0 
+ 
+ 
+ 
+ 
+ 
+ 화나요 
+ 0 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ "
+"Q7-C-095","cited by a handoff proposal","Q7","performance_gap / GLOBAL / ICP deep-Si TSV etcher (Primo TSV 200E/300E)","OEM spec: up to three dual-station chambers per system (two wafers per chamber at once, i.e. up to 6 wafers in parallel); 8- and 12-inch; via diameter from below 1 um to several hundred um, depth up to several hundred um; NO etch rate, uniformity or selectivity published","","","","","","2026-10-15","每台系统可配置多达三个双反应台的反应腔。每个反应腔可同时加工两片晶圆。中微提供的8英寸和12英寸硅通孔刻蚀设备，均可刻蚀孔径从低至1微米以下到几百微米、深度可达几百微米的孔洞","Each system can be configured with up to three dual-station chambers; each chamber processes two wafers simultaneously. AMEC's 8- and 12-inch TSV etchers can etch holes from below 1 um to several hundred um in diameter and up to several hundred um deep.","product page","A","","","S-7959ca95dc","Primo TSV® 产品技术页 (AMEC website)","https://www.amec-inc.com/index/Lists/show/catid/29/id/289.html","raw/sources/S-7959ca95dc","build/source_text/S-7959ca95dc-0f74617c75-v3.txt","exact","archived source (live capture)","o Udx® 薄膜设备 Preforma Uniflash® TiAl Preforma Uniflash® TaN Preforma Uniflash® TiN Preforma Uniflex® AW Preforma Uniflex® HW Preforma Uniflex® CW 环保设备 VOC净化设备 等离子式废气处理设备 燃烧水洗式废气处理设备 投资者关系 公司治理 公司公告 财务信息 股票行情 投资者日历 投资者来访预约 FAQ 新闻活动 新闻发布 近期活动 精彩瞬间 招贤纳士 加入中微 社会招聘 校园招聘 实习招聘 产品支持 现场支持和零部件管理 质量方针 环境、健康和安全方针 信息安全方针 能源方针 ESG 战略政策 ESG七要素 ESG资讯 ESG报告 简体中文 EN 繁體 简体中文 English 繁體中文 关于中微 关于中微 中微介绍 全球网络 中微分公司 产品技术 刻蚀设备 MOCVD设备 薄膜设备 环保设备 投资者关系 投资者关系 公司治理 公司公告 财务信息 股票行情 投资者日历 投资者来访预约 FAQ 新闻活动 新闻活动 新闻发布 近期活动 精彩瞬间 招贤纳士 招贤纳士 加入中微 产品支持 产品支持 现场支持和零部件管理 质量方针 环境、健康和安全方针 信息安全方针 能源方针 产品技术 首页 产品技术 刻蚀设备 MOCVD设备 薄膜设备 环保设备 硅通孔技术已经成为先进封装应用的关键技术，应用于CMOS图像传感器、2.5D、三维芯片和芯片切割等领域。Primo TSV ® 是中微推出的首款用于高性能硅通孔刻蚀应用的高密度等离子体硅通孔刻蚀设备。每台系统可配置多达三个双反应台的反应腔。每个反应腔可同时加工两片晶圆。中微提供的8英寸和12英寸硅通孔刻蚀设备，均可刻蚀孔径从低至1微米以下到几百微米、深度可达几百微米的孔洞，并具有工艺协调性，可根据客户的需求产生不同的刻蚀形状（例如垂直、圆锥形和锥形等）。Primo TSV还具有多种新颖的功能，诸如预热反应台、晶圆边缘保护环、低频射频脉冲、侧引入气体均匀化技术等，为TSV应用提供所需的高技术、灵活性和生产能力。 
+硅通孔技术已经成为先进封装应用的关键技术，应用于CMOS图像传感器、2.5D、三维芯片和芯片切割等领域。Primo TSV ® 是中微推出的首款用于高性能硅通孔刻蚀应用的高密度等离子体硅通孔刻蚀设备。每台系统可配置多达三个双反应台的反应腔。 Primo TSV ® 高性能、高产能的深硅刻蚀产品 产品特点 电感式耦合高密度等离子体源的双反应台刻蚀腔 高功率射频等离子体源，并具有连续或脉冲的射频偏压 具有快速气体转换的内置气箱 晶圆边缘保护环 制程终端光学控制系统 可调节的双发射天线 竞争优势 关于中微 中微介绍 全球网络 中微分公司 产品技术 刻蚀设备 MOCVD设备 薄膜设备 环保设备 投资者关系 公司治理 公司公告 财务信息 股票行情 投资者日历 投资者来访预约 FAQ 新闻活动 新闻发布 近期活动 精彩瞬间 招贤纳士 加入中微 产品支持 现场支持和 零部件管理  质量方针 环境、健康和 安全方针 信息安全方针 能源方针 
+                            ESG
+                             
+                                        战略政策
+                                     
+             "
+"Q7-C-113","cited by a handoff keep row; cited by a handoff proposal","Q7","ramp_rate / CN_ALL / wafer inspection and metrology (patterned/unpatterned defect, 3D profile, film thickness), front-end and advanced packaging","Skyverse's modelled share of China-mainland semiconductor inspection and metrology equipment market (basis: 'simulation calculation', value; all customers), 2018 and 2020; and the foreign top-3 (KLA, AMAT, Hitachi) combined share","","0.35","","1.74","% of China inspection+metrology market (2018 0.35; 2020 1.74); foreign top-3 >70%","2018-2020","目前，我国半导体检测与量测设备市场中国产化率较低，科磊半导体、应用材料、日立作为中国市场前三大企业，合计市场份额占比超过 70%，呈现国外设备企业高度垄断的市场竞争格局。公司及国内主要竞争对手占国内市场的份额整体较小，但呈现快速增长趋势。根据模拟测算，公司市场占有率增长较为迅速，由 2018 年度的 0.35%增长至 2020 年度的 1.74%。","Domestic localisation in China's inspection/metrology market is low; KLA, AMAT and Hitachi together hold over 70%. By simulation, the company's share rose from 0.35% in 2018 to 1.74% in 2020.","PDF pp.24-25 (prospectus pp.1-1-23/24), section 四、发行人主营业务经营情况","A","","Q7-C-048;Q7-C-092","S-415a4a41e1","深圳中科飞测科技股份有限公司首次公开发行股票并在科创板上市招股说明书 (STAR IPO prospectus)","https://static.cninfo.com.cn/finalpage/2023-05-16/1216821050.PDF","raw/sources/S-415a4a41e1","build/source_text/S-415a4a41e1-28227e5a6f-v3.txt","fuzzy","research agent's saved excerpt"," 02zhon 
+ 
+ 
+ 
+深圳中科飞测科技股份有限公司 
+Skyverse Technology Co., Ltd.  
+（深圳市龙华区观澜街道新澜社区观光路 1301-14 号 101、102） 
+ 
+ 
+首次公开发行股票并在科创板上市 
+招股说明书 
+ 
+ 
+保荐人（主承销商） 
+ 
+（中国（上海）自由贸易试验区商城路 618 号） 
+本次发行股票拟在科创板市场上市，科创板公司具有研发投入大、经营
+风险高、业绩不稳定、退市风险高等特点，投资者面临较大的市场风险。投
+资者应充分了解科创板市场的投资风险及本公司所披露的风险因素，审慎作
+出投资决定。 
+
+深圳中科飞测科技股份有限公司                                         招股说明书 
+1-1-1 
+本次发行概况 
+发行股票类型 人民币普通股（A 股） 
+发行股数 本次公开发行股份 80,000,000 股，占本次发行后公司总股本的25%，本次发行均为新股，不涉及股东公开发售股份 
+每股面值 人民币 1.00 元 
+每股发行价格 人民币 23.60 元 
+发行日期 2023 年 5 月 10 日 
+拟上市的交易所和板块 上海证券交易所科创板 
+发行后总股本 32,000 万股 
+保荐人（主承销商） 国泰君安证券股份有限公司 
+招股说明书签署日期 2023 年 5 月 16 日 
+  
+深圳中科飞测科技股份有限公司                                         招股说明书 
+1-1-2 
+声  明 
+中国证监会、上海证券交易所对本次发行所作的任何决定或意见，均不表
+明其对发行人注册申请文件及所披露信息的真实性、准确性、完整性作出保证，
+也不表明其对发行人的盈利能力、投资价值或者对投资者的收益作出实质性判
+断或保证。任何与之相反的声明均属虚假不实陈述。 
+根据《证券法》的规定，股票依法发行后，发行人经营与收益的变化，由
+发行人自行负责；投资者自主判断发行人的投资价值，自主作出投资决策，自
+行承担股票依法发行后因发行人经营与收益变化或者股票价格变动引致的投资
+风险。 
+发行人及全体董事、监事、高级管理人员承诺招股 说明书及其他信息披露
+资料不存在虚假记载、误导性陈述或重大遗漏，并对其真实性、准确性、完整
+性承担个别和连带的法律责任。 
+发行人控股股东、实际控制人承诺本招股 说明书不存在虚假记载、误导性
+陈述或重大遗漏，并对其真实性、准确性、完整性承担个别和连带的法律责任。  
+公司负责人和主管会计工作的负责人、会计机构负责人保证招股 说明书中
+财务会计资料真实、完整。 
+发行人及全体董事、监事、高级管理人员、发行人的控股股东、实际控制
+人以及保荐人、承销的证券公司承诺因发行人招股 说明书及其他信息披露资料
+有虚假记载、误导性陈述或者重大遗漏，致使投资者"

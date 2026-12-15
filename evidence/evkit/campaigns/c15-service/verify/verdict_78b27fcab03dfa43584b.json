@@ -1,0 +1,17 @@
+{
+ "primary": true,
+ "independence_key": "Hengyunchang (Shenzhen Hengyunchang Vacuum Technology, 恒运昌) SSE STAR IPO first-round inquiry reply, 17 Oct 2025",
+ "matched_independent_copy": false,
+ "source_title": "关于深圳市恒运昌真空技术股份有限公司首次公开发行股票并在科创板上市申请文件的审核问询函之回复报告 (reply to SSE inquiry 上证科审〔2025〕97号)",
+ "source_date": "2025-10-17",
+ "better_original": "",
+ "grade": "A",
+ "packet_id": "78b27fcab03dfa43584b",
+ "packet_sha": "78b27fcab03dfa43584b",
+ "status": "needs-human",
+ "kind": "lower_bound",
+ "mapping_expr": "x * 4 / 365",
+ "mapped_low": 1.91,
+ "mapped_high": 1.91,
+ "notes": "Read PDF pp. 8-1-10 to 8-1-14 (question 1 part 二 (二)). Quotes match verbatim; elided text between fragments is the narrative on the 7 Oct 2022 US rule and the Aspen table heading, same entity (Hengyunchang products), same measure (首次送样至累计量产出货50台). Section (二) opens: once a tool design is frozen the RF-power supplier on that tool is not easily changed (设备定型后，不会轻易更换机台上所使用的等离子体射频电源系统供应商), and the table measures qualification at domestic OEMs for their NEW tools (客户新机台). Grade A: issuer's own disclosure in a sponsor-verified exchange filing. NAURA (北方华创; tool type not stated in the table, NAURA makes both etch and deposition) row: first sample to 50 units = 174 days -> x*4/365 = 1.91 quarters (arithmetic checked). DEFINITION FIT: does not map as an attainable instance. The card's clock starts at the cut (the import shortfall) and its population is replacement generators for the installed etch fleet; this number starts at a supplier's first sample (which came 494 days after the 7 Oct 2022 rule the reply cites) and covers an existing product qualifying on an OEM's new tools. It is a sub-interval of a post-rule response, not an observed cut-to-supply lag, so it does not show that a delta_q of this size can occur. In the same episode the interval from the 7 Oct 2022 rule to the 50th unit was 668 days = 7.32 quarters (dates are in the quote; not expressible as unit-factor arithmetic on x, so the researcher would have to re-file with the rule date and sample date as quoted inputs; even then the 2022 rule restricted tools to advanced fabs, it was not a cut on imported RF generators, and the population is still new domestic tools). At most a lower_bound (x*4/365 = 1.91 q) on a cut-to-supply lag for a substitute qualified after the cut, with the same population judgement as the AMEC row, plus: the table does not say this row is an etch tool. Lead to resolve: lower_bound or reject; NOT attainable."
+}

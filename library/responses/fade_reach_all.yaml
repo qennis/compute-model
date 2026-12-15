@@ -1,0 +1,13 @@
+# D-RS-FADE-06, 06a, 06b, 06d: the reach fade with every calibration re-done without ASML.
+# A NAMED SLICE beside the headline, never drawn into it or averaged with it.
+# Tier assumptions: tier F all = 1 (tier F = dose, handling only (the strict per-row map, D-RS-FADE-06k, 06l, 06m, 07d, 07e; research/FADEEV2/tier_map.csv)); tier O all = 1; held light_source, bandwidth; coupling on F. Left: diagnostics, set-up events, repair_down, parts.
+# Coupling (D-RS-FADE-06d): the loop term is on tier F at the headline (the fab makes and requalifies its monitor and
+# matching wafers); coupling on O is the named sensitivity "golden-tool re-anchoring lost" (fade_reach_coupling_O), always shown beside
+# the headline, never blended. Rows in params/fade_reach.csv (params_resp/ before D-RS-FADE-07).
+id: fade_reach_all
+kind: response
+label: "Reach fade, both tiers all, a named slice"
+status: stub
+sources: [D-RS-FADE-06, D-RS-FADE-06d, D-RS-FADE-06k]
+hits: {}
+model_flags: {fade_form: reach, cal_reach_F: all, cal_reach_O: all, reach_coupling: F}

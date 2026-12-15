@@ -1,0 +1,25 @@
+figure,rule,result,note
+A14,A3 no Draft,pass,frame() asserts no 'draft' in title and subtitle
+A14,A3 title <= 70 characters,pass,"68 characters: Even with allies following, an executive fold barely moves the delay"
+A14,A3 subtitle only what the plot doesn't say,pass,"units, band and static China only; results in the caption; 2 lines"
+A14,"A3 axis units, >= 2 tick labels",pass,finish() check_axes passed at render (the A14 text panel has no axis)
+A14,"A3 range outline (dashed, 0.6, darker)",pass,bands via band(); finish() outlines every fill_between
+A14,A3 logo top right on the title baseline; watermark on,pass,"artstyle from artfig bfe86c56 (logo_right, watermark, bottom padding)"
+A14,"A3 sources/date/build in caption, not plot",pass,frame(source=''); captions_A14_A25.txt carries the dated sentence and build
+A14,A3 plain words for states,pass,no retal_* / realloc_* / combo tokens in the figure text
+A14,named states range only,pass,"named states drawn as 5-95 bands only (dashed outlines; US-only fold and package as dashed / dotted band edges), no median lines; told apart by colour and direct labels"
+A14,5-95 per-run,pass,"5th-95th percentile over 10,000 runs; differences computed per run on the same draws (draw_ids checked equal)"
+A14,data rows,pass,119 rows in A14_data.csv; source A3G_series.csv (grid-20261209-7cb3c624 seeds 1-5 n 10000)
+A14,build,pass,7cb3c624 (cells bit-identical to 50709811 / fabf1bc8)
+A25,A3 no Draft,pass,frame() asserts no 'draft' in title and subtitle
+A25,A3 title <= 70 characters,pass,"64 characters: The H200 release cuts the delay most around 2028, little by 2030"
+A25,A3 subtitle only what the plot doesn't say,pass,"units, band and static China only; results in the caption; 2 lines"
+A25,"A3 axis units, >= 2 tick labels",pass,finish() check_axes passed at render
+A25,"A3 range outline (dashed, 0.6, darker)",pass,bands via band(); finish() outlines every fill_between
+A25,A3 logo top right on the title baseline; watermark on,pass,"artstyle from artfig bfe86c56 (logo_right, watermark, bottom padding)"
+A25,"A3 sources/date/build in caption, not plot",pass,frame(source=''); captions_A14_A25.txt carries the dated sentence and build
+A25,A3 plain words for states,pass,no retal_* / realloc_* / combo tokens in the figure text
+A25,named states range only,pass,"package and package + H200 drawn as 5-95 bands only with direct labels; the right panel's median is a per-run difference, not a named state (lead, 9 Dec)"
+A25,5-95 per-run,pass,"5th-95th percentile over 10,000 runs; differences computed per run on the same draws (draw_ids checked equal)"
+A25,data rows,pass,51 rows in A25_data.csv; source A3G_series.csv (grid-20261209-7cb3c624 seeds 1-5 n 10000)
+A25,build,pass,7cb3c624 (cells bit-identical to 50709811 / fabf1bc8)

@@ -1,0 +1,16 @@
+# D381 (2) sensitivity defaults (C378-65, flag --sens china_share). Read ONLY under that flag and ONLY for a block whose state entry
+# has no "china_share". Not a headline input.
+#
+# share = China-origin share of the block's total use (the engine draws it uniformly, then U0 = sum O / share). Keys are
+# "<country>.<input>" and match exactly (block definitions differ by state: S2's KR.magnets_DyTb_SmCo is a Dy/Tb-bearing subset,
+# S0q / S4's KR.magnets all RE magnets). A block not listed keeps the headline U0 (independent draw, U0 = max(U0, sum O)); the run
+# logs it in V2_CHECKS. Each range below rests on the evidence cited on its line (ids in evidence/tables/evidence.csv); the grade is
+# the weakest link.
+china_share:
+  US.magnets_civil:    {share: [0.70, 0.93], grade: A, evidence: "RV2IN-S0qS4-P-041; RV2IN-S0qS4-P-039", reason: "GACC China RE magnets 494-520 t/mo of all-origin use 556-705 (the D373c / C378-16 rebuild): 494/705 = 0.70, 520/556 = 0.94 -> 0.93"}
+  KR.magnets:          {share: [0.80, 0.93], grade: B, evidence: "RV2IN-S0qS4-P-027; RV2IN-S0qS4-P-091", reason: "KR-reported 850511 imports China 0.9295 by kg (A-); top = all use imported; low = imports 527 t/mo + domestic JS Link ~83 t/mo (1,000 t/y, CAP row 9, C): 0.93 x 527 / 610 = 0.80"}
+  KR.graphite:         {share: [0.65, 0.90], grade: C, evidence: "RV2IN-S0qS4-P-028; RV2IN-S0qS4-P-092", reason: "KR-reported 380110 imports China 0.9027 by kg (A-) is the top; natural graphite (flake / spherical) not built, so the low end 0.65 is a judgement (D) widening down"}
+  JP.heavy_re_dy_tb:   {share: [0.72, 0.80], grade: B, evidence: "RV2IN-S0qS4-P-031; RV2IN-S0qS4-P-042; RV2IN-S0qS4-P-087", reason: "China Dy+Tb to Japan 15.2 t/mo (2024, GACC, A) of 19-21 t/mo (+ Lynas via JARE 3.8-5.6, C): 15.2/21 = 0.72, 15.2/19 = 0.80"}
+  JP.graphite:         {share: [0.50, 0.93], grade: C, evidence: "RV2IN-S0qS4-P-026; RV2IN-S0qS4-P-046; RV2IN-S0qS4-P-090", reason: "JP-reported 380110 China 0.9306 by kg (A-) is the top; Japan's own China-origin record 8,236 t/mo against use up to 18,000 gives ~0.46 at the state's top, rounded to 0.50 (D)"}
+  US.ann57_HoErTmEuYb: {share: [0.70, 1.00], grade: D, evidence: "", reason: "the input row's own basis: US use = O / China share 0.7-1.0 (Ho 100% China, heavy-RE NIR 100%, RR:62 A; share D)"}
+  JP.ann57_HoErTmEuYb: {share: [0.90, 1.00], grade: B, evidence: "", reason: "the input row's own basis: JP 90+% of medium / heavy RE from China (RR:45, B)"}

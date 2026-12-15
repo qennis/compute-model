@@ -1,0 +1,19 @@
+# US fold drawn, the Netherlands easing alone drawn jointly with it
+id: match_fold_nlsolo
+kind: policy
+label: mirror, fade, US fold drawn, the Netherlands eases alone drawn jointly with it; no reallocation
+status: example
+sources:
+- D128
+base: match_fold
+hits:
+  china:
+    ease_q:NL: allyfold.NL.solo_lag_q
+    ease_u:NL: allyfold.NL.solo_u
+    ease_prob:NL: allyfold.NL.solo_prob
+    ease_joint_prob:NL: allyfold.NL.solo_prob_fold
+    ease_joint_q:NL: fold.q+allyfold.NL.solo_after_us_q
+    ease_goods:NL: allyfold.NL.solo_relief_goods
+    ease_service:NL: allyfold.NL.solo_relief_service
+note: Migrated from configs/toy.yaml phase6.allied['M-fold-NLsolo'] (lane A1, D-RS-A1-01). US fold drawn, the Netherlands easing alone
+  drawn jointly with it.

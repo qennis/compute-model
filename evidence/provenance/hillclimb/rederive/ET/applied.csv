@@ -1,0 +1,5 @@
+param_id,before,after,status,why
+etch.sic_ring.delta_q,4|8|16,4|8|16,applied,keep
+etch.esc.r_keep,0.05|0.5|0.95,0.05|0.5|0.95,applied,keep
+service.etch.cover_growth_q,0|0.03|0.1,0|0.03|0.1,applied,keep
+etch.esc.lever,|JP|,,not applied: derivation fails,'value_low'

@@ -1,0 +1,11 @@
+# Months model (configs/toy.yaml phase2 R2): embargo of magnets and gallium. Phase-2 only (D-RS-A2-02).
+id: retal_r2
+kind: retaliation
+label: "embargo of magnets and gallium"
+status: example
+sources: [retal.R2.depth, D095, D-RS-A2-01]
+hits:
+  west:
+    dy_magnet: retal.R2.depth
+    gallium: retal.R2.depth
+    cascade: retal.cascade

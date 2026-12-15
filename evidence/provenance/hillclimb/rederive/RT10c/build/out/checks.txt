@@ -1,0 +1,39 @@
+split S_RE_US2021: shares as published, sum 1.000
+split S_RE_WORLD2019: shares as published, sum 1.004
+split S_RE_EU2016_18: shares as published, sum 1.000
+split S_RE_JP: tonnes normalised by their sum 16869
+split S_Y_EU: shares as published, sum 1.000
+split S_ND_EU: shares as published, sum 0.970
+split S_PR_EU: shares as published, sum 1.000
+split S_DY_EU: shares as published, sum 1.000
+split S_TB_EU: shares as published, sum 1.000
+split S_NDPR_JP: shares as published, sum 1.000
+split S_MAG_WORLD2020: shares as published, sum 1.000
+split S_MAG_US2020: shares as published, sum 0.999
+split S_GA_US2025: shares as published, sum 1.000
+split S_GA_EU: shares as published, sum 1.000
+split S_GA_WORLD2019: shares as published, sum 1.000
+split S_GE_EU: shares as published, sum 1.000
+split S_GE_WORLD2016: shares as published, sum 1.000
+split S_SB_US2025: shares as published, sum 1.000
+split S_SB_EU: shares as published, sum 1.000
+split S_IN_EU: shares as published, sum 1.000
+split S_FS_EU: shares as published, sum 0.990
+split S_HF_PROXY: weight normalised by their sum 0.63
+split S_GR_EU2016: shares as published, sum 1.000
+split S_W_US2025: shares as published, sum 1.000
+split S_W_EU: shares as published, sum 1.000
+split S_NE_US2025: shares as published, sum 1.000
+split S_GR_WORLD2014: shares as published, sum 1.000
+split S_LU_EU: shares as published, sum 1.000
+split S_SM_EU: shares as published, sum 1.000
+split S_GD_EU: shares as published, sum 1.000
+split S_ER_EU: shares as published, sum 1.000
+split S_EU_EU: shares as published, sum 1.000
+split S_HOGRP_EU: shares as published, sum 1.000
+split S_SC_W: shares as published, sum 1.000
+split S_Y_WORLD2025: shares as published, sum 1.000
+split S_MAG_WORLD2019R: shares as published, sum 1.003
+input x country x variant cells: 159; with a split: 139; without (NONE): 20
+industry rows written: 1919
+ERRORS: 0

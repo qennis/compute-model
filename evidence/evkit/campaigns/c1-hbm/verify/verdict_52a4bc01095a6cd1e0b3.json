@@ -1,0 +1,16 @@
+{
+ "packet_id": "52a4bc01095a6cd1e0b3",
+ "status": "rejected",
+ "grade": "C",
+ "primary": false,
+ "independence_key": "CGS International broker note on Hanmi Semiconductor (China HBM TSV capacity forecast)",
+ "source_title": "HBM/Die Bonding Semicap Outlook (Tech Fund newsletter)",
+ "source_date": "2026-03-16",
+ "notes": "Quote exact; it sits inside a block quote from CGS International (CGSI) relayed by the Tech Fund Substack, part of a broker forecast of Hanmi's China-bound bonder exports. Forecast (end-2026F 60k, end-2027F 127k wafers/month of HBM TSV capacity, all Chinese HBM players). Definition fit fails: TSV capacity growth is not Western TSV-tool imports per acquired TSV tool (capacity can be added with domestic tools, and the broker's own context is localisation). Mapping onto hbm_tsv.M0_rel needs division by litho.M0/litho.N_W0 (model/china.py:285), a model value, not unit-factor arithmetic. Grade C: relay of a broker note via a newsletter, no method stated. The CGSI note itself was not openable (no public URL in the page); re-filing against it would not cure the definition mismatch.",
+ "packet_sha": "52a4bc01095a6cd1e0b3",
+ "mapping_expr": "",
+ "mapped_low": null,
+ "mapped_high": null,
+ "matched_independent_copy": false,
+ "better_original": ""
+}

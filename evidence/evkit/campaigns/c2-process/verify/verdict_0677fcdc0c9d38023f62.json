@@ -1,0 +1,16 @@
+{
+ "packet_id": "0677fcdc0c9d38023f62",
+ "status": "rejected",
+ "grade": "D",
+ "primary": false,
+ "independence_key": "Tianxia Gongchang Research (天下工厂产业研究院), China Semiconductor Equipment Market 2026 report",
+ "mapping_expr": "x",
+ "mapped_low": 16,
+ "mapped_high": 16,
+ "source_title": "China Semiconductor Equipment Market 2026: Scale, Competition, and Localization Roadmap",
+ "source_date": "2026-05-30",
+ "better_original": "",
+ "notes": "Rejected: the source does not state a ramp duration. 2026 and 2030 are just the first and last columns of the forecast table (the 2030 cell reads '~44%+', so it is still rising: the end of the report's horizon, not the end of a ramp). Turning the table's horizon into A_ramp_q is the extractor's inference. Also a forecast of national penetration share (all nodes, value basis), not domestic deliveries relative to imports. The source is grade D (see packet 8e6183c209d8f8ef9cfe: unsourced, internally inconsistent; its own conclusions give etch 25% -> 40% by 2030, a different path).",
+ "packet_sha": "0677fcdc0c9d38023f62",
+ "matched_independent_copy": false
+}

@@ -1,0 +1,60 @@
+{
+ "fig": "a23",
+ "policy": "ndaa_fy27_final",
+ "states": {
+  "pkg_none": [
+   "realloc_none",
+   null,
+   null
+  ],
+  "usonly_none": [
+   "realloc_none",
+   "usonly",
+   null
+  ],
+  "pkg_mix": [
+   "realloc_mix",
+   null,
+   null
+  ],
+  "usonly_mix": [
+   "realloc_mix",
+   "usonly",
+   null
+  ]
+ },
+ "retaliation": "R0",
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "n_per_seed": 2000,
+ "n": 10000,
+ "build": "bb59b233",
+ "git_head": "c076997f",
+ "run_id": "artfig2-a23 seeds 1-5 n 10000 (scripts c076997f, model bb59b233, ndaa_fy27_final, R0, China only)",
+ "parity_max_abs": 0.0,
+ "cut_checks": {
+  "pkg_none": {
+   "allied_max": 1.0,
+   "us_max": 0.9993467921368273
+  },
+  "usonly_none": {
+   "allied_max": 0.0,
+   "us_max": 0.9993467921368273
+  },
+  "pkg_mix": {
+   "allied_max": 1.0,
+   "us_max": 0.9993467921368273
+  },
+  "usonly_mix": {
+   "allied_max": 0.0,
+   "us_max": 0.9993467921368273
+  }
+ },
+ "decision": "D-RS-ARTFIG2-02",
+ "seconds": 15
+}

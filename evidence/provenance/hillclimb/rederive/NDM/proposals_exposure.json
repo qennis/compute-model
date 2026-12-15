@@ -1,0 +1,18 @@
+[
+ {
+  "param_id": "west.nd_magnet.exposure",
+  "name": "west.nd_magnet.exposure",
+  "current": "0.05|0.41|0.95",
+  "current_method": "judgement",
+  "action": "re-base",
+  "proposed_method": "judgement",
+  "function": "pipeline.derivations.methods:judgement",
+  "evidence_ids": "RNDM-015;RNDM-016;RNDM-017;RNDM-018;RNDM-019;RNDM-020;RNDM-021;RNDM-022;RNDM-023;RNDM-024;RNDM-025;P4A-052-q1;P4S-055-q1;B10-035;P4A-051",
+  "args": "{\"value_low\": \"0.05\", \"value_central\": \"0.41\", \"value_high\": \"0.95\"}",
+  "proposed": "0.05|0.41|0.95",
+  "range_rule_basis": "keep (the new rows state motor types of single products, not a share of cooling capacity; a judgement cannot move the central or narrow)",
+  "definition_fit": "model/core.py share_rows: west.nd_magnet.china_share = exposure x origin_share under model.nd_magnet_share split; exposure is the share of new US AI data-centre cooling capacity (2027) whose motors use sintered NdFeB, any origin (parameter_rows note; expert question T53). The new rows say which products use NdFeB or rare-earth-free motors; none gives a share of capacity. Bonded NdFeB in server and rack fans (Neo, Tohoku) is outside the quantity.",
+  "reason": "Values 0.05|0.41|0.95 kept, re-based on maker-level records (before: the same judgement of block MG, informed by P4A-052, P4S-055, B10-035, P4A-051). New record, by subsystem. Chillers: Trane's data-centre air-cooled chiller runs its compressor and condenser fans on PM motors as standard (RNDM-015, A); Carrier's data-centre 30XF offers a PM compressor motor only as option 329 (RNDM-016, A); the YORK YZ magnetic-bearing chiller uses an induction motor (RNDM-017, A), so magnetic bearings do not imply NdFeB; the Turbocor (Danfoss) compressor motor was designed on a solid rare-earth rotor, NdFeB named (RNDM-018, B); a Chinese market study names high-performance NdFeB as the core material of maglev compressor motors, data centres half their demand (RNDM-025, C). Pumps: Grundfos's MGE PM pump motors (on its CDU pump) carry neodymium magnets (RNDM-019, A), while Nidec markets a rare-earth-free IE5 motor for CDUs (RNDM-020, A) and KSB's SuPremE is magnetless (RNDM-021, A). Fans: ebm-papst's RadiPac plug fans for AHUs, fan walls and CRAHs use magnets with no rare earths (RNDM-022, A; with P4A-052). Liquid cooling (CDU pumps) reaches about 60% of AI chips in 2027 (TrendForce; RNDM-023, B), and sintered-magnet makers name data-centre cooling as a growing NdFeB use (Ningbo Yunsheng; RNDM-024, A). Reading: every cooling subsystem exists in both an NdFeB and a rare-earth-free version, so neither end is ruled out (low: a site of induction chillers, SynRM or ferrite pumps and ferrite fans; high: PM chillers and PM CDU pumps throughout); the new rows lean the share upward of 0.41 for liquid-cooled halls (PM compressors standard at Trane and Daikin, neodymium in Grundfos's pump motors), a lean of judgement, not a measurement, so the central is not moved. What would settle it: maker statements of magnet material (Danfoss Turbocor, Trane, Carrier, Vertiv/Boyd/Delta CDU pumps, Ziehl-Abegg ECblue; end-of-life sheets like Grundfos's are the productive route), a split of data-centre chiller shipments by motor type (Dell'Oro, BSRIA), or one hyperscaler's bill of cooling equipment per MW.",
+  "confidence": "medium"
+ }
+]

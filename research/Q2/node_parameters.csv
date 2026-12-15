@@ -1,0 +1,67 @@
+node,parameter,low_P10,central_P50,high_P90,unit,claim_ids,grade,distribution
+all,kappa,4.5,4.6,5.5,-,Q2-C-006;Q2-1-025;Q2-D-001,C,pos
+all,E_half,4.0,5.0,6.0,%,Q2-1-030,C,pos
+all,s_dose,0.7,0.82,0.94,nm/%,Q2-1-030,A,pos
+all,d0_3s,1.2,2.0,3.0,%,Q2-1-027;Q2-3-020;Q2-1-032;Q2-D-010,C,pos
+all,f0_3s,20.0,29.0,40.0,nm,Q2-1-026;Q2-D-009,C,pos
+all,Y_res,0.97,0.98,0.99,-,Q2-C-008,C,frac
+all (bottom-up check),sigma_loc,0.6,0.9,1.3,nm,Q2-1-004;Q2-1-035,C,pos
+all (bottom-up check),N_feat,100000000.0,1000000000.0,5000000000.0,features,Q2-1-008;Q2-1-019,C,pos
+all (bottom-up check),CDg_3s,1.1,2.0,2.7,nm,Q2-1-027;Q2-1-035,C,pos
+all (quarters curve),drift_overlay_per_quarter,0.0,0.3333333333333333,1.0,nm (3 sigma) per quarter,Q2-D-011;W1-110;W1-129;W1-132;W1-012;W1-013,D,pwl
+all (quarters curve),drift_focus_per_quarter,0.0,1.0,3.0,nm (3 sigma) per quarter,Q2-D-011;W1-110;W1-129;W1-132;W1-012;W1-013,D,pwl
+all (quarters curve),drift_cd_per_quarter,0.0,0.11666666666666665,0.35,nm (3 sigma) per quarter,Q2-D-011;W1-110;W1-129;W1-132;W1-012;W1-013,D,pwl
+28nm,A,500,500,500,mm2,Q2-C-006,C,fixed
+28nm,S,5.75,6.5,8.0,nm,Q2-1-041;Q2-1-021;Q2-1-012,C,pos
+28nm,O,3.0,3.25,3.5,nm,Q2-1-041;W1-144;Q2-D-007,C,pos
+28nm,L,8,10,15,exposures,Q2-2-030,C,pos
+28nm,DOF,110,140,180,nm,Q2-D-008,D,pos
+28nm,Y_line,0.95,0.98,0.99,-,Q2-C-001,C,frac
+28nm,Y_nonpat,0.88,0.94,0.99,-,Q2-C-002,C,frac
+28nm,Y_random,0.8,0.86,0.89,-,Q2-C-003,C,frac
+28nm,M_bu,20.0,22.5,25.0,nm,Q2-2-042;Q2-1-006,C,pos
+16/14nm,A,500,500,500,mm2,Q2-C-006,C,fixed
+16/14nm,S,3.75,4.25,5.0,nm,Q2-1-041;Q2-1-021;Q2-1-012,C,pos
+16/14nm,O,3.0,3.25,3.5,nm,Q2-1-041;W1-144;Q2-D-007,C,pos
+16/14nm,L,16,18,22,exposures,Q2-2-030,C,pos
+16/14nm,DOF,90,110,130,nm,Q2-1-031;Q2-D-008,C,pos
+16/14nm,Y_line,0.93,0.97,0.99,-,Q2-C-001,C,frac
+16/14nm,Y_nonpat,0.88,0.94,0.99,-,Q2-C-002,C,frac
+16/14nm,Y_random,0.74,0.82,0.85,-,Q2-C-003,C,frac
+16/14nm,M_bu,14.0,16.0,18.0,nm,Q2-2-042;Q2-1-006,C,pos
+7nm generic,A,500,500,500,mm2,Q2-C-006,C,fixed
+7nm generic,S,2.5,3.0,3.6,nm,Q2-1-021;Q2-1-041;Q2-1-033;Q2-1-010,B,pos
+7nm generic,O,3.0,3.25,3.5,nm,Q2-1-041;W1-144,C,pos
+7nm generic,L,32,38,45,exposures,Q2-2-030;Q2-1-022,C,pos
+7nm generic,DOF,65,78,90,nm,Q2-3-006;Q2-D-008,C,pos
+7nm generic,Y_line,0.93,0.97,0.99,-,Q2-C-001,C,frac
+7nm generic,Y_nonpat,0.88,0.94,0.99,-,Q2-C-002,C,frac
+7nm generic,Y_random,0.69,0.77,0.82,-,Q2-C-003,C,frac
+7nm generic,M_bu,9.0,10.0,11.0,nm,Q2-2-042;Q2-2-034,C,pos
+SMIC N+2,A,500,500,500,mm2,Q2-C-006,C,fixed
+SMIC N+2,S,2.5,3.1,3.8,nm,Q2-D-003;Q2-2-003;Q2-2-004;Q2-2-005;Q2-2-006,C,pos
+SMIC N+2,O,2.0,2.75,3.5,nm,Q2-D-007;W1-144;W1-147;Q2-1-041,C,pos
+SMIC N+2,L,32,38,45,exposures,Q2-2-030;Q2-2-036,C,pos
+SMIC N+2,DOF,65,78,90,nm,Q2-3-006;Q2-D-008,C,pos
+SMIC N+2,Y_line,0.93,0.97,0.99,-,Q2-C-001,C,frac
+SMIC N+2,Y_nonpat,0.88,0.94,0.99,-,Q2-C-002,C,frac
+SMIC N+2,Y_random,0.69,0.77,0.82,-,Q2-C-003,C,frac
+SMIC N+2,M_bu,9.5,10.5,11.0,nm,Q2-2-042;Q2-D-002,C,pos
+SMIC N+3,A,500,500,500,mm2,Q2-C-006,C,fixed
+SMIC N+3,S,2.0,2.5,3.0,nm,Q2-D-004;Q2-2-003;Q2-1-033,C,pos
+SMIC N+3,O,2.0,2.75,3.5,nm,Q2-D-007;W1-144;W1-147,C,pos
+SMIC N+3,L,38,46,55,exposures,Q2-D-006;Q2-2-008;Q2-2-036,D,pos
+SMIC N+3,DOF,45,60,80,nm,Q2-D-008;Q2-1-028,D,pos
+SMIC N+3,Y_line,0.93,0.97,0.99,-,Q2-C-001,C,frac
+SMIC N+3,Y_nonpat,0.88,0.94,0.99,-,Q2-C-002,C,frac
+SMIC N+3,Y_random,0.65,0.74,0.8,-,Q2-C-003;Q2-D-006,D,frac
+SMIC N+3,M_bu,7.5,8.1,9.0,nm,Q2-2-042;Q2-2-003,C,pos
+CXMT G4,A,100,100,100,mm2,Q2-C-010,C,fixed
+CXMT G4,S,2.5,3.3,4.0,nm,Q2-D-005;Q2-1-024;Q2-1-034;Q2-1-038;Q2-3-022,C,pos
+CXMT G4,O,2.5,3.25,3.75,nm,Q2-D-007;W1-144,C,pos
+CXMT G4,L,9,11,16,exposures,Q2-D-006;Q2-1-024;Q2-C-010,D,pos
+CXMT G4,DOF,50,70,90,nm,Q2-D-008,D,pos
+CXMT G4,Y_line,1.0,1.0,1.0,-,Q2-C-010,C,fixed
+CXMT G4,Y_nonpat,1.0,1.0,1.0,-,Q2-C-010,C,fixed
+CXMT G4,Y_random,0.9,0.95,0.99,-,Q2-C-010,C,frac
+CXMT G4,M_bu,7.0,7.5,8.0,nm,Q2-2-042;Q2-2-011,C,pos

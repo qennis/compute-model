@@ -1,0 +1,13 @@
+param,block,value_low,value_central,value_high,unit,placeholder,ledger_id,note
+cert.rule_q.fast.SA6691,hillclimb_nda,0,0.33,1.33,quarters,n,,"Block NDA (D-HC-50, 2026-10-27; the NDAA vehicle). SA 6691 sec. 6040's (c)(2) rules: quarters after the US cut, read for C-B-fast and C-B-partial under model.bill_text SA6691 (model/cert.py RULE_Q_TEXT)."
+t.apa_overlay.SA6691,hillclimb_nda,0,0,0,quarters,n,,"Block NDA (D-HC-50, 2026-10-27; the NDAA vehicle). SA 6691 (h) applies ECRA 1762, so the APA overlay is 0 (model/cert.py APA_TEXT)."
+fold.cert_extra_q.SA6691,hillclimb_nda,0,1,1.33,quarters,n,,"Block NDA (D-HC-50, 2026-10-27; the NDAA vehicle). The fold's certification slip under SA 6691 (core.derived reads <row>.<bill_text>)."
+concession.relief_service.SA6691,hillclimb_nda,0,0.45,0.85,share,n,,"Block NDA (D-HC-50, 2026-10-27; the NDAA vehicle). The concession's servicing relief under SA 6691 (core.derived reads <row>.<bill_text>)."
+reach.cb.us_firm.SA6691,hillclimb_nda,0.85,0.94,1.0,share,n,,"Block NDA (D-HC-50, 2026-10-27; the NDAA vehicle). The (c)(2) column's reach under SA 6691's direct jurisdiction (model/reach.py cell: no BIS-response map)."
+reach.cb.ally_home.SA6691,hillclimb_nda,0.4,0.59,0.9,share,n,,"Block NDA (D-HC-50, 2026-10-27; the NDAA vehicle). As reach.cb.us_firm.SA6691."
+reach.cb.ally_china_sub.SA6691,hillclimb_nda,0.35,0.52,0.85,share,n,,"Block NDA (D-HC-50, 2026-10-27; the NDAA vehicle). As reach.cb.us_firm.SA6691."
+reach.cb.third_party.SA6691,hillclimb_nda,0.25,0.39,0.7,share,n,,"Block NDA (D-HC-50, 2026-10-27; the NDAA vehicle). As reach.cb.us_firm.SA6691."
+litho.covered_share.SA6691,hillclimb_nda,0.45,0.65,0.85,share of fleet,n,,"Block NDA (D258, 2026-10-28; the NDAA vehicle). The group fleet's share at SA 6691 covered facilities: read by china.covered_share under model.bill_text SA6691 (resist_reach facility; service_scope facility, not facility_named: the scanners are countrywide)."
+track.covered_share.SA6691,hillclimb_nda,0.45,0.65,0.9,share,n,,"Block NDA (D258). As litho.covered_share.SA6691, for the tracks (facility share, or countrywide on a BIS/State (A) determination)."
+etch.covered_share.SA6691,hillclimb_nda,0.55,0.8,0.95,share of fleet,n,,"Block NDA (D258). As litho.covered_share.SA6691, for Western etch and deposition: covered SME countrywide or at covered facilities, s + (1 - s) f."
+default.group.covered_share.SA6691,hillclimb_nda,0.6,0.85,1,share of fleet,n,,Block NDA (D258). Every group without its own .SA6691 row (the HBM back-end groups) under SA 6691; hbm_tsv is countrywide under facility_named.

@@ -1,0 +1,38 @@
+path,row,low,central,high,unit,method,evidence_ids,grade
+supply,west_core.sales.2022,,250000,,B300e per year,transformation,USC1-CTS-011,B
+supply,west_core.sales.2023,,590000,,B300e per year,transformation,USC1-CTS-011,B
+supply,west_core.sales.2024,,2.2e+06,,B300e per year,transformation,USC1-CTS-012,B
+supply,west_core.sales.2025,,6.3e+06,,B300e per year,transformation,USC1-CTS-013,B
+supply,west_core.sales.2026,,1.7e+07,,B300e per year,transformation,USC1-CTS-014,B
+supply,west_core.sales.2027,,4.7e+07,,B300e per year,transformation,USC1-CTS-015,B
+supply,west_core.cn_sales.2022,,11000,,B300e per year,transformation,USC1-CTS-011,B
+supply,west_core.cn_sales.2023,,15000,,B300e per year,transformation,USC1-CTS-011,B
+supply,west_core.cn_sales.2024,,68000,,B300e per year,transformation,USC1-CTS-012,B
+supply,west_core.cn_sales.2025,,220000,,B300e per year,transformation,USC1-CTS-013,B
+supply,west_core.cn_sales.2026,,450000,,B300e per year,transformation,USC1-CTS-014,B
+supply,west_core.cn_sales.2027,,1.1e+06,,B300e per year,transformation,USC1-CTS-015,B
+supply,west_core.sales_scale,0.6875,1,1.3125,multiplier,transformation,USC1-CTS-020,B
+supply,west_core.ship_growth_yr,0,0.4,1,share per year,judgement,USC1-SUPPLY-005;USC1-ACCEL-037;USC1-CTS-015,D
+supply,west_core.install_lag_q,0.5,1,2,quarters,judgement,USC1-CTS-019;USC1-ACCEL-037,C
+supply,west_core.us_share,0.59,0.75,0.85,share,transformation,USC1-CTS-002,B
+supply,west_core.allies_share,0.05,0.097,0.15,share,judgement,USC1-CTS-004;USC1-CTS-001;USC1-CTS-002,C
+supply,west_core.us_flow_ratio.2027,0.833333,0.97619,1.03571,ratio,transformation,USC1-CTS-030,B
+supply,west_core.us_flow_ratio.2028,0.75,0.904762,1,ratio,transformation,USC1-CTS-030,B
+supply,west_core.h100e_per_b300e,,2.5,,H100e per B300e,transformation,USC1-CTS-018,B
+supply,west_core.hbm_share.skhynix,,0.5,,share,transformation,USC1-SUPPLY-042,B
+supply,west_core.hbm_share.samsung,,0.33,,share,transformation,USC1-SUPPLY-043,B
+supply,west_core.hbm_share.micron,,0.18,,share,transformation,USC1-SUPPLY-044,B
+supply,west_core.hbm_spare,0,0.1,0.3,share,judgement,USC1-SUPPLY-009;USC1-SUPPLY-002,D
+supply,west_core.wafer_spare,0,0.15,0.4,share,judgement,USC1-SUPPLY-015;USC1-SUPPLY-002,D
+supply,west_core.n3_share,0.3,0.6,0.9,share,judgement,USC1-SUPPLY-015;USC1-CTS-031,D
+supply,west_core.b300e_per_wafer.n4,,24,,B300e per wafer,transformation,USC1-CTS-031,B
+supply,west_core.b300e_per_wafer.n3,,85,,B300e per wafer,transformation,USC1-CTS-032,B
+power,west_core.gw0.us,25,33,45,GW facility,bounding,USC1-CTS-022;USC1-CTS-029;USC1-CTS-028;USC1-CTS-027;USC1-CTS-024;USC1-POWER-013;USC1-POWER-031;USC1-POWER-029;USC1-POWER-030,B
+power,west_core.kw_per_b300e,2.25819,2.50965,2.76111,kW facility per B300e,transformation,USC1-POWER-032;USC1-POWER-013;USC1-POWER-031,B
+power,west_core.n3_eff,1.5,2.2,3.5,ratio,judgement,USC1-CTS-031;USC1-CTS-032;USC1-POWER-032,D
+power,west.perf_growth_q,0.02,0.05,0.09,per quarter,transformation,B9-010-g1,C
+power,west.chip_margin,-0.32,-0.08,0.2,ratio,judgement,RWP-026;CM1-D01;CM1-D02;CM1-D03;CM1-D04,C
+power,west.gate0,0.08,0.13,0.34,share of P_W0 per quarter,bounding,B9-007-c1-g1;RWP-025;RWP-024;RWP-023;CM1-011;USC1-CTS-030;USC1-CTS-026;USC1-POWER-011;USC1-POWER-013;USC1-POWER-031,C
+power,west.gate_growth,-0.02,0.04,0.13,per quarter,bounding,RWP-023;RWP-022;RWP-015;RWP-025;B9-008;PWX-005;PWX-006;PWX-007;PWX-009,C
+power,west.P_W0,,1,,power,judgement,,none
+both (stock),west.hw_life_q,16,24,40,quarters,bounding,RWP-016;RWP-017;RWP-018;RWP-019;RWP-020;RWP-021,A

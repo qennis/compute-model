@@ -1,0 +1,9 @@
+# D-RS-A3-01: reallocation response "full": every channel, the whole rest of the fleet gives (china.realloc_policy lam 1, far
+# True, no floor). Today's names: phase6 M-full, M-full-fold, M-full-NLsolo, ...
+id: realloc_full
+kind: response
+label: "Reallocation: full priority"
+status: example
+sources: [D107, D-HC-50]
+hits: {}
+model_flags: {realloc: full}

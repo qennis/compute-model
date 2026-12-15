@@ -1,0 +1,9 @@
+param_id,before,after,status,why
+etch.esc.pi,0.2|0.7|1,0.2|0.7|1,applied,re-base
+track.qual_lag_q,1|4|12,1|4|12,applied,re-base
+etch.rf_gen.dom_end_yr,2029|2031|2036,2029|2031|2040,applied,widen
+conv.life_econ_q,20|28|40,20|28|40,applied,re-base
+hbm_tsv.M0_rel,0.3|1|2,0.3|1|5.1,applied,widen
+hbm_thin.M0_rel,0.3|1|2,0.3|1|6.8,applied,widen
+hbm_bond.M0_rel,0.3|1|2,0.3|1|7.0,applied,widen
+hbm_metro.M0_rel,0.3|1|2,0.3|1|6.5,applied,widen

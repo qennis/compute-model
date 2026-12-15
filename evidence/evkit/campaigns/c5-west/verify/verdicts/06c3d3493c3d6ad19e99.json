@@ -1,0 +1,14 @@
+{
+ "packet_id": "06c3d3493c3d6ad19e99",
+ "status": "rejected",
+ "grade": "C",
+ "primary": false,
+ "independence_key": "OilPrice.com, M. Kern, 22 Aug 2026 (author's own estimate)",
+ "mapping_expr": "",
+ "source_title": "The Gas Turbine Shortage Just Became AI's Biggest Constraint",
+ "source_date": "2026-08-22",
+ "notes": "Checked the capture (section 'This Bottleneck Gets Solved by Governors, Not Factories'). Context changes the meaning: the sentence is 'the shortfall gets covered by whatever can be delivered inside 24 to 36 months, mostly reciprocating engines' - the 24-36 months is the author's horizon until turbines ordered now arrive (the article's 2027 demand gap against 2030-31 turbine slots), i.e. a window of time to fill, not a measured or stated lead time for reciprocating engines or for replacement power. The article's own lead-time statement for engines is that Caterpillar and Wartsila order books are 'full into 2028', a queue, which the card (D-HC-09) assigns to west.src_flex, not to this lag. No source or method is given for the 24-36 figure (the Goldman Sachs and OEM figures in the article are about demand and turbine backlogs, not this window), so it is the commentator's own estimate. It also concerns a general shortfall of new power, not a switch after a solar-plus-storage shortfall. Arithmetic months/3 is unit-factor, but the number does not measure the parameter. Also filed as two one-sided packets (low only / high only) from one sentence, which evkit propose cannot use as a range. Grade C (secondary, no stated method). Rejected; not worth re-filing.",
+ "packet_sha": "06c3d3493c3d6ad19e99",
+ "better_original": "",
+ "matched_independent_copy": false
+}

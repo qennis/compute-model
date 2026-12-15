@@ -1,0 +1,10 @@
+# D-RS-A3-02: idle tools (model.idle_tools; idle pools by kind, netted: idle_pool net, the config default under the flag;
+# FIX-060, D141, D234). Today: the p6robust spec / variant `idle_tools` on the headline pairs. A model flag, so it applies to the
+# combo's baseline as well as its shocked run (as the variant does): the combo's months are against its own baseline.
+id: idle_tools
+kind: response
+label: "Idle tools: spare capacity at the AI fabs and a donor pool at no cost elsewhere (net pools)"
+status: example
+sources: [D141, D234, FIX-060, idle.logic.share, idle.etch.share, idle.warehoused.share]
+hits: {}
+model_flags: {idle_tools: true}

@@ -1,0 +1,9 @@
+# D-RS-INT-A3-03: resp_aishengna under the certification reading C-B-slow (slow: the (B) rules from cert.rule_q.slow), as lithowar's aish_s.
+id: resp_aishengna_s
+kind: response
+label: "Aishengna (local service + teardown under denial), certification C-B-slow (lithowar aish_s)"
+status: example
+base: resp_aishengna
+sources: [D-RS-INT-A3-03, D-HC-49]
+hits: {}
+model_flags: {cert_scenario: {NL: C-B-slow, JP: C-B-slow, rest: as_NL}}

@@ -1,0 +1,15 @@
+# D-RS-FT-01: the route the FT of 19 Dec 2025 reports (FT196-001..003, grade C).
+id: pol_secondary_parts_upgrade_ban
+kind: policy
+label: "Controls on the resale and export of DUV stage, lens and alignment-sensor modules, and on third-party upgrade engineering (stub)"
+status: stub
+sources: [D-RS-FT-01, FT196-001, FT196-002, FT196-003, FT196-008]
+hits: {}
+note: >-
+  Stub (lane FT196, D-RS-FT-01): defined, not run. The FT (19 Dec 2025, grade C, unnamed people familiar) reports Chinese fabs buying
+  secondary-market stages, lenses and alignment sensors for NXT:1980i overseas and third-party companies upgrading the tools on site,
+  outside ASML, whose own servicing may not improve overlay or raise throughput by more than 1%. The model has no upgrade channel:
+  the baseline holds serviced tools at their operating point and credits no one with overlay or throughput gains, so a ban on the
+  upgrade route has nothing to cut until such a channel exists. Before it can run it needs a mapping decision: either an upgrade term
+  on the scanner fleet (output per tool, or the overlay operating point) that the ban removes, or, under a servicing cut, a reading
+  as a lower service.scanner.cover / cover_max (the same third parties) or a higher scenario.cut_effectiveness.part.

@@ -1,0 +1,16 @@
+{
+ "packet_id": "5dd7d6869295db7d2240",
+ "status": "needs-human",
+ "grade": "C",
+ "primary": false,
+ "independence_key": "Greene Tweed white paper WP-US-SSY-001 (2024), anonymous customer case",
+ "mapping_expr": "x",
+ "mapped_low": 0.51,
+ "mapped_high": 0.51,
+ "source_title": "Best Practices for Protecting & Extending the Life of Electrostatic Chucks in Plasma Applications",
+ "source_date": "2024-07-01",
+ "better_original": "https://www.gtweed.com/wp-content/uploads/2024/09/Best-Practices-for-Protecting-Extending-the-Life-of-Electrostatic-Chucks-in-Plasma-Applications.pdf",
+ "notes": "Quote exact (p.2; elided text is 'electrostatic chucks (ESCs) after approximately'). Context: a seal vendor's marketing case; one unnamed customer replaced ESCs after ~4,500 RF hours because process and cleaning chemistries attacked the silicone-epoxy seal; tool type (etch or deposition) not stated. The packet converts RF hours to calendar years at 100% RF-on time, which gives a floor on calendar life, not the mean life the parameter needs; the actual calendar life depends on the RF duty cycle, which the record lacks, so the mapping is a judgement. Proposer cannot use a one-sided bound as written (mapped_low = mapped_high = 0.51 shown only as the floor). Human to decide whether to use it as a lower bound or drop it. Grade C: vendor's own disclosure of a customer's experience, single anonymous case. Wayback capture of the vendor's PDF; the live URL still serves the PDF (2026-10-22).",
+ "packet_sha": "5dd7d6869295db7d2240",
+ "matched_independent_copy": false
+}

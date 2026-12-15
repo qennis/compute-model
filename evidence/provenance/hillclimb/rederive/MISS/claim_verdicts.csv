@@ -1,0 +1,24 @@
+claim_id,verdict,notes
+RMISS-001,accept,"Verbatim in the Huawei keynote capture (C-94c386ee74b7607b); S-9fe19ccf75 confirmed in sources.csv (8 citing rows); grade A right. The sentence states a shared die, not the number of compute dies, as the notes say."
+RMISS-002,accept,Verbatim; the article itself says the process is market inference and the die reading is 初步觀察 of a photo (not a teardown); grade C right. quote_en faithful.
+RMISS-003,accept,"Verbatim in the Bloomberg Law copy; preceding sentence names TechInsights, multiple 910C samples, a statement by the firm; grade B as a wire relay of a teardown house is right."
+RMISS-004,accept,"Verbatim; the article's source line is ""TechInsights via Bloomberg & SemiAnalysis"" (checked). ""until next summer"" written 3 Oct 2025 = mid-2026 as the derivation says; grade C right; not independent of B9b-006 (noted)."
+RMISS-005,accept,"Verbatim; ""According to Wccftech"" precedes the quote, so the relay chain (Mizuho -> Wccftech -> TechNode) is right; a May 2025 forecast, grade C right."
+RMISS-006,amend,"Quote verbatim and value 572,000 right (IDC via Reuters via TechNode). But low=300000/high=572000 misuse the range columns: 300,000 is the 2025H1 figure (a different period, and a floor ""more than 300,000""), not the uncertainty of the 2026H1 value. Corrected: low/high cleared, uncertainty_type point, the 2025H1 comparison kept in notes and derivation."
+RMISS-007,amend,"Quote verbatim; same IDC figure as Q4-1-019 (812,000, grade C) and Q4-2-013 (81.2万) confirmed in evidence.csv. The capture shows ""PUBLISHED: Wed 1 Apr 2026""; date corrected from 2026-04 to 2026-04-01."
+RMISS-010,accept,"Verbatim in the Jakarta Post syndication of Reuters (6 Aug 2024); ""one of the sources said"": provenance unclear/leaked and grade C right; a revenue share, neighbouring quantity as the notes say."
+RMISS-011,accept,"Verbatim; the claim URL (view.php?ud=20241203050089) redirects to the captured /article/10012262, same article, published Dec 3, 2024 (checked). ""industry officials said"": grade C right."
+RMISS-012,accept,"Verbatim in the MTN transcript; quote_en faithful (국내 업체 = Korean domestic firms, the article being Korean). No units; grade C right."
+RMISS-013,accept,"Verbatim; quote_en faithful; 300만~400만 = 3-4M, midpoint 3.5M right. The Goldman 40% sentence follows in the capture as the notes say. A conditional sufficiency judgement, grade C right."
+RMISS-020,accept,"Verbatim in the Dongwu PDF (2026-04-21); the same sentence lists offline, I-line and KrF as in volume production at several customers and ArFi as awaiting validation, as the notes read it."
+RMISS-021,accept,Verbatim in the Changjiang PDF (2025-09-02); quote_en faithful (今年 = 2025).
+RMISS-022,accept,"Verbatim in the Dongwu PDF (2026-08-27); the capture lists ArF immersion among processes covered and offline/I-line/KrF as performing well in volume production, so ""ArFi not listed"" is a fair reading; the next clause (新一代高产能涂胶显影机架构取得积极进展) is as the notes say."
+RMISS-023,accept,"Table row found in the PDF text (whitespace differs only; ingest matches it). Source line 来源：观研天下 confirmed; <10% as an upper bound 0.1 right; all-node, as noted."
+RMISS-024,accept,"Verbatim on the Shared Research page; 同社調べ = TEL's own survey, calendar 2025; grade B (analyst relay of the firm's figure) acceptable."
+RMISS-025,accept,Verbatim; the article says 共同通信が12月10日報じた and names the 7 Oct 2022 US rule. Day counts re-run: 2022-12-09 to 2023-07-23 = 226 d = 2.5 q; 2022-10-07 to 2023-07-23 = 289 d = 3.2 q. 23 Jul 2023 in-force date appears in 17 evidence rows. Grade B for a Kyodo relay right.
+RMISS-026,accept,"Quote spans a line break in the PDF text but is verbatim (ingest exact); 令和６年７月８日公布、令和６年９月８日施行 confirmed on p.1. Day count re-run: 2023-10-17 to 2024-09-08 = 327 d = 3.6 q. The CISTEC copy is METI's own document: grade A acceptable; the derivation is marked a research reading, right."
+RMISS-027,accept,"Verbatim; the next sentences give Singapore US$5.7bn (+17%) and Malaysia US$3.4bn (more than double) and the author's ""does not mean ... circumventing"" caveat, as the notes say. Grade C right (no source given for the customs figures)."
+RMISS-028,amend,"Quote verbatim, but it does not contain the claim's value (884): that figure is in the preceding sentence. Corrected: the quote is now the sentence that states 884 EAR99 items (verbatim from the capture), and the valued-items sentence (about $2,850,030) moves to the derivation/notes. Grade B for a law-firm summary of a BIS order right."
+RMISS-029,accept,"Verbatim; ""Finance WUJI also notes"" confirmed; below 1% = bound 0.01 right; grade C right."
+RMISS-030,accept,"Verbatim; the surrounding paragraph attributes the industry estimates generally, the JSR quote to Nikkei; grade C right."
+RMISS-031,accept,"Verbatim; ""exceeded 10 million yuan"" = floor, unit million CNY, right; grade C for a China Daily report of the firm's statement is fair."

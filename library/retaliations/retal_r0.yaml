@@ -1,0 +1,8 @@
+# Months model (configs/toy.yaml phase2 / phase4-6 retaliation R0): no retaliation. West runs the no-shock path (phase2.run_pairs: an
+# empty c_Z gives the baseline West run), so every West delay is 0 by construction.
+id: retal_r0
+kind: retaliation
+label: "none"
+status: example
+sources: [D108, D-RS-A2-01]
+hits: {}

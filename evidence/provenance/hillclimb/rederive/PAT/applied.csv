@@ -1,0 +1,16 @@
+param_id,before,after,status,why
+litho.stage_optics.delta_q,2|6|20,2|6|20,applied,re-base
+litho.stage_optics.alpha,0|0.3|1.0,0|0.3|1.0,applied,re-base
+litho.stage_optics.dom_share_end,0|0|1,0|0|1,applied,re-base
+litho.stage_optics.dom_start_yr,2027|2028|2032,2027|2028|2032,applied,keep
+litho.stage_optics.dom_end_yr,2029|2031|2036,2029|2031|2036,applied,keep
+litho.qual_lag_q,3|6|12,3|6|12,applied,re-base
+etch.esc.dom_share0,0|0|0.05,0|0|0.05,applied,keep
+etch.esc.delta_q,4|8|16,4|8|16,applied,keep
+etch.rf_gen.delta_q,2|4|10,2|4|10,applied,re-base
+litho.light_src.delta_q,2|6|20,2|6|20,applied,keep
+litho.resist.delta_q,4|10|36,4|10|36,applied,keep
+track.delta_tool_q,4|8|20,4|8|20,applied,keep
+etch.A_rel_end,0.3|1.0|2.5,0.3|1.0|2.5,applied,keep
+hbm_bond.A_rel_end,0.05|0.3|1,0.05|0.3|1,applied,keep
+hbm_tsv.A_rel_end,0.1667|1|3,0.1667|1|3,applied,keep

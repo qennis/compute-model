@@ -1,0 +1,130 @@
+file,status,explained_by,detail,columns,max_abs_diff
+RANGE_AUDIT.csv,differs,,"columns or rows differ ((1192, 16) vs reference (1069, 16))",,
+ROBUSTNESS.csv,differs,,"columns or rows differ ((658896, 9) vs reference (273504, 9))",,
+chain6.csv,differs,,187439 cells in 48884 of 77810 rows,p05; p25; p50; p75; p95; mean,37.88434975567822
+config.yaml,differs,,"keys differ: china.groups.hbm_bond.vendors_kr_sg, china.parts, china.same_process, china.uncut_today, grades_file, model.bill_text, model.bis_response, model.bond_head_vendors, model.ca_layer, model.cert_scenario, model.draws, model.fold_ceiling, model.fold_cert, model.fold_timing, model.fu_threshold, model.growth_basis, model.hbm_backend_pre_cut, model.hbm_kr_sg, model.hbm_whole_tools, model.idle_kinds, model.import_backlog, model.import_qual, model.import_qual_scope, model.integer_tools, model.kr_sg_imposed, model.kr_sg_scenarios, model.licensed_cap, model.licensed_cap_rise, model.nl_joint, model.nonfab_growth, model.process_node_x, model.realloc_hbm_yield, model.rented_rule, model.rented_termination, model.report_stock_all, model.retire_mode, model.service_reach, model.service_reach_base, model.share_tie_tol, model.stock_age, model.stock_def, model.stock_idc, model.stock_scope, phase4.allied.M-JPimposed.cert_fixed, phase4.allied.M-NLimposed.cert_fixed, phase4.allied.M-fold.cert_extra:JP, phase4.allied.M-fold.cert_extra:NL, phase4.allied.M-fold.lag:JP, phase4.allied.M-fold.lag:NL, phase5.allied.M-NLimposed-p2.cert_fixed, phase5.allied.M-fold.cert_extra:JP, phase5.allied.M-fold.cert_extra:NL, phase5.allied.M-fold.lag:JP, phase5.allied.M-fold.lag:NL, phase6.allied.M.KR, phase6.allied.M.SG, phase6.allied.M.deadline_q:KR, phase6.allied.M.deadline_q:SG, phase6.allied.M.hbm_kr_sg, phase6.allied.M.impose_q:KR, phase6.allied.M.impose_q:SG, phase6.allied.M.lag:KR, phase6.allied.M.lag:SG, phase6.allied.M.leak:KR, phase6.allied.M.leak:SG, phase6.allied.M-NLimposed-p2.cert_fixed, phase6.allied.M-fold.cert_extra:JP, phase6.allied.M-fold.cert_extra:KR, phase6.allied.M-fold.cert_extra:NL, phase6.allied.M-fold.cert_extra:SG, phase6.allied.M-fold.lag:JP, phase6.allied.M-fold.lag:NL, phase6.allied.M-fold-p4.relief_levers, phase6.allied.S4281.KR, phase6.allied.S4281.SG, phase6.allied.S4281.eff:KR, phase6.allied.S4281.eff:SG, phase6.allied.S4281.hbm_kr_sg, phase6.allied.S4281.lag:KR, phase6.allied.S4281.lag:SG, phase6.allied.S4281.service:KR, phase6.allied.S4281.service:SG, phase6.cert_report, phase6.specs, phase7, phase8, phase8b, stochastic.common.ally.up, stochastic.common.fold.down, stochastic.common.fold.up, stochastic.distribution, stochastic.triangular, variants.bis_r_component, variants.bis_r_direct, variants.bis_r_modify, variants.bis_r_slow, variants.bond_head_kr_sg, variants.ca_mirror, variants.cert_CA, variants.cert_CA_mirror, variants.cert_CBfast, variants.cert_CBpartial, variants.cert_CBslow, variants.cert_legacy, variants.cert_none, variants.chain7_d6, variants.chain7_fix008, variants.chain7_last, variants.chain7_phase6, variants.chain7_q3, variants.chain7_q4q6, variants.chain7_q5, variants.chain7_q7, variants.chain8_phase7, variants.chain8_q100, variants.chain8_q13, variants.chain8_q16, variants.chain8_q19, variants.chain8_q20, variants.chain8_q21, variants.chain8_q5, variants.chain8b_cert, variants.chain8b_fix046, variants.chain8b_phase8, variants.chain8b_svc, variants.chip_stock_p6, variants.draws_uniform, variants.fix014_old, variants.fix046_old, variants.fold_cert_always, variants.fold_phase6, variants.fold_timing_single, variants.fold_uncapped, variants.fu_10k, variants.fu_1k, variants.growth_per_tool, variants.hbm_backend_uncut, variants.hbm_kr_sg_off, variants.hbm_whole_tools, variants.idle_one_pool, variants.import_qual_all, variants.import_qual_arrival, variants.kr_sg_imposed_jp, variants.kr_sg_mirror_only, variants.licensed_cap_fixed, variants.licensed_cap_off, variants.nl_joint_sensitivity, variants.nonfab_growth_single, variants.process_node_x_rows, variants.q3_old, variants.q7_old, variants.reach_increment_all, variants.realloc_hbm_yield_off, variants.rented_rule_none, variants.rented_termination_off, variants.retire_lifetime, variants.service_reach_broad, variants.share_tie_exact, variants.sta_old, variants.stb_old, variants.stock_all, variants.stock_all_unreported, variants.stock_even, variants.stock_idc_high, variants.stock_in_china, variants.svc_old, variants.whole_tools_logic",,
+fade_loss6.csv,differs,,25108 cells in 4344 of 4464 rows,p05; p25; p50; p75; p95; mean,0.6094512993841232
+fold_by_country6.csv,differs,,265545 cells in 54636 of 55986 rows,n; p05; p25; p50; p75; p95; mean,134.0
+headline_grid6.csv,differs,,"columns or rows differ ((11760, 19) vs reference (1680, 17))",,
+mechanism_effects6.csv,differs,,"columns or rows differ ((9555, 10) vs reference (3913, 10))",,
+p6_morris.csv,differs,,"columns or rows differ ((6084, 5) vs reference (5382, 5))",,
+params_used.csv,differs,,"columns or rows differ ((1229, 9) vs reference (1106, 9))",,
+rest_cost6.csv,differs,,21067 cells in 2556 of 2976 rows,p05; p25; p50; p75; p95; mean; usd_bn_yr_p50; usd_bn_yr_p50_low_value; usd_bn_yr_p50_high_value,30.38193163537231
+slice_p-central_op-defect/ally_lens5.csv,differs,,966 cells in 150 of 155 rows,p05; p25; p50; p75; p95; mean; share_over_3_months_either_way,5.048739241335662
+slice_p-central_op-defect/ally_levers5.csv,differs,,1684 cells in 240 of 248 rows,p05; p25; p50; p75; p95; mean; share_at_least_the_other; share_over_3_months,25.566497892373654
+slice_p-central_op-defect/ally_levers5.png,differs,,bytes differ,,
+slice_p-central_op-defect/concession5.csv,differs,,840 cells in 150 of 155 rows,p05; p25; p50; p75; p95; mean,28.797021604688272
+slice_p-central_op-defect/donor_pool5.csv,differs,,1471 cells in 555 of 558 rows,short_p50; short_p95; share_draws_gap_unfilled_over_10pct,1.0
+slice_p-central_op-defect/fade_conditional5.csv,differs,,2598 cells in 450 of 465 rows,p05; p25; p50; p75; p95; mean,32.32356308160374
+slice_p-central_op-defect/fold_by_country.csv,differs,,44125 cells in 9106 of 9331 rows,n; p05; p25; p50; p75; p95; mean,134.0
+slice_p-central_op-defect/headline_table5.csv,differs,,"columns or rows differ ((1960, 17) vs reference (280, 15))",,
+slice_p-central_op-defect/p5_bands.csv,differs,,"columns or rows differ ((90551, 15) vs reference (58435, 15))",,
+slice_p-central_op-defect/p5_china_delay.png,differs,,bytes differ,,
+slice_p-central_op-defect/p5_draw_info.csv,differs,,9654 cells in 1000 of 1000 rows,regime; mem_fitted_share; licensed_fill; brick_possible; fold; follow_NL; solo_NL; follow_JP; solo_JP; reimpose; solo_NL_joint; nonfab_licensed_2027; nonfab_licensed_2030; nonfab_smuggled_2027; nonfab_smuggled_2030; nonfab_stockpile_2027; nonfab_rented_2027; nonfab_rented_2030; west_stage|TC; west_stage|TCf; west_stage|R3; west_stage|R2w; west_stage|R2w6; west_stage|TC6; west_stage|R4,0.9613463008513666
+slice_p-central_op-defect/p5_draws.csv,differs,,"columns or rows differ ((1000, 7232) vs reference (1000, 4567))",,
+slice_p-central_op-defect/p5_exceedance.csv,differs,,"columns or rows differ ((189441, 6) vs reference (126945, 6))",,
+slice_p-central_op-defect/p5_fold_by_country.png,differs,,bytes differ,,
+slice_p-central_op-defect/p5_headline_installed.png,differs,,bytes differ,,
+slice_p-central_op-defect/p5_headline_used_flat.png,differs,,bytes differ,,
+slice_p-central_op-defect/p5_headline_used_trend.png,differs,,bytes differ,,
+slice_p-central_op-defect/realloc_effect5.csv,differs,,1211 cells in 180 of 186 rows,p05; p25; p50; p75; p95; mean; share_shrinks_over_3_months,17.63398633877687
+slice_p-central_op-defect/rest_cost5.csv,differs,,3511 cells in 426 of 496 rows,p05; p25; p50; p75; p95; mean; usd_bn_yr_p50; usd_bn_yr_p50_low_value; usd_bn_yr_p50_high_value,27.769859089035947
+slice_p-central_op-defect/west_delay5.csv,differs,,1016 cells in 173 of 217 rows,p05; p25; p50; p75; p95; mean; p99; share_over_1_month; share_over_3_months,10.512927183575052
+slice_p-central_op-defect/west_delay5.png,differs,,bytes differ,,
+slice_p-central_op-litho/ally_lens5.csv,differs,,966 cells in 150 of 155 rows,p05; p25; p50; p75; p95; mean; share_over_3_months_either_way,5.166176766244403
+slice_p-central_op-litho/ally_levers5.csv,differs,,1687 cells in 240 of 248 rows,p05; p25; p50; p75; p95; mean; share_at_least_the_other; share_over_3_months,27.068418523996982
+slice_p-central_op-litho/ally_levers5.png,differs,,bytes differ,,
+slice_p-central_op-litho/concession5.csv,differs,,840 cells in 150 of 155 rows,p05; p25; p50; p75; p95; mean,29.555237186631487
+slice_p-central_op-litho/donor_pool5.csv,differs,,1471 cells in 555 of 558 rows,short_p50; short_p95; share_draws_gap_unfilled_over_10pct,1.0
+slice_p-central_op-litho/fade_conditional5.csv,differs,,2603 cells in 450 of 465 rows,p05; p25; p50; p75; p95; mean,34.31217095042223
+slice_p-central_op-litho/fold_by_country.csv,differs,,44429 cells in 9106 of 9331 rows,n; p05; p25; p50; p75; p95; mean,134.0
+slice_p-central_op-litho/headline_table5.csv,differs,,"columns or rows differ ((1960, 17) vs reference (280, 15))",,
+slice_p-central_op-litho/p5_china_delay.png,differs,,bytes differ,,
+slice_p-central_op-litho/p5_draw_info.csv,differs,,9655 cells in 1000 of 1000 rows,regime; mem_fitted_share; licensed_fill; brick_possible; fold; follow_NL; solo_NL; follow_JP; solo_JP; reimpose; solo_NL_joint; nonfab_licensed_2027; nonfab_licensed_2030; nonfab_smuggled_2027; nonfab_smuggled_2030; nonfab_stockpile_2027; nonfab_rented_2027; nonfab_rented_2030; west_stage|TC; west_stage|TCf; west_stage|R3; west_stage|R2w; west_stage|R2w6; west_stage|TC6; west_stage|R4,0.9613463008513666
+slice_p-central_op-litho/p5_fold_by_country.png,differs,,bytes differ,,
+slice_p-central_op-litho/p5_headline_installed.png,differs,,bytes differ,,
+slice_p-central_op-litho/p5_headline_used_flat.png,differs,,bytes differ,,
+slice_p-central_op-litho/p5_headline_used_trend.png,differs,,bytes differ,,
+slice_p-central_op-litho/realloc_effect5.csv,differs,,1211 cells in 180 of 186 rows,p05; p25; p50; p75; p95; mean; share_shrinks_over_3_months,18.110472163227577
+slice_p-central_op-litho/rest_cost5.csv,differs,,3512 cells in 426 of 496 rows,p05; p25; p50; p75; p95; mean; usd_bn_yr_p50; usd_bn_yr_p50_low_value; usd_bn_yr_p50_high_value,28.49290542854026
+slice_p-central_op-litho/west_delay5.csv,differs,,1016 cells in 173 of 217 rows,p05; p25; p50; p75; p95; mean; p99; share_over_1_month; share_over_3_months,10.512927183575052
+slice_p-central_op-litho/west_delay5.png,differs,,bytes differ,,
+slice_p-high_op-defect/ally_lens5.csv,differs,,964 cells in 150 of 155 rows,p05; p25; p50; p75; p95; mean; share_over_3_months_either_way,5.251437017570407
+slice_p-high_op-defect/ally_levers5.csv,differs,,1687 cells in 240 of 248 rows,p05; p25; p50; p75; p95; mean; share_at_least_the_other; share_over_3_months,27.127837273244094
+slice_p-high_op-defect/ally_levers5.png,differs,,bytes differ,,
+slice_p-high_op-defect/concession5.csv,differs,,840 cells in 150 of 155 rows,p05; p25; p50; p75; p95; mean,29.435329199934603
+slice_p-high_op-defect/donor_pool5.csv,differs,,1470 cells in 555 of 558 rows,short_p50; short_p95; share_draws_gap_unfilled_over_10pct,1.0
+slice_p-high_op-defect/fade_conditional5.csv,differs,,2603 cells in 450 of 465 rows,p05; p25; p50; p75; p95; mean,34.057057491763246
+slice_p-high_op-defect/fold_by_country.csv,differs,,44323 cells in 9106 of 9331 rows,n; p05; p25; p50; p75; p95; mean,134.0
+slice_p-high_op-defect/headline_table5.csv,differs,,"columns or rows differ ((1960, 17) vs reference (280, 15))",,
+slice_p-high_op-defect/p5_china_delay.png,differs,,bytes differ,,
+slice_p-high_op-defect/p5_draw_info.csv,differs,,9659 cells in 1000 of 1000 rows,regime; mem_fitted_share; licensed_fill; brick_possible; fold; follow_NL; solo_NL; follow_JP; solo_JP; reimpose; solo_NL_joint; nonfab_licensed_2027; nonfab_licensed_2030; nonfab_smuggled_2027; nonfab_smuggled_2030; nonfab_stockpile_2027; nonfab_rented_2027; nonfab_rented_2030; west_stage|TC; west_stage|TCf; west_stage|R3; west_stage|R2w; west_stage|R2w6; west_stage|TC6; west_stage|R4,0.9613463008513666
+slice_p-high_op-defect/p5_fold_by_country.png,differs,,bytes differ,,
+slice_p-high_op-defect/p5_headline_installed.png,differs,,bytes differ,,
+slice_p-high_op-defect/p5_headline_used_flat.png,differs,,bytes differ,,
+slice_p-high_op-defect/p5_headline_used_trend.png,differs,,bytes differ,,
+slice_p-high_op-defect/realloc_effect5.csv,differs,,1212 cells in 180 of 186 rows,p05; p25; p50; p75; p95; mean; share_shrinks_over_3_months,18.19976682698269
+slice_p-high_op-defect/rest_cost5.csv,differs,,3514 cells in 426 of 496 rows,p05; p25; p50; p75; p95; mean; usd_bn_yr_p50; usd_bn_yr_p50_low_value; usd_bn_yr_p50_high_value,29.33279954405107
+slice_p-high_op-defect/west_delay5.csv,differs,,1016 cells in 173 of 217 rows,p05; p25; p50; p75; p95; mean; p99; share_over_1_month; share_over_3_months,10.512927183575052
+slice_p-high_op-defect/west_delay5.png,differs,,bytes differ,,
+slice_p-high_op-litho/ally_lens5.csv,differs,,965 cells in 150 of 155 rows,p05; p25; p50; p75; p95; mean; share_over_3_months_either_way,5.321126740363641
+slice_p-high_op-litho/ally_levers5.csv,differs,,1685 cells in 240 of 248 rows,p05; p25; p50; p75; p95; mean; share_at_least_the_other; share_over_3_months,28.270346107978675
+slice_p-high_op-litho/ally_levers5.png,differs,,bytes differ,,
+slice_p-high_op-litho/concession5.csv,differs,,840 cells in 150 of 155 rows,p05; p25; p50; p75; p95; mean,29.60205429116224
+slice_p-high_op-litho/donor_pool5.csv,differs,,1470 cells in 555 of 558 rows,short_p50; short_p95; share_draws_gap_unfilled_over_10pct,1.0
+slice_p-high_op-litho/fade_conditional5.csv,differs,,2609 cells in 450 of 465 rows,p05; p25; p50; p75; p95; mean,35.9380627569151
+slice_p-high_op-litho/fold_by_country.csv,differs,,44593 cells in 9106 of 9331 rows,n; p05; p25; p50; p75; p95; mean,134.0
+slice_p-high_op-litho/headline_table5.csv,differs,,"columns or rows differ ((1960, 17) vs reference (280, 15))",,
+slice_p-high_op-litho/p5_china_delay.png,differs,,bytes differ,,
+slice_p-high_op-litho/p5_draw_info.csv,differs,,9656 cells in 1000 of 1000 rows,regime; mem_fitted_share; licensed_fill; brick_possible; fold; follow_NL; solo_NL; follow_JP; solo_JP; reimpose; solo_NL_joint; nonfab_licensed_2027; nonfab_licensed_2030; nonfab_smuggled_2027; nonfab_smuggled_2030; nonfab_stockpile_2027; nonfab_rented_2027; nonfab_rented_2030; west_stage|TC; west_stage|TCf; west_stage|R3; west_stage|R2w; west_stage|R2w6; west_stage|TC6; west_stage|R4,0.9613463008513666
+slice_p-high_op-litho/p5_fold_by_country.png,differs,,bytes differ,,
+slice_p-high_op-litho/p5_headline_installed.png,differs,,bytes differ,,
+slice_p-high_op-litho/p5_headline_used_flat.png,differs,,bytes differ,,
+slice_p-high_op-litho/p5_headline_used_trend.png,differs,,bytes differ,,
+slice_p-high_op-litho/realloc_effect5.csv,differs,,1212 cells in 180 of 186 rows,p05; p25; p50; p75; p95; mean; share_shrinks_over_3_months,18.744587568704763
+slice_p-high_op-litho/rest_cost5.csv,differs,,3515 cells in 426 of 496 rows,p05; p25; p50; p75; p95; mean; usd_bn_yr_p50; usd_bn_yr_p50_low_value; usd_bn_yr_p50_high_value,30.38193163537231
+slice_p-high_op-litho/west_delay5.csv,differs,,1016 cells in 173 of 217 rows,p05; p25; p50; p75; p95; mean; p99; share_over_1_month; share_over_3_months,10.512927183575052
+slice_p-high_op-litho/west_delay5.png,differs,,bytes differ,,
+slice_p-low_op-defect/ally_lens5.csv,differs,,963 cells in 150 of 155 rows,p05; p25; p50; p75; p95; mean; share_over_3_months_either_way,4.843657690258552
+slice_p-low_op-defect/ally_levers5.csv,differs,,1675 cells in 240 of 248 rows,p05; p25; p50; p75; p95; mean; share_at_least_the_other; share_over_3_months,24.149005668161934
+slice_p-low_op-defect/ally_levers5.png,differs,,bytes differ,,
+slice_p-low_op-defect/concession5.csv,differs,,840 cells in 150 of 155 rows,p05; p25; p50; p75; p95; mean,28.378980978520957
+slice_p-low_op-defect/donor_pool5.csv,differs,,1470 cells in 555 of 558 rows,short_p50; short_p95; share_draws_gap_unfilled_over_10pct,1.0
+slice_p-low_op-defect/fade_conditional5.csv,differs,,2587 cells in 450 of 465 rows,p05; p25; p50; p75; p95; mean,30.649478988009857
+slice_p-low_op-defect/fold_by_country.csv,differs,,43871 cells in 9106 of 9331 rows,n; p05; p25; p50; p75; p95; mean,134.0
+slice_p-low_op-defect/headline_table5.csv,differs,,"columns or rows differ ((1960, 17) vs reference (280, 15))",,
+slice_p-low_op-defect/p5_china_delay.png,differs,,bytes differ,,
+slice_p-low_op-defect/p5_draw_info.csv,differs,,9656 cells in 1000 of 1000 rows,regime; mem_fitted_share; licensed_fill; brick_possible; fold; follow_NL; solo_NL; follow_JP; solo_JP; reimpose; solo_NL_joint; nonfab_licensed_2027; nonfab_licensed_2030; nonfab_smuggled_2027; nonfab_smuggled_2030; nonfab_stockpile_2027; nonfab_rented_2027; nonfab_rented_2030; west_stage|TC; west_stage|TCf; west_stage|R3; west_stage|R2w; west_stage|R2w6; west_stage|TC6; west_stage|R4,0.9613463008513666
+slice_p-low_op-defect/p5_fold_by_country.png,differs,,bytes differ,,
+slice_p-low_op-defect/p5_headline_installed.png,differs,,bytes differ,,
+slice_p-low_op-defect/p5_headline_used_flat.png,differs,,bytes differ,,
+slice_p-low_op-defect/p5_headline_used_trend.png,differs,,bytes differ,,
+slice_p-low_op-defect/realloc_effect5.csv,differs,,1215 cells in 180 of 186 rows,p05; p25; p50; p75; p95; mean; share_shrinks_over_3_months,16.824078840889598
+slice_p-low_op-defect/rest_cost5.csv,differs,,3507 cells in 426 of 496 rows,p05; p25; p50; p75; p95; mean; usd_bn_yr_p50; usd_bn_yr_p50_low_value; usd_bn_yr_p50_high_value,26.49731115338338
+slice_p-low_op-defect/west_delay5.csv,differs,,1016 cells in 173 of 217 rows,p05; p25; p50; p75; p95; mean; p99; share_over_1_month; share_over_3_months,10.512927183575052
+slice_p-low_op-defect/west_delay5.png,differs,,bytes differ,,
+slice_p-low_op-litho/ally_lens5.csv,differs,,965 cells in 150 of 155 rows,p05; p25; p50; p75; p95; mean; share_over_3_months_either_way,4.985461863900436
+slice_p-low_op-litho/ally_levers5.csv,differs,,1680 cells in 240 of 248 rows,p05; p25; p50; p75; p95; mean; share_at_least_the_other; share_over_3_months,25.51359074030016
+slice_p-low_op-litho/ally_levers5.png,differs,,bytes differ,,
+slice_p-low_op-litho/concession5.csv,differs,,840 cells in 150 of 155 rows,p05; p25; p50; p75; p95; mean,28.949481064809333
+slice_p-low_op-litho/donor_pool5.csv,differs,,1470 cells in 555 of 558 rows,short_p50; short_p95; share_draws_gap_unfilled_over_10pct,1.0
+slice_p-low_op-litho/fade_conditional5.csv,differs,,2594 cells in 450 of 465 rows,p05; p25; p50; p75; p95; mean,32.598219457195576
+slice_p-low_op-litho/fold_by_country.csv,differs,,44204 cells in 9106 of 9331 rows,n; p05; p25; p50; p75; p95; mean,134.0
+slice_p-low_op-litho/headline_table5.csv,differs,,"columns or rows differ ((1960, 17) vs reference (280, 15))",,
+slice_p-low_op-litho/p5_china_delay.png,differs,,bytes differ,,
+slice_p-low_op-litho/p5_draw_info.csv,differs,,9656 cells in 1000 of 1000 rows,regime; mem_fitted_share; licensed_fill; brick_possible; fold; follow_NL; solo_NL; follow_JP; solo_JP; reimpose; solo_NL_joint; nonfab_licensed_2027; nonfab_licensed_2030; nonfab_smuggled_2027; nonfab_smuggled_2030; nonfab_stockpile_2027; nonfab_rented_2027; nonfab_rented_2030; west_stage|TC; west_stage|TCf; west_stage|R3; west_stage|R2w; west_stage|R2w6; west_stage|TC6; west_stage|R4,0.9613463008513666
+slice_p-low_op-litho/p5_fold_by_country.png,differs,,bytes differ,,
+slice_p-low_op-litho/p5_headline_installed.png,differs,,bytes differ,,
+slice_p-low_op-litho/p5_headline_used_flat.png,differs,,bytes differ,,
+slice_p-low_op-litho/p5_headline_used_trend.png,differs,,bytes differ,,
+slice_p-low_op-litho/realloc_effect5.csv,differs,,1216 cells in 180 of 186 rows,p05; p25; p50; p75; p95; mean; share_shrinks_over_3_months,17.416762710683795
+slice_p-low_op-litho/rest_cost5.csv,differs,,3508 cells in 426 of 496 rows,p05; p25; p50; p75; p95; mean; usd_bn_yr_p50; usd_bn_yr_p50_low_value; usd_bn_yr_p50_high_value,27.101941101295623
+slice_p-low_op-litho/west_delay5.csv,differs,,1016 cells in 173 of 217 rows,p05; p25; p50; p75; p95; mean; p99; share_over_1_month; share_over_3_months,10.512927183575052
+slice_p-low_op-litho/west_delay5.png,differs,,bytes differ,,
+cert_headline8b.csv,new (not in the reference),,,,
+cert_headline8b_combinations.csv,new (not in the reference),,,,
+counsel_readings8b.csv,new (not in the reference),,,,
+counsel_spread8b.csv,new (not in the reference),,,,
+narrow_next.csv,new (not in the reference),,,,
+p6_robustness_draws.parquet,new (not in the reference),,,,
+p6_sobol.csv,new (not in the reference),,,,

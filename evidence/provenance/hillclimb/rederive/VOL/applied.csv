@@ -1,0 +1,5 @@
+param_id,before,after,status,why
+conv.N_Z0_quarters,5|16|40,5|16|40,applied,keep
+conv.output_mh100e_q,0.3|0.36|0.5,0.23|0.36|0.5,applied,widen
+hbm.headroom,0.15|0.6|1.6,0.15|0.6|1.6,applied,keep
+forecast.F15 (new observable),,,not applied: no such parameter,

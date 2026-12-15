@@ -1,0 +1,50 @@
+# S. 4281 as the headline reads it: the US layer, NL and JP mirror the US rules (servicing included), KR and SG on the HBM bonders
+id: match_s4281
+kind: policy
+label: S. 4281, NL and JP mirror the US rules; fade; no reallocation
+status: example
+sources:
+- D105
+- D115
+- D159
+- D182
+- D215
+- D251
+- D-HC-49
+- D253
+field_sources:
+  hits.china:
+  - D105
+  - D-HC-49
+hits:
+  china:
+    US: 1
+    NL: 1
+    JP: 1
+    sunset: false
+    service:US: 1.0
+    leak:NL: ally.leakage.NL
+    leak:JP: ally.leakage.JP
+    leak_decay_q: ally.leakage.decay_q
+    leak_window_q: ally.leakage.window_q
+    lag:NL: ally.cert_q
+    lag:JP: ally.cert_q
+    leak_extra:NL: ally.imposed_extra.NL
+    leak_extra:JP: ally.imposed_extra.JP
+    impose_q:NL: scenario.waiver_q+scenario.impose_lag_q
+    impose_q:JP: scenario.waiver_q+scenario.impose_lag_q
+    deadline_q:NL: scenario.waiver_q
+    deadline_q:JP: scenario.waiver_q
+    KR: 1
+    SG: 1
+    leak:KR: ally.leakage.KR
+    leak:SG: ally.leakage.KR
+    lag:KR: ally.cert_q.KR
+    lag:SG: ally.cert_q.SG
+    impose_q:KR: scenario.waiver_q+scenario.impose_lag_q
+    impose_q:SG: scenario.waiver_q+scenario.impose_lag_q
+    deadline_q:KR: scenario.waiver_q
+    deadline_q:SG: scenario.waiver_q
+    hbm_kr_sg: true
+note: 'Migrated from configs/toy.yaml phase6.allied[''M''] (lane A1, D-RS-A1-01). S. 4281 as the headline reads it: the US layer, NL
+  and JP mirror the US rules (servicing included), KR and SG on the HBM bonders.'

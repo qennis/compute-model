@@ -1,0 +1,11 @@
+# C0_S1_tolerated, contract variant Tcinf (the allocation stage-1 period; D-RS-A2-03).
+id: rv2_C0_S1_tolerated_Tcinf
+kind: retaliation
+label: "US-only ban returns (C0), leaky (tolerated); pro rata throughout (Tcinf)"
+status: example
+base: rv2_C0_S1_tolerated
+sources: [D-RS-A2-03]
+hits:
+  west_econ:
+    rows:
+      contract: we.contract.Tcinf

@@ -1,0 +1,1106 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B13-009","cited by a handoff proposal; read by a derivation","B13","","conv.idle_usable","0|0.3|1","0.0","0.3","1.0","share","2026-09-29","","","","C","","","T-db4b0e07c1","Securities Times/10jqka (opened); ChinaTalk (opened); Reuters via Yahoo (opened); MIT Technology Review 2025-03-26 (opened)","","","","","",""
+"B13c-004","read by a derivation","B13c","","svc.scanner.stages.drift_q","0|0.025|0.109","0.0","0.025","0.109","share per quarter","2026-10-14","","","","D","","W1-134","T-99231e39cf","Q1 rows wafer-stage grid (0.01/0.04), wafer table and burls (0.002/0.01/0.045; burl wear 5-80 nm/yr W1-134 A), clamp ancillaries (0/0/0.004), reticle stage (0.005/0.02)","","","","","",""
+"B15-026","read by a derivation","B15","","realloc.consumables.reachable_share","0.3|0.8|1.0","0.3","0.8","1.0","","2026-10-13","","","","C","","","","Own reasoning; B12 (ESC and ring supply)","","","","","",""
+"B17-030","cited by a handoff proposal","B17","","ally.leakage.NL.licence_8q","0.86|0.92|1.0","0.86","0.92","1.0","","2024Q4-2026Q3","","","","A","","","T-f6f4c789cb","China customs via UN Comtrade tariff-line (trade_data/clean/comtrade_tl.csv; scratchpad/B12/china_imports_long.csv) and GACC Jan-Aug 2026 (trade_data/clean/gacc.csv); tables scratchpad/B17/work/nl_china_import_shares.csv","","","","","",""
+"B19-006","read by a derivation","B19","","allyfold.NL.follow_relief_service","0.2|0.7|1.0","0.2","0.7","1.0","share","2023-2026","","","","C","","","T-140c68d14c","B17 sec. 3 and 4c (servicing licensed, never refused; service revenue up every year); Sjoerdsma 2026-05-12 objection to stopping service 'ook voor reeds geleverde machines'; B1.md ambiguities 10 and 19","","","","","",""
+"B21-010","cited by a handoff proposal; read by a derivation","B21","","hbm.thin.share_jp","0.6|0.85|0.97","0.6","0.85","0.97","share of group","2023 to 2026-03","","","","B","","","T-7426b9d504","China customs 84861020 (local comtrade_tl.csv, A for origin): JPN 86% (2024), 72% (2025), 518-616 units/yr, ~$0.7-0.85M/unit; DISCO China sales JPY 125bn (FY3/2025, 31.9%) and JPY 135bn (FY3/2026, 30.9%) via the-shashi.com (opened, B); DISCO+Accretech CR2 ~70% (broker, via search, C)","","","","","",""
+"B21-032","read by a derivation","B21","","realloc.tools.reach.hbm_thin","0.15|0.5|0.9","0.15","0.5","0.9","","2023 to 2026-03","","","","C","","","T-c0757a2a43","customs 84861020: 518-616 units/yr imported 2023-25 (A for counts on the line; C for mapping); DISCO China sales ~JPY 125-135bn/yr (B); SJ Semi WLCSP ultra-thin grinding (prospectus via Huaan, B); own reasoning","","","","","",""
+"B3-019","read by a derivation","B3","","retal.R3.japan_share.dy_magnet","0.05|0.08|0.15","0.05","0.08","0.15","","2026-10-12","","","","A","","","L-553b0c9968","US imports of 8505.11 by value: China 67%, Japan 8% (trade_data/out/tables.md). DOE 2022: Japan 7% of world NdFeB, China 92%. Capacity: Shin-Etsu about 3,400 t/yr (Japan and Vietnam), Proterial 2,500-3,000 t/yr (Benchmark, 13 Jan 2026, opened)","","trade_data/out/tables.md","","","",""
+"B4-001","read by a derivation","B4","","west.inp.pre_cut","0|0.2|0.9","0.0","0.2","0.9","share","2026-08-13","","","","A","","","T-b883df08ac","AXT 10-Q for Q2 2026 (sec.gov/Archives/edgar/data/1051627/000143774926027677/axti20260630_10q.htm), 10-Qs Q2 2025 to Q1 2026 and 10-K 2025; opened","","","","","",""
+"B4-005","read by a derivation","B4","","west.gallium.pre_cut","0.3|0.85|0.97","0.3","0.85","0.97","share","2026-08","","","","A","","","L-553b0c9968","GACC 8112.9290 exports in trade_data/out/tables.md (C2 GACC); gallium project docs/network_analysis_findings.md; AXT 10-Q Q2 2026","","trade_data/out/tables.md","","","",""
+"B4-015","read by a derivation","B4","","west.tungsten.stock_months","1|4|12","1.0","4.0","12.0","months","2026-07","","","","B","","","T-b52191842a","gasworld and Sinolytics (2026-07-01); Fastmarkets on customs data (search extracts)","","","","","",""
+"B5-013","read by a derivation","B5","","etch.esc.r_keep","0.05|0.5|0.95","0.05","0.5","0.95","share","2026-08","","","","C","","","T-3395cf5dae","Lam FY2026 10-K (opened): competition from third-party spare parts providers and domestic spare parts manufacturers in China","","","","","",""
+"B9b-008","read by a derivation","B9b","","nonfab.rented.growth_q","-0.05|0.05|0.12","-0.05","0.05","0.12","per quarter","2026-10","","","","C","","","T-1e2aeb6c45","SemiAnalysis (linear doubling of leased GW over three years) times compute per watt 0.04-0.085 a quarter (B9); low: remote-access rule in force. Own reasoning","","","","","",""
+"P2A-016","read by a derivation","pair2_china_litho_materials","Domestic DUVi capability and supply chain","substitution","28nm-class single exposure; FT compares design to NXT:1950i (2008); 'many critical components still imported from Japan'; supplier delays capped 2026 output","","","","spec","2026-07","","","","B","","","S-822ecb0a6f","Tom's Hardware, Chinese chipmaking tool roadmap examined (citing FT, Reuters)","https://www.tomshardware.com/tech-industry/semiconductors/chinese-chipmaking-tool-roadmap-examined","raw/sources/S-822ecb0a6f","","","",""
+"P3S-042","read by a derivation","pair3_us_grid_power","Mexico GOES imports (HS 7225.11)","share","Mexico GOES imports $438M in 2023: China 58% ($256M), Japan 31% ($138M), Poland 4.6%, USA 3.9%","","","","% of value","2023","","","","B","","","S-0e61a7b1c3","TrendEconomy (UN Comtrade-derived), Mexico imports HS 722511","https://trendeconomy.com/data/h2/Mexico/722511","raw/sources/S-0e61a7b1c3","","","",""
+"P4A-010","read by a derivation","pair4_us_minerals_components","Germanium (US)","natural_experiment","US Ge metal imports fell ~67% to ~7,000 kg in 2025 after China ban, while GeO2 imports rose 55% to ~17,000 kg (Belgium 57%, Canada 37% of dioxide 2021-24); China Ge exports Jan-Sep 2025: 7,520 kg vs 36,656 kg same period 2023","","","","kg","2025e","","","","A","","","S-3bc555277d","USGS Mineral Commodity Summaries 2026: Germanium","https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf","raw/sources/S-3bc555277d","","","",""
+"P4S-021","read by a derivation","pair4_us_minerals_components","Germanium","natural_experiment","Ge metal price (Europe) avg $1,991/kg (2024) -> $4,100 (2025), $3,150->$5,380 Jan-Oct 2025; US metal imports -67% to ~7 t; China metal exports Jan-Sep 2025 7.5 t vs 18.8 t; US NIR >50%; top US end use: fiber optics","","","","$/kg; t","2026-01","","","","A","","","S-3bc555277d","USGS MCS 2026: Germanium","https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf","raw/sources/S-3bc555277d","","","",""
+"Q3-D-023","cited by a handoff keep row","Q3","line_qualification / CXMT_HBM_BE","CXMT HBM timeline: HBM3 samples reported shipped to Huawei and others Oct 2025 (TechNews, rumour); small-scale HBM3E production begun Aug-Sep 2026 per The Information; T-Head (Alibaba) and Cambricon testing, 'if the chips pass final validation, they could be used in commercial products as early as next year' (2027)","about 4 quarters from reported start of small-scale HBM3E production (Aug-Sep 2026) to targeted ramp / earliest commercial use (2027); the Oct 2025 HBM3 sample date rests on a TechNews market rumour","","","","months","2025-10 to 2027","CXMT has begun producing HBM3E for AI accelerators and aims to ramp up production next year, U.S. technology outlet The Information reported Monday, citing multiple sources.","same","article body","C","Oct 2025 (samples, TechNews, D1-015 file) to 2027 earliest commercial use = about 12-14 months; Sept 2026 start of small-scale HBM3E production to 2027 ramp = about 4 quarters","","S-4ecbda7125","China's CXMT begins HBM3E production as chip battle with Korean powerhouses widens","https://www.koreajoongangdaily.com/business/chinas-cxmt-begins-hbm3e-production-as-chip-battle-with-korean-powerhouses-widens/12854260","raw/sources/S-4ecbda7125","build/source_text/S-4ecbda7125-2c87d3a0d3-v3.txt","exact","archived source (live capture)","stic demand amid the ongoing AI boom is fueling an internal push for advanced chips.
+     
+ 
+ 
+ 
+ 
+ 
+ 
+ News Team 
+ 
+ News 
+ Team 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Published 
+ September 1, 2026 - 4:08 p.m. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Make us preferred on Google 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ The CXMT logo and the Chinese flag are seen in this graphic from April 14 
+ REUTERS/YONHAP 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ China's largest dynamic random-access memory (DRAM) maker, CXMT, has begun small-scale production of fifth-generation high bandwidth memory (HBM) broadening the front line in the chip battle with Samsung Electronics and SK hynix from conventional DRAM to the fast-growing market for advanced memory used in AI chips. CXMT has begun producing HBM3E for AI accelerators and aims to ramp up production next year, U.S. technology outlet The Information reported Monday, citing multiple sources. The chipmaker is targeting Chinese customers. T-Head, Alibaba's chip design subsidiary, and the Chinese AI chipmaker Cambricon are reportedly testing CXMT's HBM3E for their AI accelerators. If the chips pass final validation, they could be used in commercial products as early as next year. 
+ 
+ 
+ Related Article 
+ 
+ 
+ Are Samsung, CXMT headed for an international legal showdown over chip secrets? 
+ 
+ 
+ 
+ 
+ Samsung bets on PIM while SK hynix keeps eye on HBM 
+ 
+ 
+ 
+ 
+ Korea’s chip ambitions face hidden test: Can power lines arrive before new fabs do? 
+ 
+ 
+ 
+ 
+ 
+ HBM3E is used in many of today's widely deployed AI accelerators, including Nvidia's H200 and Blackwell products. The memory industr"
+"Q3-D-085","cited by a handoff keep row","Q3","priority_policy / NEW_ALL_CN / all_tools","State-directed priority list for named firms (non-AI precedent): MIIT Shanghai front working group's 'white list' of 666 key firms (集成电路, 汽车, 装备, 生物医药) for 'concentrated resources, priority guarantee' of resumption. DRAMeXchange's partial IC list (at least 62 firms) names SMIC (中芯国际), Hua Hong Grace (华虹宏力), Huali (华力微电子), ACM (盛美), ASML (Shanghai), Applied Materials (China), Merck electronic materials (Shanghai), Red Avenue/彤程 (resist), Amkor Shanghai: i.e. the list covered fabs AND their OEM service subsidiaries and materials suppliers. Timeline: Pudong lockdown late March 2022 (Xinsheng staff in-fab from 28 Mar) -> mechanism set 2022-04-05 -> public 04-15 -> SHEITC guidance v1 04-16","666","59.0","666.0","62.0","firms on list (total); IC firms in partial list (low-high across two counts)","2022-04-18","4月5日，部党组成员、副部长、上海前方工作组组长王江平召开视频会议，研究建立产业链供应链诉求应急协调机制，设立工业和信息化领域保运转重点企业“白名单”，集中资源优先保障集成电路、汽车制造、装备制造、生物医药等重点行业666家重点企业复工复产。","On 5 April, Vice Minister Wang Jiangping, head of the Shanghai front working group, held a video meeting to set up an emergency coordination mechanism for supply-chain demands and a 'white list' of key firms to keep running, concentrating resources to give priority to the resumption of 666 key firms in IC, auto, equipment and biomedicine.","paragraph 'Gongxin bu: shezhi baoyunzhuan zhongdian qiye baimingdan'; qq 芯智讯 para 3-4","B","Lag: Shanghai Pudong lockdown 2022-03-28 (per NBD/Xinzhixun: Xinsheng staff entered fab 28 Mar 04:00) to mechanism 2022-04-05 = 8 days; to public announcement 2022-04-15 = 18 days; to SHEITC resumption guidance 04-16 = 19 days. The 05-01 and later outcomes not yet logged.","","S-c3650978fb","重磅！上海发布工业企业复工复产指引 (每日经济新闻); 上海首批重点集成电路企业白名单曝光 (芯智讯); 超60家，上海集成电路重点企业首批复工白名单公布 (DRAMeXchange)","https://www.nbd.com.cn/articles/2022-04-17/2223130.html","raw/sources/S-c3650978fb","build/source_text/S-c3650978fb-5d57f0c920-v3.txt","exact","research agent's saved excerpt","
+ 
+   重磅！上海发布工业企业复工复产指引，员工一日两测，早上做抗原晚上做核酸，详情→ | 每经网
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 每经网首页 丨 
+ 宏观 丨 
+ 金融 丨 
+ 公司 丨 
+ 视频 丨 
+ 券商 丨 
+ IPO 丨 
+ 基金 丨 
+ 汽车 丨 
+ 房产 丨 
+ 新文化 丨 
+ 未来商业 丨 
+ 文创通 丨 
+ 城市 丨 
+ 每经商学院 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 头条 
+ 
+ 每经网首页 
+        >
+         头条 
+        >
+        正文
+       
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+            重磅！上海发布工业企业复工复产指引，员工一日两测，早上做抗原晚上做核酸，详情→
+         
+ 
+ 
+ 
+            每日经济新闻
+           
+ 
+            2022-04-17 07:59:09
+           
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+            每经编辑｜卢祥勇 盖源源    
+           
+ 
+ 
+ 4月16日晚，上海市经信委公布了工业企业复工复产疫情防控指引（第一版）（下称“指引”），指引提出五大方面21条措施，保障产业链供应链安全稳定。 
+ 包括要求企业做好全体员工的每日健康监测和登记，坚持一日两测，早上做抗原检测，晚上做核酸检测。 
+ 
+ 4月11日拍摄的上海浦东 图片来源：新华社记者 陈建力 摄 
+   
+ 
+ 有序推动工业企业复工复产 
+ 上述指引包括企业落实主体责任、实施场所分区分类管理、强化企业员工管理、加强物流管理和防疫物资储备、做好应急处置预案和工作保障五大方面。 
+ 比如，实现各区域之间的物理隔离，实行工作场所、住所“两点一线”管理，所有人员在指定岗位工作和住宿，最大限度减少不同区域之间的人员直接接触。加强对各区域之间结合部的管理，杜绝风险点。 
+ 做好全体员工的每日健康监测和登记，提高筛查密度，坚持一日两测，早上做抗原检测、晚上做核酸检测。 指定专人每天汇总人员健康状况，如出现发热、干咳、乏力等疑似新冠肺炎症状，应暂时安置到临时观察点进行隔离，并按相关规定进行处置。员工需完成新冠疫苗接种，符合条件的还需完成加强免疫接种。 
+ 企业应当制定应急情况下的处置方案，一旦有突发情况，必须最大限度控制扩散和外溢，绝对确保安全生产。加强应急演练，确保员工熟悉疫情防控应急各项流程和措施。加强和属地政府沟通，建立 性人员转运联络通道。 
+ 各区政府和街镇、园区要积极支持企业复工复产，指导企业“一企一策” ，切实做好疫情防控工作；要做好核酸检测点设置和提供检测服务，及时处理医废，并对防疫物资和生活"
+"Q3-D-093","cited by a handoff keep row","Q3","whole_tools / all_tools","TI bought Micron's idled 300mm Lehi, Utah fab (US$900m; announced 30 Jun 2021, closed Oct 2021) with its tools in place and 'refreshed' it from memory to analog/embedded; LFAB started production on 6 Dec 2022, 'roughly one year after' purchase. Speed: about 4-5 quarters from closing to first production. No tool moved between sites; this is re-purposing of an installed, previously operating toolset. Share of the toolset reused or replaced not stated. Different product (DRAM-era tools to analog); OEM and fab staff available; no export-control constraint.","12","11.0","12.0","14.0","months from purchase close (Oct 2021) to first production (Dec 2022); announcement-to-production about 17 months","2022-12","has started production for analog and embedded products roughly one year after our company’s purchase of the facility","(English original)","blog subtitle and first paragraph","C","TI says 'roughly one year'; closing Oct 2021 (ATREG release 2021-10-25, snippet only) to 2022-12-06 = 13-14 months; low 11 allows for TI's loose wording. Announcement 2021-06-30 to production = about 17 months (not opened).","","S-987e55fa9e","TI's latest 300-millimeter wafer fab in Lehi, Utah, begins production (TI company blog)","https://www.ti.com/about-ti/newsroom/company-blog/tis-latest-300-millimeter-wafer-fab-in-lehi-utah-begins-production.html","raw/sources/S-987e55fa9e","build/source_text/S-987e55fa9e-0212ff529d-v3.txt","normalised","archived source (live capture)","
+     
+ 
+ 
+ 
+ 
+ TI’s latest 300-millimeter wafer fab in Lehi, Utah, begins production | TI.com 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+ 
+ About TI 
+ 
+ 
+ Newsroom 
+ 
+ 
+ Company blog 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ TI’s latest 300-millimeter wafer fab in Lehi, Utah, begins production 
+ LFAB is our second 300-mm fab to start production in 2022, about one year after our company purchased the facility 
+ 
+ 
+ 6 DEC 2022 
+ | 
+ 
+						Manufacturing
+					 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Our company’s latest 300-millimeter wafer fab in Lehi, Utah, LFAB, has started production for analog and embedded products roughly one year after  our company’s purchase of the facility .  
+ LFAB is our second 300-mm fab to start semiconductor production in 2022, providing manufacturing capacity our customers will need for decades to come. RFAB2 in Richardson, Texas,  began initial production  in September. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ open-in-new 
+ Learn more about our 300-mm wafer fab in Lehi, Utah.  Opens in a new tab 
+ 
+ 
+ 
+ 
+ 
+ “This is an exciting time for the Lehi team as we expand our manufacturing operations t"
+"Q4-P24","a handoff proposal","Q4","proposed values for the model parameter nonfab.licensed.fu_share.T1k (Q4 handoff, 7. Boundaries; stock_split.csv route B)","nonfab.licensed.fu_share.T1k","0.85","0.7","0.85","0.95","share of the stream's H100e","2026-10-15","","","7. Boundaries; stock_split.csv route B","D","research/Q4/stock_split.csv, route B (verifier, by stream), licensed_nvidia, in China, T1k: share of the stream's H100e in clusters >= threshold owned or rented by frontier labs or hyperscalers, 0.7 / 0.85 / 0.95; stream stock at end-2026 0.42M H100e (central); grade D (shares) / A-C (anchors). H20/A800/H800 bought mainly by ByteDance, Alibaba, Tencent, Baidu (FT order book, Q4-1-026; IDC: Internet >65-69% of accelerated-server value, Q4-2-020/022); Alibaba Zhangbei 213k H20 in one site (Q4-2-007); ByteDance 9.6-12.3k-GPU runs (Q4-2-010/011); DeepSeek 2,048 H800 run (Q4-2-001). Shares are ASSUMPTIONS anchored on these. Handoff, section 2: ""If the headline stock is FU, the new chips that enter it must be FU too.""","Q4-1-026;Q4-2-020;Q4-2-022;Q4-2-007;Q4-2-010;Q4-2-011;Q4-2-001","T-3dd6959438","research/Q4/model_handoff.md, section 7. Boundaries; stock_split.csv route B","","","","","",""
+"Q4-P25","a handoff proposal","Q4","proposed values for the model parameter nonfab.licensed.fu_share.T2k (Q4 handoff, 7. Boundaries; stock_split.csv route B)","nonfab.licensed.fu_share.T2k","0.8","0.6","0.8","0.9","share of the stream's H100e","2026-10-15","","","7. Boundaries; stock_split.csv route B","D","research/Q4/stock_split.csv, route B (verifier, by stream), licensed_nvidia, in China, T2k: share of the stream's H100e in clusters >= threshold owned or rented by frontier labs or hyperscalers, 0.6 / 0.8 / 0.9; stream stock at end-2026 0.42M H100e (central); grade D (shares) / A-C (anchors). H20/A800/H800 bought mainly by ByteDance, Alibaba, Tencent, Baidu (FT order book, Q4-1-026; IDC: Internet >65-69% of accelerated-server value, Q4-2-020/022); Alibaba Zhangbei 213k H20 in one site (Q4-2-007); ByteDance 9.6-12.3k-GPU runs (Q4-2-010/011); DeepSeek 2,048 H800 run (Q4-2-001). Shares are ASSUMPTIONS anchored on these. Handoff, section 2: ""If the headline stock is FU, the new chips that enter it must be FU too.""","Q4-1-026;Q4-2-020;Q4-2-022;Q4-2-007;Q4-2-010;Q4-2-011;Q4-2-001","T-3dd6959438","research/Q4/model_handoff.md, section 7. Boundaries; stock_split.csv route B","","","","","",""
+"Q4-P26","a handoff proposal","Q4","proposed values for the model parameter nonfab.licensed.fu_share.T10k (Q4 handoff, 7. Boundaries; stock_split.csv route B)","nonfab.licensed.fu_share.T10k","0.45","0.25","0.45","0.65","share of the stream's H100e","2026-10-15","","","7. Boundaries; stock_split.csv route B","D","research/Q4/stock_split.csv, route B (verifier, by stream), licensed_nvidia, in China, T10k: share of the stream's H100e in clusters >= threshold owned or rented by frontier labs or hyperscalers, 0.25 / 0.45 / 0.65; stream stock at end-2026 0.42M H100e (central); grade D (shares) / A-C (anchors). H20/A800/H800 bought mainly by ByteDance, Alibaba, Tencent, Baidu (FT order book, Q4-1-026; IDC: Internet >65-69% of accelerated-server value, Q4-2-020/022); Alibaba Zhangbei 213k H20 in one site (Q4-2-007); ByteDance 9.6-12.3k-GPU runs (Q4-2-010/011); DeepSeek 2,048 H800 run (Q4-2-001). Shares are ASSUMPTIONS anchored on these. Handoff, section 2: ""If the headline stock is FU, the new chips that enter it must be FU too.""","Q4-1-026;Q4-2-020;Q4-2-022;Q4-2-007;Q4-2-010;Q4-2-011;Q4-2-001","T-3dd6959438","research/Q4/model_handoff.md, section 7. Boundaries; stock_split.csv route B","","","","","",""
+"Q4-P27","a handoff proposal","Q4","proposed values for the model parameter nonfab.smuggled.fu_share.T1k (Q4 handoff, 7. Boundaries; stock_split.csv route B)","nonfab.smuggled.fu_share.T1k","0.5","0.25","0.5","0.75","share of the stream's H100e","2026-10-15","","","7. Boundaries; stock_split.csv route B","D","research/Q4/stock_split.csv, route B (verifier, by stream), smuggled, in China, T1k: share of the stream's H100e in clusters >= threshold owned or rented by frontier labs or hyperscalers, 0.25 / 0.5 / 0.75; stream stock at end-2026 1.01M H100e (central); grade D (shares) / A-C (anchors). Delivered as servers in batches of tens to hundreds (Q6 cases: Taiwan 130 servers, 700 servers financed for one buyer); end users mostly unidentified; DeepSeek 'access to ~50k Hopper' incl. H100 (Q4-2-023). Wide ASSUMPTION. Handoff, section 2: ""If the headline stock is FU, the new chips that enter it must be FU too.""","Q4-2-023;Q6-3-030;Q6-3-013","T-3dd6959438","research/Q4/model_handoff.md, section 7. Boundaries; stock_split.csv route B","","","","","",""
+"Q4-P28","a handoff proposal","Q4","proposed values for the model parameter nonfab.smuggled.fu_share.T2k (Q4 handoff, 7. Boundaries; stock_split.csv route B)","nonfab.smuggled.fu_share.T2k","0.4","0.2","0.4","0.65","share of the stream's H100e","2026-10-15","","","7. Boundaries; stock_split.csv route B","D","Smuggled chips are 27% of the in-China stock at end-2026, and they sit in FU clusters at only 0.4 (N = 2k, D). This is the largest single judgement in the FU share. research/Q4/stock_split.csv, route B (verifier, by stream), smuggled, in China, T2k: share of the stream's H100e in clusters >= threshold owned or rented by frontier labs or hyperscalers, 0.2 / 0.4 / 0.65; stream stock at end-2026 1.01M H100e (central); grade D (shares) / A-C (anchors). Delivered as servers in batches of tens to hundreds (Q6 cases: Taiwan 130 servers, 700 servers financed for one buyer); end users mostly unidentified; DeepSeek 'access to ~50k Hopper' incl. H100 (Q4-2-023). Wide ASSUMPTION. Handoff, section 2: ""If the headline stock is FU, the new chips that enter it must be FU too.""","Q4-2-023;Q6-3-030;Q6-3-013","T-3dd6959438","research/Q4/model_handoff.md, section 7. Boundaries; stock_split.csv route B","","","","","",""
+"Q4-P29","a handoff proposal","Q4","proposed values for the model parameter nonfab.smuggled.fu_share.T10k (Q4 handoff, 7. Boundaries; stock_split.csv route B)","nonfab.smuggled.fu_share.T10k","0.15","0.05","0.15","0.35","share of the stream's H100e","2026-10-15","","","7. Boundaries; stock_split.csv route B","D","research/Q4/stock_split.csv, route B (verifier, by stream), smuggled, in China, T10k: share of the stream's H100e in clusters >= threshold owned or rented by frontier labs or hyperscalers, 0.05 / 0.15 / 0.35; stream stock at end-2026 1.01M H100e (central); grade D (shares) / A-C (anchors). Delivered as servers in batches of tens to hundreds (Q6 cases: Taiwan 130 servers, 700 servers financed for one buyer); end users mostly unidentified; DeepSeek 'access to ~50k Hopper' incl. H100 (Q4-2-023). Wide ASSUMPTION. Handoff, section 2: ""If the headline stock is FU, the new chips that enter it must be FU too.""","Q4-2-023;Q6-3-030;Q6-3-013","T-3dd6959438","research/Q4/model_handoff.md, section 7. Boundaries; stock_split.csv route B","","","","","",""
+"Q4-P30","a handoff proposal","Q4","proposed values for the model parameter nonfab.rented.fu_share (Q4 handoff, 7. Boundaries; stock_split.csv route B)","nonfab.rented.fu_share","1","","1","","share of the stream's H100e","2026-10-15","","","7. Boundaries; stock_split.csv route B","C","Section 1: Accelerators in clusters of at least N, owned or rented by organisations that train or serve frontier-class models, plus compute rented abroad (counted FU, flagged as the most revocable stream; Q6). research/Q4/stock_split.csv, route B, rented abroad, offshore, all thresholds: 1 / 1 / 1; campus-scale single-site rentals (Bridge MY06, Oracle Batam, DayOne Johor); stream stock 1.64M H100e (2027Q1 level); grade D (2027Q1 level) / C (Oct 2026 sites). Counted frontier-usable at every threshold; MOST REVOCABLE (Q6: remote-access rule P 0.03/0.10/0.25 by end-2027).","Q4-2-008;Q4-2-009;Q6-D-001","T-3dd6959438","research/Q4/model_handoff.md, section 7. Boundaries; stock_split.csv route B","","","","","",""
+"Q5-R1-001","cited by a handoff proposal","Q5","trigger / E01","BIS activates suspended 7-year denial order against ZTE","2018-04-15","","","","date","2018-07-16","Then, in April 2018, the US Government activated that suspended denial order based on apparent false statements made by ZTE to BIS before and after the agreement was reached.","","","B","","","S-730e50ac3d","Commerce Department Terminates ZTE Denial Order Issued April 15, 2018 (Baker McKenzie)","https://sanctionsnews.bakermckenzie.com/commerce-department-terminates-zte-denial-order-issued-april-15-2018/","raw/sources/S-730e50ac3d","build/source_text/S-730e50ac3d-4cb70ca8d4-v3.txt","exact","archived source (live capture)","telecommunications equipment and a major customer for US chips and components. The matter first attracted public attention in March 2016 when ZTE Corporation, ZTE Kangxun, and two other ZTE entities (Beijing 8-Star and ZTE Parsian) were added to the BIS Entity List and subjected to a strict licensing requirement for all items subject to US jurisdiction. Transactions involving ZTE Corporation and ZTE Kangxun only were authorized under a series of temporary licenses to minimize the crippling effects of the action.  In March 2017, ZTE finally reached a $1.19 billion combined civil and criminal settlement with BIS, OFAC, and the Department of Justice subject to a 7-year suspended denial order.  Then, in April 2018, the US Government activated that suspended denial order based on apparent false statements made by ZTE to BIS before and after the agreement was reached.  ZTE essentially became cut off from sourcing the US parts and components necessary to manufacture its products and was reportedly forced to cease operations. 
+ In June 2018, following discussions between President Trump and the Chinese Government, BIS announced a  superseding settlement agreement  (previously described  here ) that anticipated removal of the denial order on ZTE in exchange for additional monetary penalties and heightened compliance measures.  BIS also issued limited service authorizations, including allowing continued support of existing networks and equipment and for ZTE phones (as previously described  here ) while compliance with the superseding settlement agreement was"
+"Q5-R1-002","cited by a handoff proposal","Q5","fold event / E01","BIS terminates ZTE denial order (immediate)","2018-07-13","","","","date","2018-07-16","On July 13, 2018, the US Department of Commerce’s Bureau of Industry and Security (“BIS”) issued an order (“Termination Order”) immediately terminating the denial order issued on April 15, 2018","","","C","","","S-730e50ac3d","Commerce Department Terminates ZTE Denial Order Issued April 15, 2018 (Baker McKenzie)","https://sanctionsnews.bakermckenzie.com/commerce-department-terminates-zte-denial-order-issued-april-15-2018/","raw/sources/S-730e50ac3d","build/source_text/S-730e50ac3d-4cb70ca8d4-v3.txt","normalised","archived source (live capture)"," 
+ Russian Imposed Sanctions 
+ UN Imposed Sanctions 
+ Other Sanctions Regimes 
+ 
+ 
+ Sanctions Targets 
+ 
+ Sanctions Targeting Crimea 
+ Sanctions Targeting Cuba 
+ Sanctions Targeting Iran 
+ Sanctions Targeting North Korea 
+ Sanctions Targeting Syria 
+ Sanctions Targeting Russia 
+ Sanctions Targeting China 
+ Sanctions Targeting Venezuela 
+ Sanctions Targeting Turkey 
+ Sanctions Targeting Myanmar 
+ 
+ 
+ Export Controls 
+ 
+ US Export Controls 
+ UK Export Controls 
+ EU Export Controls 
+ Chinese Export Controls 
+ 
+ 
+ Restricted Parties List 
+ Antiboycott 
+ Foreign Investment Review 
+ BIS 
+ OFAC 
+ DDTC 
+ Civil Monetary Penalties 
+ Intellectual Property & Data Measures 
+ EU Related Items and Policy 
+ UK Related Items and Policy 
+ US Related Items and Policy 
+ 
+ 
+ Resources 
+ Subscribe 
+ 
+ 
+ 
+ 
+ Search for: 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+				Commerce Department Terminates ZTE Denial Order Issued April 15, 2018			 
+ July 16, 2018 
+ By   Joseph Schoorl ,  Meghan Hamilton (US)  and  Alison J. Stafford Powell (US) 
+ 
+ 3 Mins Read 
+ 
+ 
+ 
+ 
+ 
+ 
+ Share 
+ 
+ 
+ 
+ Share on Facebook 
+ 
+ 
+ 
+ Share on Twitter 
+ 
+ 
+ 
+ Email 
+ 
+ 
+ 
+ 
+ 
+ On July 13, 2018, the US Department of Commerce’s Bureau of Industry and Security (“BIS”) issued an  order  (“Termination Order”) immediately terminating the denial order issued on April 15, 2018 against Zhongxing Telecommunications Equipment Corporation (“ZTE Corporation”) and ZTE Kangxun Telecommunications Ltd. (“ZTE Kangxun” and, collectively, “ZTE”) that had prohibited dealings with ZTE involving items subject to US jurisdiction.  ZTE has been "
+"Q6-1-004","cited by a handoff proposal","Q6","rule_us / rented","Status of Commerce/BIS draft rule barring Chinese firms from renting Nvidia GPUs in third countries (Thailand, Singapore); draft not published, may go to trade groups from Sept 2026","","","","","qualitative (rule pending)","2026-08-30","An attorney at Baker McKenzie told The Information it is 'widely acknowledged' within the export-control bar that Commerce cannot enforce a regulation on remote access to chips under existing law.","","TL;DR and body","C","","","S-d8beabb53e","Commerce drafts rule to shut China's remote AI-chip access (AI Weekly, relaying The Information)","https://aiweekly.co/alerts/commerce-drafts-rule-to-shut-chinas-remote-ai-chip-access","raw/sources/S-d8beabb53e","build/source_text/S-d8beabb53e-99b9dabead-v3.txt","exact","archived source (live capture)","ion's Commerce Department is drafting a rule that would block Chinese AI firms from renting Nvidia GPU compute through data centers in third countries such as Thailand and Singapore,  The Information reported , with a draft that could be shared with trade groups as early as September. 
+ The gap the rule aims to close is that U.S. export controls cover the physical chip but not remote access to it. Chinese hyperscalers including ByteDance, Alibaba and Tencent have reportedly tapped Nvidia compute via other Asian nations,  including Thailand, Malaysia and Japan . Tencent  open-sourced Hy4-preview , a 770-billion-parameter MoE with a 1M-token context, on August 29. 
+ The legal footing is thin. An attorney at Baker McKenzie told The Information it is 'widely acknowledged' within the export-control bar that Commerce cannot enforce a regulation on remote access to chips under existing law. The Remote Access Security Act, which would give the Bureau of Industry and Security that authority, passed the House 369-22 in January and now sits in the Senate Banking, Housing, and Urban Affairs Committee. 
+ The proximate case cited by the administration is Moonshot AI. White House OSTP director Michael Kratsios has publicly alleged that Moonshot acquired GB300-equipped servers and accessed the same system in Thailand to help train Kimi K3, a 2.8 trillion parameter model. Kratsios also alleged Moonshot developed a 'sophisticated internal platform to conduct large scale distillation against U.S. models,' switching between access channels to avoid detection. Moonshot has not publicly resp"
+"Q6-1-036","cited by a handoff proposal","Q6","rented_growth / rented","Alibaba Apsara announcement 22-23 Sep 2026: first cloud regions in Turkey, Finland, Netherlands and expanded data-centre footprint in Malaysia, Germany, UAE, France, Hong Kong over the next 12 months; target >20 GW global data-centre capacity by 2032; plans to train a 5-10 trillion parameter model","20","","20.0","","GW global DC capacity target by 2032 (Alibaba total, not only overseas)","2026-09-23","Alibaba is targeting more than 20 gigawatts of global data centre capacity by 2032, Wu said during the firm's annual flagship conference in Hangzhou.","","paras 1-2, 6","C","","","S-6c3054f302","China's Alibaba launches international data centre push (AFP via Oman Observer)","https://www.omanobserver.om/article/1196665/business/chinas-alibaba-launches-international-data-centre-push","raw/sources/S-6c3054f302","build/source_text/S-6c3054f302-ee7f146192-v3.txt","exact","archived source (live capture)","ing its data centre footprint in Malaysia, Germany, the United Arab Emirates, France and Hong Kong"" over the next 12 months. The announcement came ahead of a highly anticipated meeting between Chinese President Xi Jinping and his US counterpart Donald Trump in Washington, where the two leaders are expected to discuss trade tensions, among other topics. Beijing and Washington are locked in a tech rivalry increasingly centred on frontier industries including semiconductors, AI and robotics. Alibaba CEO Eddie Wu said on Tuesday that the company was planning to train an AI model with five to 10 trillion parameters, which would make it several times bigger than the current largest Chinese model. Alibaba is targeting more than 20 gigawatts of global data centre capacity by 2032, Wu said during the firm's annual flagship conference in Hangzhou. The company also unveiled a new AI chip at the conference, the Zhenwu V900 -- which it said would deliver three times the performance of its predecessor, Zhenwu M890. ""It's the most powerful AI chip in China today,"" Wu said. The Zhenwu M890 is widely believed to be two times more powerful than the chip custom-made for the Chinese market by US pace-setter Nvidia, the H20. Washington has long tried to slow China's progress with export controls on the advanced chips needed for cutting-edge AI, blocking access to top-end US semiconductors such as Nvidia's. Beijing's push for technological self-reliance has also encouraged Chinese technology companies to adopt domestic chips as alternatives to f"
+"Q6-3-007","cited by a handoff proposal","Q6","price_premium / smuggled","price per 8-GPU B300 server in China vs US; late 2025 vs April 2026","7000000","4000000.0","7000000.0","","CNY per server (late 2025: ~4M; Apr 2026: ~7M = ~$1M); US ~$550k Apr 2026, ~$500k late 2025","2025-12 and 2026-04-30","Strong demand for AI computing equipment in China has nearly doubled prices for Nvidia's B300 servers to about 7 million yuan ($1 million) each, industry sources said, as a crackdown on chip smuggling dries up black-market supply.","","","C","Premium over US price: $1.0M / $0.55M = 1.8x (Apr 2026). Late 2025: 4M yuan; at the article's own implied rate (7M yuan = $1M, 7.0 yuan/$) = $0.57M vs $0.50M US = 1.14x. So the premium went from ~14% to ~82% in about four months (my arithmetic).","","S-36f8ec5bcd","Exclusive: Prices of Nvidia's B300 server at $1 million in China on US curbs, sources say (Reuters)","https://finance.yahoo.com/sectors/technology/articles/exclusive-prices-nvidias-b300-server-064521420.html","raw/sources/S-36f8ec5bcd","build/source_text/S-36f8ec5bcd-571545f68b-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Exclusive-Prices of Nvidia's B300 server at $1 million in China on US curbs, sources say     
+ 
+ 
+ 
+         Oops, something went wrong             Skip to navigation     Skip to main content     Skip to right column             Yahoo Finance   
+ 
+ 
+                           Home     News     Finance     Sports       More        News      US      Politics      World      Tech      Science      Originals      Weather      Newsletters          Finance      My portfolio      News      Markets      Research      Community      Personal finance      Videos          Sports      Fantasy Football 2026      NFL      College football      NBA      MLB      NHL      College basketball      Soccer      Fantas"
+"Q7-A-052","cited by a handoff proposal","Q7","tool_count / CXMT_HF / Wafer-start to TC-bonder-count conversion (parametric)","Derived: TC bonders needed per 10,000 DRAM wafer starts/month (HBM-dedicated), as a function of effective bonder UPH. Each good die is bonded once. Bonds/month = wafers x dies/wafer x die yield. Tools = bonds / (UPH x 600 h). 8-high stack consumes 8 core dies (base die not counted)","","1.3","","56.0","TC bonders per 10k DRAM wafer starts/month (derived; UPH unsourced)","2026-10","n/a derived","","","D","Bonds per 10k wpm = 10,000 x dies/wafer x die yield: 550x0.35 = 1.925M; 575x0.45 = 2.588M; 610x0.55 = 3.355M (A1 had 3.74M high: arithmetic error). Tools = bonds / (UPH x 600 h/month): UPH 2500 -> 1.3/1.7/2.2; 1000 -> 3.2/4.3/5.6; 600 -> 5.3/7.2/9.3; 500 -> 6.4/8.6/11.2; 400 -> 8.0/10.8/14.0; 300 -> 10.7/14.4/18.6; 100 -> 32/43/56. Optional x1-1.4 rework factor (A1). The Tongfu line implies 400-600 attaches/h per TCB at design capacity (Q7-A-007), i.e. ~5-11 bonders per 10k wpm at CTS die yields.","","L-5a0123c546","Derived from CTS dies/wafer and yield (A1-019) and Besi UPH ceiling (A1-027)","file://research/Q3/work/CTS_DUV_2026.txt","research/Q3/work/CTS_DUV_2026.txt","","mismatch","research agent's saved excerpt",""
+"Q7-A-092","cited by a handoff keep row","Q7","capacity / CXMT_HF / yield stages, 8-high HBM3","ChosunBiz 2026-09-09 original (anonymous senior equipment-industry source): CXMT 8-Hi HBM3 trial production: ~30% at the 'front process' (전공정); ~70% of survivors accepted as final good after the 'back process' (후공정); 'of 100 started, nearly 80 fail final test'. Headline '3 of 4 defective' and lede '25%'. The article's own stage numbers give 21% (and 'nearly 80 fail' = ~20-21%); the 25% headline is not derivable from them. The article attributes the shortfall to HBM-grade die acceptance on G4 (17nm-class) and to TSV and stacking/bonding know-how; also cites SK hynix's 2024 statement of 40-60% TSV-only yield (analogue) and Samsung HBM4 ramp <60% -> 80% in 6 months.","21","21.0","21.0","25.0","% (front ~30; back ~70 of survivors; product 21 by multiplication; headline 25)","2026-09-09","CXMT의 HBM3 8단 적층(8-Hi) 제품 수율은 전(前)공정에서 약 30% 수준에 머물고 있다. 여기서 살아남은 제품도 후(後)공정을 거치면서 약 70%만 최종 양품으로 인정받는다. 쉽게 말해 HBM3 제품 100개를 만들기 시작하면 그중 80개 가까운 제품이 최종 테스트에서 탈락한다는 뜻이다.","CXMT's HBM3 8-Hi yield is about 30% at the 'front' process stage. Of those that survive, only about 70% are accepted as final good after the 'back' process. Put simply, if 100 HBM3 are started, nearly 80 fail at final test.","article body paras 2-3","C","0.30 x 0.70 = 0.21 (article says 'nearly 80 fail' = ~20-21 good, headline 25%). The article does not define 'front' vs 'back'; context (HBM-grade DRAM die is larger and fails stricter electrical spec even at the same G4 process) indicates the 30% is die/wafer acceptance, and the 70% covers stacking+final test. NOT a statement that the back end is slack: 30% is DRAM-die-for-HBM pass, not a TSV-process yield.","Q7-A-048;Q7-A-050","S-23c69f71af","ChosunBiz, '4개 중 3개는 불량' 중국산 HBM 수율 부진, 원인은 TSV 기술력 미달 (Hwang Min-gyu)","https://biz.chosun.com/it-science/ict/2026/09/09/RF6FCZLBNVDSBGAJKRDI72RBWE/","raw/sources/S-23c69f71af","build/source_text/S-23c69f71af-75ac77dbce-v3.txt","exact","archived source (live capture)"," HBM 수율 부진, 원인은 TSV 기술력 미달 - 조선비즈 
+ 
+ 2026년 10월 16일(금)     재테크 증권 부동산 IT 금융 산업 중소기업·벤처 바이오 유통 정책 정치 사회 국제 사이언스조선 문화 오피니언 IT ICT IT ICT ""4개 중 3개는 불량""… 중국산 HBM 수율 부진, 원인은 TSV 기술력 미달 전공정 30%·후공정 70%, 두 번 걸러지는 HBM 양산 관문 ""TSV 노하우는 하루아침에 안 쌓인다"" 삼성전자·SK하이닉스와 4~5년 격차 입력   2026.09.09. 06:00 조선비즈 구글 검색 먼저 보기 중국 동부 안후이성 허페이에 위치한 창신메모리 테크놀로지(CXMT) 본사./AFP연합뉴스 중국 최대 D램 업체 창신메모리(CXMT)가 4세대 고대역폭메모리(HBM3) 시험 생산에 착수했지만, 초기 수율이 좀처럼 오르지 않고 있다. 반도체 업계 대량 양산의 기준선으로 통하는 이른바 '골든 수율' 80%의 3분의 1 수준인 25%에서 정체된 것으로 알려졌다. SK하이닉스가 같은 제품을 2022년부터 양산해 90% 이상의 수율을 확보한 것과 비교하면 격차가 뚜렷하다. 업계에서는 D램을 여러 층 쌓아 연결하는 핵심 공정인 실리콘관통전극(TSV) 기술 성숙도 차이를 근본 원인으로 지목하고 있다. ◇ ""D램 수준은 올라왔지만 HBM 적층은 다른 문제"" 9일 CXMT 사정에 정통한 반도체 장비업계 고위 관계자에 따르면 CXMT의 HBM3 8단 적층(8-Hi) 제품 수율은 전(前)공정에서 약 30% 수준에 머물고 있다. 여기서 살아남은 제품도 후(後)공정을 거치면서 약 70%만 최종 양품으로 인정받는다. 쉽게 말해 HBM3 제품 100개를 만들기 시작하면 그중 80개 가까운 제품이 최종 테스트에서 탈락한다는 뜻이다.  CXMT는 이렇게 만든 소량의 HBM 샘플을 알리바바 T-헤드, 캠브리콘 등 중국 기업에 공급하며 수율 개선 작업을 이어가고 있는 것으로 전해졌다. 문제는 D램 자체의 미세공정 기술이 아니라는 데 있다. 반도체 장비업계 관계자는 ""CXMT가 HBM에 쓰는 'G4'(17나노급) 공정으로 만든 일반 D램 자체에는 큰 문제가 없다""며 ""다만 HBM용으로 쓰이는 D램 다이는 일반 제품보다 면적이 크고 전기적 사양이 까다로워, 같은 공정이라도 합격 기준을 통과하기가 훨씬 어렵다""고 설명했다. CXMT가 일반 D램을 만드는 기초 실력 자체는 상당한 수준에 올라왔지만, 이를 HBM이라는 고성능 제품으로 바꾸는 단계에서 병목이 발생하고 있다는 의미다. 이 병목의 핵심에 TSV 공정이 있다는 게 업계 설명이다. ◇ 진짜 난관은 TSV… ""몇 년치 노하우 없인 못 따라간다"" TSV는 '실리콘관통전극(Through Silicon Via)'의 약자로, HBM처럼 D램을 여러 층으로 쌓아 올릴 때 각 층을 수직으로 관통해 전기 신호를 주고받게 해주는 미세한 구리 배선을 말한다. D램 낱장(웨이퍼)을 머리카락 굵기의 몇 분의 1에 불과한 수십 마이크로미터 두께까지 얇게 깎아낸 뒤, 그 얇은 실리콘판에 수천 개의 미세한 구멍을 뚫고 구리로 빈틈없이 채워 넣는 고난도 공정이다. 구멍 하나만 삐뚤어지거나 제대로 채워지지 않아도 그 층 전체가 불량 처리될 수 있"
+"Q7-B-049","cited by a handoff proposal","Q7","current_controls / CXMT_HF / Entity List status of CXMT (ChangXin Memory)","CXMT Entity List status","not listed","","","","","2026-10-13","(no match: strings CXMT, ChangXin, ChangXin Memory, Innotron, Chang Xin, Hefei Chang return no Entity List entry in the 1,647,449-character text of part 744 as of 2026-10-13)","","Supp. 4 to part 744","B","Absence finding: (1) pulled eCFR part 744 as of 2026-10-13 (eCFR 'up to date as of 2026-10-13'); (2) case-insensitive search on 6 name variants: none in Supp. 4; the only 'Changxin' hits are 'Changxing Road' addresses of Peaceful Vision (Lianyungang); (3) Federal Register API term search 'CXMT' and 'ChangXin Memory' returns no BIS Entity List rule (hits are DoD 1260H notices of 2025-01-07 and 2026-06-10 and FAR proposed rules); (4) list of all 35 BIS rules 2025-01-06 to 2026-09-24 shows no CXMT addition. Unlisted aliases (e.g. a Chinese-language-only name) would not be caught.","","S-0ab121eef1","eCFR 15 CFR part 744 Supp. 4 text search + Federal Register API term search","https://www.ecfr.gov/api/versioner/v1/full/2026-10-13/title-15.xml?part=744","raw/sources/S-0ab121eef1","","mismatch","research agent's saved excerpt",""
+"Q7-B-061","cited by a handoff proposal","Q7","servicing / CN_ALL / US-person servicing rule, 15 CFR 744.6(c)(2)-(3)","Scope of US-person servicing licence requirement","3 limbs (advanced-node facility; Cat. 3 unknown-node; listed SME anywhere in China)","","","","","2026-10-13","(iii) Semiconductor manufacturing equipment. To or within either Macau or a destination specified in Country Group D:5, any item not subject to the EAR and meeting the parameters of ECCNs 3B001.a.4, c, d, f.1, f.5, f.6, k to n, p.2, p.4, r, 3B002.c, 3D992, or 3E992 regardless of end use or end user.","","744.6(c)(2)-(3)","A","","","S-0ab121eef1","eCFR 15 CFR 744.6","https://www.ecfr.gov/api/versioner/v1/full/2026-10-13/title-15.xml?part=744","raw/sources/S-0ab121eef1","","exact","research agent's saved excerpt",""
+"Q7-B-144","cited by a handoff keep row","Q7","bill_reach / Cu ECP (TSV fill), wafer clean","reach of ACM Shanghai-made tools and of ACM Shanghai facilities under each text","","","","","","","ACM Research (Shanghai), a.k.a., the following four aliases: —Shengmei Shanghai; —ACM Shanghai","","","C","","Q7-B-017;Q7-B-095","S-0ab121eef1","verifier reading of bill texts + eCFR","https://www.ecfr.gov/api/versioner/v1/full/2026-10-13/title-15.xml?part=744","raw/sources/S-0ab121eef1","","mismatch","research agent's saved excerpt",""
+"Q7-C-023","cited by a handoff proposal","Q7","readiness / CN_ALL / 12-inch grinder-thinner for advanced memory, Versatile-GH300; and GP300 grind+CMP+clean","H1 2026: GH300 'first unit shipped' (首台出机) during the reporting period; thinning 'new orders at record high', 'ample backlog', products cover 'most leading domestic fabs and OSATs'; no unit/value numbers, no named customer","","","","","","2026-06-30","面向先进存储的新型 12 英寸晶圆减薄装备 Versatile-GH300 顺利出机，可稳定实现亚微米级加工精度，晶圆厚度均匀性处于行业领先水平，单机产出能力突出","The new 12-inch thinning tool for advanced memory, Versatile-GH300, was shipped smoothly (first unit), stably achieving sub-micron machining accuracy, industry-leading wafer thickness uniformity and outstanding single-tool output.","printed p.17/196","A","","","S-42d5623df6","华海清科股份有限公司2026年半年度报告","https://pdf.dfcfw.com/pdf/H2_AN202608211828271191_1.pdf","raw/sources/S-42d5623df6","build/source_text/S-42d5623df6-a787c7c097-v3.txt","exact","research agent's saved excerpt","华海清科股份有限公司2026 年半年度报告
+1 / 196
+公司代码：688120 公司简称：华海清科
+华海清科股份有限公司
+2026 年半年度报告
+华海清科股份有限公司2026 年半年度报告
+2 / 196
+重要提示
+一、 本公司董事会及董事、高级管理人员保证半年度报告内容的真实性、准确性、完整性，不存
+在虚假记载、误导性陈述或重大遗漏，并承担个别和连带的法律责任。
+二、 重大风险提示
+公司已在本报告中详细阐述了公司在经营过程中可能面临的各种风险及应对措施，敬请查阅
+本报告第三节“管理层讨论与分析”之“四、风险因素”。敬请投资者注意投资风险，审慎作出
+投资决定。
+三、 公司全体董事出席董事会会议。
+四、 本半年度报告未经审计。
+五、 公司负责人王同庆、主管会计工作负责人王怀需及会计机构负责人（会计主管人员）王峰声
+明：保证半年度报告中财务报告的真实、准确、完整。
+六、 董事会决议通过的本报告期利润分配预案或公积金转增股本预案
+无
+七、 是否存在公司治理特殊安排等重要事项
+□适用 √不适用
+八、 前瞻性陈述的风险声明
+√适用 □不适用
+本报告所涉及的公司未来计划、发展战略等前瞻性陈述，不构成公司对投资者的实质承诺，
+请投资者注意投资风险。
+九、 是否存在被控股股东及其他关联方非经营性占用资金情况
+否
+十、 是否存在违反规定决策程序对外提供担保的情况
+否
+十一、 是否存在半数以上董事无法保证公司所披露半年度报告的真实性、准确性和完整性
+否
+十二、 其他
+□适用 √不适用
+华海清科股份有限公司2026 年半年度报告
+3 / 196
+目录
+第一节 释义 .......................................................................................................................................... 4
+第二节 公司简介和主要财务指标 ......................................................................................................6
+第三节 管理层讨论与分析 .................................................................................................................. 9
+第四节 公司治理、环境和社会 ........................................................................................................ 39
+第五节 重要事项 ............................................................................................................."
+"Q7-C-096","cited by a handoff proposal","Q7","shipments / CN_ALL / wafer thinning / grind-polish all-in-one (Hwatsing 减薄装备)","Hwatsing thinning-tool order backlog at end-May 2026 (units), further validated-customer intent orders, and Hwatsing's maximum monthly/annual thinning-tool output from its Beijing site; plus the planned added capacity from the Shanghai project","39","","39.0","","units backlog (2026-05-31); >60 further intent orders; capacity max ~6 units/month (~72/yr); planned +30/yr at Shanghai","2026-05-31","截至 2026 年 5 月末，公司在手订单对应减薄装备产品共计 39 台，并且公司已完成减薄装备产品验证的客户目前尚在沟通落地的明确意向订单超过 60 台。 ... 其中规划用于生产减薄装备的空间每月最多约能生产 6 台（即减薄装备每年最大交付能力约为 72 台），公司在保障湿法装备、边抛等其他磨划装备交付能力的情况下，减薄装备产品交付能力已不足以支撑现有订单需求，且未来交付缺口将进一步扩大。本次“上海集成电路装备研发制造基地项目”实施后，计划新增每年 30 台减薄装备产品生产能力","As of end-May 2026 the company has 39 thinning tools on order, plus more than 60 further intent orders from customers that have completed validation. Space planned for thinning tools can produce at most ~6 per month (max ~72/yr); delivery capacity can no longer support existing orders and the gap will widen. The Shanghai project would add 30/yr.","PDF p.18 (reply section on thinning-tool market and capacity absorption)","A","72/yr = 6/month x 12 as stated in the filing.","Q7-C-022;Q7-C-025;Q7-C-031","S-a270e15bb0","关于华海清科股份有限公司向特定对象发行股票申请文件的审核问询函的回复 (reply to Shanghai Stock Exchange inquiry on private placement)","https://static.cninfo.com.cn/finalpage/2026-06-26/1225388764.PDF","raw/sources/S-a270e15bb0","build/source_text/S-a270e15bb0-5779412e6b-v3.txt","exact","research agent's saved excerpt"," 
+ 
+ 
+ 
+ 
+关于华海清科股份有限公司 
+ 
+向特定对象发行股票 
+ 
+申请文件的审核问询函的回复 
+ 
+ 
+ 
+ 
+ 
+保荐机构（主承销商） 
+ 
+中国（上海）自由贸易试验区商城路 618 号
+
+1 
+上海证券交易所： 
+贵所于 2026 年 6 月 18 日出具的“上证科审（再融资） 〔2026〕121 号”《关
+于华海清科股份有限公司向特定对象发行股票申请文件的审核问询函》 （以下简
+称“审核问询函”）已收悉。 
+根据贵所的要求，华海清科股份有限公司（以下简称“公司”“发行人”或
+“华海清科”）与国泰海通证券股份有限公司（以下简称“国泰海通”或“保荐
+机构”） 、北京市中伦律师事务所、立信会计师事务所（特殊普通合伙） （以下简
+称“申报会计师”或“立信会计师”）对审核问询函所列问题进行了逐项落实，
+现回复如下，请予审核。 
+如无特别说明，本审核问询函回复所使用的简称或名词释义与《华海清科股
+份有限公司 2026 年度向特定对象发行 A股股票募集说明书（申报稿） 》 （以下简
+称“募集说明书”）中的释义相同。 
+本审核问询函回复中的字体代表以下含义： 
+审核问询函所列问题 黑体（加粗） 
+审核问询函问题回复 宋体（不加粗） 
+对募集说明书的修改 楷体（加粗） 
+本审核问询函回复中部分合计数与各加数直接相加之和在尾数上可能存在
+差异，均系计算中四舍五入造成。
+2 
+目  录 
+问题 1.关于募投项目和融资规模 ............................................................................... 3 
+一、发行人说明及披露......................................................................................... 4 
+二、中介机构核查............................................................................................... 66 
+ 
+3 
+问题 1.关于募投项目和融资规模 
+根 据 申 报 材 料 ： （1） 本 次 向 特 定 对 象 发 行 股 票 募 集 资 金 总 额 不 超 过
+400,000.00 万元， 投向上海集成电路装备研发制造基地项目、 晶圆再生扩产项目
+及高端半导体装备研发项目；（2）上海集成电路装备研发制造基地项目预计将
+实现税后内部收益率 19.56%，晶圆再生扩产项目预计将实现税后内部收益率
+12.00%。 
+请发行人说明：（1）公司实施上海集成电路装备研发制造基地项目、晶圆
+再生扩产项目的必要性及主要考虑，结合离子注入装备及减薄设备当前开发进
+展、 报告期内实现收入等情况， 说明本次募集资金是否符合投向主业相关要求，
+并结合本次产业化项目各细分产品新增产能、 公司生产模式等情况， 说明本次新
+增产能是否存在消化风险；（2）上海集成电路装备研发制造基地项目内部设施
+规划相关面积的合理性， 本次募集资金是"
+"Q7-C-097","cited by a handoff proposal","Q7","shipments / CN_ALL / thinning/grinding/dicing equipment (减薄等磨划装备: GP300 grinder-polisher, GM300, GH300, plus edge-polish and dicing)","Revenue of the '减薄等磨划装备' line (thinning plus dicing/edge-polish grinding tools; wet equipment is a SEPARATE line): 2023 nil; 2024 RMB 30.65m; 2025 RMB 121.00m; Q1 2026 RMB 92.32m. Backlog of the same line RMB 602.66m (2026-05-31) vs 449.16m (2025-12-31)","121.002","","121.002","","RMB m (2025)","2026-03-31","减薄等磨划装备 9,232.00 12,100.20 3,065.00 -","Thinning and other grinding/dicing equipment: Q1 2026 RMB 92.32m (9,232.00 wan); 2025 RMB 121.00m; 2024 RMB 30.65m; 2023 nil (column order: 2026 Q1-3, 2025, 2024, 2023, units RMB 10,000).","PDF p.12-13 (revenue and backlog tables)","A","","","S-45ab9cfb6e","关于华海清科股份有限公司向特定对象发行股票申请文件的审核问询函的回复 (reply to SSE review inquiry no. 121 of 2026), Q1 reply 2, table of revenue by product","https://pdf.dfcfw.com/pdf/H2_AN202606251823856878_1.pdf","raw/sources/S-45ab9cfb6e","build/source_text/S-45ab9cfb6e-4ec5b47a44-v3.txt","exact","archived source (live capture)","，对公司完善产品布局及
+维持核心竞争力具有重要意义。 
+目前，公司 已成功开发并完成客户产线端验证的 主要量产机型包括：①
+Versatile–GP300 型号，即超精密减薄抛光一体机，集成磨削减薄、化学机械抛光
+与清洗模块一体化设计，满足3D IC制造、先进封装等领域中晶圆超精密减薄技
+术需求；②Versatile–GM300 型号，即减薄贴膜一体机，可实现薄型晶圆背面超
+精密磨削与应力去除，兼容 8/12 英寸晶圆，适配 Wafer to Wafer（W2W）和 Die 
+to Wafer（D2W）两种主流先进封装工艺路线；③Versatile-GH300 型号，即面向
+先进存储的高性能减薄机，可稳定实现亚微米级加工精度，总厚度偏差控制水平、
+产出效率等指标达到行业领先水平。 公司是国产厂商中首先完成此类产品技术突
+破、规模化应用的企业，自 2023 年起相关产品陆续完成客户验证，并自2025 年
+起陆续取得批量订单，客户覆盖国内头部存储芯片制造企业、先进封装企业，截
+至目前累计出货超过 20 台。 
+（2）离子注入装备、减薄装备等产品报告期内的收入贡献，及未来收入
+贡献情况 
+报告期内，除 CMP 装备产品外，公司离子注入装备、减薄装备产品交付量
+快速增长，晶圆再生及耗材维保服务收入规模大幅提升，公司已基本实现了“装
+备+服务”的平台化战略布局，各类业务收入贡献情况如下表所示： 
+单位：万元 
+营业收入金额 2026年 1-3月 2025年度 2024年度 2023年度 
+CMP装备 98,129.07 379,098.93 295,677.32 227,777.54 
+减薄等磨划装备 9,232.00 12,100.20 3,065.00 - 
+离子注入装备 - 10,789.70 尚未完成收购，未纳入合并范围
+注 
+湿法装备 274.81 3,416.37 5,027.41 624.00 
+半导体装备 107,635.88 405,405.19 303,769.73 228,401.54 
+晶圆再生服务 3,191.66 15,091.79 10,548.87 4,191.91 
+关键耗材及维保服务 9,314.13 44,325.78 26,304.27 18,205.66 
+半导体服务 12,505.80 59,417.58 36,853.14 22,397.56 
+12 
+营业收入金额 2026年 1-3月 2025年度 2024年度 2023年度 
+主营业务合计 120,141.68 464,822.77 340,622.86 250,799.11 
+注：因公司于2024年 12月完成对芯嵛公司的收购并增加离子注入装备相关产品， 此类业务
+2023年、2024年营业收入分别为 0 万元、5,805.61万元，未纳入公司当年度合并报表范围。 
+截至 2026 年 5 月 31 日，公司各类产品及服务的在手订单情况如下表所示： 
+单位：万元 
+业务分类 截至 2026年 5月末 在手订单金额 截至 2025年 12月末 在手订单金额 增长率 
+CMP装备 632,720.20 504,322.66 25.46% 
+减薄等磨划装备 60,266.49 44,915.66 34.18% 
+离子注入装备 52,080.09 24,106.94 116.04% 
+湿法装备 3,019.53 1,999.03 51.0"
+"Q7-C-098","cited by a handoff proposal","Q7","qualification / XMC / thinning equipment (Hwatsing 减薄装备)","Qualification status: Hwatsing says it is 'advancing validation' of its thinning equipment at 新芯股份 (XMC) and 物元半导体 (Wuyuan Semiconductor) as other key customers. This is validation in progress, not an order, and not tied to the XMC HBM/hybrid-bonding project by the filing.","","","","","","2026-06-26","公司正在推进减薄装备产品在新芯股份、物元半导体等其他重点客户的验证","the company is advancing validation of thinning equipment at other key customers such as XMC (新芯股份) and Wuyuan Semiconductor","PDF p.18","A","","","S-45ab9cfb6e","关于华海清科股份有限公司向特定对象发行股票申请文件的审核问询函的回复, thinning market and capacity absorption","https://pdf.dfcfw.com/pdf/H2_AN202606251823856878_1.pdf","raw/sources/S-45ab9cfb6e","build/source_text/S-45ab9cfb6e-4ec5b47a44-v3.txt","exact","research agent's saved excerpt"," 
+ 
+ 
+ 
+ 
+关于华海清科股份有限公司 
+ 
+向特定对象发行股票 
+ 
+申请文件的审核问询函的回复 
+ 
+ 
+ 
+ 
+ 
+保荐机构（主承销商） 
+ 
+中国（上海）自由贸易试验区商城路 618 号
+
+1 
+上海证券交易所： 
+贵所于 2026 年 6 月 18 日出具的“上证科审（再融资） 〔2026〕121 号”《关
+于华海清科股份有限公司向特定对象发行股票申请文件的审核问询函》 （以下简
+称“审核问询函”）已收悉。 
+根据贵所的要求，华海清科股份有限公司（以下简称“公司”“发行人”或
+“华海清科”）与国泰海通证券股份有限公司（以下简称“国泰海通”或“保荐
+机构”） 、北京市中伦律师事务所、立信会计师事务所（特殊普通合伙） （以下简
+称“申报会计师”或“立信会计师”）对审核问询函所列问题进行了逐项落实，
+现回复如下，请予审核。 
+如无特别说明，本审核问询函回复所使用的简称或名词释义与《华海清科股
+份有限公司 2026 年度向特定对象发行 A股股票募集说明书（申报稿） 》 （以下简
+称“募集说明书”）中的释义相同。 
+本审核问询函回复中的字体代表以下含义： 
+审核问询函所列问题 黑体（加粗） 
+审核问询函问题回复 宋体（不加粗） 
+对募集说明书的修改 楷体（加粗） 
+本审核问询函回复中部分合计数与各加数直接相加之和在尾数上可能存在
+差异，均系计算中四舍五入造成。
+2 
+目  录 
+问题 1.关于募投项目和融资规模 ............................................................................... 3 
+一、发行人说明及披露......................................................................................... 4 
+二、中介机构核查............................"
+"Q7-C-099","cited by a handoff proposal","Q7","performance_gap / CN_ALL / thinning equipment (GP300, GM300, GH300)","Vendor performance claim: thinning of stacked wafers to below 5 um with total thickness deviation (TTV) within 0.2 um; GH300 for advanced memory claims 'sub-micron' machining precision and 'industry-leading' TTV and output. Units: more than 20 shipped cumulatively (as of the reply, June 2026), orders from 2025, validation since 2023. Models in production: GP300 (grind+CMP+clean), GM300 (thinning + tape mount, W2W and D2W), GH300 (advanced memory).","0.2","","0.2","","um TTV (vendor claim); >20 units cumulative","2026-06-26","可将堆叠晶圆厚度减薄至 5μm 以下，总厚度偏差达到 0.2 微米以内","can thin stacked wafers to below 5 um, with total thickness deviation within 0.2 um","PDF p.11-12","A","","","S-45ab9cfb6e","关于华海清科股份有限公司向特定对象发行股票申请文件的审核问询函的回复, product development and volume production","https://pdf.dfcfw.com/pdf/H2_AN202606251823856878_1.pdf","raw/sources/S-45ab9cfb6e","build/source_text/S-45ab9cfb6e-4ec5b47a44-v3.txt","exact","research agent's saved excerpt"," 
+ 
+ 
+ 
+ 
+关于华海清科股份有限公司 
+ 
+向特定对象发行股票 
+ 
+申请文件的审核问询函的回复 
+ 
+ 
+ 
+ 
+ 
+保荐机构（主承销商） 
+ 
+中国（上海）自由贸易试验区商城路 618 号
+
+1 
+上海证券交易所： 
+贵所于 2026 年 6 月 18 日出具的“上证科审（再融资） 〔2026〕121 号”《关
+于华海清科股份有限公司向特定对象发行股票申请文件的审核问询函》 （以下简
+称“审核问询函”）已收悉。 
+根据贵所的要求，华海清科股份有限公司（以下简称“公司”“发行人”或
+“华海清科”）与国泰海通证券股份有限公司（以下简称“国泰海通”或“保荐
+机构”） 、北京市中伦律师事务所、立信会计师事务所（特殊普通合伙） （以下简
+称“申报会计师”或“立信会计师”）对审核问询函所列问题进行了逐项落实，
+现回复如下，请予审核。 
+如无特别说明，本审核问询函回复所使用的简称或名词释义与《华海清科股
+份有限公司 2026 年度向特定对象发行 A股股票募集说明书（申报稿） 》 （以下简
+称“募集说明书”）中的释义相同。 
+本审核问询函回复中的字体代表以下含义： 
+审核问询函所列问题 黑体（加粗） 
+审核问询函问题回复 宋体（不加粗） 
+对募集说明书的修改 楷体（加粗） 
+本审核问询函回复中部分合计数与各加数直接相加之和在尾数上可能存在
+差异，均系计算中四舍五入造成。
+2 
+目  录 
+问题 1.关于募投项目和融资规模 ............................................................................... 3 
+一、发行人说明及披露......................................................................................... 4 
+二、中介机构核查...................................."
+"Q7-C-102","cited by a handoff proposal","Q7","localisation_share / CN_ALL / thinning equipment, domestic market (revenue basis)","Hwatsing's thinning-and-grinding/dicing line revenue as a share of China's thinning-equipment market value. Hwatsing line revenue: RMB 121.0m (2025); RMB 92.3m in Q1 2026 alone. QY Research domestic thinning market (cited by Hwatsing): about RMB 3.0bn (2025), about RMB 5.0bn (2026 forecast). Ratios: 121.0/3,000 = 4.0% (2025, upper bound because the line also contains edge-polish and dicing tools); Q1-2026 annualised 369/5,000 = 7.4% (2026, same caveat, and the forecast denominator is uncertain).","4.0","","4.0","7.4","% of China thinning-equipment market (Hwatsing line revenue / QY market), 2025 to 2026 run-rate","2026-03-31","国内减薄设备市场规模于 2025 年达到约 30 亿元，后续随着 3D NAND、HBM 等产能持续扩张及制造工艺不断升级，预计 2026 年有望达到约 50 亿元。","The domestic thinning-equipment market reached about RMB 3.0bn in 2025 and is expected to reach about RMB 5.0bn in 2026 as 3D NAND and HBM capacity expands.","PDF p.12 (revenue), p.17 (market size)","C","121.002 / 3,000 = 4.03%; Q1-2026 92.32 x 4 = 369.3; 369.3 / 5,000 = 7.39%. Revenue is a mix of thinning and other grinding/dicing/edge-polish tools, so these are upper bounds for thinning proper; the QY market size is a third-party estimate whose scope (grinders only or also polishers/mounters) is not stated.","Q7-C-026","S-45ab9cfb6e","Derived from the Hwatsing inquiry reply (revenue table, PDF p.12; QY Research market size, PDF p.17)","https://pdf.dfcfw.com/pdf/H2_AN202606251823856878_1.pdf","raw/sources/S-45ab9cfb6e","build/source_text/S-45ab9cfb6e-4ec5b47a44-v3.txt","exact","research agent's saved excerpt"," 
+ 
+ 
+ 
+ 
+关于华海清科股份有限公司 
+ 
+向特定对象发行股票 
+ 
+申请文件的审核问询函的回复 
+ 
+ 
+ 
+ 
+ 
+保荐机构（主承销商） 
+ 
+中国（上海）自由贸易试验区商城路 618 号
+
+1 
+上海证券交易所： 
+贵所于 2026 年 6 月 18 日出具的“上证科审（再融资） 〔2026〕121 号”《关
+于华海清科股份有限公司向特定对象发行股票申请文件的审核问询函》 （以下简
+称“审核问询函”）已收悉。 
+根据贵所的要求，华海清科股份有限公司（以下简称“公司”“发行人”或
+“华海清科”）与国泰海通证券股份有限公司（以下简称“国泰海通”或“保荐
+机构”） 、北京市中伦律师事务所、立信会计师事务所（特殊普通合伙） （以下简
+称“申报会计师”或“立信会计师”）对审核问询函所列问题进行了逐项落实，
+现回复如下，请予审核。 
+如无特别说明，本审核问询函回复所使用的简称或名词释义与《华海清科股
+份有限公司 2026 年度向特定对象发行 A股股票募集说明书（申报稿） 》 （以下简
+称“募集说明书”）中的释义相同。 
+本审核问询函回复中的字体代表以下含义： 
+审核问询函所列问题 黑体（加粗） 
+审核问询函问题回复 宋体（不加粗） 
+对募集说明书的修改 楷体（加粗） 
+本审核问询函回复中部分合计数与各加数直接相加之和在尾数上可能存在
+差异，均系计算中四舍五入造成。
+2 
+目  录 
+问题 1.关于募投项目和融资规模 ............................................................................... 3 
+一、发行人说明及披露......................................................................................... 4 
+二、中介机构核查............................................................................................... 66 
+ 
+3 
+问题 1.关于募投项目和融资规模 
+根 据 申 报 材 料 ： （1） 本 次 向 特 定 对"
+"Q7-C-109","cited by a handoff keep row; cited by a handoff proposal","Q7","ramp_rate / CN_ALL / CMP (300 mm; Hwatsing 300 Plus/Dual/X)","Hwatsing's own CMP sales revenue divided by SEMI's China-mainland CMP market size (value basis, one vendor, all customers; not HBM-specific), 2018, 2019, 2020","","1.05","","12.64","% of China CMP market (2018 1.05; 2019 6.12; 2020 12.64)","2018-2020","按照 SEMI 统计的 2018 年-2020 年中国大陆地区 CMP 设备市场规模和公司 2018 年度-2020 年度 CMP 设备销售收入计算，2018 年-2020 年公司在中国大陆地区的 CMP 设备市场占有率约为 1.05%、6.12%和 12.64%","Computed from SEMI's 2018-2020 China-mainland CMP market size and the company's 2018-2020 CMP revenue, the company's China-mainland CMP share was about 1.05%, 6.12% and 12.64%.","PDF p.4 (prospectus p.3), special risk warning (一)市场竞争风险","A","","","S-ea8afcdbbe","华海清科首次公开发行股票并在科创板上市招股说明书 (STAR IPO prospectus)","https://static.cninfo.com.cn/finalpage/2022-06-01/1213572777.PDF","raw/sources/S-ea8afcdbbe","build/source_text/S-ea8afcdbbe-bff485d6d5-v3.txt","exact","research agent's saved excerpt"," 
+ 
+w9  
+ 
+ 
+华海清科股份有限公司 
+Hwatsing Technology Co., Ltd. 
+（天津市津南区咸水沽镇聚兴道 11 号） 
+ 
+ 
+ 
+首次公开发行股票并在科创板上市 
+招股说明书 
+ 
+ 
+ 
+保荐人（主承销商） 
+ 
+（中国（上海）自由贸易试验区商城路 618 号） 
+本次股票发行后拟在科创板市场上市，该市场具有较高的投资风险。科
+创板公司具有研发投入大、经营风险高、业绩不稳定、退市风险高等特点，
+投资者面临较大的市场风险。投资者应充分了解科创板市场的投资风险及本
+公司所披露的风险因素，审慎作出投资决定。 
+
+华海清科股份有限公司                                                 招股说明书 
+1 
+声明及承诺 
+中国证监会、 上海证券交易所对本次发行所作的任何决定或意见， 均不表明
+其对注册申请文件及所披露信息的真实性、 准确性、 完整性做出保证， 也不表明
+其对发行人的盈利能力、 投资价值或者对投资者的收益作出实质性判断或者保证。
+任何与之相反的声明均属虚假不实陈述。 
+根据《证券法》的规定，股票依法发行后，发行人经营与收益的变化，由发
+行人自行负责； 投资者自主判断发行人的投资价值， 自主作出投资决策， 自行承
+担股票依法发行后因发行人经营与收益变化或者股票价格变动引致的投资风险。 
+发行人及全体董事、 监事、 高级管理人员承诺招股说明书及其他信息披露资
+料不存在虚假记载、误导性陈述或重大遗漏，并对其真实性、准确性、完整性承
+担个别和连带的法律责任。 
+发行人控股股东、 实际控制人承诺本招股说明书不存在虚假记载、 误导性陈
+述或重大遗漏，并对其真实性、准确性、完整性承担个别和连带的法律责任。 
+公司负责人和主管会计工作的负责人、 会计机构负责人保证招股说明书中财
+务会计资料真实、完整。 
+发行人及全体董事、监事、高级管理人员、发行人控股股东、实际控制人以
+及保荐人、 承销的证券公司承诺因发行人招股说明书及其他信息披露资料有虚假
+记载、误导性陈述或者重大遗漏，致使投资者在证券发行和交易中遭受损失的，
+将依法赔偿投资者损失。 
+保荐人及证券服务机构承诺因其为发行人本次公开发行制作、 出具的文件有
+虚假记载、 误导性陈述或者重大遗漏， 给投资者造成损失的， 将依法赔偿投资者
+损失。
+华海清科股份有限公司                                                 招股说明书 
+2 
+本次发行概况 
+发行股票类型 人民币普通股（A 股） 
+发行股数 本次发行股份 2,666.67 万"
+"Q7-C-122","cited by a handoff keep row","Q7","readiness / CN_ALL / ACM Shanghai (all tools): BIS Entity List status","Whether the leading domestic TSV Cu-plating vendor is on the Entity List, per its own A-share half-year report","","","","","","2026-06-30","根据新规，公司及部分子公司被列入 BIS 实体清单。根据美国《出口管理条例》（Export Administration Regulations，英文简称“EAR”）的规定，被列入“实体清单”的企业采购 EAR 管制物项时，其供应商需要事先向美国商务部申请出口许可证。","Under the new rules, the company and some subsidiaries were added to the BIS Entity List. Under the EAR, when an Entity-List company buys EAR-controlled items its suppliers must first apply to the US Commerce Department for an export licence.","p.35 of 193, risk item 4","A","","","S-961a8eda25","盛美半导体设备（上海）股份有限公司 2026年半年度报告 (p.35)","https://static.cninfo.com.cn/finalpage/2026-08-08/1225464428.PDF","raw/sources/S-961a8eda25","build/source_text/S-961a8eda25-c02093c029-v3.txt","exact","research agent's saved excerpt","盛美半导体设备（上海）股份有限公司2026 年半年度报告
+1/ 193
+公司代码：688082 公司简称：盛美上海
+盛美半导体设备（上海）股份有限公司
+2026 年半年度报告
+盛美半导体设备（上海）股份有限公司2026 年半年度报告
+2/ 193
+重要提示
+一、本公司董事会及董事、高级管理人员保证半年度报告内容的真实性、准确性、完整性，不存
+在虚假记载、误导性陈述或重大遗漏，并承担个别和连带的法律责任。
+二、重大风险提示
+报告期内，不存在对公司生产经营产生实质性影响的特别重大风险。公司已在本报告中详细
+描述可能存在的相关风险，敬请查阅“第三节管理层讨论与分析”之“四、风险因素”部分内容。
+三、公司全体董事出席董事会会议。
+四、本半年度报告未经审计。
+五、公司负责人HUI WANG、主管会计工作负责人LISA YI LU FENG及会计机构负责人（会计
+主管人员）王岚声明：保证半年度报告中财务报告的真实、准确、完整。
+六、董事会决议通过的本报告期利润分配预案或公积金转增股本预案
+无
+七、是否存在公司治理特殊安排等重要事项
+□适用 √不适用
+八、前瞻性陈述的风险声明
+√适用 □不适用
+本报告所涉及的公司规划、发展战略等非既成事实的前瞻性陈述，不构成公司对投资者的实
+质承诺，敬请投资者注意相关风险。
+九、是否存在被控股股东及其他关联方非经营性占用资金情况
+否
+十、是否存在违反规定决策程序对外提供担保的情况
+否
+十一、 是否存在半数以上董事无法保证公司所披露半年度报告的真实性、准确性和完整性
+否
+十二、 其他
+□适用 √不适用
+盛美半导体设备（上海）股份有限公司2026 年半年度报告
+3/ 193
+目录
+第一节 释义 .......................................................................................................................................... 4
+第二节 公司简介和主要财务指标 ......................................................................................................8
+第三节 管理层讨论与分析 ................................................................................................................ 12"
+"Q7-C-125","cited by a handoff proposal","Q7","performance_gap / CXMT_HBM_BE / HBM3 8-Hi stack yield (TSV + stacking)","CXMT HBM3 8-Hi yield stated by an anonymous equipment-industry executive: about 30% at the front-end (TSV/wafer) stage, then about 70% pass after the back-end (stacking); headline figure 25% overall; SK hynix HBM3 above 90% since 2022","25","21.0","25.0","25.0","% final HBM3 8-Hi yield (stated 25%; 30% x 70% = 21% by the article's own two stage figures)","2026-09-09","CXMT의 HBM3 8단 적층(8-Hi) 제품 수율은 전(前)공정에서 약 30% 수준에 머물고 있다. 여기서 살아남은 제품도 후(後)공정을 거치면서 약 70%만 최종 양품으로 인정받는다.","CXMT's HBM3 8-Hi yield stays at about 30% in the front-end process; of those that survive, only about 70% are accepted as good after the back-end process. (Headline: initial yield stuck at 25%, a third of the 80% 'golden yield'.)","article body, paras 1-3","C","","","S-23c69f71af","“4개 중 3개는 불량”… 중국산 HBM 수율 부진, 원인은 TSV 기술력 미달 (조선비즈)","https://biz.chosun.com/it-science/ict/2026/09/09/RF6FCZLBNVDSBGAJKRDI72RBWE/","raw/sources/S-23c69f71af","build/source_text/S-23c69f71af-75ac77dbce-v3.txt","exact","archived source (live capture)"," HBM 수율 부진, 원인은 TSV 기술력 미달 - 조선비즈 
+ 
+ 2026년 10월 16일(금)     재테크 증권 부동산 IT 금융 산업 중소기업·벤처 바이오 유통 정책 정치 사회 국제 사이언스조선 문화 오피니언 IT ICT IT ICT ""4개 중 3개는 불량""… 중국산 HBM 수율 부진, 원인은 TSV 기술력 미달 전공정 30%·후공정 70%, 두 번 걸러지는 HBM 양산 관문 ""TSV 노하우는 하루아침에 안 쌓인다"" 삼성전자·SK하이닉스와 4~5년 격차 입력   2026.09.09. 06:00 조선비즈 구글 검색 먼저 보기 중국 동부 안후이성 허페이에 위치한 창신메모리 테크놀로지(CXMT) 본사./AFP연합뉴스 중국 최대 D램 업체 창신메모리(CXMT)가 4세대 고대역폭메모리(HBM3) 시험 생산에 착수했지만, 초기 수율이 좀처럼 오르지 않고 있다. 반도체 업계 대량 양산의 기준선으로 통하는 이른바 '골든 수율' 80%의 3분의 1 수준인 25%에서 정체된 것으로 알려졌다. SK하이닉스가 같은 제품을 2022년부터 양산해 90% 이상의 수율을 확보한 것과 비교하면 격차가 뚜렷하다. 업계에서는 D램을 여러 층 쌓아 연결하는 핵심 공정인 실리콘관통전극(TSV) 기술 성숙도 차이를 근본 원인으로 지목하고 있다. ◇ ""D램 수준은 올라왔지만 HBM 적층은 다른 문제"" 9일 CXMT 사정에 정통한 반도체 장비업계 고위 관계자에 따르면 CXMT의 HBM3 8단 적층(8-Hi) 제품 수율은 전(前)공정에서 약 30% 수준에 머물고 있다. 여기서 살아남은 제품도 후(後)공정을 거치면서 약 70%만 최종 양품으로 인정받는다. 쉽게 말해 HBM3 제품 100개를 만들기 시작하면 그중 80개 가까운 제품이 최종 테스트에서 탈락한다는 뜻이다.  CXMT는 이렇게 만든 소량의 HBM 샘플을 알리바바 T-헤드, 캠브리콘 등 중국 기업에 공급하며 수율 개선 작업을 이어가고 있는 것으로 전해졌다. 문제는 D램 자체의 미세공정 기술이 아니라는 데 있다. 반도체 장비업계 관계자는 ""CXMT가 HBM에 쓰는 'G4'(17나노급) 공정으로 만든 일반 D램 자체에는 큰 문제가 없다""며 ""다만 HBM용으로 쓰이는 D램 다이는 일반 제품보다 면적이 크고 전기적 사양이 까다로워, 같은 공정이라도 합격 기준을 통과하기가 훨씬 어렵다""고 설명했다. CXMT가 일반 D램을 만드는 기초 실력 자체는 상당한 수준에 올라왔지만, 이를 HBM이라는 고성능 제품으로 바꾸는 단계에서 병목이 발생하고 있다는 의미다. 이 병목의 핵심에 TSV 공정이 있다는 게 업계 설명이다. ◇ 진짜 난관은 TSV… ""몇 년치 노하우 없인 못 따라간다"" TSV는 '실리콘관통전극(Through Silicon Via)'의 약자로, HBM처럼 D램을 여러 층으로 쌓아 올릴 때 각 층을 수직으로 관통해 전기 신호를 주고받게 해주는 미세한 구리 배선을 말한다. D램 낱장(웨이퍼)을 머리카락 굵기의 몇 분의 1에 불과한 수십 마이크로미터 두께까지 얇게 깎아낸 뒤, 그 얇은 실리콘판에 수천 개의 미세한 구멍을 뚫고 구리로 빈틈"

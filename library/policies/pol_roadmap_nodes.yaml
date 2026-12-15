@@ -1,0 +1,12 @@
+# An interviewee's third alternative policy: roadmap-based controls (a stub until the node count and overlay link are given).
+id: pol_roadmap_nodes
+kind: policy
+label: "Roadmap-based controls: tools for N nodes behind the leading edge, linked to an overlay specification (stub)"
+status: stub
+sources: [D-RS-A1-03]
+hits: {}
+note: >-
+  Stub (lane A1, D-RS-A1-03): defined, not run. The interviewee's part 2 (due before about 17 Dec 2026) gives the node count and the
+  overlay specification (the Dutch rule's 1.5 nm SMO against the US 2.4 nm, XLG claim 11). The model has no node or overlay
+  dimension on the control side (overlay enters only the yield curves, model.overlay_mode), so this entry needs a mapping decision
+  before it can run: which tool groups and which share of each fall under an N-nodes-behind rule.

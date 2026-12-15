@@ -1,0 +1,25 @@
+staged_id,evidence_id,value,unit,grade,depends_on,capture_id,correction
+STG-MIR-001,QS-MIR-001,4746851818,USD (CIF),A,,C-e5c7e205de04b4ab,
+STG-MIR-002,QS-MIR-002,10656701085,USD (CIF),A,,C-739467604b092856,
+,QS-MIR-017,698478602,USD (CIF),A,,C-044fc79464e0b9c4,
+,QS-MIR-018,803910979,USD (CIF),A,,C-b080e81b4d359990,
+STG-MIR-003,QS-MIR-003,91080000,USD (FOB),B,,C-33565fa7e5dd132a,"source per row (Trade Map only, 'Mixed')"
+STG-MIR-004,QS-MIR-004,77777000,USD (FOB),B,,C-33565fa7e5dd132a,"source per row (Trade Map only, 'Mixed')"
+,QS-MIR-019,334490000,USD (FOB),B,,C-33565fa7e5dd132a,"source per row (Trade Map only, 'Mixed')"
+,QS-MIR-020,149323000,USD (FOB),B,,C-33565fa7e5dd132a,"source per row (Trade Map only, 'Mixed')"
+STG-MIR-005,QS-MIR-005,52.117,multiple,B,QS-MIR-001;QS-MIR-003,,ratio recomputed to 3 decimals
+STG-MIR-006,QS-MIR-006,137.016,multiple,B,QS-MIR-002;QS-MIR-004,,ratio recomputed to 3 decimals
+STG-MIR-007,QS-MIR-007,5.384,multiple,B,QS-MIR-018;QS-MIR-020,,ratio recomputed to 3 decimals
+STG-MIR-008,QS-MIR-008,2.088,multiple,B,QS-MIR-017;QS-MIR-019,,ratio recomputed to 3 decimals
+STG-MIR-009,QS-MIR-009,4655771818,USD,B,QS-MIR-001;QS-MIR-003,,
+STG-MIR-010,QS-MIR-010,10578924085,USD,B,QS-MIR-002;QS-MIR-004,,both bases stated
+STG-MIR-011,QS-MIR-011,11.33,multiple,B,QS-MIR-002;QS-MIR-004,,series recomputed
+STG-MIR-012,QS-MIR-012,1.65,multiple,B,,,"control worded: 1.00x 2024 only, 1.65x 2025"
+STG-MIR-013,QS-MIR-013,1.57,multiple,B,,,no 2023 stated
+STG-MIR-014,QS-MIR-014,4.81,multiple,B,,,no 2023 stated
+STG-MIR-015,QS-MIR-015,1912,USD/kg,B,QS-MIR-002,,Trade Map $1.9M/ton dropped; vs US $323/kg ~6x
+STG-MIR-016,QS-MIR-016,9429419350,USD (CIF),A,,C-f017dd4759cdaf40,
+,QS-MIR-J01,350000,USD per server,D,,,judgement row
+,QS-MIR-J02,8,GPUs per server,D,,,judgement row
+,QS-MIR-J03,1.0,H100e per GPU,D,,,judgement row
+,QS-MIR-J04,1.0,share,D,,,judgement row

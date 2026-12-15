@@ -1,0 +1,10 @@
+row,current,proposed,unit,grade,claims,narrows_or_widens,note
+west.optics_module.supply_own.v4,0.5/0.85/1.1,0.5/0.8/1.0,ratio,C,P2b-O03;P2b-O09;P2b-O10,narrows top,DSP and other module inputs tight in Q3 2026 (Innolight; Eoptolink says it cost shipments); InP demand outpacing supply (AXT 8-K)
+west.optics_module.sub_cover.v4,0/0.2/1,0/0.2/0.6,share of China share,D,P2b-O04;P2b-O05;P2b-O06;P2b-O08,narrows top,Western capacity grows (Coherent InP 2x again by end-2027; AAOI >1m/month by end-2027) but Innolight Q3 revenue +172% y/y: the Chinese share is not being displaced; AAOI's US build slips on power
+west.inp.china_share,0.1/0.4/0.95,0.2/0.5/0.95,share,D,P2b-O02;P2b-O03,narrows low end; centre up,AXT (all China-made) more than quadrupled its 2026 InP revenue opportunity and Tongmei raises USD 285-545m for more; Japanese makers grow 3x over years (P4A-018). Direction is A; the size is judgement
+west.inp.supply_own,0.4/0.85/1.2,0.4/0.8/1.0,ratio,C,P2b-O03;P2b-O11;P2b-O12,narrows top,"demand for these wafers is outpacing supply" (AXT 8-K, A); IQE CEO calls access a key risk
+west.inp.pre_cut,0/0.2/0.9,unchanged,share,A,P2b-O01;P2b-O12,confirms,AXT 10-Q of 12 Nov 2026: backlog continues; US permits only expected 'eventually'
+optics.csv F09 (AAOI),0.2 -> 0.93 m/month,0.33 (Nov 2026) -> >0.5 (end-2026) -> >1.0 (end-2027),million modules a month,A,P2b-O06,update,US expansion delayed by power
+optics.csv F10 (Coherent InP),2x a year,confirmed (doubled one quarter early),x a year,A,P2b-O04,confirms,
+optics.csv F11 (laser fab lead time),21-24 months,unchanged; Lumentum Greensboro in process qualification in Q3 2026,months,A,P2b-O05,confirms,
+west.gallium.pre_cut / west.germanium.pre_cut,(as is),watch 27 Nov 2026,share,A,P2b-O13;P2b-O14,none yet,Ann. 72 suspension of the Ga/Ge/Sb ban to the US ends 27 Nov 2026; no renewal found by 13 Nov; MOFCOM renewed other suspensions by 2 months on 9 Nov

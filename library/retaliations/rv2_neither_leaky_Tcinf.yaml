@@ -1,0 +1,16 @@
+# Neither suspension renewed (leaky), D438-z9a: the October package (S2_tolerated) and the US-only ban (C0_S1_tolerated) both return. No
+# composed state: a per-draw SUM, S2_tolerated at draw (s, i) plus C0_S1_tolerated at draw ((s mod 5) + 1, i) (the trigger below, paired by
+# rows.paired_seed; library.triggers evaluates it, econ.west_econ.entries sums it). Caveats as D438-z9a (diamond powder left under
+# Ann. 55; shared US lines summed without a joint cap; first 12 months of each measure, 16 days apart; independent draws).
+id: rv2_neither_leaky_Tcinf
+kind: retaliation
+label: "Neither suspension renewed: leaky; pro rata throughout (Tcinf)"
+status: example
+base: rv2_S2_tolerated_Tcinf
+sources: [D-RS-A2-04]
+hits:
+  west_econ:
+    rows:
+      paired_seed: we.pair.seed_next
+triggers:
+  - {entry: rv2_C0_S1_tolerated_Tcinf, when: always}

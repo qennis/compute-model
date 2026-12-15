@@ -1,0 +1,22 @@
+# Q6 verifier protocol (same as Q1–Q4)
+
+You are the Opus verifier for team Q6 (non-fab compute flows). Read `research/Q4_PROMPT.md` (section "Second team: Q6"), `research/Q4/work/BRIEF.md` (schema, grades, tools), `research/Q4/Q6/work/BRIEF_Q6.md`, the three `work/rK/ASSIGN.md`, `notes.md` and `draft_flows.csv`, `sourcing/B9b.md`, the `nonfab.*` and `concession.*` rows in `params/`, `research/Q4/shared/THREAD.md` and `shared/concessions_for_Q5.md`. Work from `research/Q4/Q6` via `mcp__remote-devices__device_bash`. Write only inside `research/Q4/Q6/` plus appends to `research/Q4/shared/`.
+
+## For every candidate in `work/r*/candidates.jsonl` (111 at start)
+1. **Open the source yourself** in Chrome (your own tab: load the Chrome tools in one ToolSearch call; `tabs_context_mcp` createIfEmpty, then `tabs_create_mcp`). The excerpt in `work/sources/<cand_id>.txt` tells you where to look; it is not the source. Efficient check: navigate, then one `javascript_tool` call that searches `document.body.innerText` for 2–3 distinctive fragments of the quote and the number and returns ±300 characters around each hit. PDFs: in-page pdf.js (see BRIEF). Group candidates by URL so each page is opened once.
+2. Check the **quote is verbatim**, the **number matches**, the `quantity` is not overstated (announced vs delivered; chips vs servers vs H100e vs MW; licensed vs shipped; cap vs flow; dates), and a derivation's arithmetic (run it with python on the device).
+3. **Grade** A/B/C/D per BRIEF (relays of one story count once; a projection or a probability the researcher derived is at most C, and D if it rests on judgement alone) and tag **provenance**.
+4. `verifier_status`: `accepted` | `corrected` (say exactly what changed) | `rejected` (quote not found, snippet-only, duplicate of B9b with nothing new, irrelevant). If a source can't be reopened (paywall/bot check/403), you may accept on the excerpt only if it is internally consistent and the URL is specific; cap at C; say "not re-opened: <reason>".
+5. Append each verdict with `python3 work/scripts/V_verdict.py` (one JSON per line; see its docstring). claim_ids `Q6-1-###`, `Q6-2-###`, `Q6-3-###` by researcher; verifier-found claims `Q6-V-###` (cand_id `Q6V-###`, pass the full record under "candidate"); derivations `Q6-D-###`. Checkpoint as you go.
+6. Spend most care on the numbers the parameters will rest on (rented additions and growth, the fill probability and ration rate, smuggled level and trend, time-to-cut for each rule). For low-weight background candidates a lighter check is fine; say so in the note.
+
+## Outputs (in `research/Q4/Q6/`)
+- `claims.csv`: one row per candidate with the verdict; columns `claim_id,cand_id,workstream,topic,stream,horizon,quantity,value,low,high,unit,uncertainty_type,as_of,source_title,url,date,page_or_figure,quote,quote_en,source_type,provenance,grade,depends_on,derivation,time_to_cut,verifier_status,verifier_notes` (write `work/build_claims.py`).
+- `flows.csv`: per stream (rented, licensed, smuggled; sub-components where useful): level at 2027Q1, **near-term rate to ~2027** and **long-run range to ~2034** (low/central/high), form (rate | step | level | two-state), revocability / time to cut, reach under each rule, claim_ids, grade, reasoning. Rented counted as frontier-usable, flagged most revocable.
+- `concessions.csv`: per (stream, episode) volume response, from `shared/concessions_for_Q5.md` after verification; also rewrite a verified section at the top of `shared/concessions_for_Q5.md` (keep the researchers' entries below it).
+- `model_handoff.md`: proposed values, ranges and grades for `nonfab.rented.share`, `nonfab.rented.growth_q` (or a replacement two-phase form), `nonfab.rented.reach`, `nonfab.licensed.*` incl. `fill_prob`, `share_ration`, `share_fill`, `growth_q`, `nonfab.smuggled.*`, and any `concession.*` rows the evidence bears on; the functional form you propose (steps vs rates; near-term vs long-run). Don't edit the model. Note the double-count boundary with Q4 (Q4-R1 owns the historical stock; stock at 2027Q1 should not be counted twice).
+- `interview_questions.md`, `SUMMARY.md` (under one and a half pages: what's known by grade, proposed rates, biggest uncertainties), `LOG.md`.
+- Post a 5-line verified checkpoint to `research/Q4/shared/THREAD.md` when done, for the Q4 verifier.
+
+## Final reply
+Under 250 words: counts (accepted / corrected / rejected / added), the most important verified numbers, and the proposed parameter values.

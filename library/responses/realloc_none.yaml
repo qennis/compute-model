@@ -1,0 +1,11 @@
+# D-RS-A3-01: reallocation response "none" (china.realloc_policy: the even spread; no channel moves capacity to the AI fabs).
+# D-RS-INT-TAKEOVER: in every service-cut scenario this row carries the label in grid/notes/realloc_none_service_cut.csv (the
+# takeover's unlock is this reallocation axis, not a response or slice of its own; no probability).
+# Today's scenario names: phase6 M, M-fold, M-NLsolo, ... (the bare text: realloc: none). Combined in the grid as <policy>+...+realloc_none.
+id: realloc_none
+kind: response
+label: "Reallocation: none (the even spread)"
+status: example
+sources: [D107, D-HC-50]
+hits: {}
+model_flags: {realloc: none}

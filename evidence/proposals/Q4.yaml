@@ -1,0 +1,1029 @@
+# Q4 proposals, transcribed from research/Q4/model_handoff.md (China's AI chip stock, retirement, scarcity
+# response, per-chip growth), with research/Q4/SUMMARY.md, stock_split.csv, retirement.csv, chip_growth.csv and
+# work/stock_derivations.txt. The non-fab flows handoff (research/Q4/Q6/model_handoff.md) is Q6.yaml.
+# Schema: evidence/proposals/README.md.
+
+block: Q4
+handoff: research/Q4/model_handoff.md
+handoff_date: 2026-10-15
+author: Q4 verifier
+proposals:
+  - id: Q4-P01
+    section: "1. Definition: frontier-usable (FU) compute"
+    param: conv.fu_threshold
+    kind: structural
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: "switch: 1,000 / 2,000 / 10,000"
+    unit: accelerators per cluster
+    grade: null
+    method: "rationale (verified): documented cluster sizes"
+    basis: >-
+      Accelerators in clusters of at least N, owned or rented by organisations that train or serve frontier-class
+      models, plus compute rented abroad (counted FU, flagged as the most revocable stream; Q6). Make N a structural
+      switch `conv.fu_threshold` with three values. 1,000: Post-training and serving fit in 128-512 accelerators:
+      DeepSeek-V4-Flash SFT on 128 910C (Q4-2-039), V3 serving replica 352 H800 (Q4-2-029), MiniMax-M1 RL on 512 H800
+      (Q4-2-027). 千卡 is also where CAICT/press locate the idle local centres (Q4-2-041). 2,000 (central): The smallest
+      publicly documented pretraining cluster for a released Chinese frontier base model: DeepSeek-V3, 2,048 H800
+      (Q4-2-001, A). (Kimi K2's 256 H800 is a minimum parallel group, not its cluster, Q4-2-028.) 10,000: The 万卡
+      class. Documented frontier-scale runs sit at 8-12k (ByteDance 9,600 and 12,288 GPUs, Q4-2-011/-010; Pangu Ultra
+      8,192 Ascend, Q4-4-015) and Baidu lit a 32k P800 cluster (Q4-2-012, C); MIIT counts 42 万卡 clusters at end-2025
+      (Q4-2-031).
+    claims: [Q4-2-039, Q4-2-029, Q4-2-027, Q4-2-041, Q4-2-001, Q4-2-028, Q4-2-011, Q4-2-010, Q4-4-015, Q4-2-012, Q4-2-031]
+    structure: >-
+      New structural switch conv.fu_threshold: the cluster-size threshold N of the frontier-usable (FU) stock
+      definition, three values (central 2,000).
+    notes: >-
+      Values: 1,000 / 2,000 (central) / 10,000 accelerators. Rationale: 1,000 because post-training and serving fit
+      in 128-512 accelerators and 千卡 is where the idle local centres sit; 2,000 because it is the smallest publicly
+      documented pretraining cluster for a released Chinese frontier base model (DeepSeek-V3, 2,048 H800); 10,000
+      because it is the 万卡 class, where documented frontier-scale runs sit (8-12k). The switch selects the FU readings
+      of the starting stock (Q4-P04 to Q4-P07), the FU share of new domestic output (Q4-P08 to Q4-P10) and the FU
+      shares of the non-fab streams (Q4-P24 to Q4-P30). SUMMARY: moving N from 1k to 2k changes little (the 1k-2k band
+      is thin); moving to 10k cuts the in-China FU stock roughly in half, and at 10k offshore rental is about half the
+      FU total. No numeric row, so proposed is null; the handoff grades no value for the switch (its anchors are A,
+      except Q4-2-012 and Q4-2-041, C).
+    status: adopted
+    reason: >-
+      Carried by the flag model.fu_threshold (T2k, the default | T1k | T10k: variants fu_1k, fu_10k), read under
+      model.stock_def fu, which selects each threshold's rows (conv.fu.N_Z0_quarters.<T>, conv.fu.share_new.<T>,
+      nonfab.<k>.fu_share.<T>).
+
+  - id: Q4-P02
+    section: "2. Starting stock: `conv.N_Z0_quarters`"
+    param: conv.N_Z0_quarters
+    kind: existing
+    current: null
+    proposed: [9, 16, 28]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters of 2027Q1 domestic output
+    grade: "C/D"
+    method: "Monte Carlo (P10-P90, independent rows) and corner envelope; proposed range sits between the two"
+    basis: >-
+      Reading: all chips, in China + offshore (old definition, all-in). MC P50 (P10-P90) 16.4 (14.0-19.2); envelope
+      6.1-35; proposed low / central / high 9 / 16 / 28; grade C/D. Stock at 2027Q1 in quarters of 2027Q1 domestic
+      output (0.30 / 0.36 / 0.50M H100e a quarter, Q4-D-006). The MC column is the per-draw ratio (the output draw's
+      median is ~0.38M); the envelope pairs low stock with high output and the reverse. Ranges: P10-P90 are Monte
+      Carlo with independent rows; the "envelope" sets every input low or high together. Proposed ranges sit between
+      the two, because the big errors (Epoch's method, IDC vs Epoch, the projection for 2026H2) are correlated. Behind
+      it (Q4-D-001): in-China stock 2.30M H100e at end-2025 (Epoch-tracked vendors alone 1.82M), 2.91M by mid-2026,
+      4.65M at 2027Q1 (MC P50; central-row sums are ~7% lower because the triangles are right-skewed; 2026H2 is a
+      projection, D). Offshore rented 1.0 / 1.64 / 2.34M at 2027Q1: 1.37M at the four Epoch-tracked sites in Oct 2026
+      (Q6-D-001) plus 5/12 of a year of Q6's additions, with the low cut to 1.0M because Epoch's tenant tags are only
+      'likely'/'speculative'. This is an extrapolation (D), and it is about half the FU total at N = 10k. Composition
+      at end-2026: domestic 61%, smuggled 27%, licensed Nvidia 12%.
+    claims: [Q4-D-001, Q4-D-003, Q4-D-006, Q6-D-001]
+    structure: ""
+    notes: >-
+      The handoff states no "now" value. params/china_conversion.csv has 5 / 12 / 40 (its 2026-10-11 note: domestic
+      chips alone 5-6 quarters of 2027Q1 output, all-in about 14 (7-32)), so the proposal raises the low and central
+      and lowers the high. This row keeps the old all-in definition; the handoff's headline (bold) reading is FU incl.
+      offshore at N = 2k (Q4-P04, 5 / 10 / 20). All-in stock at 2027Q1 (work/stock_derivations.txt): MC P50 6.32M H100e
+      (P10-P90 5.76-6.89), corner envelope 3.07 / 5.90 / 10.49M; envelope ratio 6.1 / 16.4 / 35.0. Variant
+      stock_idc_high raises it by ~1.4 quarters at the central (Q4-P11). Section 7: the offshore stock at 2027Q1 (1.64M)
+      sits inside N_Z0, so Q6's 2026 additions must not be re-added; the TSMC die bank and foreign HBM are inside
+      Huawei's rows (memo rows in vintage_stock.csv). Q4-D-003 (the verifier derivation of the per-draw ratios in this
+      table) is not cited in the handoff text; added because it computes the MC column. Grade "C/D" as stated, with no
+      per-end split.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P02 (the handoff's values) replaces conv.N_Z0_quarters's values (5|12|40); read under
+      model.stock_def all (variant stock_all), and under every definition as the span of ages over which the starting stock
+      was acquired.
+
+  - id: Q4-P03
+    section: "2. Starting stock: `conv.N_Z0_quarters`"
+    param: conv.N_Z0_quarters.in_china
+    kind: new
+    current: null
+    proposed: [7, 12, 22]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters of 2027Q1 domestic output
+    grade: C
+    method: "Monte Carlo (P10-P90, independent rows) and corner envelope; proposed range sits between the two"
+    basis: >-
+      Reading: all chips, in China only. MC P50 (P10-P90) 12.1 (10.3-14.2); envelope 4.1-27; proposed low / central /
+      high 7 / 12 / 22; grade C. Stock at 2027Q1 in quarters of 2027Q1 domestic output (0.30 / 0.36 / 0.50M H100e a
+      quarter, Q4-D-006). The MC column is the per-draw ratio (the output draw's median is ~0.38M); the envelope pairs
+      low stock with high output and the reverse. Behind it (Q4-D-001): in-China stock 2.30M H100e at end-2025
+      (Epoch-tracked vendors alone 1.82M), 2.91M by mid-2026, 4.65M at 2027Q1 (MC P50; central-row sums are ~7% lower
+      because the triangles are right-skewed; 2026H2 is a projection, D).
+    claims: [Q4-D-001, Q4-D-003, Q4-D-006]
+    structure: ""
+    notes: >-
+      Excludes the offshore rented stock (1.0 / 1.64 / 2.34M H100e at 2027Q1). In-China stock at 2027Q1
+      (work/stock_derivations.txt): MC P50 4.65M H100e (P10-P90 4.23-5.12), corner envelope 2.07 / 4.26 / 8.15M;
+      envelope ratio 4.1 / 11.8 / 27.2. SUMMARY: "12 in China only". Q4-D-003 added as in Q4-P02 (not cited in the
+      handoff text).
+    status: adopted
+    reason: >-
+      Adopted in phase 8 as a variant (Quinn's answer Q18; deferred in phase 7, when no model structure read a stock without
+      the offshore rented stock): read only under model.stock_scope in_china (variant stock_in_china, in the robustness set
+      beside stock_all, fu_1k and fu_10k) with stock_def all, in place of conv.N_Z0_quarters; that variant drops compute
+      rented abroad (no leased starting pool, no rented stream). Values as the handoff's.
+
+  - id: Q4-P04
+    section: "2. Starting stock: `conv.N_Z0_quarters`"
+    param: conv.fu.N_Z0_quarters.T2k
+    kind: new
+    current: null
+    proposed: [5, 10, 20]
+    alternative: [8, 20, 40]
+    alternative_note: >-
+      If the model cannot carry the extra row (conv.fu_share_new), use N_Z0 = FU stock / FU inflow directly: about 20
+      (8-40) at N = 2k.
+    distribution: range
+    unit: quarters of 2027Q1 domestic output
+    grade: D
+    method: "Monte Carlo (P10-P90, independent rows) and corner envelope; proposed range sits between the two"
+    basis: >-
+      Reading: FU incl. offshore, N = 2k (the bold, headline reading). MC P50 (P10-P90) 10.4 (8.7-12.4); envelope
+      3.4-27; proposed low / central / high 5 / 10 / 20; grade D. Stock at 2027Q1 in quarters of 2027Q1 domestic
+      output (0.30 / 0.36 / 0.50M H100e a quarter, Q4-D-006); the MC column is the per-draw ratio, the envelope pairs
+      low stock with high output and the reverse. Behind it (Q4-D-001): in-China stock 4.65M at 2027Q1 (MC P50).
+      Offshore rented 1.0 / 1.64 / 2.34M at 2027Q1 (Q6-D-001; an extrapolation, D). FU share of the in-China stock
+      (Q4-D-002): 0.60 / 0.50 / 0.30 at N = 1k / 2k / 10k (envelope 0.41-0.79, 0.35-0.70, 0.20-0.45); R2's top-down
+      route gives 0.63 / 0.55 / 0.20. The routes differ in method but share anchors (IDC's internet share, Epoch's
+      sites), so their agreement at 1k and 2k is weaker evidence than two independent sources; at 10k they differ.
+      Pair it with the inflow. If the headline stock is FU, the new chips that enter it must be FU too. [...] The ratio
+      that sets dilution is then N_Z0^FU / fu_share_new: about 20 quarters at N = 2k against 16 on the all-chips
+      reading. Offshore and the hyperscalers' Nvidia fleets are FU-rich, while new domestic output is not. If the
+      model cannot carry the extra row, use N_Z0 = FU stock / FU inflow directly: about 20 (8-40) at N = 2k.
+    claims: [Q4-D-001, Q4-D-002, Q4-D-003, Q4-D-006, Q6-D-001]
+    structure: >-
+      Frontier-usable starting stock at conv.fu_threshold = 2,000, offshore rental counted FU; paired with
+      conv.fu_share_new for the inflow (Q4-P09).
+    notes: >-
+      FU stock incl. offshore at 2027Q1 (work/stock_derivations.txt): MC P50 4.01M H100e (P10-P90 3.54-4.50), corner
+      envelope 1.72 / 3.78 / 8.01M; envelope ratio 3.4 / 10.5 / 26.7. In-China FU share at N = 2k: MC P50 0.50
+      (P10-P90 0.45-0.56). With conv.fu.share_new.T2k (Q4-P09, central 0.5): 10 / 0.5 = 20 quarters. Offshore rental
+      is counted FU and flagged as the most revocable stream (Q6). Q4-D-003 added as in Q4-P02 (not cited in the
+      handoff text).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P04 (the handoff's values), the new row conv.fu.N_Z0_quarters.T2k; read under
+      model.stock_def fu (the default; variant stock_all) at model.fu_threshold T2k (the default), in place of
+      conv.N_Z0_quarters.
+
+  - id: Q4-P05
+    section: "2. Starting stock: `conv.N_Z0_quarters`"
+    param: conv.fu.N_Z0_quarters.T1k
+    kind: new
+    current: null
+    proposed: [6, 11, 22]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters of 2027Q1 domestic output
+    grade: D
+    method: "Monte Carlo (P10-P90, independent rows) and corner envelope; proposed range sits between the two"
+    basis: >-
+      Reading: FU incl. offshore, N = 1k. MC P50 (P10-P90) 11.5 (9.5-13.6); envelope 3.7-29; proposed low / central /
+      high 6 / 11 / 22; grade D. Stock at 2027Q1 in quarters of 2027Q1 domestic output (0.30 / 0.36 / 0.50M H100e a
+      quarter, Q4-D-006). Behind it (Q4-D-001): in-China stock 4.65M at 2027Q1 (MC P50). Offshore rented 1.0 / 1.64 /
+      2.34M at 2027Q1 (Q6-D-001; an extrapolation, D). FU share of the in-China stock (Q4-D-002): 0.60 at N = 1k
+      (envelope 0.41-0.79); R2's top-down route gives 0.63. The routes differ in method but share anchors (IDC's
+      internet share, Epoch's sites), so their agreement at 1k and 2k is weaker evidence than two independent sources.
+    claims: [Q4-D-001, Q4-D-002, Q4-D-003, Q4-D-006, Q6-D-001]
+    structure: >-
+      Frontier-usable starting stock at conv.fu_threshold = 1,000, offshore rental counted FU; paired with
+      conv.fu_share_new for the inflow (Q4-P08).
+    notes: >-
+      FU stock incl. offshore at 2027Q1 (work/stock_derivations.txt): MC P50 4.40M H100e (P10-P90 3.89-4.92), corner
+      envelope 1.85 / 4.18 / 8.79M; envelope ratio 3.7 / 11.6 / 29.3. In-China FU share at N = 1k: MC P10-P90
+      0.52-0.65 (P50 0.59); route A 0.63 (0.42-0.88). Q4-D-003 added as in Q4-P02 (not cited in the handoff text).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P05 (the handoff's values), the new row conv.fu.N_Z0_quarters.T1k; read under
+      model.stock_def fu (the default; variant stock_all) at model.fu_threshold T1k (variant fu_1k), in place of
+      conv.N_Z0_quarters.
+
+  - id: Q4-P06
+    section: "2. Starting stock: `conv.N_Z0_quarters`"
+    param: conv.fu.N_Z0_quarters.T10k
+    kind: new
+    current: null
+    proposed: [4, 8, 15]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters of 2027Q1 domestic output
+    grade: D
+    method: "Monte Carlo (P10-P90, independent rows) and corner envelope; proposed range sits between the two"
+    basis: >-
+      Reading: FU incl. offshore, N = 10k. MC P50 (P10-P90) 8.0 (6.6-9.7); envelope 2.8-20; proposed low / central /
+      high 4 / 8 / 15; grade D. Stock at 2027Q1 in quarters of 2027Q1 domestic output (0.30 / 0.36 / 0.50M H100e a
+      quarter, Q4-D-006). Behind it (Q4-D-001): in-China stock 4.65M at 2027Q1 (MC P50). Offshore rented 1.0 / 1.64 /
+      2.34M at 2027Q1 (Q6-D-001). This is an extrapolation (D), and it is about half the FU total at N = 10k. FU share
+      of the in-China stock (Q4-D-002): 0.30 at N = 10k (envelope 0.20-0.45); R2's top-down route gives 0.20; at 10k
+      the routes differ.
+    claims: [Q4-D-001, Q4-D-002, Q4-D-003, Q4-D-006, Q6-D-001]
+    structure: >-
+      Frontier-usable starting stock at conv.fu_threshold = 10,000, offshore rental counted FU; paired with
+      conv.fu_share_new for the inflow (Q4-P10).
+    notes: >-
+      FU stock incl. offshore at 2027Q1 (work/stock_derivations.txt): MC P50 3.08M H100e (P10-P90 2.67-3.51), corner
+      envelope 1.41 / 2.91 / 5.99M; envelope ratio 2.8 / 8.1 / 20.0. In-China FU share at N = 10k: MC P10-P90
+      0.27-0.35 (P50 0.31); route A 0.20 (0.11-0.36). SUMMARY: at N = 10k offshore rental is about half the FU total,
+      which makes this definition the one most exposed to a remote-access rule. LOG: the central moved 7.5 -> 8 when
+      the table was re-run after the independent check. Q4-D-003 added as in Q4-P02 (not cited in the handoff text).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P06 (the handoff's values), the new row conv.fu.N_Z0_quarters.T10k; read under
+      model.stock_def fu (the default; variant stock_all) at model.fu_threshold T10k (variant fu_10k), in place of
+      conv.N_Z0_quarters.
+
+  - id: Q4-P07
+    section: "2. Starting stock: `conv.N_Z0_quarters`"
+    param: conv.fu.N_Z0_quarters.T2k.in_china
+    kind: new
+    current: null
+    proposed: [3, 6, 13]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters of 2027Q1 domestic output
+    grade: D
+    method: "Monte Carlo (P10-P90, independent rows) and corner envelope; proposed range sits between the two"
+    basis: >-
+      Reading: FU in China only, N = 2k. MC P50 (P10-P90) 6.1 (5.0-7.4); envelope 1.4-19; proposed low / central /
+      high 3 / 6 / 13; grade D. Stock at 2027Q1 in quarters of 2027Q1 domestic output (0.30 / 0.36 / 0.50M H100e a
+      quarter, Q4-D-006). Behind it (Q4-D-001): in-China stock 4.65M at 2027Q1 (MC P50). FU share of the in-China
+      stock (Q4-D-002): 0.50 at N = 2k (envelope 0.35-0.70); R2's top-down route gives 0.55.
+    claims: [Q4-D-001, Q4-D-002, Q4-D-003, Q4-D-006]
+    structure: >-
+      Frontier-usable starting stock at conv.fu_threshold = 2,000, without the offshore rented stock.
+    notes: >-
+      FU stock in China at 2027Q1 (work/stock_derivations.txt): MC P50 2.35M H100e (P10-P90 2.03-2.69), corner
+      envelope 0.72 / 2.14 / 5.67M; envelope ratio 1.4 / 5.9 / 18.9. Excludes offshore rental (1.0 / 1.64 / 2.34M).
+      Q4-D-003 added as in Q4-P02 (not cited in the handoff text).
+    status: adopted
+    reason: >-
+      Adopted in phase 8 as a variant, with Q4-P03 (Quinn's answer Q18; deferred in phase 7): read only under
+      model.stock_scope in_china (variant stock_in_china) with stock_def fu at fu_threshold T2k, in place of
+      conv.fu.N_Z0_quarters.T2k; the handoff gives no in-China reading at 1k or 10k, so the variant runs at T2k only.
+      Values as the handoff's.
+
+  - id: Q4-P08
+    section: "2. Starting stock: `conv.N_Z0_quarters`"
+    param: conv.fu.share_new.T1k
+    kind: new
+    current: null
+    proposed: [0.4, 0.6, 0.8]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of new domestic output (H100e)
+    grade: D
+    method: "Huawei's stream shares (route B: judgement on verified anchors)"
+    basis: >-
+      Pair it with the inflow. If the headline stock is FU, the new chips that enter it must be FU too. Add
+      `conv.fu_share_new`, the share of new domestic output that lands in FU clusters: N = 1k 0.4 / 0.6 / 0.8; 2k 0.35
+      / 0.5 / 0.7; 10k 0.26 / 0.35 / 0.5 (grade D; Huawei's stream shares, because domestic output is Huawei-dominated
+      and state-funded centres must buy domestic chips, Q4-3-030). The ratio that sets dilution is then N_Z0^FU /
+      fu_share_new: about 20 quarters at N = 2k against 16 on the all-chips reading. Offshore and the hyperscalers'
+      Nvidia fleets are FU-rich, while new domestic output is not.
+    claims: [Q4-3-030, Q4-2-004, Q4-2-005, Q4-2-006, Q4-2-026, Q4-4-009, Q4-2-043, Q4-2-044, Q4-1-032, Q4-2-036]
+    structure: >-
+      New row conv.fu_share_new (share of new domestic output that lands in FU clusters), one triple per
+      conv.fu_threshold value; pairs with the FU starting stock (Q4-P05).
+    notes: >-
+      The handoff names one row, conv.fu_share_new, with a triple per threshold; transcribed per threshold. Checked:
+      equal to the huawei rows of research/Q4/stock_split.csv route B at every threshold (T1k 0.4 / 0.6 / 0.8, T2k
+      0.35 / 0.5 / 0.7, T10k 0.26 / 0.35 / 0.5); the huawei stream stock at end-2026 is 1.68M H100e (central). Q4-3-030
+      is the only id the handoff cites here; the other claims are the claim_ids of those huawei rows (Epoch-tracked
+      910C sites, Telecom's all-domestic 万卡 clusters, SuperPoD counts and buyers, 910B sales to state telecom and local
+      centres), cited for the "Huawei's stream shares" the values are.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P08 (the handoff's values), the new row conv.fu.share_new.T1k; read under model.stock_def
+      fu (the default; variant stock_all) at T1k: the share of domestic output (and of the stockpile of foreign-made dies)
+      that enters the stock.
+
+  - id: Q4-P09
+    section: "2. Starting stock: `conv.N_Z0_quarters`"
+    param: conv.fu.share_new.T2k
+    kind: new
+    current: null
+    proposed: [0.35, 0.5, 0.7]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of new domestic output (H100e)
+    grade: D
+    method: "Huawei's stream shares (route B: judgement on verified anchors)"
+    basis: >-
+      Pair it with the inflow. If the headline stock is FU, the new chips that enter it must be FU too. Add
+      `conv.fu_share_new`, the share of new domestic output that lands in FU clusters: N = 1k 0.4 / 0.6 / 0.8; 2k 0.35
+      / 0.5 / 0.7; 10k 0.26 / 0.35 / 0.5 (grade D; Huawei's stream shares, because domestic output is Huawei-dominated
+      and state-funded centres must buy domestic chips, Q4-3-030). The ratio that sets dilution is then N_Z0^FU /
+      fu_share_new: about 20 quarters at N = 2k against 16 on the all-chips reading. Offshore and the hyperscalers'
+      Nvidia fleets are FU-rich, while new domestic output is not. If the model cannot carry the extra row, use N_Z0 =
+      FU stock / FU inflow directly: about 20 (8-40) at N = 2k.
+    claims: [Q4-3-030, Q4-2-004, Q4-2-005, Q4-2-006, Q4-2-026, Q4-4-009, Q4-2-043, Q4-2-044, Q4-1-032, Q4-2-036]
+    structure: >-
+      New row conv.fu_share_new (share of new domestic output that lands in FU clusters), one triple per
+      conv.fu_threshold value; pairs with the FU starting stock (Q4-P04).
+    notes: >-
+      The handoff names one row, conv.fu_share_new, with a triple per threshold; transcribed per threshold. Checked:
+      equal to the huawei rows of research/Q4/stock_split.csv route B at every threshold (T1k 0.4 / 0.6 / 0.8, T2k
+      0.35 / 0.5 / 0.7, T10k 0.26 / 0.35 / 0.5). With Q4-P04 (central 10): 10 / 0.5 = 20 quarters. The handoff's
+      fallback if the model cannot carry this row is Q4-P04's alternative (N_Z0 = FU stock / FU inflow, about 20
+      (8-40) at N = 2k). Claims as in Q4-P08 (Q4-3-030 cited; the rest are the huawei rows' claim_ids).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P09 (the handoff's values), the new row conv.fu.share_new.T2k; read under model.stock_def
+      fu (the default; variant stock_all) at T2k: the share of domestic output (and of the stockpile of foreign-made dies)
+      that enters the stock.
+
+  - id: Q4-P10
+    section: "2. Starting stock: `conv.N_Z0_quarters`"
+    param: conv.fu.share_new.T10k
+    kind: new
+    current: null
+    proposed: [0.26, 0.35, 0.5]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of new domestic output (H100e)
+    grade: D
+    method: "Huawei's stream shares (route B: judgement on verified anchors)"
+    basis: >-
+      Pair it with the inflow. If the headline stock is FU, the new chips that enter it must be FU too. Add
+      `conv.fu_share_new`, the share of new domestic output that lands in FU clusters: N = 1k 0.4 / 0.6 / 0.8; 2k 0.35
+      / 0.5 / 0.7; 10k 0.26 / 0.35 / 0.5 (grade D; Huawei's stream shares, because domestic output is Huawei-dominated
+      and state-funded centres must buy domestic chips, Q4-3-030). Offshore and the hyperscalers' Nvidia fleets are
+      FU-rich, while new domestic output is not.
+    claims: [Q4-3-030, Q4-2-004, Q4-2-005, Q4-2-006, Q4-2-026, Q4-4-009, Q4-2-043, Q4-2-044, Q4-1-032, Q4-2-036]
+    structure: >-
+      New row conv.fu_share_new (share of new domestic output that lands in FU clusters), one triple per
+      conv.fu_threshold value; pairs with the FU starting stock (Q4-P06).
+    notes: >-
+      The handoff names one row, conv.fu_share_new, with a triple per threshold; transcribed per threshold. Checked:
+      equal to the huawei rows of research/Q4/stock_split.csv route B at every threshold (T1k 0.4 / 0.6 / 0.8, T2k
+      0.35 / 0.5 / 0.7, T10k 0.26 / 0.35 / 0.5). stock_split.csv's floor for >=10k: Epoch-tracked 910C sites (380k
+      packages, ~290k H100e) plus Telecom's 4 all-domestic 万卡 clusters. Claims as in Q4-P08 (Q4-3-030 cited; the rest
+      are the huawei rows' claim_ids).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P10 (the handoff's values), the new row conv.fu.share_new.T10k; read under model.stock_def
+      fu (the default; variant stock_all) at T10k: the share of domestic output (and of the stockpile of foreign-made dies)
+      that enters the stock.
+
+  - id: Q4-P11
+    section: "2. Starting stock: `conv.N_Z0_quarters`"
+    param: conv.idc_extra
+    kind: new
+    current: null
+    proposed: [0.2, 0.5, 1.0]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: M H100e
+    grade: D
+    method: "IDC's excess cards x an assumed 0.15 / 0.36 / 0.73 H100e per excess card"
+    basis: >-
+      Variant `stock_idc_high`: IDC counts ~1.4-1.6 times Epoch's cards into China on a like-for-like basis
+      (Q4-D-007), mostly Nvidia (2.2M cards in 2025 against ~0.8M China-market Nvidia in Epoch). At an assumed 0.15 /
+      0.36 / 0.73 H100e per excess card, that adds ~0.2 / 0.5 / 1.0M H100e (D) and raises the all-chips N_Z0 by ~1.4
+      quarters at the central.
+    claims: [Q4-D-007]
+    structure: "variant stock_idc_high: adds this stock to the all-chips starting stock"
+    notes: >-
+      raises the all-chips N_Z0 by ~1.4 quarters at the central. Q4-D-007: IDC's excess Nvidia cards in 2025 (2.2M -
+      0.53M H20 - 0.29M smuggled = 1.37M) x an assumed 0.15 / 0.36 / 0.73 H100e per card (L20/RTX-class to
+      H100-class) = 0.2 / 0.5 / 1.0M H100e; 0.5 / 0.36 = 1.4 quarters. The per-card values are assumptions (D).
+      SUMMARY: the IDC-Epoch gap is unresolved; it is an upside variant.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P11 (the handoff's values), the new row conv.idc_extra; read under model.stock_idc high
+      (variant stock_idc_high; default none), converted at conv.output_mh100e_q (a support row adopted from Q4-D-006).
+    rows: [conv.output_mh100e_q]
+
+  - id: Q4-P12
+    section: "2. Starting stock: `conv.N_Z0_quarters`"
+    param: conv.stock_growth_q
+    kind: existing
+    current: [null, 0.15, null]
+    proposed: [0.12, 0.17, 0.24]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: per quarter
+    grade: C
+    method: "geometric spread (1+g)^-age fitted to the end-2026 vintage mix by weighted log least squares (AGE FIT)"
+    basis: >-
+      Age mix (`conv.stock_growth_q`, `stock_age: young`): vintages at end-2026 are 2026 44%, 2025 36%, 2024 15%, 2023
+      4%, earlier 1% (central). A geometric spread (1+g)^-age fits this at g = 0.19 a quarter (weighted log least
+      squares; g = 0.13-0.18 reproduces the 2026 share within 6 points): propose 0.12 / 0.17 / 0.24, against the
+      current 0.15. Grade C (`work/stock_derivations.txt`, AGE FIT). The even spread overstates old chips
+      several-fold.
+    claims: [Q4-D-001]
+    structure: "stock_age: young (the even spread overstates old chips several-fold)"
+    notes: >-
+      params/china_conversion.csv 0 / 0.15 / 0.3: agrees with the handoff's "current 0.15" (it states no ends). The
+      best fit g = 0.19 lies above the proposed central 0.17; g = 0.13-0.18 matches the 2026 share within 6 points
+      (work/stock_derivations.txt AGE FIT, observed shares 2021 0.007, 2022 0.008, 2023 0.04, 2024 0.151, 2025 0.356,
+      2026 0.438). The handoff cites work/stock_derivations.txt, not an evidence id; the vintage shares are in
+      Q4-D-001's derivation (vintages 2026 44%, 2025 36%, 2024 15%, 2023 4%, <=2022 1%), cited for that reason.
+      SUMMARY: 80% of the compute is under two years old.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P12 (the handoff's values) replaces conv.stock_growth_q's values (0|0.15|0.3); read under
+      model.stock_age young, the default since phase 7 (variant stock_even).
+
+  - id: Q4-P13
+    section: "3. Retirement: split `conv.rho` into two mechanisms"
+    param: conv.rho_phys
+    kind: new
+    current: null
+    proposed: [0.0005, 0.001, 0.003]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: per quarter
+    grade: {low: C, central: B, high: C}
+    method: "replacement rates (measured); fault-event rates x a repair share (assumption); low an assumption"
+    basis: >-
+      `conv.rho_phys`: unrepaired physical loss, per quarter, all ages; 0.0005 / 0.001 / 0.003; grade B (central) /
+      C. Replacement 0.0008-0.0009 a quarter (Delta A100; Blue Waters 2.9% in 35 q; SOURCING_LEADS, primary). Fault
+      events are 1.6-25 times higher (Fire-Flyer 0.0014-0.0084, Q4-3-025; Acme in China 0.0109, Q4-3-002; C4
+      0.012-0.029, Q4-3-005; Llama 3 0.0227, Q4-3-001); the 0.88 repair share is Delta's, applied to the others as an
+      assumption. The low (0.0005) is an assumption. No Ascend rate exists.
+    claims: [Q4-3-025, Q4-3-002, Q4-3-005, Q4-3-001, Q4-3-036]
+    structure: >-
+      Split conv.rho into physical and economic retirement: N_{a+1,t+1} = N_{a,t} x (1 - h_p) x (1 - h_e(a)); h_p is
+      a constant hazard, all ages, and continues under scarcity.
+    notes: >-
+      "Delta A100; Blue Waters 2.9% in 35 q; SOURCING_LEADS" are source names with no rows in evidence.csv:
+      SOURCING_LEADS.md line 229 (NCSA Delta, arXiv 2503.11901v4: A100 4/448 replaced in 2.452 years = 0.0009 a
+      quarter) and line 539 (Blue Waters, CUG 2021: under 3% of 4,228 GPUs replaced over ~35 quarters = 0.0008 a
+      quarter). The same Delta paper (source S-7d004cdf91) is in evidence.csv only as Q4-3-036, its memory-error events
+      (A100 0.0077 a quarter), the denominator of the 0.88 repair share (0.0009 / 0.0077); cited for that reason, as in
+      retirement.csv. retirement.csv: central = 0.0084 x 0.12 = 0.0010 (Fire-Flyer hardware Xid events x unrepaired
+      share), high = Llama 3 0.0227 x 0.12 = 0.0027, low 0.0005 = half the measured replacement rate (an assumption);
+      lives 2000 / 1000 / 333 quarters; no wear-out observed to 35-39 q (Titan, Blue Waters, TaihuLight). retirement.csv
+      grades the row "B (central) / C (high) / D (low)"; the grade field follows the handoff's "B (central) / C". Fault
+      events (0.0014 / 0.0109 / 0.029) are not loss: at most an availability factor 0.97-0.995 (retirement.csv). Physical
+      loss continues under scarcity (section 4).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P13 (the handoff's values), the new row conv.rho_phys; read under model.retire_mode split
+      (the default; variant retire_lifetime).
+
+  - id: Q4-P14
+    section: "3. Retirement: split `conv.rho` into two mechanisms"
+    param: conv.life_econ_q
+    kind: new
+    current: null
+    proposed: [20, 28, 40]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: C
+    method: "judgement on one lessor's forecast plus censored observations"
+    basis: >-
+      `conv.life_econ_q`: economic life, quarters (hazard 1/L); 20 / 28 / 40 (h_e 0.05 / 0.036 / 0.025); grade C. A
+      Chinese GPU lessor's own impairment forecast turns operating profit negative in year 5 (Q4-3-032); reading that
+      as fleet age ~24-28 q at retirement assumes the servers were ~2 years old and that operating break-even triggers
+      retirement. P4/P40/V100 instances still on sale in Chinese clouds 9-10 years after launch (Q4-3-006/007/026, A;
+      censored). Alibaba stopped selling an A100 SKU at ~19-22 q (Q4-3-035; stop-sale, not scrapping). Azure 26-37 q
+      (record). Accounting lives 3-8 years are lower bounds, and Chinese filers are lengthening them (3->7, 4->5,
+      3-4->3-5; Q4-3-039/042/010).
+    claims: [Q4-3-032, Q4-3-031, Q4-3-006, Q4-3-007, Q4-3-026, Q4-3-035, Q4-3-039, Q4-3-042, Q4-3-010]
+    structure: >-
+      Economic retirement as an age-based hazard: h_e(a) a logistic step centred on L_e (SD ≈ L_e/4) to avoid cliffs;
+      N_{a+1,t+1} = N_{a,t} x (1 - h_p) x (1 - h_e(a)).
+    notes: >-
+      Hazard h_e = 1/L_e = 0.05 / 0.036 / 0.025 (the short life is the high hazard). "Azure 26-37 q (record)": no row in
+      evidence.csv; SOURCING_LEADS.md lines 220-223 (Azure NCv3 V100 retired at 30 q, China North 3 extended to 37 q;
+      Azure K80 27 q; Google K80 26 q). Q4-3-031 (the lessor's servers ~2 years old at end-2025) is not cited in the
+      handoff, which states that age as an assumption; retirement.csv cites it for that step, so it is included.
+      Timing: with the young stock, economic exits stay small until the 2024-25 vintages (51% of compute) reach L_e:
+      2030-31 at 28 q, 2029 at 20 q; the 2023 and earlier vintages (~5%) go first, from 2027-28 at 20 q.
+      retirement.csv grades the row "C (central) / B (range ends)"; the handoff grades it C. LOG: R3 had 20 / 26 / 32;
+      the verifier set 20 / 28 / 40 because Chinese clouds still sell 9-10-year-old GPU instances (censored).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P14 (the handoff's values), the new row conv.life_econ_q; read under model.retire_mode
+      split (the default; variant retire_lifetime): the centre of the logistic economic exit (SD a quarter of it), stretched
+      under scarcity.
+
+  - id: Q4-P15
+    section: "3. Retirement: split `conv.rho` into two mechanisms"
+    param: conv.rho
+    kind: existing
+    current: [0.01, 0.03, 0.083]
+    proposed: null
+    alternative: [0.026, 0.037, 0.053]
+    alternative_note: if one row must stay
+    distribution: range
+    unit: per quarter
+    grade: null
+    method: "rho = h_p + 1/L_e"
+    basis: >-
+      Split `conv.rho` into two mechanisms (conv.rho_phys, conv.life_econ_q). Functional form: N_{a+1,t+1} = N_{a,t} x
+      (1 - h_p) x (1 - h_e(a)), with h_e(a) a logistic step centred on L_e (SD ≈ L_e/4) to avoid cliffs. If one row
+      must stay, rho = h_p + 1/L_e = 0.026 / 0.037 / 0.053 (now 0.01 / 0.03 / 0.083).
+    claims: [Q4-3-025, Q4-3-002, Q4-3-005, Q4-3-001, Q4-3-036, Q4-3-032, Q4-3-031, Q4-3-006, Q4-3-007, Q4-3-026, Q4-3-035, Q4-3-039, Q4-3-042, Q4-3-010]
+    structure: split into physical and economic retirement
+    notes: >-
+      params/china_conversion.csv 0.01 / 0.03 / 0.083: agrees with the handoff's "now". The alternative is computed
+      from Q4-P13 and Q4-P14 (0.0005 + 1/40 = 0.0255, 0.001 + 1/28 = 0.0367, 0.003 + 1/20 = 0.053), so its claims are
+      theirs; the handoff cites none for this sentence and grades it nowhere. With the young stock, economic exits
+      stay small until the 2024-25 vintages reach L_e (2029-31).
+    status: adopted
+    reason: >-
+      The split is adopted: model.retire_mode split (the default) with conv.rho_phys (Q4-P13) and conv.life_econ_q (Q4-P14);
+      conv.rho keeps its values (0.01|0.03|0.083) for the variant retire_lifetime and retire_mode constant. The single-row
+      fallback (0.026|0.037|0.053, 'if one row must stay') is not needed and not taken.
+
+  - id: Q4-P16
+    section: "4. Scarcity response: `conv.keep_share` (keep), `conv.life_max_q` (keep)"
+    param: conv.keep_share
+    kind: keep
+    current: [0, 0.25, 0.6]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: "B (direction) / C (size)"
+    method: "unchanged values; direction regraded on rent, price and policy evidence"
+    basis: >-
+      `keep_share` 0 / 0.25 / 0.6, unchanged, now grade B for direction, C for size. For: old chips rent near or above
+      compute parity (A100 6.6 yuan per card-hour against H200 22.9, a ratio of 0.29, slightly below the BF16 ratio of
+      0.315; against H100 ~14.9, 0.44, above it, from a second SMM page I did not reopen; Q4-3-028), used A100 servers
+      at 1.16M yuan (Q4-3-029), cloud AI compute prices up 5-34% (Q4-3-037), lessor prices recovering from 2026Q1
+      (Q4-3-033), and a repair trade (Q4-3-041). Against: retail list prices for V100, A800 and H800 fell in 2025-26
+      (Q4-3-024), and state-funded centres under 30% built must remove foreign chips (Q4-3-030). The size is capped by
+      the old chips' low compute and high power per FLOP (record). Apply it to economic retirement only: physical loss
+      continues under scarcity. As a life stretch, L_e x (1 + λ s_t) with λ = k/(1-k) = 0 / 0.33 / 1.5. Net hazard
+      under full scarcity: 0.0105 / 0.028 / 0.053 (Q4-D-004).
+    claims: [Q4-3-028, Q4-3-029, Q4-3-037, Q4-3-033, Q4-3-041, Q4-3-024, Q4-3-030, Q4-D-004]
+    structure: "applies to economic retirement only, as a life stretch L_e x (1 + lambda s_t), lambda = k/(1-k)"
+    notes: >-
+      params/china_conversion.csv 0 / 0.25 / 0.6: agrees. λ = k/(1-k) = 0 / 0.33 / 1.5. Q4-D-004: net hazard under
+      full scarcity 0.025 x (1 - 0.6) + 0.0005 = 0.0105, 0.036 x 0.75 + 0.001 = 0.028, 0.05 x 1 + 0.003 = 0.053
+      (lives 95 / 36 / 19 quarters), capped by conv.life_max_q. Grade as the handoff gives it ("B for direction, C for
+      size"); the values themselves are sizes, so C applies to them. "(record)" for the size cap: no evidence row;
+      retirement.csv states it as "an old chip is 0.13-0.5 of a new one and needs 1.8-3.3x the power per unit
+      compute", the figures already in the notes of conv.keep_share and conv.old_power_x (Nvidia MLPerf and
+      specifications). retirement.csv also lists the stop-sale of old SKUs (Q4-3-008) against; the handoff does not
+      cite it.
+    status: adopted
+    reason: >-
+      Kept: values unchanged (0|0.25|0.6); its judgement derivation now cites the handoff's claims (grade C: B for direction,
+      C for size). Under model.retire_mode split it acts on economic retirement only, as the life stretch L (1 + lambda s),
+      lambda = k/(1-k), capped at conv.life_max_q (model.scarce_life).
+
+  - id: Q4-P17
+    section: "4. Scarcity response: `conv.keep_share` (keep), `conv.life_max_q` (keep)"
+    param: conv.life_max_q
+    kind: keep
+    current: [35, 40, 60]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: null
+    method: unchanged
+    basis: >-
+      `life_max_q` 35 / 40 / 60 stays: Tencent still sells P4 instances at ~38 q (Q4-3-006).
+    claims: [Q4-3-006]
+    structure: ""
+    notes: >-
+      params/china_conversion.csv 35 / 40 / 60: agrees. The handoff gives no grade for the row (Q4-3-006 is graded A;
+      a censored observation). retirement.csv: the net hazard under full scarcity is capped by conv.life_max_q.
+    status: adopted
+    reason: >-
+      Kept: values unchanged (35|40|60); its judgement derivation cites Q4-3-006. Under model.retire_mode split it is also
+      the oldest age bin and the cap on the stretched economic life.
+
+  - id: Q4-P18
+    section: "5. Compute growth per chip: `conv.chip_growth_q`"
+    param: conv.chip_growth_q
+    kind: existing
+    current: [0.01, 0.07, 0.13]
+    proposed: [0.03, 0.10, 0.20]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: per quarter
+    grade: null
+    method: >-
+      sum: per-die design rate (0.00 / 0.05 / 0.09) plus the yield terms already in the row's note (0.03 / 0.05 /
+      0.11)
+    basis: >-
+      The row means compute per chip made (yield, node, design, wafer share). Q4 measures the design part. Per
+      package, Ascend: 0.03 / 0.10 / 0.19 per quarter, grade C. Shipped mix +13%/q (2024->25), +3%/q (2025->26H1)
+      (Q4-4-047). 910B->910C +22%/q per package, but that is two dies. 910C->950 fell ~11%/q per package: 950DT product
+      pages give 0.43-0.49 PF BF16 and 0.80-0.92 PF FP8 per NPU (Q4-4-021/022/023), against the 910C's ~0.78 PF BF16.
+      Roadmap FP8 950->970 +13%/q (Q4-4-003); 960DT pulled forward to 2027Q1 (Q4-4-008). Per die / per wafer, Ascend:
+      0.00 / 0.05 / 0.09, grade C. 910B->910C per die +2.9%/q; 910C die -> 950 die over 3.5 q +5.6%/q (product-page
+      FP8) to +8.5%/q (keynote FP8), if the 950 is single-die (not published; INT8 vs FP8 not like for like). Nvidia,
+      for comparison: 0.086-0.125 per generation (BF16); 0.12 measured (MLPerf); grade A; Q4-4-016..019, -026, -032,
+      -033, -042. Recommendation: because the MATCH lever binds on wafers, use the per-die design rate plus the yield
+      terms already in the row's note (Goldman 0.05 a quarter to 2030, Morgan Stanley 0.11 to 2027; B9), not package
+      growth. Adding design 0.00 / 0.05 / 0.09 to yield 0.03 / 0.05 / 0.11 gives 0.03 / 0.10 / 0.20, against the
+      current 0.01 / 0.07 / 0.13. The high end double-counts if the fab block already grows yield.
+    claims: [Q4-4-047, Q4-4-021, Q4-4-022, Q4-4-023, Q4-4-003, Q4-4-008, Q4-4-016, Q4-4-017, Q4-4-018, Q4-4-019, Q4-4-026, Q4-4-032, Q4-4-033, Q4-4-042, B9-001, Q2-3-009, Q4-D-005]
+    structure: ""
+    notes: >-
+      Readings (per quarter): per package, Ascend 0.03 / 0.10 / 0.19 (C); per die / per wafer, Ascend 0.00 / 0.05 /
+      0.09 (C); Nvidia for comparison 0.086-0.125 per generation (BF16), 0.12 measured (MLPerf) (A). Yield terms 0.03
+      / 0.05 / 0.11 from the row's existing note. Source names resolved: "B9" = B9-001 (B9's conv.chip_growth_q row,
+      Goldman via itiger.com); "Morgan Stanley 0.11 to 2027" = Q2-3-009 (Morgan Stanley via TechNews: SMIC 910B yield
+      ~30% in 2025, 70% by 2027 at the earliest). Q4-D-005 (the verifier derivation of the two design readings) is not
+      cited in the handoff text; added, but its value is stale: "per package 0.10; per die 0.04" with per-die range
+      0.00-0.08, against the handoff's and chip_growth.csv's 0.00 / 0.05 / 0.09 (the LOG says the per-die rate was
+      recomputed on the 3.5-quarter base after the independent check). The high end double-counts if the fab block
+      already grows yield. Keep conv.growth_late_share. Near term, the 910C->950 transition holds growth per shipped
+      Ascend low (2026); Huawei's doubling-per-generation roadmap applies from 2027. Measured effective performance
+      (same section, not part of this row's values): a 910C package serves DeepSeek-R1 at 0.89-0.90 of an H100
+      (Huawei-run benchmark, Q4-4-012/013, B); H100e (0.76) is therefore not optimistic for Ascend inference.
+      params/china_conversion.csv 0.01 / 0.07 / 0.13: agrees with the handoff's "current". No grade is stated for the
+      summed row (both design readings are C).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P18 (the handoff's values) replaces conv.chip_growth_q's values (0.01|0.07|0.13).
+
+  - id: Q4-P19
+    section: "6. Use and idle rows under the FU definition"
+    param: conv.fu.use_share
+    kind: new
+    current: null
+    proposed: [0.3, 0.8, 0.95]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "judgement: reported use and scarcity for the high and central; a demand-side floor for the low"
+    basis: >-
+      `conv.use_share` for the FU fleet: 0.3 / 0.8 / 0.95 (C). For the high and central: China Mobile reports
+      in-network resource use above 90% (Q4-2-046); clusters sell out (B13); rents are rising (Q4-3-028/037). For the
+      low: ChinaTalk's demand-side model needs a minimum installed base of only ~0.56M H100e (~0.37M actively used;
+      Q4-2-040), about 0.24 of the FU stock in China. That is a demand floor, not a measurement.
+    claims: [Q4-2-046, B13-009, Q4-3-028, Q4-3-037, Q4-2-040]
+    structure: >-
+      Use and idle rows read under the FU definition: the FU fleet (this row) and the scattered pool outside FU
+      (conv.use_share_scattered).
+    notes: >-
+      The handoff writes `conv.use_share` "for the FU fleet"; transcribed as the new row conv.fu.use_share. The
+      existing conv.use_share (all installed compute) is 0.3 / 0.55 / 1 in params; the handoff states no "now".
+      "clusters sell out (B13)" resolved by source name to B13-009 (B13's conv.idle_usable row: "Nvidia and Ascend
+      clusters sell out within a week"). The low 0.3 sits above the floor the handoff cites for it (0.56M / 2.35M FU
+      in China = 0.24; on the ~0.37M actively used it would be ~0.16, transcription's arithmetic): the floor bounds the
+      low, it does not set it. LOG: "use_share low end. Now 0.3, from ChinaTalk's demand floor, stated as a floor."
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P19 (the handoff's values), the new row conv.fu.use_share; read under model.stock_def fu
+      (the default; variant stock_all) with model.used_compute, in place of conv.use_share.
+
+  - id: Q4-P20
+    section: "6. Use and idle rows under the FU definition"
+    param: conv.use_share_scattered
+    kind: new
+    current: null
+    proposed: [0.2, 0.3, 0.4]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: "B (in B13); Q4 additions C"
+    method: "reported card-hour use rates (CAICT, Inspur) and one 千卡 centre"
+    basis: >-
+      New `conv.use_share_scattered` (outside FU): 0.2 / 0.3 / 0.4 (B in B13; the Q4 additions are C): CAICT 36.8%,
+      Inspur ~30% (B13), and a 千卡 centre below 30% (Q4-2-041). The CAICT pool is only ~0.43M card-equivalents
+      (Q4-2-047), so its rate describes the scattered fleet, not the whole.
+    claims: [B13-008, B13-010, Q4-2-041, Q4-2-047]
+    structure: >-
+      Use and idle rows read under the FU definition: the scattered pool outside FU (this row) beside the FU fleet
+      (conv.fu.use_share).
+    notes: >-
+      "CAICT 36.8%, Inspur ~30% (B13)" resolved by source name to B13-008 (B13's conv.use_share row, grade B: CAICT
+      36.8% of card-hours used in 2025, Inspur about 30% in 2026Q1) and B13-010 (the card-hour use observable 0.3 /
+      0.34 / 0.37, grade B). The Q4 additions Q4-2-041 and Q4-2-047 are C. Grade transcribed as the handoff words it
+      (no per-end split).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P20 (the handoff's values), the new row conv.use_share_scattered; read under
+      model.stock_def fu (the default; variant stock_all) with model.used_compute: the scattered pool's use share.
+
+  - id: Q4-P21
+    section: "6. Use and idle rows under the FU definition"
+    param: conv.fu.idle_usable
+    kind: new
+    current: null
+    proposed: [0.5, 0.8, 1]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: null
+    method: "judgement: within the FU fleet, idle capacity is the same class of chip"
+    basis: >-
+      `conv.idle_usable`: within the FU fleet, idle capacity is the same class of chip, so 0.5 / 0.8 / 1.
+    claims: []
+    structure: >-
+      Use and idle rows read under the FU definition: idle capacity within the FU fleet (this row) and the excluded
+      pool (conv.scattered_usable).
+    notes: >-
+      The handoff writes `conv.idle_usable` (within the FU fleet); transcribed as the new row conv.fu.idle_usable. The
+      existing conv.idle_usable (all installed compute) is 0 / 0.3 / 1 in params; the handoff states no "now". No grade
+      and no evidence id stated.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P21 (the handoff's values), the new row conv.fu.idle_usable; read under model.stock_def fu
+      (the default; variant stock_all) with model.used_compute, in place of conv.idle_usable.
+
+  - id: Q4-P22
+    section: "6. Use and idle rows under the FU definition"
+    param: conv.scattered_usable
+    kind: new
+    current: null
+    proposed: [0, 0.1, 0.3]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: D
+    method: judgement
+    basis: >-
+      Add `conv.scattered_usable` 0 / 0.1 / 0.3 (D) for the excluded pool (aggregators sublet scattered GPUs; small
+      clusters can serve inference but not frontier training).
+    claims: []
+    structure: >-
+      Use and idle rows read under the FU definition: idle capacity in the excluded (scattered) pool (this row) beside
+      the FU fleet (conv.fu.idle_usable).
+    notes: >-
+      No evidence id cited. The subletting by aggregators is the lead already in the existing conv.idle_usable note
+      (SMM, 31 Jul 2026).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P22 (the handoff's values), the new row conv.scattered_usable; read under model.stock_def
+      fu (the default; variant stock_all) with model.used_compute: used = min(use x c0, (use + usable x (1 - use)) x c +
+      scattered_usable x (1 - use_scattered) x c_scattered), a phase-7 reading of section 6.
+
+  - id: Q4-P23
+    section: "6. Use and idle rows under the FU definition"
+    param: conv.fu.use_share_end
+    kind: new
+    current: null
+    proposed: [0.8, 0.9, 0.97]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: D
+    method: not stated
+    basis: >-
+      `conv.use_share_end` (FU) 0.8 / 0.9 / 0.97 by 2030 (D).
+    claims: []
+    structure: ""
+    notes: >-
+      Transcribed as the new row conv.fu.use_share_end. The existing conv.use_share_end (all installed compute, B9
+      grade C) is 0.5 / 0.75 / 0.95 in params, reached by conv.use_share_end_yr = 2030 under model.use_trend; the
+      handoff states no "now". No evidence id cited.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P23 (the handoff's values), the new row conv.fu.use_share_end; read under model.stock_def
+      fu (the default; variant stock_all) with model.use_trend, in place of conv.use_share_end.
+
+  - id: Q4-P24
+    section: "7. Boundaries; stock_split.csv route B"
+    param: nonfab.licensed.fu_share.T1k
+    kind: new
+    current: null
+    proposed: [0.7, 0.85, 0.95]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the stream's H100e
+    grade: D
+    method: "stream share: judgement anchored on verified clusters (stock_split.csv: Shares are ASSUMPTIONS anchored on these)"
+    basis: >-
+      research/Q4/stock_split.csv, route B (verifier, by stream), licensed_nvidia, in China, T1k: share of the
+      stream's H100e in clusters >= threshold owned or rented by frontier labs or hyperscalers, 0.7 / 0.85 / 0.95;
+      stream stock at end-2026 0.42M H100e (central); grade D (shares) / A-C (anchors). H20/A800/H800 bought mainly by
+      ByteDance, Alibaba, Tencent, Baidu (FT order book, Q4-1-026; IDC: Internet >65-69% of accelerated-server value,
+      Q4-2-020/022); Alibaba Zhangbei 213k H20 in one site (Q4-2-007); ByteDance 9.6-12.3k-GPU runs (Q4-2-010/011);
+      DeepSeek 2,048 H800 run (Q4-2-001). Shares are ASSUMPTIONS anchored on these. Handoff, section 2: "If the
+      headline stock is FU, the new chips that enter it must be FU too."
+    claims: [Q4-1-026, Q4-2-020, Q4-2-022, Q4-2-007, Q4-2-010, Q4-2-011, Q4-2-001]
+    structure: >-
+      The licensed non-fab inflow (Q6's flow from 2027Q1) enters the FU stock at this share when conv.fu_threshold =
+      1,000.
+    notes: >-
+      Not a row the handoff names: transcribed from stock_split.csv route B on the handoff's rule that the stock and
+      the inflow must both be frontier-usable (section 2); the handoff tabulates an inflow share only for domestic
+      output (conv.fu_share_new, Q4-P08 to Q4-P10, which equals the huawei rows of the same table). stock_split.csv
+      gives the share of the stream's stock at end-2026, not of a 2027-34 inflow. Q6 owns non-fab flows from 2027Q1
+      (section 7). The table's pre2023_nvidia rows are stock only, not an inflow, and are not transcribed.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P24 (the handoff's values), the new row nonfab.licensed.fu_share.T1k; read under
+      model.stock_def fu (the default; variant stock_all) at T1k: the share of licensed imports that enters the stock.
+
+  - id: Q4-P25
+    section: "7. Boundaries; stock_split.csv route B"
+    param: nonfab.licensed.fu_share.T2k
+    kind: new
+    current: null
+    proposed: [0.6, 0.8, 0.9]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the stream's H100e
+    grade: D
+    method: "stream share: judgement anchored on verified clusters (stock_split.csv: Shares are ASSUMPTIONS anchored on these)"
+    basis: >-
+      research/Q4/stock_split.csv, route B (verifier, by stream), licensed_nvidia, in China, T2k: share of the
+      stream's H100e in clusters >= threshold owned or rented by frontier labs or hyperscalers, 0.6 / 0.8 / 0.9;
+      stream stock at end-2026 0.42M H100e (central); grade D (shares) / A-C (anchors). H20/A800/H800 bought mainly by
+      ByteDance, Alibaba, Tencent, Baidu (FT order book, Q4-1-026; IDC: Internet >65-69% of accelerated-server value,
+      Q4-2-020/022); Alibaba Zhangbei 213k H20 in one site (Q4-2-007); ByteDance 9.6-12.3k-GPU runs (Q4-2-010/011);
+      DeepSeek 2,048 H800 run (Q4-2-001). Shares are ASSUMPTIONS anchored on these. Handoff, section 2: "If the
+      headline stock is FU, the new chips that enter it must be FU too."
+    claims: [Q4-1-026, Q4-2-020, Q4-2-022, Q4-2-007, Q4-2-010, Q4-2-011, Q4-2-001]
+    structure: >-
+      The licensed non-fab inflow (Q6's flow from 2027Q1) enters the FU stock at this share when conv.fu_threshold =
+      2,000.
+    notes: >-
+      Not a row the handoff names; transcribed from stock_split.csv route B as in Q4-P24 (a stock share at end-2026,
+      applied to the inflow by the handoff's section-2 rule).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P25 (the handoff's values), the new row nonfab.licensed.fu_share.T2k; read under
+      model.stock_def fu (the default; variant stock_all) at T2k: the share of licensed imports that enters the stock.
+
+  - id: Q4-P26
+    section: "7. Boundaries; stock_split.csv route B"
+    param: nonfab.licensed.fu_share.T10k
+    kind: new
+    current: null
+    proposed: [0.25, 0.45, 0.65]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the stream's H100e
+    grade: D
+    method: "stream share: judgement anchored on verified clusters (stock_split.csv: Shares are ASSUMPTIONS anchored on these)"
+    basis: >-
+      research/Q4/stock_split.csv, route B (verifier, by stream), licensed_nvidia, in China, T10k: share of the
+      stream's H100e in clusters >= threshold owned or rented by frontier labs or hyperscalers, 0.25 / 0.45 / 0.65;
+      stream stock at end-2026 0.42M H100e (central); grade D (shares) / A-C (anchors). H20/A800/H800 bought mainly by
+      ByteDance, Alibaba, Tencent, Baidu (FT order book, Q4-1-026; IDC: Internet >65-69% of accelerated-server value,
+      Q4-2-020/022); Alibaba Zhangbei 213k H20 in one site (Q4-2-007); ByteDance 9.6-12.3k-GPU runs (Q4-2-010/011);
+      DeepSeek 2,048 H800 run (Q4-2-001). Shares are ASSUMPTIONS anchored on these. Handoff, section 2: "If the
+      headline stock is FU, the new chips that enter it must be FU too."
+    claims: [Q4-1-026, Q4-2-020, Q4-2-022, Q4-2-007, Q4-2-010, Q4-2-011, Q4-2-001]
+    structure: >-
+      The licensed non-fab inflow (Q6's flow from 2027Q1) enters the FU stock at this share when conv.fu_threshold =
+      10,000.
+    notes: >-
+      Not a row the handoff names; transcribed from stock_split.csv route B as in Q4-P24 (a stock share at end-2026,
+      applied to the inflow by the handoff's section-2 rule).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P26 (the handoff's values), the new row nonfab.licensed.fu_share.T10k; read under
+      model.stock_def fu (the default; variant stock_all) at T10k: the share of licensed imports that enters the stock.
+
+  - id: Q4-P27
+    section: "7. Boundaries; stock_split.csv route B"
+    param: nonfab.smuggled.fu_share.T1k
+    kind: new
+    current: null
+    proposed: [0.25, 0.5, 0.75]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the stream's H100e
+    grade: D
+    method: "stream share: judgement anchored on verified clusters (stock_split.csv: Wide ASSUMPTION)"
+    basis: >-
+      research/Q4/stock_split.csv, route B (verifier, by stream), smuggled, in China, T1k: share of the stream's H100e
+      in clusters >= threshold owned or rented by frontier labs or hyperscalers, 0.25 / 0.5 / 0.75; stream stock at
+      end-2026 1.01M H100e (central); grade D (shares) / A-C (anchors). Delivered as servers in batches of tens to
+      hundreds (Q6 cases: Taiwan 130 servers, 700 servers financed for one buyer); end users mostly unidentified;
+      DeepSeek 'access to ~50k Hopper' incl. H100 (Q4-2-023). Wide ASSUMPTION. Handoff, section 2: "If the headline
+      stock is FU, the new chips that enter it must be FU too."
+    claims: [Q4-2-023, Q6-3-030, Q6-3-013]
+    structure: >-
+      The smuggled non-fab inflow (Q6's flow from 2027Q1) enters the FU stock at this share when conv.fu_threshold =
+      1,000.
+    notes: >-
+      Not a row the handoff names; transcribed from stock_split.csv route B as in Q4-P24 (a stock share at end-2026,
+      applied to the inflow by the handoff's section-2 rule). SUMMARY: where smuggled chips sit is the biggest
+      remaining uncertainty (27% of the stock).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P27 (the handoff's values), the new row nonfab.smuggled.fu_share.T1k; read under
+      model.stock_def fu (the default; variant stock_all) at T1k: the share of smuggled imports that enters the stock.
+
+  - id: Q4-P28
+    section: "7. Boundaries; stock_split.csv route B"
+    param: nonfab.smuggled.fu_share.T2k
+    kind: new
+    current: null
+    proposed: [0.2, 0.4, 0.65]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the stream's H100e
+    grade: D
+    method: "stream share: judgement anchored on verified clusters (stock_split.csv: Wide ASSUMPTION)"
+    basis: >-
+      Smuggled chips are 27% of the in-China stock at end-2026, and they sit in FU clusters at only 0.4 (N = 2k, D).
+      This is the largest single judgement in the FU share. research/Q4/stock_split.csv, route B (verifier, by
+      stream), smuggled, in China, T2k: share of the stream's H100e in clusters >= threshold owned or rented by
+      frontier labs or hyperscalers, 0.2 / 0.4 / 0.65; stream stock at end-2026 1.01M H100e (central); grade D
+      (shares) / A-C (anchors). Delivered as servers in batches of tens to hundreds (Q6 cases: Taiwan 130 servers, 700
+      servers financed for one buyer); end users mostly unidentified; DeepSeek 'access to ~50k Hopper' incl. H100
+      (Q4-2-023). Wide ASSUMPTION. Handoff, section 2: "If the headline stock is FU, the new chips that enter it must
+      be FU too."
+    claims: [Q4-2-023, Q6-3-030, Q6-3-013]
+    structure: >-
+      The smuggled non-fab inflow (Q6's flow from 2027Q1) enters the FU stock at this share when conv.fu_threshold =
+      2,000.
+    notes: >-
+      The central 0.4 is stated in the handoff (section 7); the ends are stock_split.csv's. Transcribed as in Q4-P24 (a
+      stock share at end-2026, applied to the inflow by the handoff's section-2 rule). SUMMARY: "Where smuggled chips
+      sit (27% of the stock; FU share 0.2-0.65)" is the first of the biggest remaining uncertainties.
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P28 (the handoff's values), the new row nonfab.smuggled.fu_share.T2k; read under
+      model.stock_def fu (the default; variant stock_all) at T2k: the share of smuggled imports that enters the stock.
+
+  - id: Q4-P29
+    section: "7. Boundaries; stock_split.csv route B"
+    param: nonfab.smuggled.fu_share.T10k
+    kind: new
+    current: null
+    proposed: [0.05, 0.15, 0.35]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the stream's H100e
+    grade: D
+    method: "stream share: judgement anchored on verified clusters (stock_split.csv: Wide ASSUMPTION)"
+    basis: >-
+      research/Q4/stock_split.csv, route B (verifier, by stream), smuggled, in China, T10k: share of the stream's
+      H100e in clusters >= threshold owned or rented by frontier labs or hyperscalers, 0.05 / 0.15 / 0.35; stream stock
+      at end-2026 1.01M H100e (central); grade D (shares) / A-C (anchors). Delivered as servers in batches of tens to
+      hundreds (Q6 cases: Taiwan 130 servers, 700 servers financed for one buyer); end users mostly unidentified;
+      DeepSeek 'access to ~50k Hopper' incl. H100 (Q4-2-023). Wide ASSUMPTION. Handoff, section 2: "If the headline
+      stock is FU, the new chips that enter it must be FU too."
+    claims: [Q4-2-023, Q6-3-030, Q6-3-013]
+    structure: >-
+      The smuggled non-fab inflow (Q6's flow from 2027Q1) enters the FU stock at this share when conv.fu_threshold =
+      10,000.
+    notes: >-
+      Not a row the handoff names; transcribed from stock_split.csv route B as in Q4-P24 (a stock share at end-2026,
+      applied to the inflow by the handoff's section-2 rule).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P29 (the handoff's values), the new row nonfab.smuggled.fu_share.T10k; read under
+      model.stock_def fu (the default; variant stock_all) at T10k: the share of smuggled imports that enters the stock.
+
+  - id: Q4-P30
+    section: "7. Boundaries; stock_split.csv route B"
+    param: nonfab.rented.fu_share
+    kind: new
+    current: null
+    proposed: [null, 1, null]
+    alternative: null
+    alternative_note: ""
+    distribution: fixed
+    unit: share of the stream's H100e
+    grade: null
+    method: "definition: counted frontier-usable at every threshold"
+    basis: >-
+      Section 1: Accelerators in clusters of at least N, owned or rented by organisations that train or serve
+      frontier-class models, plus compute rented abroad (counted FU, flagged as the most revocable stream; Q6).
+      research/Q4/stock_split.csv, route B, rented abroad, offshore, all thresholds: 1 / 1 / 1; campus-scale
+      single-site rentals (Bridge MY06, Oracle Batam, DayOne Johor); stream stock 1.64M H100e (2027Q1 level); grade D
+      (2027Q1 level) / C (Oct 2026 sites). Counted frontier-usable at every threshold; MOST REVOCABLE (Q6: remote-access
+      rule P 0.03/0.10/0.25 by end-2027).
+    claims: [Q4-2-008, Q4-2-009, Q6-D-001]
+    structure: >-
+      Rented-abroad compute (Q6's flow from 2027Q1) enters the FU stock in full at every conv.fu_threshold value,
+      flagged as the most revocable stream.
+    notes: >-
+      1 at every threshold (stock_split.csv lists 1 / 1 / 1; a fixed value). The share is set by the FU definition
+      (section 1), so no grade is transcribed for it; stock_split.csv's "D (2027Q1 level) / C (Oct 2026 sites)" grades
+      the stream's level. Transcribed as in Q4-P24 (the handoff's section-2 rule applied to the inflow). The offshore
+      stock at 2027Q1 (1.64M) is inside N_Z0; Q6's 2026 additions must not be re-added (section 7).
+    status: adopted
+    reason: >-
+      Derivation adopt_claim on Q4-P30 (the handoff's values), the new row nonfab.rented.fu_share; read under model.stock_def
+      fu (the default; variant stock_all): rented compute and the offshore leased part of the starting stock count in full.

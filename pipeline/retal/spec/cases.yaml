@@ -1,0 +1,138 @@
+# The dollar step's cases (analysis_plan.yaml retaliation_cost.cases; S4 design A). Fixed file: SHA-256 checked at load.
+# Weeks run from the cut (week 0); years 1, 2, 4, 6 are weeks 0-51, 0-103, 0-207, 0-311 cumulative.
+weeks: 312
+years: [1, 2, 4, 6]
+
+# TCB's instruments (S2 block 1, RT1; the lead's policy rows (3)). Each: the depth row, the inputs its text reaches, the countries,
+# and a phase-in (the share of the depth in force from the cut; no text on record phases in, so 1 throughout).
+# Several instruments on one input combine as 1 - prod(1 - depth x phase_in).
+instruments:
+  ann18:      {depth_row: rc.depth.tcb.ann18, part: administrative (2025 general licences withdrawn),
+               inputs: [magnet, re_sm, re_gd, re_tb, re_dy, re_lu, re_sc, yttrium], countries: [US, JP, NL, KR], phase_in: 1}
+  ann55:      {depth_row: rc.depth.tcb.ann55, part: suspended instrument returning, inputs: [], countries: [US, JP, NL, KR], phase_in: 1,
+               note: superhard materials; no input of the build is a superhard material (row unread for want of an input)}
+  ann56:      {depth_row: rc.depth.tcb.ann56, part: suspended instrument returning, inputs: [], countries: [US, JP, NL, KR], phase_in: 1,
+               note: rare-earth equipment and raw materials; no input row of the build (row unread for want of an input)}
+  ann57:      {depth_row: rc.depth.tcb.ann57, part: suspended instrument returning,
+               inputs: [re_ho, re_er, re_tm, re_eu, re_yb], countries: [US, JP, NL, KR], phase_in: 1}
+  ann58:      {depth_row: rc.depth.tcb.ann58, part: suspended instrument returning, inputs: [graphite_synthetic], countries: [US, JP, NL, KR],
+               phase_in: 1, note: graphite anode material (artificial graphite); the battery-cell items of Ann. 58 are above the grid-storage cells' energy density}
+  ann46_us:   {depth_row: rc.depth.tcb.ann46.us, part: "suspended instrument returning (Ann. 72 lapse, TCB-72)",
+               inputs: [gallium, germanium, antimony], countries: [US], phase_in: 1}
+  graphite_review: {depth_row: rc.depth.tcb.graphite_review, part: "suspended instrument returning (Ann. 72 lapse, TCB-72)",
+               inputs: [graphite_natural, graphite_synthetic], countries: [US], phase_in: 1}
+  entity:     {depth_row: rc.depth.tcb.entity, part: suspended instrument returning, inputs: all, countries: [US], phase_in: 1,
+               note: named US firms only; the row is the reach on each input's flow}
+  nexperia:   {depth_row: rc.depth.tcb.nexperia, part: suspended instrument returning, inputs: [legacy_chips], countries: [US, JP, NL, KR],
+               phase_in: 1}
+  tai_loc:    {depth_row: rc.depth.tai.loc, part: case definition, inputs: tai, countries: [US, JP, NL, KR, TW], phase_in: 1,
+               channel: loc}
+  tai_own:    {depth_row: rc.depth.tai.own, part: case definition, inputs: tai, countries: [US, JP, NL, KR, TW], phase_in: 1,
+               channel: own, times: rc.own_abroad}
+  # D331 (Quinn's case 1): Ann. 61 art. 4 (RSC-017 / P2a-001), case-by-case review where the end use is <=14 nm logic, >=256-layer
+  # memory or their equipment and materials, on the Ann. 18 / 57 rare-earth inputs; scoped to the art. 4 buyers (C1-art4).
+  art4:       {depth_row: rc.depth.c1.art4, part: "Ann. 61 art. 4 case-by-case review (D331)",
+               inputs: [magnet, re_sm, re_gd, re_tb, re_dy, re_lu, re_sc, yttrium, re_ho, re_er, re_tm, re_eu, re_yb],
+               countries: [US, JP, NL, KR, TW], phase_in: 1}
+  # D332's "switch" variant: TAI's depths over the union of C1's and TAI's inputs (switch_inputs), scoped to the AI/DC buyers.
+  sw_loc:     {depth_row: rc.depth.tai.loc, part: "case definition (D332 switch)", inputs: switch, countries: [US, JP, NL, KR, TW],
+               phase_in: 1, channel: loc}
+  sw_own:     {depth_row: rc.depth.tai.own, part: "case definition (D332 switch)", inputs: switch, countries: [US, JP, NL, KR, TW],
+               phase_in: 1, channel: own, times: rc.own_abroad}
+
+# TAI's inputs (case text (a)-(d)): TAI's "InP" is compound_wafers; magnets, Dy and Tb are the toolmakers' (and optics') rare earths.
+tai_inputs: [optics_module, optics, compound_wafers, gallium, germanium, re_tb, pcb, ccl, glass_fabric, mlcc, power_supply,
+             transformer, switchgear, hv_cable, genset, turbine_parts, yttrium, chiller, storage_cell,
+             backend, legacy_chips, chips, memory, hf, wf6, neon, ceria, phosphoric_acid, si_wafer, tantalum, fused_quartz, tungsten,
+             magnet, re_dy, tool_parts, vacuum_pumps, lasers]
+
+# The cascade (Ann. 61's 0.1% foreign-direct rule and its like): the share of the rerouted supply (third countries, parts made abroad)
+# that the rule also stops: reroute x (1 - cascade). TCB: rc.depth.tcb.ann61 on the Ann. 18 / 57 inputs. TAI: 0 in the headline
+# (1 a sensitivity).
+# D332 switch: C1's inputs that TAI lacks (TCB's Ann. 18/57/58, Ann. 46 and graphite inputs; the entity list's "all" is named firms,
+# not an input list, and is left out).
+switch_extra_inputs: [re_sm, re_gd, re_lu, re_sc, re_ho, re_er, re_tm, re_eu, re_yb, antimony, graphite_natural, graphite_synthetic]
+
+cascade_inputs_tcb: [magnet, re_sm, re_gd, re_tb, re_dy, re_lu, re_sc, yttrium, re_ho, re_er, re_tm, re_eu, re_yb]
+
+cases:
+  TCB:          {countries: [US, JP, NL, KR], instruments: [ann18, ann55, ann56, ann57, ann58, ann46_us, graphite_review, entity, nexperia],
+                 cascade: rc.depth.tcb.ann61}
+  TCB-72:       {countries: [US, JP, NL, KR], instruments: [ann46_us, graphite_review], cascade: rc.depth.tcb.ann61}
+  TCB-no72:     {countries: [US, JP, NL, KR], instruments: [ann18, ann55, ann56, ann57, ann58, entity, nexperia], cascade: rc.depth.tcb.ann61}
+  TAI:          {countries: [US, JP, NL, KR, TW], instruments: [tai_loc, tai_own], cascade: 0}
+  TAI-loc:      {countries: [US, JP, NL, KR, TW], instruments: [tai_loc], cascade: 0}
+  TAI-own:      {countries: [US, JP, NL, KR, TW], instruments: [tai_own], cascade: 0, label: lower bound}
+  TAI-n:        {countries: [US, JP, NL, KR, TW], instruments: [tai_loc, tai_own], cascade: 0, named: n}
+  TAI-n-narrow: {countries: [US, JP, NL, KR, TW], instruments: [tai_loc, tai_own], cascade: 0, named: narrow}
+
+# S6 corrections (D325, filed at 76d6b3a): TAI-dc, the case reported as "targeted": TAI's inputs, instruments and depths, the cut
+# landing only on AI/data-centre buyers (scoped rationing: each input's AI/DC use share rc.dc.share.<input>.<country> over the industries
+# of spec/case_dc_industries.csv; other buyers keep their supply). Kept apart from `cases` so the registered cases' runs and tables are
+# byte-identical when it is not run (dollar.case_def reads both).
+extra_cases:
+  TAI-dc:       {countries: [US, JP, NL, KR, TW], instruments: [tai_loc, tai_own], cascade: 0, scoped: dc}
+  # D331, D332 (filed at 5f9a7a4): Quinn's headline pair. A case with `stack` runs its layers on the same draws and stacks them per
+  # input-buyer cell, h = 1 - (1 - h_1)(1 - h_2) (each layer on its own stock-out); `add_countries` extends an instrument's reach.
+  C1-base:      {countries: [US, JP, NL, KR, TW], instruments: [ann18, ann55, ann56, ann57, ann58, ann46_us, graphite_review, entity, nexperia],
+                 cascade: rc.depth.tcb.ann61,
+                 add_countries: {ann18: [TW], ann55: [TW], ann56: [TW], ann57: [TW], ann58: [TW], nexperia: [TW]}}
+  C1-art4:      {countries: [US, JP, NL, KR, TW], instruments: [art4], cascade: rc.depth.tcb.ann61, scoped: art4}
+  C1:           {countries: [US, JP, NL, KR, TW], stack: [C1-base, C1-art4]}
+  C2:           {countries: [US, JP, NL, KR, TW], stack: [C1-base, C1-art4, TAI-dc]}
+  switch:       {countries: [US, JP, NL, KR, TW], instruments: [sw_loc, sw_own], cascade: 0, scoped: dc}
+
+# Case titles (D325; main's 077 and 079 replies): the registered TAI is never "targeted".
+case_titles:
+  TCB: truce collapse, broad
+  TCB-72: the Ann. 72 lapse alone (TCB-72)
+  TCB-no72: TCB without the Ann. 72 lapse
+  TAI: all-buyer ban on the AI build-out's input categories (broad electronics embargo)
+  TAI-loc: all-buyer ban, plants in China only (TAI-loc)
+  TAI-own: all-buyer ban, Chinese parents' plants abroad only (TAI-own, a lower bound)
+  TAI-n: named AI buyers (TAI-n)
+  TAI-n-narrow: named chip firms and hyperscalers (TAI-n-narrow)
+  TAI-dc: targeted cut on the AI build-out (AI and data-centre buyers only; TAI-dc)
+  C1: "case 1, truce collapse (headline broad: TCB plus Ann. 61 art. 4, plus TW)"
+  C1-base: case 1 without Ann. 61 art. 4 (TCB's instruments, plus TW)
+  C1-art4: Ann. 61 art. 4 alone (scoped to advanced-fab and toolmaker buyers)
+  C2: "case 2, truce collapse + targeted AI cut (headline targeted: case 1 stacked with TAI-dc)"
+  switch: "switch: everything licensed to non-AI buyers, AI and data-centre buyers denied (variant)"
+
+# The industries (and capital-goods sectors) that hold the named buyers' use under TAI-n / TAI-n-narrow (named-first rationing).
+# n: Nvidia and AMD (semiconductors), the hyperscalers (data processing and hosting), the tier-1 server ODMs (computers) and module
+# makers (boards and components); narrow: the chip firms and hyperscalers only. From case_named_industries.csv and the case text.
+named_industries:
+  n:
+    BEA2017_detail: ["518200", "334111", "334413", "334418", "33441A"]
+    JP2020_basic: ["593101", "594101", "342102", "321101", "321102", "329902"]
+    ICIO2023: [J62_63, C26]
+  narrow:
+    BEA2017_detail: ["518200", "334413"]
+    JP2020_basic: ["593101", "594101", "321101", "321102"]
+    ICIO2023: [J62_63, C26]
+named_capital_sectors:
+  US: ["51"]
+  JP: ["29_0030", "29_0040"]
+
+# Rows that stand in for a missing (input, country) row (the S3 tokens): Japan's heavy rare earths (Dy, Tb) are one flow, hre;
+# Taiwan's rare-earth stock is ree. Under a fallback the input reads every row of that family from the token.
+fallbacks:
+  stock:   {re_dy.JP: hre.jp, re_tb.JP: hre.jp, re_sm.TW: ree.tw, re_gd.TW: ree.tw, re_tb.TW: ree.tw, re_dy.TW: ree.tw, re_lu.TW: ree.tw,
+            re_sc.TW: ree.tw, re_ho.TW: ree.tw, re_er.TW: ree.tw, re_tm.TW: ree.tw, re_eu.TW: ree.tw, re_yb.TW: ree.tw, yttrium.TW: ree.tw}
+  reroute: {re_dy.JP: hre.jp, re_tb.JP: hre.jp}
+  clock:   {re_dy.JP: hre, re_tb.JP: hre}
+
+# Headline row choices the spec fixes (S4 design A, step 5).
+headline:
+  reroute_zero: [yttrium.JP]              # rc.stock.yttrium.jp carries the 2026 observation; rc.reroute.yttrium.jp is a sensitivity
+  stockpile_not_added: [re_dy.JP, re_tb.JP]   # rc.stock.hre.jp already contains Japan's releases
+  no_reroute_channels: [own]              # rc.reroute.* is not applied under TAI-own
+
+# The toolmakers (RC4): home country, revenue currency, and the VA/GO row of their industry.
+toolmakers:
+  asml: {country: NL, currency: EUR, vago: rc.vago.nl.c28}
+  tel:  {country: JP, currency: JPY, vago: rc.vago.jp.301701}
+  amat: {country: US, currency: USD, vago: rc.vago.us.333242}
+  lam:  {country: US, currency: USD, vago: rc.vago.us.333242}
+  kla:  {country: US, currency: USD, vago: rc.vago.us.333242}

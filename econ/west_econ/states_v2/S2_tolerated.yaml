@@ -1,0 +1,448 @@
+# S2 (tolerated): China's October 2025 package snaps back on 11 Jan 2027 (suspension under MOFCOM/GAC 2026 No. 58 ends 10 Jan 2027):
+# Anns. 2025 Nos. 55 (superhard), 56 (RE equipment), 57 (Ho/Er/Tm/Eu/Yb), 58 (Li-ion / LFP / artificial-graphite anode), 61 (art 1(a) 0.1% de minimis,
+# 1(b) PRC-technology rule, 1(c) re-export, arts 2-4 presumptions/case-by-case), 62 (RE technology). [S2/s2_instruments.csv, A]
+# dial: rerouting TOLERATED; sector-targeted buyers SQUEEZED; other civilian at the squeezed other-civilian row (fresh licensing, no general licences for newly controlled items); listed firms a ~ 0.
+# D368 method (analysis_plan/prereg/retal_v2/SPEC_v2.md); engine pipeline/retal/waterfall_v2.py; structure copied from C0_S1_tolerated.yaml.
+# Month 0 = 11 Jan 2027. Units: t/month (magnets: t of magnet; Ann. 57: t oxide-equivalent; diamond: t (1 Mct = 0.2 t); Ann. 58: t of anode +
+# high-density LFP). VA: USD mn per month = rc.go x rc.vago / 12 (params_retal/retal_cost.csv; US BEA2017 detail USD 2017; KR/TW/NL ICIO2023
+# USD 2019; JP JP2020_basic JPY mn converted at 106.77 JPY/USD, BOJ 2020 average, grade B, not in repo). Named sectors: pipeline/retal/sectors/named_sectors_v1.csv.
+#
+# SOURCE TAGS (all under ~/match_data/retal_v2_inputs/notes/retal_v2/ unless stated):
+#   EXP:<rep>:<hs6>  S2/s2_exposure.csv row reporter x hs6 (A US Census; A- JP/KR/NL Comtrade national; B TW mirror)
+#   MAGX:<dest>      S2/s2_magnet_exports_cn.csv, block CHN_reported_exports_annual, 2025 (A-); RE-magnet share of HS 850511 ~0.44-0.47 (exposure note, B)
+#   RR:<n>           S2/s2_rule_reach.csv line n (header = line 1; grade as in the row)
+#   CAP rows         S2/s2_capacity.csv data rows (1 = first data row);  INS:<id> S2/s2_instruments.csv instrument_id
+#   FIRMS ...        FIRMS/VERIFY_FIRMS.csv verdicts (verified versions win) and FIRMS_SUMMARY_VERIFIED.md
+#   S4V              S4/S4_DIALS_VERIFIED.md table rows (supersede s4_dials.csv);  S4D S4/s4_dials.csv rows where VERIFIED is silent
+#   L1C/L2C/L3C      LIT/L1/L2/L3_SYNTHESIS.md CORRECTIONS blocks;  SPEC x.y  the registered SPEC_v2.md section
+#   MCS26:diamond    C0/usgs_repro/txt/mcs2026_full.txt, Diamond (Industrial) p.74-75 (A)
+#   VA:<cty>.<ind>   params_retal/retal_cost.csv rc.go / rc.vago (A, table year as above)
+#   [ours, D]        judgement; wide range by design (no file source)
+# Grades: point values that the engine requires as floats (use_share, value_per_unit, cost_share, tau) carry their range and grade in the comment.
+#
+# CRITICALITY (hashed with this file, SPEC 2): Leontief only where FIRMS gives a sourced qualification time AND no spare qualified non-China
+# supplier: US mv_powertrain_336350 and JP auto_parts_353102, qual_m 15 (Neo Narva ~15 m samples -> commercial; MP -> GM 21-23 m mixes plant
+# ramp) [FIRMS VERIFY corrected, B]; e-VAC spare capacity UNSUPPORTED. Not critical: KR c29 (Star Group / POSCO non-China RE supply stated),
+# defence SmCo (requalification unsupported), EPS (6-12 m unsupported), data-centre cooling (ferrite / SynRM routes), all non-magnet inputs.
+#
+# PRICE BRANCH: omitted everywhere. No USGS stage-2 basis for Dy/Tb/Sm magnets, Ann. 57 elements or industrial diamond (OFR2025 does not
+# assess diamond: C0/usgs_repro/inputs_ofr2025.csv 'industrial_diamond, not assessed'). Synthetic graphite has eS 0.59 / eD -0.45
+# (OFR2025 Table 3.2) but P x M, Q and k are not published and cannot be back-solved from the S2 files (US 380110 is value-only).
+#
+# SCOPE AND OMISSIONS:
+# - Ann. 18 (in force throughout, never suspended) already licenses PRC exports of Dy/Tb/Sm metals, oxides and Dy/Tb-NdFeB and SmCo magnets; those
+#   direct flows are in S0 and their dial is the S0q page. S2 here is the INCREMENT: art 1(a)/(c) on foreign-made / re-exported items with
+#   PRC-origin part-1 content, arts 2-4, Ann. 57, Ann. 55, Ann. 58. Dy/Tb/Sm raw materials therefore enter only through the magnet input.
+# - JP/KR EXPORTS of Part-2 items (JP/KR-made magnets with PRC Dy/Tb, and motors/assemblies containing them) need MOFCOM licences under 1(a):
+#   an export-side denial, not a supply cut; not in this waterfall (separate channel, gap).
+# - TW omitted for magnets (non-China HS 850511 imports ~53 t/yr, EXP:TWN mirror B; TW exposure is RE sputtering targets under art 4, no tonnage).
+# - NL omitted for Ann. 57 (China 280530 $0.5m/yr), Ann. 55 (China 7105.10 91 kg/yr) and Ann. 58 (Rotterdam transit; no NL cell-making users).
+# - Ann. 56 (RE equipment), Ann. 58 cells >= 300 Wh/kg and battery equipment, Ann. 62 technology: capex / technology, not monthly input flows.
+# - New non-China supply N (e.g. US diamond 160 Mct, Lynas Dy/Tb ~90 t/yr) lives only in the omitted price branch (SPEC 1.3).
+# - JOGMEC (~1.4 m) / KOMIR (~1.7 m) strategic stocks not added (they hold metals, not magnets; releasability unknown): conservative.
+countries:
+  US:
+    magnets_DyTb_SmCo:   # O base: non-China HS 850511 imports $144.5m/yr [EXP:USA:850511, A: 465.8 - 321.3 $m, Oct25-Sep26] / $40-80 per kg [C: JP non-China unit value $70/kg from EXP:JPN:850511] = 150-300 t/mo HS6; x RE share of HS 850511 0.5-0.9 [ours, D; China's own exports: RE ~0.44-0.47 of 850511, EXP note, B]; Dy/Tb-or-SmCo share 0.4-0.8 [ours, D; RR:4 says Dy/Tb-free grades common, no number]; PRC-origin Dy/Tb/Sm share 0.6-0.95 [RR:45 JP 90+% medium/heavy from China, B; RR:50 Lynas ~20% of China flow, C] -> 18-205 t/mo
+      switching_nonchina: {spare_share: 0.076, t_half_m: [12, 12], t_full_m: [24, 24], cap_q: [0.019, 0.026, 0.034, 0.042, 0.05, 0.058, 0.068, 0.076]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [40000, 110000]   # D368c: JP import unit values $41-70/kg, US to about $110/kg (verify_d368, S2 customs); grade B
+      baseline_use: [308, 472]   # Dy/Tb-NdFeB + SmCo used in the US: China-direct 11.3 kt HS6 2025 [MAGX:USA, A-] x RE 0.45 + non-China ~2.2 kt x 0.7 + domestic 1-2.5 kt [CAP rows 15, 18, 26, 42; FIRMS MP/e-VAC/USAR, B] -> 7.5-10 kt/yr x Dy/Tb 0.4-0.8, + assemblies 0-100 t/mo; low end raised from 270 to 350 (China-direct Dy part 170-340 t/mo + O); CONSISTENCY: U0 set >= max China-origin O (engine draws O and U0 independently; O > U0 would force a total cut), grade D [D368e (2): RE share rescaled x0.88 / x0.52]
+      buyer_classes:
+        military: {O: [1, 10], reach: [0.8, 1], approval: [0, 0.05], delay_m: 0}   # O: defence SmCo/Dy-NdFeB to US military users [ours, D; US defence Sm need <200 t/y, FIRMS:French Sm stock corrected, B]; reach 0.8-1.0 [ours, D: art 2/3 denial binds, enforcement abroad weak, RR:18-19]; a 0-0.05 [S4V:listed/military; S4D:squeezed military, B]; no delay
+        listed: {O: [0.2, 2], reach: [1, 1], approval: [0, 0.05], delay_m: 0}   # O: MOFCOM 2026 No. 23 entities using magnets (Ball Aerospace, Oshkosh Defense, IMSAR, Jaia, Red Cat/Teal) [S4V other corrections, B; volume ours, D]; reach 1, a 0/0/0.05 [S4V:listed firms, any regime, legal text, A]
+        sector_targeted: {O: [1.76, 8.85], reach: [0.6, 1], approval: [0.1, 0.5], delay_m: [3, 12]}   # O: art 4 (<=14 nm / >=256-layer tool makers) + US defence-industrial chain [RR:20 A; volume ours, D]; reach 0.6-1.0 [S4D:squeezed sector-targeted reach, B]; a 0.1-0.5 [S4V:squeezed sector-targeted other controlled items (magnets, Ga), widened, B]; first approval 90/180/365 days -> 3-12 m [S4V, B; tail censored] [D368d (1): RE share 0.44-0.47 sourced; O rescaled low x0.88, high x0.52]
+        other_civilian: {O: [13.2, 106], reach: [0.3, 1], approval: [0.33, 0.86], delay_m: [1, 4]}   # O: rest of the foreign-made, PRC-content slice (O base above), D; reach 0.3-1.0 [S4V:re-export reach 0.3-1.0, judgement D; RR:34 B: indirect enforcement strong only for firms dependent on PRC supply]; a = squeezed other civilian 0.55-0.95 x US modifier 0.6-0.9 [S4V rows 'squeezed other civilian' and 'US relative to EU', B]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption] [D368d (1): RE share 0.44-0.47 sourced; O rescaled low x0.88, high x0.52]
+        assemblies_item4: {O: [0, 100], reach: [0, 0.6], approval: [0.33, 0.86], delay_m: [1, 4]}   # O: Part 2 item 4 parts/assemblies (motors, EPS, VCM/HDD) imported, magnet-tonne equivalent [RR:4, RR:10 A for scope; volume ours, D: no data]; reach 0-0.6 [ours, D: item-by-item test RR:10 A, untested; MOFCOM may not apply it downstream]; a = squeezed other civilian 0.55-0.95 x US modifier 0.6-0.9 [S4V rows 'squeezed other civilian' and 'US relative to EU', B]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption] [D378 C378-59: 0-100 in the headline (widening, D); the _assemblies variant is now identical]
+        china_owned_abroad: {O: [0, 20], reach: [0, 0], approval: 0, delay_m: 0}   # O: China-owned magnet plants abroad (JL Mag MX planned; VN plants unverified) [CAP rows 56-58, C/U; FIRMS suppliers placeholder, C]; volume D; S1b (ii): untouched when tolerated [SPEC 1.2; C0_S1_tolerated precedent]
+      leakage: {plateau: [0.05, 0.15], third_bound: [7, 80], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.05-0.15: specific / qualified inputs needing end-use paperwork [SPEC 1.2 table; L3]; bound China 850511 to VN+TH+MX+MY+ID 22.3 kt 2025 [MAGX, A-] x RE 0.45 x Dy/Tb 0.4-0.8 x hub surplus 0.1-0.3 [D] x US share 0.2-0.4 [D] = 7-80 t/mo; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0.05], m12: [0.1, 0.25], m24: [0.2, 0.5]}   # 0-0.05 at 6 m, 0.10-0.25 at 12 m, 0.2-0.5 long run [SPEC 1.4; L3C Sprecher 2017 Table 1, B for rare earths]
+      stocks:
+        transit_m: [0.5, 1.5]   # SPEC 1.5 (China-US 40-50 days), B
+        front_load: [1.0, 1.0]   # known deadline 10 Jan 2027 [SPEC 1.5 front-loading, grade C: Sb oxide 1.4 -> 3.3 kt/mo, Ga +119% are in-ban builds]
+        classes:
+          thin: {weight: 0.32, cover_m: [0.5, 1.2]}   # 0.5-1.2 m [L3C B; FIRMS: thin-tier firm figure UNSUPPORTED, lit kept]
+          lean: {weight: 0.64, cover_m: [2, 3]}   # 2-3 m: carmakers + suppliers 2-3 m of magnets (Tradium in FT Apr 2025), US companies 2-3 m (CSIS) [FIRMS VERIFY confirmed, B]
+          stocked: {weight: 0.04, cover_m: [6, 12]}   # defence SmCo holders: Arnold >1 yr of Sm (Apr 2025, NYT), French Sm cache >1 yr of US defence need [FIRMS VERIFY confirmed/corrected, B]; cover by Jan 2027 cut to 6-12 m (2025 figure ages); D429: defence share 0.1 of the input (D428, C/D) x stocked fraction within defence 0.4 (0.3-0.6, D, as S4) = 0.04; the unstocked 0.06 to thin / lean pro rata [ours, D]
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        mv_powertrain_336350: {use_share: [0.12, 0.58], value_per_unit: 3, cost_share: 0.05, tau: 0.1, va_month: 1340.2, critical: false, qual_m: 15}   # EV drive units; tau 0.05-0.2 (EV share of drive-unit output) [ours, D]; cost share: magnet 30-45% of motor raw-material cost [FIRMS firms_magnets Hyundai row, SMM, B] -> ~0.05 of the line, D; CRITICAL: sourced qualification Narva ~15 m (samples Jun 2025 -> commercial Sep 2026) and MP->GM 21-23 m [FIRMS VERIFY corrected, B]; no spare qualified non-China supplier: e-VAC '1,800 t/y spare' UNSUPPORTED, MP Independence absorbed by GM/Apple, 10X DoD 2028 [FIRMS VERIFY, B] -> Leontief 15 m (lower end); VA:us.336350 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]   # D368a: SPEC 2 condition 2 not shown; Leontief only in --bound all_leontief [D438-t: use_share range [0.12, 0.58] covering the grade-D evidence range, central 0.35 kept]
+        mv_steering_3363a0: {use_share: 0.1, value_per_unit: 3, cost_share: 0.02, tau: 0.3, va_month: 682.9}   # EPS motors; tau 0.2-0.5 [ours, D]; EPS qualification 6-12 m UNSUPPORTED [FIRMS VERIFY] -> not critical; VA:us.3363a0 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        mv_electrical_336320: {use_share: 0.1, value_per_unit: 2, cost_share: 0.02, tau: 0.1, va_month: 680.5}   # small motors/actuators; tau 0.05-0.2 [ours, D]; VA:us.336320 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        motors_335312: {use_share: 0.1, value_per_unit: 4, cost_share: 0.08, tau: 0.3, va_month: 423.4}   # PM industrial motors/servos; tau 0.2-0.5 [ours, D]; VA:us.335312 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        aircraft_parts_336413: {use_share: 0.05, value_per_unit: 9, cost_share: 0.01, tau: 0.1, va_month: 1878.9}   # SmCo actuators; tau 0.05-0.2 [ours, D]; defence SmCo requalification UNSUPPORTED [FIRMS VERIFY] -> not critical; VA:us.336413 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        missiles_336414: {use_share: 0.04, value_per_unit: 10, cost_share: 0.005, tau: 0.3, va_month: 1081.1}   # SmCo fins/actuators; cost share small (Arnold CEO) [FIRMS firms_magnets, B]; tau 0.2-0.5 [ours, D]; not critical (unsupported); VA:us.336414 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        semi_equipment_333242: {use_share: 0.04, value_per_unit: 8, cost_share: 0.005, tau: 0.3, va_month: 559.2}   # stages/linear motors; art 4 target [RR:20 A]; tau 0.2-0.5 [ours, D]; VA:us.333242 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        hvac_dc_cooling_333415: {use_share: 0.06, value_per_unit: 2, cost_share: 0.01, tau: 0.05, va_month: 1391.1}   # chillers/CDUs incl. data-centre cooling; ferrite/SynRM feasible for fans/pumps [FIRMS ebm-papst A, ABB C] -> CES; tau 0.02-0.1 [ours, D]; VA:us.333415 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        pumps_333914: {use_share: 0.04, value_per_unit: 2, cost_share: 0.02, tau: 0.1, va_month: 759.7}   # CDU pumps; SynRM feasible [FIRMS, C]; tau 0.05-0.2 [ours, D]; VA:us.333914 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        wind_333611: {use_share: 0.04, value_per_unit: 1, cost_share: 0.02, tau: 0.1, va_month: 591.4}   # DD PMG; magnet 1-3% of turbine cost [FIRMS, C, ours]; tau 0.05-0.2 [ours, D]; VA:us.333611 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        medical_334510: {use_share: 0.02, value_per_unit: 7, cost_share: 0.005, tau: 0.05, va_month: 2294.7}   # MRI/medical motors; tau 0.02-0.1 [ours, D]; VA:us.334510 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        hdd_334112: {use_share: 0.02, value_per_unit: 6, cost_share: 0.01, tau: 0.3, va_month: 399.3}   # HDD VCM/spindle; magnet <1% of drive value UNSUPPORTED [FIRMS VERIFY] -> cost 0.01 D; tau 0.2-0.5 D; VA:us.334112 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        industrial_mach_33329a: {use_share: 0.04, value_per_unit: 4, cost_share: 0.01, tau: 0.05, va_month: 1271.6}   # robots/servos; tau 0.02-0.1 [ours, D]; VA:us.33329a = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+    ann57_HoErTmEuYb:   # O: US imports from China $9.9m (280530) + $195.7m (284690) per yr [EXP:USA:280530/284690, A, value only]; Ann. 57 share of that value 0.02-0.10 [ours, D: Ann. 57 prints only 2805.30.19 metals, INS A; light REs dominate 284690] at $30-150/kg [ours, D] -> 0.3-5 t/mo
+      switching_nonchina: {spare_share: 0, t_half_m: [9, 9], t_full_m: [18, 18], cap_q: [0, 0, 0, 0, 0, 0, 0, 0.04]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [12000, 120000]   # D368c: Ho/Er/Tm/Eu/Yb oxides, China basis (verify_d368); grade C/D
+      baseline_use: [4.5, 9]   # US use of Ho/Er/Tm/Eu/Yb = O / China share 0.7-1.0 [ours, D: no file source; Ho 100% China, heavy-RE NIR 100%, RR:62 A]; CONSISTENCY: U0 set >= max China-origin O (engine draws O and U0 independently; O > U0 would force a total cut), grade D
+      buyer_classes:
+        military: {O: [0.02, 0.2], reach: [0.8, 1], approval: [0, 0.05], delay_m: 0}   # O: defence lasers / optics [ours, D]; reach 0.8-1.0 [ours, D: art 2/3 denial binds, enforcement abroad weak, RR:18-19]; a 0-0.05 [S4V:listed/military; S4D:squeezed military, B]; no delay
+        sector_targeted: {O: [0.05, 0.4], reach: [0.6, 1], approval: [0, 0.25], delay_m: [3, 12]}   # O: US defence-industrial chain [S4D sector-targeted 'US defence chain', B; volume D]; reach 0.6-1.0 [S4D:squeezed sector-targeted reach, B]; a 0-0.25 [S4V:squeezed sector-targeted heavy-RE raw materials (Tb/Y to JP 2026), B]; first approval 90/180/365 days -> 3-12 m [S4V, B; tail censored]
+        other_civilian: {O: [0.5, 3.5], reach: [1, 1], approval: [0.33, 0.86], delay_m: [1, 4]}   # O: remainder, D; reach 1.0 by product scope: no concentration threshold, any content [INS:MOFCOM-GAC-2025-57, A]; a = squeezed other civilian 0.55-0.95 x US modifier 0.6-0.9 [S4V rows 'squeezed other civilian' and 'US relative to EU', B]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption]
+      leakage: {plateau: [0.05, 0.15], third_bound: [0.1, 1], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.05-0.15 specific heavy-RE needing end-use paperwork [SPEC 1.2; L3]; bound China heavy-RE exports to third countries net of demand: no file series [ours, D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}   # 0-0.05 at 6 m, 0.10-0.25 at 12 m, 0.2-0.5 long run [SPEC 1.4; L3C Sprecher 2017 Table 1, B for rare earths]
+      stocks:
+        transit_m: [0.5, 1.5]   # SPEC 1.5, B
+        front_load: [1.0, 1.0]   # known deadline 10 Jan 2027 [SPEC 1.5, grade C]
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}   # thinnest 0.5-1.2 m [L3C stock cover, B: BFP 0.83-1.08; FIRMS: tier-2/3 0.5-1.2 UNSUPPORTED, so lit value]
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}   # lean ~1 m [L3C, B]; widened to 0.8-1.5 [ours]
+          stocked: {weight: 0, cover_m: [6, 12]}   # well-stocked 6-12 m [L3C, Sprecher 2017; no named firm for this input, grade C/D]; weights 0.3/0.5/0.2 [SPEC 1.5 default, ours]; D397 (2): stocked 0.05 (JP magnets 0.15), rest to thin/lean pro rata
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        fibre_335920: {use_share: 0.25, value_per_unit: 6, cost_share: 0.01, tau: 0.05, va_month: 419.2}   # Er-doped fibre; tau 0.02-0.1 [ours, D]; VA:us.335920 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        telecom_334210: {use_share: 0.15, value_per_unit: 7, cost_share: 0.005, tau: 0.05, va_month: 551.1}   # EDFAs in optical transport / DCI; tau 0.02-0.1 [ours, D]; VA:us.334210 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        lasers_33329a: {use_share: 0.2, value_per_unit: 5, cost_share: 0.01, tau: 0.03, va_month: 1271.6}   # Yb fibre lasers; tau 0.01-0.05 [ours, D]; VA:us.33329a = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        lighting_335120: {use_share: 0.25, value_per_unit: 1, cost_share: 0.01, tau: 0.05, va_month: 604.4}   # Eu phosphors; tau 0.02-0.1 [ours, D]; VA:us.335120 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        medical_339112: {use_share: 0.15, value_per_unit: 9, cost_share: 0.002, tau: 0.01, va_month: 2946.1}   # Ho/Tm surgical lasers; tau 0.005-0.02 [ours, D]; VA:us.339112 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+    diamond_powder_710510:   # O: imports 170 Mct/yr (2025e) x China 0.60-0.77 [MCS26:diamond p.74, A: 77% 2021-24; EXP:USA:710510 value share 0.596 Oct25-Sep26, A] = 102-131 Mct = 1.7-2.2 t/mo
+      switching_nonchina: {spare_share: 0, t_half_m: [3, 3], t_full_m: [9, 9], cap_q: [0, 0, 0, 0, 0, 0, 0, 0]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [300000, 881000]   # D368c: JP customs $298-383/kg, US $1,145/kg (verify_d368); grade B [D437-7a: high end = US China-origin unit value $881/kg (Census HS10 2025); low end $300 unchanged]
+      baseline_use: [4.5, 5.6]   # apparent consumption 270 Mct (2025e) - 334 Mct (2024) = 4.5-5.6 t/mo [MCS26:diamond p.74, A]; domestic output 160 Mct (2 firms) is non-China N, price branch only
+      buyer_classes:
+        sector_targeted: {O: [0.1, 0.3], reach: [0.6, 1], approval: [0.1, 0.5], delay_m: [3, 12]}   # O: semis / defence users [ours, D]; reach 0.6-1.0 [S4D:squeezed sector-targeted reach, B]; a 0.1-0.5 [S4V:squeezed sector-targeted other controlled items (magnets, Ga), widened, B]; first approval 90/180/365 days -> 3-12 m [S4V, B; tail censored]
+        other_civilian: {O: [1.5, 1.9], reach: [0.7, 1], approval: [0.33, 0.86], delay_m: [1, 4]}   # O: remainder of 1.7-2.2 t/mo; reach 0.7-1.0: Ann. 55 items within HS 7105.10 [INS:MOFCOM-GAC-2025-55 prints 71051020, A; share ours, C]; a = squeezed other civilian 0.55-0.95 x US modifier 0.6-0.9 [S4V rows 'squeezed other civilian' and 'US relative to EU', B]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption]
+      leakage: {plateau: [0.3, 0.6], third_bound: [0.2, 1.5], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.3-0.6 generic material with a hub [SPEC 1.2 table]; hub not evidenced, grade D; bound China diamond-powder exports to third countries net of demand: no file series [ours, D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}   # Sprecher RE schedule carried over [SPEC 1.4: grade D outside rare earths]
+      stocks:
+        transit_m: [0.5, 1.5]   # SPEC 1.5, B
+        front_load: [1.0, 1.0]   # known deadline 10 Jan 2027 [SPEC 1.5, grade C]
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}   # thinnest 0.5-1.2 m [L3C stock cover, B: BFP 0.83-1.08; FIRMS: tier-2/3 0.5-1.2 UNSUPPORTED, so lit value]
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}   # lean ~1 m [L3C, B]; widened to 0.8-1.5 [ours]
+          stocked: {weight: 0, cover_m: [6, 12]}   # well-stocked 6-12 m [L3C, Sprecher 2017; no named firm for this input, grade C/D]; weights 0.3/0.5/0.2 [SPEC 1.5 default, ours]; D397 (2): stocked 0.05 (JP magnets 0.15), rest to thin/lean pro rata
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        abrasives_327910: {use_share: 0.3, value_per_unit: 3, cost_share: 0.1, tau: 0.4, va_month: 338.7}   # superabrasive share of abrasive output 0.3-0.6 [ours, D]; VA:us.327910 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        cutting_tools_33351b: {use_share: 0.15, value_per_unit: 4, cost_share: 0.05, tau: 0.2, va_month: 388.2}   # PCD/diamond tooling; tau 0.1-0.3 [ours, D]; VA:us.33351b = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        semis_334413: {use_share: 0.1, value_per_unit: 10, cost_share: 0.001, tau: 0.5, va_month: 5201.1}   # dicing/backgrinding/CMP conditioning; MCS names computer-chip production a major use [A]; tau 0.3-1.0 [ours, D]; VA:us.334413 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        drilling_333130: {use_share: 0.15, value_per_unit: 5, cost_share: 0.02, tau: 0.1, va_month: 660.6}   # PDC bits; tau 0.05-0.15 [ours, D]; VA:us.333130 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        highways_2332c0: {use_share: 0.3, value_per_unit: 1, cost_share: 0.002, tau: 0.02, va_month: 7703.1}   # concrete saws for highway work (MCS: construction a major use) [A]; tau 0.01-0.05 [ours, D]; VA:us.2332c0 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+    ann58_anode_lfp:   # O: 380110 from China $35.9m/yr [EXP:USA:380110, A, value only; China share 0.065 after AD/CVD] / $1.8-4 per kg [C: JP-China UV $1.77/kg, EXP:JPN] = 750-1,690 t/mo x anode share 0.3-0.8 [D] + 284290 from China $42.8m/yr / $5-10 per kg [D] x HD-LFP: LFP share of HS 284290 0.2-0.8 [D] x above compaction/capacity threshold 0.2-0.7 [D] -> ~240-1,750 t/mo [D-RS-A2-07c: the US / JP / KR LFP part now rests on China's CN8 28429040 record, see the O and baseline_use comments; TW unchanged]
+      switching_nonchina: {spare_share: 0.22, t_half_m: [9, 9], t_full_m: [24, 24], cap_q: [0.044, 0.066, 0.088, 0.11, 0.132, 0.154, 0.176, 0.198]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [1800, 8000]   # D368c: anode / LFP $1.8-8/kg (verify_d368); grade C
+      baseline_use: [5306.8, 15506.2]   # old [5000, 15000] kept as the anode part (D-RS-A2-07a item 7) + LFP U0 [306.8, 506.2] (D-RS-A2-07c: China CN8 28429040 exports to US 45.2 t (2024) [LFP237-001, A] / 3681.2 t (2025) [LFP237-005, A], /12; customs lower-bound basis); 380110 world imports $550m/yr [EXP:USA:380110, A] / $3-8 per kg [D] + domestic; grade D
+      buyer_classes:
+        other_civilian: {O: [229.5, 1856.2], reach: [1, 1], approval: [0.33, 0.86], delay_m: [1, 4]}   # O: anode part [225.7, 1350] unchanged (D-RS-A2-07a item 7) + LFP part [3.8, 506.2] (D-RS-A2-07c: China CN8 28429040 exports to US 45.2 t (2024) [LFP237-001, A] / 3681.2 t (2025) [LFP237-005, A], /12; PERT min/max of S4's block; old [240, 1750]); reach: graphite anode no threshold [INS:MOFCOM-GAC-2025-58, A]; anode / LFP-HD shares are inside O; cells >=300 Wh/kg (most EV/ESS/UPS cells are below) and equipment not modelled; a = squeezed other civilian 0.55-0.95 x US modifier 0.6-0.9 [S4V rows 'squeezed other civilian' and 'US relative to EU', B]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption]
+        china_owned_abroad: {O: [0, 2835], reach: [0, 0], approval: 0, delay_m: 0}   # O: Chinese-owned anode plants abroad (S1b ii) [ours, D: none in S2/FIRMS files]; S1b (ii): untouched when tolerated [SPEC 1.2; C0_S1_tolerated precedent]
+      leakage: {plateau: [0.1, 0.5], third_bound: [100, 1000], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.1-0.5 class ambiguous: qualified material, but transshipped product needs no requalification [ours, D]; bound China anode exports to third countries net of demand: no file series [ours, D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}   # lowered RE schedule [ours, D: natural-graphite / Si anodes need cell requalification; no file source]
+      stocks:
+        transit_m: [0.5, 1.5]   # SPEC 1.5, B
+        front_load: [1.0, 1.0]   # known deadline 10 Jan 2027 [SPEC 1.5, grade C]
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}   # thinnest 0.5-1.2 m [L3C stock cover, B: BFP 0.83-1.08; FIRMS: tier-2/3 0.5-1.2 UNSUPPORTED, so lit value]
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}   # lean ~1 m [L3C, B]; widened to 0.8-1.5 [ours]
+          stocked: {weight: 0, cover_m: [6, 12]}   # well-stocked 6-12 m [L3C, Sprecher 2017; no named firm for this input, grade C/D]; weights 0.3/0.5/0.2 [SPEC 1.5 default, ours]; D397 (2): stocked 0.05 (JP magnets 0.15), rest to thin/lean pro rata
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        storage_battery_335911: {use_share: 0.9, value_per_unit: 6, cost_share: 0.1, tau: 0.5, va_month: 284.2}   # Li-ion cells for EV and data-centre UPS/ESS; anode+cathode 10-20% of cell cost [ours, D]; tau 0.3-0.7 [ours, D]; BEA 2017 VA predates the gigafactories (understated); VA:us.335911 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        refractories_327100: {use_share: 0.1, value_per_unit: 2, cost_share: 0.02, tau: 0.05, va_month: 429.7}   # tau 0.02-0.1 [ours, D]; VA:us.327100 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        steel_331110: {use_share: 0, value_per_unit: 1, cost_share: 0.005, tau: 0.02, va_month: 2270.4}   # recarburiser; tau 0.01-0.05 [ours, D]; VA:us.331110 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+  JP:
+    magnets_DyTb_SmCo:   # O base: non-China HS 850511 imports 8,649 t/yr [EXP:JPN:850511, A-: 13,141 - 4,493 t] = 721 t/mo HS6 x RE share of HS 850511 0.5-0.9 [ours, D; China's own exports: RE ~0.44-0.47 of 850511, EXP note, B]; Dy/Tb-or-SmCo share 0.4-0.8 [ours, D; RR:4 says Dy/Tb-free grades common, no number]; PRC-origin Dy/Tb/Sm share 0.6-0.95 [RR:45 JP 90+% medium/heavy from China, B; RR:50 Lynas ~20% of China flow, C] -> 87-493 t/mo. JP-made magnets sold inside Japan are not exports, so not reached by art 1(a); JP EXPORTS of Part-2 items are (separate channel, not modelled)
+      switching_nonchina: {spare_share: 0.083, t_half_m: [18, 18], t_full_m: [24, 24], cap_q: [0.005, 0.013, 0.02, 0.028, 0.036, 0.052, 0.068, 0.083]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [40000, 110000]   # D368c: JP import unit values $41-70/kg, US to about $110/kg (verify_d368, S2 customs); grade B
+      baseline_use: [528, 1.48e+03]   # JP Dy/Tb-NdFeB + SmCo use: domestic makers 11 kt (analyst) vs 40-53 kt (SMM) [CAP caveat + rows 29, 31, 33, C] + imports 13.1 kt HS6 [EXP:JPN:850511, A-]; x RE / Dy-Tb shares; grade D [D368e (2): RE share rescaled x0.88 / x0.52]
+      buyer_classes:
+        military: {O: [1, 8], reach: [0.8, 1], approval: [0, 0.05], delay_m: 0}   # O: JP military end users (Jan 2026 dual-use ban for JP military end use) [RR:31 B; volume ours, D]; reach 0.8-1.0 [ours, D: art 2/3 denial binds, enforcement abroad weak, RR:18-19]; a 0-0.05 [S4V:listed/military; S4D:squeezed military, B]; no delay
+        watch: {O: [1, 10], reach: [1, 1], approval: [0, 0.6], delay_m: [2, 4]}   # O: JP listed / watch-listed entities (Nos. 11, 12, 28) [S4V, B; volume ours, D]; a 0/0.3/0.6, no 45-working-day limit [S4V:watch-listed JP Nos. 12, 28; judgement, D]; delay 2-4 m [ours, D]
+        sector_targeted: {O: [44, 177], reach: [0.6, 1], approval: [0.1, 0.5], delay_m: [3, 12]}   # O: JP autos / chips / defence squeezed in 2026 [S4D sector-targeted reach row: 'JP: all firms across autos/chips/defence reported hit', B]; split ours, D; reach 0.6-1.0 [S4D:squeezed sector-targeted reach, B]; a 0.1-0.5 [S4V:squeezed sector-targeted other controlled items (magnets, Ga), widened, B]; first approval 90/180/365 days -> 3-12 m [S4V, B; tail censored] [D368d (1): RE share 0.44-0.47 sourced; O rescaled low x0.88, high x0.52]
+        other_civilian: {O: [26.4, 103], reach: [0.3, 1], approval: [0.55, 0.8], delay_m: [1, 4]}   # O: remainder of the O base, D; reach 0.3-1.0 [S4V:re-export reach 0.3-1.0, judgement D; RR:34 B: indirect enforcement strong only for firms dependent on PRC supply]; a 0.55-0.80 [S4V:squeezed other civilian, B; S4D note: disfavoured (US/JP) at low-central, C]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption] [D368d (1): RE share 0.44-0.47 sourced; O rescaled low x0.88, high x0.52]
+        china_owned_abroad: {O: [0, 30], reach: [0, 0], approval: 0, delay_m: 0}   # O: China-owned plants abroad shipping to JP [CAP rows 56-58, C/U]; D; S1b (ii): untouched when tolerated [SPEC 1.2; C0_S1_tolerated precedent]
+      leakage: {plateau: [0.05, 0.15], third_bound: [3, 50], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.05-0.15 specific / qualified [SPEC 1.2 table; L3]; bound hub surplus as for US (33-200 t/mo) x JP share 0.1-0.25 [D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0.05], m12: [0.1, 0.25], m24: [0.2, 0.5]}   # 0-0.05 at 6 m, 0.10-0.25 at 12 m, 0.2-0.5 long run [SPEC 1.4; L3C Sprecher 2017 Table 1, B for rare earths]
+      stocks:
+        transit_m: [0.25, 1]   # China-JP/KR/TW sea leg 1-6 days (Hakata port list; Maersk HP2) -> 0.25-1 month, one range per country in every state [B] (D378a)
+        front_load: [1.0, 1.0]   # known deadline [SPEC 1.5, C]
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}   # [L3C B]
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}   # 1-3 m [ours, C: JP pooled row 'inventories depleting, secured supply ~2/3', FIRMS firms_magnets C]
+          stocked: {weight: 0, cover_m: [3, 9]}   # JP carmakers 6-12 m (Sprecher 2017) NOT re-verified [FIRMS VERIFY not_checked] and depleting in 2026 -> 3-9 m, grade C/D
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        auto_parts_353102: {use_share: [0.22, 0.68], value_per_unit: 3, cost_share: 0.05, tau: 0.1, va_month: 2715.2, critical: false, qual_m: 15}   # traction motors/EPS; tau 0.05-0.2 [ours, D; Honda/Daido HRE-free hybrid motors lower it, FIRMS B]; CRITICAL: sourced qualification ~15 m (Narva) [FIRMS VERIFY corrected, B]; JP makers (Shin-Etsu/TDK/Proterial) committed to JP users and themselves PRC-Dy-dependent [CAP rows 29, 31, 33, C; FIRMS suppliers C] -> no spare qualified non-China supplier; VA:jp.353102 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]   # D368a: SPEC 2 condition 2 not shown; Leontief only in --bound all_leontief [D438-t: use_share range [0.22, 0.68] covering the grade-D evidence range, central 0.45 kept]
+        rotating_elec_331101: {use_share: 0.15, value_per_unit: 4, cost_share: 0.08, tau: 0.3, va_month: 276.0}   # motors/generators; tau 0.2-0.5 [ours, D]; VA:jp.331101 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        semi_equipment_301701: {use_share: 0.05, value_per_unit: 8, cost_share: 0.005, tau: 0.2, va_month: 1156.9}   # art 4 target [RR:20 A]; tau 0.1-0.3 [ours, D]; VA:jp.301701 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        robots_301903: {use_share: 0.08, value_per_unit: 5, cost_share: 0.01, tau: 0.3, va_month: 207.9}   # servo motors, no ferrite route [FIRMS Fanuc/Yaskawa row, C]; tau 0.2-0.5 [ours, D]; VA:jp.301903 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        pumps_comp_291201: {use_share: 0.07, value_per_unit: 2, cost_share: 0.01, tau: 0.1, va_month: 651.0}   # tau 0.05-0.2 [ours, D]; VA:jp.291201 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        aircon_332101: {use_share: 0.1, value_per_unit: 1, cost_share: 0.02, tau: 0.3, va_month: 269.1}   # inverter compressors; tau 0.2-0.5 [ours, D]; VA:jp.332101 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        weapons_311601: {use_share: 0.02, value_per_unit: 10, cost_share: 0.005, tau: 0.2, va_month: 99.2}   # tau 0.1-0.3 [ours, D]; not critical (defence requalification unsupported); VA:jp.311601 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        aircraft_359201: {use_share: 0.03, value_per_unit: 9, cost_share: 0.005, tau: 0.1, va_month: 404.6}   # tau 0.05-0.2 [ours, D]; VA:jp.359201 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        medical_311401: {use_share: 0.02, value_per_unit: 7, cost_share: 0.005, tau: 0.05, va_month: 353.1}   # tau 0.02-0.1 [ours, D]; VA:jp.311401 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        computer_periph_342103: {use_share: 0.03, value_per_unit: 6, cost_share: 0.01, tau: 0.1, va_month: 181.2}   # HDD/peripherals; tau 0.05-0.2 [ours, D]; VA:jp.342103 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+    ann57_HoErTmEuYb:   # O: JP imports from China 4,930 t (280530) + 4,820 t (284690) per yr [EXP:JPN:280530/284690, A-]; Ann. 57 share by weight 0.01-0.05 [ours, D] -> 4-20 t/mo
+      switching_nonchina: {spare_share: 0, t_half_m: [9, 9], t_full_m: [18, 18], cap_q: [0, 0, 0, 0, 0, 0, 0, 0]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [12000, 120000]   # D368c: Ho/Er/Tm/Eu/Yb oxides, China basis (verify_d368); grade C/D
+      baseline_use: [20, 45]   # JP use = O / China share ~0.9 [ours, D; JP 90+% of medium/heavy RE from China, RR:45 B]; CONSISTENCY: U0 set >= max China-origin O (engine draws O and U0 independently; O > U0 would force a total cut), grade D
+      buyer_classes:
+        sector_targeted: {O: [2, 10], reach: [0.6, 1], approval: [0, 0.25], delay_m: [3, 12]}   # O: JP heavy-RE users squeezed in 2026 [S4V squeezed heavy-RE row, B]; split ours, D; reach 0.6-1.0 [S4D:squeezed sector-targeted reach, B]; a 0-0.25 [S4V:squeezed sector-targeted heavy-RE raw materials (Tb/Y to JP 2026), B]; first approval 90/180/365 days -> 3-12 m [S4V, B; tail censored]
+        other_civilian: {O: [2, 10], reach: [1, 1], approval: [0.55, 0.8], delay_m: [1, 4]}   # O: remainder, D; reach 1.0 by product scope: no concentration threshold, any content [INS:MOFCOM-GAC-2025-57, A]; a 0.55-0.80 [S4V:squeezed other civilian, B; S4D note: disfavoured (US/JP) at low-central, C]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption]
+      leakage: {plateau: [0.05, 0.15], third_bound: [0.5, 5], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.05-0.15 specific heavy-RE needing end-use paperwork [SPEC 1.2; L3]; bound [ours, D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}   # 0-0.05 at 6 m, 0.10-0.25 at 12 m, 0.2-0.5 long run [SPEC 1.4; L3C Sprecher 2017 Table 1, B for rare earths]
+      stocks:
+        transit_m: [0.25, 1]   # China-JP/KR/TW sea leg 1-6 days (Hakata port list; Maersk HP2) -> 0.25-1 month, one range per country in every state [B] (D378a)
+        front_load: [1.0, 1.0]   # known deadline 10 Jan 2027 [SPEC 1.5, grade C]
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}   # thinnest 0.5-1.2 m [L3C stock cover, B: BFP 0.83-1.08; FIRMS: tier-2/3 0.5-1.2 UNSUPPORTED, so lit value]
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}   # lean ~1 m [L3C, B]; widened to 0.8-1.5 [ours]
+          stocked: {weight: 0, cover_m: [6, 12]}   # well-stocked 6-12 m [L3C, Sprecher 2017; no named firm for this input, grade C/D]; weights 0.3/0.5/0.2 [SPEC 1.5 default, ours]; D397 (2): stocked 0.05 (JP magnets 0.15), rest to thin/lean pro rata
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        optical_fibre_272102: {use_share: 0.25, value_per_unit: 6, cost_share: 0.01, tau: 0.05, va_month: 28.4}   # Er-doped fibre; tau 0.02-0.1 [ours, D]; VA:jp.272102 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        lighting_339902: {use_share: 0.3, value_per_unit: 1, cost_share: 0.01, tau: 0.05, va_month: 235.8}   # Eu phosphors; tau 0.02-0.1 [ours, D]; VA:jp.339902 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        lcd_321103: {use_share: 0.25, value_per_unit: 4, cost_share: 0.005, tau: 0.03, va_month: 163.8}   # display phosphors; tau 0.01-0.05 [ours, D]; VA:jp.321103 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        optics_311501: {use_share: 0.2, value_per_unit: 8, cost_share: 0.005, tau: 0.05, va_month: 85.6}   # laser crystals (Yb/Tm/Ho); tau 0.02-0.1 [ours, D]; VA:jp.311501 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+    diamond_powder_710510:   # O: JP imports from China 185.3 t/yr [EXP:JPN:710510, A-, kg share 0.898] = 15.4 t/mo
+      switching_nonchina: {spare_share: 0, t_half_m: [3, 3], t_full_m: [9, 9], cap_q: [0, 0, 0, 0, 0, 0, 0, 0]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [300000, 444000]   # D368c: JP customs $298-383/kg, US $1,145/kg (verify_d368); grade B [D437-7a: high end = JP China-origin unit value $444/kg (e-Stat Jan-Sep 2025; JP range $292-444); low end $300 unchanged]
+      baseline_use: [17.2, 30]   # imports 206 t/yr = 17.2 t/mo [EXP:JPN:710510, A-] + domestic output unknown [D]
+      buyer_classes:
+        sector_targeted: {O: [1, 3.5], reach: [0.6, 1], approval: [0.1, 0.5], delay_m: [3, 12]}   # O: JP chip/defence users squeezed 2026 [S4D, B; split ours, D]; reach 0.6-1.0 [S4D:squeezed sector-targeted reach, B]; a 0.1-0.5 [S4V:squeezed sector-targeted other controlled items (magnets, Ga), widened, B]; first approval 90/180/365 days -> 3-12 m [S4V, B; tail censored]
+        other_civilian: {O: [11, 14], reach: [0.7, 1], approval: [0.55, 0.8], delay_m: [1, 4]}   # O: remainder; reach 0.7-1.0: Ann. 55 items within HS 7105.10 [INS:MOFCOM-GAC-2025-55 prints 71051020, A; share ours, C]; a 0.55-0.80 [S4V:squeezed other civilian, B; S4D note: disfavoured (US/JP) at low-central, C]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption]
+      leakage: {plateau: [0.3, 0.6], third_bound: [0.5, 4], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.3-0.6 generic material with a hub [SPEC 1.2 table]; hub not evidenced, grade D; bound [ours, D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}   # Sprecher RE schedule carried over [SPEC 1.4: grade D outside rare earths]
+      stocks:
+        transit_m: [0.25, 1]   # China-JP/KR/TW sea leg 1-6 days (Hakata port list; Maersk HP2) -> 0.25-1 month, one range per country in every state [B] (D378a)
+        front_load: [1.0, 1.0]   # known deadline 10 Jan 2027 [SPEC 1.5, grade C]
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}   # thinnest 0.5-1.2 m [L3C stock cover, B: BFP 0.83-1.08; FIRMS: tier-2/3 0.5-1.2 UNSUPPORTED, so lit value]
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}   # lean ~1 m [L3C, B]; widened to 0.8-1.5 [ours]
+          stocked: {weight: 0, cover_m: [6, 12]}   # well-stocked 6-12 m [L3C, Sprecher 2017; no named firm for this input, grade C/D]; weights 0.3/0.5/0.2 [SPEC 1.5 default, ours]; D397 (2): stocked 0.05 (JP magnets 0.15), rest to thin/lean pro rata
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        machine_tools_301603: {use_share: 0.35, value_per_unit: 4, cost_share: 0.05, tau: 0.3, va_month: 265.0}   # tau 0.2-0.4 [ours, D]; VA:jp.301603 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        ics_321102: {use_share: 0.15, value_per_unit: 10, cost_share: 0.001, tau: 0.5, va_month: 1019.8}   # tau 0.3-1.0 [ours, D]; VA:jp.321102 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        semi_equipment_301701: {use_share: 0.05, value_per_unit: 8, cost_share: 0.002, tau: 0.05, va_month: 1156.9}   # tau 0.02-0.1 [ours, D]; VA:jp.301701 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        tools_289903: {use_share: 0.25, value_per_unit: 3, cost_share: 0.03, tau: 0.1, va_month: 307.8}   # tau 0.05-0.2 [ours, D]; VA:jp.289903 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        ceramics_253101: {use_share: 0.2, value_per_unit: 1, cost_share: 0.01, tau: 0.05, va_month: 187.1}   # tau 0.02-0.1 [ours, D]; VA:jp.253101 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+    ann58_anode_lfp:   # O: 380110 from China 67,156 t/yr [EXP:JPN:380110, A-, kg share 0.93] = 5,596 t/mo x anode share 0.4-0.8 [D] + 284290 from China 2,766 t/yr [A-] x HD-LFP: LFP share of HS 284290 0.2-0.8 [D] x above compaction/capacity threshold 0.2-0.7 [D] -> 2,250-4,600 t/mo [D-RS-A2-07c: the US / JP / KR LFP part now rests on China's CN8 28429040 record, see the O and baseline_use comments; TW unchanged]
+      switching_nonchina: {spare_share: 0, t_half_m: [9, 9], t_full_m: [18, 18], cap_q: [0, 0, 0, 0, 0, 0, 0, 0]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [1800, 8000]   # D368c: anode / LFP $1.8-8/kg (verify_d368); grade C
+      baseline_use: [5216.6, 9357.4]   # old [5000, 9000] kept as the anode part (D-RS-A2-07a item 7) + LFP U0 [216.6, 357.4] (D-RS-A2-07c: China CN8 28429040 exports to JP 135.8 t (2024) [LFP237-002, A] / 2599.6 t (2025) [LFP237-006, A], /12; customs lower-bound basis); 380110 world 72,166 t/yr = 6,014 t/mo [EXP:JPN:380110, A-] x anode share + LFP + domestic anode makers [D]; CONSISTENCY: U0 set >= max China-origin O (engine draws O and U0 independently; O > U0 would force a total cut), grade D
+      buyer_classes:
+        other_civilian: {O: [2252.1, 4828.4], reach: [1, 1], approval: [0.55, 0.8], delay_m: [1, 4]}   # O: anode part [2240.78, 4471] unchanged (D-RS-A2-07a item 7) + LFP part [11.3, 357.4] (D-RS-A2-07c: China CN8 28429040 exports to JP 135.8 t (2024) [LFP237-002, A] / 2599.6 t (2025) [LFP237-006, A], /12; PERT min/max of S4's block; old [2250, 4600]); reach: graphite anode no threshold [INS:MOFCOM-GAC-2025-58, A]; anode / LFP-HD shares are inside O; cells >=300 Wh/kg (most EV/ESS/UPS cells are below) and equipment not modelled; a 0.55-0.80 [S4V:squeezed other civilian, B; S4D note: disfavoured (US/JP) at low-central, C]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption]
+      leakage: {plateau: [0.1, 0.5], third_bound: [200, 1500], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.1-0.5 class ambiguous: qualified material, but transshipped product needs no requalification [ours, D]; bound [ours, D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}   # lowered RE schedule [ours, D: natural-graphite / Si anodes need cell requalification; no file source]
+      stocks:
+        transit_m: [0.25, 1]   # China-JP/KR/TW sea leg 1-6 days (Hakata port list; Maersk HP2) -> 0.25-1 month, one range per country in every state [B] (D378a)
+        front_load: [1.0, 1.0]   # known deadline 10 Jan 2027 [SPEC 1.5, grade C]
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}   # thinnest 0.5-1.2 m [L3C stock cover, B: BFP 0.83-1.08; FIRMS: tier-2/3 0.5-1.2 UNSUPPORTED, so lit value]
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}   # lean ~1 m [L3C, B]; widened to 0.8-1.5 [ours]
+          stocked: {weight: 0, cover_m: [6, 12]}   # well-stocked 6-12 m [L3C, Sprecher 2017; no named firm for this input, grade C/D]; weights 0.3/0.5/0.2 [SPEC 1.5 default, ours]; D397 (2): stocked 0.05 (JP magnets 0.15), rest to thin/lean pro rata
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        batteries_339903: {use_share: 0.8, value_per_unit: 6, cost_share: 0.08, tau: 0.5, va_month: 237.0}   # Li-ion share of JP battery output 0.4-0.7 [ours, D]; VA:jp.339903 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        carbon_graphite_259901: {use_share: 0.2, value_per_unit: 3, cost_share: 0.1, tau: 0.2, va_month: 84.7}   # tau 0.1-0.3 [ours, D]; VA:jp.259901 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+        eaf_steel_261104: {use_share: 0, value_per_unit: 1, cost_share: 0.005, tau: 0.02, va_month: 255.7}   # tau 0.01-0.05 [ours, D]; VA:jp.261104 = rc.go x rc.vago / 12 [retal_cost.csv, A] / 106.77 JPY/USD [B]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+  KR:
+    magnets_DyTb_SmCo:   # O base: non-China HS 850511 imports 445 t/yr [EXP:KOR:850511, A-, calendar 2025: 6,323 - 5,878 t] = 37 t/mo x RE share of HS 850511 0.5-0.9 [ours, D; China's own exports: RE ~0.44-0.47 of 850511, EXP note, B]; Dy/Tb-or-SmCo share 0.4-0.8 [ours, D; RR:4 says Dy/Tb-free grades common, no number]; PRC-origin Dy/Tb/Sm share 0.6-0.95 [RR:45 JP 90+% medium/heavy from China, B; RR:50 Lynas ~20% of China flow, C] -> 4.5-25 t/mo
+      switching_nonchina: {spare_share: 0.089, t_half_m: [12, 12], t_full_m: [24, 24], cap_q: [0.022, 0.031, 0.04, 0.049, 0.059, 0.068, 0.079, 0.089]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [40000, 110000]   # D368c: JP import unit values $41-70/kg, US to about $110/kg (verify_d368, S2 customs); grade B
+      baseline_use: [167, 478]   # KR imports 6.3 kt HS6 [EXP:KOR:850511, A-] + domestic (JS Link 1,000 t/y, Star Group n.d.) [CAP rows 9, 53, C] x RE 0.45-0.9 x Dy/Tb 0.4-0.8; D [D368e (2): RE share rescaled x0.88 / x0.52] [D437-K: China part at Korea's own RE share of HS 850511, 0.82-0.84 (China 8505.11.10 to KR 5,811 / 7,108 t 2024, 5,921 / 7,068 t 2025); non-China 445 t x 0.44-0.529; domestic 0-1,000 t/y; x Dy/Tb 0.4-0.8 -> 167-478 t/mo]
+      buyer_classes:
+        sector_targeted: {O: [0.44, 1.77], reach: [0.6, 1], approval: [0.1, 0.5], delay_m: [3, 12]}   # O: KR defence / chip users [RR:20 A; volume ours, D]; reach 0.6-1.0 [S4D:squeezed sector-targeted reach, B]; a 0.1-0.5 [S4V:squeezed sector-targeted other controlled items (magnets, Ga), widened, B]; first approval 90/180/365 days -> 3-12 m [S4V, B; tail censored] [D368d (1): RE share 0.44-0.47 sourced; O rescaled low x0.88, high x0.52]
+        other_civilian: {O: [3.52, 13], reach: [0.3, 1], approval: [0.8, 0.95], delay_m: [1, 4]}   # O: remainder of the O base, D; reach 0.3-1.0 [S4V:re-export reach 0.3-1.0, judgement D; RR:34 B: indirect enforcement strong only for firms dependent on PRC supply]; a 0.80-0.95 [S4V:squeezed other civilian, B; S4D note: favoured (EU/KR) near high, C]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption] [D368d (1): RE share 0.44-0.47 sourced; O rescaled low x0.88, high x0.52]
+        china_owned_abroad: {O: [0, 5], reach: [0, 0], approval: 0, delay_m: 0}   # O: [CAP rows 56-58, C/U]; D; S1b (ii): untouched when tolerated [SPEC 1.2; C0_S1_tolerated precedent]
+      leakage: {plateau: [0.05, 0.15], third_bound: [1, 10], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.05-0.15 specific / qualified [SPEC 1.2]; bound hub surplus 33-200 t/mo x KR share 0.02-0.05 [D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0.05], m12: [0.1, 0.25], m24: [0.2, 0.5]}   # 0-0.05 at 6 m, 0.10-0.25 at 12 m, 0.2-0.5 long run [SPEC 1.4; L3C Sprecher 2017 Table 1, B for rare earths]
+      stocks:
+        transit_m: [0.25, 1]   # China-JP/KR/TW sea leg 1-6 days (Hakata port list; Maersk HP2) -> 0.25-1 month, one range per country in every state [B] (D378a)
+        front_load: [1.0, 1.0]   # known deadline [SPEC 1.5, C]
+        classes:
+          thin: {weight: 0.3, cover_m: [0.5, 1.2]}   # [L3C B]
+          lean: {weight: 0.6, cover_m: [0.5, 1.5]}   # 1-3 m [ours, C: industry 2-3 m is US/EU evidence, FIRMS B]
+          stocked: {weight: 0.1, cover_m: [6, 12]}   # no KR firm source: Hyundai/Kia ~12 m (Jun 2025) EXCLUDED, depleted by Oct 2025 [FIRMS VERIFY Hyundai row]; weight 0.1 [ours, D]; D429: cover 6-12 m as S4 KR magnets (D427a: immaterial)
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        motor_vehicles_c29: {use_share: {dist: pert, min: 0.225, mode: 0.45, max: 0.95}, value_per_unit: 3, cost_share: 0.03, tau: 0.08, va_month: 2867.0}   # tau 0.05-0.15 [ours, D]; NOT critical: Star Group/POSCO contracts state non-China RE (US/AU/VN), VN plant ~4,000 t/y secondary [FIRMS VERIFY corrected, B] -> a qualified non-China supplier exists, spare unknown; VA:kr.c29 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D] [D438-t: use_share range [0.00, 0.90] covering the grade-D evidence range, central 0.45 kept] [D438-v: use_share PERT(0.225, 0.45, 0.95), mode = the central 0.45; was D438-t's [0.00, 0.90]]
+        electrical_c27: {use_share: 0.25, value_per_unit: 4, cost_share: 0.05, tau: 0.1, va_month: 1987.0}   # tau 0.05-0.2 [ours, D]; VA:kr.c27 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        machinery_c28: {use_share: 0.15, value_per_unit: 5, cost_share: 0.01, tau: 0.05, va_month: 3044.4}   # tau 0.02-0.1 [ours, D]; VA:kr.c28 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        electronics_c26: {use_share: 0.1, value_per_unit: 7, cost_share: 0.002, tau: 0.02, va_month: 8754.6}   # tau 0.01-0.05 [ours, D]; VA:kr.c26 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        other_transport_c30: {use_share: 0.05, value_per_unit: 10, cost_share: 0.005, tau: 0.05, va_month: 808.6}   # defence/ships; tau 0.02-0.1 [ours, D]; VA:kr.c30 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+    ann57_HoErTmEuYb:   # O: KR imports from China 91 t (280530) + 1,586 t (284690) per yr [EXP:KOR, A-, 2025]; Ann. 57 share by weight 0.01-0.05 [ours, D] -> 1.4-7 t/mo
+      switching_nonchina: {spare_share: 0, t_half_m: [9, 9], t_full_m: [18, 18], cap_q: [0, 0, 0, 0, 0, 0, 0, 0]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [12000, 120000]   # D368c: Ho/Er/Tm/Eu/Yb oxides, China basis (verify_d368); grade C/D
+      baseline_use: [7, 12]   # [ours, D]; CONSISTENCY: U0 set >= max China-origin O (engine draws O and U0 independently; O > U0 would force a total cut), grade D
+      buyer_classes:
+        sector_targeted: {O: [0.2, 1], reach: [0.6, 1], approval: [0, 0.25], delay_m: [3, 12]}   # O: KR chip/defence users [ours, D]; reach 0.6-1.0 [S4D:squeezed sector-targeted reach, B]; a 0-0.25 [S4V:squeezed sector-targeted heavy-RE raw materials (Tb/Y to JP 2026), B]; first approval 90/180/365 days -> 3-12 m [S4V, B; tail censored]
+        other_civilian: {O: [1.2, 6], reach: [1, 1], approval: [0.8, 0.95], delay_m: [1, 4]}   # O: remainder, D; reach 1.0 by product scope: no concentration threshold, any content [INS:MOFCOM-GAC-2025-57, A]; a 0.80-0.95 [S4V:squeezed other civilian, B; S4D note: favoured (EU/KR) near high, C]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption]
+      leakage: {plateau: [0.05, 0.15], third_bound: [0.1, 1], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.05-0.15 specific heavy-RE needing end-use paperwork [SPEC 1.2; L3]; bound [ours, D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}   # 0-0.05 at 6 m, 0.10-0.25 at 12 m, 0.2-0.5 long run [SPEC 1.4; L3C Sprecher 2017 Table 1, B for rare earths]
+      stocks:
+        transit_m: [0.25, 1]   # China-JP/KR/TW sea leg 1-6 days (Hakata port list; Maersk HP2) -> 0.25-1 month, one range per country in every state [B] (D378a)
+        front_load: [1.0, 1.0]   # known deadline 10 Jan 2027 [SPEC 1.5, grade C]
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}   # thinnest 0.5-1.2 m [L3C stock cover, B: BFP 0.83-1.08; FIRMS: tier-2/3 0.5-1.2 UNSUPPORTED, so lit value]
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}   # lean ~1 m [L3C, B]; widened to 0.8-1.5 [ours]
+          stocked: {weight: 0, cover_m: [6, 12]}   # well-stocked 6-12 m [L3C, Sprecher 2017; no named firm for this input, grade C/D]; weights 0.3/0.5/0.2 [SPEC 1.5 default, ours]; D397 (2): stocked 0.05 (JP magnets 0.15), rest to thin/lean pro rata
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        electronics_c26: {use_share: 0.6, value_per_unit: 7, cost_share: 0.002, tau: 0.01, va_month: 8754.6}   # display/LED phosphors, Er; tau 0.005-0.02 [ours, D]; VA:kr.c26 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        electrical_c27: {use_share: 0.25, value_per_unit: 2, cost_share: 0.005, tau: 0.02, va_month: 1987.0}   # lighting; tau 0.01-0.05 [ours, D]; VA:kr.c27 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        machinery_c28: {use_share: 0.15, value_per_unit: 5, cost_share: 0.002, tau: 0.01, va_month: 3044.4}   # lasers; tau 0.005-0.02 [ours, D]; VA:kr.c28 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+    diamond_powder_710510:   # O: KR imports from China 147 t/yr [EXP:KOR:710510, A-, 2025, kg share 0.899] = 12.25 t/mo; D437-7a: O base = the pre-announcement run rate [7.4, 8.9] t/mo (KCS: Jan-Sep 2025 8.87, Jan-Sep 2026 7.43; calendar 2025 includes 64 t bought in Oct-Nov 2025), class split kept
+      switching_nonchina: {spare_share: 0, t_half_m: [3, 3], t_full_m: [9, 9], cap_q: [0, 0, 0, 0, 0, 0, 0, 0]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [300000, 372000]   # D368c: JP customs $298-383/kg, US $1,145/kg (verify_d368); grade B [D437-7a: high end = KR China-origin unit value $372/kg (KCS 2025); low end $300 unchanged]
+      baseline_use: [8.3, 22]   # imports 163.5 t/yr = 13.6 t/mo [EXP:KOR:710510, A-] + ILJIN domestic (KR = 8% of US imports, MCS26 A) [D] [D437-7b: import base fell back (all-origin Jan-Sep 2026 8.28 t/mo, Jan-Sep 2025 10.25): low end 8.3; high end 22 unchanged]
+      buyer_classes:
+        sector_targeted: {O: [0.302, 1.82], reach: [0.6, 1], approval: [0.1, 0.5], delay_m: [3, 12]}   # O: chip users [ours, D]; reach 0.6-1.0 [S4D:squeezed sector-targeted reach, B]; a 0.1-0.5 [S4V:squeezed sector-targeted other controlled items (magnets, Ga), widened, B]; first approval 90/180/365 days -> 3-12 m [S4V, B; tail censored]
+        other_civilian: {O: [5.44, 8.36], reach: [0.7, 1], approval: [0.8, 0.95], delay_m: [1, 4]}   # O: remainder; reach 0.7-1.0: Ann. 55 items within HS 7105.10 [INS:MOFCOM-GAC-2025-55 prints 71051020, A; share ours, C]; a 0.80-0.95 [S4V:squeezed other civilian, B; S4D note: favoured (EU/KR) near high, C]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption]
+      leakage: {plateau: [0.3, 0.6], third_bound: [0.3, 3], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.3-0.6 generic material with a hub [SPEC 1.2 table]; hub not evidenced, grade D; bound [ours, D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}   # Sprecher RE schedule carried over [SPEC 1.4: grade D outside rare earths]
+      stocks:
+        transit_m: [0.25, 1]   # China-JP/KR/TW sea leg 1-6 days (Hakata port list; Maersk HP2) -> 0.25-1 month, one range per country in every state [B] (D378a)
+        front_load: [1.0, 1.0]   # known deadline 10 Jan 2027 [SPEC 1.5, grade C]
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}   # thinnest 0.5-1.2 m [L3C stock cover, B: BFP 0.83-1.08; FIRMS: tier-2/3 0.5-1.2 UNSUPPORTED, so lit value]
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}   # lean ~1 m [L3C, B]; widened to 0.8-1.5 [ours]
+          stocked: {weight: 0, cover_m: [6, 12]}   # well-stocked 6-12 m [L3C, Sprecher 2017; no named firm for this input, grade C/D]; weights 0.3/0.5/0.2 [SPEC 1.5 default, ours]; D397 (2): stocked 0.05 (JP magnets 0.15), rest to thin/lean pro rata
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        electronics_c26: {use_share: 0.3, value_per_unit: 10, cost_share: 0.001, tau: 0.4, va_month: 8754.6}   # wafer processing; tau 0.2-0.6 [ours, D]; VA:kr.c26 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        machinery_c28: {use_share: 0.4, value_per_unit: 4, cost_share: 0.02, tau: 0.05, va_month: 3044.4}   # tau 0.02-0.1 [ours, D]; VA:kr.c28 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        non_metallic_c23: {use_share: 0.3, value_per_unit: 2, cost_share: 0.02, tau: 0.1, va_month: 879.0}   # abrasives/stone; tau 0.05-0.2 [ours, D]; VA:kr.c23 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+    ann58_anode_lfp:   # O: 380110 from China 38,546 t/yr [EXP:KOR:380110, A-, 2025, kg share 0.90] = 3,212 t/mo x anode share 0.5-0.9 [D] + 284290 from China 1,535 t/yr [A-] x HD-LFP: LFP share of HS 284290 0.2-0.8 [D] x above compaction/capacity threshold 0.2-0.7 [D] -> 1,600-2,970 t/mo [D-RS-A2-07c: the US / JP / KR LFP part now rests on China's CN8 28429040 record, see the O and baseline_use comments; TW unchanged]
+      switching_nonchina: {spare_share: 0.391, t_half_m: [15, 15], t_full_m: [24, 24], cap_q: [0, 0.056, 0.112, 0.168, 0.224, 0.279, 0.335, 0.391]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [1800, 8000]   # D368c: anode / LFP $1.8-8/kg (verify_d368); grade C
+      baseline_use: [3613.7, 6187.6]   # old [3500, 6000] kept as the anode part (D-RS-A2-07a item 7) + LFP U0 [113.7, 187.6] (D-RS-A2-07c: China CN8 28429040 exports to KR 804.0 t (2024) [LFP237-003, A] / 1364.7 t (2025) [LFP237-007, A], /12; customs lower-bound basis); 380110 world 42,702 t/yr = 3,559 t/mo [EXP:KOR:380110, A-] + POSCO Future M domestic [D]; CONSISTENCY: U0 set >= max China-origin O (engine draws O and U0 independently; O > U0 would force a total cut), grade D
+      buyer_classes:
+        other_civilian: {O: [1661.9, 3085.9], reach: [1, 1], approval: [0.8, 0.95], delay_m: [1, 4]}   # O: anode part [1594.88, 2898.3] unchanged (D-RS-A2-07a item 7) + LFP part [67.0, 187.6] (D-RS-A2-07c: China CN8 28429040 exports to KR 804.0 t (2024) [LFP237-003, A] / 1364.7 t (2025) [LFP237-007, A], /12; PERT min/max of S4's block; old [1600, 2970]); reach: graphite anode no threshold [INS:MOFCOM-GAC-2025-58, A]; anode / LFP-HD shares are inside O; cells >=300 Wh/kg (most EV/ESS/UPS cells are below) and equipment not modelled; a 0.80-0.95 [S4V:squeezed other civilian, B; S4D note: favoured (EU/KR) near high, C]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption]
+        china_owned_abroad: {O: [0, 500], reach: [0, 0], approval: 0, delay_m: 0}   # O: Chinese-owned anode plants abroad supplying KR cell makers [ours, D]; S1b (ii): untouched when tolerated [SPEC 1.2; C0_S1_tolerated precedent]
+      leakage: {plateau: [0.1, 0.5], third_bound: [100, 800], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.1-0.5 class ambiguous: qualified material, but transshipped product needs no requalification [ours, D]; bound [ours, D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}   # lowered RE schedule [ours, D: natural-graphite / Si anodes need cell requalification; no file source]
+      stocks:
+        transit_m: [0.25, 1]   # China-JP/KR/TW sea leg 1-6 days (Hakata port list; Maersk HP2) -> 0.25-1 month, one range per country in every state [B] (D378a)
+        front_load: [1.0, 1.0]   # known deadline 10 Jan 2027 [SPEC 1.5, grade C]
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}   # thinnest 0.5-1.2 m [L3C stock cover, B: BFP 0.83-1.08; FIRMS: tier-2/3 0.5-1.2 UNSUPPORTED, so lit value]
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}   # lean ~1 m [L3C, B]; widened to 0.8-1.5 [ours]
+          stocked: {weight: 0, cover_m: [6, 12]}   # well-stocked 6-12 m [L3C, Sprecher 2017; no named firm for this input, grade C/D]; weights 0.3/0.5/0.2 [SPEC 1.5 default, ours]; D397 (2): stocked 0.05 (JP magnets 0.15), rest to thin/lean pro rata
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        electrical_c27: {use_share: 1.0, value_per_unit: 6, cost_share: 0.08, tau: 0.3, va_month: 1987.0}   # domestic cell lines (LGES/SDI/SK On) in C27; tau 0.2-0.4 [ours, D]; VA:kr.c27 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        basic_metals_c24: {use_share: 0, value_per_unit: 1, cost_share: 0.005, tau: 0.02, va_month: 1902.8}   # tau 0.01-0.05 [ours, D]; VA:kr.c24 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+  NL:
+    magnets_DyTb_SmCo:   # O base: non-China HS 850511 imports 2,391 t/yr [EXP:NLD:850511, A-, Sep25-Aug26] = 199 t/mo at $34/kg (cheap: likely PRC-made magnets re-exported via EU hubs, reached by art 1(c) with no threshold [INS:MOFCOM-2025-61-1c, A]); x RE 0.3-0.8 [D] x Dy/Tb 0.4-0.8 [D] x PRC content 0.7-1.0 [D] -> 17-127 t/mo; NL imports include Rotterdam transit, so O overstates NL use: grade D
+      switching_nonchina: {spare_share: 0.073, t_half_m: [12, 12], t_full_m: [24, 24], cap_q: [0.023, 0.029, 0.036, 0.043, 0.05, 0.057, 0.066, 0.073]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [40000, 110000]   # D368c: JP import unit values $41-70/kg, US to about $110/kg (verify_d368, S2 customs); grade B
+      baseline_use: [114, 177]   # NL China-direct 2,534 t + non-China 2,391 t HS6 [EXP:NLD:850511, A-] x RE 0.3-0.8 x Dy/Tb 0.4-0.8; transit overstatement, D; CONSISTENCY: U0 set >= max China-origin O (engine draws O and U0 independently; O > U0 would force a total cut), grade D [D368e (2): RE share rescaled x0.88 / x0.52]
+      buyer_classes:
+        military: {O: [0.2, 2], reach: [0.8, 1], approval: [0, 0.05], delay_m: 0}   # O: NL defence users [ours, D]; reach 0.8-1.0 [ours, D: art 2/3 denial binds, enforcement abroad weak, RR:18-19]; a 0-0.05 [S4V:listed/military; S4D:squeezed military, B]; no delay
+        sector_targeted: {O: [2.64, 17.7], reach: [0.6, 1], approval: [0.1, 0.5], delay_m: [3, 12]}   # O: lithography / semi-equipment (art 4: tools for <=14 nm) [RR:20 A; volume ours, D]; reach 0.6-1.0 [S4D:squeezed sector-targeted reach, B]; a 0.1-0.5 [S4V:squeezed sector-targeted other controlled items (magnets, Ga), widened, B]; first approval 90/180/365 days -> 3-12 m [S4V, B; tail censored] [D368d (1): RE share 0.44-0.47 sourced; O rescaled low x0.88, high x0.52]
+        other_civilian: {O: [8.8, 56], reach: [0.3, 1], approval: [0.8, 0.95], delay_m: [1, 4]}   # O: remainder, D; reach 0.3-1.0 [S4V:re-export reach 0.3-1.0, judgement D; RR:34 B: indirect enforcement strong only for firms dependent on PRC supply]; a 0.80-0.95 [S4V:squeezed other civilian, B; S4D note: favoured (EU/KR) near high, C]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption] [D368d (1): RE share 0.44-0.47 sourced; O rescaled low x0.88, high x0.52]
+      leakage: {plateau: [0.05, 0.15], third_bound: [2, 30], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.05-0.15 specific / qualified [SPEC 1.2]; bound hub surplus 33-200 t/mo x NL/EU share 0.05-0.15 [D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0.05], m12: [0.1, 0.25], m24: [0.2, 0.5]}   # 0-0.05 at 6 m, 0.10-0.25 at 12 m, 0.2-0.5 long run [SPEC 1.4; L3C Sprecher 2017 Table 1, B for rare earths]
+      stocks:
+        transit_m: [0.5, 1.5]   # SPEC 1.5, B
+        front_load: [1.0, 1.0]   # known deadline [SPEC 1.5, C]
+        classes:
+          thin: {weight: 0.33333, cover_m: [0.5, 1.2]}   # European firms 2-5 weeks, German firms 5 weeks pre-2010 [L3C Sprecher, B]
+          lean: {weight: 0.66667, cover_m: [0.5, 1.5]}   # 1-3 m [ours, C: EU carmakers+suppliers 2-3 m, FIRMS FT/Tradium B; machinery users unknown]
+          stocked: {weight: 0, cover_m: [6, 12]}   # SPEC default [ours, D]; no NL named firm
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        machinery_c28: {use_share: 0.4, value_per_unit: 8, cost_share: 0.005, tau: 0.15, va_month: 1611.6}   # incl. lithography (art 4); tau 0.05-0.3 [ours, D]; VA:nl.c28 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        electrical_c27: {use_share: 0.25, value_per_unit: 4, cost_share: 0.05, tau: 0.2, va_month: 398.2}   # tau 0.1-0.3 [ours, D]; VA:nl.c27 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        motor_vehicles_c29: {use_share: 0.15, value_per_unit: 3, cost_share: 0.03, tau: 0.15, va_month: 324.8}   # tau 0.05-0.2 [ours, D]; no NL traction-motor line evidenced -> not critical; VA:nl.c29 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        electronics_c26: {use_share: 0.15, value_per_unit: 7, cost_share: 0.005, tau: 0.05, va_month: 569.8}   # incl. medical imaging; tau 0.02-0.1 [ours, D]; VA:nl.c26 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        other_transport_c30: {use_share: 0.05, value_per_unit: 10, cost_share: 0.005, tau: 0.1, va_month: 186.9}   # defence/ships; tau 0.05-0.2 [ours, D]; VA:nl.c30 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+  TW:
+    ann57_HoErTmEuYb:   # O: TW mirror imports from China 0.3 t (280530) + 382 t (284690) in 2025 [EXP:TWN mirror, B]; Ann. 57 share 0.01-0.05 [ours, D] -> 0.3-1.6 t/mo
+      switching_nonchina: {spare_share: 0, t_half_m: [9, 9], t_full_m: [18, 18], cap_q: [0, 0, 0, 0, 0, 0, 0, 0]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [12000, 120000]   # D368c: Ho/Er/Tm/Eu/Yb oxides, China basis (verify_d368); grade C/D
+      baseline_use: [1.7, 3]   # [ours, D]; CONSISTENCY: U0 set >= max China-origin O (engine draws O and U0 independently; O > U0 would force a total cut), grade D
+      buyer_classes:
+        other_civilian: {O: [0.3, 1.6], reach: [1, 1], approval: [0.55, 0.95], delay_m: [1, 4]}   # O: all, D; reach 1.0 by product scope: no concentration threshold, any content [INS:MOFCOM-GAC-2025-57, A]; a 0.55-0.95 [S4V:squeezed other civilian, B; TW standing not in S4, D]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption]
+      leakage: {plateau: [0.05, 0.15], third_bound: [0.05, 0.5], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.05-0.15 specific heavy-RE needing end-use paperwork [SPEC 1.2; L3]; bound [ours, D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}   # 0-0.05 at 6 m, 0.10-0.25 at 12 m, 0.2-0.5 long run [SPEC 1.4; L3C Sprecher 2017 Table 1, B for rare earths]
+      stocks:
+        transit_m: [0.25, 1]   # China-JP/KR/TW sea leg 1-6 days (Hakata port list; Maersk HP2) -> 0.25-1 month, one range per country in every state [B] (D378a)
+        front_load: [1.0, 1.0]   # known deadline 10 Jan 2027 [SPEC 1.5, grade C]
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}   # thinnest 0.5-1.2 m [L3C stock cover, B: BFP 0.83-1.08; FIRMS: tier-2/3 0.5-1.2 UNSUPPORTED, so lit value]
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}   # lean ~1 m [L3C, B]; widened to 0.8-1.5 [ours]
+          stocked: {weight: 0, cover_m: [6, 12]}   # well-stocked 6-12 m [L3C, Sprecher 2017; no named firm for this input, grade C/D]; weights 0.3/0.5/0.2 [SPEC 1.5 default, ours]; D397 (2): stocked 0.05 (JP magnets 0.15), rest to thin/lean pro rata
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        electronics_c26: {use_share: 0.7, value_per_unit: 7, cost_share: 0.002, tau: 0.01, va_month: 7684.0}   # LED/display phosphors; tau 0.005-0.02 [ours, D]; VA:tw.c26 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        electrical_c27: {use_share: 0.3, value_per_unit: 2, cost_share: 0.005, tau: 0.02, va_month: 493.5}   # lighting; tau 0.01-0.05 [ours, D]; VA:tw.c27 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+    diamond_powder_710510:   # O: TW mirror imports from China 7.6 t in 2025 [EXP:TWN mirror 710510, B] = 0.63 t/mo; D437-7b: fell back (Jan-Sep 2026 0.45 t/mo; Jan-Sep 2025 0.48), O base = the run-rate range [0.45, 0.48] t/mo, class split kept
+      switching_nonchina: {spare_share: 0, t_half_m: [3, 3], t_full_m: [9, 9], cap_q: [0, 0, 0, 0, 0, 0, 0, 0]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [300000, 692000]   # D368c: JP customs $298-383/kg, US $1,145/kg (verify_d368); grade B [D437-7b: high end = TW China-origin unit value $692/kg (China's export record to TW, 2025); low end $300 unchanged]
+      baseline_use: [1.1, 2]   # imports 13.1 t (2025) = 1.09 t/mo [EXP:TWN mirror, B] + domestic unknown [D]
+      buyer_classes:
+        sector_targeted: {O: [0.0143, 0.0762], reach: [0.6, 1], approval: [0.1, 0.5], delay_m: [3, 12]}   # O: [ours, D]; reach 0.6-1.0 [S4D:squeezed sector-targeted reach, B]; a 0.1-0.5 [S4V:squeezed sector-targeted other controlled items (magnets, Ga), widened, B]; first approval 90/180/365 days -> 3-12 m [S4V, B; tail censored]
+        other_civilian: {O: [0.286, 0.457], reach: [0.7, 1], approval: [0.55, 0.95], delay_m: [1, 4]}   # O: remainder; reach 0.7-1.0: Ann. 55 items within HS 7105.10 [INS:MOFCOM-GAC-2025-55 prints 71051020, A; share ours, C]; a 0.55-0.95 [S4V:squeezed other civilian, B; TW standing not in S4, D]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption]
+      leakage: {plateau: [0.3, 0.6], third_bound: [0.02, 0.2], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.3-0.6 generic material with a hub [SPEC 1.2 table]; hub not evidenced, grade D; bound [ours, D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}   # Sprecher RE schedule carried over [SPEC 1.4: grade D outside rare earths]
+      stocks:
+        transit_m: [0.25, 1]   # China-JP/KR/TW sea leg 1-6 days (Hakata port list; Maersk HP2) -> 0.25-1 month, one range per country in every state [B] (D378a)
+        front_load: [1.0, 1.0]   # known deadline 10 Jan 2027 [SPEC 1.5, grade C]
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}   # thinnest 0.5-1.2 m [L3C stock cover, B: BFP 0.83-1.08; FIRMS: tier-2/3 0.5-1.2 UNSUPPORTED, so lit value]
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}   # lean ~1 m [L3C, B]; widened to 0.8-1.5 [ours]
+          stocked: {weight: 0, cover_m: [6, 12]}   # well-stocked 6-12 m [L3C, Sprecher 2017; no named firm for this input, grade C/D]; weights 0.3/0.5/0.2 [SPEC 1.5 default, ours]; D397 (2): stocked 0.05 (JP magnets 0.15), rest to thin/lean pro rata
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        electronics_c26: {use_share: 0.6, value_per_unit: 10, cost_share: 0.001, tau: 0.4, va_month: 7684.0}   # wafer backgrinding/dicing; tau 0.2-0.6 [ours, D]; VA:tw.c26 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        machinery_c28: {use_share: 0.4, value_per_unit: 4, cost_share: 0.02, tau: 0.05, va_month: 889.7}   # tau 0.02-0.1 [ours, D]; VA:tw.c28 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)
+    ann58_anode_lfp:   # O: 380110 from China 13,062 t (2025) [EXP:TWN mirror, B] = 1,088 t/mo x anode share 0.1-0.4 [D] + 284290 from China 6,620 t [B] x HD-LFP: LFP share of HS 284290 0.2-0.8 [D] x above compaction/capacity threshold 0.2-0.7 [D] -> 130-745 t/mo [D-RS-A2-07c: the US / JP / KR LFP part now rests on China's CN8 28429040 record, see the O and baseline_use comments; TW unchanged]
+      switching_nonchina: {spare_share: 0, t_half_m: [9, 9], t_full_m: [18, 18], cap_q: [0, 0, 0, 0, 0, 0, 0, 0]}   # D398 / D398a: ledger cap (read only under --sens switching_nonchina)
+      price_usd_per_t: [1800, 8000]   # D368c: anode / LFP $1.8-8/kg (verify_d368); grade C
+      baseline_use: [800, 1500]   # 380110 world 15,970 t + 284290 world 8,114 t (2025) [EXP:TWN mirror, B] x anode/LFP shares; D; CONSISTENCY: U0 set >= max China-origin O (engine draws O and U0 independently; O > U0 would force a total cut), grade D
+      buyer_classes:
+        other_civilian: {O: [130, 745], reach: [1, 1], approval: [0.55, 0.95], delay_m: [1, 4]}   # O: D; reach: graphite anode no threshold [INS:MOFCOM-GAC-2025-58, A]; anode / LFP-HD shares are inside O; cells >=300 Wh/kg (most EV/ESS/UPS cells are below) and equipment not modelled; a 0.55-0.95 [S4V:squeezed other civilian, B; TW standing not in S4, D]; per-shipment delay 30/63/120 days -> 1-4 m [S4V, B; 63 = statutory ceiling, an assumption]
+      leakage: {plateau: [0.1, 0.5], third_bound: [20, 200], t_half_m: [1, 5], t_full_m: [3, 10]}   # plateau 0.1-0.5 class ambiguous: qualified material, but transshipped product needs no requalification [ours, D]; bound [ours, D]; ramp half 2-5 m, plateau 6-10 m [SPEC 1.2; L3C KSE clock, B]
+      substitution: {m6: [0, 0], m12: [0, 0], m24: [0, 0]}   # lowered RE schedule [ours, D: natural-graphite / Si anodes need cell requalification; no file source]
+      stocks:
+        transit_m: [0.25, 1]   # China-JP/KR/TW sea leg 1-6 days (Hakata port list; Maersk HP2) -> 0.25-1 month, one range per country in every state [B] (D378a)
+        front_load: [1.0, 1.0]   # known deadline 10 Jan 2027 [SPEC 1.5, grade C]
+        classes:
+          thin: {weight: 0.375, cover_m: [0.5, 1.2]}   # thinnest 0.5-1.2 m [L3C stock cover, B: BFP 0.83-1.08; FIRMS: tier-2/3 0.5-1.2 UNSUPPORTED, so lit value]
+          lean: {weight: 0.625, cover_m: [0.5, 1.5]}   # lean ~1 m [L3C, B]; widened to 0.8-1.5 [ours]
+          stocked: {weight: 0, cover_m: [6, 12]}   # well-stocked 6-12 m [L3C, Sprecher 2017; no named firm for this input, grade C/D]; weights 0.3/0.5/0.2 [SPEC 1.5 default, ours]; D397 (2): stocked 0.05 (JP magnets 0.15), rest to thin/lean pro rata
+      sigma: {m6: [0.2, 0.6], m12: [0.4, 1.3]}   # SPEC 2; L2C: BFP arm's-length 0.42-0.62; Carvalho 1.18, Peter-Ruane 0.52 [-0.03, 1.07]; B
+      propagation: [1.5, 2.0]   # SPEC 2: USGS-implied 1.76, Carvalho ~2x; labelled line
+      users:   # use_share, value_per_unit (ranking [ours, D]), cost_share (in the using lines), tau, va_month (USD mn/month) per comment
+        electrical_c27: {use_share: 0.8, value_per_unit: 6, cost_share: 0.08, tau: 0.1, va_month: 493.5}   # cells; tau 0.05-0.2 [ours, D]; VA:tw.c27 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        chemicals_c20: {use_share: 0.2, value_per_unit: 3, cost_share: 0.1, tau: 0.02, va_month: 1394.2}   # cathode makers; tau 0.01-0.05 [ours, D]; VA:tw.c20 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+        basic_metals_c24: {use_share: 0, value_per_unit: 1, cost_share: 0.005, tau: 0.02, va_month: 868.7}   # tau 0.01-0.05 [ours, D]; VA:tw.c24 = rc.go x rc.vago / 12 [retal_cost.csv, A]; use_share [ours, D]
+      # price_branch omitted: no USGS stage-2 basis for this input/country (see header)

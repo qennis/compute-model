@@ -1,0 +1,24 @@
+{
+ "source_id": "S-03cd914075",
+ "url": "https://www.linkedin.com/company/asml/people/?facetGeoRegion=102890883&keywords=application%20engineer",
+ "url_normalized": "https://www.linkedin.com/company/asml/people/?facetGeoRegion=102890883&keywords=application+engineer",
+ "retrieved_at": "2026-10-16T04:21:56Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fasml%2Fpeople%2F%3FfacetGeoRegion%3D102890883%26keywords%3Dapplication%2520engineer",
+ "redirects": [
+  "https://www.linkedin.com/company/asml/people/?facetGeoRegion=102890883&keywords=application%20engineer"
+ ],
+ "content_type": "text/html",
+ "bytes": 433291,
+ "sha256": "eae7e880dcc6cf7336c01bc85eec85fab556167dba8d79e8a18dd99eefc13763",
+ "payload": "raw/sources/S-03cd914075/payload.html",
+ "warc": "raw/sources/S-03cd914075/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "",
+ "wayback_timestamp": "",
+ "wayback_status": "",
+ "wayback_lookup": "ok",
+ "cdx_lookup": "ok, no capture with status 200"
+}

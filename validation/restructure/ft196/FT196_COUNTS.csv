@@ -1,0 +1,12 @@
+scope,measure,before,after
+CTS_INDEPENDENCE_px1..px3 lane files (125 rows),independent,45,51
+CTS_INDEPENDENCE_px1..px3 lane files (125 rows),cts_as_one_of_several,46,44
+CTS_INDEPENDENCE_px1..px3 lane files (125 rows),cts_only_no_primary_found,34,30
+grid.cts_dep.load_status (128 params: lanes over the coordinator's list),independent,45,51
+grid.cts_dep.load_status (128 params: lanes over the coordinator's list),cts_as_one_of_several,49,47
+grid.cts_dep.load_status (128 params: lanes over the coordinator's list),cts_only_no_primary_found,34,30
+grid.cts_dep.load_status,tagged params (cts_only or cts_sets_*),55,51
+"grid/GRID.csv at 3f0fb855 (279,940 rows), simulated",rows naming one of the 4 untagged params in cts_dependent_params,160622,0
+"grid/GRID.csv at 3f0fb855 (279,940 rows), simulated",rows whose cts_dependent flips,0,0
+"grid/GRID.csv at 3f0fb855 (279,940 rows), simulated",rows whose cts_swing_param or cts_own_central_param is one of the 4,0,0
+grid/GRID_CTS_PROBE.csv at 3f0fb855,probe rows for the 4 params (service.scanner.cover range 80; setup.p_central slice 80),160,0

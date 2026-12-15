@@ -1,0 +1,11 @@
+param_id,before,after,status,why
+west.optics_module.china_share,0.3|0.55|0.7,0.3|0.55|0.7,applied,keep (add evidence; flag F06)
+west.optics_module.resp_lag_q,1|6|12,1|6|12,applied,keep (add evidence)
+west.optics_parts.resp_lag_q,1|2|4,1|2|4,applied,re-base (judgement with evidence)
+west.ai_board.china_share,0.2|0.5|0.8,0.2|0.5|0.8,applied,re-base (judgement with A-grade evidence)
+west.ai_board.resp_lag_q,2|4|12,2|4|12,applied,re-base (judgement with evidence)
+west.ai_board.dc_share,0.6|0.8|0.95,0.6|0.8|0.95,applied,keep (add evidence)
+west.electronics.china_share,0.15|0.45|0.8,0.15|0.45|0.8,applied,keep (add evidence)
+west.chiller.china_share,0.02|0.07|0.2,0.02|0.07|0.2,applied,re-base (add A-grade evidence)
+west.inp.china_share,0.1|0.4|0.95,0.1|0.4|0.95,applied,keep (add evidence)
+west.gtpart.china_share,0.01|0.04|0.12,0.01|0.04|0.12,applied,flag (embodied share rising)

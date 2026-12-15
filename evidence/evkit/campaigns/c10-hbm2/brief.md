@@ -1,0 +1,11 @@
+# Campaign brief: HBM back end (c10-hbm2)
+
+Parameters chosen by `evkit targets --gap docs/gap_list.csv --exclude-block reallocation --cards-dir docs/evkit/cards` on the value of information of the current canonical run (p6-02e25a9d3a50, hill-climb round 3).
+
+### `hbm.growth_q`
+- current: 0 | 0.16 | 0.22 per quarter
+- grade C, method transformation; value of information 0.081 (measure: own); copula group -
+- definition: Used only with model.baseline_growth. Growth per quarter of the HBM chain's total capacity (yield, DRAM wafers moved to HBM, new lines: CXMT's HBM wafer starts), the same under a cut; under model.growth_basis total (default, FIX-050) the per-tool gain is this path over the baseline fleet's own growth (imports from hbm_*.M0_rel, domestic deliveries), never below 1; under per_tool (variant growth_per_tool, the rule before) it is a per-tool gain on top of the fleet's growth. 0 reproduces the model without it. Placeholder, wide. Leads (secondary, not independent: Epoch AI 'Huawei's roadmap to 2031', Sep 2026, citing SemiAnalysis): CXMT HBM wafer starts 30k/month 2026, 55k 2027, 100k 2028 = 0.16 a quarter; 10x to 18x end-2026 capacity by 2030 = 0.155-0.20. [phase 7, Q7 Q7-P27: range was 0|0.12|0.22]
+- current derivation: Adopted from the Q7 handoff (Q7-P27, research/Q7/model_handoff.md, section 4 (hbm.headroom, step multipliers, growth); Quinn's decision 10): on the SemiAnalysis path of CXMT's HBM wafer starts (Q7-A-094: 30k, 55k and 100k a month at end-2026, 2027 and 2028), (55/30)^(1/4) - 1 = 0.164 and (100/55)^(1/4) - 1 = 0.161 a quarter for 2027-28, points that assume government pressure; the 2026 step, 0.565, is a ramp from a small base before t = 0 and is not used; the central moves from 0.12 to 0.16, low and high kept (the proposal, not the handoff's alternative of keeping 0.12 with a note); grade C. Values in the phase-6 canonical run: 0|0.12|0.22. Range rule (phase 8, question 1, CONVENTIONS.md section 2): unchanged: the handoff's range already holds the prior range at the ends that take the union; values 0 | 0.16 | 0.22. Evkit campaign c7-hbmgrowth (2026-10-23, D-HC-18): three independent produ
+- evidence rows now: Q7-P27
+- definition card: none (write the definition from the parameter note and the model code; the verifier sees the card if one exists)

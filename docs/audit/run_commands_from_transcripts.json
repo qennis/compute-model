@@ -1,0 +1,347 @@
+{
+ "20261009-231714": [
+  ".venv/bin/python -m model.run --steps audit 2",
+  "2026-10-10T03:17:12.356Z",
+  "43544470"
+ ],
+ "20261009-231753": [
+  "python -m model.run --config configs/ymtc.yaml --no-sensitivity\", \"# Run: python -m model.run --config configs/ymtc.yaml --steps central,ensemble\")",
+  "2026-10-10T03:17:35.459Z",
+  "43544470"
+ ],
+ "20261009-232301": [
+  ".venv/bin/python -m model.run --steps audit",
+  "2026-10-10T03:22:44.477Z",
+  "43544470"
+ ],
+ "20261009-232716": [
+  ".venv/bin/python -m model.run --steps audit",
+  "2026-10-10T03:26:59.865Z",
+  "43544470"
+ ],
+ "20261009-233157": [
+  "python -m model.run --steps maps): the outcome over the whole range of two parameters,",
+  "2026-10-10T03:31:53.510Z",
+  "43544470"
+ ],
+ "20261010-000059": [
+  ".venv/bin/python -m model.run --steps audit",
+  "2026-10-10T04:00:41.138Z",
+  "43544470"
+ ],
+ "20261010-000727": [
+  ".venv/bin/python -m model.run --steps ensemble",
+  "2026-10-10T04:07:25.507Z",
+  "43544470"
+ ],
+ "20261010-000749": [
+  ".venv/bin/python -m model.run --steps ensemble",
+  "2026-10-10T04:07:25.507Z",
+  "43544470"
+ ],
+ "20261010-002125": [
+  "S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; grep -v \"Warning\\|names = list\" $S/r3_min.log | tail -34 | cut -c1-250; tail -6 $S/ymtc_min_default.l",
+  "2026-10-10T04:22:29.051Z",
+  "43544470"
+ ],
+ "20261010-002258": [
+  "S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; grep -v \"Warning\\|names = list\" $S/r3_min.log | cut -c1-420",
+  "2026-10-10T04:29:31.745Z",
+  "43544470"
+ ],
+ "20261010-004816": [
+  ".venv/bin/python -m model.run --config configs/ymtc.yaml --steps central --set stochastic.draws=10",
+  "2026-10-10T04:48:15.253Z",
+  "43544470"
+ ],
+ "20261010-004051": [
+  "S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; n=0; until [ -f $S/chain.done ] || [ $n -ge 60 ]; do sleep 5; n=$((n+1)); done; ls $S | grep -E \"\\.lo",
+  "2026-10-10T04:58:08.112Z",
+  "43544470"
+ ],
+ "20261010-010154": [
+  ".venv/bin/python -m model.run --steps robustness --set \"robustness.bottleneck_modes=[min]\" --set \"robustness.specs=[default, kappa_as_spec, storage_as_spec, repair_as_spec, service_as_spec, spec_v1, subtier]\" 2",
+  "2026-10-10T05:01:51.964Z",
+  "43544470"
+ ],
+ "20261010-010300": [
+  ".venv/bin/python -m model.run --steps robustness --set stochastic.distribution=triangular 2",
+  "2026-10-10T05:02:58.860Z",
+  "43544470"
+ ],
+ "20261010-010430": [
+  ".venv/bin/python -m model.run --steps robustness --set stochastic.distribution=triangular 2",
+  "2026-10-10T05:02:58.860Z",
+  "43544470"
+ ],
+ "20261010-012046": [
+  ".venv/bin/python -m model.run --steps central,ensemble,morris,sobol,maps 2",
+  "2026-10-10T05:20:44.724Z",
+  "43544470"
+ ],
+ "20261010-140652": [
+  "python -m model.run --config configs/ymtc.yaml --steps central 2",
+  "2026-10-10T18:06:17.201Z",
+  "43544470"
+ ],
+ "20261010-144155": [
+  "python -m model.run --config configs/toy.yaml --steps central --variant west_hardware 2",
+  "2026-10-10T18:41:20.846Z",
+  "43544470"
+ ],
+ "20261010-144257": [
+  "python -m model.run --config configs/toy.yaml --steps central --variant west_hardware 2",
+  "2026-10-10T18:42:10.633Z",
+  "43544470"
+ ],
+ "20261010-144357": [
+  "python -m model.run --config configs/toy.yaml --steps central --variant west_hardware 2",
+  "2026-10-10T18:43:11.464Z",
+  "43544470"
+ ],
+ "20261011-151722": [
+  ".venv/bin/python -m model.run --config configs/toy.yaml --steps ensemble,robustness --set stochastic.draws=300 --set morris.workers=3`. Steps: central, ensemble, robustness, audit, morris, sobol (needs morris), stress (needs morris). Named variants: `--variant NAME`",
+  "2026-10-11T19:18:04.546Z",
+  "43544470"
+ ],
+ "20261011-153217": [
+  "git add -A && git commit -q -m \"SOURCING_LEADS: evidence from the eight research passes  Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com> Claude-Session: https://claude.ai/code/ses",
+  "2026-10-11T19:44:19.787Z",
+  "43544470"
+ ],
+ "20261011-161003": [
+  "S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; grep -v \"Warning\\|names = list\" $S/snap/state1/log.txt | cut -c1-170 | head -40; date",
+  "2026-10-11T20:40:07.637Z",
+  "43544470"
+ ],
+ "20261011-165446": [
+  "cat >> RUNLOG.md <<'E'  ### Debate 7: shape of the service loss (both agents reached the same answer in round 1) - **A (was default):** once a group's tool lever is cut, all its Western tools fade to ",
+  "2026-10-11T21:29:14.693Z",
+  "43544470"
+ ],
+ "20261011-184317": [
+  "S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; grep -v \"Warning\\|names = list\" $S/snap/state3/log.txt | cut -c1-150 | sed -n 1,16p; grep -n \"^Sobol\"",
+  "2026-10-11T23:15:26.105Z",
+  "43544470"
+ ],
+ "20261012-211902": [
+  ".venv/bin/python -m model.run --config configs/toy.yaml --steps p2 --set stochastic.draws=200 --set phase2.attribution_draws=40)",
+  "2026-10-13T01:19:00.377Z",
+  "43544470"
+ ],
+ "20261012-213244": [
+  "S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; until grep -q \"^exit\" $S/p2b.log 2>/dev/null; do sleep 10; done; cat $S/tests_p2.log; grep -v \"Warnin",
+  "2026-10-13T01:28:43.769Z",
+  "43544470"
+ ],
+ "20261012-213440": [
+  "S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; grep -v \"Warning\\|names = list\\|fnb._ureduce\" $S/p2c.log | cut -c1-200 | head -30; ls /Users/q/Projec",
+  "2026-10-13T01:35:56.546Z",
+  "43544470"
+ ],
+ "20261012-224416": [
+  ".venv/bin/python -m model.run --config configs/toy.yaml --steps p2,audit",
+  "2026-10-13T02:44:15.137Z",
+  "43544470"
+ ],
+ "20261013-104756": [
+  "S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; head -50 $S/p3a.log; tail -3 $S/tests1.log; ls -d runs/2026101[3]*; cat runs/20261013-104619/config.y",
+  "2026-10-13T14:49:24.648Z",
+  "43544470"
+ ],
+ "20261013-110017": [
+  "S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; date; tail -2 $S/p3b.log | cut -c1-300; ls runs | tail -2",
+  "2026-10-13T15:01:12.474Z",
+  "43544470"
+ ],
+ "20261013-110621": [
+  "S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; until grep -q \"power ever binds\\|Traceback\" $S/p3c.log; do sleep 20; done; date; grep -n \"Traceback\" ",
+  "2026-10-13T15:06:28.805Z",
+  "43544470"
+ ],
+ "20261013-235953": [
+  ".venv/bin/python -m model.run --steps p4 --set stochastic.draws=60 2",
+  "2026-10-14T03:59:51.940Z",
+  "43544470"
+ ],
+ "20261014-000201": [
+  ".venv/bin/python -m model.run --config configs/smic.yaml --steps central,ensemble 2",
+  "2026-10-14T04:01:59.987Z",
+  "43544470"
+ ],
+ "20261014-002104": [
+  ".venv/bin/python -m model.run --steps audit,p4,p4robust,p4sens",
+  "2026-10-14T04:21:02.394Z",
+  "43544470"
+ ],
+ "20261014-012535": [
+  "cat /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/tasks/bui8ewyof.output; head -1 /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210",
+  "2026-10-14T05:56:16.512Z",
+  "43544470"
+ ],
+ "20261015-000234": [
+  ".venv/bin/python -m model.run --steps audit,p5,p5robust,p5sens",
+  "2026-10-15T04:02:32.359Z",
+  "43544470"
+ ],
+ "20261015-020638": [
+  ".venv/bin/python -m model.run --steps p5 --set 'stochastic.split=[]' --set 'stochastic.triangular=[\"svc.*.dev\",\"svc.severity.*\"]'",
+  "2026-10-15T06:06:36.911Z",
+  "43544470"
+ ],
+ "20261015-162419": [
+  ".venv/bin/python -m model.run --steps audit,p6,p6robust,p6sens",
+  "2026-10-15T20:24:17.668Z",
+  "43544470"
+ ],
+ "20261011-160421": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/growth/B && diff -ruN -x runs -x __pycache__ -x .pytest_cache orig/ repo/ > ../B.patch; wc -l",
+  "2026-10-11T20:07:18.314Z",
+  "43544470"
+ ],
+ "20261011-185056": [
+  ".venv/bin/python -m model.run --config configs/ymtc.yaml --steps central,ensemble --set stochastic.draws=30 --set morris.workers=3 2",
+  "2026-10-11T22:50:54.294Z",
+  "43544470"
+ ],
+ "20261011-185351": [
+  "python -m model.run --config configs/lightsrc.yaml --steps central,ensemble",
+  "2026-10-11T22:53:48.756Z",
+  "43544470"
+ ],
+ "20261011-185358": [
+  "python -m model.run --config configs/lightsrc.yaml --steps central,ensemble",
+  "2026-10-11T22:53:48.756Z",
+  "43544470"
+ ],
+ "20261011-152345": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/softgroup/B && ls; ls repo/runs 2>/dev/null; cat runs_index.txt 2>/dev/null; tail -3 log_*.tx",
+  "2026-10-11T19:25:53.509Z",
+  "43544470"
+ ],
+ "20261011-214707": [
+  "S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; W=$S/debates/stack/A/repo; cd $W; until grep -q . out/run_Bmax.log 2>/dev/null && ! pgrep -f \"model.r",
+  "2026-10-12T01:52:09.508Z",
+  "43544470"
+ ],
+ "20261011-214836": [
+  "S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; W=$S/debates/stack/A/repo; cd $W; until grep -q . out/run_Bmax.log 2>/dev/null && ! pgrep -f \"model.r",
+  "2026-10-12T01:52:09.508Z",
+  "43544470"
+ ],
+ "20261011-214954": [
+  "S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; W=$S/debates/stack/A/repo; cd $W; until grep -q . out/run_Bmax.log 2>/dev/null && ! pgrep -f \"model.r",
+  "2026-10-12T01:52:09.508Z",
+  "43544470"
+ ],
+ "20261011-222028": [
+  "S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; cd $S/debates/stack/A/r2/repo; P=/Users/q/Projects/MATCH/.venv/bin/python; ($P -m pytest -q > out/pyt",
+  "2026-10-12T02:20:26.591Z",
+  "43544470"
+ ],
+ "20261011-184747": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/research; wc -l west_electronics.md west_sites.md; grep -n -i \"outbid\\|allocat\\|priorit\\|prepay\\|dc_s",
+  "2026-10-11T22:47:51.936Z",
+  "43544470"
+ ],
+ "20261011-185238": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/outbid/A; /Users/q/Projects/MATCH/.venv/bin/python an.py repo/runs/20261011-185238; grep -n \"",
+  "2026-10-11T22:54:53.245Z",
+  "43544470"
+ ],
+ "20261011-185342": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/outbid/B/repo; P=/Users/q/Projects/MATCH/.venv/bin/python $P -m model.run --config configs/to",
+  "2026-10-11T22:53:34.419Z",
+  "43544470"
+ ],
+ "20261011-185516": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/outbid/B/repo; P=/Users/q/Projects/MATCH/.venv/bin/python $P -m model.run --config configs/to",
+  "2026-10-11T22:53:34.419Z",
+  "43544470"
+ ],
+ "20261011-190152": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/outbid/B; P=/Users/q/Projects/MATCH/.venv/bin/python A=\"--config configs/toy.yaml --steps rob",
+  "2026-10-11T23:01:50.506Z",
+  "43544470"
+ ],
+ "20261011-190206": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/outbid/B; P=/Users/q/Projects/MATCH/.venv/bin/python A=\"--config configs/toy.yaml --steps rob",
+  "2026-10-11T23:01:50.506Z",
+  "43544470"
+ ],
+ "20261011-190227": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/outbid/B; P=/Users/q/Projects/MATCH/.venv/bin/python A=\"--config configs/toy.yaml --steps rob",
+  "2026-10-11T23:01:50.506Z",
+  "43544470"
+ ],
+ "20261011-190825": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/outbid/B; P=/Users/q/Projects/MATCH/.venv/bin/python $P - <<'EOF' f=\"repo/model/west.py\"; s=o",
+  "2026-10-11T23:08:23.490Z",
+  "43544470"
+ ],
+ "20261011-191115": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/outbid/B; P=/Users/q/Projects/MATCH/.venv/bin/python $P - <<'EOF' f=\"repo/model/west.py\"; s=o",
+  "2026-10-11T23:11:13.660Z",
+  "43544470"
+ ],
+ "20261011-191546": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/outbid/B/repo; P=/Users/q/Projects/MATCH/.venv/bin/python mkdir -p ../params_75; cp ../params",
+  "2026-10-11T23:15:44.830Z",
+  "43544470"
+ ],
+ "20261011-191630": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/outbid/B/repo; P=/Users/q/Projects/MATCH/.venv/bin/python mkdir -p ../params_75; cp ../params",
+  "2026-10-11T23:15:44.830Z",
+  "43544470"
+ ],
+ "20261012-014250": [
+  ".venv/bin/python -m model.run --config configs/toy.yaml --steps robustness --set stochastic.draws=1000 --set morris.workers=3 --set 'robustness.specs=[default]' --set 'robustness.bottleneck_modes=[min]'",
+  "2026-10-12T05:42:48.210Z",
+  "43544470"
+ ],
+ "20261011-180752": [
+  "W=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/idle/A; cd $W; /Users/q/Projects/MATCH/.venv/bin/python - <<'EOF' import pickle, numpy as np f",
+  "2026-10-11T22:12:39.217Z",
+  "43544470"
+ ],
+ "20261011-173107": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/factor2/A && cat > cmp.py <<'E' import pandas as pd, numpy as np, glob, sys pd.set_option('di",
+  "2026-10-11T21:31:26.984Z",
+  "43544470"
+ ],
+ "20261011-201039": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/vendor/B/repo && grep -n '\\[\"parts\"\\]\\|\"parts\"' model/*.py tests/*.py | cut -c1-200; grep -n ",
+  "2026-10-12T00:12:24.968Z",
+  "43544470"
+ ],
+ "20261012-002220": [
+  "W=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/phase/B; PY=/Users/q/Projects/MATCH/.venv/bin/python; cd $W/repo && rm -rf runs && for v in de",
+  "2026-10-12T04:22:19.287Z",
+  "43544470"
+ ],
+ "20261012-002252": [
+  "W=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/phase/B; PY=/Users/q/Projects/MATCH/.venv/bin/python; cd $W/repo && rm -rf runs && for v in de",
+  "2026-10-12T04:22:19.287Z",
+  "43544470"
+ ],
+ "20261011-201452": [
+  "W=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/ownnet/A; tail -5 $W/rob.log; ls $W/repo/runs 2>/dev/null",
+  "2026-10-12T00:15:04.591Z",
+  "43544470"
+ ],
+ "20261011-155005": [
+  "W=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/leak/B; cd $W; tail -c 600 sobol_A.log; ls repo/runs; ls repo/runs/* | tail -20",
+  "2026-10-11T19:55:42.934Z",
+  "43544470"
+ ],
+ "20261011-224202": [
+  "cd /private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad/debates/precut/B; cat > drive.py <<'E' \"\"\"Fixed-share experiments on the model's own 300 draws (seed ",
+  "2026-10-12T02:42:41.752Z",
+  "43544470"
+ ],
+ "20261010-005855": [
+  "grep -n \"tool_lever\\|\\.lever\" params/*.csv | cut -c1-200; S=/private/tmp/claude-501/-Users-q-Projects-MATCH/43544470-ca20-4d43-a359-2d5b210f8d7c/scratchpad; grep -ln -i ymtc $S/*.py $S/*.sh 2>/dev/nul",
+  "2026-10-11T20:46:23.941Z",
+  "43544470"
+ ]
+}

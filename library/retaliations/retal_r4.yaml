@@ -1,0 +1,26 @@
+# Months model (configs/toy.yaml phase2 / phase4-6 R4): the sustained broad cutoff, a stress test never in the headline (D083). Every
+# input at depth 1.0 and cascade 1.0, written as the config's literals (input identity, D-RS-A2-02; used by the C2 grid cells).
+id: retal_r4
+kind: retaliation
+label: "sustained broad cutoff (stress test)"
+status: example
+sources: [D083, D-RS-A2-01]
+field_sources:
+  hits.west: D083
+hits:
+  west:
+    transformer: 1.0
+    goes: 1.0
+    dy_magnet: 1.0
+    battery: 1.0
+    electronics: 1.0
+    pv: 1.0
+    inp: 1.0
+    gallium: 1.0
+    germanium: 1.0
+    faraday: 1.0
+    tungsten: 1.0
+    nd_magnet: 1.0
+    hf: 1.0
+    optics_module: 1.0
+    cascade: 1.0

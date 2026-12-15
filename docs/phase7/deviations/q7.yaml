@@ -1,0 +1,86 @@
+# Phase 7, block Q7 (research/Q7/model_handoff.md; proposals evidence/proposals/Q7.yaml): the structural changes, for the main session
+# to merge into analysis_plan/deviations.yaml. Each was written before any ensemble was run on it (no prior).
+- id: P7-Q7-01
+  type: new
+  date: '2026-10-16'
+  change: >-
+    Korean and Singaporean levers on the HBM bonders at covered facilities, after the ally trigger. Under hbm_vendors b21 the die-bonding
+    group's vendor shares gain KR (new row hbm.bond.share_kr, 0.1 | 0.4 | 0.85: Hanmi-class bonders) and SG (new row hbm.bond.share_sgnl,
+    0.05 | 0.25 | 0.5: ASMPT and Besi), which until now sat in the group's uncut remainder. The phase-6 mirror M, and every scenario based on
+    it, cuts KR and SG as it cuts NL and JP: lever 1, certification lags ally.cert_q.KR and ally.cert_q.SG (new rows, copies of ally.cert_q),
+    leakage ally.leakage.KR (new row, 0.45 | 0.7 | 0.9) for both, the same decay (ally.leakage.decay_q), deadline (scenario.waiver_q) and
+    imposition (scenario.waiver_q + scenario.impose_lag_q) keys, and no imposed-extra leakage. The bond head part follows the KR and SG
+    bonders onto their levers (follow_kr_sg); the rest of the group keeps its own part supply, uncut as before. The three ally rows join
+    the ally copula group (stochastic.common.ally, up), as NL's and JP's rows are. The scenario keys are marked (hbm_kr_sg: true) and are
+    dropped by china.simulate without the flag or under hbm_vendors lever, where the bonders' single lever is KR and stays never cut.
+  reason: >-
+    Quinn's decision 10 adopts the Q7 handoff, whose section 3 proposes KR and SG levers that act only at covered facilities with their
+    timing set by the ally trigger (section 0.1), turning hbm_bond from never cut into cut after the trigger. Readings taken (closest to the
+    text; listed as questions): the handoff's 'SG/NL (ASMPT, Besi; lever follows exporting site)' share is put wholly on SG, since it adds
+    KR and SG levers only; SG reads ally.leakage.KR, since the handoff proposes no SG row and its reason for the KR value (no B17 precedent
+    for enforcing the EAR extraterritorially against non-US firms) holds for Singapore; no imposed-extra row exists or is proposed for KR or
+    SG, and the KR value already describes enforcement against non-US firms, so none is read; 'the same form as NL and JP' is a copy of
+    their shared row, ally.cert_q; the bond head follows only the KR and SG bonders (with both shares at 0 the model is the phase-6 one
+    exactly; following every vendor would also cut the US and JP bonders' heads, which the handoff does not propose); only M carries the
+    keys (the fold scenarios' certification slip, fold.cert_extra_q, and phase 4's fold relief_levers are not extended to KR and SG);
+    a scenario without the mark (the diagnostic A3+KR) keeps its KR key's old meaning. The model's HBM groups are China's HBM lines
+    (Q7's counts), which section 0.1 places at covered facilities, so the levers act on each lever's whole share of the group.
+  results_seen_first: 'no'
+  flag_or_variant: '`hbm_kr_sg: true` (china.groups.hbm_bond.vendors_kr_sg, china.parts bond_head follow_kr_sg, phase6.allied.M keys marked
+    hbm_kr_sg); variant `hbm_kr_sg_off`; old setting also in `chain7_phase6`'
+  evidence: 'Q7-P01, Q7-P22, Q7-P09, Q7-P11, Q7-P23, Q7-P24, Q7-P25; research/Q7/model_handoff.md sections 0.1, 2 and 3'
+- id: P7-Q7-02
+  type: new
+  date: '2026-10-16'
+  change: >-
+    Current controls on the HBM back end in two cases. chain (default, unchanged): the handoff's case (b), the FN5/advanced-node sub-case,
+    with hbm.pre_cut.<lever> on every HBM group as in phase 6 (now hbm.pre_cut.US 0.3 | 0.7 | 1.0 and 0 for JP, KR, SG and NL). none (new
+    variant hbm_backend_uncut): case (a), no US content and no knowledge, where the bonders and thinners (china.uncut_today) have no share
+    already cut today, for service, parts and tools alike; the other groups unchanged.
+  reason: >-
+    The handoff (section 0.2, grade C, ambiguous) says not to hard-code hbm_bond and hbm_thin as uncut and to use two cases; case (b) is
+    'consistent with section 7's hbm.pre_cut.US', so it stays the default and case (a) is the variant.
+  results_seen_first: 'no'
+  flag_or_variant: '`hbm_backend_pre_cut: chain` (default); variant `hbm_backend_uncut` (`hbm_backend_pre_cut: none`)'
+  evidence: 'Q7-P02, Q7-P58 to Q7-P62; research/Q7/model_handoff.md sections 0.2 and 7'
+- id: P7-Q7-03
+  type: new
+  date: '2026-10-16'
+  change: >-
+    node_x is no longer read for the HBM process tables (tsv, bond, hbm_other: TSV etch, bonders, deposition, thinning, metrology): the
+    rest of each HBM group's fleet drifts as its AI subfleet does (node_x 1). Etch (and the coater/developer group, which uses the etch
+    table) keeps its node_x rows. The rows svc.tsv.profile.node_x, svc.bond.alignment.node_x and svc.hbm_other.process.node_x stay, read
+    only under the variant.
+  reason: >-
+    TOY_MODEL_PHASE7.md B.2: use Q7's evidence to replace node_x for the process tools (phase 6's open deviation, kept for them by R1
+    because Q2's curves are lithographic). Q7's tool counts are of China's HBM lines (N = W x r on China's HBM wafer starts: Tongfu's HBM
+    line, Q7-A-001..009, and the wafer-start path, Q7-A-094; research/Q7/tools_by_fab_step.csv 'CN_ALL (HBM lines)'), so the rest of each HBM
+    group runs the same HBM process, not a mature node. For etch neither Q7's nor Q3's evidence says anything on process tolerance at
+    mature against advanced nodes, so its rows stay (a question for Quinn).
+  results_seen_first: 'no'
+  flag_or_variant: '`process_node_x: q7` (china.same_process); variant `process_node_x_rows`; old setting also in `chain7_phase6`'
+  evidence: 'Q7-A-001 to Q7-A-009, Q7-A-094, Q7-P03 to Q7-P07; research/Q7/model_handoff.md section 1; TOY_MODEL_PHASE7.md B.2'
+- id: P7-Q7-04
+  type: new
+  date: '2026-10-16'
+  change: >-
+    The HBM groups' tools are counted fractionally (no whole-tool floor on their part alternatives); the logic groups keep their floors
+    (integer_tools true). With the handoff's tool counts (a few tools in some HBM groups, each group split into vendor sub-fleets whose
+    part alternatives were each floored to whole tools) the floor took Western tools out of the baseline by construction: at the centrals
+    20% of hbm_tsv's (5 tools), 12.5% of hbm_depo's (8) and 4% of hbm_bond's (25; 0% without hbm_kr_sg) at t = 0; at the low ends 50%, 33%
+    and 17%; up to 61%, 46% and 26% across 40 draws; at most 2% with the phase-6 placeholders of 100. Every part slot was filled, so this
+    was the floor alone. Three existing invariant tests failed on it: the starting chip stock was up to 45% above N_Z0_quarters times t=0
+    output (the stock is sized on the whole fleet), and a scenario's AI subfleet passed its baseline HBM throughput (hbm_tsv, about 1% in
+    quarter 12 at the centrals, since a scenario's domestic replacements are not floored). Fractional HBM tools: every HBM group fully up
+    at baseline, the stock within 0.2%, the AI subfleet never above its baseline. Verification: tests/test_model.py's
+    test_memory_tiers_soften_an_hbm_shortfall_and_nest checks the tiers' gain at quarter 0 (where the HBM chain binds by construction)
+    in place of quarter 8, where the chain stops binding once its tools are fractional (and by quarter 7 with hbm.growth_q at 0.16).
+  reason: >-
+    The block's instructions expected the floors to bite at a few tools and asked for a test that the baseline stays up; it did not, and
+    the model's own t=0 calibration broke. configs/smic.yaml already counts its ten-scanner fleet fractionally for this reason ('whole-tool
+    floors would dominate'). The change is confined to the HBM chain, so the logic chain (390 scanners and coater/developers, 1000 etch
+    tools) is unchanged. Not asked for by the block's instructions: a question for the main session and Quinn (the old rule is the variant;
+    integer_tools false everywhere is the other option, under 1% on the logic groups).
+  results_seen_first: 'no'
+  flag_or_variant: '`hbm_whole_tools: false`; variant `hbm_whole_tools`; old setting also in `chain7_phase6`'
+  evidence: 'Q7-P03 to Q7-P07 (the counts); research/Q7/model_handoff.md section 1; configs/smic.yaml (integer_tools false)'

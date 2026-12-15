@@ -1,0 +1,14 @@
+# Test fixture: the truce collapse eased if the executive folds (configs/toy.yaml phase4 TCf): inheritance plus override.
+id: retal_tcf
+kind: retaliation
+label: "Truce collapse, eased if the executive folds (fold)"
+status: stub
+base: retal_tc
+sources: [D-HC-50]
+hits:
+  west:
+    end_q: fold.q
+    relief: fold.retal_relief
+    relief_u: fold.u
+    relief_prob: fold.prob
+    battery: null

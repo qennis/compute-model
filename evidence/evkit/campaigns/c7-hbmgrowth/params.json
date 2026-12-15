@@ -1,0 +1,8 @@
+{
+ "hbm.growth_q": {"definition": "Growth per quarter of China's HBM chain's total capacity (HBM wafer starts or stacks a month; yield, DRAM wafers moved to HBM, new lines), compound, used as G(t)=(1+g)^t from t=0 (2026); 0 | 0.16 | 0.22 per quarter.",
+   "keywords": ["CXMT.{0,80}HBM", "长鑫.{0,40}HBM", "HBM.{0,60}(wafer|wspm|kwpm|万片|片/月)", "HBM.{0,40}capacity", "HBM.{0,30}产能", "TSV.{0,40}capacity", "通富.{0,40}HBM", "XMC.{0,40}HBM|武汉新芯.{0,40}HBM", "HBM3E?.{0,40}(ramp|mass production|量产)"]},
+ "hbm.bond.share_us": {"definition": "Share of the die-bonding group's installed tools at Chinese HBM lines made by US vendors (cut by the US lever): K&S and other US-listed vendors, against Hanmi, ASMPT, Hanwha, SEMES, Shinkawa, Besi, domestic.",
+   "keywords": ["Kulicke|K&S|APAMA", "Hanmi|한미반도체", "ASMPT|ASM Pacific", "Besi", "TC.?bonder|thermo.?compression|热压键合", "Shinkawa|新川", "84864029"]},
+ "mem.alt_inference_value": {"definition": "Value in inference of an AI chip carrying conventional capacity-tier memory (LPDDR, GDDR, DDR) instead of HBM, as a share of the HBM variant's value; 0.3 | 0.6 | 0.85.",
+   "keywords": ["LPDDR.{0,60}(inference|推理)", "GDDR.{0,60}inference", "(prefill|decode).{0,60}(LPDDR|GDDR|HBM)", "Rubin CPX", "without HBM|无HBM|非HBM", "memory bandwidth.{0,60}inference"]}
+}

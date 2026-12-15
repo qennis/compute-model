@@ -1,0 +1,19 @@
+{
+ "decision": "D-RS-A10PAIR-01",
+ "git_head": "582a4032",
+ "run_id": "a10pair seeds 1,2,3,4,5 n 10000 (scripts 582a4032, R0, China only, static China)",
+ "n": 10000,
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "checks": {
+  "capped 2028 vs reference GRID": 1.2437892275137877e-16,
+  "capped 2030 vs reference GRID": 0.0
+ },
+ "default_service_mode": "decay",
+ "seconds": 12
+}

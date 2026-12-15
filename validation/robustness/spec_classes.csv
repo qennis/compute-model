@@ -1,0 +1,173 @@
+spec,class,deviation,source,quote,basis,reason
+default,live,,,,,the default model
+p_low,live,D125,,,,no deviation or comment calls it a replaced rule
+p_high,live,D125,,,,no deviation or comment calls it a replaced rule
+gate_fails,live,D121,,,,no deviation or comment calls it a replaced rule
+smic_op_litho,live,D126,,,,no deviation or comment calls it a replaced rule
+drift_common_factor,live,D124,,,,no deviation or comment calls it a replaced rule
+no_coupling,live,D124,,,,no deviation or comment calls it a replaced rule
+setup_static,live,D125,,,,no deviation or comment calls it a replaced rule
+node_x,live,D122,,,,no deviation or comment calls it a replaced rule
+curve_n3,live,D126,,,,no deviation or comment calls it a replaced rule
+rest_n16,live,D126,,,,no deviation or comment calls it a replaced rule
+overlay_linear,live,D126,,,,no deviation or comment calls it a replaced rule
+late_cert_lagged,live,D134,,,,no deviation or comment calls it a replaced rule
+no_rest_headroom,live,D133,,,,no deviation or comment calls it a replaced rule
+hbm_lever,superseded on evidence,D132,configs/toy.yaml variants comment,"decision 7 undone: each HBM group on its single tool lever, B15's donor reach",grade C,replaced on evidence: D132 cites grade C (rules 1 and 3)
+phase5,live,D124,,,,no deviation or comment calls it a replaced rule
+ai_inflow_fleet,live,D119,,,,no deviation or comment calls it a replaced rule
+phase3,live,D107,,,,no deviation or comment calls it a replaced rule
+fleet_whole,live,D107,,,,no deviation or comment calls it a replaced rule
+fade_single,live,D106,,,,no deviation or comment calls it a replaced rule
+licensed_ration,live,D102,,,,no deviation or comment calls it a replaced rule
+licensed_fill,live,D102,,,,no deviation or comment calls it a replaced rule
+no_surge,live,D253,,,,no deviation or comment calls it a replaced rule
+no_pullforward,live,D253,,,,no deviation or comment calls it a replaced rule
+idle_tools,live,D141,,,,no deviation or comment calls it a replaced rule
+service_local,live,D362,,,,no deviation or comment calls it a replaced rule
+mechanisms_all,live,D202,,,,no deviation or comment calls it a replaced rule
+spec_v1,superseded on judgement,D003,D003 flag_or_variant,"`model.service_mode: decay` (spec: none); old rule in variants `service_as_spec`, `spec_v1`",,"replaced on judgement: D003 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+japan_items_p2,live,D099,,,,no deviation or comment calls it a replaced rule
+power_stock,live,D089,,,,no deviation or comment calls it a replaced rule
+west_p2,live,D095,,,,no deviation or comment calls it a replaced rule
+west_slack,live,D095,,,,no deviation or comment calls it a replaced rule
+memory_hbm_only,superseded on judgement,,configs/toy.yaml variants comment,phase 2: the HBM chain alone as a hard limit (the rule before),,replaced on judgement: no deviation records the replacement (rules 1 and 3)
+eta_stock,superseded on judgement,D076,D076 flag_or_variant,"eta_stock (old rule, robustness set)",,"replaced on judgement: D076 cites no handoff, FIX entry, D-HC decision or evidence row (settled by a debate) (rules 1 and 3)"
+no_growth,live,D044,,,,no deviation or comment calls it a replaced rule
+growth_constant,live,D074,,,,no deviation or comment calls it a replaced rule
+growth_slip,live,D065,,,,no deviation or comment calls it a replaced rule
+no_leak,live,D027,,,,no deviation or comment calls it a replaced rule
+fixed_life,superseded on judgement,D042,D042 flag_or_variant,fixed_life (old rule),,"replaced on judgement: D042 cites no handoff, FIX entry, D-HC decision or evidence row (settled by a debate) (rules 1 and 3)"
+no_pre_cut,live,D069,,,,no deviation or comment calls it a replaced rule
+service_recover,live,D049,,,,no deviation or comment calls it a replaced rule
+west_no_soften_cap,superseded on judgement,D068,configs/toy.yaml variants comment,the rule before the stack debate; the two rows stay,,"replaced on judgement: D068 cites no handoff, FIX entry, D-HC decision or evidence row (settled by a debate) (rules 1 and 3)"
+west_gate_constant,superseded on judgement,D077,configs/toy.yaml variants comment,"the rule before the westflat debate: one growth rate, no ceiling",,"replaced on judgement: D077 cites no handoff, FIX entry, D-HC decision or evidence row (settled by a debate) (rules 1 and 3)"
+nonfab_merged,superseded on judgement,D096,configs/toy.yaml variants comment,phase 3: non-fab compute as one stream (the rule before),,"replaced on judgement: D096 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+west_no_nodes,superseded on judgement,D095,configs/toy.yaml variants comment,phase 3: no allied supplier nodes (the rule before),,"replaced on judgement: D095 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+west_inputs_p2,live,D095,,,,no deviation or comment calls it a replaced rule
+west_no_perf_growth,live,D137,,,,no deviation or comment calls it a replaced rule
+no_imports,live,D026,,,,no deviation or comment calls it a replaced rule
+growth_hbm_only,live,D044,,,,no deviation or comment calls it a replaced rule
+leak_all,superseded on judgement,D043,D043 flag_or_variant,leak_all (old rule),,"replaced on judgement: D043 cites no handoff, FIX entry, D-HC decision or evidence row (settled by a debate) (rules 1 and 3)"
+retire_constant,live,D028,,,,no deviation or comment calls it a replaced rule
+service_all_vendors,superseded on judgement,D049,D049 flag_or_variant,service_all_vendors (old rule),,"replaced on judgement: D049 cites no handoff, FIX entry, D-HC decision or evidence row (settled by a debate) (rules 1 and 3)"
+service_facility,live,D064,,,,no deviation or comment calls it a replaced rule
+tool_vendors_lever,superseded on judgement,D063,D063 flag_or_variant,tool_vendors_lever (old rule),,"replaced on judgement: D063 cites no handoff, FIX entry, D-HC decision or evidence row (settled by a debate) (rules 1 and 3)"
+tool_vendors_hbm,live,D063,,,,no deviation or comment calls it a replaced rule
+no_west_hardware,live,D038,,,,no deviation or comment calls it a replaced rule
+west_supply_common,live,D045,,,,no deviation or comment calls it a replaced rule
+west_supply_own_net,live,D062,,,,no deviation or comment calls it a replaced rule
+west_no_outbid_short,live,D045,,,,no deviation or comment calls it a replaced rule
+west_outbid_market,superseded on judgement,D058,D058 flag_or_variant,west_outbid_market (old rule),,"replaced on judgement: D058 cites no handoff, FIX entry, D-HC decision or evidence row (settled by a debate) (rules 1 and 3)"
+west_outbid_lagged,live,D058,,,,no deviation or comment calls it a replaced rule
+west_idle_deferred,live,D053,,,,no deviation or comment calls it a replaced rule
+west_no_ups_alt,live,D059,,,,no deviation or comment calls it a replaced rule
+west_demand_gate,live,D067,,,,no deviation or comment calls it a replaced rule
+west_gate_spare_relative,live,D067,,,,no deviation or comment calls it a replaced rule
+west_stock_common,live,D067,,,,no deviation or comment calls it a replaced rule
+west_upkeep_darken,live,D067,,,,no deviation or comment calls it a replaced rule
+west_soften_line,superseded on judgement,D071,configs/toy.yaml variants comment,"the rule before the recovery debate: one row, a straight line, every input",,"replaced on judgement: D071 cites no handoff, FIX entry, D-HC decision or evidence row (settled by a debate) (rules 1 and 3)"
+west_sub_sum,live,D073,,,,no deviation or comment calls it a replaced rule
+west_floor_in_gate,live,D073,,,,no deviation or comment calls it a replaced rule
+west_design_inside,live,D073,,,,no deviation or comment calls it a replaced rule
+west_gate_two,live,D077,,,,no deviation or comment calls it a replaced rule
+west_magnet_stock,live,D080,,,,no deviation or comment calls it a replaced rule
+draws_uniform,superseded on judgement,D136,D136 flag_or_variant,draws_uniform (the rule before),,"replaced on judgement: D136 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+import_qual_arrival,superseded on evidence,D140,D140 flag_or_variant,"import_qual_arrival (`import_qual: arrival`, the rule before)","Q3, handoff",replaced on evidence: D140 cites Q3 (rules 1 and 3)
+idle_one_pool,superseded on evidence,D143,D143 change,"The rules the Q3 handoff replaced stay in the robustness set as named variants: import_qual_arrival, idle_one_pool, realloc_hbm_yield_off (phase6.specs and the plan's robustness_rule.specs, now 78).","Q3, handoff",replaced on evidence: D143 cites Q3 (rules 1 and 3)
+realloc_hbm_yield_off,superseded on evidence,D143,D143 change,"The rules the Q3 handoff replaced stay in the robustness set as named variants: import_qual_arrival, idle_one_pool, realloc_hbm_yield_off (phase6.specs and the plan's robustness_rule.specs, now 78).","Q3, handoff",replaced on evidence: D143 cites Q3 (rules 1 and 3)
+import_qual_all,superseded on evidence,D170,D170 change,"The rule before (every import lagged) is the variant import_qual_all, which joins the robustness set (phase6.specs and the plan's robustness_rule.specs).","Q5, Q3, handoff",replaced on evidence: D170 cites Q5 (rules 1 and 3)
+fold_timing_single,superseded on evidence,D144,D144 flag_or_variant,fold_timing_single (the rule before),"Q5, handoff",replaced on evidence: D144 cites Q5 (rules 1 and 3)
+fold_uncapped,superseded on evidence,D145,D145 flag_or_variant,fold_uncapped (the rule before),"Q5, handoff",replaced on evidence: D145 cites Q5 (rules 1 and 3)
+nl_joint_sensitivity,live,D146,D146 flag_or_variant,"`nl_joint: as_drawn` (default, unchanged); variant `nl_joint_sensitivity`",,a sensitivity beside an unchanged default (rule 2)
+stock_all,superseded on evidence,D148,D148 flag_or_variant,"stock_all (`stock_def: all`, the rule before)","Q4, Q6, handoff",replaced on evidence: D148 cites Q4 (rules 1 and 3)
+fu_1k,superseded on evidence,D158,D158 change,"The rules the Q4 and Q6 handoffs replaced stay in the robustness set as named variants: stock_all, fu_1k, fu_10k, retire_lifetime, stock_even, nonfab_growth_single, licensed_cap_off, rented_rule_none, rented_termination_off, stock_idc_high (phase6.specs and the plan's robustness_rule.specs, now 91).","Q4, Q6",replaced on evidence: D158 cites Q4 (rules 1 and 3)
+fu_10k,superseded on evidence,D158,D158 change,"The rules the Q4 and Q6 handoffs replaced stay in the robustness set as named variants: stock_all, fu_1k, fu_10k, retire_lifetime, stock_even, nonfab_growth_single, licensed_cap_off, rented_rule_none, rented_termination_off, stock_idc_high (phase6.specs and the plan's robustness_rule.specs, now 91).","Q4, Q6",replaced on evidence: D158 cites Q4 (rules 1 and 3)
+retire_lifetime,superseded on evidence,D150,D150 flag_or_variant,"retire_lifetime (`retire_mode: lifetime`, the rule before)","Q4, Q6, handoff, D-004",replaced on evidence: D150 cites Q4 (rules 1 and 3)
+stock_even,superseded on evidence,D151,D151 flag_or_variant,"stock_even (`stock_age: even`, the rule before)","Q4, Q6",replaced on evidence: D151 cites Q4 (rules 1 and 3)
+nonfab_growth_single,superseded on evidence,D152,D152 flag_or_variant,"nonfab_growth_single (`nonfab_growth: single`, the rule before)","Q4, Q6",replaced on evidence: D152 cites Q4 (rules 1 and 3)
+licensed_cap_off,superseded on evidence,D153,D153 flag_or_variant,"licensed_cap_off (`licensed_cap: false`, the rule before)","Q4, Q6, handoff",replaced on evidence: D153 cites Q4 (rules 1 and 3)
+rented_rule_none,superseded on evidence,D154,D154 flag_or_variant,"rented_rule_none (`rented_rule: none`, the rule before)","Q4, Q6, handoff",replaced on evidence: D154 cites Q4 (rules 1 and 3)
+rented_termination_off,superseded on evidence,D155,D155 flag_or_variant,"rented_termination_off (`rented_termination: false`, the rule before)","Q4, Q6",replaced on evidence: D155 cites Q4 (rules 1 and 3)
+stock_idc_high,live,D156,D156 change and flag_or_variant,A variant (not a default): model.stock_idc high adds conv.idc_extra M H100e to the s,,a sensitivity beside an unchanged default (rule 2)
+hbm_kr_sg_off,superseded on evidence,D163,D163 change,"The rules the Q7 handoff replaced stay in the robustness set as named variants: hbm_kr_sg_off, hbm_backend_uncut, process_node_x_rows (phase6.specs and the plan's robustness_rule.specs, now 94).","Q7, handoff",replaced on evidence: D163 cites Q7 (rules 1 and 3)
+hbm_backend_uncut,live,D160,D160 change and flag_or_variant,"Current controls on the HBM back end in two cases. chain (default, unchanged): the handoff's case (b), the FN5/advanced-node sub-case, w",,a sensitivity beside an unchanged default (rule 2)
+process_node_x_rows,superseded on evidence,D163,D163 change,"The rules the Q7 handoff replaced stay in the robustness set as named variants: hbm_kr_sg_off, hbm_backend_uncut, process_node_x_rows (phase6.specs and the plan's robustness_rule.specs, now 94).","Q7, handoff",replaced on evidence: D163 cites Q7 (rules 1 and 3)
+stock_in_china,live,D180,D180 change,"stock_in_china (flag model.stock_scope: with_offshore, the default and the rule before; in_china, the variant)",,a sensitivity beside an unchanged default (rule 2)
+kr_sg_mirror_only,superseded on evidence,D184,D184 change,kr_sg_mirror_only (Q20's old rule),"Q18, Q20, Q21, Q19",replaced on evidence: D184 cites Q18 (rules 1 and 3)
+bond_head_kr_sg,superseded on evidence,D184,D184 change,bond_head_kr_sg (Q21's old rule),"Q18, Q20, Q21, Q19",replaced on evidence: D184 cites Q18 (rules 1 and 3)
+cert_CA,live,D194,,,,no deviation or comment calls it a replaced rule
+cert_CBfast,live,D194,,,,no deviation or comment calls it a replaced rule
+cert_CBpartial,live,D194,,,,no deviation or comment calls it a replaced rule
+cert_none,live,D194,,,,no deviation or comment calls it a replaced rule
+cert_legacy,superseded on evidence,D194,D194 flag_or_variant,"cert_legacy (phase 8's rule; the chain7_* and chain8_* variants carry it, and phase 8's last chain step is chain8_q13)",Q8,replaced on evidence: D194 cites Q8 (rules 1 and 3)
+service_reach_broad,superseded on evidence,D200,D200 change,"service_reach_broad (Q5's rule, the servicing ban bites broadly)",Q5,replaced on evidence: D200 cites Q5 (rules 1 and 3)
+cert_CA_mirror,superseded on evidence,D204,D204 change,"cert_CA_mirror (C-A for every ally, on the certified mirror rows: D203's rule before)",D-HC-02,replaced on evidence: D204 cites D-HC-02 (rules 1 and 3)
+growth_per_tool,superseded on evidence,D205,D205 change,"The rule before, a per-tool gain on top of the fleet's growth, is model.growth_basis per_tool (variant growth_per_tool), which every earlier chain step (chain7_*, chain8_*, chain8b_*) now names; phase 8b's chain gains a last step FIX-050 (its FIX-046 step runs on chain8b_fix046, FIX-046 applied and FIX-050 at its old rule).","FIX-050, D-HC-04, FIX-046, Q7, A-094",replaced on evidence: D205 cites FIX-050 (rules 1 and 3)
+import_rate_relative,superseded on evidence,D212,D212 change,"The rule before, every group's pace M0_rel x litho.M0 / litho.N_W0 x <group>.N_W0, is model.import_rate relative (variant import_rate_relative), which every earlier chain step (chain7_*, chain8_*, chain8b_*) now names; phase 8b's chain gains a last step, import rate (its FIX-050 step runs on chain8b_fix050).","D-HC-07, grade C, CU1-002, CU1-011, FIX-050, grade A",replaced on evidence: D212 cites D-HC-07 (rules 1 and 3)
+leak_runoff_exponential,superseded on evidence,D215,D215 change,"The rule before, 1 - leak x exp(-t / ally.leakage.decay_q), is model.leak_runoff exponential (variant leak_runoff_exponential), which every earlier chain step (chain7_*, chain8_*, chain8b_*) now names; phase 8b's chain gains a last step D-HC-13 (its FIX-050 and D-HC-12 steps run on chain8b_fix050, its import rate and D-HC-15 steps on chain8b_gr, D-HC-13 at its old rule).","D-HC-13, FIX-050, D-HC-12, D-HC-15, grade B, RS1-001, RS1-006, RS1-002, RS1-004, RS1-005, RS1-003, D-HC-02",replaced on evidence: D215 cites D-HC-13 (rules 1 and 3)
+tc_depth_shared,superseded on evidence,D217,D217 change,"The rule before, one depth for every TC input, is model.tc_depth shared (variant tc_depth_shared), which every earlier chain step (chain7_*, chain8_*, chain8b_*) now names; phase 8b's chain gains a last step, TC depth split (D-HC-13's step runs on chain8b_rs, the split at its old rule).","D-HC-12, grade A, grade B, D-HC-13, B3-009",replaced on evidence: D217 cites D-HC-12 (rules 1 and 3)
+nd_magnet_joint,superseded on evidence,D219,D219 change,"The rule before, west.nd_magnet.china_share drawn as one judgement, is model.nd_magnet_share joint (variant nd_magnet_joint), which every earlier chain step (chain7_*, chain8_*, chain8b_*) now names; phase 8b's chain gains a last step, nd_magnet split (block TS's step runs on chain8b_ts, the split at its old rule).","grade C, grade A, MG1-001",replaced on evidence: D219 cites grade C (rules 1 and 3)
+dy_magnet_joint,superseded on evidence,D221,D221 change,"The rule before, west.dy_magnet.china_share drawn as one judgement, is model.dy_magnet_share joint (variant dy_magnet_joint), which every earlier chain step (chain7_*, chain8_*, chain8b_*) now names; phase 8b's chain gains a last step, dy_magnet split, which also brings in origin_share's new values (block MG's step runs on chain8b_mg, the split at its old rule).","grade C, grade A, B2-005, B10-032, TD-017, MG1-001, DY1-001, B2-001, grade D",replaced on evidence: D221 cites grade C (rules 1 and 3)
+nd_magnet_supply_common,superseded on evidence,D224,D224 change,"The rule before, the common pool, is model.nd_magnet_supply common (variant nd_magnet_supply_common), which every earlier chain step (chain7_*, chain8_*, chain8b_*) now names; phase 8b's chain gains a last step, nd_magnet supply_own (FIX-051's step runs on chain8b_fix051, nd_magnet's supply at its old rule).","grade C, FIX-051",replaced on evidence: D224 cites grade C (rules 1 and 3)
+consumable_cover_scaled,superseded on judgement,D226,D226 change,"The rule before, every pool stock.cover_months x cover_scale, is model.consumable_cover scaled (variant consumable_cover_scaled), which every earlier chain step (chain7_*, chain8_*, chain8b_*) now names; phase 8b's chain gains a last step, consumable cover (the two steps before it run on chain8b_fix051 and chain8b_so, the own cover at its old rule).",,"replaced on judgement: D226 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+hbm_headroom_common,superseded on judgement,D231,D231 change,"The rule before is model.hbm_headroom common (variant hbm_headroom_common), which every earlier chain step (chain7_*, chain8_*, chain8b_*, and the new chain8b_cs on which block CS's step and the two value steps after it now run) names; phase 8b's chain gains a last step, hbm binding headroom.",,"replaced on judgement: D231 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+idle_tools_gross,superseded on evidence,D234,D234 change,"gross (variant idle_tools_gross): the rule before, I x fab x work and the far pool not netted.","FIX-060, handoff",replaced on evidence: D234 cites FIX-060 (rules 1 and 3)
+idle_tools_net_ai,live,D234,,,,no deviation or comment calls it a replaced rule
+drift_independent,live,D238,,,,no deviation or comment calls it a replaced rule
+leak_goods,superseded on evidence,D239,D239 change,The rule before (one row for tool and part imports; service does not leak) is the variant leak_goods.,B15-022,replaced on evidence: D239 cites B15-022 (rules 1 and 3)
+esc_origin_lever,superseded on evidence,D240,D240 change,"The rule before (one alternative on etch.esc.lever, JP) is the variant esc_origin_lever.","RET-001, grade A",replaced on evidence: D240 cites RET-001 (rules 1 and 3)
+tc_cells_shared,superseded on evidence,D241,D241 change,The rule before is the variant tc_cells_shared.,FIX-051,replaced on evidence: D241 cites FIX-051 (rules 1 and 3)
+west_supply_absolute,superseded on evidence,D242,D242 change,The rule before (growth at supply_growth from t=0 demand) is the variant west_supply_absolute.,RWP-025,replaced on evidence: D242 cites RWP-025 (rules 1 and 3)
+west_perf_embodied,superseded on evidence,D250,D250 change,"The rule before (the whole installed fleet at (1 + west.perf_growth_q)^t) is the variant west_perf_fleet, which joins the robustness set; west_perf_embodied stays in it (now the same model as the default) so that earlier runs' robustness tables stay classified.",B9-010,replaced on evidence: D250 cites B9-010 (rules 1 and 3)
+west_perf_fleet,live,D252,D252 flag_or_variant,west_perf_fleet (the default and the rule before D250; in the set),,a sensitivity beside an unchanged default (rule 2)
+drift_common,superseded on evidence,D246,D246 change,"The rule before, D238's common severity scheme (table central x svc.<table>.<sub>.dev x severity, clipped to the range), is the variant drift_common; the phase-6 independent rows stay the variant drift_independent (= copula at correlation 0, tested); the copula at correlation 1 is the variant drift_comonotone.",Q1,replaced on evidence: D246 cites Q1 (rules 1 and 3)
+drift_comonotone,superseded on evidence,D246,D246 change,"The rule before, D238's common severity scheme (table central x svc.<table>.<sub>.dev x severity, clipped to the range), is the variant drift_common; the phase-6 independent rows stay the variant drift_independent (= copula at correlation 0, tested); the copula at correlation 1 is the variant drift_comonotone.",Q1,replaced on evidence: D246 cites Q1 (rules 1 and 3)
+ally_leak_all,superseded on evidence,D248,D248 change,"The rule before (one row and one window for tools, parts and servicing) is the variant ally_leak_all; ally_leak_class (parts and servicing at the US lever's class rows, leaking for good) is reported beside the headline.","RS1-001, RS1-002, B17-031",replaced on evidence: D248 cites RS1-001 (rules 1 and 3)
+ally_leak_service,superseded on evidence,D251,D251 change,D248's rule (parts in the window too) is the variant ally_leak_service; the rule before D248 is ally_leak_all; ally_leak_class (parts and servicing at the class rows) stays beside; all three are in the robustness set (129 specs with D250's).,RS1-001,replaced on evidence: D251 cites RS1-001 (rules 1 and 3)
+ally_leak_class,superseded on evidence,D248,D248 change,"A mirror lever's leak row (ally.leakage.<L>, with leak_extra where imposed) and its grandfather window apply to whole tools and parts only; its OEM servicing bites from the lever's start, at the rate the rule before reached after the window (model.ally_leak_scope service; china.ally_leak_class, both twins).","RS1-001, RS1-002, B17-031",replaced on evidence: D248 cites RS1-001 (rules 1 and 3)
+retal_depth_increment,superseded on evidence,D247,D247 change,retal_depth_increment (FIX-077's rule before; AR8b M1),"FIX-077, FIX-078, FIX-079",replaced on evidence: D247 cites FIX-077 (rules 1 and 3)
+no_stockpile,superseded on judgement,D253,D253 change,no_stockpile (the rule before; kept live),,"replaced on judgement: D253 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+surge_parts_tool,live,D254,D254 change,"How the stockpiling D253 turned on is computed: parts surge at their own row surge.parts.multiple (surge_parts own; surge_parts_tool, the rule before: the tools' multiple); the surge on the share of a group's imports the cut removes (surge_scope cut; surge_scope_all, the rule before: the whole pace whatever the share, so a 1% cut bought ahead a full surge); the window reads t.us_rule, the enactment-to-US-rule interval surge.window_q stood for, drawn once (surge_window us_rule; surge_window_cut, the rule before); surge_window_group (each group's window to its own first cut, unbounded) an alternative beside it, not a default.",,a sensitivity beside an unchanged default (rule 2)
+surge_scope_all,live,D254,D254 change,"How the stockpiling D253 turned on is computed: parts surge at their own row surge.parts.multiple (surge_parts own; surge_parts_tool, the rule before: the tools' multiple); the surge on the share of a group's imports the cut removes (surge_scope cut; surge_scope_all, the rule before: the whole pace whatever the share, so a 1% cut bought ahead a full surge); the window reads t.us_rule, the enactment-to-US-rule interval surge.window_q stood for, drawn once (surge_window us_rule; surge_window_cut, the rule before); surge_window_group (each group's window to its own first cut, unbounded) an alternative beside it, not a default.",,a sensitivity beside an unchanged default (rule 2)
+surge_window_cut,live,D254,D254 change,"How the stockpiling D253 turned on is computed: parts surge at their own row surge.parts.multiple (surge_parts own; surge_parts_tool, the rule before: the tools' multiple); the surge on the share of a group's imports the cut removes (surge_scope cut; surge_scope_all, the rule before: the whole pace whatever the share, so a 1% cut bought ahead a full surge); the window reads t.us_rule, the enactment-to-US-rule interval surge.window_q stood for, drawn once (surge_window us_rule; surge_window_cut, the rule before); surge_window_group (each group's window to its own first cut, unbounded) an alternative beside it, not a default.",,a sensitivity beside an unchanged default (rule 2)
+surge_window_group,live,D254,D254 change,"How the stockpiling D253 turned on is computed: parts surge at their own row surge.parts.multiple (surge_parts own; surge_parts_tool, the rule before: the tools' multiple); the surge on the share of a group's imports the cut removes (surge_scope cut; surge_scope_all, the rule before: the whole pace whatever the share, so a 1% cut bought ahead a full surge); the window reads t.us_rule, the enactment-to-US-rule interval surge.window_q stood for, drawn once (surge_window us_rule; surge_window_cut, the rule before); surge_window_group (each group's window to its own first cut, unbounded) an alternative beside it, not a default.",,a sensitivity beside an unchanged default (rule 2)
+resist_companion,superseded on judgement,D253,D253 change,"resist_companion (the rule before; a reading of the text, kept live)",,"replaced on judgement: D253 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+resist_facility,live,D253,,,,no deviation or comment calls it a replaced rule
+vehicle_sa6691,live,D255,D255 change and flag_or_variant,The NDAA vehicle as a full alternative text beside S. 4281 (not a default): model.bill_text SA6691 now reads its own (c)(2) rule date,,a sensitivity beside an unchanged default (rule 2)
+vehicle_sa6691_ca,live,D255,D255 change and flag_or_variant,The NDAA vehicle as a full alternative text beside S. 4281 (not a default): model.bill_text SA6691 now reads its own (c)(2) rule date,,a sensitivity beside an unchanged default (rule 2)
+vehicle_sa6691_none,live,D255,D255 flag_or_variant,"vehicle_sa6691_none (alternatives beside the S. 4281 default, not a default)",,a sensitivity beside an unchanged default (rule 2)
+nda_rest_scope,live,D258,D258 flag_or_variant,"nda_rest_scope (an alternative beside the S. 4281 default, not a default)",,a sensitivity beside an unchanged default (rule 2)
+setup_loss_exponent,superseded on evidence,D256,D256 change,setup_loss_exponent (the rule before),"RPAP-018, grade A",replaced on evidence: D256 cites RPAP-018 (rules 1 and 3)
+ageing_calendar,superseded on evidence,D259,D259 flag_or_variant,ageing_calendar (the rule before),"RPAP-028, RPAP2-011",replaced on evidence: D259 cites RPAP-028 (rules 1 and 3)
+mem_basis_output,superseded on evidence,D260,D260 flag_or_variant,mem_basis_output (the rule before),"FIX-083, B6-007, B6-009",replaced on evidence: D260 cites FIX-083 (rules 1 and 3)
+rasa_enacted,live,D261,D261 flag_or_variant,rasa_enacted (not a default),,a sensitivity beside an unchanged default (rule 2)
+rasa_bill,live,D261,D261 flag_or_variant,"variants rasa_bill, measures_all, ndaa_all_measures, rasa_enacted (not a default); scenarios M-execignore, M-execlate, M-execpartial (reported, not drawn)",,a sensitivity beside an unchanged default (rule 2)
+measures_all,live,D261,D261 flag_or_variant,"variants rasa_bill, measures_all, ndaa_all_measures, rasa_enacted (not a default); scenarios M-execignore, M-execlate, M-execpartial (reported, not drawn)",,a sensitivity beside an unchanged default (rule 2)
+ndaa_all_measures,live,D261,D261 flag_or_variant,"variants rasa_bill, measures_all, ndaa_all_measures, rasa_enacted (not a default); scenarios M-execignore, M-execlate, M-execpartial (reported, not drawn)",,a sensitivity beside an unchanged default (rule 2)
+parts_room_none,superseded on evidence,D262,D262 flag_or_variant,parts_room_none (the rule before),"FIX-084, D-HC-55",replaced on evidence: D262 cites FIX-084 (rules 1 and 3)
+compliant_none,superseded on evidence,D265,D265 flag_or_variant,compliant_none (the rule before; in the robustness set; reproduces the earlier outputs byte for byte),RCC-001,replaced on evidence: D265 cites RCC-001 (rules 1 and 3)
+chip_growth_hbm_all,superseded on evidence,D267,D267 change,chip_growth_hbm_all (the rule before),RHBM2-019,replaced on evidence: D267 cites RHBM2-019 (rules 1 and 3)
+demand_response_off,superseded on judgement,D268,D268 flag_or_variant,demand_response_off (the rule before; in the robustness set),,"replaced on judgement: D268 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+compliant_stock0_none,superseded on judgement,D269,D269 change,compliant_stock0_none (the rule before),,"replaced on judgement: D269 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+front_end_pooled,superseded on evidence,D270,D270 change,front_end_pooled (the rule before; in the robustness set),"B14-002, B14-003",replaced on evidence: D270 cites B14-002 (rules 1 and 3)
+near_pooled,superseded on judgement,D271,D271 change,near_pooled (the rule before; in the robustness set),,"replaced on judgement: D271 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+licensed_cap_fill,superseded on judgement,D273,D273 change,licensed_cap_fill (the rule before; in the robustness set),,"replaced on judgement: D273 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+mem_value_constant,superseded on evidence,D272,D272 change,mem_value_constant (the rule before: the constant mem.alt_inference_value; in the robustness set),"RRTL-009, RASC-002, RRTL-011, RRTL-014",replaced on evidence: D272 cites RRTL-009 (rules 1 and 3)
+lag_basis_level,superseded on judgement,D274,configs/toy.yaml variants comment,FX13 (AR13 F3(a)): the delay dates levels on the baseline path as it is (the rule before),,"replaced on judgement: D274 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+rent_fu_bound_one,superseded on judgement,D274,configs/toy.yaml variants comment,FX13 (AR13 F3(b)): the leased share of the FU starting stock at most 1 (the rule before),,"replaced on judgement: D274 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+licensed_lift_quarterly,superseded on judgement,D274,configs/toy.yaml variants comment,FX13 (AR13 F4): Beijing's lift of rationing re-decided every quarter (the rule before),,"replaced on judgement: D274 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+litho_uptime_floor,live,D275,,,,no deviation or comment calls it a replaced rule
+alt_tier_tsv,live,D275,,,,no deviation or comment calls it a replaced rule
+west_outbid_capped,superseded on judgement,D276,D276 change,"model.west_outbid_cap: outside, default (a config with no key reads inside, the rule before, as every flag does); variant west_outbid_capped, the rule before, for every input.",,"replaced on judgement: D276 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+hbm_import_flat,superseded on evidence,D277,D277 flag_or_variant,hbm_import_flat (the rule before; in the robustness set),"Q7, A-094, RHBX-007, RAIU-G14, RAIU-G12, RAIU-G13",replaced on evidence: D277 cites Q7 (rules 1 and 3)
+rf_ramp_endpoints,superseded on evidence,D278,D278 flag_or_variant,rf_ramp_endpoints (the rule before; in the robustness set),"grade A, RETR-016, RCN2-030, RERF-002",replaced on evidence: D278 cites grade A (rules 1 and 3)
+response_cap_step,superseded on judgement,D279,D279 flag_or_variant,response_cap_step (the rule before; in the robustness set),,"replaced on judgement: D279 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+hbm_beta_logic,superseded on judgement,D280,D280 flag_or_variant,hbm_beta_logic (the rule before; in the robustness set),,"replaced on judgement: D280 cites no handoff, FIX entry, D-HC decision or evidence row (rules 1 and 3)"
+rented_runoff_none,superseded on evidence,D281,D281 change,rented_runoff_none (the rule before; in the robustness set),D-HC-61,replaced on evidence: D281 cites D-HC-61 (rules 1 and 3)
+cb_service_compliance,live,D299,D299 flag_or_variant,"`cb_service_compliance: full` (the default, unchanged); variant cb_service_compliance (drawn), now in the robustness set",,a sensitivity beside an unchanged default (rule 2)
+near_need_pool,superseded on evidence,D301,D301 flag_or_variant,near_need_pool (the rule before; in the robustness set),FIX-086,replaced on evidence: D301 cites FIX-086 (rules 1 and 3)
+surge,live,D253,,,,retired from the set: its rule is the default since D253; kept for earlier runs that carry it
+pullforward,live,D253,,,,retired from the set: its rule is the default since D253; kept for earlier runs that carry it
+cert_CBslow,live,D253,,,,retired from the set: its rule is the default since D253; kept for earlier runs that carry it
+hbm_n2,live,D126,,,,retired from the set by FX11 (AR11 #5): it changes nothing under the default; kept for earlier runs that carry it

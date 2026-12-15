@@ -1,0 +1,2 @@
+param_id,method,evidence_ids,values,reason,status
+litho.stage_optics.mean_yr,widened_range,FADE-215-79,"{""value_low"": ""2"", ""value_central"": ""6"", ""value_high"": ""10.8""}","[D-RS-FADE-06g; main's ruling 2, 6 Dec] Low widened 3 -> 2: wafer-stage alignment and positioning parts (a stage item, inside this composite) are replaced about every two years (FADE-215-79, C, lane parts215). Central and high kept. Widen-only. Apply at the merge, after restructure/parts215 brings FADE-215-79.",STAGED: not applied in this branch

@@ -1,0 +1,2 @@
+house_id,action,paper,capture_id,evkit_locator,token_check,where,verified,provenance,grade,flag_reason
+QS-PAP2-078,new,PAPER_he2013.pdf,,not found,FAIL,,UNVERIFIED (NO_CAPTURE),independent,A,"the figure's labels are vector text that extracts garbled (evkit p.7: 'K aob= NA, aao,', '412,d ,enrp,Adose', caption 'patttern matchinng based on OPPM'), so neither evkit's locator nor the number-exact token check can place it; read from the rendered page by the lane and by Fable (PP-R1-01); a candidate for main's hand-attach rule; evkit locator: not found"

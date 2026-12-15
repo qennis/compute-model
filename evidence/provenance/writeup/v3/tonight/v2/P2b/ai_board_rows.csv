@@ -1,0 +1,21 @@
+row,low,central,high,unit,grade,claims,compare_to,narrows_or_widens,note
+west.ai_board.china_share,0.3,0.5,0.75,share,D,P2b-D01;P2b-B01;P2b-B02;P2b-B05;P2b-B15,west.electronics.china_share 0.15/0.45/0.8,narrows (new AI-specific input),R4 reading: ownership (Chinese-HQ and PRC-incorporated parents incl. Thai plants) plus location (plants in China of any owner). TC reading 0.05/0.15/0.35 (P2b-D02) only if boards/CCL are listed
+west.ai_board.lever,Z,Z,Z,lever,,,west.optics_parts.lever Z,same,Chinese order/licence (as optics_parts)
+west.ai_board.q,1,1,1,units/unit,,,placeholder,same,as every hardware input
+west.ai_board.e,0,0,0,units/quarter,,,placeholder,same,
+west.ai_board.stock_months,0.5,1.5,3,months,D,,west.electronics.stock_months 0.5/2/6,narrows,boards are built to order per platform; buffer is ODM work in process and transit; no source states it
+west.ai_board.supply_own,0.7,0.85,1.05,ratio,C,P2b-D04;P2b-B04;P2b-B15;P2b-B17;P2b-B18;P2b-B21,west.electronics.supply_own 0.45/0.7/1.2,narrows,short before any cut: T-glass gap >10% (2026); high-end CCL tight to 2028; Nittobo lines full
+west.ai_board.supply_ratio0,0.6,1.2,1.8,ratio,none,,west.optics_parts.supply_ratio0,same,placeholder; read and discarded under west_supply: own_gate
+west.ai_board.supply_growth,0.03,0.06,0.11,per quarter,C,P2b-B15;P2b-B18;P2b-B25,west.electronics.supply_growth 0.02/0.03/0.06,widens up,EMC CCL +54% in 2027 (~0.11/q); Nittobo T-glass 3x by FY2028 (~0.09/q); Murata MLCC 2x by FY2030 (~0.035/q)
+west.ai_board.sub_cover,0,0.3,0.6,share of China share,D,P2b-B08;P2b-B12;P2b-B13;P2b-B17,west.electronics.sub_cover 0/0.5/1,narrows (centre down),new SEA capacity is mostly Chinese- or Taiwanese-owned and uses Chinese CCL; T-glass caps growth until mid-2027
+west.ai_board.sub_start_yr,2027,2027,2027,year,C,P2b-B09;P2b-B18,west.optics_parts.sub_start_yr 2027,same,Thai lines and Nittobo's new plant (Jul 2027)
+west.ai_board.sub_end_yr,2028,2029,2032,year,C,P2b-D05;P2b-B09;P2b-B18;P4S-028,west.electronics.sub_end_yr 2028/2029/2033,narrows top,
+west.ai_board.dc_share,0.6,0.8,0.95,share,C,P2b-B15,west.electronics.dc_share 0.1/0.3/0.6,moves up (new definition),qualified HDI/high-layer boards and M8-M10 laminate are bought for AI/HPC; EMC: AI 45-50% and general servers 25-30% of its infrastructure sales (KGI)
+west.ai_board.outbid,0,0.1,0.3,share,D,,west.electronics.outbid 0/0.3/1,narrows down,AI is already the marginal buyer of qualified capacity; nobody to outbid (BS-1). MLCCs and generic PSUs stay in west.electronics where outbidding works
+west.ai_board.alpha,0,0.3,1,share,none,,west.optics_parts.alpha,same,placeholder
+west.ai_board.resp_lag_q,2,4,7,quarters,C,P2b-D03;P2b-B11;P2b-B12;P2b-B14,west.electronics.resp_lag_q 2/6/12,narrows,qualification 6-21 months
+west.ai_board.reroute,0,0.15,0.4,share,D,P2b-B10;P2b-B11,west.electronics.reroute 0/0.4/0.8,narrows down,custom boards ship to named ODMs for named platforms: hard to launder; parent orders reach Thai subsidiaries
+west.ai_board.design_out,0,0.05,0.2,share,D,P2b-B14,west.optics_parts.design_out 0/0.1/0.3,new,platform boards cannot be redesigned around a supplier inside a generation
+west.ai_board.design_lag_q,4,6,10,quarters,D,P2b-B14,west.optics_parts.design_lag_q 2/4/8,new,annual platform cadence; new laminate generation about 18 months
+west.ai_board.soften_full_q,4,8,12,quarters,C,P2b-D03;P2b-D05,west.electronics.soften_full_q 5/10/16,narrows,
+west.ai_board.pre_cut,0,0.02,0.1,share,D,P2b-B01;P2b-B02,west.optics_parts.pre_cut 0/0.05/0.2,new,no board squeeze on record; Chinese AI boards flow freely to Nvidia's chain

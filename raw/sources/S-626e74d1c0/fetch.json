@@ -1,0 +1,24 @@
+{
+ "source_id": "S-626e74d1c0",
+ "url": "https://www.moneyweekly.com.tw/_Article?AID=250910",
+ "url_normalized": "https://www.moneyweekly.com.tw/_Article?AID=250910",
+ "retrieved_at": "2026-10-16T04:19:07Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/250910",
+ "redirects": [
+  "https://www.moneyweekly.com.tw/_Article?AID=250910"
+ ],
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 76947,
+ "sha256": "10c3586aca7c41fa45c6535e7a2ff9d195646e9cc9200f47b692e2b3e9f73f85",
+ "payload": "raw/sources/S-626e74d1c0/payload.html",
+ "warc": "raw/sources/S-626e74d1c0/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "",
+ "wayback_timestamp": "",
+ "wayback_status": "",
+ "wayback_lookup": "failed: JSONDecodeError",
+ "cdx_lookup": "ok, no capture with status 200"
+}

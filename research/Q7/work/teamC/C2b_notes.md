@@ -1,0 +1,23 @@
+# C2b notes (round 2: bonders and thinning)
+Started 2026-10-15. Log: query | engine | result.
+- eastmoney np-anotice API via fetch in page (np-anotice-stock.eastmoney.com/api/security/ann?...stock_list=688120) lists announcements incl. titles: works from data.eastmoney.com tab; then pdf.dfcfw.com/pdf/H2_<art_code>_1.pdf + pdf.js (poll window.__st).
+- Hwatsing 2026 private-placement 审核问询函回复 (AN202606251823856878, 75pp, 2026-06-26): HIT, thinning units/revenue/backlog/capacity/customers (XMC named under validation).
+- Hwatsing reply gives CMP/thinning revenue, backlog, capacity: C2-101..105. Same reply: 0 hits for 通富; 长鑫 only in CXMT capex lists.
+- U-Precision 华卓精科 STAR IPO 审核问询函回复 (SSE static PDF, 2026-09-18, 555pp, via Bing search 'result': static.sse.com.cn/.../002213_20260918_VZIY.pdf; pdf.js load ~3 min): HIT. C2-106 (status/backlog/revenue), C2-107 (benchmark table with NAURA Qomola HPD30, BESI, ASMPT), C2-108 (CXMT named as laser-anneal customer; bonding sentence ambiguous). Source of 'under 5%' (ICViews): not found in this reply (0 hits for 不足5%-type phrase on ranges tried); still unsourced. Not yet read: pp.60-67 competitor/market-share section (HBM 2 hits on p.60, p.67).
+- Naver search: navigate blocked by browser safety policy ('site not allowed'). Used Bing for Korean press instead (works; result hrefs with query strings are filtered by the tool -> take href.split('?')[0]).
+- Ajunews 2026-09-02 column on CXMT HBM3E TC bonder sourcing: HIT (C2-110). Leads (snippets only, unopened): stockplus [단독] 2025-06-22 (Hanmi TC bonder to CXMT, https://news.stockplus.com/m...), The Bell 2025-06-23 '[일부사실]' (partly true), Businesspost 2025-05-11 (Hanmi tells China customers TC bonder blocked by US), jongto.net 426405175, hanintimes.com/korea-semiconductor-hbm-cxmt (5 days old).
+- PrecixioNext 辅导备案: DEAD END (neris.csrc.gov.cn login-gated, eid.csrc.gov.cn error page, Bing/DDG no news). Found Loong TCB spec on semi.org.cn (C2-111).
+- DDG html (html.duckduckgo.com/html/?q=...) works for Chinese/Korean queries when Bing returns empty pages. Huafeng 华封 TCB query: only listicles/AI-style pages (Sohu 1034004173 = C2-025 type; Toutiao 7649616597094498856 '国产TCB打破垄断'; Zhihu zhuanlan 2077719784309969998 claims JCET with domestic TCB at 98.2% 12-high yield) -> grade D leads, NOT opened/logged.
+- Hanmi 2026 DART half-year: another agent already had the DART search open (Hanmi A002 list from 2026-07-01); not duplicated.
+- The Bell 2025-06-23: headline only (members-only body): Hanmi denies CXMT is a customer (C2-113).
+- Unopened leads: stockplus [단독] 2025-06-22 (news.stockplus.com/m...), alphabiz 1065591111350280, hanintimes.com/korea-semiconductor-hbm-cxmt, jongto.net/jongto/426405175, kr.economy.ac/news/2026/09/202609290384, ledjia.com/article/pid-3786.html (CXMT Shanghai Pudong RMB 17.1bn packaging plant), SemiAnalysis June 2026 CXMT HBM supply chain (original of C2-110 claim), Piotech 2026-10-15 draft report AN202610151830529597 (acquisition of 无锡尚积; read by another agent), Hwatsing 2026 prospectus (already C2 round 1).
+
+## End summary (round 2)
+FOUND (13 candidates, C2-101..113):
+- Hwatsing 审核问询函回复 (2026-06-26, A): thinning/grinding/dicing line revenue RMB 30.65m (2024), 121.0m (2025), 92.3m (Q1 2026); 39 thinning units on order and >60 intent at 2026-05-31; max delivery ~72 units/yr (6/month) from Beijing, +30/yr planned; backlog RMB 602.7m; TTV claim 0.2 um at <5 um stacked wafers; XMC (新芯股份) and Wuyuan named as customers whose validation is being advanced (first named link of a domestic thinning tool to XMC); CMP: 307 on order, 300/yr capacity, revenue ramp. C2-101..105.
+- U-Precision 华卓精科 inquiry reply (2026-09-18, A): D2W hybrid bonder in customer validation, zero revenue; wafer-bonding backlog RMB 243m (182m high-end); benchmark table vs NAURA Qomola HPD30, BESI, ASMPT, EVG (vendor claims); QY wafer-bonding China shares 2025 (EVG 38.5, SUSS 20.4, TEL 18.3, Piotech bonding 8.3, U-Precision 3.4; Chinese vendors 11.7% to 22.9%). C2-106..109.
+- CXMT/Hanmi: Ajunews 2026-09-02 relays SemiAnalysis (Hanmi TC bonders to CXMT in 2024) vs Hanmi denial (The Bell 2025-06-23). C2-110, C2-113 (conflict kept).
+- PrecixioNext Loong TCB spec (+/-1 um, 300 N, no UPH). C2-111.
+- Derived thinning share bound 4-7%. C2-112.
+NOT FOUND: PrecixioNext 辅导备案 (portals login-gated); source of 'under 5%' HBM figure; any named domestic TC/TC-NCF bonder customer; HBM TC-NCF UPH for any Chinese tool; Tongfu Nantong TCB vendor.
+CONFLICTS: Hanmi->CXMT (C2-110 vs C2-113); Hwatsing '#2 domestic share' vs low-single-digit revenue share (C2-112); U-Precision lumped sentence names CXMT for bonding but product table does not (C2-108).

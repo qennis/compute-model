@@ -1,0 +1,1621 @@
+tables:
+  sources:
+    description: 'One row per cited source: a URL, a local file in the repository, or a work cited by title only.'
+    origin: evidence/tables/sources.csv (canonical; written by the migration and pipeline.evidence.ingest)
+    columns:
+      source_id:
+        type: str
+        nullable: false
+        unique: true
+        description: 'Stable id: S- + sha1 of the normalised URL, T- + sha1 of the title (no URL), L- + sha1 of the repository path.'
+        checks:
+        - '<Check str_matches: str_matches(''^(S|T|L)-[0-9a-f]{10}$'')>'
+      kind:
+        type: str
+        nullable: false
+        unique: false
+        description: url (fetchable), title (cited without a URL) or local (a file in this repository).
+        checks:
+        - '<Check isin: isin([''url'', ''title'', ''local''])>'
+      url:
+        type: str
+        nullable: false
+        unique: false
+        description: Normalised URL (lower-case host, no fragment or tracking parameters); empty unless kind = url.
+        checks: []
+      url_as_cited:
+        type: str
+        nullable: false
+        unique: false
+        description: The URL as first written in the evidence.
+        checks: []
+      domain:
+        type: str
+        nullable: false
+        unique: false
+        description: Host without www.
+        checks: []
+      local_path:
+        type: str
+        nullable: false
+        unique: false
+        description: Repository path for kind = local.
+        checks: []
+      title:
+        type: str
+        nullable: false
+        unique: false
+        description: Most frequent title the evidence gives this source.
+        checks: []
+      source_type:
+        type: str
+        nullable: false
+        unique: false
+        description: Most frequent source type the evidence gives (news, filing, patent, ...), as written.
+        checks: []
+      provenance_type:
+        type: str
+        nullable: false
+        unique: false
+        description: official / independent / third-party commercial / unclear or leaked / vendor (verifier's label where given, else by source type and domain).
+        checks:
+        - '<Check isin: isin([''official'', ''independent'', ''third-party commercial'', ''unclear or leaked'', ''vendor''])>'
+      csl_json:
+        type: str
+        nullable: false
+        unique: false
+        description: Citation in CSL JSON (id, type, title, URL, publisher).
+        checks:
+        - <Check csl_is_json>
+      first_cited_by:
+        type: str
+        nullable: false
+        unique: false
+        description: Evidence id that first cites the source.
+        checks: []
+      cited_by_count:
+        type: int64
+        nullable: false
+        unique: false
+        description: Number of evidence rows citing it.
+        checks:
+        - '<Check greater_than_or_equal_to: greater_than_or_equal_to(1)>'
+  archive:
+    description: 'The raw layer''s record of each archived source (raw/manifests/sources.csv): what was fetched, when, and its hash.'
+    origin: raw/manifests/sources.csv (pipeline.raw.fetch_sources, pipeline.raw.manifest)
+    columns:
+      source_id:
+        type: str
+        nullable: false
+        unique: true
+        description: Source this capture belongs to.
+        checks: []
+      retrieved_at:
+        type: str
+        nullable: false
+        unique: false
+        description: UTC time of the live fetch (ISO 8601).
+        checks: []
+      http_status:
+        type: float64
+        nullable: true
+        unique: false
+        description: HTTP status of the live fetch (empty if no response).
+        checks: []
+      final_url:
+        type: str
+        nullable: false
+        unique: false
+        description: URL after redirects.
+        checks: []
+      content_type:
+        type: str
+        nullable: false
+        unique: false
+        description: Content-Type as served.
+        checks: []
+      bytes:
+        type: int64
+        nullable: false
+        unique: false
+        description: Size of the stored payload.
+        checks:
+        - '<Check greater_than_or_equal_to: greater_than_or_equal_to(0)>'
+      sha256:
+        type: str
+        nullable: false
+        unique: false
+        description: SHA-256 of the stored payload (empty if nothing was stored).
+        checks: []
+      archive_path:
+        type: str
+        nullable: false
+        unique: false
+        description: Repository path of the stored payload (raw/sources/<id>/payload.*), or of the Wayback copy.
+        checks: []
+      warc_path:
+        type: str
+        nullable: false
+        unique: false
+        description: WARC capture of the request and response.
+        checks: []
+      archive_url:
+        type: str
+        nullable: false
+        unique: false
+        description: Closest existing Wayback Machine snapshot (nothing was submitted).
+        checks: []
+      access_status:
+        type: str
+        nullable: false
+        unique: false
+        description: ok; archived copy from the Wayback Machine; blocked; paywalled or login required; not found; unreachable; too large.
+        checks: []
+  evidence:
+    description: One row per extracted claim. Every legacy row is kept verbatim in legacy_fields; nothing was dropped in migration.
+    origin: evidence/tables/evidence.csv (canonical; migration, then pipeline.evidence.ingest)
+    columns:
+      evidence_id:
+        type: str
+        nullable: false
+        unique: true
+        description: Legacy id where one existed (P2S-001, W1-130, Q3-D-058, TD-004); else <file>-<row>[.<quantity>].
+        checks: []
+      origin:
+        type: str
+        nullable: false
+        unique: false
+        description: Which part of the research record the claim comes from.
+        checks:
+        - '<Check isin: isin([''pair ledger'', ''trade-data ledger'', ''sourcing table'', ''research claim'', ''bill text comparison'', ''derived table row'', ''ingested''])>'
+      collection:
+        type: str
+        nullable: false
+        unique: false
+        description: 'Research unit: pair1..pair4, TD, B1..B21, Q1..Q7, TEXT_DIFF, Q1-DRIFT/Q2-CLIFF/... for derived tables.'
+        checks: []
+      legacy_file:
+        type: str
+        nullable: false
+        unique: false
+        description: File the claim was migrated from (or ingest batch).
+        checks: []
+      legacy_row:
+        type: int64
+        nullable: false
+        unique: false
+        description: Line of that file (header = line 1).
+        checks:
+        - '<Check greater_than_or_equal_to: greater_than_or_equal_to(1)>'
+      legacy_id:
+        type: str
+        nullable: false
+        unique: false
+        description: Id in the legacy file, if any.
+        checks: []
+      source_id:
+        type: str
+        nullable: false
+        unique: false
+        description: Primary source (sources.source_id); empty for own reasoning with no source.
+        checks: []
+      source_ids_extra:
+        type: str
+        nullable: false
+        unique: false
+        description: Other sources the row cites, ';'-separated.
+        checks: []
+      source_title:
+        type: str
+        nullable: false
+        unique: false
+        description: Source title as written in the legacy row.
+        checks: []
+      url:
+        type: str
+        nullable: false
+        unique: false
+        description: URL as written in the legacy row.
+        checks: []
+      locator:
+        type: str
+        nullable: false
+        unique: false
+        description: Page, figure or table as given; character offsets of the quote are in quote_checks.
+        checks: []
+      quote:
+        type: str
+        nullable: false
+        unique: false
+        description: Verbatim quote from the source, as extracted.
+        checks: []
+      quote_en:
+        type: str
+        nullable: false
+        unique: false
+        description: English translation of a non-English quote, where given.
+        checks: []
+      item:
+        type: str
+        nullable: false
+        unique: false
+        description: What the claim is about (item, subsystem, fab, topic), as written.
+        checks: []
+      quantity:
+        type: str
+        nullable: false
+        unique: false
+        description: 'The quantity claimed (for sourcing tables: the model parameter it proposes values for).'
+        checks: []
+      value_text:
+        type: str
+        nullable: false
+        unique: false
+        description: Value as written (verbatim; ranges low|central|high for sourcing tables).
+        checks: []
+      value:
+        type: float64
+        nullable: true
+        unique: false
+        description: Point value, where the cell is a plain number.
+        checks: []
+      low:
+        type: float64
+        nullable: true
+        unique: false
+        description: Low end, where given.
+        checks: []
+      high:
+        type: float64
+        nullable: true
+        unique: false
+        description: High end, where given.
+        checks: []
+      unit_text:
+        type: str
+        nullable: false
+        unique: false
+        description: Unit as written.
+        checks: []
+      unit:
+        type: str
+        nullable: false
+        unique: false
+        description: The unit as a pint expression (pipeline.evidence.units), empty when not a unit.
+        checks: []
+      unit_valid:
+        type: bool
+        nullable: false
+        unique: false
+        description: True when unit parses in the project's pint registry.
+        checks: []
+      uncertainty_type:
+        type: str
+        nullable: false
+        unique: false
+        description: point / stated range / derived bound / derived / qualitative / date, as given.
+        checks: []
+      as_of:
+        type: str
+        nullable: false
+        unique: false
+        description: Date the fact refers to (or the source date), as written.
+        checks: []
+      grade:
+        type: str
+        nullable: false
+        unique: false
+        description: A-D; the lowest grade written in the legacy grade cell (A primary/recent/specific ... D assumption).
+        checks:
+        - '<Check isin: isin(['''', ''A'', ''B'', ''C'', ''D''])>'
+      grade_text:
+        type: str
+        nullable: false
+        unique: false
+        description: Grade cell verbatim.
+        checks: []
+      source_type:
+        type: str
+        nullable: false
+        unique: false
+        description: Source type as written.
+        checks: []
+      provenance:
+        type: str
+        nullable: false
+        unique: false
+        description: Provenance of the source behind this claim.
+        checks:
+        - '<Check isin: isin([''official'', ''independent'', ''third-party commercial'', ''unclear or leaked'', ''vendor''])>'
+      extractor:
+        type: str
+        nullable: false
+        unique: false
+        description: Who extracted it (pair side, sourcing subagent, research team and round).
+        checks: []
+      verifier:
+        type: str
+        nullable: false
+        unique: false
+        description: Who checked it in the legacy process.
+        checks: []
+      verification_status:
+        type: str
+        nullable: false
+        unique: false
+        description: 'verified / corrected / rejected / upheld / downgraded / contested / retracted / unverified / unverified: no capture (NO_CAPTURE) / unverified:
+          payload lost (PAYLOAD_LOST) / derived / superseded ...'
+        checks: []
+      verifier_notes:
+        type: str
+        nullable: false
+        unique: false
+        description: Verifier's notes.
+        checks: []
+      derivation:
+        type: str
+        nullable: false
+        unique: false
+        description: 'For a derived claim: how it was computed, as written.'
+        checks: []
+      depends_on:
+        type: str
+        nullable: false
+        unique: false
+        description: Evidence ids this claim relies on, ';'-separated.
+        checks: []
+      notes:
+        type: str
+        nullable: false
+        unique: false
+        description: Notes.
+        checks: []
+      legacy_fields:
+        type: str
+        nullable: false
+        unique: false
+        description: The full legacy row, verbatim, as JSON.
+        checks:
+        - <Check legacy_is_json>
+  quote_checks:
+    description: Automatic re-check of each quote against the text of its archived source (pipeline.evidence.quote_check).
+    origin: build/quote_checks.csv (pipeline.evidence.quote_check)
+    columns:
+      evidence_id:
+        type: str
+        nullable: false
+        unique: true
+        description: Evidence row checked.
+        checks: []
+      source_id:
+        type: str
+        nullable: false
+        unique: false
+        description: Source whose archived text was searched.
+        checks: []
+      text_basis:
+        type: str
+        nullable: false
+        unique: false
+        description: 'Which archived text: live payload, Wayback copy, research agent''s saved excerpt, or none.'
+        checks: []
+      status:
+        type: str
+        nullable: false
+        unique: false
+        description: exact (verbatim), normalised (after whitespace/quote/case folding), fuzzy (similarity >= 0.85), mismatch, not checkable (no extractable text).
+        checks:
+        - '<Check isin: isin([''exact'', ''normalised'', ''fuzzy'', ''mismatch'', ''not checkable'', ''not a verbatim quote''])>'
+      similarity:
+        type: float64
+        nullable: true
+        unique: false
+        description: Best partial-match similarity (0-1).
+        checks:
+        - '<Check greater_than_or_equal_to: greater_than_or_equal_to(0)>'
+        - '<Check less_than_or_equal_to: less_than_or_equal_to(1)>'
+      char_start:
+        type: float64
+        nullable: true
+        unique: false
+        description: Offset of the match in the extracted text.
+        checks: []
+      char_end:
+        type: float64
+        nullable: true
+        unique: false
+        description: End offset of the match.
+        checks: []
+      note:
+        type: str
+        nullable: false
+        unique: false
+        description: Why a quote could not be checked, or what differed.
+        checks: []
+  verification_results:
+    description: "The mechanical verifier's results (D-RS-VER-01, -02, -02a; pipeline.evidence.verify): one line per evidence row checked per\n    pass, append-only.\
+      \ pipeline.evidence.inforce.status_in_force reads a row's last consistent line with its current digest; it\n    lifts only a row whose own status is 'unverified'."
+    origin: evidence/tables/verification_results.csv (append-only; pipeline.evidence.verify)
+    columns:
+      evidence_id:
+        type: str
+        nullable: false
+        unique: false
+        description: Evidence row checked.
+        checks: []
+      row_sha256:
+        type: str
+        nullable: false
+        unique: false
+        description: Digest of the row's checked fields (verify.row_digest).
+        checks:
+        - '<Check str_matches: str_matches(''^[0-9a-f]{64}$'')>'
+      result:
+        type: str
+        nullable: false
+        unique: false
+        description: The checks' outcome.
+        checks:
+        - '<Check isin: isin([''PASS'', ''FAIL'', ''NOT CHECKABLE''])>'
+      status:
+        type: str
+        nullable: false
+        unique: false
+        description: '''verified'' (PASS: copy intact, quote present, value within the declared precision or exempt), ''failed verification'' (a genuine failure,
+          D-RS-VER-02), else ''unverified''.'
+        checks:
+        - '<Check isin: isin([''verified'', ''unverified'', ''failed verification''])>'
+      reason:
+        type: str
+        nullable: false
+        unique: false
+        description: Why a check failed, or the class of a re-classified failure.
+        checks: []
+      basis:
+        type: str
+        nullable: false
+        unique: false
+        description: 'The copy read: an evkit capture, a corpus payload, or the source''s archived copy.'
+        checks: []
+      copy_path:
+        type: str
+        nullable: false
+        unique: false
+        description: Path of the copy.
+        checks: []
+      copy_sha256:
+        type: str
+        nullable: false
+        unique: false
+        description: sha256 of the copy as read (empty when there is none).
+        checks: []
+      check_a:
+        type: str
+        nullable: false
+        unique: false
+        description: (a) copy intact and hashes matching the index and the row.
+        checks: []
+      check_b:
+        type: str
+        nullable: false
+        unique: false
+        description: (b) quote found by evkit's locator (exact / normalised; CJK whitespace-free; pdftotext -layout).
+        checks: []
+      quote_status:
+        type: str
+        nullable: false
+        unique: false
+        description: The locator's status.
+        checks: []
+      quote_locator:
+        type: str
+        nullable: false
+        unique: false
+        description: Where the quote was found.
+        checks: []
+      locator_check:
+        type: str
+        nullable: false
+        unique: false
+        description: The row's locator compared with where the quote is (pass / FAIL / n/a), corrected locator.
+        checks: []
+      check_c:
+        type: str
+        nullable: false
+        unique: false
+        description: (c) value / low / high among the quote's numbers at the declared unit scale.
+        checks: []
+      scale:
+        type: str
+        nullable: false
+        unique: false
+        description: The reading that matched (unit scale, transform, precision rule).
+        checks: []
+      verifier:
+        type: str
+        nullable: false
+        unique: false
+        description: The registered verifier string.
+        checks: []
+      decision:
+        type: str
+        nullable: false
+        unique: false
+        description: The decision the line was written under.
+        checks: []
+      checked_at:
+        type: str
+        nullable: false
+        unique: false
+        description: UTC time of the check.
+        checks: []
+  evidence_status:
+    description: Each evidence row's verification status as read in force (build_db.evidence_status; D-RS-VER-01 2, -02a 1, 7).
+    origin: build_db.evidence_status (evidence.csv read in force with verification_results.csv)
+    columns:
+      evidence_id:
+        type: str
+        nullable: false
+        unique: true
+        description: Evidence row.
+        checks: []
+      verification_status:
+        type: str
+        nullable: false
+        unique: false
+        description: The row's own status.
+        checks: []
+      status_in_force:
+        type: str
+        nullable: false
+        unique: false
+        description: The status read in force (the verifier's consistent line for an 'unverified' row).
+        checks: []
+      verifier_in_force:
+        type: str
+        nullable: false
+        unique: false
+        description: The verifier of the line read, if any.
+        checks: []
+      verification_reason:
+        type: str
+        nullable: false
+        unique: false
+        description: Its reason.
+        checks: []
+      locator_checked:
+        type: bool
+        nullable: false
+        unique: false
+        description: True only when the row's page / sheet was compared and matched; 'verified' alone does not confirm the locator.
+        checks: []
+  parameters:
+    description: Every model parameter row (params*/*.csv) and every parameter a backtest config overrides. Values come only from derivations.
+    origin: build/parameters.csv (pipeline.evidence.parameters_table, from evidence/tables/parameter_rows.csv)
+    columns:
+      param_id:
+        type: str
+        nullable: false
+        unique: true
+        description: Parameter name; '<name>@<context>' for a backtest override of a main row.
+        checks: []
+      name:
+        type: str
+        nullable: false
+        unique: false
+        description: Name the model reads.
+        checks: []
+      context:
+        type: str
+        nullable: false
+        unique: false
+        description: main (configs/toy.yaml) or the backtest it belongs to (smic, ymtc, lightsrc).
+        checks: []
+      file:
+        type: str
+        nullable: false
+        unique: false
+        description: The params CSV the row is generated into (or config:<path> for an override).
+        checks: []
+      row:
+        type: int64
+        nullable: false
+        unique: false
+        description: Position in that file (0 for config overrides).
+        checks:
+        - '<Check greater_than_or_equal_to: greater_than_or_equal_to(0)>'
+      block:
+        type: str
+        nullable: false
+        unique: false
+        description: Model block.
+        checks: []
+      description:
+        type: str
+        nullable: false
+        unique: false
+        description: 'The row''s note: what it is, where it comes from, its change history.'
+        checks: []
+      unit_text:
+        type: str
+        nullable: false
+        unique: false
+        description: Unit as written in the params file.
+        checks: []
+      unit:
+        type: str
+        nullable: false
+        unique: false
+        description: Unit as a pint expression.
+        checks: []
+      unit_kind:
+        type: str
+        nullable: false
+        unique: false
+        description: What kind of quantity (share, rate, duration, count, ...).
+        checks: []
+      distribution:
+        type: str
+        nullable: false
+        unique: false
+        description: 'How the ensemble draws it (configs/toy.yaml stochastic: uniform default; triangular and split patterns).'
+        checks:
+        - '<Check isin: isin([''fixed'', ''uniform'', ''PERT'', ''triangular'', ''split triangular'', ''categorical''])>'
+      distribution_args:
+        type: str
+        nullable: false
+        unique: false
+        description: 'JSON: low, mode/central, high (strings as in the params file).'
+        checks: []
+      support:
+        type: str
+        nullable: false
+        unique: false
+        description: '[low, high] the draw can take.'
+        checks: []
+      copula_group:
+        type: str
+        nullable: false
+        unique: false
+        description: Common-factor group it moves with (stochastic.common) and the sign, or empty.
+        checks: []
+      uncertainty_class:
+        type: str
+        nullable: false
+        unique: false
+        description: aleatory (event draws), epistemic (uncertain quantities), structural (categorical model choices), scenario (slice or policy definition), definitional
+          (unit conversions, accounting constants).
+        checks:
+        - '<Check isin: isin([''aleatory'', ''epistemic'', ''structural'', ''scenario'', ''definitional''])>'
+      grade:
+        type: str
+        nullable: false
+        unique: false
+        description: 'Evidence grade of the value: from the derivation''s evidence (computed rows) or the grade the note states; none when nothing supports it.'
+        checks:
+        - '<Check isin: isin([''A'', ''B'', ''C'', ''D'', ''none''])>'
+      owner:
+        type: str
+        nullable: false
+        unique: false
+        description: Who last set the value (phase or session, from the note's change tags and RANGE_AUDIT).
+        checks: []
+      placeholder:
+        type: str
+        nullable: false
+        unique: false
+        description: 'Legacy flag: y = placeholder.'
+        checks:
+        - '<Check isin: isin([''y'', ''n'', ''''])>'
+      ledger_id:
+        type: str
+        nullable: false
+        unique: false
+        description: Legacy ledger_id column (pair-ledger ids, trade:).
+        checks: []
+      version:
+        type: str
+        nullable: false
+        unique: false
+        description: 'Parameter-table version: SHA-256 (first 12) of the generated parameter files.'
+        checks: []
+  derivations:
+    description: 'How each parameter''s values are computed from evidence: a named method and the function that implements it.'
+    origin: build/derivations_evaluated.csv (pipeline.derivations.generate, from evidence/tables/derivations.csv)
+    columns:
+      param_id:
+        type: str
+        nullable: false
+        unique: true
+        description: Parameter derived.
+        checks: []
+      method:
+        type: str
+        nullable: false
+        unique: false
+        description: transformation, bounding, pooling, elicitation, judgement, scenario definition or definitional constant.
+        checks:
+        - '<Check isin: isin([''transformation'', ''bounding'', ''pooling'', ''elicitation'', ''judgement'', ''scenario definition'', ''definitional constant''])>'
+      function:
+        type: str
+        nullable: false
+        unique: false
+        description: module:function implementing it (pipeline.derivations).
+        checks: []
+      evidence_ids:
+        type: str
+        nullable: false
+        unique: false
+        description: Evidence rows it reads or relies on, ';'-separated.
+        checks: []
+      args:
+        type: str
+        nullable: false
+        unique: false
+        description: 'JSON arguments (for judgement: the values chosen, as strings).'
+        checks: []
+      reason:
+        type: str
+        nullable: false
+        unique: false
+        description: Why this method and these numbers.
+        checks: []
+      value_low:
+        type: str
+        nullable: false
+        unique: false
+        description: Low the derivation returns (string, as written to the params file).
+        checks: []
+      value_central:
+        type: str
+        nullable: false
+        unique: false
+        description: Central it returns.
+        checks: []
+      value_high:
+        type: str
+        nullable: false
+        unique: false
+        description: High it returns.
+        checks: []
+      reproduces_legacy:
+        type: bool
+        nullable: false
+        unique: false
+        description: True when the returned strings equal the params file the canonical runs used.
+        checks: []
+      traceable:
+        type: bool
+        nullable: false
+        unique: false
+        description: True when at least one evidence row supports the value.
+        checks: []
+  runs:
+    description: Registered model runs.
+    origin: evidence/tables/runs.csv (canonical, append-only; pipeline.runs.register)
+    columns:
+      run_id:
+        type: str
+        nullable: false
+        unique: true
+        description: Run folder name under runs/.
+        checks: []
+      role:
+        type: str
+        nullable: false
+        unique: false
+        description: canonical, reproduction, backtest, sensitivity, variant or historical.
+        checks: []
+      command:
+        type: str
+        nullable: false
+        unique: false
+        description: Command that produced it.
+        checks: []
+      git_sha:
+        type: str
+        nullable: false
+        unique: false
+        description: Commit of the code (the commit that recorded the run, for historical runs).
+        checks: []
+      config_hash:
+        type: str
+        nullable: false
+        unique: false
+        description: SHA-256 (first 16) of the run's config.yaml.
+        checks: []
+      param_table_version:
+        type: str
+        nullable: false
+        unique: false
+        description: SHA-256 (first 12) of the run's params_used.csv.
+        checks: []
+      seeds:
+        type: str
+        nullable: false
+        unique: false
+        description: JSON of the seeds used (stochastic, morris, sobol).
+        checks: []
+      env_lock_hash:
+        type: str
+        nullable: false
+        unique: false
+        description: 'SHA-256 (first 16) of uv.lock for runs made in the locked environment; legacy runs: the pip freeze of .venv.'
+        checks: []
+      started_at:
+        type: str
+        nullable: false
+        unique: false
+        description: Start time (from the folder name or the run log).
+        checks: []
+      finished_at:
+        type: str
+        nullable: false
+        unique: false
+        description: Last file written.
+        checks: []
+      outputs_path:
+        type: str
+        nullable: false
+        unique: false
+        description: Path of the per-draw outputs (Parquet) for this run, if any.
+        checks: []
+      notes:
+        type: str
+        nullable: false
+        unique: false
+        description: What the run was for.
+        checks: []
+  run_roles:
+    description: Which run holds which role, as decided (append-only; the latest row for a role holds).
+    origin: evidence/tables/run_roles.csv (append-only; Quinn's decisions, pipeline.runs.register)
+    columns:
+      seq:
+        type: int64
+        nullable: false
+        unique: true
+        description: Order in which the decisions were recorded.
+        checks:
+        - '<Check greater_than_or_equal_to: greater_than_or_equal_to(1)>'
+      run_id:
+        type: str
+        nullable: false
+        unique: false
+        description: Run (runs/<run_id>, registered in runs).
+        checks: []
+      role:
+        type: str
+        nullable: false
+        unique: false
+        description: canonical (the results reported) or reference (what pipeline runs are compared with).
+        checks:
+        - '<Check isin: isin([''canonical'', ''reference''])>'
+      since:
+        type: str
+        nullable: false
+        unique: false
+        description: Date the role was given.
+        checks: []
+      decided_by:
+        type: str
+        nullable: false
+        unique: false
+        description: Who decided it (Quinn's decision, or the pipeline for the canonical run of the current inputs).
+        checks: []
+      note:
+        type: str
+        nullable: false
+        unique: false
+        description: Why.
+        checks: []
+  outputs:
+    description: Per-draw results in long form (Parquet, one file per run and table). Summary tables are views over these.
+    origin: view over runs/*/outputs/draws.parquet (pipeline.runs.outputs)
+    columns:
+      run_id:
+        type: str
+        nullable: false
+        unique: false
+        description: Run.
+        checks: []
+      slice:
+        type: str
+        nullable: false
+        unique: false
+        description: p and operating-point slice (p-central_op-defect, ...).
+        checks: []
+      draw:
+        type: int64
+        nullable: false
+        unique: false
+        description: 'Draw index (common random numbers: the same draw across pairs).'
+        checks:
+        - '<Check greater_than_or_equal_to: greater_than_or_equal_to(0)>'
+      allied:
+        type: str
+        nullable: false
+        unique: false
+        description: Allied scenario (M, M-full, M-fold, ...).
+        checks: []
+      retaliation:
+        type: str
+        nullable: false
+        unique: false
+        description: Retaliation (TC, TCf, R0, ...).
+        checks: []
+      series:
+        type: str
+        nullable: false
+        unique: false
+        description: relative_installed, delay_china_installed, rest_loss, ...
+        checks: []
+      q_since_cut:
+        type: int64
+        nullable: false
+        unique: false
+        description: Quarters since the cut.
+        checks: []
+      value:
+        type: float64
+        nullable: true
+        unique: false
+        description: Value (months for delays; shares for losses).
+        checks: []
+  parameter_history:
+    description: ''
+    origin: evidence/tables/parameter_history.csv (pipeline.derivations.history)
+    columns:
+      param:
+        description: Parameter name.
+      commit:
+        description: Commit that introduced or changed it.
+      date:
+        description: Commit date.
+      subject:
+        description: Commit subject (the session and step).
+      file:
+        description: Params file.
+      event:
+        description: introduced / values changed / removed.
+      value_low:
+        description: Low after the event.
+      value_central:
+        description: Central after the event.
+      value_high:
+        description: High after the event.
+  legacy_row_map:
+    description: ''
+    origin: evidence/tables/legacy_row_map.csv (the migration)
+    columns:
+      legacy_file:
+        description: Legacy file.
+      legacy_row:
+        description: Line in it (header = 1).
+      evidence_ids:
+        description: Evidence ids it became (';').
+      how:
+        description: migrated / duplicate of the combined ledger's row / one row per quantity / ...
+  proposals:
+    description: ''
+    origin: evidence/tables/proposals.csv (pipeline.evidence.proposals build, from evidence/proposals/<block>.yaml)
+    columns:
+      proposal_id:
+        description: Proposal (block-P-number); a proposal with values is also an evidence row of that id.
+      block:
+        description: Research block (Q1-Q7; Q6 is research/Q4/Q6).
+      param:
+        description: Model parameter it proposes values for (existing or new), or a structural change in brackets.
+      kind:
+        description: existing / new / keep / structural.
+      p6_low:
+        description: Its values in the phase-6 canonical run (p6_central, p6_high likewise).
+      proposed_low:
+        description: The handoff's proposed values (proposed_central, proposed_high).
+      range_rule_alone:
+        description: What the range rule by itself would have allowed (CONVENTIONS.md 2), before decision 10.
+      status:
+        description: proposed / adopted / rejected / deferred.
+      status_reason:
+        description: Why.
+      adopted_low:
+        description: The values adopted (adopted_central, adopted_high).
+  interview_targets:
+    description: ''
+    origin: evidence/tables/interview_targets.csv (phase 7, A.2)
+    columns:
+      target_id:
+        description: Target.
+      who:
+        description: Role or organisation.
+      params:
+        description: Parameters they would narrow (';').
+      voi_rank:
+        description: Rank by value of information (step D).
+  open_questions:
+    description: ''
+    origin: evidence/tables/open_questions.csv (phase 7, A.2)
+    columns:
+      question_id:
+        description: Question.
+      question:
+        description: The question.
+      params:
+        description: Parameters it would narrow (';').
+      voi_rank:
+        description: Rank by value of information (step D).
+  raw_files:
+    description: ''
+    origin: union of the raw manifests
+    columns:
+      manifest:
+        description: Which manifest.
+      path:
+        description: Repository path of the raw file.
+      sha256:
+        description: Its SHA-256.
+      bytes:
+        description: Size.
+  draw_parameters:
+    description: ''
+    origin: view over runs/*/outputs/draw_parameters.parquet
+    columns:
+      run_id:
+        description: Run.
+      slice:
+        description: Slice.
+      draw:
+        description: Draw index.
+      <parameter>:
+        description: 'One column per drawn parameter: its value in that draw.'
+  draw_info:
+    description: ''
+    origin: view over runs/*/outputs/draw_info.parquet
+    columns:
+      run_id:
+        description: Run.
+      slice:
+        description: Slice.
+      draw:
+        description: Draw index.
+      <indicator>:
+        description: Regime, power-bound flags, whether each fold event happened, non-fab shares, the West stage that binds.
+  robustness_draws:
+    description: ''
+    origin: view over runs/*/outputs/robustness_draws.parquet
+    columns:
+      run_id:
+        description: Run.
+      draw:
+        description: Draw.
+      bottleneck_mode:
+        description: min / ces / yield.
+      spec:
+        description: Structural variant.
+      <pair|measure|quarter>:
+        description: Relative delay (months) of a reported pair at a claim quarter.
+  analysis_plan_claims:
+    description: ''
+    origin: analysis_plan/analysis_plan.yaml
+    columns:
+      claim_id:
+        description: Pre-registered claim.
+      definition:
+        description: Its outcome, slices, robustness rule and thresholds (JSON).
+  deviations:
+    description: ''
+    origin: analysis_plan/deviations.yaml
+    columns:
+      id:
+        description: Deviation id.
+      date:
+        description: Date.
+      change:
+        description: What changed.
+      reason:
+        description: Why.
+      results_seen_first:
+        description: Whether results were seen before the change.
+  audit_verdicts:
+    description: The independent audit's verdict on each sampled evidence row.
+    origin: validation/audit/verdicts.csv joined to validation/audit/sample.csv
+    columns:
+      audit_id:
+        type: VARCHAR
+        description: Audit row.
+      evidence_id:
+        type: VARCHAR
+        description: Evidence row audited.
+      verdict:
+        type: VARCHAR
+        description: correct / minor error / major error / unverifiable.
+      what_was_checked:
+        type: VARCHAR
+        description: ''
+      finding:
+        type: VARCHAR
+        description: What the auditor found.
+      corrected_value:
+        type: VARCHAR
+        description: ''
+      auditor:
+        type: VARCHAR
+        description: ''
+      stratum:
+        type: VARCHAR
+        description: Grade stratum of the sample (A, B, C, D, ungraded).
+      collection:
+        type: VARCHAR
+        description: ''
+  census_results:
+    description: 'Phase 7, C.1: the census of every load-bearing evidence row; error rates with Wilson 95% intervals, overall and by kind of row.'
+    origin: validation/census/results.csv (pipeline.validation.census score)
+    columns:
+      rows:
+        type: VARCHAR
+        description: ''
+      checked:
+        type: BIGINT
+        description: ''
+      verifiable:
+        type: BIGINT
+        description: ''
+      unverifiable:
+        type: BIGINT
+        description: ''
+      errors:
+        type: BIGINT
+        description: ''
+      major:
+        type: BIGINT
+        description: ''
+      error_rate:
+        type: DOUBLE
+        description: ''
+      error_low:
+        type: DOUBLE
+        description: ''
+      error_high:
+        type: DOUBLE
+        description: ''
+      major_rate:
+        type: DOUBLE
+        description: ''
+      major_low:
+        type: DOUBLE
+        description: ''
+      major_high:
+        type: DOUBLE
+        description: ''
+  audit_phase7_results:
+    description: 'Phase 7, C.2: the fresh stratified audit of the evidence outside the census, after its corrections; error rates by stratum with Wilson 95% intervals.'
+    origin: validation/audit_phase7/results.csv (pipeline.validation.audit_sample score --dir validation/audit_phase7)
+    columns:
+      stratum:
+        type: VARCHAR
+        description: ''
+      sampled:
+        type: BIGINT
+        description: ''
+      verifiable:
+        type: BIGINT
+        description: ''
+      unverifiable:
+        type: BIGINT
+        description: ''
+      errors:
+        type: BIGINT
+        description: ''
+      error_rate:
+        type: DOUBLE
+        description: ''
+      error_rate_ci95:
+        type: VARCHAR
+        description: ''
+      major_errors:
+        type: BIGINT
+        description: ''
+      major_error_rate:
+        type: DOUBLE
+        description: ''
+      major_ci95:
+        type: VARCHAR
+        description: ''
+      stratum_size:
+        type: BIGINT
+        description: ''
+  audit_results:
+    description: Error rates by stratum with Wilson 95% intervals.
+    origin: validation/audit/results.csv (pipeline.validation.audit_sample score)
+    columns:
+      stratum:
+        type: VARCHAR
+        description: Grade stratum, or all (unweighted / weighted by stratum size).
+      sampled:
+        type: BIGINT
+        description: ''
+      verifiable:
+        type: BIGINT
+        description: ''
+      unverifiable:
+        type: BIGINT
+        description: ''
+      errors:
+        type: BIGINT
+        description: ''
+      error_rate:
+        type: DOUBLE
+        description: Errors over verifiable rows.
+      error_rate_ci95:
+        type: VARCHAR
+        description: ''
+      major_errors:
+        type: BIGINT
+        description: ''
+      major_error_rate:
+        type: DOUBLE
+        description: Major errors over verifiable rows.
+      major_ci95:
+        type: VARCHAR
+        description: ''
+      stratum_size:
+        type: BIGINT
+        description: ''
+  history_matching:
+    description: Draws not ruled out (implausibility under 3) by episode.
+    origin: validation/results/history_matching.csv (pipeline.validation.calibrate)
+    columns:
+      episode:
+        description: smic, ymtc, gallium, magnets.
+      nroy_share:
+        description: Share of the prior's draws not ruled out.
+  heldout_scores:
+    description: Scores on one episode of the ensemble calibrated on another.
+    origin: validation/results/heldout_scores.csv (pipeline.validation.calibrate)
+    columns:
+      calibrated_on:
+        description: Episode used to weight the draws.
+      scored_on:
+        description: Episode scored.
+      skill:
+        description: 1 - calibrated score / prior score.
+  headline_under_calibration:
+    description: The canonical headline reweighted by the NROY draws (diagnostic, not adopted).
+    origin: validation/results/headline_under_calibration.csv (pipeline.validation.calibrate)
+    columns: {}
+  headline_calibrated:
+    description: 'D-HC-16 (D214): the prior headline and the calibrated reading beside it (YMTC likelihood on the china_soften factor, graded dip, weights per spec);
+      the prior leads.'
+    origin: validation/results/headline_calibrated.csv (pipeline.validation.calibrated)
+    columns:
+      lead:
+        description: Which reading leads (prior until the registered promotion test says otherwise).
+      section:
+        description: H1 (lead slice quantiles), claim (claim_assertion shares per spec and bottleneck rule), claim_min, ess, sensitivity.
+      prior:
+        description: The canonical (unweighted) value.
+      calibrated:
+        description: The same cell under the registered weights.
+      calibrated_se:
+        description: sqrt(p (1 - p) / ESS) for a share.
+      ess:
+        description: Effective sample size of the weights.
+      episode_changed:
+        description: Whether the spec changes the YMTC replay (else its weights equal the default's).
+      reads_service_loss:
+        description: Whether the spec's headline reads etch.service_loss, whose high end rests on the same record.
+  calibration_weights:
+    description: Each spec and bottleneck rule's factor-only weight fit (intercept, slope of the fractional logistic), ESS and replay status.
+    origin: validation/results/calibration_weights.csv (pipeline.validation.calibrated)
+    columns: {}
+  calibration_promotion:
+    description: 'The registered promotion test (D214): each unseen item (2027 forecasts, later logic or HBM episodes), its scores under the prior and the calibrated
+      reading, and the cumulative verdict.'
+    origin: validation/results/calibration_promotion.csv (pipeline.validation.calibrated)
+    columns: {}
+  constrained_parameters:
+    description: Parameters whose distribution the YMTC NROY set moves (KS test).
+    origin: validation/results/constrained_parameters.csv (pipeline.validation.calibrate)
+    columns: {}
+  prior_predictive:
+    description: The prior ensemble against 2023-26 observables.
+    origin: validation/results/prior_predictive.csv (pipeline.validation.prior_predictive)
+    columns:
+      check:
+        description: Observable.
+      observed:
+        description: Recorded value.
+      pit:
+        description: Share of draws below it.
+      verdict:
+        description: consistent / tension.
+  reconciliation:
+    description: Model quantities against independent estimates (CTS, Epoch, SemiAnalysis).
+    origin: validation/results/reconciliation.csv (pipeline.validation.reconcile)
+    columns:
+      quantity:
+        description: What is compared.
+      independent_source:
+        description: Whose estimate.
+      ranges_overlap:
+        description: Whether the model's 5-95% range and the estimate's range overlap.
+  variance_share:
+    description: Every drawn parameter by the share of the 16-quarter headline's variance it would explain if known (first-order; what the reorganisation called EVPPI).
+    origin: validation/results/variance_share.csv (pipeline.validation.evppi)
+    columns:
+      param:
+        description: Parameter.
+      variance_share:
+        description: Var(E[Y | x]) / Var(Y), cross-fitted splines.
+      above_noise:
+        description: Above the 95th percentile of 40 permutations.
+  variance_share_detail:
+    description: The variance share by output and parameter.
+    origin: validation/results/variance_share_detail.csv (pipeline.validation.evppi)
+    columns: {}
+  variance_share_groups:
+    description: Groups' variance share as cross-validated explained variance (FIX-002).
+    origin: validation/results/variance_share_groups.csv (pipeline.validation.evppi)
+    columns:
+      group:
+        description: Parameter group (every drawn row in one), or the joint fit's total and remainder rows.
+      share_additive:
+        description: The group's own additive splines.
+      share_boosting:
+        description: The group's own gradient boosting.
+      share_joint:
+        description: The group's part of one lasso fit on every row (shares add up to the total row).
+  voi_decisions:
+    description: Decision-based EVPPI of every drawn parameter for each decision of the analysis plan (phase 7, D).
+    origin: validation/results/voi_decisions.csv (pipeline.validation.voi)
+    columns:
+      param:
+        description: Parameter.
+      decision:
+        description: A claim assertion or the policy choice.
+      evppi:
+        description: Expected loss avoided by learning the parameter (loss units of the decision).
+      evpi:
+        description: The decision's EVPI.
+      share_of_evpi:
+        description: EVPPI / EVPI.
+      kind:
+        description: learnable / structural / aleatory.
+      block:
+        description: Main block of the model.
+  voi_groups:
+    description: Group EVPPI of the model's main blocks and of each copula group's members, per decision, per compound decision (claims, policy) and their mean ('all
+      (mean of claims and policy)', the ranking's measure).
+    origin: validation/results/voi_groups.csv (pipeline.validation.voi)
+    columns:
+      share_of_evpi:
+        description: Group EVPPI / EVPI.
+      floor_share:
+        description: The same with the group's rows permuted together (noise floor).
+      above_noise:
+        description: share_of_evpi > floor_share.
+  voi_structural:
+    description: The sampler's factors and correlations (structural, not learnable) and each copula group's signal attributed to its members.
+    origin: validation/results/voi_structural.csv (pipeline.validation.voi)
+    columns: {}
+  voi_conditional:
+    description: 'Phase 8 (Q96): each member of a copula group the plan holds fixed (china_soften), on its value with the group''s shared component known (conditional
+      EVPPI), per decision; and the shared component''s own value per compound decision (role ''shared component'').'
+    origin: validation/results/voi_conditional.csv (pipeline.validation.voi)
+    columns:
+      copula_group:
+        description: The group held fixed.
+      param:
+        description: Member (or the group's shared component).
+      evppi:
+        description: EVPPI(member, shared component) - EVPPI(shared component), capped; for the shared component, its own EVPPI.
+      factor_evppi:
+        description: EVPPI of the shared component alone.
+      noise_floor_95:
+        description: 95th percentile of the estimator on 40 permutations of a member, the shared component kept.
+      role:
+        description: member / shared component.
+      moves_decisions:
+        description: 'Member rows: False where no decision depends on the row (FIX-047).'
+      unread:
+        description: 'Member rows: why the run''s config does not read the row ('''' where it does; FIX-076).'
+      counted:
+        description: 'Member rows: share_of_evpi where above its noise floor on a read, decision-moving, untied row, else 0 (FIX-076); shared component: its compound
+          share above the floor. Rank on this, never on evppi.'
+  voi_groups_conditional:
+    description: 'Phase 8 (section 4.5): each main block''s group EVPPI with a held-fixed copula group''s shared component known (additive splines), per decision,
+      per compound decision and their mean, beside its floor.'
+    origin: validation/results/voi_groups_conditional.csv (pipeline.validation.voi)
+    columns:
+      group:
+        description: Block (or the reallocation channels alone).
+      given:
+        description: What is held fixed.
+      share_of_evpi:
+        description: Conditional group EVPPI / EVPI.
+      floor_share:
+        description: The same with the block's rows permuted together (noise floor).
+  elicitation_targets:
+    description: 'Phase 8 (Q96): the elicitation targets by the questionnaire''s selection rule on the current ranking, and the question that asks each.'
+    origin: validation/results/elicitation_targets.csv (pipeline.validation.elicitation_targets)
+    columns:
+      param:
+        description: Parameter.
+      rank_voi:
+        description: Rank by value of information.
+      eligible:
+        description: Meets the selection rule.
+      why_not:
+        description: Why a parameter above it in rank is not a target.
+      target:
+        description: One of the targets.
+      question_id:
+        description: The questionnaire's question for it ('' if none is written).
+      leg:
+        description: '1: ranked by value of information; 2: a question deciding between live specifications binding a headline cell (D-HC-38).'
+      decision:
+        description: 'Leg 2: the DECISIONS entries that put the question there.'
+  worth_learning:
+    description: Every learnable parameter ranked by its value of information for the plan's decisions.
+    origin: validation/results/worth_learning.csv (pipeline.validation.voi)
+    columns:
+      param:
+        description: Parameter.
+      voi_score:
+        description: Mean over the two compound decisions (claims, policy) of EVPPI / EVPI, each counted above its noise floor.
+      claims_share:
+        description: Share of the claim assertions' EVPI.
+      policy_share:
+        description: Share of the policy choice's EVPI.
+      variance_share:
+        description: Its variance share beside it.
+      rank_voi:
+        description: Rank.
+  open_questions_by_voi:
+    description: The open questions of A.2 ranked by the value of information of the parameters they would narrow.
+    origin: validation/results/open_questions_by_voi.csv (pipeline.validation.voi)
+    columns: {}
+  interview_targets_by_voi:
+    description: The interview targets of A.2, ranked likewise.
+    origin: validation/results/interview_targets_by_voi.csv (pipeline.validation.voi)
+    columns: {}
+  forecasts:
+    description: The registered forecasts, one row each.
+    origin: validation/forecasts.yaml (frozen; validation/forecasts.frozen.json)
+    columns:
+      forecast_id:
+        type: VARCHAR
+        description: 'F1..F14 (F8-F14: the second registration, block FC).'
+      statement:
+        type: VARCHAR
+        description: ''
+      kind:
+        type: VARCHAR
+        description: ''
+      model_quantity:
+        type: VARCHAR
+        description: ''
+      q05:
+        type: DOUBLE
+        description: ''
+      q25:
+        type: DOUBLE
+        description: ''
+      q50:
+        type: DOUBLE
+        description: Predictive median (continuous).
+      q75:
+        type: DOUBLE
+        description: ''
+      q95:
+        type: DOUBLE
+        description: ''
+      probability:
+        type: DOUBLE
+        description: Predictive probability (binary).
+      resolution:
+        type: VARCHAR
+        description: ''
+      resolution_date:
+        type: VARCHAR
+        description: When it resolves.
+      scoring:
+        type: VARCHAR
+        description: ''
+      created:
+        type: VARCHAR
+        description: ''
+      model_commit:
+        type: VARCHAR
+        description: ''
+  forecast_scores:
+    description: Scores of resolved forecasts (CRPS, PIT, Brier, log).
+    origin: validation/results/forecast_scores.csv (pipeline.validation.score_forecasts)
+    columns: {}
+  reproduction:
+    description: File-by-file comparisons of runs with the reference run.
+    origin: docs/reorg/reproduction/*.csv and build/reproduction/*.csv (pipeline.runs.compare)
+    columns:
+      file:
+        type: VARCHAR
+        description: File in the run folder.
+      status:
+        type: VARCHAR
+        description: identical / differs / missing / new.
+      explained_by:
+        type: VARCHAR
+        description: The logged fix or setting that explains a difference ('' if unexplained).
+      detail:
+        type: VARCHAR
+        description: ''
+      columns:
+        type: VARCHAR
+        description: ''
+      max_abs_diff:
+        type: VARCHAR
+        description: ''
+      comparison:
+        type: VARCHAR
+        description: Which comparison.
+      sha256_before_bb804ab:
+        type: VARCHAR
+        description: 'validation/reproduction/b4_p6_before_after.csv: the file''s sha256 in the run before commit bb804ab.'
+      sha256_after_b4:
+        type: VARCHAR
+        description: 'validation/reproduction/b4_p6_before_after.csv: the file''s sha256 after lane B4''s change.'
+      identical:
+        type: VARCHAR
+        description: 'validation/reproduction/b4_p6_before_after.csv: yes when the two hashes are equal.'
+  spec_classes:
+    description: 'Every robustness specification classified, mechanically from analysis_plan/deviations.yaml and the specs'' comments: live, superseded on evidence
+      (left out of the live-set column only) or superseded on judgement.'
+    origin: validation/robustness/spec_classes.csv (pipeline.validation.spec_classes; DECISIONS.md D-HC-11)
+    columns:
+      spec:
+        type: VARCHAR
+        description: Robustness specification (robustness_rule.specs).
+      class:
+        type: VARCHAR
+        description: live / superseded on evidence / superseded on judgement.
+      deviation:
+        type: VARCHAR
+        description: The deviation the class rests on.
+      source:
+        type: VARCHAR
+        description: ''
+      quote:
+        type: VARCHAR
+        description: The clause read.
+      basis:
+        type: VARCHAR
+        description: The evidence markers the deviation cites.
+      reason:
+        type: VARCHAR
+        description: ''
+  smic_backtest_scores:
+    description: SMIC backtest scores by variant, for every backtest run.
+    origin: runs/*/smic_backtest6_scores.csv (pipeline.validation.smic_backtest)
+    columns:
+      run_id:
+        description: Backtest run.
+      variant:
+        description: Model variant.
+      within_record_1_3_5:
+        description: Share of draws within the record's range.
+views:
+  robustness: Every run's ROBUSTNESS.csv (claim, bottleneck rule, specification, share of draws, verdict), with its run id; columns differ by phase.
+  headline_grid6: 'Every run''s headline_grid6.csv: the model''s own phase-6 summary by regime, policy, pair, series, quarter and slice (the slices without per-draw
+    files); from phase 8b also by certification scenario (cert, with cert_bounding marking C-B-fast and C-A).'
+  robustness_verdicts: 'Every run''s ROBUSTNESS_VERDICTS.csv (model.verdicts; D-HC-11): per claim the plan''s full-set verdict first, then robust_false and the two-sided
+    reading, the binding specs, each certification scenario''s reading and the live set''s.'
+  robustness_floors: 'Every run''s ROBUSTNESS_FLOORS.csv (model.verdicts; D-HC-11): per size cell (measure, pair, quarter) the largest threshold robust and the smallest
+    robust false, in every set, and the specs binding the threshold above the floor.'
+  mechanism_effects6: 'Every run''s mechanism_effects6.csv: paired effects of each structural variant on the same draws.'
+  p6_morris: 'Every run''s p6_morris.csv: Morris screening (mu*, sigma) by output and parameter.'
+  p6_sobol: 'Every run''s p6_sobol.csv: Sobol first- and total-order indices by output and parameter (created once a run has the file).'
+  headline_summary: Quantiles (p05..p95, linear interpolation as numpy), mean and shares over 1/3/6/12 months, computed from `outputs` by run, slice, pair, series
+    and quarter. Equals the model's headline_grid6.csv for the lead slice (tests/test_database.py).
+  canonical_run: 'The run that holds the role canonical now: the latest such row of run_roles.'
+  evidence_current: 'The evidence in force: every evidence row that no later row supersedes (a correction names the row it supersedes; phase 7 decision 8).'
+  evidence_full: evidence joined to its source, the raw layer's archive record and the quote check.
+  assumption_register: Every parameter with its distribution, class, grade and owner, joined to its derivation (method, function, evidence, reason). docs/ASSUMPTION_REGISTER.md
+    is generated from it.

@@ -1,0 +1,31 @@
+region,line,horizon,unit,p50_min,p50_max,p05_min,p95_max,p50_default,default,git
+us,gw,2027Q4,GW,51.2629,51.2629,39.6782,67.279,,anchored/min,ce6fc7c5
+us,gw,2028Q4,GW,69.0824,69.0824,50.7782,95.3788,,anchored/min,ce6fc7c5
+us,gw,2030Q4,GW,106.458,106.458,75.3115,148.095,,anchored/min,ce6fc7c5
+us,installed,2027Q4,M B300e,30.1359,43.2064,18.9659,58.5153,43.2064,anchored/min,ce6fc7c5
+us,installed,2028Q4,M B300e,47.1392,84.2038,28.0935,113.305,84.2038,anchored/min,ce6fc7c5
+us,installed,2030Q4,M B300e,100.14,220.956,56.8727,356.031,220.956,anchored/min,ce6fc7c5
+us,installed_power,2027Q4,GW,51.2629,68.5414,39.6782,104.862,51.2629,anchored/min,ce6fc7c5
+us,installed_power,2028Q4,GW,69.0824,100.576,50.7782,145.659,69.0824,anchored/min,ce6fc7c5
+us,installed_power,2030Q4,GW,106.458,196.088,75.3115,317.833,106.458,anchored/min,ce6fc7c5
+us,need_gw,2027Q4,GW,61.3418,61.3418,45.4393,81.9133,,anchored/min,ce6fc7c5
+us,need_gw,2028Q4,GW,100.576,100.576,71.63,139.814,,anchored/min,ce6fc7c5
+us,need_gw,2030Q4,GW,196.088,196.088,121.194,317.833,,anchored/min,ce6fc7c5
+us,powered,2027Q4,M B300e,29.9192,43.2064,18.7652,58.5153,38.4892,anchored/min,ce6fc7c5
+us,powered,2028Q4,M B300e,46.8186,84.2038,27.831,113.305,65.5031,anchored/min,ce6fc7c5
+us,powered,2030Q4,M B300e,99.5197,220.956,56.4664,356.031,144.939,anchored/min,ce6fc7c5
+west,gw,2027Q4,GW,58.099,58.099,44.8427,76.3967,,anchored/min,ce6fc7c5
+west,gw,2028Q4,GW,78.3204,78.3204,57.2762,108.214,,anchored/min,ce6fc7c5
+west,gw,2030Q4,GW,120.532,120.532,85.3353,168.418,,anchored/min,ce6fc7c5
+west,installed,2027Q4,M B300e,34.1231,50.0966,21.4515,67.6142,50.0966,anchored/min,ce6fc7c5
+west,installed,2028Q4,M B300e,53.3607,102.2,31.788,137.076,102.2,anchored/min,ce6fc7c5
+west,installed,2030Q4,M B300e,113.413,276.226,64.401,442.389,276.226,anchored/min,ce6fc7c5
+west,installed_power,2027Q4,GW,58.099,77.5445,44.8427,118.312,58.099,anchored/min,ce6fc7c5
+west,installed_power,2028Q4,GW,78.3204,120.593,57.2762,167.589,78.3204,anchored/min,ce6fc7c5
+west,installed_power,2030Q4,GW,120.532,242.231,85.3353,389.996,120.532,anchored/min,ce6fc7c5
+west,need_gw,2027Q4,GW,70.7922,70.7922,52.3284,94.7629,,anchored/min,ce6fc7c5
+west,need_gw,2028Q4,GW,120.593,120.593,85.4202,167.589,,anchored/min,ce6fc7c5
+west,need_gw,2030Q4,GW,242.231,242.231,148.65,389.996,,anchored/min,ce6fc7c5
+west,powered,2027Q4,M B300e,33.8948,50.0966,21.2035,67.6142,44.1595,anchored/min,ce6fc7c5
+west,powered,2028Q4,M B300e,53.0283,102.2,31.6058,137.076,76.0035,anchored/min,ce6fc7c5
+west,powered,2030Q4,M B300e,112.788,276.226,63.7895,442.389,168.095,anchored/min,ce6fc7c5

@@ -1,0 +1,1024 @@
+input_id,country,table,view,industry,industry_name,share,end_uses,concordance_sources,flags,split_id,basis_flag
+re_compounds,US,BEA2017_detail,first_user,325180,Other basic inorganic chemical manufacturing,0.370000,re:catalysts,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,first_user,3259A0,All other chemical product and preparation manufacturing,0.370000,re:catalysts,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,first_user,327100,Clay product and refractory manufacturing,0.025000,re:glass_ceramics,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,first_user,327200,Glass and glass product manufacturing,0.050000,re:glass_ceramics,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,first_user,327910,Abrasive product manufacturing,0.040000,re:polishing,WRITER,WRITER,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,first_user,327999,Miscellaneous nonmetallic mineral products,0.025000,re:glass_ceramics,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,first_user,331110,Iron and steel mills and ferroalloy manufacturing,0.060000,re:metallurgy,WRITER,WRITER,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,first_user,UNALLOCATED,share of the split with no stated use,0.060000,other,,,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,chained,325180,Other basic inorganic chemical manufacturing,0.370000,re:catalysts,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,chained,3259A0,All other chemical product and preparation manufacturing,0.370000,re:catalysts,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,chained,327100,Clay product and refractory manufacturing,0.025000,re:glass_ceramics,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,chained,327200,Glass and glass product manufacturing,0.050000,re:glass_ceramics,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,chained,327910,Abrasive product manufacturing,0.040000,re:polishing,WRITER,WRITER,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,chained,327999,Miscellaneous nonmetallic mineral products,0.025000,re:glass_ceramics,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,chained,331110,Iron and steel mills and ferroalloy manufacturing,0.060000,re:metallurgy,WRITER,WRITER,S_RE_US2021,COUNTRY
+re_compounds,US,BEA2017_detail,chained,UNALLOCATED,share of the split with no stated use,0.060000,other,,,S_RE_US2021,COUNTRY
+re_compounds,JP,JP2020_basic,first_user,208909,その他の化学最終製品,0.096331,jp_re:ce_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,first_user,211101,石油製品,0.112573,jp_re:ce_mixed;jp_re:la_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,first_user,251109,その他のガラス製品,0.119252,jp_re:ce_mixed;jp_re:y_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,first_user,259902,研磨材,0.096331,jp_re:ce_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,first_user,259909,その他の窯業・土石製品,0.039165,jp_re:la_mixed;jp_re:y_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,first_user,311501,光学機械・レンズ,0.016243,jp_re:la_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,first_user,329909,その他の電子部品,0.016243,jp_re:la_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,first_user,339901,電球類,0.039698,jp_re:eu_phosphor;jp_re:la_mixed;jp_re:y_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,first_user,339903,電池,0.210445,jp_re:nimh,WRITER,WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,first_user,339909,その他の電気機械器具,0.253720,jp_re:ndfeb;jp_re:smco,RT2B_JP_ROWS,CHAIN_TO_MAGNETS;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,208909,その他の化学最終製品,0.096331,jp_re:ce_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,211101,石油製品,0.112573,jp_re:ce_mixed;jp_re:la_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,251109,その他のガラス製品,0.119252,jp_re:ce_mixed;jp_re:y_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,259902,研磨材,0.096331,jp_re:ce_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,259909,その他の窯業・土石製品,0.039165,jp_re:la_mixed;jp_re:y_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,311501,光学機械・レンズ,0.016243,jp_re:la_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,329909,その他の電子部品,0.024742,jp_re:la_mixed;jp_re:ndfeb;jp_re:smco;mag:bonded,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,331101,回転電気機械,0.112652,jp_re:ndfeb;jp_re:smco;mag:indmotor;mag:wind,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,331109,その他の産業用電気機器,0.006977,jp_re:ndfeb;jp_re:smco;mag:other_sintered,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,332102,民生用電気機器（エアコンを除く。）,0.008500,jp_re:ndfeb;jp_re:smco;mag:bonded,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,339901,電球類,0.039698,jp_re:eu_phosphor;jp_re:la_mixed;jp_re:y_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,339903,電池,0.210445,jp_re:nimh,WRITER,WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,341102,携帯電話機,0.024865,jp_re:ndfeb;jp_re:smco;mag:ce,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,341202,電気音響機器,0.024865,jp_re:ndfeb;jp_re:smco;mag:ce,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,342103,電子計算機附属装置,0.024865,jp_re:ndfeb;jp_re:smco;mag:ce,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,351101,乗用車（ハイブリッド車）,0.015477,jp_re:ndfeb;jp_re:smco;mag:ev,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,353102,自動車部品,0.020044,jp_re:ndfeb;jp_re:smco;mag:veh_nondrive,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WRITER,S_RE_JP,COUNTRY
+re_compounds,JP,JP2020_basic,chained,359901,自転車,0.006977,jp_re:ndfeb;jp_re:smco;mag:other_sintered,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_compounds,NL,ICIO2023,first_user,C19,Coke and refined petroleum products,0.160000,re:fcc,EU_T153,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,first_user,C20,Chemical and chemical products,0.300000,re:auto_catalysts;re:phosphors_pigments,EU_T153;WRITER,EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,first_user,C23,Other non-metallic mineral products,0.250000,re:ceramics;re:glass,EU_T160,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,first_user,C24,Basic metals,0.060000,re:metallurgy,EU_T160,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,first_user,C25,Fabricated metal products,0.040000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.030000,re:polishing,EU_T153,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,first_user,C27,Electrical equipment,0.090000,re:batteries;re:phosphors_pigments,EU_T160;WRITER,EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.070000,other,,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,chained,C19,Coke and refined petroleum products,0.160000,re:fcc,EU_T153,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,chained,C20,Chemical and chemical products,0.300000,re:auto_catalysts;re:phosphors_pigments,EU_T153;WRITER,EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,chained,C23,Other non-metallic mineral products,0.250000,re:ceramics;re:glass,EU_T160,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,chained,C24,Basic metals,0.060000,re:metallurgy,EU_T160,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.043100,mag:bonded;mag:ce;re:magnets;re:polishing,EU_T153;EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,chained,C27,Electrical equipment,0.103420,mag:bonded;mag:indmotor;re:batteries;re:magnets;re:phosphors_pigments,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,chained,C28,"Machinery and equipment, nec",0.006780,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.005600,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,chained,C30,Other transport equipment,0.001100,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,NL,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.070000,other,,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_compounds,KR,ICIO2023,first_user,C19,Coke and refined petroleum products,0.105000,re:catalysts,EU_T153,EQUAL_WEIGHT;WORLD,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,first_user,C20,Chemical and chemical products,0.109000,re:catalysts;re:pigments,EU_T153;WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,first_user,C23,Other non-metallic mineral products,0.120000,re:ceramics;re:glass,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,first_user,C24,Basic metals,0.080000,re:metallurgy,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,first_user,C25,Fabricated metal products,0.290000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;WORLD,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.130000,re:polishing,EU_T153,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,first_user,C27,Electrical equipment,0.080000,re:batteries;re:phosphors,EU_T160;EU_T164,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.090000,other,,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,chained,C19,Coke and refined petroleum products,0.105000,re:catalysts,EU_T153,EQUAL_WEIGHT;WORLD,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,chained,C20,Chemical and chemical products,0.109000,re:catalysts;re:pigments,EU_T153;WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,chained,C23,Other non-metallic mineral products,0.120000,re:ceramics;re:glass,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,chained,C24,Basic metals,0.080000,re:metallurgy,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.224975,mag:bonded;mag:ce;re:magnets;re:polishing,EU_T153;EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,chained,C27,Electrical equipment,0.177295,mag:bonded;mag:indmotor;re:batteries;re:magnets;re:phosphors,EU_T160;EU_T164;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,chained,C28,"Machinery and equipment, nec",0.049155,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.040600,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,chained,C30,Other transport equipment,0.007975,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_compounds,KR,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.090000,other,,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,first_user,C19,Coke and refined petroleum products,0.105000,re:catalysts,EU_T153,EQUAL_WEIGHT;WORLD,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,first_user,C20,Chemical and chemical products,0.109000,re:catalysts;re:pigments,EU_T153;WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,first_user,C23,Other non-metallic mineral products,0.120000,re:ceramics;re:glass,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,first_user,C24,Basic metals,0.080000,re:metallurgy,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,first_user,C25,Fabricated metal products,0.290000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;WORLD,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.130000,re:polishing,EU_T153,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,first_user,C27,Electrical equipment,0.080000,re:batteries;re:phosphors,EU_T160;EU_T164,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.090000,other,,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,chained,C19,Coke and refined petroleum products,0.105000,re:catalysts,EU_T153,EQUAL_WEIGHT;WORLD,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,chained,C20,Chemical and chemical products,0.109000,re:catalysts;re:pigments,EU_T153;WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,chained,C23,Other non-metallic mineral products,0.120000,re:ceramics;re:glass,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,chained,C24,Basic metals,0.080000,re:metallurgy,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.224975,mag:bonded;mag:ce;re:magnets;re:polishing,EU_T153;EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,chained,C27,Electrical equipment,0.177295,mag:bonded;mag:indmotor;re:batteries;re:magnets;re:phosphors,EU_T160;EU_T164;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,chained,C28,"Machinery and equipment, nec",0.049155,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.040600,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,chained,C30,Other transport equipment,0.007975,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_compounds,TW,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.090000,other,,WORLD,S_RE_WORLD2019,WORLD
+re_metals,US,BEA2017_detail,first_user,325180,Other basic inorganic chemical manufacturing,0.370000,re:catalysts,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,first_user,3259A0,All other chemical product and preparation manufacturing,0.370000,re:catalysts,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,first_user,327100,Clay product and refractory manufacturing,0.025000,re:glass_ceramics,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,first_user,327200,Glass and glass product manufacturing,0.050000,re:glass_ceramics,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,first_user,327910,Abrasive product manufacturing,0.040000,re:polishing,WRITER,WRITER,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,first_user,327999,Miscellaneous nonmetallic mineral products,0.025000,re:glass_ceramics,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,first_user,331110,Iron and steel mills and ferroalloy manufacturing,0.060000,re:metallurgy,WRITER,WRITER,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,first_user,UNALLOCATED,share of the split with no stated use,0.060000,other,,,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,chained,325180,Other basic inorganic chemical manufacturing,0.370000,re:catalysts,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,chained,3259A0,All other chemical product and preparation manufacturing,0.370000,re:catalysts,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,chained,327100,Clay product and refractory manufacturing,0.025000,re:glass_ceramics,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,chained,327200,Glass and glass product manufacturing,0.050000,re:glass_ceramics,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,chained,327910,Abrasive product manufacturing,0.040000,re:polishing,WRITER,WRITER,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,chained,327999,Miscellaneous nonmetallic mineral products,0.025000,re:glass_ceramics,WRITER,EQUAL_WEIGHT;WRITER,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,chained,331110,Iron and steel mills and ferroalloy manufacturing,0.060000,re:metallurgy,WRITER,WRITER,S_RE_US2021,COUNTRY
+re_metals,US,BEA2017_detail,chained,UNALLOCATED,share of the split with no stated use,0.060000,other,,,S_RE_US2021,COUNTRY
+re_metals,JP,JP2020_basic,first_user,208909,その他の化学最終製品,0.096331,jp_re:ce_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,first_user,211101,石油製品,0.112573,jp_re:ce_mixed;jp_re:la_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,first_user,251109,その他のガラス製品,0.119252,jp_re:ce_mixed;jp_re:y_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,first_user,259902,研磨材,0.096331,jp_re:ce_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,first_user,259909,その他の窯業・土石製品,0.039165,jp_re:la_mixed;jp_re:y_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,first_user,311501,光学機械・レンズ,0.016243,jp_re:la_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,first_user,329909,その他の電子部品,0.016243,jp_re:la_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,first_user,339901,電球類,0.039698,jp_re:eu_phosphor;jp_re:la_mixed;jp_re:y_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,first_user,339903,電池,0.210445,jp_re:nimh,WRITER,WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,first_user,339909,その他の電気機械器具,0.253720,jp_re:ndfeb;jp_re:smco,RT2B_JP_ROWS,CHAIN_TO_MAGNETS;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,208909,その他の化学最終製品,0.096331,jp_re:ce_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,211101,石油製品,0.112573,jp_re:ce_mixed;jp_re:la_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,251109,その他のガラス製品,0.119252,jp_re:ce_mixed;jp_re:y_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,259902,研磨材,0.096331,jp_re:ce_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,259909,その他の窯業・土石製品,0.039165,jp_re:la_mixed;jp_re:y_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,311501,光学機械・レンズ,0.016243,jp_re:la_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,329909,その他の電子部品,0.024742,jp_re:la_mixed;jp_re:ndfeb;jp_re:smco;mag:bonded,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,331101,回転電気機械,0.112652,jp_re:ndfeb;jp_re:smco;mag:indmotor;mag:wind,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,331109,その他の産業用電気機器,0.006977,jp_re:ndfeb;jp_re:smco;mag:other_sintered,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,332102,民生用電気機器（エアコンを除く。）,0.008500,jp_re:ndfeb;jp_re:smco;mag:bonded,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,339901,電球類,0.039698,jp_re:eu_phosphor;jp_re:la_mixed;jp_re:y_mixed,WRITER,EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,339903,電池,0.210445,jp_re:nimh,WRITER,WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,341102,携帯電話機,0.024865,jp_re:ndfeb;jp_re:smco;mag:ce,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,341202,電気音響機器,0.024865,jp_re:ndfeb;jp_re:smco;mag:ce,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,342103,電子計算機附属装置,0.024865,jp_re:ndfeb;jp_re:smco;mag:ce,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,351101,乗用車（ハイブリッド車）,0.015477,jp_re:ndfeb;jp_re:smco;mag:ev,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,353102,自動車部品,0.020044,jp_re:ndfeb;jp_re:smco;mag:veh_nondrive,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WRITER,S_RE_JP,COUNTRY
+re_metals,JP,JP2020_basic,chained,359901,自転車,0.006977,jp_re:ndfeb;jp_re:smco;mag:other_sintered,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_RE_JP,COUNTRY
+re_metals,NL,ICIO2023,first_user,C19,Coke and refined petroleum products,0.160000,re:fcc,EU_T153,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,first_user,C20,Chemical and chemical products,0.300000,re:auto_catalysts;re:phosphors_pigments,EU_T153;WRITER,EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,first_user,C23,Other non-metallic mineral products,0.250000,re:ceramics;re:glass,EU_T160,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,first_user,C24,Basic metals,0.060000,re:metallurgy,EU_T160,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,first_user,C25,Fabricated metal products,0.040000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.030000,re:polishing,EU_T153,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,first_user,C27,Electrical equipment,0.090000,re:batteries;re:phosphors_pigments,EU_T160;WRITER,EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.070000,other,,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,chained,C19,Coke and refined petroleum products,0.160000,re:fcc,EU_T153,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,chained,C20,Chemical and chemical products,0.300000,re:auto_catalysts;re:phosphors_pigments,EU_T153;WRITER,EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,chained,C23,Other non-metallic mineral products,0.250000,re:ceramics;re:glass,EU_T160,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,chained,C24,Basic metals,0.060000,re:metallurgy,EU_T160,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.043100,mag:bonded;mag:ce;re:magnets;re:polishing,EU_T153;EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,chained,C27,Electrical equipment,0.103420,mag:bonded;mag:indmotor;re:batteries;re:magnets;re:phosphors_pigments,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,chained,C28,"Machinery and equipment, nec",0.006780,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.005600,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,chained,C30,Other transport equipment,0.001100,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_RE_EU2016_18,EU_FOR_NL
+re_metals,NL,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.070000,other,,EU_FOR_NL,S_RE_EU2016_18,EU_FOR_NL
+re_metals,KR,ICIO2023,first_user,C19,Coke and refined petroleum products,0.105000,re:catalysts,EU_T153,EQUAL_WEIGHT;WORLD,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,first_user,C20,Chemical and chemical products,0.109000,re:catalysts;re:pigments,EU_T153;WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,first_user,C23,Other non-metallic mineral products,0.120000,re:ceramics;re:glass,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,first_user,C24,Basic metals,0.080000,re:metallurgy,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,first_user,C25,Fabricated metal products,0.290000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;WORLD,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.130000,re:polishing,EU_T153,WORLD,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,first_user,C27,Electrical equipment,0.080000,re:batteries;re:phosphors,EU_T160;EU_T164,WORLD,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.090000,other,,WORLD,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,chained,C19,Coke and refined petroleum products,0.105000,re:catalysts,EU_T153,EQUAL_WEIGHT;WORLD,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,chained,C20,Chemical and chemical products,0.109000,re:catalysts;re:pigments,EU_T153;WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,chained,C23,Other non-metallic mineral products,0.120000,re:ceramics;re:glass,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,chained,C24,Basic metals,0.080000,re:metallurgy,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.224975,mag:bonded;mag:ce;re:magnets;re:polishing,EU_T153;EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,chained,C27,Electrical equipment,0.177295,mag:bonded;mag:indmotor;re:batteries;re:magnets;re:phosphors,EU_T160;EU_T164;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,chained,C28,"Machinery and equipment, nec",0.049155,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.040600,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,chained,C30,Other transport equipment,0.007975,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_metals,KR,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.090000,other,,WORLD,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,first_user,C19,Coke and refined petroleum products,0.105000,re:catalysts,EU_T153,EQUAL_WEIGHT;WORLD,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,first_user,C20,Chemical and chemical products,0.109000,re:catalysts;re:pigments,EU_T153;WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,first_user,C23,Other non-metallic mineral products,0.120000,re:ceramics;re:glass,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,first_user,C24,Basic metals,0.080000,re:metallurgy,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,first_user,C25,Fabricated metal products,0.290000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;WORLD,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.130000,re:polishing,EU_T153,WORLD,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,first_user,C27,Electrical equipment,0.080000,re:batteries;re:phosphors,EU_T160;EU_T164,WORLD,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.090000,other,,WORLD,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,chained,C19,Coke and refined petroleum products,0.105000,re:catalysts,EU_T153,EQUAL_WEIGHT;WORLD,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,chained,C20,Chemical and chemical products,0.109000,re:catalysts;re:pigments,EU_T153;WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,chained,C23,Other non-metallic mineral products,0.120000,re:ceramics;re:glass,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,chained,C24,Basic metals,0.080000,re:metallurgy,EU_T160,WORLD,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.224975,mag:bonded;mag:ce;re:magnets;re:polishing,EU_T153;EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,chained,C27,Electrical equipment,0.177295,mag:bonded;mag:indmotor;re:batteries;re:magnets;re:phosphors,EU_T160;EU_T164;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,chained,C28,"Machinery and equipment, nec",0.049155,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.040600,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,chained,C30,Other transport equipment,0.007975,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_RE_WORLD2019,WORLD
+re_metals,TW,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.090000,other,,WORLD,S_RE_WORLD2019,WORLD
+re_yttrium,US,BEA2017_detail,first_user,327100,Clay product and refractory manufacturing,0.175000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,US,BEA2017_detail,first_user,327200,Glass and glass product manufacturing,0.040000,re:glass,WRITER,EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,US,BEA2017_detail,first_user,327999,Miscellaneous nonmetallic mineral products,0.175000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,US,BEA2017_detail,first_user,335110,Electric lamp bulb and part manufacturing,0.460000,re:phosphors,WRITER,EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,US,BEA2017_detail,first_user,335911,Storage battery manufacturing,0.070000,re:batteries,WRITER,EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,US,BEA2017_detail,first_user,UNALLOCATED,share of the split with no stated use,0.080000,other,,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,US,BEA2017_detail,chained,327100,Clay product and refractory manufacturing,0.175000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,US,BEA2017_detail,chained,327200,Glass and glass product manufacturing,0.040000,re:glass,WRITER,EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,US,BEA2017_detail,chained,327999,Miscellaneous nonmetallic mineral products,0.175000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,US,BEA2017_detail,chained,335110,Electric lamp bulb and part manufacturing,0.460000,re:phosphors,WRITER,EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,US,BEA2017_detail,chained,335911,Storage battery manufacturing,0.070000,re:batteries,WRITER,EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,US,BEA2017_detail,chained,UNALLOCATED,share of the split with no stated use,0.080000,other,,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,JP,JP2020_basic,first_user,251109,その他のガラス製品,0.040000,re:glass,WRITER,EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,JP,JP2020_basic,first_user,253101,陶磁器,0.175000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,JP,JP2020_basic,first_user,259909,その他の窯業・土石製品,0.175000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,JP,JP2020_basic,first_user,339901,電球類,0.460000,re:phosphors,WRITER,EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,JP,JP2020_basic,first_user,339903,電池,0.070000,re:batteries,WRITER,EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,JP,JP2020_basic,first_user,UNALLOCATED,share of the split with no stated use,0.080000,other,,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,JP,JP2020_basic,chained,251109,その他のガラス製品,0.040000,re:glass,WRITER,EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,JP,JP2020_basic,chained,253101,陶磁器,0.175000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,JP,JP2020_basic,chained,259909,その他の窯業・土石製品,0.175000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,JP,JP2020_basic,chained,339901,電球類,0.460000,re:phosphors,WRITER,EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,JP,JP2020_basic,chained,339903,電池,0.070000,re:batteries,WRITER,EU_AS_WORLD;WRITER,S_Y_EU,EU_AS_WORLD
+re_yttrium,JP,JP2020_basic,chained,UNALLOCATED,share of the split with no stated use,0.080000,other,,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,NL,ICIO2023,first_user,C23,Other non-metallic mineral products,0.390000,re:ceramics;re:glass,EU_T160,EU_FOR_NL,S_Y_EU,EU_FOR_NL
+re_yttrium,NL,ICIO2023,first_user,C27,Electrical equipment,0.530000,re:batteries;re:phosphors,EU_T160;EU_T164,EU_FOR_NL,S_Y_EU,EU_FOR_NL
+re_yttrium,NL,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.080000,other,,EU_FOR_NL,S_Y_EU,EU_FOR_NL
+re_yttrium,NL,ICIO2023,chained,C23,Other non-metallic mineral products,0.390000,re:ceramics;re:glass,EU_T160,EU_FOR_NL,S_Y_EU,EU_FOR_NL
+re_yttrium,NL,ICIO2023,chained,C27,Electrical equipment,0.530000,re:batteries;re:phosphors,EU_T160;EU_T164,EU_FOR_NL,S_Y_EU,EU_FOR_NL
+re_yttrium,NL,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.080000,other,,EU_FOR_NL,S_Y_EU,EU_FOR_NL
+re_yttrium,KR,ICIO2023,first_user,C23,Other non-metallic mineral products,0.390000,re:ceramics;re:glass,EU_T160,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,KR,ICIO2023,first_user,C27,Electrical equipment,0.530000,re:batteries;re:phosphors,EU_T160;EU_T164,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,KR,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.080000,other,,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,KR,ICIO2023,chained,C23,Other non-metallic mineral products,0.390000,re:ceramics;re:glass,EU_T160,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,KR,ICIO2023,chained,C27,Electrical equipment,0.530000,re:batteries;re:phosphors,EU_T160;EU_T164,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,KR,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.080000,other,,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,TW,ICIO2023,first_user,C23,Other non-metallic mineral products,0.390000,re:ceramics;re:glass,EU_T160,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,TW,ICIO2023,first_user,C27,Electrical equipment,0.530000,re:batteries;re:phosphors,EU_T160;EU_T164,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,TW,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.080000,other,,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,TW,ICIO2023,chained,C23,Other non-metallic mineral products,0.390000,re:ceramics;re:glass,EU_T160,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,TW,ICIO2023,chained,C27,Electrical equipment,0.530000,re:batteries;re:phosphors,EU_T160;EU_T164,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_yttrium,TW,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.080000,other,,EU_AS_WORLD,S_Y_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,first_user,3259A0,All other chemical product and preparation manufacturing,0.060000,re:auto_catalysts,WRITER,EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,first_user,327100,Clay product and refractory manufacturing,0.055000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,first_user,327200,Glass and glass product manufacturing,0.080000,re:glass,WRITER,EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,first_user,327999,Miscellaneous nonmetallic mineral products,0.055000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,first_user,331110,Iron and steel mills and ferroalloy manufacturing,0.120000,re:metallurgy,WRITER,EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,first_user,332999,Other fabricated metal manufacturing,0.370000,re:magnets,CENSUS_RT2-035,CHAIN_TO_MAGNETS;EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,first_user,335911,Storage battery manufacturing,0.130000,re:batteries,WRITER,EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,first_user,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,3259A0,All other chemical product and preparation manufacturing,0.060000,re:auto_catalysts,WRITER,EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,327100,Clay product and refractory manufacturing,0.055000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,327200,Glass and glass product manufacturing,0.080000,re:glass,WRITER,EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,327999,Miscellaneous nonmetallic mineral products,0.055000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,331110,Iron and steel mills and ferroalloy manufacturing,0.120000,re:metallurgy,WRITER,EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,333611,Turbine and turbine generator set units manufacturing,0.000000,mag:wind;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,333991,Power-driven handtool manufacturing,0.001111,mag:other_sintered;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,334112,Computer storage device manufacturing,0.055185,mag:ce;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,334210,Telephone apparatus manufacturing,0.055185,mag:ce;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,334300,Audio and video equipment manufacturing,0.055185,mag:ce;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,33441A,Other electronic component manufacturing,0.006852,mag:bonded;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,335220,Major household appliance manufacturing,0.006852,mag:bonded;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,335312,Motor and generator manufacturing,0.112593,mag:indmotor;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,335911,Storage battery manufacturing,0.130000,re:batteries,WRITER,EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,336111,Automobile manufacturing,0.020741,mag:ev;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,336112,Light truck and utility vehicle manufacturing,0.020741,mag:ev;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,336320,Motor vehicle electrical and electronic equipment manufacturing,0.017222,mag:veh_nondrive;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0.017222,mag:veh_nondrive;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,336991,"Motorcycle, bicycle, and parts manufacturing",0.001111,mag:other_sintered;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,US,BEA2017_detail,chained,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,JP,JP2020_basic,first_user,339909,その他の電気機械器具,1.000000,re:magnets,RT2B_JP_ROWS,CHAIN_TO_MAGNETS;WRITER,S_NDPR_JP,COUNTRY
+re_nd,JP,JP2020_basic,chained,329909,その他の電子部品,0.033500,mag:bonded;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_NDPR_JP,COUNTRY
+re_nd,JP,JP2020_basic,chained,331101,回転電気機械,0.444000,mag:indmotor;mag:wind;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WRITER,S_NDPR_JP,COUNTRY
+re_nd,JP,JP2020_basic,chained,331109,その他の産業用電気機器,0.027500,mag:other_sintered;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_NDPR_JP,COUNTRY
+re_nd,JP,JP2020_basic,chained,332102,民生用電気機器（エアコンを除く。）,0.033500,mag:bonded;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_NDPR_JP,COUNTRY
+re_nd,JP,JP2020_basic,chained,341102,携帯電話機,0.098000,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_NDPR_JP,COUNTRY
+re_nd,JP,JP2020_basic,chained,341202,電気音響機器,0.098000,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_NDPR_JP,COUNTRY
+re_nd,JP,JP2020_basic,chained,342103,電子計算機附属装置,0.098000,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_NDPR_JP,COUNTRY
+re_nd,JP,JP2020_basic,chained,351101,乗用車（ハイブリッド車）,0.061000,mag:ev;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WRITER,S_NDPR_JP,COUNTRY
+re_nd,JP,JP2020_basic,chained,353102,自動車部品,0.079000,mag:veh_nondrive;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WRITER,S_NDPR_JP,COUNTRY
+re_nd,JP,JP2020_basic,chained,359901,自転車,0.027500,mag:other_sintered;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_NDPR_JP,COUNTRY
+re_nd,NL,ICIO2023,first_user,C20,Chemical and chemical products,0.060000,re:auto_catalysts,EU_T153,EU_FOR_NL,S_ND_EU,EU_FOR_NL
+re_nd,NL,ICIO2023,first_user,C23,Other non-metallic mineral products,0.190000,re:ceramics;re:glass,EU_T160,EU_FOR_NL,S_ND_EU,EU_FOR_NL
+re_nd,NL,ICIO2023,first_user,C24,Basic metals,0.120000,re:metallurgy,EU_T160,EU_FOR_NL,S_ND_EU,EU_FOR_NL
+re_nd,NL,ICIO2023,first_user,C25,Fabricated metal products,0.370000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;EU_FOR_NL,S_ND_EU,EU_FOR_NL
+re_nd,NL,ICIO2023,first_user,C27,Electrical equipment,0.130000,re:batteries,EU_T160,EU_FOR_NL,S_ND_EU,EU_FOR_NL
+re_nd,NL,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_FOR_NL,S_ND_EU,EU_FOR_NL
+re_nd,NL,ICIO2023,chained,C20,Chemical and chemical products,0.060000,re:auto_catalysts,EU_T153,EU_FOR_NL,S_ND_EU,EU_FOR_NL
+re_nd,NL,ICIO2023,chained,C23,Other non-metallic mineral products,0.190000,re:ceramics;re:glass,EU_T160,EU_FOR_NL,S_ND_EU,EU_FOR_NL
+re_nd,NL,ICIO2023,chained,C24,Basic metals,0.120000,re:metallurgy,EU_T160,EU_FOR_NL,S_ND_EU,EU_FOR_NL
+re_nd,NL,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.121175,mag:bonded;mag:ce;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_ND_EU,EU_FOR_NL
+re_nd,NL,ICIO2023,chained,C27,Electrical equipment,0.254135,mag:bonded;mag:indmotor;re:batteries;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_ND_EU,EU_FOR_NL
+re_nd,NL,ICIO2023,chained,C28,"Machinery and equipment, nec",0.062715,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_ND_EU,EU_FOR_NL
+re_nd,NL,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.051800,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_FOR_NL;WRITER,S_ND_EU,EU_FOR_NL
+re_nd,NL,ICIO2023,chained,C30,Other transport equipment,0.010175,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_ND_EU,EU_FOR_NL
+re_nd,NL,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_FOR_NL,S_ND_EU,EU_FOR_NL
+re_nd,KR,ICIO2023,first_user,C20,Chemical and chemical products,0.060000,re:auto_catalysts,EU_T153,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,KR,ICIO2023,first_user,C23,Other non-metallic mineral products,0.190000,re:ceramics;re:glass,EU_T160,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,KR,ICIO2023,first_user,C24,Basic metals,0.120000,re:metallurgy,EU_T160,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,KR,ICIO2023,first_user,C25,Fabricated metal products,0.370000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,KR,ICIO2023,first_user,C27,Electrical equipment,0.130000,re:batteries,EU_T160,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,KR,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,KR,ICIO2023,chained,C20,Chemical and chemical products,0.060000,re:auto_catalysts,EU_T153,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,KR,ICIO2023,chained,C23,Other non-metallic mineral products,0.190000,re:ceramics;re:glass,EU_T160,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,KR,ICIO2023,chained,C24,Basic metals,0.120000,re:metallurgy,EU_T160,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,KR,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.121175,mag:bonded;mag:ce;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,KR,ICIO2023,chained,C27,Electrical equipment,0.254135,mag:bonded;mag:indmotor;re:batteries;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,KR,ICIO2023,chained,C28,"Machinery and equipment, nec",0.062715,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,KR,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.051800,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,KR,ICIO2023,chained,C30,Other transport equipment,0.010175,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,KR,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,first_user,C20,Chemical and chemical products,0.060000,re:auto_catalysts,EU_T153,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,first_user,C23,Other non-metallic mineral products,0.190000,re:ceramics;re:glass,EU_T160,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,first_user,C24,Basic metals,0.120000,re:metallurgy,EU_T160,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,first_user,C25,Fabricated metal products,0.370000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,first_user,C27,Electrical equipment,0.130000,re:batteries,EU_T160,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,chained,C20,Chemical and chemical products,0.060000,re:auto_catalysts,EU_T153,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,chained,C23,Other non-metallic mineral products,0.190000,re:ceramics;re:glass,EU_T160,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,chained,C24,Basic metals,0.120000,re:metallurgy,EU_T160,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.121175,mag:bonded;mag:ce;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,chained,C27,Electrical equipment,0.254135,mag:bonded;mag:indmotor;re:batteries;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,chained,C28,"Machinery and equipment, nec",0.062715,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.051800,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,chained,C30,Other transport equipment,0.010175,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_ND_EU,EU_AS_WORLD
+re_nd,TW,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_AS_WORLD,S_ND_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,first_user,3259A0,All other chemical product and preparation manufacturing,0.100000,re:auto_catalysts,WRITER,EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,first_user,327100,Clay product and refractory manufacturing,0.075000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,first_user,327200,Glass and glass product manufacturing,0.080000,re:glass,WRITER,EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,first_user,327910,Abrasive product manufacturing,0.100000,re:polishing,WRITER,EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,first_user,327999,Miscellaneous nonmetallic mineral products,0.075000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,first_user,331110,Iron and steel mills and ferroalloy manufacturing,0.110000,re:metallurgy,WRITER,EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,first_user,332999,Other fabricated metal manufacturing,0.240000,re:magnets,CENSUS_RT2-035,CHAIN_TO_MAGNETS;EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,first_user,335911,Storage battery manufacturing,0.120000,re:batteries,WRITER,EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,first_user,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,3259A0,All other chemical product and preparation manufacturing,0.100000,re:auto_catalysts,WRITER,EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,327100,Clay product and refractory manufacturing,0.075000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,327200,Glass and glass product manufacturing,0.080000,re:glass,WRITER,EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,327910,Abrasive product manufacturing,0.100000,re:polishing,WRITER,EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,327999,Miscellaneous nonmetallic mineral products,0.075000,re:ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,331110,Iron and steel mills and ferroalloy manufacturing,0.110000,re:metallurgy,WRITER,EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,333611,Turbine and turbine generator set units manufacturing,0.000000,mag:wind;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,333991,Power-driven handtool manufacturing,0.000721,mag:other_sintered;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,334112,Computer storage device manufacturing,0.035796,mag:ce;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,334210,Telephone apparatus manufacturing,0.035796,mag:ce;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,334300,Audio and video equipment manufacturing,0.035796,mag:ce;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,33441A,Other electronic component manufacturing,0.004444,mag:bonded;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,335220,Major household appliance manufacturing,0.004444,mag:bonded;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,335312,Motor and generator manufacturing,0.073033,mag:indmotor;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,335911,Storage battery manufacturing,0.120000,re:batteries,WRITER,EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,336111,Automobile manufacturing,0.013453,mag:ev;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,336112,Light truck and utility vehicle manufacturing,0.013453,mag:ev;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,336320,Motor vehicle electrical and electronic equipment manufacturing,0.011171,mag:veh_nondrive;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0.011171,mag:veh_nondrive;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,336991,"Motorcycle, bicycle, and parts manufacturing",0.000721,mag:other_sintered;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,US,BEA2017_detail,chained,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,JP,JP2020_basic,first_user,339909,その他の電気機械器具,1.000000,re:magnets,RT2B_JP_ROWS,CHAIN_TO_MAGNETS;WRITER,S_NDPR_JP,COUNTRY
+re_pr,JP,JP2020_basic,chained,329909,その他の電子部品,0.033500,mag:bonded;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_NDPR_JP,COUNTRY
+re_pr,JP,JP2020_basic,chained,331101,回転電気機械,0.444000,mag:indmotor;mag:wind;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WRITER,S_NDPR_JP,COUNTRY
+re_pr,JP,JP2020_basic,chained,331109,その他の産業用電気機器,0.027500,mag:other_sintered;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_NDPR_JP,COUNTRY
+re_pr,JP,JP2020_basic,chained,332102,民生用電気機器（エアコンを除く。）,0.033500,mag:bonded;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_NDPR_JP,COUNTRY
+re_pr,JP,JP2020_basic,chained,341102,携帯電話機,0.098000,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_NDPR_JP,COUNTRY
+re_pr,JP,JP2020_basic,chained,341202,電気音響機器,0.098000,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_NDPR_JP,COUNTRY
+re_pr,JP,JP2020_basic,chained,342103,電子計算機附属装置,0.098000,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_NDPR_JP,COUNTRY
+re_pr,JP,JP2020_basic,chained,351101,乗用車（ハイブリッド車）,0.061000,mag:ev;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WRITER,S_NDPR_JP,COUNTRY
+re_pr,JP,JP2020_basic,chained,353102,自動車部品,0.079000,mag:veh_nondrive;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WRITER,S_NDPR_JP,COUNTRY
+re_pr,JP,JP2020_basic,chained,359901,自転車,0.027500,mag:other_sintered;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WRITER,S_NDPR_JP,COUNTRY
+re_pr,NL,ICIO2023,first_user,C20,Chemical and chemical products,0.100000,re:auto_catalysts,EU_T153,EU_FOR_NL,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,first_user,C23,Other non-metallic mineral products,0.230000,re:ceramics;re:glass,EU_T160,EU_FOR_NL,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,first_user,C24,Basic metals,0.110000,re:metallurgy,EU_T160,EU_FOR_NL,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,first_user,C25,Fabricated metal products,0.240000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;EU_FOR_NL,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.100000,re:polishing,EU_T153,EU_FOR_NL,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,first_user,C27,Electrical equipment,0.120000,re:batteries,EU_T160,EU_FOR_NL,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_FOR_NL,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,chained,C20,Chemical and chemical products,0.100000,re:auto_catalysts,EU_T153,EU_FOR_NL,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,chained,C23,Other non-metallic mineral products,0.230000,re:ceramics;re:glass,EU_T160,EU_FOR_NL,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,chained,C24,Basic metals,0.110000,re:metallurgy,EU_T160,EU_FOR_NL,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.178600,mag:bonded;mag:ce;re:magnets;re:polishing,EU_T153;EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,chained,C27,Electrical equipment,0.200520,mag:bonded;mag:indmotor;re:batteries;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,chained,C28,"Machinery and equipment, nec",0.040680,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.033600,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_FOR_NL;WRITER,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,chained,C30,Other transport equipment,0.006600,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_PR_EU,EU_FOR_NL
+re_pr,NL,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_FOR_NL,S_PR_EU,EU_FOR_NL
+re_pr,KR,ICIO2023,first_user,C20,Chemical and chemical products,0.100000,re:auto_catalysts,EU_T153,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,first_user,C23,Other non-metallic mineral products,0.230000,re:ceramics;re:glass,EU_T160,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,first_user,C24,Basic metals,0.110000,re:metallurgy,EU_T160,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,first_user,C25,Fabricated metal products,0.240000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.100000,re:polishing,EU_T153,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,first_user,C27,Electrical equipment,0.120000,re:batteries,EU_T160,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,chained,C20,Chemical and chemical products,0.100000,re:auto_catalysts,EU_T153,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,chained,C23,Other non-metallic mineral products,0.230000,re:ceramics;re:glass,EU_T160,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,chained,C24,Basic metals,0.110000,re:metallurgy,EU_T160,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.178600,mag:bonded;mag:ce;re:magnets;re:polishing,EU_T153;EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,chained,C27,Electrical equipment,0.200520,mag:bonded;mag:indmotor;re:batteries;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,chained,C28,"Machinery and equipment, nec",0.040680,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.033600,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,chained,C30,Other transport equipment,0.006600,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,KR,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,first_user,C20,Chemical and chemical products,0.100000,re:auto_catalysts,EU_T153,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,first_user,C23,Other non-metallic mineral products,0.230000,re:ceramics;re:glass,EU_T160,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,first_user,C24,Basic metals,0.110000,re:metallurgy,EU_T160,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,first_user,C25,Fabricated metal products,0.240000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.100000,re:polishing,EU_T153,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,first_user,C27,Electrical equipment,0.120000,re:batteries,EU_T160,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,chained,C20,Chemical and chemical products,0.100000,re:auto_catalysts,EU_T153,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,chained,C23,Other non-metallic mineral products,0.230000,re:ceramics;re:glass,EU_T160,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,chained,C24,Basic metals,0.110000,re:metallurgy,EU_T160,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.178600,mag:bonded;mag:ce;re:magnets;re:polishing,EU_T153;EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,chained,C27,Electrical equipment,0.200520,mag:bonded;mag:indmotor;re:batteries;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,chained,C28,"Machinery and equipment, nec",0.040680,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.033600,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,chained,C30,Other transport equipment,0.006600,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_PR_EU,EU_AS_WORLD
+re_pr,TW,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.100000,other,,EU_AS_WORLD,S_PR_EU,EU_AS_WORLD
+re_dy,US,BEA2017_detail,first_user,332999,Other fabricated metal manufacturing,1.000000,re:magnets,CENSUS_RT2-035,CHAIN_TO_MAGNETS;EU_AS_WORLD,S_DY_EU,EU_AS_WORLD
+re_dy,US,BEA2017_detail,chained,333611,Turbine and turbine generator set units manufacturing,0.000000,mag:wind;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,US,BEA2017_detail,chained,333991,Power-driven handtool manufacturing,0.003003,mag:other_sintered;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,US,BEA2017_detail,chained,334112,Computer storage device manufacturing,0.149149,mag:ce;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,US,BEA2017_detail,chained,334210,Telephone apparatus manufacturing,0.149149,mag:ce;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,US,BEA2017_detail,chained,334300,Audio and video equipment manufacturing,0.149149,mag:ce;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,US,BEA2017_detail,chained,33441A,Other electronic component manufacturing,0.018519,mag:bonded;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,US,BEA2017_detail,chained,335220,Major household appliance manufacturing,0.018519,mag:bonded;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,US,BEA2017_detail,chained,335312,Motor and generator manufacturing,0.304304,mag:indmotor;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,US,BEA2017_detail,chained,336111,Automobile manufacturing,0.056056,mag:ev;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,US,BEA2017_detail,chained,336112,Light truck and utility vehicle manufacturing,0.056056,mag:ev;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,US,BEA2017_detail,chained,336320,Motor vehicle electrical and electronic equipment manufacturing,0.046547,mag:veh_nondrive;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,US,BEA2017_detail,chained,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0.046547,mag:veh_nondrive;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,US,BEA2017_detail,chained,336991,"Motorcycle, bicycle, and parts manufacturing",0.003003,mag:other_sintered;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,JP,JP2020_basic,first_user,339909,その他の電気機械器具,1.000000,re:magnets,RT2B_JP_ROWS,CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,JP,JP2020_basic,chained,329909,その他の電子部品,0.033500,mag:bonded;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,JP,JP2020_basic,chained,331101,回転電気機械,0.444000,mag:indmotor;mag:wind;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,JP,JP2020_basic,chained,331109,その他の産業用電気機器,0.027500,mag:other_sintered;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,JP,JP2020_basic,chained,332102,民生用電気機器（エアコンを除く。）,0.033500,mag:bonded;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,JP,JP2020_basic,chained,341102,携帯電話機,0.098000,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,JP,JP2020_basic,chained,341202,電気音響機器,0.098000,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,JP,JP2020_basic,chained,342103,電子計算機附属装置,0.098000,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,JP,JP2020_basic,chained,351101,乗用車（ハイブリッド車）,0.061000,mag:ev;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,JP,JP2020_basic,chained,353102,自動車部品,0.079000,mag:veh_nondrive;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,JP,JP2020_basic,chained,359901,自転車,0.027500,mag:other_sintered;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,NL,ICIO2023,first_user,C25,Fabricated metal products,1.000000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;EU_FOR_NL,S_DY_EU,EU_FOR_NL
+re_dy,NL,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.327500,mag:bonded;mag:ce;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_DY_EU,EU_FOR_NL
+re_dy,NL,ICIO2023,chained,C27,Electrical equipment,0.335500,mag:bonded;mag:indmotor;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_DY_EU,EU_FOR_NL
+re_dy,NL,ICIO2023,chained,C28,"Machinery and equipment, nec",0.169500,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_DY_EU,EU_FOR_NL
+re_dy,NL,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.140000,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_FOR_NL;WRITER,S_DY_EU,EU_FOR_NL
+re_dy,NL,ICIO2023,chained,C30,Other transport equipment,0.027500,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_DY_EU,EU_FOR_NL
+re_dy,KR,ICIO2023,first_user,C25,Fabricated metal products,1.000000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;EU_AS_WORLD,S_DY_EU,EU_AS_WORLD
+re_dy,KR,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.327500,mag:bonded;mag:ce;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,KR,ICIO2023,chained,C27,Electrical equipment,0.335500,mag:bonded;mag:indmotor;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,KR,ICIO2023,chained,C28,"Machinery and equipment, nec",0.169500,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,KR,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.140000,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,KR,ICIO2023,chained,C30,Other transport equipment,0.027500,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,TW,ICIO2023,first_user,C25,Fabricated metal products,1.000000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;EU_AS_WORLD,S_DY_EU,EU_AS_WORLD
+re_dy,TW,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.327500,mag:bonded;mag:ce;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,TW,ICIO2023,chained,C27,Electrical equipment,0.335500,mag:bonded;mag:indmotor;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,TW,ICIO2023,chained,C28,"Machinery and equipment, nec",0.169500,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,TW,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.140000,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_dy,TW,ICIO2023,chained,C30,Other transport equipment,0.027500,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_DY_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,first_user,332999,Other fabricated metal manufacturing,0.320000,re:magnets,CENSUS_RT2-035,CHAIN_TO_MAGNETS;EU_AS_WORLD,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,first_user,335110,Electric lamp bulb and part manufacturing,0.680000,re:phosphors,WRITER,EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,chained,333611,Turbine and turbine generator set units manufacturing,0.000000,mag:wind;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,chained,333991,Power-driven handtool manufacturing,0.000961,mag:other_sintered;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,chained,334112,Computer storage device manufacturing,0.047728,mag:ce;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,chained,334210,Telephone apparatus manufacturing,0.047728,mag:ce;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,chained,334300,Audio and video equipment manufacturing,0.047728,mag:ce;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,chained,33441A,Other electronic component manufacturing,0.005926,mag:bonded;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,chained,335110,Electric lamp bulb and part manufacturing,0.680000,re:phosphors,WRITER,EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,chained,335220,Major household appliance manufacturing,0.005926,mag:bonded;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,chained,335312,Motor and generator manufacturing,0.097377,mag:indmotor;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,chained,336111,Automobile manufacturing,0.017938,mag:ev;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,chained,336112,Light truck and utility vehicle manufacturing,0.017938,mag:ev;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,chained,336320,Motor vehicle electrical and electronic equipment manufacturing,0.014895,mag:veh_nondrive;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,chained,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0.014895,mag:veh_nondrive;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,US,BEA2017_detail,chained,336991,"Motorcycle, bicycle, and parts manufacturing",0.000961,mag:other_sintered;re:magnets,CENSUS_RT2-035;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,JP,JP2020_basic,first_user,339901,電球類,0.680000,re:phosphors,WRITER,EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,JP,JP2020_basic,first_user,339909,その他の電気機械器具,0.320000,re:magnets,RT2B_JP_ROWS,CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,JP,JP2020_basic,chained,329909,その他の電子部品,0.010720,mag:bonded;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,JP,JP2020_basic,chained,331101,回転電気機械,0.142080,mag:indmotor;mag:wind;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,JP,JP2020_basic,chained,331109,その他の産業用電気機器,0.008800,mag:other_sintered;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,JP,JP2020_basic,chained,332102,民生用電気機器（エアコンを除く。）,0.010720,mag:bonded;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,JP,JP2020_basic,chained,339901,電球類,0.680000,re:phosphors,WRITER,EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,JP,JP2020_basic,chained,341102,携帯電話機,0.031360,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,JP,JP2020_basic,chained,341202,電気音響機器,0.031360,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,JP,JP2020_basic,chained,342103,電子計算機附属装置,0.031360,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,JP,JP2020_basic,chained,351101,乗用車（ハイブリッド車）,0.019520,mag:ev;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,JP,JP2020_basic,chained,353102,自動車部品,0.025280,mag:veh_nondrive;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,JP,JP2020_basic,chained,359901,自転車,0.008800,mag:other_sintered;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,NL,ICIO2023,first_user,C25,Fabricated metal products,0.320000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;EU_FOR_NL,S_TB_EU,EU_FOR_NL
+re_tb,NL,ICIO2023,first_user,C27,Electrical equipment,0.680000,re:phosphors,EU_T164,EU_FOR_NL,S_TB_EU,EU_FOR_NL
+re_tb,NL,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.104800,mag:bonded;mag:ce;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_TB_EU,EU_FOR_NL
+re_tb,NL,ICIO2023,chained,C27,Electrical equipment,0.787360,mag:bonded;mag:indmotor;re:magnets;re:phosphors,EU_T160;EU_T164;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_TB_EU,EU_FOR_NL
+re_tb,NL,ICIO2023,chained,C28,"Machinery and equipment, nec",0.054240,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_TB_EU,EU_FOR_NL
+re_tb,NL,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.044800,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_FOR_NL;WRITER,S_TB_EU,EU_FOR_NL
+re_tb,NL,ICIO2023,chained,C30,Other transport equipment,0.008800,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_FOR_NL;WRITER,S_TB_EU,EU_FOR_NL
+re_tb,KR,ICIO2023,first_user,C25,Fabricated metal products,0.320000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;EU_AS_WORLD,S_TB_EU,EU_AS_WORLD
+re_tb,KR,ICIO2023,first_user,C27,Electrical equipment,0.680000,re:phosphors,EU_T164,EU_AS_WORLD,S_TB_EU,EU_AS_WORLD
+re_tb,KR,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.104800,mag:bonded;mag:ce;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,KR,ICIO2023,chained,C27,Electrical equipment,0.787360,mag:bonded;mag:indmotor;re:magnets;re:phosphors,EU_T160;EU_T164;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,KR,ICIO2023,chained,C28,"Machinery and equipment, nec",0.054240,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,KR,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.044800,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,KR,ICIO2023,chained,C30,Other transport equipment,0.008800,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,TW,ICIO2023,first_user,C25,Fabricated metal products,0.320000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;EU_AS_WORLD,S_TB_EU,EU_AS_WORLD
+re_tb,TW,ICIO2023,first_user,C27,Electrical equipment,0.680000,re:phosphors,EU_T164,EU_AS_WORLD,S_TB_EU,EU_AS_WORLD
+re_tb,TW,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.104800,mag:bonded;mag:ce;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,TW,ICIO2023,chained,C27,Electrical equipment,0.787360,mag:bonded;mag:indmotor;re:magnets;re:phosphors,EU_T160;EU_T164;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,TW,ICIO2023,chained,C28,"Machinery and equipment, nec",0.054240,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,TW,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.044800,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+re_tb,TW,ICIO2023,chained,C30,Other transport equipment,0.008800,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_TB_EU,EU_AS_WORLD
+magnets,US,BEA2017_detail,first_user,333611,Turbine and turbine generator set units manufacturing,0.000000,mag:wind,WRITER,WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,first_user,333991,Power-driven handtool manufacturing,0.003000,mag:other_sintered,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,first_user,334112,Computer storage device manufacturing,0.149000,mag:ce,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,first_user,334210,Telephone apparatus manufacturing,0.149000,mag:ce,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,first_user,334300,Audio and video equipment manufacturing,0.149000,mag:ce,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,first_user,33441A,Other electronic component manufacturing,0.018500,mag:bonded,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,first_user,335220,Major household appliance manufacturing,0.018500,mag:bonded,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,first_user,335312,Motor and generator manufacturing,0.304000,mag:indmotor,WRITER,WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,first_user,336111,Automobile manufacturing,0.056000,mag:ev,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,first_user,336112,Light truck and utility vehicle manufacturing,0.056000,mag:ev,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,first_user,336320,Motor vehicle electrical and electronic equipment manufacturing,0.046500,mag:veh_nondrive,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,first_user,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0.046500,mag:veh_nondrive,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,first_user,336991,"Motorcycle, bicycle, and parts manufacturing",0.003000,mag:other_sintered,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,chained,333611,Turbine and turbine generator set units manufacturing,0.000000,mag:wind,WRITER,WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,chained,333991,Power-driven handtool manufacturing,0.003000,mag:other_sintered,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,chained,334112,Computer storage device manufacturing,0.149000,mag:ce,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,chained,334210,Telephone apparatus manufacturing,0.149000,mag:ce,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,chained,334300,Audio and video equipment manufacturing,0.149000,mag:ce,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,chained,33441A,Other electronic component manufacturing,0.018500,mag:bonded,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,chained,335220,Major household appliance manufacturing,0.018500,mag:bonded,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,chained,335312,Motor and generator manufacturing,0.304000,mag:indmotor,WRITER,WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,chained,336111,Automobile manufacturing,0.056000,mag:ev,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,chained,336112,Light truck and utility vehicle manufacturing,0.056000,mag:ev,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,chained,336320,Motor vehicle electrical and electronic equipment manufacturing,0.046500,mag:veh_nondrive,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,chained,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0.046500,mag:veh_nondrive,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,US,BEA2017_detail,chained,336991,"Motorcycle, bicycle, and parts manufacturing",0.003000,mag:other_sintered,WRITER,EQUAL_WEIGHT;WRITER,S_MAG_US2020,COUNTRY
+magnets,JP,JP2020_basic,first_user,329909,その他の電子部品,0.033500,mag:bonded,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,first_user,331101,回転電気機械,0.444000,mag:indmotor;mag:wind,WRITER,WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,first_user,331109,その他の産業用電気機器,0.027500,mag:other_sintered,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,first_user,332102,民生用電気機器（エアコンを除く。）,0.033500,mag:bonded,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,first_user,341102,携帯電話機,0.098000,mag:ce,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,first_user,341202,電気音響機器,0.098000,mag:ce,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,first_user,342103,電子計算機附属装置,0.098000,mag:ce,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,first_user,351101,乗用車（ハイブリッド車）,0.061000,mag:ev,WRITER,WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,first_user,353102,自動車部品,0.079000,mag:veh_nondrive,WRITER,WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,first_user,359901,自転車,0.027500,mag:other_sintered,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,chained,329909,その他の電子部品,0.033500,mag:bonded,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,chained,331101,回転電気機械,0.444000,mag:indmotor;mag:wind,WRITER,WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,chained,331109,その他の産業用電気機器,0.027500,mag:other_sintered,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,chained,332102,民生用電気機器（エアコンを除く。）,0.033500,mag:bonded,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,chained,341102,携帯電話機,0.098000,mag:ce,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,chained,341202,電気音響機器,0.098000,mag:ce,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,chained,342103,電子計算機附属装置,0.098000,mag:ce,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,chained,351101,乗用車（ハイブリッド車）,0.061000,mag:ev,WRITER,WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,chained,353102,自動車部品,0.079000,mag:veh_nondrive,WRITER,WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,JP,JP2020_basic,chained,359901,自転車,0.027500,mag:other_sintered,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,NL,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.327500,mag:bonded;mag:ce,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,NL,ICIO2023,first_user,C27,Electrical equipment,0.335500,mag:bonded;mag:indmotor,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,NL,ICIO2023,first_user,C28,"Machinery and equipment, nec",0.169500,mag:other_sintered;mag:wind,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,NL,ICIO2023,first_user,C29,"Motor vehicles, trailers and semi-trailers",0.140000,mag:ev;mag:veh_nondrive,WRITER,WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,NL,ICIO2023,first_user,C30,Other transport equipment,0.027500,mag:other_sintered,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,NL,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.327500,mag:bonded;mag:ce,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,NL,ICIO2023,chained,C27,Electrical equipment,0.335500,mag:bonded;mag:indmotor,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,NL,ICIO2023,chained,C28,"Machinery and equipment, nec",0.169500,mag:other_sintered;mag:wind,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,NL,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.140000,mag:ev;mag:veh_nondrive,WRITER,WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,NL,ICIO2023,chained,C30,Other transport equipment,0.027500,mag:other_sintered,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,KR,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.327500,mag:bonded;mag:ce,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,KR,ICIO2023,first_user,C27,Electrical equipment,0.335500,mag:bonded;mag:indmotor,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,KR,ICIO2023,first_user,C28,"Machinery and equipment, nec",0.169500,mag:other_sintered;mag:wind,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,KR,ICIO2023,first_user,C29,"Motor vehicles, trailers and semi-trailers",0.140000,mag:ev;mag:veh_nondrive,WRITER,WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,KR,ICIO2023,first_user,C30,Other transport equipment,0.027500,mag:other_sintered,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,KR,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.327500,mag:bonded;mag:ce,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,KR,ICIO2023,chained,C27,Electrical equipment,0.335500,mag:bonded;mag:indmotor,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,KR,ICIO2023,chained,C28,"Machinery and equipment, nec",0.169500,mag:other_sintered;mag:wind,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,KR,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.140000,mag:ev;mag:veh_nondrive,WRITER,WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,KR,ICIO2023,chained,C30,Other transport equipment,0.027500,mag:other_sintered,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,TW,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.327500,mag:bonded;mag:ce,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,TW,ICIO2023,first_user,C27,Electrical equipment,0.335500,mag:bonded;mag:indmotor,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,TW,ICIO2023,first_user,C28,"Machinery and equipment, nec",0.169500,mag:other_sintered;mag:wind,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,TW,ICIO2023,first_user,C29,"Motor vehicles, trailers and semi-trailers",0.140000,mag:ev;mag:veh_nondrive,WRITER,WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,TW,ICIO2023,first_user,C30,Other transport equipment,0.027500,mag:other_sintered,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,TW,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.327500,mag:bonded;mag:ce,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,TW,ICIO2023,chained,C27,Electrical equipment,0.335500,mag:bonded;mag:indmotor,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,TW,ICIO2023,chained,C28,"Machinery and equipment, nec",0.169500,mag:other_sintered;mag:wind,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,TW,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.140000,mag:ev;mag:veh_nondrive,WRITER,WORLD;WRITER,S_MAG_WORLD2020,WORLD
+magnets,TW,ICIO2023,chained,C30,Other transport equipment,0.027500,mag:other_sintered,WRITER,EQUAL_WEIGHT;WORLD;WRITER,S_MAG_WORLD2020,WORLD
+gallium,US,BEA2017_detail,first_user,334413,Semiconductor and related device manufacturing,0.990000,ga:ic;ga:opto,USGS,,S_GA_US2025,COUNTRY
+gallium,US,BEA2017_detail,first_user,UNALLOCATED,share of the split with no stated use,0.010000,other,,,S_GA_US2025,COUNTRY
+gallium,US,BEA2017_detail,chained,334413,Semiconductor and related device manufacturing,0.990000,ga:ic;ga:opto,USGS,,S_GA_US2025,COUNTRY
+gallium,US,BEA2017_detail,chained,UNALLOCATED,share of the split with no stated use,0.010000,other,,,S_GA_US2025,COUNTRY
+gallium,JP,JP2020_basic,first_user,321101,半導体素子,0.440000,ga:cigs;ga:lighting;ga:other_sc,WRITER,WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,first_user,321102,集積回路,0.500000,ga:ic,WRITER,WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,first_user,339909,その他の電気機械器具,0.030000,re:magnets,RT2B_JP_ROWS,CHAIN_TO_MAGNETS;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,first_user,UNALLOCATED,share of the split with no stated use,0.030000,other,,WORLD,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,chained,321101,半導体素子,0.440000,ga:cigs;ga:lighting;ga:other_sc,WRITER,WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,chained,321102,集積回路,0.500000,ga:ic,WRITER,WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,chained,329909,その他の電子部品,0.001005,mag:bonded;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,chained,331101,回転電気機械,0.013320,mag:indmotor;mag:wind;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,chained,331109,その他の産業用電気機器,0.000825,mag:other_sintered;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,chained,332102,民生用電気機器（エアコンを除く。）,0.001005,mag:bonded;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,chained,341102,携帯電話機,0.002940,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,chained,341202,電気音響機器,0.002940,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,chained,342103,電子計算機附属装置,0.002940,mag:ce;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,chained,351101,乗用車（ハイブリッド車）,0.001830,mag:ev;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,chained,353102,自動車部品,0.002370,mag:veh_nondrive;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,chained,359901,自転車,0.000825,mag:other_sintered;re:magnets,RT2B_JP_ROWS;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,JP,JP2020_basic,chained,UNALLOCATED,share of the split with no stated use,0.030000,other,,WORLD,S_GA_WORLD2019,WORLD
+gallium,NL,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.750000,ga:cigs;ga:ic,EU_T57,EU_FOR_NL,S_GA_EU,EU_FOR_NL
+gallium,NL,ICIO2023,first_user,C27,Electrical equipment,0.250000,ga:lighting,EU_T57,EU_FOR_NL,S_GA_EU,EU_FOR_NL
+gallium,NL,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.750000,ga:cigs;ga:ic,EU_T57,EU_FOR_NL,S_GA_EU,EU_FOR_NL
+gallium,NL,ICIO2023,chained,C27,Electrical equipment,0.250000,ga:lighting,EU_T57,EU_FOR_NL,S_GA_EU,EU_FOR_NL
+gallium,KR,ICIO2023,first_user,C25,Fabricated metal products,0.030000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;WORLD,S_GA_WORLD2019,WORLD
+gallium,KR,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.560000,ga:cigs;ga:ic;ga:other_sc,EU_T57;WRITER,WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,KR,ICIO2023,first_user,C27,Electrical equipment,0.380000,ga:lighting,EU_T57,WORLD,S_GA_WORLD2019,WORLD
+gallium,KR,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.030000,other,,WORLD,S_GA_WORLD2019,WORLD
+gallium,KR,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.569825,ga:cigs;ga:ic;ga:other_sc;mag:bonded;mag:ce;re:magnets,EU_T160;EU_T57;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,KR,ICIO2023,chained,C27,Electrical equipment,0.390065,ga:lighting;mag:bonded;mag:indmotor;re:magnets,EU_T160;EU_T57;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,KR,ICIO2023,chained,C28,"Machinery and equipment, nec",0.005085,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,KR,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.004200,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,KR,ICIO2023,chained,C30,Other transport equipment,0.000825,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,KR,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.030000,other,,WORLD,S_GA_WORLD2019,WORLD
+gallium,TW,ICIO2023,first_user,C25,Fabricated metal products,0.030000,re:magnets,EU_T160,CHAIN_TO_MAGNETS;WORLD,S_GA_WORLD2019,WORLD
+gallium,TW,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.560000,ga:cigs;ga:ic;ga:other_sc,EU_T57;WRITER,WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,TW,ICIO2023,first_user,C27,Electrical equipment,0.380000,ga:lighting,EU_T57,WORLD,S_GA_WORLD2019,WORLD
+gallium,TW,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.030000,other,,WORLD,S_GA_WORLD2019,WORLD
+gallium,TW,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.569825,ga:cigs;ga:ic;ga:other_sc;mag:bonded;mag:ce;re:magnets,EU_T160;EU_T57;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,TW,ICIO2023,chained,C27,Electrical equipment,0.390065,ga:lighting;mag:bonded;mag:indmotor;re:magnets,EU_T160;EU_T57;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,TW,ICIO2023,chained,C28,"Machinery and equipment, nec",0.005085,mag:other_sintered;mag:wind;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,TW,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.004200,mag:ev;mag:veh_nondrive;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,TW,ICIO2023,chained,C30,Other transport equipment,0.000825,mag:other_sintered;re:magnets,EU_T160;WRITER,CHAINED;CHAIN_TO_MAGNETS;EQUAL_WEIGHT;WORLD;WRITER,S_GA_WORLD2019,WORLD
+gallium,TW,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.030000,other,,WORLD,S_GA_WORLD2019,WORLD
+germanium,US,BEA2017_detail,first_user,325211,Plastics material and resin manufacturing,0.310000,ge:catalyst,USGS,WORLD;WRITER,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,first_user,333314,Optical instrument and lens manufacturing,0.057500,ge:ir,USGS,EQUAL_WEIGHT;WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,first_user,334413,Semiconductor and related device manufacturing,0.060000,ge:solar,USGS,EQUAL_WEIGHT;WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,first_user,33441A,Other electronic component manufacturing,0.060000,ge:solar,USGS,EQUAL_WEIGHT;WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,first_user,334511,"Search, detection, and navigation instruments manufacturing",0.057500,ge:ir,USGS,EQUAL_WEIGHT;WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,first_user,334513,Industrial process variable instruments manufacturing,0.057500,ge:ir,USGS,EQUAL_WEIGHT;WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,first_user,334516,Analytical laboratory instrument manufacturing,0.057500,ge:ir,USGS,EQUAL_WEIGHT;WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,first_user,335920,Communication and energy wire and cable manufacturing,0.240000,ge:fibre,USGS,WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,first_user,UNALLOCATED,share of the split with no stated use,0.100000,other,,WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,chained,325211,Plastics material and resin manufacturing,0.310000,ge:catalyst,USGS,WORLD;WRITER,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,chained,333314,Optical instrument and lens manufacturing,0.057500,ge:ir,USGS,EQUAL_WEIGHT;WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,chained,334413,Semiconductor and related device manufacturing,0.060000,ge:solar,USGS,EQUAL_WEIGHT;WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,chained,33441A,Other electronic component manufacturing,0.060000,ge:solar,USGS,EQUAL_WEIGHT;WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,chained,334511,"Search, detection, and navigation instruments manufacturing",0.057500,ge:ir,USGS,EQUAL_WEIGHT;WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,chained,334513,Industrial process variable instruments manufacturing,0.057500,ge:ir,USGS,EQUAL_WEIGHT;WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,chained,334516,Analytical laboratory instrument manufacturing,0.057500,ge:ir,USGS,EQUAL_WEIGHT;WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,chained,335920,Communication and energy wire and cable manufacturing,0.240000,ge:fibre,USGS,WORLD,S_GE_WORLD2016,WORLD
+germanium,US,BEA2017_detail,chained,UNALLOCATED,share of the split with no stated use,0.100000,other,,WORLD,S_GE_WORLD2016,WORLD
+germanium,JP,JP2020_basic,first_user,205102,熱可塑性樹脂,0.310000,ge:catalyst,WRITER,WORLD;WRITER,S_GE_WORLD2016,WORLD
+germanium,JP,JP2020_basic,first_user,272102,光ファイバケーブル,0.240000,ge:fibre,WRITER,WORLD;WRITER,S_GE_WORLD2016,WORLD
+germanium,JP,JP2020_basic,first_user,311501,光学機械・レンズ,0.230000,ge:ir,WRITER,WORLD;WRITER,S_GE_WORLD2016,WORLD
+germanium,JP,JP2020_basic,first_user,321101,半導体素子,0.120000,ge:solar,WRITER,WORLD;WRITER,S_GE_WORLD2016,WORLD
+germanium,JP,JP2020_basic,first_user,UNALLOCATED,share of the split with no stated use,0.100000,other,,WORLD,S_GE_WORLD2016,WORLD
+germanium,JP,JP2020_basic,chained,205102,熱可塑性樹脂,0.310000,ge:catalyst,WRITER,WORLD;WRITER,S_GE_WORLD2016,WORLD
+germanium,JP,JP2020_basic,chained,272102,光ファイバケーブル,0.240000,ge:fibre,WRITER,WORLD;WRITER,S_GE_WORLD2016,WORLD
+germanium,JP,JP2020_basic,chained,311501,光学機械・レンズ,0.230000,ge:ir,WRITER,WORLD;WRITER,S_GE_WORLD2016,WORLD
+germanium,JP,JP2020_basic,chained,321101,半導体素子,0.120000,ge:solar,WRITER,WORLD;WRITER,S_GE_WORLD2016,WORLD
+germanium,JP,JP2020_basic,chained,UNALLOCATED,share of the split with no stated use,0.100000,other,,WORLD,S_GE_WORLD2016,WORLD
+germanium,NL,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.600000,ge:ir;ge:solar,EU_T60,EU_FOR_NL,S_GE_EU,EU_FOR_NL
+germanium,NL,ICIO2023,first_user,C27,Electrical equipment,0.400000,ge:fibre,EU_T60,EU_FOR_NL,S_GE_EU,EU_FOR_NL
+germanium,NL,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.600000,ge:ir;ge:solar,EU_T60,EU_FOR_NL,S_GE_EU,EU_FOR_NL
+germanium,NL,ICIO2023,chained,C27,Electrical equipment,0.400000,ge:fibre,EU_T60,EU_FOR_NL,S_GE_EU,EU_FOR_NL
+germanium,KR,ICIO2023,first_user,C20,Chemical and chemical products,0.310000,ge:catalyst,WRITER,WORLD;WRITER,S_GE_WORLD2016,WORLD
+germanium,KR,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.350000,ge:ir;ge:solar,EU_T60,WORLD,S_GE_WORLD2016,WORLD
+germanium,KR,ICIO2023,first_user,C27,Electrical equipment,0.240000,ge:fibre,EU_T60,WORLD,S_GE_WORLD2016,WORLD
+germanium,KR,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.100000,other,,WORLD,S_GE_WORLD2016,WORLD
+germanium,KR,ICIO2023,chained,C20,Chemical and chemical products,0.310000,ge:catalyst,WRITER,WORLD;WRITER,S_GE_WORLD2016,WORLD
+germanium,KR,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.350000,ge:ir;ge:solar,EU_T60,WORLD,S_GE_WORLD2016,WORLD
+germanium,KR,ICIO2023,chained,C27,Electrical equipment,0.240000,ge:fibre,EU_T60,WORLD,S_GE_WORLD2016,WORLD
+germanium,KR,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.100000,other,,WORLD,S_GE_WORLD2016,WORLD
+germanium,TW,ICIO2023,first_user,C20,Chemical and chemical products,0.310000,ge:catalyst,WRITER,WORLD;WRITER,S_GE_WORLD2016,WORLD
+germanium,TW,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.350000,ge:ir;ge:solar,EU_T60,WORLD,S_GE_WORLD2016,WORLD
+germanium,TW,ICIO2023,first_user,C27,Electrical equipment,0.240000,ge:fibre,EU_T60,WORLD,S_GE_WORLD2016,WORLD
+germanium,TW,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.100000,other,,WORLD,S_GE_WORLD2016,WORLD
+germanium,TW,ICIO2023,chained,C20,Chemical and chemical products,0.310000,ge:catalyst,WRITER,WORLD;WRITER,S_GE_WORLD2016,WORLD
+germanium,TW,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.350000,ge:ir;ge:solar,EU_T60,WORLD,S_GE_WORLD2016,WORLD
+germanium,TW,ICIO2023,chained,C27,Electrical equipment,0.240000,ge:fibre,EU_T60,WORLD,S_GE_WORLD2016,WORLD
+germanium,TW,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.100000,other,,WORLD,S_GE_WORLD2016,WORLD
+antimony,US,BEA2017_detail,first_user,3252A0,Synthetic rubber and artificial and synthetic fibers and filaments manufacturing,0.013750,sb:us_nonmetal,USGS,EQUAL_WEIGHT,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,first_user,3259A0,All other chemical product and preparation manufacturing,0.245000,sb:us_metal_fr,USGS,EQUAL_WEIGHT;WRITER,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,first_user,327100,Clay product and refractory manufacturing,0.027500,sb:us_nonmetal,USGS,EQUAL_WEIGHT,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,first_user,327200,Glass and glass product manufacturing,0.055000,sb:us_nonmetal,USGS,EQUAL_WEIGHT,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,first_user,331490,"Nonferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying",0.245000,sb:us_metal_fr,USGS,EQUAL_WEIGHT;WRITER,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,first_user,332999,Other fabricated metal manufacturing,0.013750,sb:us_nonmetal,USGS,EQUAL_WEIGHT,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,first_user,33299A,"Ammunition, arms, ordnance, and accessories manufacturing",0.133333,sb:us_lead_ammo,USGS,EQUAL_WEIGHT,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,first_user,335911,Storage battery manufacturing,0.133333,sb:us_lead_ammo,USGS,EQUAL_WEIGHT,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,first_user,335912,Primary battery manufacturing,0.133333,sb:us_lead_ammo,USGS,EQUAL_WEIGHT,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,chained,3252A0,Synthetic rubber and artificial and synthetic fibers and filaments manufacturing,0.013750,sb:us_nonmetal,USGS,EQUAL_WEIGHT,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,chained,3259A0,All other chemical product and preparation manufacturing,0.245000,sb:us_metal_fr,USGS,EQUAL_WEIGHT;WRITER,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,chained,327100,Clay product and refractory manufacturing,0.027500,sb:us_nonmetal,USGS,EQUAL_WEIGHT,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,chained,327200,Glass and glass product manufacturing,0.055000,sb:us_nonmetal,USGS,EQUAL_WEIGHT,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,chained,331490,"Nonferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying",0.245000,sb:us_metal_fr,USGS,EQUAL_WEIGHT;WRITER,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,chained,332999,Other fabricated metal manufacturing,0.013750,sb:us_nonmetal,USGS,EQUAL_WEIGHT,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,chained,33299A,"Ammunition, arms, ordnance, and accessories manufacturing",0.133333,sb:us_lead_ammo,USGS,EQUAL_WEIGHT,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,chained,335911,Storage battery manufacturing,0.133333,sb:us_lead_ammo,USGS,EQUAL_WEIGHT,S_SB_US2025,COUNTRY
+antimony,US,BEA2017_detail,chained,335912,Primary battery manufacturing,0.133333,sb:us_lead_ammo,USGS,EQUAL_WEIGHT,S_SB_US2025,COUNTRY
+antimony,JP,JP2020_basic,first_user,205102,熱可塑性樹脂,0.060000,sb:plastics,WRITER,EU_AS_WORLD;WRITER,S_SB_EU,EU_AS_WORLD
+antimony,JP,JP2020_basic,first_user,208909,その他の化学最終製品,0.430000,sb:fr,WRITER,EU_AS_WORLD;WRITER,S_SB_EU,EU_AS_WORLD
+antimony,JP,JP2020_basic,first_user,251109,その他のガラス製品,0.025000,sb:glass_ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_SB_EU,EU_AS_WORLD
+antimony,JP,JP2020_basic,first_user,253101,陶磁器,0.025000,sb:glass_ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_SB_EU,EU_AS_WORLD
+antimony,JP,JP2020_basic,first_user,272909,その他の非鉄金属製品,0.140000,sb:lead_alloys,WRITER,EU_AS_WORLD;WRITER,S_SB_EU,EU_AS_WORLD
+antimony,JP,JP2020_basic,first_user,339903,電池,0.320000,sb:lead_acid,WRITER,EU_AS_WORLD;WRITER,S_SB_EU,EU_AS_WORLD
+antimony,JP,JP2020_basic,chained,205102,熱可塑性樹脂,0.060000,sb:plastics,WRITER,EU_AS_WORLD;WRITER,S_SB_EU,EU_AS_WORLD
+antimony,JP,JP2020_basic,chained,208909,その他の化学最終製品,0.430000,sb:fr,WRITER,EU_AS_WORLD;WRITER,S_SB_EU,EU_AS_WORLD
+antimony,JP,JP2020_basic,chained,251109,その他のガラス製品,0.025000,sb:glass_ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_SB_EU,EU_AS_WORLD
+antimony,JP,JP2020_basic,chained,253101,陶磁器,0.025000,sb:glass_ceramics,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_SB_EU,EU_AS_WORLD
+antimony,JP,JP2020_basic,chained,272909,その他の非鉄金属製品,0.140000,sb:lead_alloys,WRITER,EU_AS_WORLD;WRITER,S_SB_EU,EU_AS_WORLD
+antimony,JP,JP2020_basic,chained,339903,電池,0.320000,sb:lead_acid,WRITER,EU_AS_WORLD;WRITER,S_SB_EU,EU_AS_WORLD
+antimony,NL,ICIO2023,first_user,C20,Chemical and chemical products,0.490000,sb:fr;sb:plastics,EU_T2,EU_FOR_NL,S_SB_EU,EU_FOR_NL
+antimony,NL,ICIO2023,first_user,C23,Other non-metallic mineral products,0.050000,sb:glass_ceramics,EU_T2,EU_FOR_NL,S_SB_EU,EU_FOR_NL
+antimony,NL,ICIO2023,first_user,C25,Fabricated metal products,0.140000,sb:lead_alloys,EU_T2,EU_FOR_NL,S_SB_EU,EU_FOR_NL
+antimony,NL,ICIO2023,first_user,C27,Electrical equipment,0.320000,sb:lead_acid,EU_T2,EU_FOR_NL,S_SB_EU,EU_FOR_NL
+antimony,NL,ICIO2023,chained,C20,Chemical and chemical products,0.490000,sb:fr;sb:plastics,EU_T2,EU_FOR_NL,S_SB_EU,EU_FOR_NL
+antimony,NL,ICIO2023,chained,C23,Other non-metallic mineral products,0.050000,sb:glass_ceramics,EU_T2,EU_FOR_NL,S_SB_EU,EU_FOR_NL
+antimony,NL,ICIO2023,chained,C25,Fabricated metal products,0.140000,sb:lead_alloys,EU_T2,EU_FOR_NL,S_SB_EU,EU_FOR_NL
+antimony,NL,ICIO2023,chained,C27,Electrical equipment,0.320000,sb:lead_acid,EU_T2,EU_FOR_NL,S_SB_EU,EU_FOR_NL
+antimony,KR,ICIO2023,first_user,C20,Chemical and chemical products,0.490000,sb:fr;sb:plastics,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,KR,ICIO2023,first_user,C23,Other non-metallic mineral products,0.050000,sb:glass_ceramics,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,KR,ICIO2023,first_user,C25,Fabricated metal products,0.140000,sb:lead_alloys,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,KR,ICIO2023,first_user,C27,Electrical equipment,0.320000,sb:lead_acid,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,KR,ICIO2023,chained,C20,Chemical and chemical products,0.490000,sb:fr;sb:plastics,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,KR,ICIO2023,chained,C23,Other non-metallic mineral products,0.050000,sb:glass_ceramics,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,KR,ICIO2023,chained,C25,Fabricated metal products,0.140000,sb:lead_alloys,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,KR,ICIO2023,chained,C27,Electrical equipment,0.320000,sb:lead_acid,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,TW,ICIO2023,first_user,C20,Chemical and chemical products,0.490000,sb:fr;sb:plastics,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,TW,ICIO2023,first_user,C23,Other non-metallic mineral products,0.050000,sb:glass_ceramics,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,TW,ICIO2023,first_user,C25,Fabricated metal products,0.140000,sb:lead_alloys,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,TW,ICIO2023,first_user,C27,Electrical equipment,0.320000,sb:lead_acid,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,TW,ICIO2023,chained,C20,Chemical and chemical products,0.490000,sb:fr;sb:plastics,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,TW,ICIO2023,chained,C23,Other non-metallic mineral products,0.050000,sb:glass_ceramics,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,TW,ICIO2023,chained,C25,Fabricated metal products,0.140000,sb:lead_alloys,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+antimony,TW,ICIO2023,chained,C27,Electrical equipment,0.320000,sb:lead_acid,EU_T2,EU_AS_WORLD,S_SB_EU,EU_AS_WORLD
+graphite_natural,US,BEA2017_detail,first_user,327100,Clay product and refractory manufacturing,0.540000,gr:refractories,USGS,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,US,BEA2017_detail,first_user,331110,Iron and steel mills and ferroalloy manufacturing,0.040000,gr:recarburising,USGS,WORLD;WRITER,S_GR_WORLD2014,WORLD
+graphite_natural,US,BEA2017_detail,first_user,331510,Ferrous metal foundries,0.075000,gr:foundries,USGS,EQUAL_WEIGHT;WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,US,BEA2017_detail,first_user,331520,Nonferrous metal foundries,0.075000,gr:foundries,USGS,EQUAL_WEIGHT;WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,US,BEA2017_detail,first_user,335911,Storage battery manufacturing,0.040000,gr:batteries,USGS,EQUAL_WEIGHT;WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,US,BEA2017_detail,first_user,335912,Primary battery manufacturing,0.040000,gr:batteries,USGS,EQUAL_WEIGHT;WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,US,BEA2017_detail,first_user,UNALLOCATED,share of the split with no stated use,0.190000,other,,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,US,BEA2017_detail,chained,327100,Clay product and refractory manufacturing,0.540000,gr:refractories,USGS,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,US,BEA2017_detail,chained,331110,Iron and steel mills and ferroalloy manufacturing,0.040000,gr:recarburising,USGS,WORLD;WRITER,S_GR_WORLD2014,WORLD
+graphite_natural,US,BEA2017_detail,chained,331510,Ferrous metal foundries,0.075000,gr:foundries,USGS,EQUAL_WEIGHT;WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,US,BEA2017_detail,chained,331520,Nonferrous metal foundries,0.075000,gr:foundries,USGS,EQUAL_WEIGHT;WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,US,BEA2017_detail,chained,335911,Storage battery manufacturing,0.040000,gr:batteries,USGS,EQUAL_WEIGHT;WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,US,BEA2017_detail,chained,335912,Primary battery manufacturing,0.040000,gr:batteries,USGS,EQUAL_WEIGHT;WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,US,BEA2017_detail,chained,UNALLOCATED,share of the split with no stated use,0.190000,other,,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,JP,JP2020_basic,first_user,259101,耐火物,0.540000,gr:refractories,WRITER,WORLD;WRITER,S_GR_WORLD2014,WORLD
+graphite_natural,JP,JP2020_basic,first_user,261104,粗鋼（電気炉）,0.040000,gr:recarburising,WRITER,WORLD;WRITER,S_GR_WORLD2014,WORLD
+graphite_natural,JP,JP2020_basic,first_user,263103,鋳鉄品・鍛工品（鉄）,0.150000,gr:foundries,WRITER,WORLD;WRITER,S_GR_WORLD2014,WORLD
+graphite_natural,JP,JP2020_basic,first_user,339903,電池,0.080000,gr:batteries,WRITER,WORLD;WRITER,S_GR_WORLD2014,WORLD
+graphite_natural,JP,JP2020_basic,first_user,UNALLOCATED,share of the split with no stated use,0.190000,other,,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,JP,JP2020_basic,chained,259101,耐火物,0.540000,gr:refractories,WRITER,WORLD;WRITER,S_GR_WORLD2014,WORLD
+graphite_natural,JP,JP2020_basic,chained,261104,粗鋼（電気炉）,0.040000,gr:recarburising,WRITER,WORLD;WRITER,S_GR_WORLD2014,WORLD
+graphite_natural,JP,JP2020_basic,chained,263103,鋳鉄品・鍛工品（鉄）,0.150000,gr:foundries,WRITER,WORLD;WRITER,S_GR_WORLD2014,WORLD
+graphite_natural,JP,JP2020_basic,chained,339903,電池,0.080000,gr:batteries,WRITER,WORLD;WRITER,S_GR_WORLD2014,WORLD
+graphite_natural,JP,JP2020_basic,chained,UNALLOCATED,share of the split with no stated use,0.190000,other,,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,NL,ICIO2023,first_user,C20,Chemical and chemical products,0.050000,gr:lubricants,EU_T86,EU_FOR_NL,S_GR_EU2016,EU_FOR_NL
+graphite_natural,NL,ICIO2023,first_user,C23,Other non-metallic mineral products,0.080000,gr:friction,EU_T86,EU_FOR_NL,S_GR_EU2016,EU_FOR_NL
+graphite_natural,NL,ICIO2023,first_user,C24,Basic metals,0.540000,gr:refractories,EU_T86,EU_FOR_NL,S_GR_EU2016,EU_FOR_NL
+graphite_natural,NL,ICIO2023,first_user,C27,Electrical equipment,0.060000,gr:batteries,EU_T86,EU_FOR_NL,S_GR_EU2016,EU_FOR_NL
+graphite_natural,NL,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.270000,other,,EU_FOR_NL,S_GR_EU2016,EU_FOR_NL
+graphite_natural,NL,ICIO2023,chained,C20,Chemical and chemical products,0.050000,gr:lubricants,EU_T86,EU_FOR_NL,S_GR_EU2016,EU_FOR_NL
+graphite_natural,NL,ICIO2023,chained,C23,Other non-metallic mineral products,0.080000,gr:friction,EU_T86,EU_FOR_NL,S_GR_EU2016,EU_FOR_NL
+graphite_natural,NL,ICIO2023,chained,C24,Basic metals,0.540000,gr:refractories,EU_T86,EU_FOR_NL,S_GR_EU2016,EU_FOR_NL
+graphite_natural,NL,ICIO2023,chained,C27,Electrical equipment,0.060000,gr:batteries,EU_T86,EU_FOR_NL,S_GR_EU2016,EU_FOR_NL
+graphite_natural,NL,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.270000,other,,EU_FOR_NL,S_GR_EU2016,EU_FOR_NL
+graphite_natural,KR,ICIO2023,first_user,C23,Other non-metallic mineral products,0.150000,gr:foundries,EU_T86,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,KR,ICIO2023,first_user,C24,Basic metals,0.580000,gr:recarburising;gr:refractories,EU_T86,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,KR,ICIO2023,first_user,C27,Electrical equipment,0.080000,gr:batteries,EU_T86,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,KR,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.190000,other,,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,KR,ICIO2023,chained,C23,Other non-metallic mineral products,0.150000,gr:foundries,EU_T86,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,KR,ICIO2023,chained,C24,Basic metals,0.580000,gr:recarburising;gr:refractories,EU_T86,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,KR,ICIO2023,chained,C27,Electrical equipment,0.080000,gr:batteries,EU_T86,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,KR,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.190000,other,,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,TW,ICIO2023,first_user,C23,Other non-metallic mineral products,0.150000,gr:foundries,EU_T86,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,TW,ICIO2023,first_user,C24,Basic metals,0.580000,gr:recarburising;gr:refractories,EU_T86,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,TW,ICIO2023,first_user,C27,Electrical equipment,0.080000,gr:batteries,EU_T86,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,TW,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.190000,other,,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,TW,ICIO2023,chained,C23,Other non-metallic mineral products,0.150000,gr:foundries,EU_T86,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,TW,ICIO2023,chained,C24,Basic metals,0.580000,gr:recarburising;gr:refractories,EU_T86,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,TW,ICIO2023,chained,C27,Electrical equipment,0.080000,gr:batteries,EU_T86,WORLD,S_GR_WORLD2014,WORLD
+graphite_natural,TW,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.190000,other,,WORLD,S_GR_WORLD2014,WORLD
+indium,US,BEA2017_detail,first_user,331490,"Nonferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying",0.150000,in:alloys;in:solders,USGS,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,US,BEA2017_detail,first_user,334413,Semiconductor and related device manufacturing,0.120000,in:pv;in:semis,USGS,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,US,BEA2017_detail,first_user,33441A,Other electronic component manufacturing,0.670000,in:fpd;in:tim,USGS,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,US,BEA2017_detail,first_user,335912,Primary battery manufacturing,0.060000,in:batteries,WRITER,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,US,BEA2017_detail,chained,331490,"Nonferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying",0.150000,in:alloys;in:solders,USGS,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,US,BEA2017_detail,chained,334413,Semiconductor and related device manufacturing,0.120000,in:pv;in:semis,USGS,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,US,BEA2017_detail,chained,33441A,Other electronic component manufacturing,0.670000,in:fpd;in:tim,USGS,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,US,BEA2017_detail,chained,335912,Primary battery manufacturing,0.060000,in:batteries,WRITER,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,JP,JP2020_basic,first_user,272909,その他の非鉄金属製品,0.150000,in:alloys;in:solders,WRITER,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,JP,JP2020_basic,first_user,321101,半導体素子,0.120000,in:pv;in:semis,WRITER,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,JP,JP2020_basic,first_user,321103,液晶パネル,0.600000,in:fpd,WRITER,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,JP,JP2020_basic,first_user,329909,その他の電子部品,0.070000,in:tim,WRITER,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,JP,JP2020_basic,first_user,339903,電池,0.060000,in:batteries,WRITER,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,JP,JP2020_basic,chained,272909,その他の非鉄金属製品,0.150000,in:alloys;in:solders,WRITER,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,JP,JP2020_basic,chained,321101,半導体素子,0.120000,in:pv;in:semis,WRITER,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,JP,JP2020_basic,chained,321103,液晶パネル,0.600000,in:fpd,WRITER,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,JP,JP2020_basic,chained,329909,その他の電子部品,0.070000,in:tim,WRITER,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,JP,JP2020_basic,chained,339903,電池,0.060000,in:batteries,WRITER,EU_AS_WORLD;WRITER,S_IN_EU,EU_AS_WORLD
+indium,NL,ICIO2023,first_user,C24,Basic metals,0.040000,in:alloys,EU_T70,EU_FOR_NL,S_IN_EU,EU_FOR_NL
+indium,NL,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.900000,in:fpd;in:pv;in:semis;in:solders;in:tim,EU_T70,EU_FOR_NL,S_IN_EU,EU_FOR_NL
+indium,NL,ICIO2023,first_user,C27,Electrical equipment,0.060000,in:batteries,EU_T70,EU_FOR_NL,S_IN_EU,EU_FOR_NL
+indium,NL,ICIO2023,chained,C24,Basic metals,0.040000,in:alloys,EU_T70,EU_FOR_NL,S_IN_EU,EU_FOR_NL
+indium,NL,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.900000,in:fpd;in:pv;in:semis;in:solders;in:tim,EU_T70,EU_FOR_NL,S_IN_EU,EU_FOR_NL
+indium,NL,ICIO2023,chained,C27,Electrical equipment,0.060000,in:batteries,EU_T70,EU_FOR_NL,S_IN_EU,EU_FOR_NL
+indium,KR,ICIO2023,first_user,C24,Basic metals,0.040000,in:alloys,EU_T70,EU_AS_WORLD,S_IN_EU,EU_AS_WORLD
+indium,KR,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.900000,in:fpd;in:pv;in:semis;in:solders;in:tim,EU_T70,EU_AS_WORLD,S_IN_EU,EU_AS_WORLD
+indium,KR,ICIO2023,first_user,C27,Electrical equipment,0.060000,in:batteries,EU_T70,EU_AS_WORLD,S_IN_EU,EU_AS_WORLD
+indium,KR,ICIO2023,chained,C24,Basic metals,0.040000,in:alloys,EU_T70,EU_AS_WORLD,S_IN_EU,EU_AS_WORLD
+indium,KR,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.900000,in:fpd;in:pv;in:semis;in:solders;in:tim,EU_T70,EU_AS_WORLD,S_IN_EU,EU_AS_WORLD
+indium,KR,ICIO2023,chained,C27,Electrical equipment,0.060000,in:batteries,EU_T70,EU_AS_WORLD,S_IN_EU,EU_AS_WORLD
+indium,TW,ICIO2023,first_user,C24,Basic metals,0.040000,in:alloys,EU_T70,EU_AS_WORLD,S_IN_EU,EU_AS_WORLD
+indium,TW,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.900000,in:fpd;in:pv;in:semis;in:solders;in:tim,EU_T70,EU_AS_WORLD,S_IN_EU,EU_AS_WORLD
+indium,TW,ICIO2023,first_user,C27,Electrical equipment,0.060000,in:batteries,EU_T70,EU_AS_WORLD,S_IN_EU,EU_AS_WORLD
+indium,TW,ICIO2023,chained,C24,Basic metals,0.040000,in:alloys,EU_T70,EU_AS_WORLD,S_IN_EU,EU_AS_WORLD
+indium,TW,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.900000,in:fpd;in:pv;in:semis;in:solders;in:tim,EU_T70,EU_AS_WORLD,S_IN_EU,EU_AS_WORLD
+indium,TW,ICIO2023,chained,C27,Electrical equipment,0.060000,in:batteries,EU_T70,EU_AS_WORLD,S_IN_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,first_user,324110,Petroleum refineries,0.030000,fs:alkylation,USGS,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,first_user,325180,Other basic inorganic chemical manufacturing,0.060000,fs:uf6,WRITER,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,first_user,325211,Plastics material and resin manufacturing,0.110000,fs:fluoropolymers,USGS,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,first_user,3259A0,All other chemical product and preparation manufacturing,0.100000,fs:fluorochem,USGS,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,first_user,331110,Iron and steel mills and ferroalloy manufacturing,0.360000,fs:steel,USGS,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,first_user,331313,Alumina refining and primary aluminum production,0.150000,fs:aluminium,USGS,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,first_user,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0.090000,fs:refrig,USGS,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,first_user,335220,Major household appliance manufacturing,0.090000,fs:refrig,USGS,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,chained,324110,Petroleum refineries,0.030000,fs:alkylation,USGS,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,chained,325180,Other basic inorganic chemical manufacturing,0.060000,fs:uf6,WRITER,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,chained,325211,Plastics material and resin manufacturing,0.110000,fs:fluoropolymers,USGS,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,chained,3259A0,All other chemical product and preparation manufacturing,0.100000,fs:fluorochem,USGS,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,chained,331110,Iron and steel mills and ferroalloy manufacturing,0.360000,fs:steel,USGS,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,chained,331313,Alumina refining and primary aluminum production,0.150000,fs:aluminium,USGS,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,chained,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0.090000,fs:refrig,USGS,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,US,BEA2017_detail,chained,335220,Major household appliance manufacturing,0.090000,fs:refrig,USGS,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,first_user,202909,その他の無機化学工業製品,0.050000,fs:fluorochem,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,first_user,204909,その他の有機化学工業製品,0.050000,fs:fluorochem,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,first_user,205103,高機能性樹脂,0.110000,fs:fluoropolymers,WRITER,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,first_user,211101,石油製品,0.030000,fs:alkylation,WRITER,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,first_user,261104,粗鋼（電気炉）,0.360000,fs:steel,WRITER,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,first_user,271103,アルミニウム（再生を含む。）,0.150000,fs:aluminium,WRITER,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,first_user,272904,核燃料,0.060000,fs:uf6,WRITER,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,first_user,291401,冷凍機・温湿調整装置,0.090000,fs:refrig,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,first_user,332101,民生用エアコンディショナ,0.090000,fs:refrig,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,chained,202909,その他の無機化学工業製品,0.050000,fs:fluorochem,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,chained,204909,その他の有機化学工業製品,0.050000,fs:fluorochem,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,chained,205103,高機能性樹脂,0.110000,fs:fluoropolymers,WRITER,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,chained,211101,石油製品,0.030000,fs:alkylation,WRITER,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,chained,261104,粗鋼（電気炉）,0.360000,fs:steel,WRITER,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,chained,271103,アルミニウム（再生を含む。）,0.150000,fs:aluminium,WRITER,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,chained,272904,核燃料,0.060000,fs:uf6,WRITER,EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,chained,291401,冷凍機・温湿調整装置,0.090000,fs:refrig,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,JP,JP2020_basic,chained,332101,民生用エアコンディショナ,0.090000,fs:refrig,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_FS_EU,EU_AS_WORLD
+fluorspar,NL,ICIO2023,first_user,C19,Coke and refined petroleum products,0.030000,fs:alkylation,EU_T51,EU_FOR_NL,S_FS_EU,EU_FOR_NL
+fluorspar,NL,ICIO2023,first_user,C20,Chemical and chemical products,0.100000,fs:fluorochem,EU_T51,EU_FOR_NL,S_FS_EU,EU_FOR_NL
+fluorspar,NL,ICIO2023,first_user,C24,Basic metals,0.570000,fs:aluminium;fs:steel;fs:uf6,EU_T51,EU_FOR_NL,S_FS_EU,EU_FOR_NL
+fluorspar,NL,ICIO2023,first_user,C27,Electrical equipment,0.200000,fs:fluoropolymers;fs:refrig,EU_T51,EQUAL_WEIGHT;EU_FOR_NL,S_FS_EU,EU_FOR_NL
+fluorspar,NL,ICIO2023,first_user,C29,"Motor vehicles, trailers and semi-trailers",0.090000,fs:refrig,EU_T51,EQUAL_WEIGHT;EU_FOR_NL,S_FS_EU,EU_FOR_NL
+fluorspar,NL,ICIO2023,chained,C19,Coke and refined petroleum products,0.030000,fs:alkylation,EU_T51,EU_FOR_NL,S_FS_EU,EU_FOR_NL
+fluorspar,NL,ICIO2023,chained,C20,Chemical and chemical products,0.100000,fs:fluorochem,EU_T51,EU_FOR_NL,S_FS_EU,EU_FOR_NL
+fluorspar,NL,ICIO2023,chained,C24,Basic metals,0.570000,fs:aluminium;fs:steel;fs:uf6,EU_T51,EU_FOR_NL,S_FS_EU,EU_FOR_NL
+fluorspar,NL,ICIO2023,chained,C27,Electrical equipment,0.200000,fs:fluoropolymers;fs:refrig,EU_T51,EQUAL_WEIGHT;EU_FOR_NL,S_FS_EU,EU_FOR_NL
+fluorspar,NL,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.090000,fs:refrig,EU_T51,EQUAL_WEIGHT;EU_FOR_NL,S_FS_EU,EU_FOR_NL
+fluorspar,KR,ICIO2023,first_user,C19,Coke and refined petroleum products,0.030000,fs:alkylation,EU_T51,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,KR,ICIO2023,first_user,C20,Chemical and chemical products,0.100000,fs:fluorochem,EU_T51,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,KR,ICIO2023,first_user,C24,Basic metals,0.570000,fs:aluminium;fs:steel;fs:uf6,EU_T51,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,KR,ICIO2023,first_user,C27,Electrical equipment,0.200000,fs:fluoropolymers;fs:refrig,EU_T51,EQUAL_WEIGHT;EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,KR,ICIO2023,first_user,C29,"Motor vehicles, trailers and semi-trailers",0.090000,fs:refrig,EU_T51,EQUAL_WEIGHT;EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,KR,ICIO2023,chained,C19,Coke and refined petroleum products,0.030000,fs:alkylation,EU_T51,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,KR,ICIO2023,chained,C20,Chemical and chemical products,0.100000,fs:fluorochem,EU_T51,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,KR,ICIO2023,chained,C24,Basic metals,0.570000,fs:aluminium;fs:steel;fs:uf6,EU_T51,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,KR,ICIO2023,chained,C27,Electrical equipment,0.200000,fs:fluoropolymers;fs:refrig,EU_T51,EQUAL_WEIGHT;EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,KR,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.090000,fs:refrig,EU_T51,EQUAL_WEIGHT;EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,TW,ICIO2023,first_user,C19,Coke and refined petroleum products,0.030000,fs:alkylation,EU_T51,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,TW,ICIO2023,first_user,C20,Chemical and chemical products,0.100000,fs:fluorochem,EU_T51,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,TW,ICIO2023,first_user,C24,Basic metals,0.570000,fs:aluminium;fs:steel;fs:uf6,EU_T51,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,TW,ICIO2023,first_user,C27,Electrical equipment,0.200000,fs:fluoropolymers;fs:refrig,EU_T51,EQUAL_WEIGHT;EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,TW,ICIO2023,first_user,C29,"Motor vehicles, trailers and semi-trailers",0.090000,fs:refrig,EU_T51,EQUAL_WEIGHT;EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,TW,ICIO2023,chained,C19,Coke and refined petroleum products,0.030000,fs:alkylation,EU_T51,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,TW,ICIO2023,chained,C20,Chemical and chemical products,0.100000,fs:fluorochem,EU_T51,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,TW,ICIO2023,chained,C24,Basic metals,0.570000,fs:aluminium;fs:steel;fs:uf6,EU_T51,EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,TW,ICIO2023,chained,C27,Electrical equipment,0.200000,fs:fluoropolymers;fs:refrig,EU_T51,EQUAL_WEIGHT;EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+fluorspar,TW,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.090000,fs:refrig,EU_T51,EQUAL_WEIGHT;EU_AS_WORLD,S_FS_EU,EU_AS_WORLD
+hf,US,BEA2017_detail,first_user,324110,Petroleum refineries,0.047619,fs:alkylation,USGS,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,US,BEA2017_detail,first_user,325180,Other basic inorganic chemical manufacturing,0.095238,fs:uf6,WRITER,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,US,BEA2017_detail,first_user,325211,Plastics material and resin manufacturing,0.174603,fs:fluoropolymers,USGS,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,US,BEA2017_detail,first_user,3259A0,All other chemical product and preparation manufacturing,0.158730,fs:fluorochem,USGS,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,US,BEA2017_detail,first_user,331313,Alumina refining and primary aluminum production,0.238095,fs:aluminium,USGS,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,US,BEA2017_detail,first_user,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0.142857,fs:refrig,USGS,EQUAL_WEIGHT;MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,US,BEA2017_detail,first_user,335220,Major household appliance manufacturing,0.142857,fs:refrig,USGS,EQUAL_WEIGHT;MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,US,BEA2017_detail,chained,324110,Petroleum refineries,0.047619,fs:alkylation,USGS,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,US,BEA2017_detail,chained,325180,Other basic inorganic chemical manufacturing,0.095238,fs:uf6,WRITER,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,US,BEA2017_detail,chained,325211,Plastics material and resin manufacturing,0.174603,fs:fluoropolymers,USGS,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,US,BEA2017_detail,chained,3259A0,All other chemical product and preparation manufacturing,0.158730,fs:fluorochem,USGS,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,US,BEA2017_detail,chained,331313,Alumina refining and primary aluminum production,0.238095,fs:aluminium,USGS,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,US,BEA2017_detail,chained,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0.142857,fs:refrig,USGS,EQUAL_WEIGHT;MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,US,BEA2017_detail,chained,335220,Major household appliance manufacturing,0.142857,fs:refrig,USGS,EQUAL_WEIGHT;MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,first_user,202909,その他の無機化学工業製品,0.079365,fs:fluorochem,WRITER,EQUAL_WEIGHT;MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,first_user,204909,その他の有機化学工業製品,0.079365,fs:fluorochem,WRITER,EQUAL_WEIGHT;MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,first_user,205103,高機能性樹脂,0.174603,fs:fluoropolymers,WRITER,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,first_user,211101,石油製品,0.047619,fs:alkylation,WRITER,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,first_user,271103,アルミニウム（再生を含む。）,0.238095,fs:aluminium,WRITER,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,first_user,272904,核燃料,0.095238,fs:uf6,WRITER,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,first_user,291401,冷凍機・温湿調整装置,0.142857,fs:refrig,WRITER,EQUAL_WEIGHT;MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,first_user,332101,民生用エアコンディショナ,0.142857,fs:refrig,WRITER,EQUAL_WEIGHT;MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,chained,202909,その他の無機化学工業製品,0.079365,fs:fluorochem,WRITER,EQUAL_WEIGHT;MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,chained,204909,その他の有機化学工業製品,0.079365,fs:fluorochem,WRITER,EQUAL_WEIGHT;MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,chained,205103,高機能性樹脂,0.174603,fs:fluoropolymers,WRITER,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,chained,211101,石油製品,0.047619,fs:alkylation,WRITER,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,chained,271103,アルミニウム（再生を含む。）,0.238095,fs:aluminium,WRITER,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,chained,272904,核燃料,0.095238,fs:uf6,WRITER,MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,chained,291401,冷凍機・温湿調整装置,0.142857,fs:refrig,WRITER,EQUAL_WEIGHT;MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,JP,JP2020_basic,chained,332101,民生用エアコンディショナ,0.142857,fs:refrig,WRITER,EQUAL_WEIGHT;MATERIAL_PROXY;WRITER,S_HF_PROXY,MATERIAL_PROXY
+hf,NL,ICIO2023,first_user,C19,Coke and refined petroleum products,0.047619,fs:alkylation,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,NL,ICIO2023,first_user,C20,Chemical and chemical products,0.158730,fs:fluorochem,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,NL,ICIO2023,first_user,C24,Basic metals,0.333333,fs:aluminium;fs:uf6,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,NL,ICIO2023,first_user,C27,Electrical equipment,0.317460,fs:fluoropolymers;fs:refrig,EU_T51,EQUAL_WEIGHT;MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,NL,ICIO2023,first_user,C29,"Motor vehicles, trailers and semi-trailers",0.142857,fs:refrig,EU_T51,EQUAL_WEIGHT;MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,NL,ICIO2023,chained,C19,Coke and refined petroleum products,0.047619,fs:alkylation,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,NL,ICIO2023,chained,C20,Chemical and chemical products,0.158730,fs:fluorochem,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,NL,ICIO2023,chained,C24,Basic metals,0.333333,fs:aluminium;fs:uf6,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,NL,ICIO2023,chained,C27,Electrical equipment,0.317460,fs:fluoropolymers;fs:refrig,EU_T51,EQUAL_WEIGHT;MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,NL,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.142857,fs:refrig,EU_T51,EQUAL_WEIGHT;MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,KR,ICIO2023,first_user,C19,Coke and refined petroleum products,0.047619,fs:alkylation,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,KR,ICIO2023,first_user,C20,Chemical and chemical products,0.158730,fs:fluorochem,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,KR,ICIO2023,first_user,C24,Basic metals,0.333333,fs:aluminium;fs:uf6,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,KR,ICIO2023,first_user,C27,Electrical equipment,0.317460,fs:fluoropolymers;fs:refrig,EU_T51,EQUAL_WEIGHT;MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,KR,ICIO2023,first_user,C29,"Motor vehicles, trailers and semi-trailers",0.142857,fs:refrig,EU_T51,EQUAL_WEIGHT;MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,KR,ICIO2023,chained,C19,Coke and refined petroleum products,0.047619,fs:alkylation,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,KR,ICIO2023,chained,C20,Chemical and chemical products,0.158730,fs:fluorochem,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,KR,ICIO2023,chained,C24,Basic metals,0.333333,fs:aluminium;fs:uf6,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,KR,ICIO2023,chained,C27,Electrical equipment,0.317460,fs:fluoropolymers;fs:refrig,EU_T51,EQUAL_WEIGHT;MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,KR,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.142857,fs:refrig,EU_T51,EQUAL_WEIGHT;MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,TW,ICIO2023,first_user,C19,Coke and refined petroleum products,0.047619,fs:alkylation,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,TW,ICIO2023,first_user,C20,Chemical and chemical products,0.158730,fs:fluorochem,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,TW,ICIO2023,first_user,C24,Basic metals,0.333333,fs:aluminium;fs:uf6,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,TW,ICIO2023,first_user,C27,Electrical equipment,0.317460,fs:fluoropolymers;fs:refrig,EU_T51,EQUAL_WEIGHT;MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,TW,ICIO2023,first_user,C29,"Motor vehicles, trailers and semi-trailers",0.142857,fs:refrig,EU_T51,EQUAL_WEIGHT;MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,TW,ICIO2023,chained,C19,Coke and refined petroleum products,0.047619,fs:alkylation,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,TW,ICIO2023,chained,C20,Chemical and chemical products,0.158730,fs:fluorochem,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,TW,ICIO2023,chained,C24,Basic metals,0.333333,fs:aluminium;fs:uf6,EU_T51,MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,TW,ICIO2023,chained,C27,Electrical equipment,0.317460,fs:fluoropolymers;fs:refrig,EU_T51,EQUAL_WEIGHT;MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+hf,TW,ICIO2023,chained,C29,"Motor vehicles, trailers and semi-trailers",0.142857,fs:refrig,EU_T51,EQUAL_WEIGHT;MATERIAL_PROXY,S_HF_PROXY,MATERIAL_PROXY
+tungsten,US,BEA2017_detail,first_user,332200,Cutlery and handtool manufacturing,0.100000,w:carbides,USGS,EQUAL_WEIGHT,S_W_US2025,COUNTRY
+tungsten,US,BEA2017_detail,first_user,333130,Mining and oil and gas field machinery manufacturing,0.200000,w:carbides,USGS,EQUAL_WEIGHT,S_W_US2025,COUNTRY
+tungsten,US,BEA2017_detail,first_user,333511,Industrial mold manufacturing,0.100000,w:carbides,USGS,EQUAL_WEIGHT,S_W_US2025,COUNTRY
+tungsten,US,BEA2017_detail,first_user,333514,"Special tool, die, jig, and fixture manufacturing",0.100000,w:carbides,USGS,EQUAL_WEIGHT,S_W_US2025,COUNTRY
+tungsten,US,BEA2017_detail,first_user,33351B,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",0.100000,w:carbides,USGS,EQUAL_WEIGHT,S_W_US2025,COUNTRY
+tungsten,US,BEA2017_detail,first_user,UNALLOCATED,share of the split with no stated use,0.400000,other,,,S_W_US2025,COUNTRY
+tungsten,US,BEA2017_detail,chained,332200,Cutlery and handtool manufacturing,0.100000,w:carbides,USGS,EQUAL_WEIGHT,S_W_US2025,COUNTRY
+tungsten,US,BEA2017_detail,chained,333130,Mining and oil and gas field machinery manufacturing,0.200000,w:carbides,USGS,EQUAL_WEIGHT,S_W_US2025,COUNTRY
+tungsten,US,BEA2017_detail,chained,333511,Industrial mold manufacturing,0.100000,w:carbides,USGS,EQUAL_WEIGHT,S_W_US2025,COUNTRY
+tungsten,US,BEA2017_detail,chained,333514,"Special tool, die, jig, and fixture manufacturing",0.100000,w:carbides,USGS,EQUAL_WEIGHT,S_W_US2025,COUNTRY
+tungsten,US,BEA2017_detail,chained,33351B,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",0.100000,w:carbides,USGS,EQUAL_WEIGHT,S_W_US2025,COUNTRY
+tungsten,US,BEA2017_detail,chained,UNALLOCATED,share of the split with no stated use,0.400000,other,,,S_W_US2025,COUNTRY
+tungsten,JP,JP2020_basic,first_user,202909,その他の無機化学工業製品,0.110000,w:chemicals,WRITER,EU_AS_WORLD;WRITER,S_W_EU,EU_AS_WORLD
+tungsten,JP,JP2020_basic,first_user,261104,粗鋼（電気炉）,0.080000,w:steels,WRITER,EU_AS_WORLD;WRITER,S_W_EU,EU_AS_WORLD
+tungsten,JP,JP2020_basic,first_user,291102,タービン,0.015000,w:alloys,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_W_EU,EU_AS_WORLD
+tungsten,JP,JP2020_basic,first_user,301603,機械工具,0.670000,w:carbides,WRITER,EU_AS_WORLD;WRITER,S_W_EU,EU_AS_WORLD
+tungsten,JP,JP2020_basic,first_user,329909,その他の電子部品,0.055000,w:metal,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_W_EU,EU_AS_WORLD
+tungsten,JP,JP2020_basic,first_user,339901,電球類,0.055000,w:metal,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_W_EU,EU_AS_WORLD
+tungsten,JP,JP2020_basic,first_user,359201,航空機,0.015000,w:alloys,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_W_EU,EU_AS_WORLD
+tungsten,JP,JP2020_basic,chained,202909,その他の無機化学工業製品,0.110000,w:chemicals,WRITER,EU_AS_WORLD;WRITER,S_W_EU,EU_AS_WORLD
+tungsten,JP,JP2020_basic,chained,261104,粗鋼（電気炉）,0.080000,w:steels,WRITER,EU_AS_WORLD;WRITER,S_W_EU,EU_AS_WORLD
+tungsten,JP,JP2020_basic,chained,291102,タービン,0.015000,w:alloys,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_W_EU,EU_AS_WORLD
+tungsten,JP,JP2020_basic,chained,301603,機械工具,0.670000,w:carbides,WRITER,EU_AS_WORLD;WRITER,S_W_EU,EU_AS_WORLD
+tungsten,JP,JP2020_basic,chained,329909,その他の電子部品,0.055000,w:metal,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_W_EU,EU_AS_WORLD
+tungsten,JP,JP2020_basic,chained,339901,電球類,0.055000,w:metal,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_W_EU,EU_AS_WORLD
+tungsten,JP,JP2020_basic,chained,359201,航空機,0.015000,w:alloys,WRITER,EQUAL_WEIGHT;EU_AS_WORLD;WRITER,S_W_EU,EU_AS_WORLD
+tungsten,NL,ICIO2023,first_user,C20,Chemical and chemical products,0.110000,w:chemicals,EU_T209,EU_FOR_NL,S_W_EU,EU_FOR_NL
+tungsten,NL,ICIO2023,first_user,C25,Fabricated metal products,0.080000,w:steels,EU_T209,EU_FOR_NL,S_W_EU,EU_FOR_NL
+tungsten,NL,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.110000,w:metal,EU_T209,EU_FOR_NL,S_W_EU,EU_FOR_NL
+tungsten,NL,ICIO2023,first_user,C28,"Machinery and equipment, nec",0.700000,w:alloys;w:carbides,EU_T209,EU_FOR_NL,S_W_EU,EU_FOR_NL
+tungsten,NL,ICIO2023,chained,C20,Chemical and chemical products,0.110000,w:chemicals,EU_T209,EU_FOR_NL,S_W_EU,EU_FOR_NL
+tungsten,NL,ICIO2023,chained,C25,Fabricated metal products,0.080000,w:steels,EU_T209,EU_FOR_NL,S_W_EU,EU_FOR_NL
+tungsten,NL,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.110000,w:metal,EU_T209,EU_FOR_NL,S_W_EU,EU_FOR_NL
+tungsten,NL,ICIO2023,chained,C28,"Machinery and equipment, nec",0.700000,w:alloys;w:carbides,EU_T209,EU_FOR_NL,S_W_EU,EU_FOR_NL
+tungsten,KR,ICIO2023,first_user,C20,Chemical and chemical products,0.110000,w:chemicals,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,KR,ICIO2023,first_user,C25,Fabricated metal products,0.080000,w:steels,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,KR,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.110000,w:metal,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,KR,ICIO2023,first_user,C28,"Machinery and equipment, nec",0.700000,w:alloys;w:carbides,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,KR,ICIO2023,chained,C20,Chemical and chemical products,0.110000,w:chemicals,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,KR,ICIO2023,chained,C25,Fabricated metal products,0.080000,w:steels,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,KR,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.110000,w:metal,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,KR,ICIO2023,chained,C28,"Machinery and equipment, nec",0.700000,w:alloys;w:carbides,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,TW,ICIO2023,first_user,C20,Chemical and chemical products,0.110000,w:chemicals,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,TW,ICIO2023,first_user,C25,Fabricated metal products,0.080000,w:steels,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,TW,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.110000,w:metal,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,TW,ICIO2023,first_user,C28,"Machinery and equipment, nec",0.700000,w:alloys;w:carbides,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,TW,ICIO2023,chained,C20,Chemical and chemical products,0.110000,w:chemicals,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,TW,ICIO2023,chained,C25,Fabricated metal products,0.080000,w:steels,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,TW,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.110000,w:metal,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+tungsten,TW,ICIO2023,chained,C28,"Machinery and equipment, nec",0.700000,w:alloys;w:carbides,EU_T209,EU_AS_WORLD,S_W_EU,EU_AS_WORLD
+neon,US,BEA2017_detail,first_user,334413,Semiconductor and related device manufacturing,0.320000,ne:semis,WRITER,WRITER,S_NE_US2025,COUNTRY
+neon,US,BEA2017_detail,first_user,33441A,Other electronic component manufacturing,0.120000,ne:pdp,WRITER,WRITER,S_NE_US2025,COUNTRY
+neon,US,BEA2017_detail,first_user,335110,Electric lamp bulb and part manufacturing,0.530000,ne:lamps,WRITER,WRITER,S_NE_US2025,COUNTRY
+neon,US,BEA2017_detail,first_user,UNALLOCATED,share of the split with no stated use,0.030000,other,,,S_NE_US2025,COUNTRY
+neon,US,BEA2017_detail,chained,334413,Semiconductor and related device manufacturing,0.320000,ne:semis,WRITER,WRITER,S_NE_US2025,COUNTRY
+neon,US,BEA2017_detail,chained,33441A,Other electronic component manufacturing,0.120000,ne:pdp,WRITER,WRITER,S_NE_US2025,COUNTRY
+neon,US,BEA2017_detail,chained,335110,Electric lamp bulb and part manufacturing,0.530000,ne:lamps,WRITER,WRITER,S_NE_US2025,COUNTRY
+neon,US,BEA2017_detail,chained,UNALLOCATED,share of the split with no stated use,0.030000,other,,,S_NE_US2025,COUNTRY
+neon,JP,JP2020_basic,first_user,321101,半導体素子,0.160000,ne:semis,WRITER,EQUAL_WEIGHT;US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,JP,JP2020_basic,first_user,321102,集積回路,0.160000,ne:semis,WRITER,EQUAL_WEIGHT;US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,JP,JP2020_basic,first_user,321104,フラットパネル・電子管,0.120000,ne:pdp,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,JP,JP2020_basic,first_user,339901,電球類,0.530000,ne:lamps,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,JP,JP2020_basic,first_user,UNALLOCATED,share of the split with no stated use,0.030000,other,,US_AS_WORLD,S_NE_US2025,US_AS_WORLD
+neon,JP,JP2020_basic,chained,321101,半導体素子,0.160000,ne:semis,WRITER,EQUAL_WEIGHT;US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,JP,JP2020_basic,chained,321102,集積回路,0.160000,ne:semis,WRITER,EQUAL_WEIGHT;US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,JP,JP2020_basic,chained,321104,フラットパネル・電子管,0.120000,ne:pdp,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,JP,JP2020_basic,chained,339901,電球類,0.530000,ne:lamps,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,JP,JP2020_basic,chained,UNALLOCATED,share of the split with no stated use,0.030000,other,,US_AS_WORLD,S_NE_US2025,US_AS_WORLD
+neon,NL,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.440000,ne:pdp;ne:semis,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,NL,ICIO2023,first_user,C27,Electrical equipment,0.530000,ne:lamps,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,NL,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.030000,other,,US_AS_WORLD,S_NE_US2025,US_AS_WORLD
+neon,NL,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.440000,ne:pdp;ne:semis,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,NL,ICIO2023,chained,C27,Electrical equipment,0.530000,ne:lamps,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,NL,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.030000,other,,US_AS_WORLD,S_NE_US2025,US_AS_WORLD
+neon,KR,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.440000,ne:pdp;ne:semis,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,KR,ICIO2023,first_user,C27,Electrical equipment,0.530000,ne:lamps,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,KR,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.030000,other,,US_AS_WORLD,S_NE_US2025,US_AS_WORLD
+neon,KR,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.440000,ne:pdp;ne:semis,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,KR,ICIO2023,chained,C27,Electrical equipment,0.530000,ne:lamps,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,KR,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.030000,other,,US_AS_WORLD,S_NE_US2025,US_AS_WORLD
+neon,TW,ICIO2023,first_user,C26,"Computer, electronic and optical equipment",0.440000,ne:pdp;ne:semis,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,TW,ICIO2023,first_user,C27,Electrical equipment,0.530000,ne:lamps,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,TW,ICIO2023,first_user,UNALLOCATED,share of the split with no stated use,0.030000,other,,US_AS_WORLD,S_NE_US2025,US_AS_WORLD
+neon,TW,ICIO2023,chained,C26,"Computer, electronic and optical equipment",0.440000,ne:pdp;ne:semis,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,TW,ICIO2023,chained,C27,Electrical equipment,0.530000,ne:lamps,WRITER,US_AS_WORLD;WRITER,S_NE_US2025,US_AS_WORLD
+neon,TW,ICIO2023,chained,UNALLOCATED,share of the split with no stated use,0.030000,other,,US_AS_WORLD,S_NE_US2025,US_AS_WORLD

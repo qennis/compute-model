@@ -1,0 +1,19 @@
+# FY27 NDAA Sec. 10321: named state tighten: from month 18 (+30 days' notice) Commerce lowers the restricted lines below H200-class
+id: overwatch_ndaa10321_tighten
+kind: policy
+label: "FY27 NDAA Sec. 10321 (AI OVERWATCH): restricted lines lowered at month 18"
+status: example
+base: overwatch_ndaa10321
+sources: [D-RS-P2NDAA-01, D-RS-P2NDAA-01a, D-RS-FIX237-06, P2N-005, B9b-020-q1]
+hits:
+  china:
+    # the licensed stream denied ((d)(1) on the new lines) at the full-denial row, from enactment + 18 months + 30 days, counted
+    # from the cut (D-RS-FIX237-06; was 4.69, which assumed the cut at day 150): enact_q + 6.3326 - round(cut_start_q) quarters
+    # after the cut step; counted from the rounded cut, the start is round(enact_q + 6.3326), within half a quarter of the date
+    # (D-RS-RCREG-02)
+    reach:CHIPS_licensed: nonfab.licensed.reach
+    lag:CHIPS_licensed: ndaa10323.enact_q+ndaa10321.tighten_after_enact_q-round(scenario.cut_start_q)
+note: >-
+  Lane P2NDAA (D-RS-P2NDAA-01 item 3, -01a i): a non-central named state (ordering from the debate: hold > tighten > loosen).
+  Licensed stream only: 1758A(e) already covers covered and restricted ICs, so moving H200-class from covered to restricted
+  changes no remote-access scope. Before the lag the entry has no licensed cut (the hold entry's central is 0).

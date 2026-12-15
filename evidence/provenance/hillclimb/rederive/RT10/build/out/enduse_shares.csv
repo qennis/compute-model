@@ -1,0 +1,459 @@
+input_id,country,split_id,basis_flag,split_geo,end_use,share,basis,year,evidence_id
+re_compounds,US,S_RE_US2021,COUNTRY,US,re:catalysts,0.740000,USGS estimated end-use distribution (basis not stated; REO content assumed),2021,RT10-001
+re_compounds,US,S_RE_US2021,COUNTRY,US,re:glass_ceramics,0.100000,USGS estimated end-use distribution (basis not stated),2021,RT10-002
+re_compounds,US,S_RE_US2021,COUNTRY,US,re:metallurgy,0.060000,USGS estimated end-use distribution (basis not stated),2021,RT10-003
+re_compounds,US,S_RE_US2021,COUNTRY,US,re:polishing,0.040000,USGS estimated end-use distribution (basis not stated),2021,RT10-004
+re_compounds,US,S_RE_US2021,COUNTRY,US,other,0.060000,USGS estimated end-use distribution (basis not stated),2021,RT10-005
+re_compounds,JP,S_RE_JP,COUNTRY,JP,jp_re:ndfeb,0.248977,element demand in tonnes (didymium and neodymium); normalised over the seven elements JOGMEC gives,not stated (JOGMEC deck of June 2023),RT10-052
+re_compounds,JP,S_RE_JP,COUNTRY,JP,jp_re:smco,0.004742,element demand in tonnes (samarium),not stated (June 2023 deck),RT10-053
+re_compounds,JP,S_RE_JP,COUNTRY,JP,jp_re:nimh,0.210445,element demand in tonnes (mischmetal),not stated (June 2023 deck),RT10-054
+re_compounds,JP,S_RE_JP,COUNTRY,JP,jp_re:ce_mixed,0.385322,element demand in tonnes (cerium),not stated (June 2023 deck),RT10-055
+re_compounds,JP,S_RE_JP,COUNTRY,JP,jp_re:la_mixed,0.081214,element demand in tonnes (lanthanum),not stated (June 2023 deck),RT10-056
+re_compounds,JP,S_RE_JP,COUNTRY,JP,jp_re:y_mixed,0.068765,element demand in tonnes (yttrium),not stated (June 2023 deck),RT10-057
+re_compounds,JP,S_RE_JP,COUNTRY,JP,jp_re:eu_phosphor,0.000534,element demand in tonnes (europium),not stated (June 2023 deck),RT10-058
+re_compounds,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:auto_catalysts,0.270000,REO tonnes (EU consumption 4734 t REO),2016-2018,RT10-017
+re_compounds,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:glass,0.190000,REO tonnes,2016-2018,RT10-018
+re_compounds,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:fcc,0.160000,REO tonnes,2016-2018,RT10-019
+re_compounds,NL,S_RE_EU2016_18,EU_FOR_NL,EU,other,0.070000,REO tonnes,2016-2018,RT10-020
+re_compounds,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:phosphors_pigments,0.060000,REO tonnes,2016-2018,RT10-021
+re_compounds,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:ceramics,0.060000,REO tonnes,2016-2018,RT10-022
+re_compounds,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:metallurgy,0.060000,REO tonnes,2016-2018,RT10-023
+re_compounds,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:batteries,0.060000,REO tonnes,2016-2018,RT10-024
+re_compounds,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:magnets,0.040000,REO tonnes,2016-2018,RT10-025
+re_compounds,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:polishing,0.030000,REO tonnes,2016-2018,RT10-026
+re_compounds,KR,S_RE_WORLD2019,WORLD,WORLD,re:magnets,0.290000,REO tonnes (global consumption 139551 t),2019,RT10-007
+re_compounds,KR,S_RE_WORLD2019,WORLD,WORLD,re:catalysts,0.210000,REO tonnes,2019,RT10-008
+re_compounds,KR,S_RE_WORLD2019,WORLD,WORLD,re:polishing,0.130000,REO tonnes,2019,RT10-009
+re_compounds,KR,S_RE_WORLD2019,WORLD,WORLD,re:metallurgy,0.080000,REO tonnes,2019,RT10-010
+re_compounds,KR,S_RE_WORLD2019,WORLD,WORLD,re:glass,0.080000,REO tonnes,2019,RT10-011
+re_compounds,KR,S_RE_WORLD2019,WORLD,WORLD,re:batteries,0.070000,REO tonnes,2019,RT10-012
+re_compounds,KR,S_RE_WORLD2019,WORLD,WORLD,re:ceramics,0.040000,REO tonnes,2019,RT10-013
+re_compounds,KR,S_RE_WORLD2019,WORLD,WORLD,re:phosphors,0.010000,REO tonnes,2019,RT10-014
+re_compounds,KR,S_RE_WORLD2019,WORLD,WORLD,re:pigments,0.004000,REO tonnes,2019,RT10-015
+re_compounds,KR,S_RE_WORLD2019,WORLD,WORLD,other,0.090000,REO tonnes,2019,RT10-016
+re_compounds,TW,S_RE_WORLD2019,WORLD,WORLD,re:magnets,0.290000,REO tonnes (global consumption 139551 t),2019,RT10-007
+re_compounds,TW,S_RE_WORLD2019,WORLD,WORLD,re:catalysts,0.210000,REO tonnes,2019,RT10-008
+re_compounds,TW,S_RE_WORLD2019,WORLD,WORLD,re:polishing,0.130000,REO tonnes,2019,RT10-009
+re_compounds,TW,S_RE_WORLD2019,WORLD,WORLD,re:metallurgy,0.080000,REO tonnes,2019,RT10-010
+re_compounds,TW,S_RE_WORLD2019,WORLD,WORLD,re:glass,0.080000,REO tonnes,2019,RT10-011
+re_compounds,TW,S_RE_WORLD2019,WORLD,WORLD,re:batteries,0.070000,REO tonnes,2019,RT10-012
+re_compounds,TW,S_RE_WORLD2019,WORLD,WORLD,re:ceramics,0.040000,REO tonnes,2019,RT10-013
+re_compounds,TW,S_RE_WORLD2019,WORLD,WORLD,re:phosphors,0.010000,REO tonnes,2019,RT10-014
+re_compounds,TW,S_RE_WORLD2019,WORLD,WORLD,re:pigments,0.004000,REO tonnes,2019,RT10-015
+re_compounds,TW,S_RE_WORLD2019,WORLD,WORLD,other,0.090000,REO tonnes,2019,RT10-016
+re_metals,US,S_RE_US2021,COUNTRY,US,re:catalysts,0.740000,USGS estimated end-use distribution (basis not stated; REO content assumed),2021,RT10-001
+re_metals,US,S_RE_US2021,COUNTRY,US,re:glass_ceramics,0.100000,USGS estimated end-use distribution (basis not stated),2021,RT10-002
+re_metals,US,S_RE_US2021,COUNTRY,US,re:metallurgy,0.060000,USGS estimated end-use distribution (basis not stated),2021,RT10-003
+re_metals,US,S_RE_US2021,COUNTRY,US,re:polishing,0.040000,USGS estimated end-use distribution (basis not stated),2021,RT10-004
+re_metals,US,S_RE_US2021,COUNTRY,US,other,0.060000,USGS estimated end-use distribution (basis not stated),2021,RT10-005
+re_metals,JP,S_RE_JP,COUNTRY,JP,jp_re:ndfeb,0.248977,element demand in tonnes (didymium and neodymium); normalised over the seven elements JOGMEC gives,not stated (JOGMEC deck of June 2023),RT10-052
+re_metals,JP,S_RE_JP,COUNTRY,JP,jp_re:smco,0.004742,element demand in tonnes (samarium),not stated (June 2023 deck),RT10-053
+re_metals,JP,S_RE_JP,COUNTRY,JP,jp_re:nimh,0.210445,element demand in tonnes (mischmetal),not stated (June 2023 deck),RT10-054
+re_metals,JP,S_RE_JP,COUNTRY,JP,jp_re:ce_mixed,0.385322,element demand in tonnes (cerium),not stated (June 2023 deck),RT10-055
+re_metals,JP,S_RE_JP,COUNTRY,JP,jp_re:la_mixed,0.081214,element demand in tonnes (lanthanum),not stated (June 2023 deck),RT10-056
+re_metals,JP,S_RE_JP,COUNTRY,JP,jp_re:y_mixed,0.068765,element demand in tonnes (yttrium),not stated (June 2023 deck),RT10-057
+re_metals,JP,S_RE_JP,COUNTRY,JP,jp_re:eu_phosphor,0.000534,element demand in tonnes (europium),not stated (June 2023 deck),RT10-058
+re_metals,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:auto_catalysts,0.270000,REO tonnes (EU consumption 4734 t REO),2016-2018,RT10-017
+re_metals,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:glass,0.190000,REO tonnes,2016-2018,RT10-018
+re_metals,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:fcc,0.160000,REO tonnes,2016-2018,RT10-019
+re_metals,NL,S_RE_EU2016_18,EU_FOR_NL,EU,other,0.070000,REO tonnes,2016-2018,RT10-020
+re_metals,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:phosphors_pigments,0.060000,REO tonnes,2016-2018,RT10-021
+re_metals,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:ceramics,0.060000,REO tonnes,2016-2018,RT10-022
+re_metals,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:metallurgy,0.060000,REO tonnes,2016-2018,RT10-023
+re_metals,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:batteries,0.060000,REO tonnes,2016-2018,RT10-024
+re_metals,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:magnets,0.040000,REO tonnes,2016-2018,RT10-025
+re_metals,NL,S_RE_EU2016_18,EU_FOR_NL,EU,re:polishing,0.030000,REO tonnes,2016-2018,RT10-026
+re_metals,KR,S_RE_WORLD2019,WORLD,WORLD,re:magnets,0.290000,REO tonnes (global consumption 139551 t),2019,RT10-007
+re_metals,KR,S_RE_WORLD2019,WORLD,WORLD,re:catalysts,0.210000,REO tonnes,2019,RT10-008
+re_metals,KR,S_RE_WORLD2019,WORLD,WORLD,re:polishing,0.130000,REO tonnes,2019,RT10-009
+re_metals,KR,S_RE_WORLD2019,WORLD,WORLD,re:metallurgy,0.080000,REO tonnes,2019,RT10-010
+re_metals,KR,S_RE_WORLD2019,WORLD,WORLD,re:glass,0.080000,REO tonnes,2019,RT10-011
+re_metals,KR,S_RE_WORLD2019,WORLD,WORLD,re:batteries,0.070000,REO tonnes,2019,RT10-012
+re_metals,KR,S_RE_WORLD2019,WORLD,WORLD,re:ceramics,0.040000,REO tonnes,2019,RT10-013
+re_metals,KR,S_RE_WORLD2019,WORLD,WORLD,re:phosphors,0.010000,REO tonnes,2019,RT10-014
+re_metals,KR,S_RE_WORLD2019,WORLD,WORLD,re:pigments,0.004000,REO tonnes,2019,RT10-015
+re_metals,KR,S_RE_WORLD2019,WORLD,WORLD,other,0.090000,REO tonnes,2019,RT10-016
+re_metals,TW,S_RE_WORLD2019,WORLD,WORLD,re:magnets,0.290000,REO tonnes (global consumption 139551 t),2019,RT10-007
+re_metals,TW,S_RE_WORLD2019,WORLD,WORLD,re:catalysts,0.210000,REO tonnes,2019,RT10-008
+re_metals,TW,S_RE_WORLD2019,WORLD,WORLD,re:polishing,0.130000,REO tonnes,2019,RT10-009
+re_metals,TW,S_RE_WORLD2019,WORLD,WORLD,re:metallurgy,0.080000,REO tonnes,2019,RT10-010
+re_metals,TW,S_RE_WORLD2019,WORLD,WORLD,re:glass,0.080000,REO tonnes,2019,RT10-011
+re_metals,TW,S_RE_WORLD2019,WORLD,WORLD,re:batteries,0.070000,REO tonnes,2019,RT10-012
+re_metals,TW,S_RE_WORLD2019,WORLD,WORLD,re:ceramics,0.040000,REO tonnes,2019,RT10-013
+re_metals,TW,S_RE_WORLD2019,WORLD,WORLD,re:phosphors,0.010000,REO tonnes,2019,RT10-014
+re_metals,TW,S_RE_WORLD2019,WORLD,WORLD,re:pigments,0.004000,REO tonnes,2019,RT10-015
+re_metals,TW,S_RE_WORLD2019,WORLD,WORLD,other,0.090000,REO tonnes,2019,RT10-016
+re_yttrium,US,S_Y_EU,EU_AS_WORLD,EU,re:phosphors,0.460000,element tonnes,2016-2018,RT10-029
+re_yttrium,US,S_Y_EU,EU_AS_WORLD,EU,re:ceramics,0.350000,element tonnes,2016-2018,RT10-030
+re_yttrium,US,S_Y_EU,EU_AS_WORLD,EU,other,0.080000,element tonnes,2016-2018,RT10-031
+re_yttrium,US,S_Y_EU,EU_AS_WORLD,EU,re:batteries,0.070000,element tonnes,2016-2018,RT10-032
+re_yttrium,US,S_Y_EU,EU_AS_WORLD,EU,re:glass,0.040000,element tonnes,2016-2018,RT10-033
+re_yttrium,JP,S_Y_EU,EU_AS_WORLD,EU,re:phosphors,0.460000,element tonnes,2016-2018,RT10-029
+re_yttrium,JP,S_Y_EU,EU_AS_WORLD,EU,re:ceramics,0.350000,element tonnes,2016-2018,RT10-030
+re_yttrium,JP,S_Y_EU,EU_AS_WORLD,EU,other,0.080000,element tonnes,2016-2018,RT10-031
+re_yttrium,JP,S_Y_EU,EU_AS_WORLD,EU,re:batteries,0.070000,element tonnes,2016-2018,RT10-032
+re_yttrium,JP,S_Y_EU,EU_AS_WORLD,EU,re:glass,0.040000,element tonnes,2016-2018,RT10-033
+re_yttrium,NL,S_Y_EU,EU_FOR_NL,EU,re:phosphors,0.460000,element tonnes,2016-2018,RT10-029
+re_yttrium,NL,S_Y_EU,EU_FOR_NL,EU,re:ceramics,0.350000,element tonnes,2016-2018,RT10-030
+re_yttrium,NL,S_Y_EU,EU_FOR_NL,EU,other,0.080000,element tonnes,2016-2018,RT10-031
+re_yttrium,NL,S_Y_EU,EU_FOR_NL,EU,re:batteries,0.070000,element tonnes,2016-2018,RT10-032
+re_yttrium,NL,S_Y_EU,EU_FOR_NL,EU,re:glass,0.040000,element tonnes,2016-2018,RT10-033
+re_yttrium,KR,S_Y_EU,EU_AS_WORLD,EU,re:phosphors,0.460000,element tonnes,2016-2018,RT10-029
+re_yttrium,KR,S_Y_EU,EU_AS_WORLD,EU,re:ceramics,0.350000,element tonnes,2016-2018,RT10-030
+re_yttrium,KR,S_Y_EU,EU_AS_WORLD,EU,other,0.080000,element tonnes,2016-2018,RT10-031
+re_yttrium,KR,S_Y_EU,EU_AS_WORLD,EU,re:batteries,0.070000,element tonnes,2016-2018,RT10-032
+re_yttrium,KR,S_Y_EU,EU_AS_WORLD,EU,re:glass,0.040000,element tonnes,2016-2018,RT10-033
+re_yttrium,TW,S_Y_EU,EU_AS_WORLD,EU,re:phosphors,0.460000,element tonnes,2016-2018,RT10-029
+re_yttrium,TW,S_Y_EU,EU_AS_WORLD,EU,re:ceramics,0.350000,element tonnes,2016-2018,RT10-030
+re_yttrium,TW,S_Y_EU,EU_AS_WORLD,EU,other,0.080000,element tonnes,2016-2018,RT10-031
+re_yttrium,TW,S_Y_EU,EU_AS_WORLD,EU,re:batteries,0.070000,element tonnes,2016-2018,RT10-032
+re_yttrium,TW,S_Y_EU,EU_AS_WORLD,EU,re:glass,0.040000,element tonnes,2016-2018,RT10-033
+re_nd,US,S_ND_EU,EU_AS_WORLD,EU,re:magnets,0.370000,element tonnes (EU use 101 t),2016-2018,RT10-034
+re_nd,US,S_ND_EU,EU_AS_WORLD,EU,re:metallurgy,0.120000,element tonnes,2016-2018,RT10-035
+re_nd,US,S_ND_EU,EU_AS_WORLD,EU,re:batteries,0.130000,element tonnes,2016-2018,RT10-036
+re_nd,US,S_ND_EU,EU_AS_WORLD,EU,re:auto_catalysts,0.060000,element tonnes,2016-2018,RT10-037
+re_nd,US,S_ND_EU,EU_AS_WORLD,EU,re:glass,0.080000,element tonnes,2016-2018,RT10-038
+re_nd,US,S_ND_EU,EU_AS_WORLD,EU,re:ceramics,0.110000,element tonnes,2016-2018,RT10-039
+re_nd,US,S_ND_EU,EU_AS_WORLD,EU,other,0.100000,element tonnes,2016-2018,RT10-040
+re_nd,JP,S_NDPR_JP,COUNTRY,JP,re:magnets,1.000000,element tonnes (didymium and neodymium demand 4200 t),not stated (June 2023 deck),RT10-052
+re_nd,NL,S_ND_EU,EU_FOR_NL,EU,re:magnets,0.370000,element tonnes (EU use 101 t),2016-2018,RT10-034
+re_nd,NL,S_ND_EU,EU_FOR_NL,EU,re:metallurgy,0.120000,element tonnes,2016-2018,RT10-035
+re_nd,NL,S_ND_EU,EU_FOR_NL,EU,re:batteries,0.130000,element tonnes,2016-2018,RT10-036
+re_nd,NL,S_ND_EU,EU_FOR_NL,EU,re:auto_catalysts,0.060000,element tonnes,2016-2018,RT10-037
+re_nd,NL,S_ND_EU,EU_FOR_NL,EU,re:glass,0.080000,element tonnes,2016-2018,RT10-038
+re_nd,NL,S_ND_EU,EU_FOR_NL,EU,re:ceramics,0.110000,element tonnes,2016-2018,RT10-039
+re_nd,NL,S_ND_EU,EU_FOR_NL,EU,other,0.100000,element tonnes,2016-2018,RT10-040
+re_nd,KR,S_ND_EU,EU_AS_WORLD,EU,re:magnets,0.370000,element tonnes (EU use 101 t),2016-2018,RT10-034
+re_nd,KR,S_ND_EU,EU_AS_WORLD,EU,re:metallurgy,0.120000,element tonnes,2016-2018,RT10-035
+re_nd,KR,S_ND_EU,EU_AS_WORLD,EU,re:batteries,0.130000,element tonnes,2016-2018,RT10-036
+re_nd,KR,S_ND_EU,EU_AS_WORLD,EU,re:auto_catalysts,0.060000,element tonnes,2016-2018,RT10-037
+re_nd,KR,S_ND_EU,EU_AS_WORLD,EU,re:glass,0.080000,element tonnes,2016-2018,RT10-038
+re_nd,KR,S_ND_EU,EU_AS_WORLD,EU,re:ceramics,0.110000,element tonnes,2016-2018,RT10-039
+re_nd,KR,S_ND_EU,EU_AS_WORLD,EU,other,0.100000,element tonnes,2016-2018,RT10-040
+re_nd,TW,S_ND_EU,EU_AS_WORLD,EU,re:magnets,0.370000,element tonnes (EU use 101 t),2016-2018,RT10-034
+re_nd,TW,S_ND_EU,EU_AS_WORLD,EU,re:metallurgy,0.120000,element tonnes,2016-2018,RT10-035
+re_nd,TW,S_ND_EU,EU_AS_WORLD,EU,re:batteries,0.130000,element tonnes,2016-2018,RT10-036
+re_nd,TW,S_ND_EU,EU_AS_WORLD,EU,re:auto_catalysts,0.060000,element tonnes,2016-2018,RT10-037
+re_nd,TW,S_ND_EU,EU_AS_WORLD,EU,re:glass,0.080000,element tonnes,2016-2018,RT10-038
+re_nd,TW,S_ND_EU,EU_AS_WORLD,EU,re:ceramics,0.110000,element tonnes,2016-2018,RT10-039
+re_nd,TW,S_ND_EU,EU_AS_WORLD,EU,other,0.100000,element tonnes,2016-2018,RT10-040
+re_pr,US,S_PR_EU,EU_AS_WORLD,EU,re:magnets,0.240000,element tonnes (EU use 41 t),2016-2018,RT10-041
+re_pr,US,S_PR_EU,EU_AS_WORLD,EU,re:metallurgy,0.110000,element tonnes,2016-2018,RT10-042
+re_pr,US,S_PR_EU,EU_AS_WORLD,EU,re:batteries,0.120000,element tonnes,2016-2018,RT10-043
+re_pr,US,S_PR_EU,EU_AS_WORLD,EU,re:auto_catalysts,0.100000,element tonnes,2016-2018,RT10-044
+re_pr,US,S_PR_EU,EU_AS_WORLD,EU,re:polishing,0.100000,element tonnes,2016-2018,RT10-045
+re_pr,US,S_PR_EU,EU_AS_WORLD,EU,re:glass,0.080000,element tonnes,2016-2018,RT10-046
+re_pr,US,S_PR_EU,EU_AS_WORLD,EU,re:ceramics,0.150000,element tonnes,2016-2018,RT10-047
+re_pr,US,S_PR_EU,EU_AS_WORLD,EU,other,0.100000,element tonnes,2016-2018,RT10-048
+re_pr,JP,S_NDPR_JP,COUNTRY,JP,re:magnets,1.000000,element tonnes (didymium and neodymium demand 4200 t),not stated (June 2023 deck),RT10-052
+re_pr,NL,S_PR_EU,EU_FOR_NL,EU,re:magnets,0.240000,element tonnes (EU use 41 t),2016-2018,RT10-041
+re_pr,NL,S_PR_EU,EU_FOR_NL,EU,re:metallurgy,0.110000,element tonnes,2016-2018,RT10-042
+re_pr,NL,S_PR_EU,EU_FOR_NL,EU,re:batteries,0.120000,element tonnes,2016-2018,RT10-043
+re_pr,NL,S_PR_EU,EU_FOR_NL,EU,re:auto_catalysts,0.100000,element tonnes,2016-2018,RT10-044
+re_pr,NL,S_PR_EU,EU_FOR_NL,EU,re:polishing,0.100000,element tonnes,2016-2018,RT10-045
+re_pr,NL,S_PR_EU,EU_FOR_NL,EU,re:glass,0.080000,element tonnes,2016-2018,RT10-046
+re_pr,NL,S_PR_EU,EU_FOR_NL,EU,re:ceramics,0.150000,element tonnes,2016-2018,RT10-047
+re_pr,NL,S_PR_EU,EU_FOR_NL,EU,other,0.100000,element tonnes,2016-2018,RT10-048
+re_pr,KR,S_PR_EU,EU_AS_WORLD,EU,re:magnets,0.240000,element tonnes (EU use 41 t),2016-2018,RT10-041
+re_pr,KR,S_PR_EU,EU_AS_WORLD,EU,re:metallurgy,0.110000,element tonnes,2016-2018,RT10-042
+re_pr,KR,S_PR_EU,EU_AS_WORLD,EU,re:batteries,0.120000,element tonnes,2016-2018,RT10-043
+re_pr,KR,S_PR_EU,EU_AS_WORLD,EU,re:auto_catalysts,0.100000,element tonnes,2016-2018,RT10-044
+re_pr,KR,S_PR_EU,EU_AS_WORLD,EU,re:polishing,0.100000,element tonnes,2016-2018,RT10-045
+re_pr,KR,S_PR_EU,EU_AS_WORLD,EU,re:glass,0.080000,element tonnes,2016-2018,RT10-046
+re_pr,KR,S_PR_EU,EU_AS_WORLD,EU,re:ceramics,0.150000,element tonnes,2016-2018,RT10-047
+re_pr,KR,S_PR_EU,EU_AS_WORLD,EU,other,0.100000,element tonnes,2016-2018,RT10-048
+re_pr,TW,S_PR_EU,EU_AS_WORLD,EU,re:magnets,0.240000,element tonnes (EU use 41 t),2016-2018,RT10-041
+re_pr,TW,S_PR_EU,EU_AS_WORLD,EU,re:metallurgy,0.110000,element tonnes,2016-2018,RT10-042
+re_pr,TW,S_PR_EU,EU_AS_WORLD,EU,re:batteries,0.120000,element tonnes,2016-2018,RT10-043
+re_pr,TW,S_PR_EU,EU_AS_WORLD,EU,re:auto_catalysts,0.100000,element tonnes,2016-2018,RT10-044
+re_pr,TW,S_PR_EU,EU_AS_WORLD,EU,re:polishing,0.100000,element tonnes,2016-2018,RT10-045
+re_pr,TW,S_PR_EU,EU_AS_WORLD,EU,re:glass,0.080000,element tonnes,2016-2018,RT10-046
+re_pr,TW,S_PR_EU,EU_AS_WORLD,EU,re:ceramics,0.150000,element tonnes,2016-2018,RT10-047
+re_pr,TW,S_PR_EU,EU_AS_WORLD,EU,other,0.100000,element tonnes,2016-2018,RT10-048
+re_dy,US,S_DY_EU,EU_AS_WORLD,EU,re:magnets,1.000000,element tonnes (EU use 14 t),2016-2018,RT10-049
+re_dy,JP,S_DY_EU,EU_AS_WORLD,EU,re:magnets,1.000000,element tonnes (EU use 14 t),2016-2018,RT10-049
+re_dy,NL,S_DY_EU,EU_FOR_NL,EU,re:magnets,1.000000,element tonnes (EU use 14 t),2016-2018,RT10-049
+re_dy,KR,S_DY_EU,EU_AS_WORLD,EU,re:magnets,1.000000,element tonnes (EU use 14 t),2016-2018,RT10-049
+re_dy,TW,S_DY_EU,EU_AS_WORLD,EU,re:magnets,1.000000,element tonnes (EU use 14 t),2016-2018,RT10-049
+re_tb,US,S_TB_EU,EU_AS_WORLD,EU,re:magnets,0.320000,element tonnes (EU use 23 t),2016-2018,RT10-050
+re_tb,US,S_TB_EU,EU_AS_WORLD,EU,re:phosphors,0.680000,element tonnes,2016-2018,RT10-051
+re_tb,JP,S_TB_EU,EU_AS_WORLD,EU,re:magnets,0.320000,element tonnes (EU use 23 t),2016-2018,RT10-050
+re_tb,JP,S_TB_EU,EU_AS_WORLD,EU,re:phosphors,0.680000,element tonnes,2016-2018,RT10-051
+re_tb,NL,S_TB_EU,EU_FOR_NL,EU,re:magnets,0.320000,element tonnes (EU use 23 t),2016-2018,RT10-050
+re_tb,NL,S_TB_EU,EU_FOR_NL,EU,re:phosphors,0.680000,element tonnes,2016-2018,RT10-051
+re_tb,KR,S_TB_EU,EU_AS_WORLD,EU,re:magnets,0.320000,element tonnes (EU use 23 t),2016-2018,RT10-050
+re_tb,KR,S_TB_EU,EU_AS_WORLD,EU,re:phosphors,0.680000,element tonnes,2016-2018,RT10-051
+re_tb,TW,S_TB_EU,EU_AS_WORLD,EU,re:magnets,0.320000,element tonnes (EU use 23 t),2016-2018,RT10-050
+re_tb,TW,S_TB_EU,EU_AS_WORLD,EU,re:phosphors,0.680000,element tonnes,2016-2018,RT10-051
+magnets,US,S_MAG_US2020,COUNTRY,US,mag:wind,0.000000,kt of magnet (US demand 16.1 kt),2020,RT10-066
+magnets,US,S_MAG_US2020,COUNTRY,US,mag:ev,0.112000,kt of magnet,2020,RT10-067
+magnets,US,S_MAG_US2020,COUNTRY,US,mag:ce,0.447000,kt of magnet,2020,RT10-068
+magnets,US,S_MAG_US2020,COUNTRY,US,mag:indmotor,0.304000,kt of magnet,2020,RT10-069
+magnets,US,S_MAG_US2020,COUNTRY,US,mag:veh_nondrive,0.093000,kt of magnet,2020,RT10-070
+magnets,US,S_MAG_US2020,COUNTRY,US,mag:other_sintered,0.006000,kt of magnet,2020,RT10-071
+magnets,US,S_MAG_US2020,COUNTRY,US,mag:bonded,0.037000,kt of magnet,2020,RT10-072
+magnets,JP,S_MAG_WORLD2020,WORLD,WORLD,mag:wind,0.142000,kt of magnet,2020,RT10-059
+magnets,JP,S_MAG_WORLD2020,WORLD,WORLD,mag:ev,0.061000,kt of magnet,2020,RT10-060
+magnets,JP,S_MAG_WORLD2020,WORLD,WORLD,mag:ce,0.294000,kt of magnet,2020,RT10-061
+magnets,JP,S_MAG_WORLD2020,WORLD,WORLD,mag:indmotor,0.302000,kt of magnet,2020,RT10-062
+magnets,JP,S_MAG_WORLD2020,WORLD,WORLD,mag:veh_nondrive,0.079000,kt of magnet,2020,RT10-063
+magnets,JP,S_MAG_WORLD2020,WORLD,WORLD,mag:other_sintered,0.055000,kt of magnet,2020,RT10-064
+magnets,JP,S_MAG_WORLD2020,WORLD,WORLD,mag:bonded,0.067000,kt of magnet,2020,RT10-065
+magnets,NL,S_MAG_WORLD2020,WORLD,WORLD,mag:wind,0.142000,kt of magnet,2020,RT10-059
+magnets,NL,S_MAG_WORLD2020,WORLD,WORLD,mag:ev,0.061000,kt of magnet,2020,RT10-060
+magnets,NL,S_MAG_WORLD2020,WORLD,WORLD,mag:ce,0.294000,kt of magnet,2020,RT10-061
+magnets,NL,S_MAG_WORLD2020,WORLD,WORLD,mag:indmotor,0.302000,kt of magnet,2020,RT10-062
+magnets,NL,S_MAG_WORLD2020,WORLD,WORLD,mag:veh_nondrive,0.079000,kt of magnet,2020,RT10-063
+magnets,NL,S_MAG_WORLD2020,WORLD,WORLD,mag:other_sintered,0.055000,kt of magnet,2020,RT10-064
+magnets,NL,S_MAG_WORLD2020,WORLD,WORLD,mag:bonded,0.067000,kt of magnet,2020,RT10-065
+magnets,KR,S_MAG_WORLD2020,WORLD,WORLD,mag:wind,0.142000,kt of magnet,2020,RT10-059
+magnets,KR,S_MAG_WORLD2020,WORLD,WORLD,mag:ev,0.061000,kt of magnet,2020,RT10-060
+magnets,KR,S_MAG_WORLD2020,WORLD,WORLD,mag:ce,0.294000,kt of magnet,2020,RT10-061
+magnets,KR,S_MAG_WORLD2020,WORLD,WORLD,mag:indmotor,0.302000,kt of magnet,2020,RT10-062
+magnets,KR,S_MAG_WORLD2020,WORLD,WORLD,mag:veh_nondrive,0.079000,kt of magnet,2020,RT10-063
+magnets,KR,S_MAG_WORLD2020,WORLD,WORLD,mag:other_sintered,0.055000,kt of magnet,2020,RT10-064
+magnets,KR,S_MAG_WORLD2020,WORLD,WORLD,mag:bonded,0.067000,kt of magnet,2020,RT10-065
+magnets,TW,S_MAG_WORLD2020,WORLD,WORLD,mag:wind,0.142000,kt of magnet,2020,RT10-059
+magnets,TW,S_MAG_WORLD2020,WORLD,WORLD,mag:ev,0.061000,kt of magnet,2020,RT10-060
+magnets,TW,S_MAG_WORLD2020,WORLD,WORLD,mag:ce,0.294000,kt of magnet,2020,RT10-061
+magnets,TW,S_MAG_WORLD2020,WORLD,WORLD,mag:indmotor,0.302000,kt of magnet,2020,RT10-062
+magnets,TW,S_MAG_WORLD2020,WORLD,WORLD,mag:veh_nondrive,0.079000,kt of magnet,2020,RT10-063
+magnets,TW,S_MAG_WORLD2020,WORLD,WORLD,mag:other_sintered,0.055000,kt of magnet,2020,RT10-064
+magnets,TW,S_MAG_WORLD2020,WORLD,WORLD,mag:bonded,0.067000,kt of magnet,2020,RT10-065
+gallium,US,S_GA_US2025,COUNTRY,US,ga:ic,0.730000,share of domestic consumption (gallium content),2025,RT2-016
+gallium,US,S_GA_US2025,COUNTRY,US,ga:opto,0.260000,share of domestic consumption (gallium content),2025,RT2-017
+gallium,US,S_GA_US2025,COUNTRY,US,other,0.010000,residual 1 - 0.73 - 0.26,2025,RT2-016;RT2-017
+gallium,JP,S_GA_WORLD2019,WORLD,WORLD,ga:ic,0.500000,share of global use (USGS 2019 data as charted by the EU),about 2018,RT10-079
+gallium,JP,S_GA_WORLD2019,WORLD,WORLD,ga:lighting,0.380000,share of global use,about 2018,RT10-080
+gallium,JP,S_GA_WORLD2019,WORLD,WORLD,ga:cigs,0.040000,share of global use,about 2018,RT10-081
+gallium,JP,S_GA_WORLD2019,WORLD,WORLD,re:magnets,0.030000,share of global use,about 2018,RT10-082
+gallium,JP,S_GA_WORLD2019,WORLD,WORLD,other,0.030000,share of global use,about 2018,RT10-083
+gallium,JP,S_GA_WORLD2019,WORLD,WORLD,ga:other_sc,0.020000,share of global use,about 2018,RT10-084
+gallium,NL,S_GA_EU,EU_FOR_NL,EU,ga:ic,0.700000,share of EU consumption,2012-2016,RT10-076
+gallium,NL,S_GA_EU,EU_FOR_NL,EU,ga:lighting,0.250000,share of EU consumption,2012-2016,RT10-077
+gallium,NL,S_GA_EU,EU_FOR_NL,EU,ga:cigs,0.050000,share of EU consumption,2012-2016,RT10-078
+gallium,KR,S_GA_WORLD2019,WORLD,WORLD,ga:ic,0.500000,share of global use (USGS 2019 data as charted by the EU),about 2018,RT10-079
+gallium,KR,S_GA_WORLD2019,WORLD,WORLD,ga:lighting,0.380000,share of global use,about 2018,RT10-080
+gallium,KR,S_GA_WORLD2019,WORLD,WORLD,ga:cigs,0.040000,share of global use,about 2018,RT10-081
+gallium,KR,S_GA_WORLD2019,WORLD,WORLD,re:magnets,0.030000,share of global use,about 2018,RT10-082
+gallium,KR,S_GA_WORLD2019,WORLD,WORLD,other,0.030000,share of global use,about 2018,RT10-083
+gallium,KR,S_GA_WORLD2019,WORLD,WORLD,ga:other_sc,0.020000,share of global use,about 2018,RT10-084
+gallium,TW,S_GA_WORLD2019,WORLD,WORLD,ga:ic,0.500000,share of global use (USGS 2019 data as charted by the EU),about 2018,RT10-079
+gallium,TW,S_GA_WORLD2019,WORLD,WORLD,ga:lighting,0.380000,share of global use,about 2018,RT10-080
+gallium,TW,S_GA_WORLD2019,WORLD,WORLD,ga:cigs,0.040000,share of global use,about 2018,RT10-081
+gallium,TW,S_GA_WORLD2019,WORLD,WORLD,re:magnets,0.030000,share of global use,about 2018,RT10-082
+gallium,TW,S_GA_WORLD2019,WORLD,WORLD,other,0.030000,share of global use,about 2018,RT10-083
+gallium,TW,S_GA_WORLD2019,WORLD,WORLD,ga:other_sc,0.020000,share of global use,about 2018,RT10-084
+germanium,US,S_GE_WORLD2016,WORLD,WORLD,ge:fibre,0.240000,share of global use (Asian Metal via the EU factsheet),2016,RT10-088
+germanium,US,S_GE_WORLD2016,WORLD,WORLD,ge:ir,0.230000,share of global use,2016,RT10-089
+germanium,US,S_GE_WORLD2016,WORLD,WORLD,ge:catalyst,0.310000,share of global use,2016,RT10-090
+germanium,US,S_GE_WORLD2016,WORLD,WORLD,ge:solar,0.120000,share of global use,2016,RT10-091
+germanium,US,S_GE_WORLD2016,WORLD,WORLD,other,0.100000,share of global use,2016,RT10-092
+germanium,JP,S_GE_WORLD2016,WORLD,WORLD,ge:fibre,0.240000,share of global use (Asian Metal via the EU factsheet),2016,RT10-088
+germanium,JP,S_GE_WORLD2016,WORLD,WORLD,ge:ir,0.230000,share of global use,2016,RT10-089
+germanium,JP,S_GE_WORLD2016,WORLD,WORLD,ge:catalyst,0.310000,share of global use,2016,RT10-090
+germanium,JP,S_GE_WORLD2016,WORLD,WORLD,ge:solar,0.120000,share of global use,2016,RT10-091
+germanium,JP,S_GE_WORLD2016,WORLD,WORLD,other,0.100000,share of global use,2016,RT10-092
+germanium,NL,S_GE_EU,EU_FOR_NL,EU,ge:fibre,0.400000,share of EU use,2012-2016,RT10-085
+germanium,NL,S_GE_EU,EU_FOR_NL,EU,ge:ir,0.470000,share of EU use,2012-2016,RT10-086
+germanium,NL,S_GE_EU,EU_FOR_NL,EU,ge:solar,0.130000,share of EU use,2012-2016,RT10-087
+germanium,KR,S_GE_WORLD2016,WORLD,WORLD,ge:fibre,0.240000,share of global use (Asian Metal via the EU factsheet),2016,RT10-088
+germanium,KR,S_GE_WORLD2016,WORLD,WORLD,ge:ir,0.230000,share of global use,2016,RT10-089
+germanium,KR,S_GE_WORLD2016,WORLD,WORLD,ge:catalyst,0.310000,share of global use,2016,RT10-090
+germanium,KR,S_GE_WORLD2016,WORLD,WORLD,ge:solar,0.120000,share of global use,2016,RT10-091
+germanium,KR,S_GE_WORLD2016,WORLD,WORLD,other,0.100000,share of global use,2016,RT10-092
+germanium,TW,S_GE_WORLD2016,WORLD,WORLD,ge:fibre,0.240000,share of global use (Asian Metal via the EU factsheet),2016,RT10-088
+germanium,TW,S_GE_WORLD2016,WORLD,WORLD,ge:ir,0.230000,share of global use,2016,RT10-089
+germanium,TW,S_GE_WORLD2016,WORLD,WORLD,ge:catalyst,0.310000,share of global use,2016,RT10-090
+germanium,TW,S_GE_WORLD2016,WORLD,WORLD,ge:solar,0.120000,share of global use,2016,RT10-091
+germanium,TW,S_GE_WORLD2016,WORLD,WORLD,other,0.100000,share of global use,2016,RT10-092
+antimony,US,S_SB_US2025,COUNTRY,US,sb:us_metal_fr,0.490000,share of US use,2025,RT2-018
+antimony,US,S_SB_US2025,COUNTRY,US,sb:us_lead_ammo,0.400000,share of US use,2025,RT2-019
+antimony,US,S_SB_US2025,COUNTRY,US,sb:us_nonmetal,0.110000,share of US use,2025,RT2-020
+antimony,JP,S_SB_EU,EU_AS_WORLD,EU,sb:fr,0.430000,share of EU use (EU consumption 649 t),2012-2016,RT10-094
+antimony,JP,S_SB_EU,EU_AS_WORLD,EU,sb:lead_acid,0.320000,share of EU use,2012-2016,RT10-095
+antimony,JP,S_SB_EU,EU_AS_WORLD,EU,sb:lead_alloys,0.140000,share of EU use,2012-2016,RT10-096
+antimony,JP,S_SB_EU,EU_AS_WORLD,EU,sb:plastics,0.060000,share of EU use,2012-2016,RT10-097
+antimony,JP,S_SB_EU,EU_AS_WORLD,EU,sb:glass_ceramics,0.050000,share of EU use,2012-2016,RT10-098
+antimony,NL,S_SB_EU,EU_FOR_NL,EU,sb:fr,0.430000,share of EU use (EU consumption 649 t),2012-2016,RT10-094
+antimony,NL,S_SB_EU,EU_FOR_NL,EU,sb:lead_acid,0.320000,share of EU use,2012-2016,RT10-095
+antimony,NL,S_SB_EU,EU_FOR_NL,EU,sb:lead_alloys,0.140000,share of EU use,2012-2016,RT10-096
+antimony,NL,S_SB_EU,EU_FOR_NL,EU,sb:plastics,0.060000,share of EU use,2012-2016,RT10-097
+antimony,NL,S_SB_EU,EU_FOR_NL,EU,sb:glass_ceramics,0.050000,share of EU use,2012-2016,RT10-098
+antimony,KR,S_SB_EU,EU_AS_WORLD,EU,sb:fr,0.430000,share of EU use (EU consumption 649 t),2012-2016,RT10-094
+antimony,KR,S_SB_EU,EU_AS_WORLD,EU,sb:lead_acid,0.320000,share of EU use,2012-2016,RT10-095
+antimony,KR,S_SB_EU,EU_AS_WORLD,EU,sb:lead_alloys,0.140000,share of EU use,2012-2016,RT10-096
+antimony,KR,S_SB_EU,EU_AS_WORLD,EU,sb:plastics,0.060000,share of EU use,2012-2016,RT10-097
+antimony,KR,S_SB_EU,EU_AS_WORLD,EU,sb:glass_ceramics,0.050000,share of EU use,2012-2016,RT10-098
+antimony,TW,S_SB_EU,EU_AS_WORLD,EU,sb:fr,0.430000,share of EU use (EU consumption 649 t),2012-2016,RT10-094
+antimony,TW,S_SB_EU,EU_AS_WORLD,EU,sb:lead_acid,0.320000,share of EU use,2012-2016,RT10-095
+antimony,TW,S_SB_EU,EU_AS_WORLD,EU,sb:lead_alloys,0.140000,share of EU use,2012-2016,RT10-096
+antimony,TW,S_SB_EU,EU_AS_WORLD,EU,sb:plastics,0.060000,share of EU use,2012-2016,RT10-097
+antimony,TW,S_SB_EU,EU_AS_WORLD,EU,sb:glass_ceramics,0.050000,share of EU use,2012-2016,RT10-098
+graphite_natural,US,S_GR_WORLD2014,WORLD,WORLD,gr:refractories,0.540000,share of global consumption,2014,RT10-119
+graphite_natural,US,S_GR_WORLD2014,WORLD,WORLD,gr:foundries,0.150000,share of global consumption,2014,RT10-120
+graphite_natural,US,S_GR_WORLD2014,WORLD,WORLD,gr:recarburising,0.040000,share of global consumption,2014,RT10-121
+graphite_natural,US,S_GR_WORLD2014,WORLD,WORLD,gr:batteries,0.080000,share of global consumption,2014,RT10-122
+graphite_natural,US,S_GR_WORLD2014,WORLD,WORLD,other,0.190000,residual 1 - 0.54 - 0.15 - 0.04 - 0.08 (the figure splits it into friction lubricants pencils shapes other),2014,RT10-119;RT10-120;RT10-121;RT10-122
+graphite_natural,JP,S_GR_WORLD2014,WORLD,WORLD,gr:refractories,0.540000,share of global consumption,2014,RT10-119
+graphite_natural,JP,S_GR_WORLD2014,WORLD,WORLD,gr:foundries,0.150000,share of global consumption,2014,RT10-120
+graphite_natural,JP,S_GR_WORLD2014,WORLD,WORLD,gr:recarburising,0.040000,share of global consumption,2014,RT10-121
+graphite_natural,JP,S_GR_WORLD2014,WORLD,WORLD,gr:batteries,0.080000,share of global consumption,2014,RT10-122
+graphite_natural,JP,S_GR_WORLD2014,WORLD,WORLD,other,0.190000,residual 1 - 0.54 - 0.15 - 0.04 - 0.08 (the figure splits it into friction lubricants pencils shapes other),2014,RT10-119;RT10-120;RT10-121;RT10-122
+graphite_natural,NL,S_GR_EU2016,EU_FOR_NL,EU,gr:refractories,0.540000,share of EU use (EU consumption 86 kt),2016,RT10-114
+graphite_natural,NL,S_GR_EU2016,EU_FOR_NL,EU,gr:batteries,0.060000,share of EU use,2016,RT10-115
+graphite_natural,NL,S_GR_EU2016,EU_FOR_NL,EU,gr:friction,0.080000,share of EU use,2016,RT10-116
+graphite_natural,NL,S_GR_EU2016,EU_FOR_NL,EU,gr:lubricants,0.050000,share of EU use,2016,RT10-117
+graphite_natural,NL,S_GR_EU2016,EU_FOR_NL,EU,other,0.270000,share of EU use,2016,RT10-118
+graphite_natural,KR,S_GR_WORLD2014,WORLD,WORLD,gr:refractories,0.540000,share of global consumption,2014,RT10-119
+graphite_natural,KR,S_GR_WORLD2014,WORLD,WORLD,gr:foundries,0.150000,share of global consumption,2014,RT10-120
+graphite_natural,KR,S_GR_WORLD2014,WORLD,WORLD,gr:recarburising,0.040000,share of global consumption,2014,RT10-121
+graphite_natural,KR,S_GR_WORLD2014,WORLD,WORLD,gr:batteries,0.080000,share of global consumption,2014,RT10-122
+graphite_natural,KR,S_GR_WORLD2014,WORLD,WORLD,other,0.190000,residual 1 - 0.54 - 0.15 - 0.04 - 0.08 (the figure splits it into friction lubricants pencils shapes other),2014,RT10-119;RT10-120;RT10-121;RT10-122
+graphite_natural,TW,S_GR_WORLD2014,WORLD,WORLD,gr:refractories,0.540000,share of global consumption,2014,RT10-119
+graphite_natural,TW,S_GR_WORLD2014,WORLD,WORLD,gr:foundries,0.150000,share of global consumption,2014,RT10-120
+graphite_natural,TW,S_GR_WORLD2014,WORLD,WORLD,gr:recarburising,0.040000,share of global consumption,2014,RT10-121
+graphite_natural,TW,S_GR_WORLD2014,WORLD,WORLD,gr:batteries,0.080000,share of global consumption,2014,RT10-122
+graphite_natural,TW,S_GR_WORLD2014,WORLD,WORLD,other,0.190000,residual 1 - 0.54 - 0.15 - 0.04 - 0.08 (the figure splits it into friction lubricants pencils shapes other),2014,RT10-119;RT10-120;RT10-121;RT10-122
+indium,US,S_IN_EU,EU_AS_WORLD,EU,in:fpd,0.600000,share of EU use (EU consumption 64 t),2012-2016,RT10-099
+indium,US,S_IN_EU,EU_AS_WORLD,EU,in:solders,0.110000,share of EU use,2012-2016,RT10-100
+indium,US,S_IN_EU,EU_AS_WORLD,EU,in:pv,0.090000,share of EU use,2012-2016,RT10-101
+indium,US,S_IN_EU,EU_AS_WORLD,EU,in:tim,0.070000,share of EU use,2012-2016,RT10-102
+indium,US,S_IN_EU,EU_AS_WORLD,EU,in:batteries,0.060000,share of EU use,2012-2016,RT10-103
+indium,US,S_IN_EU,EU_AS_WORLD,EU,in:alloys,0.040000,share of EU use,2012-2016,RT10-104
+indium,US,S_IN_EU,EU_AS_WORLD,EU,in:semis,0.030000,share of EU use,2012-2016,RT10-105
+indium,JP,S_IN_EU,EU_AS_WORLD,EU,in:fpd,0.600000,share of EU use (EU consumption 64 t),2012-2016,RT10-099
+indium,JP,S_IN_EU,EU_AS_WORLD,EU,in:solders,0.110000,share of EU use,2012-2016,RT10-100
+indium,JP,S_IN_EU,EU_AS_WORLD,EU,in:pv,0.090000,share of EU use,2012-2016,RT10-101
+indium,JP,S_IN_EU,EU_AS_WORLD,EU,in:tim,0.070000,share of EU use,2012-2016,RT10-102
+indium,JP,S_IN_EU,EU_AS_WORLD,EU,in:batteries,0.060000,share of EU use,2012-2016,RT10-103
+indium,JP,S_IN_EU,EU_AS_WORLD,EU,in:alloys,0.040000,share of EU use,2012-2016,RT10-104
+indium,JP,S_IN_EU,EU_AS_WORLD,EU,in:semis,0.030000,share of EU use,2012-2016,RT10-105
+indium,NL,S_IN_EU,EU_FOR_NL,EU,in:fpd,0.600000,share of EU use (EU consumption 64 t),2012-2016,RT10-099
+indium,NL,S_IN_EU,EU_FOR_NL,EU,in:solders,0.110000,share of EU use,2012-2016,RT10-100
+indium,NL,S_IN_EU,EU_FOR_NL,EU,in:pv,0.090000,share of EU use,2012-2016,RT10-101
+indium,NL,S_IN_EU,EU_FOR_NL,EU,in:tim,0.070000,share of EU use,2012-2016,RT10-102
+indium,NL,S_IN_EU,EU_FOR_NL,EU,in:batteries,0.060000,share of EU use,2012-2016,RT10-103
+indium,NL,S_IN_EU,EU_FOR_NL,EU,in:alloys,0.040000,share of EU use,2012-2016,RT10-104
+indium,NL,S_IN_EU,EU_FOR_NL,EU,in:semis,0.030000,share of EU use,2012-2016,RT10-105
+indium,KR,S_IN_EU,EU_AS_WORLD,EU,in:fpd,0.600000,share of EU use (EU consumption 64 t),2012-2016,RT10-099
+indium,KR,S_IN_EU,EU_AS_WORLD,EU,in:solders,0.110000,share of EU use,2012-2016,RT10-100
+indium,KR,S_IN_EU,EU_AS_WORLD,EU,in:pv,0.090000,share of EU use,2012-2016,RT10-101
+indium,KR,S_IN_EU,EU_AS_WORLD,EU,in:tim,0.070000,share of EU use,2012-2016,RT10-102
+indium,KR,S_IN_EU,EU_AS_WORLD,EU,in:batteries,0.060000,share of EU use,2012-2016,RT10-103
+indium,KR,S_IN_EU,EU_AS_WORLD,EU,in:alloys,0.040000,share of EU use,2012-2016,RT10-104
+indium,KR,S_IN_EU,EU_AS_WORLD,EU,in:semis,0.030000,share of EU use,2012-2016,RT10-105
+indium,TW,S_IN_EU,EU_AS_WORLD,EU,in:fpd,0.600000,share of EU use (EU consumption 64 t),2012-2016,RT10-099
+indium,TW,S_IN_EU,EU_AS_WORLD,EU,in:solders,0.110000,share of EU use,2012-2016,RT10-100
+indium,TW,S_IN_EU,EU_AS_WORLD,EU,in:pv,0.090000,share of EU use,2012-2016,RT10-101
+indium,TW,S_IN_EU,EU_AS_WORLD,EU,in:tim,0.070000,share of EU use,2012-2016,RT10-102
+indium,TW,S_IN_EU,EU_AS_WORLD,EU,in:batteries,0.060000,share of EU use,2012-2016,RT10-103
+indium,TW,S_IN_EU,EU_AS_WORLD,EU,in:alloys,0.040000,share of EU use,2012-2016,RT10-104
+indium,TW,S_IN_EU,EU_AS_WORLD,EU,in:semis,0.030000,share of EU use,2012-2016,RT10-105
+fluorspar,US,S_FS_EU,EU_AS_WORLD,EU,fs:steel,0.360000,share of EU use (EU consumption 755 kt CaF2),2012-2016,RT10-107
+fluorspar,US,S_FS_EU,EU_AS_WORLD,EU,fs:refrig,0.180000,share of EU use,2012-2016,RT10-108
+fluorspar,US,S_FS_EU,EU_AS_WORLD,EU,fs:aluminium,0.150000,share of EU use,2012-2016,RT10-109
+fluorspar,US,S_FS_EU,EU_AS_WORLD,EU,fs:fluoropolymers,0.110000,share of EU use,2012-2016,RT10-110
+fluorspar,US,S_FS_EU,EU_AS_WORLD,EU,fs:fluorochem,0.100000,share of EU use,2012-2016,RT10-111
+fluorspar,US,S_FS_EU,EU_AS_WORLD,EU,fs:uf6,0.060000,share of EU use,2012-2016,RT10-112
+fluorspar,US,S_FS_EU,EU_AS_WORLD,EU,fs:alkylation,0.030000,share of EU use,2012-2016,RT10-113
+fluorspar,JP,S_FS_EU,EU_AS_WORLD,EU,fs:steel,0.360000,share of EU use (EU consumption 755 kt CaF2),2012-2016,RT10-107
+fluorspar,JP,S_FS_EU,EU_AS_WORLD,EU,fs:refrig,0.180000,share of EU use,2012-2016,RT10-108
+fluorspar,JP,S_FS_EU,EU_AS_WORLD,EU,fs:aluminium,0.150000,share of EU use,2012-2016,RT10-109
+fluorspar,JP,S_FS_EU,EU_AS_WORLD,EU,fs:fluoropolymers,0.110000,share of EU use,2012-2016,RT10-110
+fluorspar,JP,S_FS_EU,EU_AS_WORLD,EU,fs:fluorochem,0.100000,share of EU use,2012-2016,RT10-111
+fluorspar,JP,S_FS_EU,EU_AS_WORLD,EU,fs:uf6,0.060000,share of EU use,2012-2016,RT10-112
+fluorspar,JP,S_FS_EU,EU_AS_WORLD,EU,fs:alkylation,0.030000,share of EU use,2012-2016,RT10-113
+fluorspar,NL,S_FS_EU,EU_FOR_NL,EU,fs:steel,0.360000,share of EU use (EU consumption 755 kt CaF2),2012-2016,RT10-107
+fluorspar,NL,S_FS_EU,EU_FOR_NL,EU,fs:refrig,0.180000,share of EU use,2012-2016,RT10-108
+fluorspar,NL,S_FS_EU,EU_FOR_NL,EU,fs:aluminium,0.150000,share of EU use,2012-2016,RT10-109
+fluorspar,NL,S_FS_EU,EU_FOR_NL,EU,fs:fluoropolymers,0.110000,share of EU use,2012-2016,RT10-110
+fluorspar,NL,S_FS_EU,EU_FOR_NL,EU,fs:fluorochem,0.100000,share of EU use,2012-2016,RT10-111
+fluorspar,NL,S_FS_EU,EU_FOR_NL,EU,fs:uf6,0.060000,share of EU use,2012-2016,RT10-112
+fluorspar,NL,S_FS_EU,EU_FOR_NL,EU,fs:alkylation,0.030000,share of EU use,2012-2016,RT10-113
+fluorspar,KR,S_FS_EU,EU_AS_WORLD,EU,fs:steel,0.360000,share of EU use (EU consumption 755 kt CaF2),2012-2016,RT10-107
+fluorspar,KR,S_FS_EU,EU_AS_WORLD,EU,fs:refrig,0.180000,share of EU use,2012-2016,RT10-108
+fluorspar,KR,S_FS_EU,EU_AS_WORLD,EU,fs:aluminium,0.150000,share of EU use,2012-2016,RT10-109
+fluorspar,KR,S_FS_EU,EU_AS_WORLD,EU,fs:fluoropolymers,0.110000,share of EU use,2012-2016,RT10-110
+fluorspar,KR,S_FS_EU,EU_AS_WORLD,EU,fs:fluorochem,0.100000,share of EU use,2012-2016,RT10-111
+fluorspar,KR,S_FS_EU,EU_AS_WORLD,EU,fs:uf6,0.060000,share of EU use,2012-2016,RT10-112
+fluorspar,KR,S_FS_EU,EU_AS_WORLD,EU,fs:alkylation,0.030000,share of EU use,2012-2016,RT10-113
+fluorspar,TW,S_FS_EU,EU_AS_WORLD,EU,fs:steel,0.360000,share of EU use (EU consumption 755 kt CaF2),2012-2016,RT10-107
+fluorspar,TW,S_FS_EU,EU_AS_WORLD,EU,fs:refrig,0.180000,share of EU use,2012-2016,RT10-108
+fluorspar,TW,S_FS_EU,EU_AS_WORLD,EU,fs:aluminium,0.150000,share of EU use,2012-2016,RT10-109
+fluorspar,TW,S_FS_EU,EU_AS_WORLD,EU,fs:fluoropolymers,0.110000,share of EU use,2012-2016,RT10-110
+fluorspar,TW,S_FS_EU,EU_AS_WORLD,EU,fs:fluorochem,0.100000,share of EU use,2012-2016,RT10-111
+fluorspar,TW,S_FS_EU,EU_AS_WORLD,EU,fs:uf6,0.060000,share of EU use,2012-2016,RT10-112
+fluorspar,TW,S_FS_EU,EU_AS_WORLD,EU,fs:alkylation,0.030000,share of EU use,2012-2016,RT10-113
+hf,US,S_HF_PROXY,MATERIAL_PROXY,EU,fs:refrig,0.285714,EU fluorspar split without steel and iron making (metallurgical-grade spar does not pass through HF); renormalised by the script,2012-2016,RT10-108
+hf,US,S_HF_PROXY,MATERIAL_PROXY,EU,fs:aluminium,0.238095,as above,2012-2016,RT10-109
+hf,US,S_HF_PROXY,MATERIAL_PROXY,EU,fs:fluoropolymers,0.174603,as above,2012-2016,RT10-110
+hf,US,S_HF_PROXY,MATERIAL_PROXY,EU,fs:fluorochem,0.158730,as above,2012-2016,RT10-111
+hf,US,S_HF_PROXY,MATERIAL_PROXY,EU,fs:uf6,0.095238,as above,2012-2016,RT10-112
+hf,US,S_HF_PROXY,MATERIAL_PROXY,EU,fs:alkylation,0.047619,as above,2012-2016,RT10-113
+hf,JP,S_HF_PROXY,MATERIAL_PROXY,EU,fs:refrig,0.285714,EU fluorspar split without steel and iron making (metallurgical-grade spar does not pass through HF); renormalised by the script,2012-2016,RT10-108
+hf,JP,S_HF_PROXY,MATERIAL_PROXY,EU,fs:aluminium,0.238095,as above,2012-2016,RT10-109
+hf,JP,S_HF_PROXY,MATERIAL_PROXY,EU,fs:fluoropolymers,0.174603,as above,2012-2016,RT10-110
+hf,JP,S_HF_PROXY,MATERIAL_PROXY,EU,fs:fluorochem,0.158730,as above,2012-2016,RT10-111
+hf,JP,S_HF_PROXY,MATERIAL_PROXY,EU,fs:uf6,0.095238,as above,2012-2016,RT10-112
+hf,JP,S_HF_PROXY,MATERIAL_PROXY,EU,fs:alkylation,0.047619,as above,2012-2016,RT10-113
+hf,NL,S_HF_PROXY,MATERIAL_PROXY,EU,fs:refrig,0.285714,EU fluorspar split without steel and iron making (metallurgical-grade spar does not pass through HF); renormalised by the script,2012-2016,RT10-108
+hf,NL,S_HF_PROXY,MATERIAL_PROXY,EU,fs:aluminium,0.238095,as above,2012-2016,RT10-109
+hf,NL,S_HF_PROXY,MATERIAL_PROXY,EU,fs:fluoropolymers,0.174603,as above,2012-2016,RT10-110
+hf,NL,S_HF_PROXY,MATERIAL_PROXY,EU,fs:fluorochem,0.158730,as above,2012-2016,RT10-111
+hf,NL,S_HF_PROXY,MATERIAL_PROXY,EU,fs:uf6,0.095238,as above,2012-2016,RT10-112
+hf,NL,S_HF_PROXY,MATERIAL_PROXY,EU,fs:alkylation,0.047619,as above,2012-2016,RT10-113
+hf,KR,S_HF_PROXY,MATERIAL_PROXY,EU,fs:refrig,0.285714,EU fluorspar split without steel and iron making (metallurgical-grade spar does not pass through HF); renormalised by the script,2012-2016,RT10-108
+hf,KR,S_HF_PROXY,MATERIAL_PROXY,EU,fs:aluminium,0.238095,as above,2012-2016,RT10-109
+hf,KR,S_HF_PROXY,MATERIAL_PROXY,EU,fs:fluoropolymers,0.174603,as above,2012-2016,RT10-110
+hf,KR,S_HF_PROXY,MATERIAL_PROXY,EU,fs:fluorochem,0.158730,as above,2012-2016,RT10-111
+hf,KR,S_HF_PROXY,MATERIAL_PROXY,EU,fs:uf6,0.095238,as above,2012-2016,RT10-112
+hf,KR,S_HF_PROXY,MATERIAL_PROXY,EU,fs:alkylation,0.047619,as above,2012-2016,RT10-113
+hf,TW,S_HF_PROXY,MATERIAL_PROXY,EU,fs:refrig,0.285714,EU fluorspar split without steel and iron making (metallurgical-grade spar does not pass through HF); renormalised by the script,2012-2016,RT10-108
+hf,TW,S_HF_PROXY,MATERIAL_PROXY,EU,fs:aluminium,0.238095,as above,2012-2016,RT10-109
+hf,TW,S_HF_PROXY,MATERIAL_PROXY,EU,fs:fluoropolymers,0.174603,as above,2012-2016,RT10-110
+hf,TW,S_HF_PROXY,MATERIAL_PROXY,EU,fs:fluorochem,0.158730,as above,2012-2016,RT10-111
+hf,TW,S_HF_PROXY,MATERIAL_PROXY,EU,fs:uf6,0.095238,as above,2012-2016,RT10-112
+hf,TW,S_HF_PROXY,MATERIAL_PROXY,EU,fs:alkylation,0.047619,as above,2012-2016,RT10-113
+tungsten,US,S_W_US2025,COUNTRY,US,w:carbides,0.600000,share of US consumption,2025,RT2-021
+tungsten,US,S_W_US2025,COUNTRY,US,other,0.400000,"residual: 'alloys and specialty steels; electrodes, filaments, wires...; chemicals', not split by USGS",2025,RT2-021
+tungsten,JP,S_W_EU,EU_AS_WORLD,EU,w:carbides,0.670000,share of EU consumption,2012-2016,RT10-123
+tungsten,JP,S_W_EU,EU_AS_WORLD,EU,w:metal,0.110000,share of EU consumption,2012-2016,RT10-124
+tungsten,JP,S_W_EU,EU_AS_WORLD,EU,w:alloys,0.030000,share of EU consumption,2012-2016,RT10-125
+tungsten,JP,S_W_EU,EU_AS_WORLD,EU,w:steels,0.080000,share of EU consumption,2012-2016,RT10-126
+tungsten,JP,S_W_EU,EU_AS_WORLD,EU,w:chemicals,0.110000,share of EU consumption,2012-2016,RT10-127
+tungsten,NL,S_W_EU,EU_FOR_NL,EU,w:carbides,0.670000,share of EU consumption,2012-2016,RT10-123
+tungsten,NL,S_W_EU,EU_FOR_NL,EU,w:metal,0.110000,share of EU consumption,2012-2016,RT10-124
+tungsten,NL,S_W_EU,EU_FOR_NL,EU,w:alloys,0.030000,share of EU consumption,2012-2016,RT10-125
+tungsten,NL,S_W_EU,EU_FOR_NL,EU,w:steels,0.080000,share of EU consumption,2012-2016,RT10-126
+tungsten,NL,S_W_EU,EU_FOR_NL,EU,w:chemicals,0.110000,share of EU consumption,2012-2016,RT10-127
+tungsten,KR,S_W_EU,EU_AS_WORLD,EU,w:carbides,0.670000,share of EU consumption,2012-2016,RT10-123
+tungsten,KR,S_W_EU,EU_AS_WORLD,EU,w:metal,0.110000,share of EU consumption,2012-2016,RT10-124
+tungsten,KR,S_W_EU,EU_AS_WORLD,EU,w:alloys,0.030000,share of EU consumption,2012-2016,RT10-125
+tungsten,KR,S_W_EU,EU_AS_WORLD,EU,w:steels,0.080000,share of EU consumption,2012-2016,RT10-126
+tungsten,KR,S_W_EU,EU_AS_WORLD,EU,w:chemicals,0.110000,share of EU consumption,2012-2016,RT10-127
+tungsten,TW,S_W_EU,EU_AS_WORLD,EU,w:carbides,0.670000,share of EU consumption,2012-2016,RT10-123
+tungsten,TW,S_W_EU,EU_AS_WORLD,EU,w:metal,0.110000,share of EU consumption,2012-2016,RT10-124
+tungsten,TW,S_W_EU,EU_AS_WORLD,EU,w:alloys,0.030000,share of EU consumption,2012-2016,RT10-125
+tungsten,TW,S_W_EU,EU_AS_WORLD,EU,w:steels,0.080000,share of EU consumption,2012-2016,RT10-126
+tungsten,TW,S_W_EU,EU_AS_WORLD,EU,w:chemicals,0.110000,share of EU consumption,2012-2016,RT10-127
+neon,US,S_NE_US2025,COUNTRY,US,ne:lamps,0.530000,share of US quantity used,2025,RT2-023
+neon,US,S_NE_US2025,COUNTRY,US,ne:semis,0.320000,share of US quantity used,2025,RT2-022
+neon,US,S_NE_US2025,COUNTRY,US,ne:pdp,0.120000,share of US quantity used,2025,RT10-128
+neon,US,S_NE_US2025,COUNTRY,US,other,0.030000,share of US quantity used,2025,RT10-129
+neon,JP,S_NE_US2025,US_AS_WORLD,US,ne:lamps,0.530000,share of US quantity used,2025,RT2-023
+neon,JP,S_NE_US2025,US_AS_WORLD,US,ne:semis,0.320000,share of US quantity used,2025,RT2-022
+neon,JP,S_NE_US2025,US_AS_WORLD,US,ne:pdp,0.120000,share of US quantity used,2025,RT10-128
+neon,JP,S_NE_US2025,US_AS_WORLD,US,other,0.030000,share of US quantity used,2025,RT10-129
+neon,NL,S_NE_US2025,US_AS_WORLD,US,ne:lamps,0.530000,share of US quantity used,2025,RT2-023
+neon,NL,S_NE_US2025,US_AS_WORLD,US,ne:semis,0.320000,share of US quantity used,2025,RT2-022
+neon,NL,S_NE_US2025,US_AS_WORLD,US,ne:pdp,0.120000,share of US quantity used,2025,RT10-128
+neon,NL,S_NE_US2025,US_AS_WORLD,US,other,0.030000,share of US quantity used,2025,RT10-129
+neon,KR,S_NE_US2025,US_AS_WORLD,US,ne:lamps,0.530000,share of US quantity used,2025,RT2-023
+neon,KR,S_NE_US2025,US_AS_WORLD,US,ne:semis,0.320000,share of US quantity used,2025,RT2-022
+neon,KR,S_NE_US2025,US_AS_WORLD,US,ne:pdp,0.120000,share of US quantity used,2025,RT10-128
+neon,KR,S_NE_US2025,US_AS_WORLD,US,other,0.030000,share of US quantity used,2025,RT10-129
+neon,TW,S_NE_US2025,US_AS_WORLD,US,ne:lamps,0.530000,share of US quantity used,2025,RT2-023
+neon,TW,S_NE_US2025,US_AS_WORLD,US,ne:semis,0.320000,share of US quantity used,2025,RT2-022
+neon,TW,S_NE_US2025,US_AS_WORLD,US,ne:pdp,0.120000,share of US quantity used,2025,RT10-128
+neon,TW,S_NE_US2025,US_AS_WORLD,US,other,0.030000,share of US quantity used,2025,RT10-129

@@ -1,0 +1,217 @@
+param_id,before,after,status,why
+west.faraday.alpha,0|0.3|1,0|0.3|1,applied,keep (re-based reason)
+west.tungsten.alpha,0|0.3|1,0|0.3|1,applied,keep (re-based reason)
+west.gallium.alpha,0|0.3|1,0|0.3|1,applied,re-base
+west.inp.alpha,0|0.3|1,0|0.3|1,applied,keep (re-based reason)
+west.hf.alpha,0|0.3|1,0|0.3|1,applied,keep (re-based reason)
+west.germanium.alpha,0|0.3|1,0|0.3|1,applied,keep (re-based reason)
+west.gallium.sub_cover,0|0.5|1,0|0.5|1,applied,keep (re-based reason)
+west.inp.sub_cover,0|0.5|1,0|0.5|1,applied,keep (re-based reason)
+west.germanium.sub_cover,0|0.5|1,0|0.5|1,applied,keep (re-based reason)
+west.tungsten.sub_cover,0|0.5|1,0|0.5|1,applied,keep (re-based reason)
+west.faraday.sub_cover,0|0.5|1,0|0.5|1,applied,keep
+west.hf.sub_cover,0|0.5|1,0|0.5|1,applied,keep
+west.inp.resp_lag_q,2|6|12,2|6|12,applied,keep (re-based reason)
+west.gallium.resp_lag_q,2|6|12,2|12|28,applied,move central; widen
+west.germanium.resp_lag_q,2|6|12,2|6|12,applied,keep (re-based reason)
+west.hf.resp_lag_q,2|6|12,2|6|12,applied,keep
+west.faraday.resp_lag_q,2|6|12,2|6|12,applied,keep
+west.tungsten.resp_lag_q,2|6|12,2|6|12,applied,keep (re-based reason)
+west.faraday.design_out,0|0.3|0.8,0|0.3|0.8,applied,keep (re-based reason)
+west.germanium.design_out,0|0.3|0.8,0|0.3|0.8,applied,keep (re-based reason)
+west.gallium.design_out,0|0.3|0.8,0|0.3|0.8,applied,keep (re-based reason)
+west.tungsten.design_out,0|0.3|0.8,0|0.3|0.8,applied,keep
+west.inp.design_out,0|0.3|0.8,0|0.3|0.8,applied,keep
+west.hf.design_lag_q,4|8|20,4|8|20,applied,flag (inert row)
+west.germanium.design_lag_q,4|8|20,4|8|20,applied,keep
+west.gallium.design_lag_q,4|8|20,4|8|20,applied,keep
+west.inp.design_lag_q,4|8|20,4|8|20,applied,keep
+west.faraday.design_lag_q,4|8|20,4|8|20,applied,keep
+west.tungsten.design_lag_q,4|8|20,4|8|20,applied,keep
+west.hf.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,keep (flag EVPPI)
+west.germanium.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,keep
+west.tungsten.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,keep
+west.inp.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,keep
+west.gallium.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,keep (re-based reason)
+west.faraday.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,keep
+west.gallium.q,|1|,|1|,applied,keep
+west.gallium.e,|0|,|0|,applied,keep
+west.gallium.lever,|Z|,|Z|,applied,keep
+west.gallium.sub_start_yr,|2027|,|2027|,applied,keep
+west.germanium.q,|1|,|1|,applied,keep
+west.germanium.e,|0|,|0|,applied,keep
+west.germanium.lever,|Z|,|Z|,applied,keep
+west.germanium.sub_start_yr,|2027|,|2027|,applied,keep
+west.faraday.q,|1|,|1|,applied,keep
+west.faraday.e,|0|,|0|,applied,keep
+west.faraday.lever,|Z|,|Z|,applied,keep
+west.faraday.sub_start_yr,|2027|,|2027|,applied,keep
+west.tungsten.q,|1|,|1|,applied,keep
+west.tungsten.e,|0|,|0|,applied,keep
+west.tungsten.lever,|Z|,|Z|,applied,keep
+west.tungsten.sub_start_yr,|2027|,|2027|,applied,keep
+west.inp.q,|1|,|1|,applied,keep
+west.inp.e,|0|,|0|,applied,keep
+west.inp.lever,|Z|,|Z|,applied,keep
+west.inp.sub_start_yr,|2027|,|2027|,applied,keep
+west.hf.q,|1|,|1|,applied,keep
+west.hf.e,|0|,|0|,applied,keep
+west.hf.lever,|Z|,|Z|,applied,keep
+west.hf.sub_start_yr,|2027|,|2027|,applied,keep
+west.gallium.supply_ratio0,0.6|1.2|1.8,0.6|1.2|1.8,applied,keep (re-based reason)
+west.tungsten.supply_ratio0,0.6|1.2|1.8,0.6|1.2|1.8,applied,keep (re-based reason)
+west.hf.supply_ratio0,0.6|1.2|1.8,0.6|1.2|1.8,applied,keep
+west.germanium.supply_ratio0,0.6|1.2|1.8,0.6|1.2|1.8,applied,keep
+west.faraday.supply_ratio0,0.6|1.2|1.8,0.6|1.2|1.8,applied,keep
+west.gallium.supply_growth,0|0.03|0.06,0|0.03|0.06,applied,keep
+west.germanium.supply_growth,0.02|0.03|0.06,0.02|0.03|0.06,applied,keep
+west.faraday.supply_growth,0.02|0.03|0.06,0.02|0.03|0.06,applied,keep
+west.tungsten.supply_growth,0.02|0.03|0.06,0.02|0.03|0.06,applied,keep
+west.hf.supply_growth,0.02|0.03|0.06,0.02|0.03|0.06,applied,keep
+west.inp.supply_growth,0.03|0.08|0.15,0.03|0.08|0.15,applied,keep (re-based reason)
+west.inp.q_growth,0|0.02|0.05,0|0.02|0.05,applied,keep
+west.inp.supply_own,0.4|0.85|1.2,0.4|0.85|1.2,applied,keep
+west.inp.supply_ratio0,0.4|0.85|1.2,0.4|0.85|1.2,applied,keep
+west.gallium.dc_share,0.02|0.1|0.3,0.02|0.1|0.3,applied,keep
+west.germanium.dc_share,0.1|0.25|0.5,0.1|0.25|0.5,applied,keep
+west.faraday.dc_share,0.1|0.3|0.6,0.1|0.3|0.6,applied,keep
+west.tungsten.dc_share,0.01|0.05|0.2,0.01|0.05|0.2,applied,keep
+west.hf.dc_share,0.05|0.15|0.4,0.05|0.15|0.4,applied,keep
+west.inp.dc_share,0.2|0.4|0.9,0.2|0.4|0.9,applied,keep
+west.gallium.outbid,0|0.3|1,0|0.3|1,applied,keep
+west.germanium.outbid,0|0.3|1,0|0.3|1,applied,keep
+west.faraday.outbid,0|0.3|1,0|0.3|1,applied,keep
+west.tungsten.outbid,0|0.3|1,0|0.3|1,applied,keep
+west.inp.outbid,0|0.3|1,0|0.3|1,applied,keep
+west.hf.outbid,0|0.3|1,0|0.3|1,applied,keep
+west.germanium.china_share,0.23|0.4|0.9,0.23|0.4|0.9,applied,keep
+west.faraday.china_share,0|0.6|0.95,0|0.6|0.95,applied,keep
+west.faraday.stock_months,1|2|6,1|2|6,applied,keep
+west.faraday.pre_cut,0|0.4|0.9,0|0.4|0.9,applied,keep
+west.faraday.reroute,0|0.2|0.8,0|0.2|0.8,applied,keep
+node.JP.gallium.share,0.1|0.27|0.43,0.1|0.27|0.43,applied,keep
+node.EU.gallium.share,0.1|0.3|0.6,0.1|0.3|0.6,applied,keep
+node.EU.gallium.upstream,0.05|0.3|0.85,0.05|0.3|0.85,applied,keep
+west.gallium.japan_share,0.1|0.22|0.35,0.1|0.22|0.35,applied,flag (dead row)
+west.tungsten.japan_share,0.2|0.5|0.8,0.2|0.5|0.8,applied,flag (dead row)
+west.faraday.japan_share,0.3|0.6|0.9,0.3|0.6|0.9,applied,flag (dead row)
+west.germanium.japan_share,0.02|0.1|0.3,0.02|0.1|0.3,applied,flag (dead row)
+west.inp.japan_share,0.2|0.5|0.8,0.2|0.5|0.8,applied,flag (dead row)
+node.JP.tungsten.share,0.2|0.5|0.8,0.2|0.5|0.8,applied,keep
+node.JP.tungsten.upstream,0.3|0.85|0.95,0.3|0.85|0.95,applied,keep
+node.JP.inp.share,0.2|0.8|1,0.2|0.8|1,applied,keep
+node.JP.inp.upstream,0|0.2|0.6,0|0.2|0.6,applied,keep
+node.JP.faraday.share,0.3|0.6|0.9,0.3|0.6|0.9,applied,keep
+node.JP.faraday.upstream,0.3|0.7|1,0.3|0.7|1,applied,keep
+node.JP.germanium.share,0.02|0.1|0.3,0.02|0.1|0.3,applied,keep
+node.JP.germanium.upstream,0.1|0.3|0.75,0.1|0.3|0.75,applied,keep
+node.JP.hf.share,0.3|0.6|0.9,0.3|0.6|0.9,applied,keep
+node.JP.hf.upstream,0.75|0.95|1,0.75|0.95|1,applied,keep
+west.hf.china_share,0.48|0.8|0.95,0.48|0.8|0.95,applied,keep
+west.hf.soften_full_q,2|6|12,2|6|12,applied,keep
+west.hf.stock_months,1|2|6,1|2|6,applied,keep
+west.hf.reroute,0|0.4|0.8,0|0.4|0.8,applied,keep
+west.hf.design_out,|0|,|0|,applied,keep
+west.tungsten.china_share,0.1|0.4|0.95,0.1|0.4|0.95,applied,keep
+west.tungsten.soften_full_q,16|28|60,16|28|60,applied,keep
+west.germanium.soften_full_q,16|28|60,16|28|60,applied,keep
+west.gallium.soften_full_q,16|28|60,16|28|60,applied,keep
+west.germanium.pre_cut,0.4|0.8|0.97,0.4|0.8|0.97,applied,re-base (quote added)
+west.gallium.pre_cut,0.3|0.85|0.97,0.2|0.85|0.97,applied,widen (low end); flag
+west.gallium.stock_months,1.5|2.2|6,1.5|2.2|6,applied,keep
+west.germanium.stock_months,1|2|8,1|2|8,applied,keep
+west.tungsten.stock_months,1|4|12,1|4|12,applied,keep
+west.inp.stock_months,1|2|6,1|2|6,applied,keep
+west.tungsten.reroute,0|0.4|1.0,0|0.4|1.0,applied,keep
+west.germanium.reroute,0|0.2|1.0,0|0.2|1.0,applied,keep
+west.inp.reroute,0|0.4|0.8,0|0.4|0.8,applied,keep
+west.tungsten.pre_cut,0.2|0.45|0.9,0.2|0.45|0.9,applied,keep
+west.inp.pre_cut,0|0.2|0.9,0|0.2|0.9,applied,keep
+west.inp.china_share,0.1|0.4|0.95,0.1|0.4|0.95,applied,keep
+west.dy_magnet.resp_lag_q,1|3|16,1|3|16,applied,re-base
+west.dy_magnet.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,re-base
+west.nd_magnet.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,re-base
+west.dy_magnet.sub_cover,0|0.5|1,0|0.5|1,applied,re-base
+west.nd_magnet.sub_cover,0|0.5|1,0|0.5|1,applied,re-base
+west.dy_magnet.design_lag_q,2|6|16,2|6|16,applied,re-base
+west.dy_magnet.alpha,0|0.3|1,0|0.3|1,applied,re-base
+west.nd_magnet.alpha,0|0.3|1,0|0.3|1,applied,re-base
+west.nd_magnet.resp_lag_q,2|8|16,1|8|16,applied,widen
+west.nd_magnet.design_out,0|0.7|0.95,0|0.7|0.95,applied,keep
+west.dy_magnet.design_out,0|0.7|0.95,0|0.7|0.95,applied,keep
+west.nd_magnet.design_lag_q,2|6|16,2|6|16,applied,keep
+west.dy_magnet.origin_share,0.6|0.85|0.97,0.6|0.85|0.97,applied,keep
+west.nd_magnet.origin_share,0.6|0.85|0.95,0.6|0.85|0.95,applied,keep
+west.nd_magnet.stock_months,1|2.5|12,1|2.5|12,applied,keep
+west.dy_magnet.dc_share,0.003|0.02|0.1,0.003|0.02|0.1,applied,keep
+west.nd_magnet.dc_share,0.003|0.02|0.1,0.003|0.02|0.1,applied,keep
+west.nd_magnet.supply_own,0.62|1.5|4.2,0.62|1.5|4.2,applied,keep
+west.dy_magnet.exposure,0|0.12|0.71,0|0.12|0.71,applied,keep
+west.nd_magnet.exposure,0.05|0.41|0.95,0.05|0.41|0.95,applied,keep
+west.nd_magnet.soften_full_q,16|28|60,16|28|60,applied,keep
+west.dy_magnet.soften_full_q,16|28|60,16|28|60,applied,keep
+west.dy_magnet.pre_cut,0|0.1|0.5,0|0.1|0.5,applied,keep
+west.dy_magnet.stock_months,1|2.5|12,1|2.5|12,applied,keep
+node.EU.dy_magnet.upstream,0.6|0.9|1,0.6|0.9|1,applied,keep
+node.JP.dy_magnet.upstream,0.6|0.75|0.95,0.6|0.75|0.95,applied,keep
+node.JP.dy_magnet.share,0.37|0.6|0.75,0.37|0.6|0.75,applied,keep
+west.dy_magnet.japan_share,0.05|0.08|0.15,0.05|0.08|0.15,applied,keep
+west.dy_magnet.china_share,0|0.1|0.6,0|0.1|0.6,applied,keep
+west.nd_magnet.china_share,0.05|0.35|0.8,0.05|0.35|0.8,applied,keep
+node.EU.dy_magnet.share,0.05|0.15|0.3,0.05|0.15|0.3,applied,keep
+west.dy_magnet.outbid,0|0.3|1,0|0.3|1,applied,keep
+west.dy_magnet.upkeep,0.005|0.02|0.05,0.005|0.02|0.05,applied,keep
+west.dy_magnet.supply_growth,0.02|0.03|0.06,0.02|0.03|0.06,applied,keep
+west.dy_magnet.supply_ratio0,0.6|1.2|1.8,0.6|1.2|1.8,applied,keep
+west.dy_magnet.q,|1|,|1|,applied,keep
+west.dy_magnet.e,|0|,|0|,applied,keep
+west.dy_magnet.lever,|Z|,|Z|,applied,keep
+west.dy_magnet.sub_start_yr,|2027|,|2027|,applied,keep
+west.nd_magnet.outbid,0|0.3|1,0|0.3|1,applied,keep
+west.nd_magnet.upkeep,0.005|0.02|0.05,0.005|0.02|0.05,applied,keep
+west.nd_magnet.supply_growth,0.02|0.03|0.06,0.02|0.03|0.06,applied,keep
+west.nd_magnet.supply_ratio0,0.6|1.2|1.8,0.6|1.2|1.8,applied,keep
+west.nd_magnet.q,|1|,|1|,applied,keep
+west.nd_magnet.e,|0|,|0|,applied,keep
+west.nd_magnet.lever,|Z|,|Z|,applied,keep
+west.nd_magnet.sub_start_yr,|2027|,|2027|,applied,keep
+west.pv.sub_cover,0|0.5|1,0|0.5|1,applied,keep
+west.pv.resp_lag_q,2|6|12,2|6|12,applied,keep
+west.pv.alpha,0|0.3|1,0|0.3|1,applied,keep
+west.pv.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,keep
+west.pv.supply_own,1|1.9|2.5,1|1.9|2.5,applied,keep
+west.pv.spare_china,0.6|0.9|1,0.6|0.9|1,applied,keep
+west.pv.stock_months,2|6|24,2|6|24,applied,keep
+west.pv.china_share,0.02|0.3|0.9,0.02|0.3|0.9,applied,keep
+west.pv.dc_share,0.02|0.1|0.6,0.02|0.1|0.6,applied,keep
+west.pv.outbid,0|0.3|1,0|0.3|1,applied,keep
+west.pv.supply_growth,0.02|0.03|0.06,0.02|0.03|0.06,applied,keep
+west.pv.supply_ratio0,0.6|1.2|1.8,0.6|1.2|1.8,applied,keep
+west.pv.q,|1|,|1|,applied,keep
+west.pv.e,|0|,|0|,applied,keep
+west.pv.lever,|Z|,|Z|,applied,keep
+west.pv.sub_start_yr,|2027|,|2027|,applied,keep
+west.battery.sub_cover,0|0.5|1,0|0.5|1,applied,re-base
+west.battery.sub_end_yr,2028|2029|2033,2028|2029|2033,applied,keep
+west.battery.alpha,0|0.3|1,0|0.3|1,applied,keep
+west.battery.resp_lag_q,2|6|12,2|6|12,applied,keep
+node.KR.battery.share,0.3|0.6|0.8,0.3|0.6|0.8,applied,re-base
+west.battery.china_share,0.25|0.45|0.9,0.25|0.45|0.9,applied,keep
+west.battery.dc_share,0.02|0.2|0.5,0.02|0.2|0.5,applied,keep
+west.battery.stock_months,1|2|12,1|2|12,applied,keep
+west.battery.supply_own,0.8|1.8|3,0.8|1.8|3,applied,keep
+west.battery.spare_china,0.6|0.9|1,0.6|0.9|1,applied,keep
+west.battery.site_alt,0.2|0.7|1,0.2|0.7|1,applied,keep
+west.battery.site_alt_lag_q,0|2|8,0|2|8,applied,keep
+west.battery.q_site,0.005|0.04|0.5,0.005|0.04|0.5,applied,keep
+west.battery.upkeep,0.01|0.03|0.06,0.01|0.03|0.06,applied,keep
+west.battery.outbid,0|0.3|1,0|0.3|1,applied,keep
+west.battery.supply_growth,0.02|0.03|0.06,0.02|0.03|0.06,applied,keep
+west.battery.supply_ratio0,0.6|1.2|1.8,0.6|1.2|1.8,applied,keep
+node.KR.battery.upstream,0.66|0.8|0.93,0.66|0.8|0.93,applied,keep
+west.battery.lever,|Z|,|Z|,applied,keep
+west.battery.q,|1|,|1|,applied,keep
+west.battery.e,|0|,|0|,applied,keep
+west.battery.sub_start_yr,|2027|,|2027|,applied,keep
+west.src.grid.input_dep,0.1|0.3|0.6,0.1|0.3|0.6,applied,keep
+west.src.gas.input_dep,0.3|0.6|1,0.3|0.6|1,applied,keep

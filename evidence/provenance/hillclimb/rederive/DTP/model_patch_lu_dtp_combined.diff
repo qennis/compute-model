@@ -1,0 +1,787 @@
+diff --git a/configs/toy.yaml b/configs/toy.yaml
+index e568f3d..5a4f854 100644
+--- a/configs/toy.yaml
++++ b/configs/toy.yaml
+@@ -249,6 +249,13 @@ model:
+   # (covered facilities, S. 4281 3(g)(9)(B)(iv)) on the share <g>.dom_imp_share of their tools, after dom_imp.stock_q quarters of
+   # stocks, localised over dom_imp.loc_q quarters (needs the rows).
+   dom_tool_parts: none
++  # FIX-100 (DTP_PREREG.md; read only under dom_tool_parts lever): whose cut starts the stock and localisation clock. lever (default): each
++  # lever's own first cut step (an allied lever that starts later gets its full stock period after its own start); scenario (the rule
++  # before): the scenario's cut start for every lever.
++  dom_kit_clock: lever
++  # D335 (DTP_PREREG.md; main's 085): true builds the domestic-etch chuck part esc_d (china.parts; a Japanese chuck in installed domestic
++  # etch tools, on the JP lever). false (default): not built; the upkeep of domestic tools stays outside the model, as before.
++  dom_tool_upkeep: false
+   # The AI subfleet's share already without a lever's service (hill-climb block MT2, review FE7-8). conc (default, the rule since phase 4):
+   # the fleet's share <chain>.pre_cut.<lever> concentrated at the AI fabs by fleet.pre_cut_conc. row (variant pre_cut_ai_row): the AI
+   # subfleet's own row <chain>.pre_cut_ai.<lever> (advanced-node fabs, which the rules in force name), the rest from the fleet's share.
+@@ -904,6 +911,9 @@ variants:
+   service_facility_named: {service_scope: facility_named}
+   no_pre_cut: {china_pre_cut: none}
+   dom_tool_parts: {dom_tool_parts: lever}                # hill-climb MT2 (FE6-2): domestic tools carry the US lever's cut on their imported subsystems (needs the rows)
++  dom_kit_clock_scenario: {dom_tool_parts: lever, dom_kit_clock: scenario}   # FIX-100: the rule before (every lever's clock from the scenario's cut start)
++  dom_tool_upkeep: {dom_tool_upkeep: true}                                     # D335: domestic etch tools' Japanese chucks (upkeep alone)
++  dom_tool_parts_upkeep: {dom_tool_parts: lever, dom_tool_upkeep: true}        # D335: deliveries plus upkeep (the second reported state)
+   pre_cut_ai_row: {pre_cut_ai: row}                      # hill-climb MT2 (FE7-8): the AI subfleet's own pre_cut row (needs <chain>.pre_cut_ai.<lever>)
+   partial_convex: {partial_cut: convex}
+   partial_convex_service: {partial_cut: service}
+@@ -1315,6 +1325,10 @@ china:
+     - {name: esc, group: etch, vintage: W, slot: esc, params: etch.esc, unless: esc_follow_vendors}
+     - {name: esc, group: etch, vintage: W, slot: esc, params: etch.esc, follow_vendors: true, flag: esc_follow_vendors}
+     - {name: rf_gen, group: etch, vintage: W, slot: rf_gen, params: etch.rf_gen}
++    # D335 (DTP_PREREG.md; main's 085): model.dom_tool_upkeep, a Japanese electrostatic chuck in installed domestic etch tools (vintage D), as
++    # litho.dom_jp_part: the share etch.esc_d.fleet_share of domestic etch tools runs a Japanese chuck (life about 2 years, RCN2-011), on the
++    # JP lever; its life, repair, stock and ramp rows are etch.esc's (tied). Off (default): not built.
++    - {name: esc_d, group: etch, vintage: D, slot: esc_d, params: etch.esc_d, fleet_share: etch.esc_d.fleet_share, flag: dom_tool_upkeep}
+     # follow_vendors: the part's lever is its tool vendor's country, so under model.tool_vendors: share_hbm it splits with the group's vendors.
+     - {name: tsv_chamber_kit, group: hbm_tsv, vintage: W, slot: chamber_kit, params: hbm_tsv.chamber_kit, follow_vendors: true}
+     - {name: depo_kit, group: hbm_depo, vintage: W, slot: depo_kit, params: hbm_depo.depo_kit, follow_vendors: true}
+diff --git a/model/bchina.py b/model/bchina.py
+index e6112b3..bb12104 100644
+--- a/model/bchina.py
++++ b/model/bchina.py
+@@ -79,6 +79,7 @@ from .china import (  # noqa: F401
+     combine_rows,
+     covered_share,
+     dom_kit,
++    first_on,
+     dom_pace_on,
+     dom_pace_share,
+     drift_weight,
+@@ -808,6 +809,14 @@ class _Cuts:
+             self._memo[key] = svc_reach.factors(self.p, self.cfg, lever)
+         return self._memo[key]
+ 
++    def floor_on(self, kind, lever):
++        """china.simulate's floor_on: model.imposed_leak_floor (block LU) reaches this kind of this lever."""
++        return f"leak_floor:{lever}" in self.c_A and (kind == "tool" or self.c_A.get(f"leak_floor_cover:{lever}") == "all")
++
++    def floored(self, through, lever, imposed, run):
++        """china.simulate's floored: what gets through is at least the floor row x (1 - run) in the imposed steps."""
++        return np.maximum(through, np.where(imposed, self.val(self.c_A[f"leak_floor:{lever}"]) * (1.0 - run), 0.0))
++
+     def bite(self, kind, lever=None):
+         key = ("bite", kind, lever)
+         if key in self._memo:
+@@ -823,9 +832,22 @@ class _Cuts:
+             since = np.where(r, np.maximum(0, np.cumsum(r, axis=1) - 1), np.maximum(0, np.cumsum(on, axis=1) - 1)) * dt
+             leak = np.where(imp | r, li, lm)
+             how = ally_leak_class(self.cfg, c_A, kind, lever)
++            step = self.cfg["model"].get("leak_runoff", "exponential") == "step"
++
++            def run():      # china.simulate's run: the window's share of the step, or the exponential run-off
++                if step:
++                    dw = c_A[f"leak_window_q:{lever}"] if f"leak_window_q:{lever}" in c_A else c_A.get("leak_window_q")
++                    return np.clip((self.val(dw, np.inf) - since) / dt, 0.0, 1.0)
++                dq = c_A[f"leak_decay_q:{lever}"] if f"leak_decay_q:{lever}" in c_A else c_A.get("leak_decay_q")
++                return np.exp(-since / _max(self.val(dq, 1e9), EPS))
+             if how is not None:     # china.simulate's ally_leak_scope (MT2, FE7-3)
+                 res = (1.0 if how == "none" else self.bite0(kind)) * np.ones((N, T)) * self.relief_of(kind, lever)
+-            elif self.cfg["model"].get("leak_runoff", "exponential") == "step":       # china.simulate's leak_runoff (D-HC-13)
++                if self.floor_on(kind, lever):      # imposed_leak_floor_cover all (block LU): from the lever's start, no window
++                    res = (1 - self.floored(1 - (1.0 if how == "none" else self.bite0(kind)) * np.ones((N, T)), lever, imp | r, 0.0)) * self.relief_of(kind, lever)
++            elif self.floor_on(kind, lever):        # model.imposed_leak_floor (block LU)
++                ru = run()
++                res = (1 - self.floored(leak * ru, lever, imp | r, ru)) * self.relief_of(kind, lever)
++            elif step:       # china.simulate's leak_runoff (D-HC-13)
+                 dw = c_A[f"leak_window_q:{lever}"] if f"leak_window_q:{lever}" in c_A else c_A.get("leak_window_q")   # None: no run-off
+                 res = (1 - leak * np.clip((self.val(dw, np.inf) - since) / dt, 0.0, 1.0)) * self.relief_of(kind, lever)
+             else:
+@@ -1043,7 +1065,8 @@ def _groups(p, cfg, grid, X, c_A, N, memo=None):
+             a_tool = _where(bricked, _min(1.0, a_tool * teardown[1]), a_tool)
+             d_tool = _where(bricked, _max(0.0, d_tool - teardown[2]), d_tool)
+         deliveries = a0 + a_tool * _lagged(np.maximum(lost, 0.0), _isteps(grid, d_tool), N, T)
+-        deliveries = deliveries * dom_kit(p, cfg, g, lambda L: cut(L, f"part:dom_{name}", "part"), np.arange(T) * grid.dt_q, np.asarray(first) * grid.dt_q)   # china's dom_tool_parts (MT2)  # noqa: B023
++        deliveries = deliveries * dom_kit(p, cfg, g, lambda L: cut(L, f"part:dom_{name}", "part"), np.arange(T) * grid.dt_q, np.asarray(first) * grid.dt_q,
++                                          lambda L: first_on(X.win(L), grid.dt_q))   # china's dom_tool_parts (MT2); FIX-100: each lever's own start  # noqa: B023
+         fade = np.ones(T)
+         covered = service_cover(p, cfg, g, gc)          # china._groups (service_scope)
+ 
+diff --git a/model/cert.py b/model/cert.py
+index 728ca92..2faafdc 100644
+--- a/model/cert.py
++++ b/model/cert.py
+@@ -44,6 +44,23 @@ a mirror scenario with Japan's lever on and no JPX key of its own gets JPX with
+ Japan's certification route, timing, leakage, folds and easing. companion (variant resist_companion, the rule before): resist only in
+ the companion scenarios that set JPX themselves.
+ 
++model.leak_rows (block LU, notes 023/024; Quinn's request): value (default) or units, the basis on which the rows read from the Dutch
++1980i licensing record (China-reported Dutch-origin lithography imports after the licence requirement of 7 Sep 2024) are set. units
++reads <row>.leak_units in place of each such row: C-A's own NL row (ally.leakage_ca.NL, which KR and SG follow) and the C-B floor
++row below. Japan's C-A row is not from that record and is read as it is.
++
++model.imposed_leak_floor (block LU, notes 024 and 073; the review's ADJ-06, imposed_leak_floor): off (default) or on. on: on the C-B
++route (imposed:L set by this switch), the case where the ally licenses case by case under the US-required rule, as the Netherlands has
++licensed the 1980i since September 2024: once the grandfather window has run off, the share of the lever's cut that still reaches
++China does not fall below the lever's floor row (china.simulate's floored: at least floor x (1 - the window's share of the step), in
++the imposed steps; inside the window the imposed leak governs as before). Rows (FLOOR_ROWS): NL ally.leak_floor_cb.NL (the 1980i
++record), JP ally.leak_floor_cb.JP (Japan's own record, as ally.leakage_ca.JP), KR and SG a copy of NL's (as CA_LEAK). JPX (resist)
++gets no floor: under ally_leak_scope part it is a part and takes the class row. imposed_leak_floor_scope: all (default) every lever
++above, NL the Dutch lever only. imposed_leak_floor_cover: tools (default), the floor reaches tool deliveries only (parts and servicing
++keep their class rows under ally_leak_scope part); all, parts and servicing too, floored from the lever's start (they have no window
++under that scope): Dutch-style licensing of everything (B17-031-g1), the C-B analogue of C-A's own row. off: no key is set, so every
++number is as before.
++
+ `allied_layer(cfg, ally, c_A)` is the interface the servicing reach (block SVC) reads to pick its allied-tool column.
+ """
+ from __future__ import annotations
+@@ -63,6 +80,9 @@ RULE_Q_TEXT = {"SA6691": {"C-B-fast": "cert.rule_q.fast.SA6691", "C-B-partial":
+ APA_TEXT = {"SA6691": "t.apa_overlay.SA6691"}
+ CA_LEAK = {"NL": "ally.leakage_ca.NL", "JP": "ally.leakage_ca.JP", "KR": "ally.leakage_ca.NL", "SG": "ally.leakage_ca.NL",
+            "JPX": "ally.leakage_ca.JP"}   # C-A own
++FLOOR_ROWS = {"NL": "ally.leak_floor_cb.NL", "JP": "ally.leak_floor_cb.JP", "KR": "ally.leak_floor_cb.NL",
++              "SG": "ally.leak_floor_cb.NL"}     # model.imposed_leak_floor (block LU): KR and SG copy NL's row, as CA_LEAK does
++UNITS_ROWS = ("ally.leakage_ca.NL", "ally.leak_floor_cb.NL")   # model.leak_rows units: the 1980i record's rows, read as <row>.leak_units
+ LAYER = {"C-A": "C-A", "C-B-fast": "C-B", "C-B-slow": "C-B", "C-B-partial": "C-B", "C-none": "C-none", LEGACY: LEGACY}
+ 
+ 
+@@ -118,6 +138,46 @@ def ca_layer(cfg) -> str:
+     return s
+ 
+ 
++def leak_rows(cfg) -> str:
++    """model.leak_rows: value (default) or units (block LU)."""
++    s = cfg["model"].get("leak_rows", "value")
++    if s not in ("value", "units"):
++        raise ValueError(f"model.leak_rows: unknown setting {s!r} (value or units)")
++    return s
++
++
++def row_of(cfg, row: str) -> str:
++    """A row as model.leak_rows reads it: <row>.leak_units under units for the rows set on the 1980i record, else the row."""
++    return f"{row}.leak_units" if row in UNITS_ROWS and leak_rows(cfg) == "units" else row
++
++
++def floor_setting(cfg) -> str:
++    """model.imposed_leak_floor as a string (YAML reads a bare off / on as a boolean)."""
++    s = cfg["model"].get("imposed_leak_floor", "off")
++    return ("on" if s else "off") if isinstance(s, bool) else s
++
++
++def leak_floor(cfg, lever) -> str | None:
++    """model.imposed_leak_floor (block LU): the floor row a C-B lever reads, or None (off, outside the scope, or no row: JPX)."""
++    s = floor_setting(cfg)
++    if s not in ("off", "on"):
++        raise ValueError(f"model.imposed_leak_floor: unknown setting {s!r} (off or on)")
++    scope = cfg["model"].get("imposed_leak_floor_scope", "all")
++    if scope not in ("all", "NL"):
++        raise ValueError(f"model.imposed_leak_floor_scope: unknown setting {scope!r} (all or NL)")
++    if s == "off" or lever not in FLOOR_ROWS or (scope == "NL" and lever != "NL"):
++        return None
++    return row_of(cfg, FLOOR_ROWS[lever])
++
++
++def floor_cover(cfg) -> str:
++    """model.imposed_leak_floor_cover: tools (default) or all (block LU)."""
++    s = cfg["model"].get("imposed_leak_floor_cover", "tools")
++    if s not in ("tools", "all"):
++        raise ValueError(f"model.imposed_leak_floor_cover: unknown setting {s!r} (tools or all)")
++    return s
++
++
+ def _switched(c_A, lever):
+     fixed = [x for x in str(c_A.get("cert_fixed", "")).split(",") if x]
+     return bool(c_A.get(lever)) and f"leak:{lever}" in c_A and not c_A.get(f"imposed:{lever}") and lever not in fixed
+@@ -171,7 +231,7 @@ def apply(c_A, cfg):
+             for k in (f"reimpose_q:{L}", f"reimpose_u:{L}", f"reimpose_prob:{L}"):
+                 out.pop(k, None)
+             if ca_layer(cfg) == "own":      # case-by-case licensing kept: C-A's own leakage, no run-off
+-                out[f"leak:{L}"] = CA_LEAK[L]
++                out[f"leak:{L}"] = row_of(cfg, CA_LEAK[L])
+                 out[f"leak_decay_q:{L}"] = None
+                 out[f"leak_window_q:{L}"] = None     # model.leak_runoff step (hill-climb D-HC-13): no window either
+         if s == "C-none":
+@@ -179,6 +239,10 @@ def apply(c_A, cfg):
+         elif s != "C-A":
+             out[f"imposed:{L}"] = True
+             out[f"lag:{L}"] = rule_rows(cfg, s)
++            if leak_floor(cfg, L) is not None:      # model.imposed_leak_floor on (block LU): case-by-case licensing after the window
++                out[f"leak_floor:{L}"] = leak_floor(cfg, L)
++                if floor_cover(cfg) == "all":
++                    out[f"leak_floor_cover:{L}"] = "all"
+             if s == "C-B-partial" and f"ease_q:{L}" not in out:
+                 out[f"ease_q:{L}"] = f"{rule_rows(cfg, s)}+cert.modify_q"
+                 out[f"ease_goods:{L}"] = "cert.modify_relief"
+diff --git a/model/china.py b/model/china.py
+index e9781c2..a6c731f 100644
+--- a/model/china.py
++++ b/model/china.py
+@@ -542,28 +542,47 @@ def pre_cut_ai(p, cfg, chain, lever, conc_value):
+ DOM_KIT_LEVERS = ("US", "JP", "NL", "KR")
+ 
+ 
+-def dom_kit(p, cfg, g, cut_part, quarters, first_q):
++def dom_kit(p, cfg, g, cut_part, quarters, first_q, lever_start=None):
+     """model.dom_tool_parts (hill-climb block MT2, review FE6-2/9): the share of a group's domestic tool deliveries that the cuts on the
+     domestic toolmakers' own imported subsystems leave. Chinese toolmakers are covered facilities under S. 4281 3(g)(9)(B)(iv), so
+     each lever's part cut reaches them (cut_part(lever): its part cut by step, leakage included). The makers' filings (CN2:
+-    RCN2-018 to -026, RET-008): RF power and plasma sources 88-100% US, gate valves and robots mostly Japanese, MFCs US/JP.
+-    lever: the product over levers L with a row <g>.dom_imp.<L> of 1 - <g>.dom_imp.<L> x cut_part(L) x w(t) (a tool needs every
+-    critical subsystem), where w is 0 while the makers' stocks last (dom_imp.stock_q quarters since the cut) and then falls
++    RCN2-018 to -026, RET-008) name US RF power and plasma sources (pre-2022 data), Japanese gate valves and robots, US/JP MFCs.
++    lever: the product over levers L with a row <g>.dom_imp.<L> of 1 - <g>.dom_imp.<L> x cut_part(L) x w_L(t) (a tool needs every
++    critical subsystem), where w_L is 0 while the makers' stocks last (dom_imp.stock_q quarters since the lever's cut) and then falls
+     linearly to 0 over dom_imp.loc_q quarters as they localise or reroute. none (default, the rule before): 1, domestic deliveries
+-    untouched by the bill; a group with no row: 1. Works on one draw (floats) or a batch (rows (N,), first_q (N, 1))."""
++    untouched by the bill; a group with no row: 1. Works on one draw (floats) or a batch (rows (N,), first_q (N, 1)).
++    model.dom_kit_clock (FIX-100, DTP_PREREG.md; read only under dom_tool_parts lever): lever (default), each lever's clock starts at
++    that lever's own first cut step, lever_start(L) in quarters (the first step its window win(L) is on; +inf where it never is),
++    so an allied lever that starts later gets its full stock period after its own start; scenario (the rule before), every lever's
++    clock starts at the scenario's cut start first_q."""
+     rows = [L for L in DOM_KIT_LEVERS if f"{g}.dom_imp.{L}" in p]
+     if cfg["model"].get("dom_tool_parts", "none") != "lever" or not rows:
+         return 1.0
++    clock = cfg["model"].get("dom_kit_clock", "lever")
++    if clock not in ("lever", "scenario"):
++        raise ValueError(f"model.dom_kit_clock: unknown setting {clock!r} (lever or scenario)")
+     col = lambda v: np.asarray(v, dtype=float).reshape(-1, 1) if np.ndim(v) == 1 else v
+-    since = np.asarray(quarters) - col(first_q)
+     sq, lq = col(p["dom_imp.stock_q"]), col(p["dom_imp.loc_q"])
+-    w = (since >= sq) * np.clip(1.0 - (since - sq) / np.maximum(lq, EPS), 0.0, 1.0)
++    clock_of = lambda start: (lambda since: (since >= sq) * np.clip(1.0 - (since - sq) / np.maximum(lq, EPS), 0.0, 1.0))(
++        np.asarray(quarters) - col(start))
++    w0 = None
+     out = 1.0
+     for L in rows:
++        if clock == "scenario" or lever_start is None:
++            w = w0 = clock_of(first_q) if w0 is None else w0
++        else:
++            w = clock_of(lever_start(L))
+         out = out * (1.0 - col(p[f"{g}.dom_imp.{L}"]) * cut_part(L) * w)
+     return out
+ 
+ 
++def first_on(on, dt_q):
++    """FIX-100: the first step at which a boolean window is on, in quarters (+inf where it never is); one draw (T,) or a batch (N, T)."""
++    on = np.asarray(on, dtype=bool)
++    i = np.argmax(on, axis=-1).astype(float)
++    return np.where(on.any(axis=-1), i * dt_q, np.inf)
++
++
+ LN2 = math.log(2.0)
+ 
+ 
+@@ -843,7 +862,7 @@ def surge_at(lost, first, p, cfg, grid):
+     return at, p["t.us_rule"] + (at - first) * grid.dt_q
+ 
+ 
+-def _groups(p, cfg, grid, cut, new=lambda chain, lever, kind: 1.0, c_A=None, first=0):
++def _groups(p, cfg, grid, cut, new=lambda chain, lever, kind: 1.0, c_A=None, first=0, lever_start=None):
+     """Per-group constants and tool flows. `cut(lever)` is the cut fraction by step; `new` is the share of it not already
+     in force (china_pre_cut)."""
+     quarters = np.arange(grid.n) * grid.dt_q
+@@ -944,7 +963,7 @@ def _groups(p, cfg, grid, cut, new=lambda chain, lever, kind: 1.0, c_A=None, fir
+         if teardown:
+             a_tool, d_tool = min(1.0, a_tool * teardown[0]), max(0.0, d_tool - teardown[1])
+         deliveries = a0 + a_tool * lagged(np.maximum(lost, 0.0), grid.steps(d_tool))
+-        deliveries = deliveries * dom_kit(p, cfg, g, lambda L: cut(L, f"part:dom_{name}", "part"), quarters, first * grid.dt_q)  # noqa: B023
++        deliveries = deliveries * dom_kit(p, cfg, g, lambda L: cut(L, f"part:dom_{name}", "part"), quarters, first * grid.dt_q, lever_start)  # noqa: B023
+         # foreign_fix (flag, phase 4): the import-year profile of the Chinese-owned fleet (<vintage>_cn rows), in place of customs
+         # weights that include the foreign-owned fabs, which S. 4281 exempts and litho.N_W0 already leaves out.
+         vint = gc["vintage"] + ("_cn" if cfg["model"].get("foreign_fix") and any(k.startswith(f"{gc['vintage']}_cn.vintage.") for k in p) else "")
+@@ -1553,6 +1572,15 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
+         if lever not in reach_f:
+             reach_f[lever] = svc_reach.factors(p, cfg, lever)
+         return reach_f[lever]
++    def floor_on(kind, lever):
++        # model.imposed_leak_floor (block LU; model/cert.py): whether the lever carries a floor that reaches this kind (tools always;
++        # parts and servicing too under imposed_leak_floor_cover all). No key (the default): never.
++        return f"leak_floor:{lever}" in c_A and (kind == "tool" or c_A.get(f"leak_floor_cover:{lever}") == "all")
++    def floored(through, lever, imposed, run):
++        # the floor phases in as the start leakage runs off (run: the grandfather window's share of the step, or the exponential
++        # run-off): what still gets through is at least the floor row x (1 - run), in the imposed steps; inside the window the
++        # imposed leak governs as before.
++        return np.maximum(through, np.where(imposed, val(c_A[f"leak_floor:{lever}"]) * (1.0 - run), 0.0))
+     def bite(kind, lever=None):
+         if f"leak:{lever}" in c_A:
+             # Phase 5 (A5): imposed controls are a leakage too, drawn higher: leak + leak_extra x (1 - leak), with the same run-off.
+@@ -1572,12 +1600,26 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
+             # leak_window_q:<lever> / leak_decay_q:<lever> (hill-climb D-HC-02, model/cert.py: C-A's own rows) in place of the
+             # scenario's leak_window_q / leak_decay_q; None (or no key): no run-off
+             how = ally_leak_class(cfg, c_A, kind, lever)
++            step = cfg["model"].get("leak_runoff", "exponential") == "step"
++            def run():          # the share of the start leakage still running: the window's share of the step, or exp(-t / decay)
++                if step:
++                    dw = c_A[f"leak_window_q:{lever}"] if f"leak_window_q:{lever}" in c_A else c_A.get("leak_window_q")
++                    return np.clip((val(dw, np.inf) - since) / dt, 0.0, 1.0)
++                dq = c_A[f"leak_decay_q:{lever}"] if f"leak_decay_q:{lever}" in c_A else c_A.get("leak_decay_q")
++                return np.exp(-since / max(val(dq, 1e9), EPS))
+             if how is not None:
+                 # ally_leak_scope (hill-climb MT2, FE7-3): the lever's leak row and its window are a tool-delivery episode (the 2023
+                 # Dutch grandfather window). service: servicing bites in full from the lever's start; class: parts and servicing at
+                 # the US lever's class rows (bite0 under leak_scope class). The 3(c)(3) or own-law reach factor below, as before.
+                 res = (1.0 if how == "none" else bite0(kind)) * np.ones(T) * relief_of(kind, lever)
+-            elif cfg["model"].get("leak_runoff", "exponential") == "step":
++                if floor_on(kind, lever):
++                    # imposed_leak_floor_cover all (block LU): parts and servicing licensed case by case as well, floored from the
++                    # lever's start (they have no grandfather window under this scope), as C-A's own row covers goods and servicing
++                    res = (1 - floored(1 - (1.0 if how == "none" else bite0(kind)) * np.ones(T), lever, imp | r, 0.0)) * relief_of(kind, lever)
++            elif floor_on(kind, lever):
++                ru = run()
++                res = (1 - floored(leak * ru, lever, imp | r, ru)) * relief_of(kind, lever)
++            elif step:
+                 dw = c_A[f"leak_window_q:{lever}"] if f"leak_window_q:{lever}" in c_A else c_A.get("leak_window_q")
+                 res = (1 - leak * np.clip((val(dw, np.inf) - since) / dt, 0.0, 1.0)) * relief_of(kind, lever)
+             else:
+@@ -1632,7 +1674,7 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
+     pre_kinds = {"none": (), "service": ("service",), "installed": ("service", "part"),
+                  "all": ("service", "part", "tool")}[cfg["model"].get("china_pre_cut", "none")]
+     new = lambda chain, lever, kind: 1.0 - p.get(f"{chain}.pre_cut.{lever}", 0.0) if kind in pre_kinds else 1.0
+-    groups = _groups(p, cfg, grid, cut, new, c_A, first)
++    groups = _groups(p, cfg, grid, cut, new, c_A, first, lambda L: float(first_on(win(L), grid.dt_q)))   # FIX-100: each lever's own start
+     parts = _parts(p, cfg, grid, groups, cut, base, new, first)
+     # fleet_split (flag, phase 4): AI chips come from the AI subfleet, not the whole fleet. Parts, failures and tool counts are still
+     # tracked for the whole fleet (one pool); what a scenario decides is who bears a shortfall. At the even spread (policy none)
+diff --git a/model/core.py b/model/core.py
+index 2998cd1..83d68f4 100644
+--- a/model/core.py
++++ b/model/core.py
+@@ -326,6 +326,11 @@ def _tc_groups(cfg):
+     return groups
+ 
+ 
++# D335 (model.dom_tool_upkeep): the rows of the domestic-etch chuck part copied from (and tied to) the Western chuck's
++ESC_D_COPIED = ("k", "mean_yr", "r", "omega_q", "pi", "cover_scale", "dom_share0", "dom_share_end", "dom_start_yr", "dom_end_yr", "alpha",
++                "delta_q", "r_keep")
++
++
+ def tied_rows(cfg):
+     """{row: anchor}: rows drawn comonotonic with an anchor row (`sample`'s `tied`). FIX-051 (hill-climb block FX1; AR.md M1): under
+     model.tc_depth_draw comonotonic (the default) the truce collapse's group depth rows (configs/toy.yaml tc_depth_groups.groups,
+@@ -344,6 +349,15 @@ def tied_rows(cfg):
+     # quantile (one uniform, comonotone), so a narrower list never names more in any draw (its range lies below: 0.3 | 0.5 | 0.7 against
+     # 0.6 | 0.8 | 0.95)
+     twins["west.named_share.narrow"] = "west.named_share"
++    # block LU (model/cert.py, model.leak_rows): each .leak_units twin shares its value row's quantile (one uniform, comonotone), so the
++    # variant's per-draw differences are at a common quantile and the units row never exceeds the value row where its range lies below
++    twins["ally.leakage_ca.NL.leak_units"] = "ally.leakage_ca.NL"
++    twins["ally.leak_floor_cb.NL.leak_units"] = "ally.leak_floor_cb.NL"
++    # D335 (DTP_PREREG.md; model.dom_tool_upkeep): the domestic-etch chuck (etch.esc_d) is the same physical part as the Western tools'
++    # chuck, so its life, repair, stock and domestic-ramp rows share etch.esc's quantile draw for draw; its fleet share (Japanese
++    # chucks in domestic etch tools) shares etch.dom_imp.JP's (the same fact read on deliveries: the two channels agree per draw)
++    twins |= {f"etch.esc_d.{k}": f"etch.esc.{k}" for k in ESC_D_COPIED}
++    twins["etch.esc_d.fleet_share"] = "etch.dom_imp.JP"
+     g = cfg.get("tc_depth_groups")
+     if not g or (cfg.get("model") or {}).get("tc_depth_draw", "fold") != "comonotonic":
+         return twins
+@@ -1223,6 +1237,25 @@ def unread_rows(cfg: dict, params: Iterable[str]) -> dict[str, str]:
+         out["ally.leakage.decay_q"] = "model.leak_runoff: step reads ally.leakage.window_q (the grandfather window) in its place"
+     else:
+         out["ally.leakage.window_q"] = "model.leak_runoff: exponential reads ally.leakage.decay_q"
++    # block LU (model/cert.py): the 1980i record's rows on the value basis (default) or as <row>.leak_units under model.leak_rows units;
++    # the C-B floor rows are read only under model.imposed_leak_floor on (NL's and its twin; JP's only under scope all)
++    units = m.get("leak_rows", "value") == "units"
++    floor = m.get("imposed_leak_floor", "off") not in ("off", False)
++    for row in ("ally.leakage_ca.NL", "ally.leak_floor_cb.NL"):
++        if units:
++            out[row] = f"model.leak_rows: units reads {row}.leak_units in its place"
++        else:
++            out[f"{row}.leak_units"] = f"model.leak_rows: value reads {row} (the value basis of the 1980i record)"
++    if not floor:
++        for row in ("ally.leak_floor_cb.NL", "ally.leak_floor_cb.NL.leak_units", "ally.leak_floor_cb.JP"):
++            out[row] = "model.imposed_leak_floor: off sets no floor after the window on the C-B route"
++    elif m.get("imposed_leak_floor_scope", "all") == "NL":
++        out["ally.leak_floor_cb.JP"] = "model.imposed_leak_floor_scope: NL floors the Dutch lever only"
++    # D335 (DTP_PREREG.md): the domestic-etch chuck part's rows are read only under model.dom_tool_upkeep (the part's flag)
++    if not m.get("dom_tool_upkeep", False):
++        for p in params:
++            if p.startswith("etch.esc_d."):
++                out[p] = "model.dom_tool_upkeep: false builds no domestic-etch chuck part (china.parts esc_d, flag dom_tool_upkeep)"
+     # FIX-085 (review ADJ-52): sorted by row name; `params` is a set, so the insertion order above follows the hash seed
+     return {k: out[k] for k in sorted(out) if k in params}
+ 
+diff --git a/model/sides.py b/model/sides.py
+index 86b2bb3..9be154e 100644
+--- a/model/sides.py
++++ b/model/sides.py
+@@ -46,7 +46,7 @@ CHINA_ONLY = (
+     "china_pre_cut", "chip_growth_cut", "chip_imports", "compliant", "compliant_stock0", "consumable_cover", "coupling", "curve_ai", "curve_hbm", "curve_rest", "demand_response", "drift_combine", "drift_corr",
+     "eta_mode", "fleet_split", "foreign_fix", "front_end_split", "fu_threshold", "growth_basis", "growth_phase", "hbm_backend_pre_cut", "hbm_beta", "hbm_headroom", "hbm_import_pace",
+     "hbm_kr_sg", "hbm_vendors", "idle_kinds", "idle_pool", "idle_tools", "import_cut", "import_qual", "import_qual_scope", "import_rate",
+-    "import_shape", "imposed_service_row", "japan_items", "kappa_mode", "kr_sg_scenarios", "late_cert", "leak_runoff", "leak_scope", "leaky_cuts", "licensed_cap",
++    "import_shape", "imposed_leak_floor", "imposed_leak_floor_cover", "imposed_leak_floor_scope", "imposed_service_row", "japan_items", "kappa_mode", "kr_sg_scenarios", "late_cert", "leak_rows", "leak_runoff", "leak_scope", "leaky_cuts", "licensed_cap",
+     "licensed_cap_rise", "licensed_lift", "licensed_state", "litho_uptime_floor", "measures", "mem_basis", "mem_value", "memory_tiers", "near_need", "near_split", "nonfab", "nonfab_growth", "overlay_mode",
+     "power_stock", "process_node_x", "pullforward", "realloc_hbm_yield", "rent_fu_bound", "rented_rule", "rented_runoff", "rented_termination", "rented_wind_shape", "repair_mode", "resist",
+     "resist_reach", "response_cap", "rest_headroom", "retire_mode", "rf_ramp", "scanner_table", "service_fade", "service_local", "service_mode", "service_reach",
+diff --git a/tests/test_dom_kit_clock.py b/tests/test_dom_kit_clock.py
+new file mode 100644
+index 0000000..fa8156f
+--- /dev/null
++++ b/tests/test_dom_kit_clock.py
+@@ -0,0 +1,122 @@
++"""FIX-100 (DTP_PREREG.md; main's 085; DTP_VERIFY sec. 4): under model.dom_tool_parts lever each lever's stock and localisation clock
++starts at that lever's own first cut step (model.dom_kit_clock lever, default), not the scenario's cut start (scenario, the rule
++before). Bars: a constructed JP lever starting later gets its full stock period after its own start (checked to the step, against the
++rule before); with dom_tool_parts none the clock setting reads nothing; the US lever (no lag) is unchanged; batch equals per draw."""
++import copy
++from pathlib import Path
++
++import numpy as np
++import pandas as pd
++import pytest
++import yaml
++
++from model import batch, phase2
++from model.china import dom_kit, first_on
++from model.core import PARAM_COLUMNS, apply_overrides, load_params, make_grid, sample, sampling_args
++from model.scenarios import variant_cfg
++
++ROOT = Path(__file__).resolve().parents[1]
++# the DTP rows (evidence/provenance/hillclimb/rederive/DTP/harvest_dtp.csv), added where params/ lacks them
++DTP = {"etch.dom_imp.US": ("0", "0.1", "0.35"), "etch.dom_imp.JP": ("0.1", "0.5", "0.9"), "hbm_tsv.dom_imp.US": ("0", "0.05", "0.25"),
++       "hbm_tsv.dom_imp.JP": ("0.1", "0.5", "0.9"), "hbm_depo.dom_imp.US": ("0", "0.05", "0.25"), "hbm_depo.dom_imp.JP": ("0.1", "0.5", "0.9"),
++       "hbm_bond.dom_imp.US": ("0", "0.05", "0.25"), "hbm_bond.dom_imp.JP": ("0", "0.3", "0.8"), "hbm_thin.dom_imp.US": ("0", "0.02", "0.15"),
++       "hbm_thin.dom_imp.JP": ("0.05", "0.25", "0.6"), "hbm_metro.dom_imp.US": ("0", "0.02", "0.15"), "hbm_metro.dom_imp.JP": ("0", "0.2", "0.6"),
++       "track.dom_imp.US": ("0", "0.02", "0.15"), "track.dom_imp.JP": ("0.05", "0.25", "0.6"), "litho.dom_imp.US": ("0", "0.02", "0.15"),
++       "litho.dom_imp.JP": ("0", "0.5", "1"), "dom_imp.stock_q": ("1.0", "2.0", "4.0"), "dom_imp.loc_q": ("2", "8", "20")}
++
++
++def with_rows(table, rows=DTP, hold=None):
++    new = [dict(param=k, block="dom_tool_parts", value_low=v[0], value_central=v[1], value_high=v[2], unit="share", placeholder="y",
++                ledger_id="", note="") for k, v in rows.items() if k not in table.index]
++    t = pd.concat([table, pd.DataFrame(new, columns=PARAM_COLUMNS).set_index("param")]) if new else table
++    return apply_overrides(t, hold) if hold else t
++
++
++def _cfg(**m):
++    return {"model": {"dom_tool_parts": "lever", **m}}
++
++
++def test_first_on():
++    assert first_on(np.array([0, 0, 1, 1, 0], bool), 1.0) == 2.0
++    assert first_on(np.zeros(4, bool), 1.0) == np.inf
++    assert np.array_equal(first_on(np.array([[0, 1, 1], [0, 0, 0], [1, 1, 1]], bool), 0.5), [0.5, np.inf, 0.0])
++
++
++def test_jp_lever_full_stock_after_its_own_start():
++    """bar 3: lag:JP 4 quarters, stock_q 2, loc_q 8, only a JP row of 1, JP's part cut 1 from its own start (first + 4)."""
++    q = np.arange(24.0)
++    first = 2.0
++    p = {"g.dom_imp.JP": 1.0, "dom_imp.stock_q": 2.0, "dom_imp.loc_q": 8.0}
++    cut = lambda L: (q >= first + 4).astype(float)
++    new = dom_kit(p, _cfg(), "g", cut, q, first, lambda L: first + 4)
++    old = dom_kit(p, _cfg(dom_kit_clock="scenario"), "g", cut, q, first, lambda L: first + 4)
++    assert (new[q <= first + 4 + 2 - 1] == 1.0).all()            # stocks last 2 quarters after JP's own start
++    assert new[q == first + 6][0] == 0.0
++    assert np.allclose(new[(q >= first + 6) & (q <= first + 14)], np.arange(9) / 8)     # linear back to 1 over loc_q
++    assert (new[q >= first + 14] == 1.0).all()
++    # the rule before: the clock ran from the scenario's start, so JP's cut met no stock at all and was already localising
++    assert old[q == first + 4][0] == pytest.approx(1 - 0.75) and old[q == first + 2][0] == 1.0     # cut 0 before JP's start
++    assert (old[q >= first + 10] == 1.0).all()
++
++
++def test_never_on_lever_and_missing_start():
++    q = np.arange(10.0)
++    p = {"g.dom_imp.JP": 1.0, "dom_imp.stock_q": 0.0, "dom_imp.loc_q": 4.0}
++    assert np.array_equal(dom_kit(p, _cfg(), "g", lambda L: np.zeros(10), q, 2.0, lambda L: np.inf), np.ones(10))
++    # no lever_start given (a caller of the rule before): the scenario clock
++    a = dom_kit(p, _cfg(), "g", lambda L: np.ones(10), q, 2.0)
++    b = dom_kit(p, _cfg(dom_kit_clock="scenario"), "g", lambda L: np.ones(10), q, 2.0, lambda L: 5.0)
++    assert np.array_equal(a, b)
++    with pytest.raises(ValueError):
++        dom_kit(p, _cfg(dom_kit_clock="sometimes"), "g", lambda L: np.ones(10), q, 2.0)
++
++
++def _setup():
++    cfg = variant_cfg(yaml.safe_load(open(ROOT / "configs" / "toy.yaml")), "default")
++    table0 = apply_overrides(load_params(ROOT / cfg["params_dir"]), cfg.get("overrides"))
++    return cfg, table0, make_grid(cfg["horizon"])
++
++
++def _run(table, cfg, grid, extra, draws=8):
++    c = copy.deepcopy(cfg)
++    c["model"].update(cfg["variants"]["ndaa_text_measures"], measures=[], **extra)
++    pc = dict(c["phase6"]); pc["report"] = {"gap": [["M", "R0"], ["M-mix", "R0"], ["M-full", "R0"]]}
++    c = dict(c, phase2=pc, stochastic=dict(c["stochastic"], draws=draws))
++    _, _, stack, _ = phase2.ensemble(table, c, grid)
++    return {k: v["delay_china_installed"] for k, v in stack.items()}
++
++
++@pytest.mark.slow
++def test_clock_reads_nothing_when_off_and_us_unchanged():
++    cfg, table0, grid = _setup()
++    table = with_rows(table0)
++    a = _run(table, cfg, grid, {"dom_kit_clock": "lever"})          # dom_tool_parts none: the clock is never read
++    b = _run(table, cfg, grid, {"dom_kit_clock": "scenario"})
++    base = _run(table0, cfg, grid, {})
++    for k in a:
++        assert np.array_equal(a[k], b[k]) and np.array_equal(a[k], base[k]), k
++    us = with_rows(table0, hold={k: 0.0 for k in DTP if k.endswith(".JP")})     # only the US rows: no lag:US on the article basis
++    for s in ({}, {"cert_scenario": {"NL": "C-B-slow", "JP": "C-B-slow", "rest": "as_NL"}}):
++        x = _run(us, cfg, grid, {"dom_tool_parts": "lever", **s})
++        y = _run(us, cfg, grid, {"dom_tool_parts": "lever", "dom_kit_clock": "scenario", **s})
++        for k in x:
++            assert np.array_equal(x[k], y[k]), (k, s)
++
++
++@pytest.mark.parametrize("extra", [{}, {"cert_scenario": {"NL": "C-B-slow", "JP": "C-B-slow", "rest": "as_NL"}},
++                                   {"cert_scenario": {"NL": "C-B-partial", "JP": "C-B-partial", "rest": "as_NL"}},
++                                   {"cert_scenario": {"NL": "C-A", "JP": "C-A", "rest": "as_NL"}, "ca_layer": "own"},
++                                   {"leak_runoff": "exponential"}, {"dom_kit_clock": "scenario"}])
++def test_batch_equals_per_draw(extra):
++    """bar 4: bchina against china, bit for bit, with dom_tool_parts lever and the DTP rows (test_batch_china's _check)."""
++    from tests.test_batch_china import _check
++    cfg, table0, grid = _setup()
++    table = with_rows(table0)
++    c = copy.deepcopy(cfg)
++    c["model"].update(cfg["variants"]["ndaa_text_measures"], measures=[], dom_tool_parts="lever", **extra)
++    c["phase2"] = c["phase6"]
++    names, X = sample(table, 4, 17, *sampling_args(c))
++    P = batch.values_batch(table, names, X)
++    scen = ["M", "M-mix", "M-execlate"]
++    bad = _check(c, grid, P, scen)
++    assert not bad, "\n".join(bad[:20])
+diff --git a/tests/test_dom_tool_upkeep.py b/tests/test_dom_tool_upkeep.py
+new file mode 100644
+index 0000000..4d63a03
+--- /dev/null
++++ b/tests/test_dom_tool_upkeep.py
+@@ -0,0 +1,95 @@
++"""D335 (DTP_PREREG.md; main's 085; DTP_VERIFY sec. 5): model.dom_tool_upkeep builds esc_d, a Japanese electrostatic chuck in installed
++domestic etch tools (vintage D, lever JP), as litho.dom_jp_part. Bars: off reads nothing (the part is not built and its rows are
++unread); with its fleet share at 0 it equals off; with the JP lever off (C-none) it equals off; it never adds compute; batch equals
++per draw; the litho D parts are untouched; its copied rows are drawn at etch.esc's quantile."""
++import copy
++from pathlib import Path
++
++import numpy as np
++import pandas as pd
++import pytest
++import yaml
++
++from model import batch, phase2
++from model.china import part_specs
++from model.core import ESC_D_COPIED, PARAM_COLUMNS, apply_overrides, load_params, make_grid, sample, sampling_args, tied_rows, unread_rows
++from model.scenarios import variant_cfg
++from tests.test_dom_kit_clock import DTP, with_rows
++
++ROOT = Path(__file__).resolve().parents[1]
++
++
++def upkeep_rows(table):
++    rows = {"etch.esc_d.fleet_share": ("0.1", "0.4", "0.8"), "etch.esc_d.lever": ("", "JP", ""), "etch.esc_d.n": ("", "1", "")}
++    for k in ESC_D_COPIED:
++        r = table.loc[f"etch.esc.{k}"]
++        rows[f"etch.esc_d.{k}"] = (r.value_low, r.value_central, r.value_high)
++    return rows
++
++
++def _setup():
++    cfg = variant_cfg(yaml.safe_load(open(ROOT / "configs" / "toy.yaml")), "default")
++    table0 = apply_overrides(load_params(ROOT / cfg["params_dir"]), cfg.get("overrides"))
++    table = with_rows(with_rows(table0), upkeep_rows(table0))
++    return cfg, table0, table, make_grid(cfg["horizon"])
++
++
++def _run(table, cfg, grid, extra, draws=8, pairs=(("M", "R0"), ("M-mix", "R0"))):
++    c = copy.deepcopy(cfg)
++    c["model"].update(cfg["variants"]["ndaa_text_measures"], measures=[], **extra)
++    pc = dict(c["phase6"]); pc["report"] = {"gap": [list(p) for p in pairs]}
++    c = dict(c, phase2=pc, stochastic=dict(c["stochastic"], draws=draws))
++    _, _, stack, _ = phase2.ensemble(table, c, grid)
++    return {k: v["delay_china_installed"] for k, v in stack.items()}
++
++
++def test_part_built_only_under_the_flag_and_litho_untouched():
++    cfg, _, table, _ = _setup()
++    p = {k: 0.5 for k in table.index}
++    off = [s["name"] for s in part_specs(p, cfg)]
++    on = [s["name"] for s in part_specs(p, dict(cfg, model=dict(cfg["model"], dom_tool_upkeep=True)))]
++    assert "esc_d" not in off and on == [n for n in on if n != "esc_d"] + ["esc_d"] or set(on) - set(off) == {"esc_d"}
++    assert [n for n in on if n != "esc_d"] == off          # every other part (litho's dom_jp_part, resist_d among them) as before
++
++
++def test_unread_and_ties():
++    cfg, _, table, _ = _setup()
++    rows = [r for r in table.index if r.startswith("etch.esc_d.")]
++    assert set(rows) <= set(unread_rows({"model": {}}, table.index))
++    assert not set(rows) & set(unread_rows({"model": {"dom_tool_upkeep": True}}, table.index))
++    t = tied_rows(cfg)
++    assert all(t[f"etch.esc_d.{k}"] == f"etch.esc.{k}" for k in ESC_D_COPIED) and t["etch.esc_d.fleet_share"] == "etch.dom_imp.JP"
++    names, X = sample(table, 200, 1, *sampling_args(cfg))
++    col = {k: j for j, k in enumerate(names)}
++    for k in ("mean_yr", "k", "r"):
++        assert np.array_equal(X[:, col[f"etch.esc_d.{k}"]], X[:, col[f"etch.esc.{k}"]]), k     # same range, same quantile
++
++
++@pytest.mark.slow
++def test_bars_small_ensemble():
++    cfg, table0, table, grid = _setup()
++    off = _run(table, cfg, grid, {})
++    assert all(np.array_equal(off[k], v) for k, v in _run(table0, cfg, grid, {}).items())          # bar 1: rows alone read nothing
++    on = _run(table, cfg, grid, {"dom_tool_upkeep": True})
++    zero = _run(apply_overrides(table, {"etch.esc_d.fleet_share": 0.0}), cfg, grid, {"dom_tool_upkeep": True})
++    none = _run(table, cfg, grid, {"dom_tool_upkeep": True, "cert_scenario": "C-none"})
++    none_off = _run(table, cfg, grid, {"cert_scenario": "C-none"})
++    for k in off:
++        assert np.allclose(zero[k], off[k], rtol=0, atol=1e-9), k                  # invariant (a)
++        assert np.allclose(none[k], none_off[k], rtol=0, atol=1e-9), k             # invariant (b): no JP lever, nothing cut
++        assert (on[k] >= off[k] - 1e-9).all(), k                                   # invariant (c): never more compute for China
++    assert any((on[k] > off[k] + 1e-6).any() for k in off)                         # and the part is read
++
++
++@pytest.mark.parametrize("extra", [{"dom_tool_upkeep": True}, {"dom_tool_upkeep": True, "dom_tool_parts": "lever"},
++                                   {"dom_tool_upkeep": True, "cert_scenario": {"NL": "C-B-slow", "JP": "C-B-slow", "rest": "as_NL"}}])
++def test_batch_equals_per_draw(extra):
++    from tests.test_batch_china import _check
++    cfg, _, table, grid = _setup()
++    c = copy.deepcopy(cfg)
++    c["model"].update(cfg["variants"]["ndaa_text_measures"], measures=[], **extra)
++    c["phase2"] = c["phase6"]
++    names, X = sample(table, 4, 17, *sampling_args(c))
++    P = batch.values_batch(table, names, X)
++    bad = _check(c, grid, P, ["M", "M-mix"])
++    assert not bad, "\n".join(bad[:20])
+diff --git a/tests/test_leak_floor.py b/tests/test_leak_floor.py
+new file mode 100644
+index 0000000..d284683
+--- /dev/null
++++ b/tests/test_leak_floor.py
+@@ -0,0 +1,146 @@
++"""Block LU (notes 023/024/027/072/073): model.leak_rows (value | units), model.imposed_leak_floor (off | on), its scope (all | NL) and
++cover (tools | all), and the comonotone .leak_units twins.
++
++Bars: (1) the defaults are bit-identical to the code before (no key is set, so no number moves: checked on the cert switch and on a
++small ensemble with the settings written out at their defaults; the 40-draw replication snapshot is the repo's own check);
++(2) the floor held at 0 is bit-identical to the floor off (max(x, 0) = x); (3) the switch's keys: C-B routes get leak_floor:<L> only
++when on, Japan reads its own row, KR and SG copy NL's, JPX gets none; C-A's own row reads <row>.leak_units under units for NL, KR and
++SG and not for JP; (4) the batch code equals the per-draw code bit for bit with the floor on (tools and all kinds, units, scope NL,
++exponential run-off, C-B-partial)."""
++import copy
++from pathlib import Path
++
++import numpy as np
++import pandas as pd
++import pytest
++import yaml
++
++from model import batch, cert, phase2
++from model.core import PARAM_COLUMNS, apply_overrides, load_params, make_grid, sample, sampling_args, tied_rows, unread_rows
++from model.scenarios import variant_cfg
++
++ROOT = Path(__file__).resolve().parents[1]
++ROWS = {"ally.leakage_ca.NL.leak_units": ("0.75", "0.8", "1.0"), "ally.leak_floor_cb.NL": ("0.85", "0.92", "1.0"),
++        "ally.leak_floor_cb.NL.leak_units": ("0.75", "0.8", "1.0"), "ally.leak_floor_cb.JP": ("0.2", "0.9", "1.0")}
++MIRROR = {"US": 1, "NL": 1, "JP": 1, "KR": 1, "SG": 1, "JPX": 1, "leak:NL": "ally.leakage.NL", "leak:JP": "ally.leakage.JP",
++          "leak:KR": "ally.leakage.KR", "leak:SG": "ally.leakage.KR", "leak:JPX": "ally.leakage.JP"}
++FLOORS = lambda out: {k: v for k, v in out.items() if k.startswith("leak_floor")}
++
++
++def _cfg(**model):
++    return {"model": {"cert_scenario": {"NL": "C-B-fast", "JP": "C-B-fast", "rest": "as_NL"}, "resist": "companion", **model}}
++
++
++def test_defaults_set_no_key():
++    for m in ({}, {"leak_rows": "value"}, {"imposed_leak_floor": "off"}, {"imposed_leak_floor": False},
++              {"imposed_leak_floor_cover": "all"}):
++        assert not FLOORS(cert.apply(dict(MIRROR), _cfg(**m)))
++    ca = cert.apply(dict(MIRROR), _cfg(cert_scenario="C-A", ca_layer="own"))
++    assert ca["leak:NL"] == "ally.leakage_ca.NL" and ca["leak:JP"] == "ally.leakage_ca.JP"
++
++
++def test_floor_keys_on_cb_only():
++    on = cert.apply(dict(MIRROR), _cfg(imposed_leak_floor="on"))
++    assert FLOORS(on) == {"leak_floor:NL": "ally.leak_floor_cb.NL", "leak_floor:JP": "ally.leak_floor_cb.JP",
++                          "leak_floor:KR": "ally.leak_floor_cb.NL", "leak_floor:SG": "ally.leak_floor_cb.NL"}     # no JPX
++    units = cert.apply(dict(MIRROR), _cfg(imposed_leak_floor=True, leak_rows="units"))
++    assert units["leak_floor:NL"] == units["leak_floor:KR"] == "ally.leak_floor_cb.NL.leak_units"
++    assert units["leak_floor:JP"] == "ally.leak_floor_cb.JP"
++    nl = cert.apply(dict(MIRROR), _cfg(imposed_leak_floor="on", imposed_leak_floor_scope="NL"))
++    assert list(FLOORS(nl)) == ["leak_floor:NL"]
++    allk = cert.apply(dict(MIRROR), _cfg(imposed_leak_floor="on", imposed_leak_floor_cover="all"))
++    assert {k for k in allk if k.startswith("leak_floor_cover:")} == {f"leak_floor_cover:{L}" for L in ("NL", "JP", "KR", "SG")}
++    for s in ("C-A", "C-none"):
++        assert not FLOORS(cert.apply(dict(MIRROR), _cfg(cert_scenario=s, imposed_leak_floor="on", ca_layer="own"))), s
++    for bad in ({"imposed_leak_floor": "sometimes"}, {"imposed_leak_floor": "on", "imposed_leak_floor_cover": "parts"},
++                {"imposed_leak_floor": "on", "imposed_leak_floor_scope": "JP"}, {"imposed_leak_floor": "on", "leak_rows": "tonnes"}):
++        with pytest.raises(ValueError):
++            cert.apply(dict(MIRROR), _cfg(**bad))
++
++
++def test_units_reads_ca_rows():
++    ca = cert.apply(dict(MIRROR), _cfg(cert_scenario="C-A", ca_layer="own", leak_rows="units"))
++    assert ca["leak:NL"] == ca["leak:KR"] == ca["leak:SG"] == "ally.leakage_ca.NL.leak_units"
++    assert ca["leak:JP"] == "ally.leakage_ca.JP"
++
++
++def test_unread_rows_and_ties():
++    names = list(ROWS) + ["ally.leakage_ca.NL"]
++    assert set(unread_rows({"model": {}}, names)) == {"ally.leakage_ca.NL.leak_units", "ally.leak_floor_cb.NL",
++                                                      "ally.leak_floor_cb.NL.leak_units", "ally.leak_floor_cb.JP"}
++    assert set(unread_rows({"model": {"imposed_leak_floor": "on", "leak_rows": "units"}}, names)) == {"ally.leakage_ca.NL", "ally.leak_floor_cb.NL"}
++    assert set(unread_rows({"model": {"imposed_leak_floor": "on", "imposed_leak_floor_scope": "NL"}}, names)) == \
++        {"ally.leakage_ca.NL.leak_units", "ally.leak_floor_cb.NL.leak_units", "ally.leak_floor_cb.JP"}
++    t = tied_rows({"model": {}})
++    assert t["ally.leakage_ca.NL.leak_units"] == "ally.leakage_ca.NL" and t["ally.leak_floor_cb.NL.leak_units"] == "ally.leak_floor_cb.NL"
++
++
++def _setup():
++    cfg = variant_cfg(yaml.safe_load(open(ROOT / "configs" / "toy.yaml")), "default")
++    cfg["stochastic"]["common"]["ally"]["up"] = list(cfg["stochastic"]["common"]["ally"]["up"]) + ["ally.leak_floor_cb.*"]
++    table0 = apply_overrides(load_params(ROOT / cfg["params_dir"]), cfg.get("overrides"))
++    return cfg, table0, make_grid(cfg["horizon"])
++
++
++def _table(table, floor=None):
++    new = [dict(param=k, block="leak_units", value_low=v[0], value_central=v[1], value_high=v[2], unit="share", placeholder="y",
++                ledger_id="", note="") for k, v in ROWS.items() if k not in table.index]
++    t = pd.concat([table, pd.DataFrame(new, columns=PARAM_COLUMNS).set_index("param")]) if new else table
++    return t if floor is None else apply_overrides(t, {r: floor for r in ("ally.leak_floor_cb.NL", "ally.leak_floor_cb.JP")})
++
++
++def _article(cfg, **extra):
++    c = copy.deepcopy(cfg)
++    c["model"].update(cfg["variants"]["ndaa_text_measures"], measures=[], **extra)
++    return c
++
++
++def _run(table, cfg, grid, extra):
++    c = _article(cfg, **extra)
++    pc = dict(c["phase6"]); pc["report"] = {"gap": [["M", "R0"], ["M-mix", "R0"]]}
++    c = dict(c, phase2=pc, stochastic=dict(c["stochastic"], draws=8))
++    _, _, stack, _ = phase2.ensemble(table, c, grid)
++    return {k: v["delay_china_installed"] for k, v in stack.items()}
++
++
++def test_units_twin_never_above_value():
++    cfg, table0, _ = _setup()
++    table = _table(table0)
++    names, X = sample(table, 400, 1, *sampling_args(cfg))
++    col = {k: j for j, k in enumerate(names)}
++    P = batch.values_batch(table, names, X)
++    for twin, row in (("ally.leakage_ca.NL.leak_units", "ally.leakage_ca.NL"), ("ally.leak_floor_cb.NL.leak_units", "ally.leak_floor_cb.NL")):
++        a, b = X[:, col[twin]], X[:, col[row]]
++        assert np.array_equal(np.argsort(a, kind="stable"), np.argsort(b, kind="stable")), twin     # one quantile: comonotone
++        assert (np.asarray(P[twin]) <= np.asarray(P[row]) + 1e-12).all(), twin
++
++
++@pytest.mark.slow
++def test_bars_small_ensemble():
++    cfg, table0, grid = _setup()
++    table = _table(table0)
++    base = _run(table0, cfg, grid, {})
++    same = _run(table, cfg, grid, {"leak_rows": "value", "imposed_leak_floor": "off"})      # bar 1 (new rows on their own streams)
++    zero = _run(_table(table0, 0), cfg, grid, {"imposed_leak_floor": "on", "imposed_leak_floor_cover": "all"})     # bar 2
++    on = _run(table, cfg, grid, {"imposed_leak_floor": "on"})
++    for k in base:
++        assert np.array_equal(base[k], same[k]) and np.array_equal(base[k], zero[k]), k
++    assert any(not np.array_equal(base[k], on[k]) for k in base)      # the floor is read
++
++
++@pytest.mark.parametrize("extra", [{"imposed_leak_floor": "on"},
++                                   {"imposed_leak_floor": "on", "imposed_leak_floor_cover": "all"},
++                                   {"imposed_leak_floor": "on", "leak_rows": "units", "imposed_leak_floor_scope": "NL"},
++                                   {"imposed_leak_floor": "on", "leak_runoff": "exponential", "imposed_leak_floor_cover": "all"},
++                                   {"imposed_leak_floor": "on", "cert_scenario": {"NL": "C-B-partial", "JP": "C-B-slow", "rest": "as_NL"}}])
++def test_batch_equals_per_draw(extra):
++    """bar 4: bchina (batch) against china (per draw), bit for bit, with the floor on (test_batch_china's _check)."""
++    from tests.test_batch_china import _check
++    cfg, table0, grid = _setup()
++    table = _table(table0)
++    c = dict(_article(cfg, **extra))
++    c["phase2"] = c["phase6"]
++    names, X = sample(table, 4, 17, *sampling_args(c))
++    P = batch.values_batch(table, names, X)
++    bad = _check(c, grid, P, ["M", "M-mix", "M-full"])
++    assert not bad, "\n".join(bad[:20])

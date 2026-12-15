@@ -1,0 +1,28 @@
+# FY27 NDAA Sec. 10321 (new ECRA 1758A, AI OVERWATCH), the House text of 8 Dec 2026 (H.R. 11244 pp. 3843-3855): state hold
+id: overwatch_ndaa10321
+kind: policy
+label: "FY27 NDAA Sec. 10321 (AI OVERWATCH)"
+status: example
+sources: [D-RS-P2NDAA-01, D-RS-P2NDAA-01a, P2N-001, P2N-002, P2N-003, P2N-005, P2N-D01, RBILLS-036, RBILLS-037]
+field_sources:
+  hits.china: D-RS-P2NDAA-01
+hits:
+  china:
+    # 1758A(a)-(d): the licensed stream (H20, H200, MI308X: covered, none restricted); the baseline already carries BIS's January
+    # 2026 rule (the same 21,000 / 6,500 lines and the same 50% per-item test), so the reach is the bill's increment, central 0
+    CHIPS_licensed: 1
+    # Sec. 10321 has no sunset (ECRA 1758A is permanent law; the 5-year sunset is Sec. 10323 MATCH's): the lever runs to the end
+    sunset: false
+    reach:CHIPS_licensed: nonfab.licensed.reach.NDAA10321
+    # (a)(1) runs from enactment; the engine starts every lever at scenario.cut_start_q (enactment + day 150): clamped, logged
+    lag:CHIPS_licensed: 0
+model_flags:
+  # 1758A(b)(4)(D): the 50% cap is statute, so an executive licensing concession cannot raise it
+  licensed_cap_rise: none
+note: >-
+  Lane P2NDAA (D-RS-P2NDAA-01 item 3, -01a). Named state hold: the covered / restricted lines (TPP 4,800 ... / DRAM 1,400 GB/s;
+  restricted TPP 21,000 or DRAM 6,500 GB/s) unchanged after month 18 ((f)(4)(B), (f)(7)(B)); the denial in (d) has no end.
+  Siblings: overwatch_ndaa10321_tighten (H200-class made restricted), overwatch_ndaa10321_loosen (stub). The compliant stream
+  (RTX Pro 6000D class) is neither covered nor restricted ((f)(4)(D)(i), DRAM < 1,400) and stays unreached (FX11). 1758A(e)
+  (remote access) is its own entry, remote_ndaa10321e. The old OVERWATCH reading (model.measures OVERWATCH, SA 6691 sec. 6243)
+  stays in the old entries as history.

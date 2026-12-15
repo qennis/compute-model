@@ -1,0 +1,46 @@
+in-China stock end-2025 (shipped, no retirement): P10 2.00 / P50 2.30 / P90 2.68 M H100e
+in-China stock mid-2026: P10 2.58 / P50 2.91 / P90 3.30 M H100e
+in-China stock end-2026 (incl. H2 projections): P10 3.73 / P50 4.14 / P90 4.59 M H100e
+composition end-2026 central (H100e): licensed 0.47M (12%), domestic 2.33M (61%), smuggled 1.01M (27%)
+vintage mix end-2026 central: 2023 4%, 2024 15%, 2025 36%, 2026 44%, <=2022 1%
+2027Q1 all_china: P10 4.23 / P50 4.65 / P90 5.12 M H100e
+2027Q1 all_in: P10 5.76 / P50 6.32 / P90 6.89 M H100e
+2027Q1 fu1_china: P10 2.38 / P50 2.73 / P90 3.14 M H100e
+2027Q1 fu2_china: P10 2.03 / P50 2.35 / P90 2.69 M H100e
+2027Q1 fu10_china: P10 1.22 / P50 1.42 / P90 1.65 M H100e
+2027Q1 fu1_all: P10 3.89 / P50 4.40 / P90 4.92 M H100e
+2027Q1 fu2_all: P10 3.54 / P50 4.01 / P90 4.50 M H100e
+2027Q1 fu10_all: P10 2.67 / P50 3.08 / P90 3.51 M H100e
+2027Q1 dom: P10 0.33 / P50 0.38 / P90 0.45 M H100e
+in-China frontier-usable share sh1: P10 0.52 / P50 0.59 / P90 0.65
+in-China frontier-usable share sh2: P10 0.45 / P50 0.50 / P90 0.56
+in-China frontier-usable share sh10: P10 0.27 / P50 0.31 / P90 0.35
+N_Z0_quarters nz_all: P10 14.0 / P50 16.4 / P90 19.2
+N_Z0_quarters nz_china: P10 10.3 / P50 12.1 / P90 14.2
+N_Z0_quarters nz_fu1: P10 9.5 / P50 11.5 / P90 13.6
+N_Z0_quarters nz_fu2: P10 8.7 / P50 10.4 / P90 12.4
+N_Z0_quarters nz_fu10: P10 6.6 / P50 8.0 / P90 9.7
+N_Z0_quarters nz_fu1_china: P10 5.9 / P50 7.1 / P90 8.6
+N_Z0_quarters nz_fu2_china: P10 5.0 / P50 6.1 / P90 7.4
+N_Z0_quarters nz_fu10_china: P10 3.0 / P50 3.7 / P90 4.5
+CORNER ENVELOPE (2027Q1; low = every input low, high = every input high):
+  all_china: 2.07 / 4.26 / 8.15 M H100e
+  all_in: 3.07 / 5.90 / 10.49 M H100e
+  fu1c: 0.85 / 2.54 / 6.45 M H100e
+  fu2c: 0.72 / 2.14 / 5.67 M H100e
+  fu10c: 0.41 / 1.27 / 3.65 M H100e
+  fu1: 1.85 / 4.18 / 8.79 M H100e
+  fu2: 1.72 / 3.78 / 8.01 M H100e
+  fu10: 1.41 / 2.91 / 5.99 M H100e
+  sh1: 0.41 / 0.60 / 0.79
+  sh2: 0.35 / 0.50 / 0.70
+  sh10: 0.20 / 0.30 / 0.45
+  N_Z0 all_in: 6.1 / 16.4 / 35.0 quarters (low stock / high output .. high stock / low output)
+  N_Z0 all_china: 4.1 / 11.8 / 27.2 quarters (low stock / high output .. high stock / low output)
+  N_Z0 fu1: 3.7 / 11.6 / 29.3 quarters (low stock / high output .. high stock / low output)
+  N_Z0 fu2: 3.4 / 10.5 / 26.7 quarters (low stock / high output .. high stock / low output)
+  N_Z0 fu10: 2.8 / 8.1 / 20.0 quarters (low stock / high output .. high stock / low output)
+  N_Z0 fu1c: 1.7 / 7.1 / 21.5 quarters (low stock / high output .. high stock / low output)
+  N_Z0 fu2c: 1.4 / 5.9 / 18.9 quarters (low stock / high output .. high stock / low output)
+  N_Z0 fu10c: 0.8 / 3.5 / 12.2 quarters (low stock / high output .. high stock / low output)
+AGE FIT: observed vintage shares {2021: 0.007, 2022: 0.008, 2023: 0.04, 2024: 0.151, 2025: 0.356, 2026: 0.438}; weighted log-LS best g = 0.19/quarter; g values matching the 2026 share within +/-6 pts: 0.13-0.18

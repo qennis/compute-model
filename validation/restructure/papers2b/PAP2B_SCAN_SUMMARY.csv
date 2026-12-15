@@ -1,0 +1,133 @@
+item,value
+blobs,10606
+text,9674
+pdf,7
+gz,15
+binary_skipped,794
+over_200mb_hashed_not_read,1
+private payload sha256 compared,12
+tracked blobs byte-identical to a private payload,0
+private PDFs (26-token windows),4
+files with a run over 25 words,1
+of which reviewed,1
+parquet blobs skipped (not read),120
+parquet skipped,evidence/parquet/analysis_plan_claims.parquet
+parquet skipped,evidence/parquet/archive.parquet
+parquet skipped,evidence/parquet/audit_phase7_results.parquet
+parquet skipped,evidence/parquet/audit_results.parquet
+parquet skipped,evidence/parquet/audit_verdicts.parquet
+parquet skipped,evidence/parquet/calibration_promotion.parquet
+parquet skipped,evidence/parquet/calibration_weights.parquet
+parquet skipped,evidence/parquet/census_results.parquet
+parquet skipped,evidence/parquet/constrained_parameters.parquet
+parquet skipped,evidence/parquet/derivations.parquet
+parquet skipped,evidence/parquet/deviations.parquet
+parquet skipped,evidence/parquet/elicitation_targets.parquet
+parquet skipped,evidence/parquet/evidence.parquet
+parquet skipped,evidence/parquet/evppi.parquet
+parquet skipped,evidence/parquet/evppi_groups.parquet
+parquet skipped,evidence/parquet/forecast_scores.parquet
+parquet skipped,evidence/parquet/forecasts.parquet
+parquet skipped,evidence/parquet/gap_list_by_evppi.parquet
+parquet skipped,evidence/parquet/headline_calibrated.parquet
+parquet skipped,evidence/parquet/headline_under_calibration.parquet
+parquet skipped,evidence/parquet/heldout_scores.parquet
+parquet skipped,evidence/parquet/history_matching.parquet
+parquet skipped,evidence/parquet/interview_targets.parquet
+parquet skipped,evidence/parquet/interview_targets_by_voi.parquet
+parquet skipped,evidence/parquet/legacy_row_map.parquet
+parquet skipped,evidence/parquet/open_questions.parquet
+parquet skipped,evidence/parquet/open_questions_by_voi.parquet
+parquet skipped,evidence/parquet/parameter_history.parquet
+parquet skipped,evidence/parquet/parameters.parquet
+parquet skipped,evidence/parquet/prior_predictive.parquet
+parquet skipped,evidence/parquet/proposals.parquet
+parquet skipped,evidence/parquet/quote_checks.parquet
+parquet skipped,evidence/parquet/raw_files.parquet
+parquet skipped,evidence/parquet/reconciliation.parquet
+parquet skipped,evidence/parquet/reproduction.parquet
+parquet skipped,evidence/parquet/run_roles.parquet
+parquet skipped,evidence/parquet/runs.parquet
+parquet skipped,evidence/parquet/smic_backtest_scores.parquet
+parquet skipped,evidence/parquet/sources.parquet
+parquet skipped,evidence/parquet/spec_classes.parquet
+parquet skipped,evidence/parquet/variance_share.parquet
+parquet skipped,evidence/parquet/variance_share_detail.parquet
+parquet skipped,evidence/parquet/variance_share_groups.parquet
+parquet skipped,evidence/parquet/voi_conditional.parquet
+parquet skipped,evidence/parquet/voi_decisions.parquet
+parquet skipped,evidence/parquet/voi_groups.parquet
+parquet skipped,evidence/parquet/voi_groups_conditional.parquet
+parquet skipped,evidence/parquet/voi_structural.parquet
+parquet skipped,evidence/parquet/worth_learning.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/c_rental_ifr_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/c_rental_ifr_fold_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/h_norel_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/h_rel_cap_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/h_rel_nocap_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/h_rel_nocap_only_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/p_both_ifr_cnone_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/p_both_ifr_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/p_both_ifr_fold_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/p_csaov_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/p_csaov_fold_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/p_match_cnone_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/p_match_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/p_rental_generic_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/p_rental_ifr_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/p_rental_ifr_fold_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/p_rental_ifr_wind_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/s_goods_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/s_partial_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/s_parts_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/s_svc_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/tr_both_cnone_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/tr_both_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/tr_both_fold_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/tr_match_cnone_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/tr_match_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/tr_none_check_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/tr_rental_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/tr_rental_fold_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/tr_rental_ifr_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/tr_rental_ifr_fold_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_both_bill_cnone_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_both_bill_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_ifr_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_ifr_fold_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_reach_010_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_reach_020_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_reach_030_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_reach_040_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_reach_050_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_reach_060_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_reach_070_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_reach_080_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_reach_090_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_reach_100_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps/v_rental_bill_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps3/h_norel_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps3/h_rel_cap_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps3/h_rel_nocap_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps3/h_rel_nocap_only_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps3/p_csaov_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps3/p_csaov_fold_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps3/p_match_cnone_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps3/p_match_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps3/s_goods_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps3/s_partial_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps3/s_parts_draws.parquet
+parquet skipped,evidence/provenance/writeup/v3/tonight/v2/AN-TRADE/gaps3/s_svc_draws.parquet
+parquet skipped,trade_data/clean_v2/census_us_v2.parquet
+parquet skipped,trade_data/clean_v2/china_monthly_spliced.parquet
+parquet skipped,trade_data/clean_v2/comext_v2.parquet
+parquet skipped,trade_data/clean_v2/comtrade_tl_v2.parquet
+parquet skipped,trade_data/clean_v2/estat_japan_v2.parquet
+parquet skipped,trade_data/clean_v2/gacc_monthly_v2.parquet
+parquet skipped,validation/restructure/int_a3/lithowar_aishengna_10000_draws.parquet
+parquet skipped,validation/restructure/int_a3/takeover_diagnostics_1000_draws.parquet
+parquet skipped,validation/restructure/int_a3/takeover_no_unlock_10000_draws.parquet
+parquet skipped,validation/results/retal/backtest/backtest_draws.parquet
+parquet skipped,validation/results/retal/backtest_v2/backtest_draws.parquet
+parquet skipped,validation/results/retal/v1/dollar_draws.parquet
+parquet skipped,validation/results/retal/v2/dollar_draws.parquet

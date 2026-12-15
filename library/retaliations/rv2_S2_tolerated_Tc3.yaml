@@ -1,0 +1,11 @@
+# S2_tolerated, contract variant Tc3 (the allocation stage-1 period; D-RS-A2-03).
+id: rv2_S2_tolerated_Tc3
+kind: retaliation
+label: "October 2025 package returns (S2), leaky (tolerated); contracts / pro rata for 3 months (Tc3)"
+status: example
+base: rv2_S2_tolerated
+sources: [D-RS-A2-03]
+hits:
+  west_econ:
+    rows:
+      contract: we.contract.Tc3

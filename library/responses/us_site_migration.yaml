@@ -1,0 +1,19 @@
+# D-RS-USS-01..01d, 02; model/us_migration.py: the remote-access IFR has
+# no export hook for US-located data centres (IFR_PARSE 2.3, IFR-13). A share m of the leased compute the drawn rule removes re-enters
+# China's stock at US-located sites after nonfab.rented.us_migr.lag_q quarters, over a linear ramp of nonfab.rented.us_migr.ramp_q, in
+# the baseline and every scenario alike; the West's stock is unchanged (D-RS-USS-01c item 2). A NAMED STATE of m
+# (model.rented_us_migr_m quarter: nonfab.rented.us_migr.m_quarter = 0.25, a quarter of the removed compute), a library scenario beside the headline: off by
+# default (model.rented_us_migration none), never drawn, never averaged. Assumes no US-site closer. Clock: increment, each removed
+# increment on its own lag and ramp (D-RS-USS-02 item 3); in this state the step clock moves 27%/17%/12% more compute at q8/q16/q28
+# (medians) and its paired delay effects are 6.2%/6.0%/9.7% larger (ussite_clocks_effect.csv).
+# Effect on the headline pair, M x TC relative delay in months, paired against the default, median (p05 to p95), 1,000 draws seed 1, lag
+# and ramp drawn (validation/restructure/ussite/ussite_quarter_range_<clock>.csv):
+#   increment clock (stated): q8 -0.03 (-0.21 to -0.00); q16 -0.19 (-0.80 to -0.01); q28 -0.35 (-1.98 to +0.04)
+#   step clock (D-RS-USS-01's): q8 -0.03 (-0.23 to -0.00); q16 -0.20 (-0.88 to -0.01); q28 -0.39 (-2.22 to +0.06)
+id: us_site_migration
+kind: response
+label: "US-site migration of rule-removed rented compute, m = 0.25 (quarter state; assumes no US-site closer)"
+status: example
+sources: [D-RS-USS-01, D-RS-USS-01a, D-RS-USS-01b, D-RS-USS-02, IFR-13, QS-USS-005, QS-USS-011]
+hits: {}
+model_flags: {rented_us_migration: share, rented_us_migr_m: quarter, rented_us_migr_clock: increment}

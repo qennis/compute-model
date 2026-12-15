@@ -1,0 +1,1576 @@
+{
+ "run_id": "grid-20261214-54dd2256",
+ "built": "2026-12-15T00:06:02+00:00",
+ "branch": "main",
+ "commit": "54dd22560878931ae36a15b6bad96913d4b9bf38",
+ "dirty": false,
+ "param_table_version": "c48cd9887f3e",
+ "git_head": "54dd22560878931ae36a15b6bad96913d4b9bf38",
+ "git_status_porcelain": "",
+ "params_hash": "a82c08e9a9492369489cff827880f60041b3ead6f9b7efe8f27fd8ce48fd3f3b",
+ "params_hash_rule": "sha256 over the sorted lines '<path> <git blob id>' of every file (recursive; dot-files and __pycache__ left out) under params, params_resp, params_levels, params_econ, params_retal, params_china_econ, library/params: the build's own tree at its start; register-canonical recomputes it from the sha's tree. The guarantee is git_head = the sha with an empty git_status_porcelain; this is a second record",
+ "external_inputs": {
+  "data/restructure_b1/cuts.parquet": "444ee60612a2e1522d5dbcdfadd3c52eec3963c16d355b899677632089d0f48d",
+  "data/retal_v2_runs/d438/runs_c_z10/seed1/C0_S1_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "6b852374c7ce35e1a5640ebde39974e91624b7d9889370aaf2a79ea2b9f3dbcc",
+  "data/retal_v2_runs/d438/runs_c_z10/seed1/C0_S1_tolerated_origin/V2_STEP_DRAWS_LINESUB-sub.npz": "26d2b6349e31dbc458aa34633e1c9667d0cb923e9257aa1d6a9c9c91c7cb7977",
+  "data/retal_v2_runs/d438/runs_c_z10/seed1/C0_S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "6661174d44a215ea3496f8e0f770d423c85a96129a6356f59c61ccd02914b63d",
+  "data/retal_v2_runs/d438/runs_c_z10/seed1/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "6e0bacb26bf3cdd90b394e5b72f939d5600b035f7a6faa636102c3222b0e85f1",
+  "data/retal_v2_runs/d438/runs_c_z10/seed1/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "66e3e1a95278992223c646bf22baa1091f8ca6d2bf4259e7342bda52c8ad0afd",
+  "data/retal_v2_runs/d438/runs_c_z10/seed1/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "e69c465597da8ce396cb1b3f5c32478007d52710132b9019689d20e27ff356d2",
+  "data/retal_v2_runs/d438/runs_c_z10/seed1/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "68980eee26b4bdd1ef145f1325d6f1ef65a04ccc2ad8ab7bccb47a4d49c33cd4",
+  "data/retal_v2_runs/d438/runs_c_z10/seed2/C0_S1_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "6b852374c7ce35e1a5640ebde39974e91624b7d9889370aaf2a79ea2b9f3dbcc",
+  "data/retal_v2_runs/d438/runs_c_z10/seed2/C0_S1_tolerated_origin/V2_STEP_DRAWS_LINESUB-sub.npz": "b401415950dc98b3f35dd4da62f4153890829aff548c2686a33e9b5474395150",
+  "data/retal_v2_runs/d438/runs_c_z10/seed2/C0_S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "e047ffe09aef9a1f78d2c78a738d243bba2f6f83456a124ac8db5ea5a8b8c8fa",
+  "data/retal_v2_runs/d438/runs_c_z10/seed2/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "cf3f9035632dc8699a9e7c42dcf0bb6aaf79a8ed4b9c3d6085cf43ba6890e163",
+  "data/retal_v2_runs/d438/runs_c_z10/seed2/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "560af33c18faa0190372cedd971f9ad7553efb14aa1f3f08205d2f6b490a7a4f",
+  "data/retal_v2_runs/d438/runs_c_z10/seed2/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "ccb5a3c9e4f9e187fb980c21ea25d1f99e69785fcf2cf6ecb42d832f0b48a60f",
+  "data/retal_v2_runs/d438/runs_c_z10/seed2/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "aff83ab398d5fc0c1695428942d7899b749c832c37d7ae358289873aea0f85fc",
+  "data/retal_v2_runs/d438/runs_c_z10/seed3/C0_S1_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "6b852374c7ce35e1a5640ebde39974e91624b7d9889370aaf2a79ea2b9f3dbcc",
+  "data/retal_v2_runs/d438/runs_c_z10/seed3/C0_S1_tolerated_origin/V2_STEP_DRAWS_LINESUB-sub.npz": "3ac3a349d163c3ef89feed34cae23a6a330e67e18ec19a89e1c23fc251c17929",
+  "data/retal_v2_runs/d438/runs_c_z10/seed3/C0_S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "499f786e643d8f1696971a857cd0765c8ade176bb5af58232c8d37330921277a",
+  "data/retal_v2_runs/d438/runs_c_z10/seed3/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "a842e8b2f026469a46c34d3108788f01b9d12669c281c9e1f09b526948695e9c",
+  "data/retal_v2_runs/d438/runs_c_z10/seed3/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "02550600c757f3c871ac153a7d618e29c5dfc01e3320ae0665e81bd1f26b3e87",
+  "data/retal_v2_runs/d438/runs_c_z10/seed3/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "4055bd6ec64d11f58c09d899cca75fdef5639ead2b29201dc73884fff87b3edc",
+  "data/retal_v2_runs/d438/runs_c_z10/seed3/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "6697b4537e2d01be6b5a8d1c5531aee43bc19d2dd0ec8cf05a738017a6e878f1",
+  "data/retal_v2_runs/d438/runs_c_z10/seed4/C0_S1_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "6b852374c7ce35e1a5640ebde39974e91624b7d9889370aaf2a79ea2b9f3dbcc",
+  "data/retal_v2_runs/d438/runs_c_z10/seed4/C0_S1_tolerated_origin/V2_STEP_DRAWS_LINESUB-sub.npz": "3c522a14a5c708ec83d3264faf2c16ecea555f63e83a2df381f05adfd58866a4",
+  "data/retal_v2_runs/d438/runs_c_z10/seed4/C0_S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "29d05dd9eab6ae365ac5a43374413043eadaf9b4c210ff81291f38b76e01f37c",
+  "data/retal_v2_runs/d438/runs_c_z10/seed4/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "7a0bbfd997c71899cd5f1efe7447ad8eb0fea52a1339f10767a183fdae96b462",
+  "data/retal_v2_runs/d438/runs_c_z10/seed4/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "83f39d1f94882a600a79d59421669a164cb8a35b320ab915a2f9f0be464cd3b7",
+  "data/retal_v2_runs/d438/runs_c_z10/seed4/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "8a3dbaa684a2d67a5aedc05cc1739dc8b9816285107e95f9ed54e2cab12c131d",
+  "data/retal_v2_runs/d438/runs_c_z10/seed4/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "57009ab97ecc60d51f8b2298f6fde9dbc84007efcd2a3cef6a4b30f6ce833e69",
+  "data/retal_v2_runs/d438/runs_c_z10/seed5/C0_S1_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "6b852374c7ce35e1a5640ebde39974e91624b7d9889370aaf2a79ea2b9f3dbcc",
+  "data/retal_v2_runs/d438/runs_c_z10/seed5/C0_S1_tolerated_origin/V2_STEP_DRAWS_LINESUB-sub.npz": "befaf33093d55d501ab76129bb4dfc229fb6f49fb36620924316c61f999dc31d",
+  "data/retal_v2_runs/d438/runs_c_z10/seed5/C0_S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "4e08941dd7c6dfc13abcfa9de4d6a185914708ab052c77bd289b58abcf77c542",
+  "data/retal_v2_runs/d438/runs_c_z10/seed5/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "90dafad80578fb2d2982b2fb8abb6477ed9974d9c25e3d9b54b1ab0f4faf393a",
+  "data/retal_v2_runs/d438/runs_c_z10/seed5/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "7287b555ec07853b48617c9a63679c6a37e75659b1077ba878a2e4145a138a9a",
+  "data/retal_v2_runs/d438/runs_c_z10/seed5/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "def9967ac96d125464c7875c58c26caa01f70c61f644414a7c29c53f051cfc33",
+  "data/retal_v2_runs/d438/runs_c_z10/seed5/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "94c8083fe645041ee4430524235db2e6debb89cc9a895408e5ad1a8088f44183",
+  "data/retal_v2_runs/d438/runs_c_z10f_base005_relabel_ev/seed1/C0_S4_policed_relabel_ev/V2_STEP_DRAWS_LINESUB-sub.npz": "a683aa39ec1c66121f8c23f02073b1f0857c551cad79d5de39e4ec90b4fccce7",
+  "data/retal_v2_runs/d438/runs_c_z10f_base005_relabel_ev/seed2/C0_S4_policed_relabel_ev/V2_STEP_DRAWS_LINESUB-sub.npz": "2c729c26c81ad72f9917498fae3bd2cafdadb833fff68abf84f3a0a237919336",
+  "data/retal_v2_runs/d438/runs_c_z10f_base005_relabel_ev/seed3/C0_S4_policed_relabel_ev/V2_STEP_DRAWS_LINESUB-sub.npz": "41593076ee455ae1bdd98d9e57514ab2f56d7a34869aa50af9eb3fa345e26790",
+  "data/retal_v2_runs/d438/runs_c_z10f_base005_relabel_ev/seed4/C0_S4_policed_relabel_ev/V2_STEP_DRAWS_LINESUB-sub.npz": "58c974da69381324c9a17a980c3fcf9a7e4b9341810fd626da3d9682b38c2136",
+  "data/retal_v2_runs/d438/runs_c_z10f_base005_relabel_ev/seed5/C0_S4_policed_relabel_ev/V2_STEP_DRAWS_LINESUB-sub.npz": "59fff1d3a6795e35f63a8ba952c07d03e163cf7059768bb0d1e8abb8600a1b7e",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed1/C0_S1_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "6b852374c7ce35e1a5640ebde39974e91624b7d9889370aaf2a79ea2b9f3dbcc",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed1/C0_S1_tolerated_origin/V2_STEP_DRAWS_LINESUB-sub.npz": "26d2b6349e31dbc458aa34633e1c9667d0cb923e9257aa1d6a9c9c91c7cb7977",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed1/C0_S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "6661174d44a215ea3496f8e0f770d423c85a96129a6356f59c61ccd02914b63d",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed1/C0_S4_policed_relabel_ev/V2_STEP_DRAWS_LINESUB-sub.npz": "a683aa39ec1c66121f8c23f02073b1f0857c551cad79d5de39e4ec90b4fccce7",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed1/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "6e0bacb26bf3cdd90b394e5b72f939d5600b035f7a6faa636102c3222b0e85f1",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed1/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "66e3e1a95278992223c646bf22baa1091f8ca6d2bf4259e7342bda52c8ad0afd",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed1/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "e69c465597da8ce396cb1b3f5c32478007d52710132b9019689d20e27ff356d2",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed1/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "68980eee26b4bdd1ef145f1325d6f1ef65a04ccc2ad8ab7bccb47a4d49c33cd4",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed2/C0_S1_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "6b852374c7ce35e1a5640ebde39974e91624b7d9889370aaf2a79ea2b9f3dbcc",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed2/C0_S1_tolerated_origin/V2_STEP_DRAWS_LINESUB-sub.npz": "b401415950dc98b3f35dd4da62f4153890829aff548c2686a33e9b5474395150",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed2/C0_S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "e047ffe09aef9a1f78d2c78a738d243bba2f6f83456a124ac8db5ea5a8b8c8fa",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed2/C0_S4_policed_relabel_ev/V2_STEP_DRAWS_LINESUB-sub.npz": "2c729c26c81ad72f9917498fae3bd2cafdadb833fff68abf84f3a0a237919336",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed2/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "cf3f9035632dc8699a9e7c42dcf0bb6aaf79a8ed4b9c3d6085cf43ba6890e163",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed2/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "560af33c18faa0190372cedd971f9ad7553efb14aa1f3f08205d2f6b490a7a4f",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed2/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "ccb5a3c9e4f9e187fb980c21ea25d1f99e69785fcf2cf6ecb42d832f0b48a60f",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed2/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "aff83ab398d5fc0c1695428942d7899b749c832c37d7ae358289873aea0f85fc",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed3/C0_S1_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "6b852374c7ce35e1a5640ebde39974e91624b7d9889370aaf2a79ea2b9f3dbcc",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed3/C0_S1_tolerated_origin/V2_STEP_DRAWS_LINESUB-sub.npz": "3ac3a349d163c3ef89feed34cae23a6a330e67e18ec19a89e1c23fc251c17929",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed3/C0_S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "499f786e643d8f1696971a857cd0765c8ade176bb5af58232c8d37330921277a",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed3/C0_S4_policed_relabel_ev/V2_STEP_DRAWS_LINESUB-sub.npz": "41593076ee455ae1bdd98d9e57514ab2f56d7a34869aa50af9eb3fa345e26790",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed3/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "a842e8b2f026469a46c34d3108788f01b9d12669c281c9e1f09b526948695e9c",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed3/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "02550600c757f3c871ac153a7d618e29c5dfc01e3320ae0665e81bd1f26b3e87",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed3/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "4055bd6ec64d11f58c09d899cca75fdef5639ead2b29201dc73884fff87b3edc",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed3/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "6697b4537e2d01be6b5a8d1c5531aee43bc19d2dd0ec8cf05a738017a6e878f1",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed4/C0_S1_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "6b852374c7ce35e1a5640ebde39974e91624b7d9889370aaf2a79ea2b9f3dbcc",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed4/C0_S1_tolerated_origin/V2_STEP_DRAWS_LINESUB-sub.npz": "3c522a14a5c708ec83d3264faf2c16ecea555f63e83a2df381f05adfd58866a4",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed4/C0_S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "29d05dd9eab6ae365ac5a43374413043eadaf9b4c210ff81291f38b76e01f37c",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed4/C0_S4_policed_relabel_ev/V2_STEP_DRAWS_LINESUB-sub.npz": "58c974da69381324c9a17a980c3fcf9a7e4b9341810fd626da3d9682b38c2136",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed4/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "7a0bbfd997c71899cd5f1efe7447ad8eb0fea52a1339f10767a183fdae96b462",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed4/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "83f39d1f94882a600a79d59421669a164cb8a35b320ab915a2f9f0be464cd3b7",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed4/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "8a3dbaa684a2d67a5aedc05cc1739dc8b9816285107e95f9ed54e2cab12c131d",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed4/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "57009ab97ecc60d51f8b2298f6fde9dbc84007efcd2a3cef6a4b30f6ce833e69",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed5/C0_S1_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "6b852374c7ce35e1a5640ebde39974e91624b7d9889370aaf2a79ea2b9f3dbcc",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed5/C0_S1_tolerated_origin/V2_STEP_DRAWS_LINESUB-sub.npz": "befaf33093d55d501ab76129bb4dfc229fb6f49fb36620924316c61f999dc31d",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed5/C0_S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "4e08941dd7c6dfc13abcfa9de4d6a185914708ab052c77bd289b58abcf77c542",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed5/C0_S4_policed_relabel_ev/V2_STEP_DRAWS_LINESUB-sub.npz": "59fff1d3a6795e35f63a8ba952c07d03e163cf7059768bb0d1e8abb8600a1b7e",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed5/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "90dafad80578fb2d2982b2fb8abb6477ed9974d9c25e3d9b54b1ab0f4faf393a",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed5/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "7287b555ec07853b48617c9a63679c6a37e75659b1077ba878a2e4145a138a9a",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed5/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "def9967ac96d125464c7875c58c26caa01f70c61f644414a7c29c53f051cfc33",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002/seed5/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "94c8083fe645041ee4430524235db2e6debb89cc9a895408e5ad1a8088f44183",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed1/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "6a78d610c05840ae6ecabd8f169f3919d3d4681a3fbbcbcf5ad7ed54483ee922",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed1/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "09fbdeaac919460daf3468196d299ccf5b2771b90b97ad79069b64743599ad3d",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed1/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "23232b43e0d37df5c67288e9215dab5c1ea09ff0da6f5d92e2ce44d3a931bd7b",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed2/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "ee63f8a28c478c340a04ccbd73d7915a72d6654239a62815c710ed6f10825af4",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed2/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "18709b74aacc040219c2541f8e3ec467795d05684d96f9a61dfe0aaff3c104f4",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed2/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "f52433c81e4815551524ee246435e4f8b7b430490293bb06ee51f9694144e10d",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed3/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "4f9f4b2ca7550294ee562e4eac56196502c5c66baa0e9d6e2e59dd58d6444fff",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed3/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "9a3fe85fe456650728401ad32a98557372de78f7e4953b971c5fd4a9f7d93da5",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed3/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "bfa77fd2008964f02d20d89e58b352eea226cb18ae0f909e4cc47297d1047d3e",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed4/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "28159e26c0e0271e301f7050b07610bb5940b5d5abca4d7971281d054c302205",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed4/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "ebd996bc389864fa7c9c2303a111df6358f87ea5f4e18950feed156faa74787a",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed4/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "96fc009b36560ea527c5516683d49c119aa444099f71497574c9e9a1afb0f85b",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed5/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "320767998311f5e2153388db4a6390b7c05074a5537613da32bb61284e245b5c",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed5/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "ad0539f1ea492dec4af7c6aa5abca5c94f79b200bfe717ec0e6478c50c4e1315",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237/seed5/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "0cfa7809a8fabbba0617fb7a9f0f22345668335a50766bd7f1ed217e03cc80d0",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed1/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "6e0bacb26bf3cdd90b394e5b72f939d5600b035f7a6faa636102c3222b0e85f1",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed1/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "6a78d610c05840ae6ecabd8f169f3919d3d4681a3fbbcbcf5ad7ed54483ee922",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed1/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "09fbdeaac919460daf3468196d299ccf5b2771b90b97ad79069b64743599ad3d",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed1/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "23232b43e0d37df5c67288e9215dab5c1ea09ff0da6f5d92e2ce44d3a931bd7b",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed2/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "cf3f9035632dc8699a9e7c42dcf0bb6aaf79a8ed4b9c3d6085cf43ba6890e163",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed2/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "ee63f8a28c478c340a04ccbd73d7915a72d6654239a62815c710ed6f10825af4",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed2/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "18709b74aacc040219c2541f8e3ec467795d05684d96f9a61dfe0aaff3c104f4",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed2/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "f52433c81e4815551524ee246435e4f8b7b430490293bb06ee51f9694144e10d",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed3/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "a842e8b2f026469a46c34d3108788f01b9d12669c281c9e1f09b526948695e9c",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed3/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "4f9f4b2ca7550294ee562e4eac56196502c5c66baa0e9d6e2e59dd58d6444fff",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed3/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "9a3fe85fe456650728401ad32a98557372de78f7e4953b971c5fd4a9f7d93da5",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed3/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "bfa77fd2008964f02d20d89e58b352eea226cb18ae0f909e4cc47297d1047d3e",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed4/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "7a0bbfd997c71899cd5f1efe7447ad8eb0fea52a1339f10767a183fdae96b462",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed4/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "28159e26c0e0271e301f7050b07610bb5940b5d5abca4d7971281d054c302205",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed4/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "ebd996bc389864fa7c9c2303a111df6358f87ea5f4e18950feed156faa74787a",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed4/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "96fc009b36560ea527c5516683d49c119aa444099f71497574c9e9a1afb0f85b",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed5/S0q_squeezed/V2_STEP_DRAWS_LINESUB-sub.npz": "90dafad80578fb2d2982b2fb8abb6477ed9974d9c25e3d9b54b1ab0f4faf393a",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed5/S2_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "320767998311f5e2153388db4a6390b7c05074a5537613da32bb61284e245b5c",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed5/S2_tolerated/V2_STEP_DRAWS_LINESUB-sub.npz": "ad0539f1ea492dec4af7c6aa5abca5c94f79b200bfe717ec0e6478c50c4e1315",
+  "data/retal_v2_runs/d438/runs_c_z10f_floor002_lfp237_f1/seed5/S4_policed/V2_STEP_DRAWS_LINESUB-sub.npz": "0cfa7809a8fabbba0617fb7a9f0f22345668335a50766bd7f1ed217e03cc80d0"
+ },
+ "command": "grid/build.py --run-id grid-20261214-54dd2256 --jobs 3 --scratch <scratch> --export-series <export>/grid-20261214-54dd2256 --export-combos ndaa_fy27_final+retal_tc,match_ndaa10323+retal_tc,match_ndaa10323_fold+retal_tcf,match_ndaa10323_standdown+retal_tc,match_ndaa10323_lapse+retal_tc,ndaa_fy27_final+retal_tc+realloc_none,ndaa_fy27_final+retal_tc+realloc_floor,ndaa_fy27_final+retal_tc+realloc_mix,ndaa_fy27_final+retal_tc+realloc_full,match_ndaa10323_fold_h200+retal_tcf,ndaa_fy27_final+retal_tai,match_s4281+retal_tc,match_ndaa10323_fold_allies+retal_tcf,ndaa_fy27_final_h200+retal_tc --export-realloc ndaa_fy27_final+retal_tc",
+ "draws": {
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "n_per_seed": 2000,
+  "total": 10000
+ },
+ "slice": "phase-6 lead: setup_p central, smic_op defect",
+ "python": "3.12.12",
+ "canonical_role": "none yet: Sunday's full rebuild registers the new canonical run (python -m grid.build register-canonical); until then this run id is a build label, not a canonical run",
+ "units": {
+  "months": "months",
+  "compute_pct": "percent of installed compute lost (relative: REL_COMPUTE)",
+  "h100e": "million H100e",
+  "gw": "GW",
+  "usd": "USD million (2025 prices where the module states it; never summed across lines)"
+ },
+ "module_sha": {
+  "core": "e9b387aa1607",
+  "west_core": "42d4d4fd3795",
+  "levels_d1": "982022ecbed0",
+  "b1": "1d5ef9adb4f6",
+  "b2": "48ed678612c1",
+  "b3": "8df950948f9f",
+  "b4": "6aed42ceb750",
+  "b5": "0d858034dbf1",
+  "a2": "e98db285fa2f",
+  "f1": "f3378f6499a7",
+  "grid": "7d8659347a9c"
+ },
+ "module_files": {
+  "core": {
+   "model/bseries.py": "93520498d583",
+   "model/bchina.py": "e2d1d35d0375",
+   "model/bwest.py": "45eebdde7654",
+   "model/phase2.py": "cc143b7edfb4"
+  },
+  "west_core": {
+   "model/west_core.py": "27553701e052"
+  },
+  "levels_d1": {
+   "pipeline/levels/china.py": "a8bd93ed6b33"
+  },
+  "b1": {
+   "pipeline/restructure/b1_run.py": "d3db07e5004b"
+  },
+  "b2": {
+   "pipeline/econ/replacement_cost.py": "0460de431845"
+  },
+  "b3": {
+   "pipeline/retal/toolrev.py": "5c7aa5d8e91d"
+  },
+  "b4": {
+   "econ/china_econ/rest.py": "875068ba5d8a",
+   "econ/china_econ/idle.py": "28c380074340"
+  },
+  "b5": {
+   "econ/china_econ/export_revenue.py": "13d72c43cb4b"
+  },
+  "a2": {
+   "econ/west_econ/grid_part.py": "b3b5997e9567",
+   "econ/west_econ/waterfall_v2.py": "06ba7fc95d3a"
+  },
+  "f1": {
+   "econ/west_econ/firms_grid.py": "5b1d2d26e48a",
+   "econ/west_econ/waterfall_firms.py": "0581ae22ae01",
+   "econ/west_econ/waterfall_v2.py": "06ba7fc95d3a"
+  },
+  "grid": {
+   "grid/build.py": "5b3ef2300bbc",
+   "grid/writer.py": "09051f5188d1"
+  }
+ },
+ "inputs": {
+  "a2_part": {
+   "path": "grid/parts/a2_west_econ.csv",
+   "sha256": "e46fb8066ce63c4b11b4a0715225367f27d2c90eff69b0d6e507ba04037ad73e",
+   "run_ids": [
+    "a2-rv2-floor002-lfp237-05c8907d14ad"
+   ],
+   "note": "carried in: the pinned v2 engine (38d1447b, floor 0.02) is independent of the model code; re-made by econ/tests/check_a2_v2_repro.py --draws-out + econ.west_econ.grid_part"
+  },
+  "f1_part": {
+   "path": "grid/parts/f1_firm_loss.csv",
+   "sha256": "99d8945272ebd0671caf35ec27a1d3fe217263deb55256f3a5eef26204b48b2f",
+   "run_ids": [
+    "f1-firms-floor002-lfp237"
+   ],
+   "note": "carried in: firm_loss from the firm runs (waterfall_firms ac809522 on 38d1447b, floor 0.02); re-made by econ.west_econ.firms_run + pool_firms + econ.west_econ.firms_grid (D-RS-F1-03 / -04)"
+  },
+  "b1_cuts": {
+   "path": "data/restructure_b1/cuts.parquet",
+   "sha256": "444ee60612a2e1522d5dbcdfadd3c52eec3963c16d355b899677632089d0f48d"
+  },
+  "b5_runs": "data/retal_v2_runs/d438"
+ },
+ "rows": {
+  "total": 368150,
+  "by_status": {
+   "provisional": 153523,
+   "ok": 128817,
+   "not_built": 85810
+  },
+  "by_axis_status": {
+   "compute_pct|not_built": 1725,
+   "compute_pct|ok": 3450,
+   "compute_pct|provisional": 525,
+   "gw|not_built": 7101,
+   "gw|ok": 13770,
+   "gw|provisional": 9909,
+   "h100e|not_built": 57996,
+   "h100e|ok": 99954,
+   "h100e|provisional": 67770,
+   "months|not_built": 4560,
+   "months|ok": 10485,
+   "months|provisional": 2055,
+   "usd|not_built": 14428,
+   "usd|ok": 1158,
+   "usd|provisional": 73264
+  },
+  "by_side_axis": {
+   "china|compute_pct": 1900,
+   "china|gw": 10260,
+   "china|h100e": 92340,
+   "china|months": 5700,
+   "china|usd": 16552,
+   "relative|compute_pct": 1900,
+   "relative|h100e": 61560,
+   "relative|months": 5700,
+   "west|compute_pct": 1900,
+   "west|gw": 20520,
+   "west|h100e": 71820,
+   "west|months": 5700,
+   "west|usd": 72298
+  },
+  "combos": 380,
+  "entries": 109
+ },
+ "run_ids": [
+  "a2-rv2-floor002-lfp237-05c8907d14ad",
+  "f1-firms-floor002-lfp237",
+  "grid-20261214-54dd2256"
+ ],
+ "headline": {
+  "combo": "match_s4281+retal_tc",
+  "cell": "months delay_installed q16",
+  "sides": {
+   "china": "delay_china_installed: China's own delay",
+   "relative": "relative_installed: China's delay less the West's (the series headline_table5 lists first)",
+   "west": "delay_west_installed: the West's delay"
+  },
+  "table": [
+   {
+    "run": "grid-20261214-54dd2256",
+    "role": "this build (restructure integration)",
+    "date": "2026-12-14",
+    "draws": "seed 1, i < 1,000 (matched to the canonical runs)",
+    "side": "china",
+    "series": "delay_china_installed",
+    "p05": 2.560571911859084,
+    "p25": 5.120651850658009,
+    "p50": 7.954510939656968,
+    "p75": 11.0191784624004,
+    "p95": 15.438726934106501,
+    "share_over_1m": 0.999
+   },
+   {
+    "run": "grid-20261214-54dd2256",
+    "role": "this build (restructure integration)",
+    "date": "2026-12-14",
+    "draws": "seed 1, i < 1,000 (matched to the canonical runs)",
+    "side": "relative",
+    "series": "relative_installed",
+    "p05": 2.2267148968228354,
+    "p25": 4.913149312441817,
+    "p50": 7.761994299865913,
+    "p75": 10.848339735971985,
+    "p95": 15.394866086306074,
+    "share_over_1m": 0.988
+   },
+   {
+    "run": "grid-20261214-54dd2256",
+    "role": "this build (restructure integration)",
+    "date": "2026-12-14",
+    "draws": "seed 1, i < 1,000 (matched to the canonical runs)",
+    "side": "west",
+    "series": "delay_west_installed",
+    "p05": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.013557279626772889,
+    "p95": 1.3746955330281936,
+    "share_over_1m": 0.067
+   },
+   {
+    "run": "grid-20261214-54dd2256",
+    "role": "this build (restructure integration)",
+    "date": "2026-12-14",
+    "draws": "seeds [1, 2, 3, 4, 5] x 2000",
+    "side": "china",
+    "series": "delay_china_installed",
+    "p05": 2.454856063767814,
+    "p50": 7.887281778203388,
+    "p95": 15.32735084268266,
+    "mean": 8.238354801487201,
+    "share_over_1m": 0.9985
+   },
+   {
+    "run": "grid-20261214-54dd2256",
+    "role": "this build (restructure integration)",
+    "date": "2026-12-14",
+    "draws": "seeds [1, 2, 3, 4, 5] x 2000",
+    "side": "relative",
+    "series": "relative_installed",
+    "p05": 2.2553793182861916,
+    "p50": 7.720208816829185,
+    "p95": 15.195603698851082,
+    "mean": 8.043945827378106,
+    "share_over_1m": 0.99
+   },
+   {
+    "run": "grid-20261214-54dd2256",
+    "role": "this build (restructure integration)",
+    "date": "2026-12-14",
+    "draws": "seeds [1, 2, 3, 4, 5] x 2000",
+    "side": "west",
+    "series": "delay_west_installed",
+    "p05": 0.0,
+    "p50": 0.0,
+    "p95": 1.216896073729259,
+    "mean": 0.19440897410909352,
+    "share_over_1m": 0.0602
+   }
+  ],
+  "side_note": "p6-c9e2eca0895e's 8.20 is the RELATIVE series (relative_installed, q16): n/a; China's own delay there is n/a (seed 1, i < 1,000). This build on the same draws: relative 7.76 (2.23-15.39), China 7.95 (2.56-15.44); on all its draws: relative 7.72 (2.26-15.20), China 7.89 (2.45-15.33). Compare like with like: side and draws.",
+  "why_it_moved": "Relative q16, changes in the median (they add up; paired medians differ where per-draw changes are skewed, see the file): from p6-c9e2's 8.20 to the frozen grid's 7.25 (-0.95). Draw set -0.22: c9e2's 8.20 was a high 1,000-draw median; like for like, its code on the grid's draws gives 7.98, so the code drift is 7.98 -> 7.25 (-0.73). Code steps: 1 West core: stock-and-flow, min of the power and supply paths +0.17; 2a Fleet wear: shared -> anchored -0.47; 2b Fleet wear: anchored -> consistent -0.39; 3 D1t: t=0 re-dated to end-2026 -0.07; 5 PX1: West sales rows on NVIDIA's own statements -0.03; 8 PX2 / PX3 value changes +0.03; 9a C2's west.gate0 widened 0.08|0.13|0.34 +0.03; every other step under 0.005 (validation/restructure/waterfall/WATERFALL.csv, D-RS-GRID-41, -41a). This build's own relative q16 median is 7.72 (+0.47 against the waterfall's end)."
+ },
+ "timing": {
+  "rule": "D-RS-GRID-36, kept by D-RS-GRID-43 AN-01",
+  "china_months_compute_pct_q": "index cut + k: k quarters after the cut starts",
+  "levels_q": "h100e / gw (China, West, relative) at q<k>: the END of quarter cut + k (China's start-of-quarter step cut + k + 1, the West's end-of-quarter index cut + k), one quarter later than China's months at q<k>",
+  "west_months_q": "the West's end-of-quarter index; relative months pair it with China's cut + k (under 0.01 months at q16 / q28)",
+  "calendar": "YYYYQn: the END of that quarter on every side"
+ },
+ "fade_gaps": {
+  "match_s4281+retal_tc+fade_discrete+realloc_floor": {
+   "twin": "match_s4281+retal_tc+fade_none+realloc_floor",
+   "q16": 0.029222543451771443,
+   "q28": 1.2924166958393979
+  },
+  "match_s4281+retal_tc+fade_discrete+realloc_full": {
+   "twin": "match_s4281+retal_tc+fade_none+realloc_full",
+   "q16": 0.000763409556498118,
+   "q28": 0.057009876581563645
+  },
+  "match_s4281+retal_tc+fade_discrete+realloc_mix": {
+   "twin": "match_s4281+retal_tc+fade_none+realloc_mix",
+   "q16": 0.021249230331289226,
+   "q28": 0.40806509353872755
+  },
+  "match_s4281+retal_tc+fade_discrete+realloc_none": {
+   "twin": "match_s4281+retal_tc+fade_none+realloc_none",
+   "q16": 0.15080176158067538,
+   "q28": 1.5155610299255056
+  },
+  "match_fold+retal_tcf+fade_discrete+realloc_floor": {
+   "twin": "match_fold+retal_tcf+fade_none+realloc_floor",
+   "q16": 0.016096378918055265,
+   "q28": 1.164972723810246
+  },
+  "match_fold+retal_tcf+fade_discrete+realloc_full": {
+   "twin": "match_fold+retal_tcf+fade_none+realloc_full",
+   "q16": 0.0005968558507483124,
+   "q28": 0.042530275954190344
+  },
+  "match_fold+retal_tcf+fade_discrete+realloc_mix": {
+   "twin": "match_fold+retal_tcf+fade_none+realloc_mix",
+   "q16": 0.015348664753028984,
+   "q28": 0.3700161065900076
+  },
+  "match_fold+retal_tcf+fade_discrete+realloc_none": {
+   "twin": "match_fold+retal_tcf+fade_none+realloc_none",
+   "q16": 0.10876424088879055,
+   "q28": 1.4650736160573725
+  }
+ },
+ "cts_dependent": {
+  "status": {
+   "source": "lanes over the coordinator's list",
+   "files": {
+    "grid/inputs/cts_ifp_dependent_rows.csv": "d37e40d5a6a99cda8adc2ad59f05dd8d8edc3a48354fe0ab1c5e3d885410e8e9",
+    "validation/restructure/CTS_INDEPENDENCE_eundo.csv": "2b640cc30a3c2ed17c6a8f9faed85dc9f32f070575fe1451983d673e7d242f5d",
+    "validation/restructure/px/CTS_INDEPENDENCE_px1.csv": "16e7876da4f3aece5b7af3960e772ad498dbf47d59815ec3cbe9b41b9641a228",
+    "validation/restructure/px/CTS_INDEPENDENCE_px2.csv": "c3b10717713970ca226a57b9affea0d0ac404c596ea95d78f6df6c5e40ce39c6",
+    "validation/restructure/px/CTS_INDEPENDENCE_px3.csv": "6effcdfd8a8a6e925067bb7cef153e911ebb381911929bed813fe6b9e28af91f"
+   },
+   "open_rows_ignored": 0,
+   "cts_only": [
+    "econ.cn.cn_owned_share",
+    "etch.M0_rel@smic",
+    "etch.covered_share.SA6691",
+    "fleet.logic.ai_fab_share",
+    "fleet.logic.ai_hbm_share",
+    "fleet.logic.ai_inflow_share",
+    "litho.M0@smic",
+    "litho.N_W0@smic",
+    "litho.covered_share",
+    "litho.covered_share.SA6691",
+    "litho_cn.vintage.2016",
+    "litho_cn.vintage.2019",
+    "litho_cn.vintage.2020",
+    "litho_cn.vintage.2025",
+    "litho_cn.vintage.2026",
+    "west_core.allies_share",
+    "west_core.b300e_per_wafer.n3",
+    "west_core.b300e_per_wafer.n4",
+    "west_core.cn_sales.2022",
+    "west_core.cn_sales.2023",
+    "west_core.cn_sales.2027",
+    "west_core.sales.2022",
+    "west_core.sales.2023",
+    "west_core.sales.2024",
+    "west_core.sales.2025",
+    "west_core.sales.2026",
+    "west_core.sales_scale",
+    "west_core.us_flow_ratio.2027",
+    "west_core.us_flow_ratio.2028",
+    "west_core.us_share"
+   ],
+   "tagged": {
+    "conv.compliant_stock0": "cts_sets_low+central",
+    "conv.output_mh100e_q": "cts_sets_low",
+    "conv.rent_stock0": "cts_sets_central",
+    "econ.cn.cn_owned_share": "cts_only",
+    "etch.M0_rel@smic": "cts_only",
+    "etch.covered_share.SA6691": "cts_only",
+    "fleet.logic.ai_fab_share": "cts_only",
+    "fleet.logic.ai_hbm_share": "cts_only",
+    "fleet.logic.ai_inflow_share": "cts_only",
+    "fleet.logic.ai_use_share": "cts_sets_low+central",
+    "import.pullforward_share": "cts_sets_low+high",
+    "litho.A_start": "cts_sets_high",
+    "litho.M0": "cts_sets_central",
+    "litho.M0@smic": "cts_only",
+    "litho.N_W0": "cts_sets_central",
+    "litho.N_W0@smic": "cts_only",
+    "litho.covered_share": "cts_only",
+    "litho.covered_share.SA6691": "cts_only",
+    "litho.vintage.2026": "cts_sets_central",
+    "litho_cn.vintage.2016": "cts_only",
+    "litho_cn.vintage.2019": "cts_only",
+    "litho_cn.vintage.2020": "cts_only",
+    "litho_cn.vintage.2021": "cts_sets_central",
+    "litho_cn.vintage.2022": "cts_sets_central",
+    "litho_cn.vintage.2023": "cts_sets_central",
+    "litho_cn.vintage.2024": "cts_sets_central",
+    "litho_cn.vintage.2025": "cts_only",
+    "litho_cn.vintage.2026": "cts_only",
+    "nonfab.compliant.growth_q_near": "cts_sets_central",
+    "nonfab.compliant.share": "cts_sets_central",
+    "nonfab.rented.share": "cts_sets_high",
+    "nonfab.smuggled.growth_q_near": "cts_sets_high",
+    "nonfab.smuggled.share": "cts_sets_low",
+    "surge.delivery_cap": "cts_sets_low+central+high",
+    "west.gate0": "cts_sets_high",
+    "west_core.allies_share": "cts_only",
+    "west_core.b300e_per_wafer.n3": "cts_only",
+    "west_core.b300e_per_wafer.n4": "cts_only",
+    "west_core.cn_sales.2022": "cts_only",
+    "west_core.cn_sales.2023": "cts_only",
+    "west_core.cn_sales.2024": "cts_sets_low+central+high",
+    "west_core.cn_sales.2025": "cts_sets_low+central+high",
+    "west_core.cn_sales.2026": "cts_sets_low+central+high",
+    "west_core.cn_sales.2027": "cts_only",
+    "west_core.gw0.us": "cts_sets_low",
+    "west_core.install_lag_q": "cts_sets_central",
+    "west_core.sales.2022": "cts_only",
+    "west_core.sales.2023": "cts_only",
+    "west_core.sales.2024": "cts_only",
+    "west_core.sales.2025": "cts_only",
+    "west_core.sales.2026": "cts_only",
+    "west_core.sales.2027": "cts_sets_central+high",
+    "west_core.sales_scale": "cts_only",
+    "west_core.us_flow_ratio.2027": "cts_only",
+    "west_core.us_flow_ratio.2028": "cts_only",
+    "west_core.us_share": "cts_only"
+   },
+   "own_central": {
+    "conv.compliant_stock0": 0.34,
+    "conv.rent_stock0": 0.2,
+    "econ.cn.cn_owned_share": 0.86,
+    "etch.M0_rel@smic": 2.0,
+    "etch.covered_share.SA6691": 0.8,
+    "fleet.logic.ai_fab_share": 0.33,
+    "fleet.logic.ai_hbm_share": 0.5,
+    "fleet.logic.ai_inflow_share": 0.22,
+    "fleet.logic.ai_use_share": 0.1,
+    "litho.M0": 13.9,
+    "litho.M0@smic": 1.2,
+    "litho.N_W0": 377.0,
+    "litho.N_W0@smic": 7.0,
+    "litho.covered_share": 0.8,
+    "litho.covered_share.SA6691": 0.65,
+    "litho.vintage.2026": 44.1,
+    "litho_cn.vintage.2016": 35.0,
+    "litho_cn.vintage.2019": 10.8,
+    "litho_cn.vintage.2020": 15.8,
+    "litho_cn.vintage.2021": 14.0,
+    "litho_cn.vintage.2022": 21.1,
+    "litho_cn.vintage.2023": 53.7,
+    "litho_cn.vintage.2024": 88.6,
+    "litho_cn.vintage.2025": 94.6,
+    "litho_cn.vintage.2026": 55.7,
+    "nonfab.compliant.growth_q_near": 0.0,
+    "nonfab.compliant.share": 0.25,
+    "surge.delivery_cap": 1.3,
+    "west_core.allies_share": 0.097,
+    "west_core.b300e_per_wafer.n3": 85.0,
+    "west_core.b300e_per_wafer.n4": 24.0,
+    "west_core.cn_sales.2022": 11000.0,
+    "west_core.cn_sales.2023": 15000.0,
+    "west_core.cn_sales.2024": 68000.0,
+    "west_core.cn_sales.2025": 220000.0,
+    "west_core.cn_sales.2026": 450000.0,
+    "west_core.cn_sales.2027": 1100000.0,
+    "west_core.install_lag_q": 1.0,
+    "west_core.sales.2027": 47000000.0,
+    "west_core.sales_scale": 1.0,
+    "west_core.us_flow_ratio.2027": 0.97619,
+    "west_core.us_flow_ratio.2028": 0.904762,
+    "west_core.us_share": 0.75
+   },
+   "interpretation": {},
+   "interpretation_without_xcheck": [],
+   "from_lanes": 125
+  },
+  "n_status_rows": 128,
+  "kinds": {
+   "cts_only": 30,
+   "cts_sets_central": 11,
+   "cts_sets_high": 4,
+   "cts_sets_low+central+high": 4,
+   "cts_sets_low": 3,
+   "cts_sets_low+central": 2,
+   "cts_sets_low+high": 1,
+   "cts_sets_central+high": 1
+  },
+  "paths": {
+   "conv.compliant_stock0": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_low+central"
+   },
+   "conv.output_mh100e_q": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_low"
+   },
+   "conv.rent_stock0": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_central"
+   },
+   "econ.cn.cn_owned_share": {
+    "path": "china_econ",
+    "reason": "lanes B4 / B5 (econ/china_econ): China usd lines",
+    "kind": "cts_only"
+   },
+   "etch.M0_rel@smic": {
+    "path": "none",
+    "reason": "not in the grid's draw table (not read by any grid run)",
+    "kind": "cts_only"
+   },
+   "etch.covered_share.SA6691": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_only"
+   },
+   "fleet.logic.ai_fab_share": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_only"
+   },
+   "fleet.logic.ai_hbm_share": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_only"
+   },
+   "fleet.logic.ai_inflow_share": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_only"
+   },
+   "fleet.logic.ai_use_share": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_low+central"
+   },
+   "import.pullforward_share": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_low+high"
+   },
+   "litho.A_start": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_high"
+   },
+   "litho.M0": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_central"
+   },
+   "litho.M0@smic": {
+    "path": "none",
+    "reason": "not in the grid's draw table (not read by any grid run)",
+    "kind": "cts_only"
+   },
+   "litho.N_W0": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_central"
+   },
+   "litho.N_W0@smic": {
+    "path": "none",
+    "reason": "not in the grid's draw table (not read by any grid run)",
+    "kind": "cts_only"
+   },
+   "litho.covered_share": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_only"
+   },
+   "litho.covered_share.SA6691": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_only"
+   },
+   "litho.vintage.2026": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_central"
+   },
+   "litho_cn.vintage.2016": {
+    "path": "china",
+    "reason": "read by the China core's vintage ages (model/bchina.py, foreign_fix on in configs/toy.yaml)",
+    "kind": "cts_only"
+   },
+   "litho_cn.vintage.2019": {
+    "path": "china",
+    "reason": "read by the China core's vintage ages (model/bchina.py, foreign_fix on in configs/toy.yaml)",
+    "kind": "cts_only"
+   },
+   "litho_cn.vintage.2020": {
+    "path": "china",
+    "reason": "read by the China core's vintage ages (model/bchina.py, foreign_fix on in configs/toy.yaml)",
+    "kind": "cts_only"
+   },
+   "litho_cn.vintage.2021": {
+    "path": "china",
+    "reason": "read by the China core's vintage ages (model/bchina.py, foreign_fix on in configs/toy.yaml)",
+    "kind": "cts_sets_central"
+   },
+   "litho_cn.vintage.2022": {
+    "path": "china",
+    "reason": "read by the China core's vintage ages (model/bchina.py, foreign_fix on in configs/toy.yaml)",
+    "kind": "cts_sets_central"
+   },
+   "litho_cn.vintage.2023": {
+    "path": "china",
+    "reason": "read by the China core's vintage ages (model/bchina.py, foreign_fix on in configs/toy.yaml)",
+    "kind": "cts_sets_central"
+   },
+   "litho_cn.vintage.2024": {
+    "path": "china",
+    "reason": "read by the China core's vintage ages (model/bchina.py, foreign_fix on in configs/toy.yaml)",
+    "kind": "cts_sets_central"
+   },
+   "litho_cn.vintage.2025": {
+    "path": "china",
+    "reason": "read by the China core's vintage ages (model/bchina.py, foreign_fix on in configs/toy.yaml)",
+    "kind": "cts_only"
+   },
+   "litho_cn.vintage.2026": {
+    "path": "china",
+    "reason": "read by the China core's vintage ages (model/bchina.py, foreign_fix on in configs/toy.yaml)",
+    "kind": "cts_only"
+   },
+   "nonfab.compliant.growth_q_near": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_central"
+   },
+   "nonfab.compliant.share": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_central"
+   },
+   "nonfab.rented.share": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_high"
+   },
+   "nonfab.smuggled.growth_q_near": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_high"
+   },
+   "nonfab.smuggled.share": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_low"
+   },
+   "surge.delivery_cap": {
+    "path": "china",
+    "reason": "a row of the grid's draw table outside the West and econ blocks: read by the China core",
+    "kind": "cts_sets_low+central+high"
+   },
+   "west.gate0": {
+    "path": "west",
+    "reason": "the West core's build-out and power block (model/bwest.py)",
+    "kind": "cts_sets_high"
+   },
+   "west_core.allies_share": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   },
+   "west_core.b300e_per_wafer.n3": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   },
+   "west_core.b300e_per_wafer.n4": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   },
+   "west_core.cn_sales.2022": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   },
+   "west_core.cn_sales.2023": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   },
+   "west_core.cn_sales.2024": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_sets_low+central+high"
+   },
+   "west_core.cn_sales.2025": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_sets_low+central+high"
+   },
+   "west_core.cn_sales.2026": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_sets_low+central+high"
+   },
+   "west_core.cn_sales.2027": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   },
+   "west_core.gw0.us": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_sets_low"
+   },
+   "west_core.install_lag_q": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_sets_central"
+   },
+   "west_core.sales.2022": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   },
+   "west_core.sales.2023": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   },
+   "west_core.sales.2024": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   },
+   "west_core.sales.2025": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   },
+   "west_core.sales.2026": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   },
+   "west_core.sales.2027": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_sets_central+high"
+   },
+   "west_core.sales_scale": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   },
+   "west_core.us_flow_ratio.2027": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   },
+   "west_core.us_flow_ratio.2028": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   },
+   "west_core.us_share": {
+    "path": "west",
+    "reason": "the West core (model/west_core.py)",
+    "kind": "cts_only"
+   }
+  },
+  "by_tier": {
+   "tier 1": {
+    "built": 15711,
+    "tagged": 15711,
+    "share_tagged": 1.0
+   },
+   "tier 2": {
+    "built": 10908,
+    "tagged": 10908,
+    "share_tagged": 1.0
+   },
+   "tier 3": {
+    "built": 7834,
+    "tagged": 7504,
+    "share_tagged": 0.9579
+   },
+   "tier 4": {
+    "built": 1180,
+    "tagged": 1180,
+    "share_tagged": 1.0
+   },
+   "tier 5": {
+    "built": 246707,
+    "tagged": 245375,
+    "share_tagged": 0.9946
+   }
+  },
+  "probe": {
+   "combos": [
+    "match_s4281+retal_tc+realloc_none",
+    "match_fold+retal_tcf+realloc_none"
+   ],
+   "twins": {
+    "match_fold+retal_tcf": {
+     "pair": "match_fold+realloc_none+retal_tcf",
+     "identical": true,
+     "combos": [
+      "match_fold+retal_tcf"
+     ]
+    },
+    "match_s4281+retal_tc": {
+     "pair": "match_s4281+realloc_none+retal_tc",
+     "identical": true,
+     "combos": [
+      "match_s4281+retal_tc"
+     ]
+    }
+   },
+   "seed": 1,
+   "n": 2000,
+   "horizons_q": [
+    8,
+    16,
+    28
+   ],
+   "params": [
+    "conv.compliant_stock0",
+    "conv.output_mh100e_q",
+    "conv.rent_stock0",
+    "etch.covered_share.SA6691",
+    "fleet.logic.ai_fab_share",
+    "fleet.logic.ai_hbm_share",
+    "fleet.logic.ai_inflow_share",
+    "fleet.logic.ai_use_share",
+    "import.pullforward_share",
+    "litho.A_start",
+    "litho.M0",
+    "litho.N_W0",
+    "litho.covered_share",
+    "litho.covered_share.SA6691",
+    "litho.vintage.2026",
+    "litho_cn.vintage.2016",
+    "litho_cn.vintage.2019",
+    "litho_cn.vintage.2020",
+    "litho_cn.vintage.2021",
+    "litho_cn.vintage.2022",
+    "litho_cn.vintage.2023",
+    "litho_cn.vintage.2024",
+    "litho_cn.vintage.2025",
+    "litho_cn.vintage.2026",
+    "nonfab.compliant.growth_q_near",
+    "nonfab.compliant.share",
+    "nonfab.rented.share",
+    "nonfab.smuggled.growth_q_near",
+    "nonfab.smuggled.share",
+    "surge.delivery_cap",
+    "west.gate0",
+    "west_core.allies_share",
+    "west_core.b300e_per_wafer.n3",
+    "west_core.b300e_per_wafer.n4",
+    "west_core.cn_sales.2022",
+    "west_core.cn_sales.2023",
+    "west_core.cn_sales.2024",
+    "west_core.cn_sales.2025",
+    "west_core.cn_sales.2026",
+    "west_core.cn_sales.2027",
+    "west_core.gw0.us",
+    "west_core.install_lag_q",
+    "west_core.sales.2022",
+    "west_core.sales.2023",
+    "west_core.sales.2024",
+    "west_core.sales.2025",
+    "west_core.sales.2026",
+    "west_core.sales.2027",
+    "west_core.sales_scale",
+    "west_core.us_flow_ratio.2027",
+    "west_core.us_flow_ratio.2028",
+    "west_core.us_share"
+   ],
+   "own_central": {
+    "conv.compliant_stock0": 0.34,
+    "conv.rent_stock0": 0.2,
+    "etch.covered_share.SA6691": 0.8,
+    "fleet.logic.ai_fab_share": 0.33,
+    "fleet.logic.ai_hbm_share": 0.5,
+    "fleet.logic.ai_inflow_share": 0.22,
+    "fleet.logic.ai_use_share": 0.1,
+    "litho.M0": 13.9,
+    "litho.N_W0": 377.0,
+    "litho.covered_share": 0.8,
+    "litho.covered_share.SA6691": 0.65,
+    "litho.vintage.2026": 44.1,
+    "litho_cn.vintage.2016": 35.0,
+    "litho_cn.vintage.2019": 10.8,
+    "litho_cn.vintage.2020": 15.8,
+    "litho_cn.vintage.2021": 14.0,
+    "litho_cn.vintage.2022": 21.1,
+    "litho_cn.vintage.2023": 53.7,
+    "litho_cn.vintage.2024": 88.6,
+    "litho_cn.vintage.2025": 94.6,
+    "litho_cn.vintage.2026": 55.7,
+    "nonfab.compliant.growth_q_near": 0.0,
+    "nonfab.compliant.share": 0.25,
+    "surge.delivery_cap": 1.3,
+    "west_core.allies_share": 0.097,
+    "west_core.b300e_per_wafer.n3": 85.0,
+    "west_core.b300e_per_wafer.n4": 24.0,
+    "west_core.cn_sales.2022": 11000.0,
+    "west_core.cn_sales.2023": 15000.0,
+    "west_core.cn_sales.2024": 68000.0,
+    "west_core.cn_sales.2025": 220000.0,
+    "west_core.cn_sales.2026": 450000.0,
+    "west_core.cn_sales.2027": 1100000.0,
+    "west_core.install_lag_q": 1.0,
+    "west_core.sales.2027": 47000000.0,
+    "west_core.sales_scale": 1.0,
+    "west_core.us_flow_ratio.2027": 0.97619,
+    "west_core.us_flow_ratio.2028": 0.904762,
+    "west_core.us_share": 0.75
+   },
+   "interpretation": {},
+   "table": "GRID_CTS_PROBE.csv",
+   "decision": "D-RS-GRID-39, D-RS-GRID-40, D-RS-GRID-42"
+  },
+  "swing_reasons": {
+   "probe_not_covering_combo": 276778,
+   "probe_not_covering_metric": 3828,
+   "": 72
+  },
+  "own_central_reasons": {
+   "probe_not_covering_combo": 276778,
+   "probe_not_covering_metric": 3828,
+   "": 72
+  },
+  "decision": "D-RS-GRID-38, D-RS-GRID-39, D-RS-GRID-42"
+ },
+ "d1_sum_gap": {
+  "max_rel_gap": 0.00020627969861485975,
+  "fail_above": 0.001,
+  "note": "largest relative gap, over draws, steps and scenarios, between D1's by-source China stock and the run's own total; the seed-1 smoke found 3.0e-4 in 5 of 2,000 draws at the last step (text_jpresist_alone, shocked), an open D1 finding"
+ },
+ "tiers": {
+  "rule": {
+   "1": "headline rows of every combo at q8 / q16 / q28: months delay_installed (China, West, relative); h100e baseline / shocked / diff of China installed and of the West core's compute (powered; the West installed line is the supply path, tier 5 there); gw installed_power(_derived) and West binding_power_share. Timing: the level rows (h100e, gw) at q<k> are the END of quarter cut + k, one quarter later than China's months / compute_pct at q<k> (cut + k): not the same date (D-RS-GRID-36, -43 AN-01)",
+   "2": "China h100e by source at horizons 2027Q1 and 2027Q4, each the END of that quarter (2027Q1 = end of 2027Q1 = the run's step 1; 2027Q4 = end-2027 = step 4); the end-2026 stock (step 0) is CTS_COMPARISON's china|end2026_equivalent (D-RS-D1T-01, D-RS-GRID-36)",
+   "3": "usd lines output_va (v2 state x Tc), realloc_cost, fade_loss, export_revenue, replacement_cost",
+   "4": "the CTS comparison points: h100e installed baseline at 2027Q1 and 2027Q4 (China, West) and grid/CTS_COMPARISON.csv, with its diagnostic rows china|end2026_total_vs_cts and _vs_ifp (D-RS-GRID-32, -35)",
+   "5": "everything else"
+  },
+  "by_tier_status": {
+   "tier 1": {
+    "not_built": 4809,
+    "ok": 11223,
+    "provisional": 4488
+   },
+   "tier 2": {
+    "not_built": 2772,
+    "ok": 0,
+    "provisional": 10908
+   },
+   "tier 3": {
+    "not_built": 5404,
+    "ok": 1074,
+    "provisional": 6760
+   },
+   "tier 4": {
+    "not_built": 340,
+    "ok": 1008,
+    "provisional": 172
+   },
+   "tier 5": {
+    "not_built": 72485,
+    "ok": 115512,
+    "provisional": 131195
+   }
+  },
+  "provisional_reasons_tiers_1_4": [
+   {
+    "tier": 1,
+    "reason": "chain cut: provisional id, C2 core months (D-RS-C2-06 item 6)",
+    "cells": 60
+   },
+   {
+    "tier": 1,
+    "reason": "derived: facility watts per H100e (D-RS-D1-03)",
+    "cells": 2727
+   },
+   {
+    "tier": 1,
+    "reason": "fade slice / no-fade reference, not the headline (D-RS-INT-FADE, D-RS-GRID-11)",
+    "cells": 384
+   },
+   {
+    "tier": 1,
+    "reason": "far-horizon level: one 2025-26 facility W per H100e held flat to 2035 and the stock includes rented-abroad compute (D-RS-D1-03; D-RS-GRID-43 AN-04)",
+    "cells": 606
+   },
+   {
+    "tier": 1,
+    "reason": "fleet-wear named slice, not the headline (D-RS-B4W-04, D-RS-B4A-05)",
+    "cells": 384
+   },
+   {
+    "tier": 1,
+    "reason": "fleet-wear named slice, not the headline (D-RS-B4W-04, D-RS-B4A-05); known wrong in mechanism (D-RS-B4W-01)",
+    "cells": 192
+   },
+   {
+    "tier": 1,
+    "reason": "lower bound: unmapped inputs (D-RS-B1-08)",
+    "cells": 900
+   },
+   {
+    "tier": 1,
+    "reason": "new policy, first-pass mapping (D-RS-A1-03)",
+    "cells": 135
+   },
+   {
+    "tier": 1,
+    "reason": "takeover variant: conditional on a takeover, probability not estimated (D-RS-INT-TAKEOVER item 4)",
+    "cells": 192
+   },
+   {
+    "tier": 2,
+    "reason": "by source: drawn starting split graded D (D-RS-D1-05; ok at C or better, D-RS-D1E-01)",
+    "cells": 10908
+   },
+   {
+    "tier": 2,
+    "reason": "fade slice / no-fade reference, not the headline (D-RS-INT-FADE, D-RS-GRID-11)",
+    "cells": 576
+   },
+   {
+    "tier": 2,
+    "reason": "fleet-wear named slice, not the headline (D-RS-B4W-04, D-RS-B4A-05)",
+    "cells": 576
+   },
+   {
+    "tier": 2,
+    "reason": "fleet-wear named slice, not the headline (D-RS-B4W-04, D-RS-B4A-05); known wrong in mechanism (D-RS-B4W-01)",
+    "cells": 288
+   },
+   {
+    "tier": 2,
+    "reason": "new policy, first-pass mapping (D-RS-A1-03)",
+    "cells": 216
+   },
+   {
+    "tier": 2,
+    "reason": "takeover variant: conditional on a takeover, probability not estimated (D-RS-INT-TAKEOVER item 4)",
+    "cells": 288
+   },
+   {
+    "tier": 3,
+    "reason": "B5 first pass, grade D input (deviations.yaml D-RS-B5-01..05)",
+    "cells": 360
+   },
+   {
+    "tier": 3,
+    "reason": "chain cut: provisional id, C2 core months (D-RS-C2-06 item 6)",
+    "cells": 16
+   },
+   {
+    "tier": 3,
+    "reason": "fade slice / no-fade reference, not the headline (D-RS-INT-FADE, D-RS-GRID-11)",
+    "cells": 256
+   },
+   {
+    "tier": 3,
+    "reason": "fleet-wear named slice, not the headline (D-RS-B4W-04, D-RS-B4A-05)",
+    "cells": 256
+   },
+   {
+    "tier": 3,
+    "reason": "fleet-wear named slice, not the headline (D-RS-B4W-04, D-RS-B4A-05); known wrong in mechanism (D-RS-B4W-01)",
+    "cells": 128
+   },
+   {
+    "tier": 3,
+    "reason": "lower bound: market rent / buy price, no shock premium; lost in-use H100e from D1's allocation or the C2 core (D-RS-B2-01)",
+    "cells": 4720
+   },
+   {
+    "tier": 3,
+    "reason": "lower bound: unmapped inputs (D-RS-B1-08)",
+    "cells": 240
+   },
+   {
+    "tier": 3,
+    "reason": "new policy, first-pass mapping (D-RS-A1-03)",
+    "cells": 96
+   },
+   {
+    "tier": 3,
+    "reason": "open finding D-RS-A2-07 (TW block only): its LFP cathode volume still rests on HS 284290 x grade-D shares (no import record captured); US / JP / KR re-derived from China's CN8 28429040 record (D-RS-A2-07c, D-RS-GRID-30a)",
+    "cells": 252
+   },
+   {
+    "tier": 3,
+    "reason": "takeover variant: conditional on a takeover, probability not estimated (D-RS-INT-TAKEOVER item 4)",
+    "cells": 128
+   },
+   {
+    "tier": 3,
+    "reason": "two-state sum (S2 at (s, i) + C0 at ((s mod 5) + 1, i)), no joint cap (D-RS-A2-04)",
+    "cells": 312
+   },
+   {
+    "tier": 3,
+    "reason": "upper reading: the rest's fade multiplier valued, capped per draw-quarter at the rest's cut loss; AI subfleet not valued (D-RS-GRID-27; the PAIRED_FADE combos carry the paired reading, D-RS-A10PAIR-01)",
+    "cells": 1212
+   },
+   {
+    "tier": 4,
+    "reason": "chain cut: provisional id, C2 core months (D-RS-C2-06 item 6)",
+    "cells": 4
+   },
+   {
+    "tier": 4,
+    "reason": "fade slice / no-fade reference, not the headline (D-RS-INT-FADE, D-RS-GRID-11)",
+    "cells": 32
+   },
+   {
+    "tier": 4,
+    "reason": "fleet-wear named slice, not the headline (D-RS-B4W-04, D-RS-B4A-05)",
+    "cells": 32
+   },
+   {
+    "tier": 4,
+    "reason": "fleet-wear named slice, not the headline (D-RS-B4W-04, D-RS-B4A-05); known wrong in mechanism (D-RS-B4W-01)",
+    "cells": 16
+   },
+   {
+    "tier": 4,
+    "reason": "lower bound: unmapped inputs (D-RS-B1-08)",
+    "cells": 60
+   },
+   {
+    "tier": 4,
+    "reason": "new policy, first-pass mapping (D-RS-A1-03)",
+    "cells": 12
+   },
+   {
+    "tier": 4,
+    "reason": "takeover variant: conditional on a takeover, probability not estimated (D-RS-INT-TAKEOVER item 4)",
+    "cells": 16
+   }
+  ]
+ },
+ "cts_comparison": [
+  {
+   "point": "us|end2026",
+   "unit": "M H100e",
+   "n": 10000,
+   "p05": 26.872316119293817,
+   "p10": 28.64170766492553,
+   "p50": 38.30210642153877,
+   "p90": 49.2120103749918,
+   "p95": 51.87963932346566,
+   "mean": 38.64147451360952,
+   "ref_low": 27.791830000000004,
+   "ref_central": 40.42448,
+   "ref_high": 53.05713000000001,
+   "ref": "CTS US installed end-2026, 16M B300e (11-21M) x 2.52653 H100e per B300e (west_core.h100e_per_b300e, the model's conversion; CTS's own rounding 2.5 gives 1% lower, D-RS-GRID-43 AN-13) (USC1-CTS-001, -018), p10-p90; the West core's installed chips (supply path: CTS counts chips installed, not powered compute)",
+   "status": "provisional",
+   "tier": 4,
+   "median_in_ref": true,
+   "share_draws_in_ref": 0.893
+  },
+  {
+   "point": "us|end2027",
+   "unit": "M H100e",
+   "n": 10000,
+   "p05": 72.2112665714394,
+   "p10": 77.2681276648322,
+   "p50": 103.9430678013016,
+   "p90": 133.75583398185466,
+   "p95": 140.7702376919259,
+   "mean": 104.75255739966799,
+   "ref_low": 88.42855,
+   "ref_central": 106.11426000000002,
+   "ref_high": 126.32650000000001,
+   "ref": "CTS US installed end-2027, 42M B300e (35-50M) x 2.52653 H100e per B300e (west_core.h100e_per_b300e, the model's conversion; CTS's own rounding 2.5 gives 1% lower, D-RS-GRID-43 AN-13) (USC1-CTS-010), p10-p90; the West core's installed chips (supply path, powered or not: CTS counts chips installed) at the end of 2027Q4",
+   "status": "provisional",
+   "tier": 4,
+   "median_in_ref": true,
+   "share_draws_in_ref": 0.5641
+  },
+  {
+   "point": "us|growth_2027",
+   "unit": "share",
+   "n": 10000,
+   "p05": 1.419886234805614,
+   "p10": 1.4975563275267276,
+   "p50": 1.7349769913347555,
+   "p90": 1.8978893207218006,
+   "p95": 1.931708956977944,
+   "mean": 1.7135034427764275,
+   "ref_low": null,
+   "ref_central": 1.625,
+   "ref_high": null,
+   "ref": "CTS central end-2027 / end-2026 - 1 (no stated range)",
+   "status": "provisional",
+   "tier": 4
+  },
+  {
+   "point": "west|end2026",
+   "unit": "M H100e",
+   "n": 10000,
+   "p05": 30.44638811547512,
+   "p10": 32.49377267914019,
+   "p50": 43.381003480018514,
+   "p90": 55.57637894829327,
+   "p95": 58.53785053760568,
+   "mean": 43.745128156495056,
+   "ref_low": 32.84489000000001,
+   "ref_central": 45.477540000000005,
+   "ref_high": 58.11019,
+   "ref": "CTS US + allies end-2026, 18M B300e (13-23M) x 2.52653 H100e per B300e (west_core.h100e_per_b300e, the model's conversion; CTS's own rounding 2.5 gives 1% lower, D-RS-GRID-43 AN-13) (USC1-CTS-004), p10-p90",
+   "status": "provisional",
+   "tier": 4,
+   "median_in_ref": true,
+   "share_draws_in_ref": 0.8325
+  },
+  {
+   "point": "west|end2027",
+   "unit": "M H100e",
+   "n": 10000,
+   "p05": 84.0940290648432,
+   "p10": 90.18120989021594,
+   "p50": 120.51122413556597,
+   "p90": 154.80044131509786,
+   "p95": 163.03220714378074,
+   "mean": 121.49816975158355,
+   "ref_low": null,
+   "ref_central": null,
+   "ref_high": null,
+   "ref": "no CTS figure for US + allies at end-2027; the core's installed chips at the end of 2027Q4",
+   "status": "provisional",
+   "tier": 4
+  },
+  {
+   "point": "west|growth_2027",
+   "unit": "share",
+   "n": 10000,
+   "p05": 1.4909918883102908,
+   "p10": 1.5713683568444097,
+   "p50": 1.8127009092821775,
+   "p90": 1.9382340636502355,
+   "p95": 1.9644238805397056,
+   "mean": 1.7801491171145931,
+   "ref_low": null,
+   "ref_central": null,
+   "ref_high": null,
+   "ref": "no reference; end-2027 / end-2026 - 1 (installed chips)",
+   "status": "provisional",
+   "tier": 4
+  },
+  {
+   "point": "china|end2026_equivalent",
+   "unit": "M H100e",
+   "n": 10000,
+   "p05": 2.0068701430729465,
+   "p10": 2.39596346334946,
+   "p50": 4.683831364022421,
+   "p90": 8.316673909408534,
+   "p95": 9.511130797620194,
+   "mean": 5.088184525064647,
+   "ref_low": 3.73,
+   "ref_central": 4.14,
+   "ref_high": 4.59,
+   "ref": "Q4-D-001-c1 China stock end-2026, in China, every chip (CTS states no China stock on this tree's evidence); the run's t=0 level (step 0, the start of 2027Q1; D-RS-D1T-01, D-RS-GRID-36); p10-p90",
+   "status": "provisional",
+   "tier": 4,
+   "median_in_ref": false,
+   "share_draws_in_ref": 0.1582
+  },
+  {
+   "point": "china|t0_2027Q1",
+   "unit": "M H100e",
+   "n": 10000,
+   "p05": 2.467135312568035,
+   "p10": 2.8797619252635593,
+   "p50": 5.195840360784829,
+   "p90": 8.854168789289076,
+   "p95": 10.054514531452055,
+   "mean": 5.596540722624675,
+   "ref_low": 4.23,
+   "ref_central": 4.65,
+   "ref_high": 5.12,
+   "ref": "Q4-D-001-c1 China stock at the END of 2027Q1 (2027-03-31: end-2026 + 2027Q1 additions); the run's step-1 level (D-RS-GRID-36); p10-p90",
+   "status": "provisional",
+   "tier": 4,
+   "median_in_ref": false,
+   "share_draws_in_ref": 0.163
+  },
+  {
+   "point": "china|end2027",
+   "unit": "M H100e",
+   "n": 10000,
+   "p05": 3.9730863081966286,
+   "p10": 4.482596827256355,
+   "p50": 6.993191511344756,
+   "p90": 10.86269618676222,
+   "p95": 12.116643719403056,
+   "mean": 7.393667457444465,
+   "ref_low": null,
+   "ref_central": null,
+   "ref_high": null,
+   "ref": "no reference; the END of 2027Q4, the run's step-4 level (China's levels are start-of-quarter, D-RS-D1T-01; the cell reads step j + 1 for label j, D-RS-GRID-36): four quarters after end-2026",
+   "status": "provisional",
+   "tier": 4
+  },
+  {
+   "point": "china|added_2027",
+   "unit": "M H100e",
+   "n": 10000,
+   "p05": 1.6286770200296905,
+   "p10": 1.767546304577135,
+   "p50": 2.382992130462643,
+   "p90": 3.0943264068151577,
+   "p95": 3.3004172427044365,
+   "mean": 2.4139430052517477,
+   "ref_low": null,
+   "ref_central": null,
+   "ref_high": null,
+   "ref": "no reference; gross 2027 additions = the flows of steps 0-3 (2027Q1-2027Q4; D-RS-GRID-36)",
+   "status": "provisional",
+   "tier": 4
+  },
+  {
+   "point": "china|growth_2027",
+   "unit": "share",
+   "n": 10000,
+   "p05": 0.23503580147887648,
+   "p10": 0.27165250572888605,
+   "p50": 0.4864312579632696,
+   "p90": 0.9183008371231284,
+   "p95": 1.0779635853963592,
+   "mean": 0.5489004749118704,
+   "ref_low": null,
+   "ref_central": null,
+   "ref_high": null,
+   "ref": "no reference; end-2027 (step 4) / end-2026 (step 0) - 1: four quarters (D-RS-GRID-36)",
+   "status": "provisional",
+   "tier": 4
+  },
+  {
+   "point": "china|end2026_total_vs_cts",
+   "unit": "M H100e",
+   "n": 10000,
+   "p05": 2.0068701430729465,
+   "p10": 2.39596346334946,
+   "p50": 4.683831364022421,
+   "p90": 8.316673909408534,
+   "p95": 9.511130797620194,
+   "mean": 5.088184525064647,
+   "ref_low": null,
+   "ref_central": 3.5428,
+   "ref_high": null,
+   "ref": "CTS total on the same basis (D1e's reconciling total row)",
+   "status": "provisional",
+   "tier": 4,
+   "basis": "shipped (not installed), in China, ex-RTX-class / compliant cards, ex-rented-abroad, end-2026 (the run's t=0 level, step 0; D-RS-D1T-01, D-RS-GRID-36); ours = the run's draws on this basis",
+   "gap_p50": 1.1410313640224206,
+   "ours_d1e": 4.2438,
+   "gap_d1e": 0.7009,
+   "reason": "D1e total_gap.csv vs CTS: ours 4.244 - theirs 3.543 = +0.701; flows that put us above: method: Q4's Monte Carlo P50 over the sum of its centrals +0.333 [grade D]; domestic: Huawei + Cambricon, 2026 +0.211 [grade C/D]; domestic: Huawei + Cambricon, sold to end-2025 +0.16 [grade A/B/C/D]; method: the model's draws over Q4's P50 +0.104 [grade C]; domestic: other designers (T-Head, Kunlunxin, Hygon, MetaX, Enflame ...), sold to end-2025 +0.0851 [grade C]; licensed: pre-control A100s (before Oct 2022) +0.048 [grade B/D]. NOTE: D1e's reconciliation (ours 4.244, gap +0.70) predates D1t's re-dating of t=0 (D-RS-D1T-01); this row is at the re-dated level, p50 4.684 (gap +1.14), so +0.44M of its gap is not in the flows listed; re-run pending (D-RS-GRID-36)",
+   "d1e_sha256": "a17234a229b2181a80c4ad046643736be8c69abcb23199b8d6bf125d2a0971c9"
+  },
+  {
+   "point": "china|end2026_total_vs_ifp",
+   "unit": "M H100e",
+   "n": 10000,
+   "p05": 2.0068701430729465,
+   "p10": 2.39596346334946,
+   "p50": 4.683831364022421,
+   "p90": 8.316673909408534,
+   "p95": 9.511130797620194,
+   "mean": 5.088184525064647,
+   "ref_low": null,
+   "ref_central": 3.235,
+   "ref_high": null,
+   "ref": "IFP total on the same basis (D1e's reconciling total row)",
+   "status": "provisional",
+   "tier": 4,
+   "basis": "shipped (not installed), in China, ex-RTX-class / compliant cards, ex-rented-abroad, end-2026 (the run's t=0 level, step 0; D-RS-D1T-01, D-RS-GRID-36); ours = the run's draws on this basis",
+   "gap_p50": 1.4488313640224209,
+   "ours_d1e": 4.2438,
+   "gap_d1e": 1.0088,
+   "reason": "D1e total_gap.csv vs IFP: ours 4.244 - theirs 3.235 = +1.01; flows that put us above: method: Q4's Monte Carlo P50 over the sum of its centrals +0.333 [grade D]; domestic: other designers (T-Head, Kunlunxin, Hygon, MetaX, Enflame ...), sold to end-2025 +0.292 [grade C]; domestic: Huawei + Cambricon, 2026 +0.242 [grade C/D]; method: the model's draws over Q4's P50 +0.104 [grade C]; domestic: other designers, 2026 +0.0584 [grade C/D]; licensed: pre-control A100s (before Oct 2022) +0.0251 [grade B/D]; smuggled: data-centre chips, 2026 +0.009 [grade D]; licensed: China-spec chips Q4 2022 to 2025 (A800, H800, H20, MI308X) +0.0086 [grade B]; domestic: Huawei + Cambricon, sold to end-2025 +0.007 [grade A/B/C/D]. NOTE: D1e's reconciliation (ours 4.244, gap +1.01) predates D1t's re-dating of t=0 (D-RS-D1T-01); this row is at the re-dated level, p50 4.684 (gap +1.45), so +0.44M of its gap is not in the flows listed; re-run pending (D-RS-GRID-36)",
+   "d1e_sha256": "a17234a229b2181a80c4ad046643736be8c69abcb23199b8d6bf125d2a0971c9"
+  }
+ ],
+ "firm_loss_source": "grid/parts/f1_firm_loss.csv",
+ "pending": [
+  "stub combo not built: pol_immersion_sales_ban_all+takeover_no_unlock",
+  "stub combo not built: match_s4281+retal_tc+fade_continuous+realloc_none",
+  "stub combo not built: match_fold+retal_tcf+fade_continuous+realloc_none",
+  "stub combo not built: match_s4281+retal_tc+fade_reach_F_half+realloc_none",
+  "stub combo not built: match_fold+retal_tcf+fade_reach_F_half+realloc_none",
+  "stub combo not built: match_s4281+retal_tc+fade_reach_O_half+realloc_none",
+  "stub combo not built: match_fold+retal_tcf+fade_reach_O_half+realloc_none",
+  "stub combo not built: match_s4281+retal_tc+fade_reach_ai_yield_half+realloc_none",
+  "stub combo not built: match_fold+retal_tcf+fade_reach_ai_yield_half+realloc_none",
+  "stub combo not built: match_s4281+retal_tc+fade_reach_all+realloc_none",
+  "stub combo not built: match_fold+retal_tcf+fade_reach_all+realloc_none",
+  "stub combo not built: match_s4281+retal_tc+fade_reach_coupling_O+realloc_none",
+  "stub combo not built: match_fold+retal_tcf+fade_reach_coupling_O+realloc_none",
+  "stub combo not built: match_s4281+retal_tc+fade_reach_headline+realloc_none",
+  "stub combo not built: match_fold+retal_tcf+fade_reach_headline+realloc_none",
+  "stub combo not built: match_s4281+retal_tc+fade_reach_none+realloc_none",
+  "stub combo not built: match_fold+retal_tcf+fade_reach_none+realloc_none",
+  "stub combo not built: overwatch_ndaa10321_loosen",
+  "stub combo not built: match_s4281+retal_tc+parts_dry+realloc_none",
+  "stub combo not built: match_fold+retal_tcf+parts_dry+realloc_none",
+  "stub combo not built: match_s4281+retal_tc+parts_leak_all+realloc_none",
+  "stub combo not built: match_fold+retal_tcf+parts_leak_all+realloc_none",
+  "stub combo not built: match_s4281+retal_tc+parts_stocked+realloc_none",
+  "stub combo not built: match_fold+retal_tcf+parts_stocked+realloc_none",
+  "stub combo not built: pol_roadmap_nodes",
+  "stub combo not built: pol_secondary_parts_upgrade_ban",
+  "stub combo not built: match_s4281+retal_tc+realloc_none+us_site_migration_zero",
+  "stub combo not built: match_fold+retal_tcf+realloc_none+us_site_migration_zero",
+  "stub combo not built: blade_ndaa10311",
+  "stub combo not built: enf_ndaa10322"
+ ],
+ "gate0_pending": false,
+ "timing_s": {
+  "phase1_west_s": 33.1,
+  "phase2_core_s": 1252.5,
+  "phase3_assemble_s": 37.6,
+  "total_s": 1324.5
+ },
+ "groups": 39,
+ "decisions": [
+  "D-RS-GRID-01",
+  "D-RS-GRID-02",
+  "D-RS-GRID-03",
+  "D-RS-GRID-04",
+  "D-RS-GRID-05",
+  "D-RS-GRID-06",
+  "D-RS-GRID-07",
+  "D-RS-GRID-08",
+  "D-RS-GRID-09",
+  "D-RS-GRID-10",
+  "D-RS-GRID-11",
+  "D-RS-GRID-12",
+  "D-RS-GRID-13",
+  "D-RS-GRID-14",
+  "D-RS-GRID-15",
+  "D-RS-GRID-16",
+  "D-RS-GRID-17",
+  "D-RS-GRID-18",
+  "D-RS-GRID-19",
+  "D-RS-GRID-20",
+  "D-RS-GRID-21",
+  "D-RS-GRID-22",
+  "D-RS-GRID-23",
+  "D-RS-GRID-24",
+  "D-RS-GRID-25",
+  "D-RS-GRID-26",
+  "D-RS-GRID-27",
+  "D-RS-GRID-28",
+  "D-RS-GRID-29",
+  "D-RS-GRID-30",
+  "D-RS-GRID-31",
+  "D-RS-GRID-32",
+  "D-RS-GRID-33",
+  "D-RS-GRID-34",
+  "D-RS-GRID-35",
+  "D-RS-GRID-36",
+  "D-RS-GRID-37",
+  "D-RS-GRID-38",
+  "D-RS-GRID-39",
+  "D-RS-GRID-40",
+  "D-RS-GRID-41",
+  "D-RS-GRID-42",
+  "D-RS-GRID-43",
+  "D-RS-GRID-41a",
+  "D-RS-GRID-42a"
+ ]
+}

@@ -1,0 +1,167 @@
+state,window,country,input,sector,direct_t_p50,customs_base_t,customs_ratio_p50,over_customs,excess_p50_musd,direct_p50_musd,note
+C0_S1_tolerated,year_1,US,antimony,antimony,0,13049.2,0,False,0,0,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S1_tolerated,year_1,US,gallium,gallium,0,0,,False,0,0,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S1_tolerated,year_1,US,germanium,germanium,0,0,,False,0,0,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S1_tolerated,year_2,US,antimony,antimony,0,13049.2,0,False,0,0,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S1_tolerated,year_2,US,gallium,gallium,0,0,,False,0,0,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S1_tolerated,year_2,US,germanium,germanium,0,0,,False,0,0,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S1_tolerated_origin,year_1,US,antimony,antimony,238.353,13049.2,0.0182658,False,0,2.96148,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S1_tolerated_origin,year_1,US,gallium,gallium,0.943668,0,,True,0.315326,0.315326,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S1_tolerated_origin,year_1,US,germanium,germanium,0.679374,0,,True,1.38408,1.38408,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S1_tolerated_origin,year_2,US,antimony,antimony,177.768,13049.2,0.0136229,False,0,2.21475,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S1_tolerated_origin,year_2,US,gallium,gallium,0.314993,0,,True,0.105359,0.105359,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S1_tolerated_origin,year_2,US,germanium,germanium,0.599372,0,,True,1.2209,1.2209,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S4_policed,year_1,US,antimony,antimony,293.853,13049.2,0.0225189,False,0,3.66234,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S4_policed,year_1,US,gallium,gallium,1.51409,0,,True,0.507118,0.507118,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S4_policed,year_1,US,germanium,germanium,0.729928,0,,True,1.48724,1.48724,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S4_policed,year_2,US,antimony,antimony,266.572,13049.2,0.0204282,False,0,3.30713,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S4_policed,year_2,US,gallium,gallium,0.838543,0,,True,0.281543,0.281543,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+C0_S4_policed,year_2,US,germanium,germanium,0.64782,0,,True,1.32059,1.32059,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+S2_tolerated,year_1,JP,ann57_HoErTmEuYb,ann57,84.1195,6059.56,0.0138821,False,0,2.03278,
+S2_tolerated,year_1,JP,ann58_anode_lfp,anode_lfp_mix,16911,63020.2,0.268343,False,0,40.4954,
+S2_tolerated,year_1,JP,diamond_powder_710510,diamond_powder,64.5271,76.3996,0.8446,False,0,18.2049,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_tolerated,year_1,JP,magnets_DyTb_SmCo,magnets,0,2435.52,0,False,0,0,
+S2_tolerated,year_1,KR,ann57_HoErTmEuYb,ann57,18.7916,273.047,0.068822,False,0,0.454454,
+S2_tolerated,year_1,KR,ann58_anode_lfp,anode_lfp_mix,8164.44,35019,0.233143,False,0,22.4223,
+S2_tolerated,year_1,KR,diamond_powder_710510,diamond_powder,26.4149,115.364,0.22897,False,0,11.051,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_tolerated,year_1,KR,magnets_DyTb_SmCo,magnets,0,5921.01,0,False,0,0,
+S2_tolerated,year_1,NL,magnets_DyTb_SmCo,magnets,0,784.851,0,False,0,0,
+S2_tolerated,year_1,TW,ann57_HoErTmEuYb,ann57,4.50463,35.31,0.127574,False,0,0.108718,
+S2_tolerated,year_1,TW,ann58_anode_lfp,anode_lfp_mix,1887.21,11385,0.165762,False,0,2.66183,
+S2_tolerated,year_1,TW,diamond_powder_710510,diamond_powder,1.57373,7.56839,0.207934,False,0,0.284899,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_tolerated,year_1,US,ann57_HoErTmEuYb,ann57,15.053,426.709,0.0352771,False,0,0.361443,
+S2_tolerated,year_1,US,ann58_anode_lfp,anode_lfp_mix,5231.36,63410.9,0.0824994,False,0,14.2331,
+S2_tolerated,year_1,US,diamond_powder_710510,diamond_powder,8.30984,144.016,0.0577008,False,0,1.41304,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_tolerated,year_1,US,magnets_DyTb_SmCo,magnets,0,7446.03,0,False,0,0,
+S2_tolerated,year_2,JP,ann57_HoErTmEuYb,ann57,65.3932,6059.56,0.0107917,False,0,1.58406,
+S2_tolerated,year_2,JP,ann58_anode_lfp,anode_lfp_mix,9168.35,63020.2,0.145483,False,0,21.624,
+S2_tolerated,year_2,JP,diamond_powder_710510,diamond_powder,34.5851,76.3996,0.452687,False,0,9.73523,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_tolerated,year_2,JP,magnets_DyTb_SmCo,magnets,0,2435.52,0,False,0,0,
+S2_tolerated,year_2,KR,ann57_HoErTmEuYb,ann57,9.02953,273.047,0.0330695,False,0,0.219484,
+S2_tolerated,year_2,KR,ann58_anode_lfp,anode_lfp_mix,2254.44,35019,0.0643776,False,0,6.20552,
+S2_tolerated,year_2,KR,diamond_powder_710510,diamond_powder,8.62525,115.364,0.0747656,False,0,3.60034,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_tolerated,year_2,KR,magnets_DyTb_SmCo,magnets,0,5921.01,0,False,0,0,
+S2_tolerated,year_2,NL,magnets_DyTb_SmCo,magnets,0,784.851,0,False,0,0,
+S2_tolerated,year_2,TW,ann57_HoErTmEuYb,ann57,2.19076,35.31,0.0620437,False,0,0.0538188,
+S2_tolerated,year_2,TW,ann58_anode_lfp,anode_lfp_mix,777.219,11385,0.0682667,False,0,1.11206,
+S2_tolerated,year_2,TW,diamond_powder_710510,diamond_powder,0.681589,7.56839,0.0900573,False,0,0.123266,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_tolerated,year_2,US,ann57_HoErTmEuYb,ann57,10.3938,426.709,0.024358,False,0,0.254414,
+S2_tolerated,year_2,US,ann58_anode_lfp,anode_lfp_mix,2893.55,63410.9,0.0456317,False,0,7.96298,
+S2_tolerated,year_2,US,diamond_powder_710510,diamond_powder,4.49192,144.016,0.0311904,False,0,0.763506,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_tolerated,year_2,US,magnets_DyTb_SmCo,magnets,0,7446.03,0,False,0,0,
+S2_policed,year_1,JP,ann57_HoErTmEuYb,ann57,98.5407,6059.56,0.016262,False,0,2.37181,
+S2_policed,year_1,JP,ann58_anode_lfp,anode_lfp_mix,19600.1,63020.2,0.311013,False,0,45.2232,
+S2_policed,year_1,JP,diamond_powder_710510,diamond_powder,85.476,76.3996,1.1188,True,2.54772,24.1086,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_policed,year_1,JP,magnets_DyTb_SmCo,magnets,0,2435.52,0,False,0,0,
+S2_policed,year_1,KR,ann57_HoErTmEuYb,ann57,25.4289,273.047,0.09313,False,0,0.622597,
+S2_policed,year_1,KR,ann58_anode_lfp,anode_lfp_mix,12607.4,35019,0.360014,False,0,34.5405,
+S2_policed,year_1,KR,diamond_powder_710510,diamond_powder,45.0067,115.364,0.390128,False,0,18.8626,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_policed,year_1,KR,magnets_DyTb_SmCo,magnets,0,5921.01,0,False,0,0,
+S2_policed,year_1,NL,magnets_DyTb_SmCo,magnets,0,784.851,0,False,0,0,
+S2_policed,year_1,TW,ann57_HoErTmEuYb,ann57,5.05802,35.31,0.143246,False,0,0.123068,
+S2_policed,year_1,TW,ann58_anode_lfp,anode_lfp_mix,2335.41,11385,0.205129,False,0,3.34862,
+S2_policed,year_1,TW,diamond_powder_710510,diamond_powder,2.30018,7.56839,0.303919,False,0,0.416501,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_policed,year_1,US,ann57_HoErTmEuYb,ann57,18.2813,426.709,0.0428425,False,0,0.442296,
+S2_policed,year_1,US,ann58_anode_lfp,anode_lfp_mix,6793.27,63410.9,0.107131,False,0,18.5588,
+S2_policed,year_1,US,diamond_powder_710510,diamond_powder,13.1092,144.016,0.091026,False,0,2.22857,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_policed,year_1,US,magnets_DyTb_SmCo,magnets,0,7446.03,0,False,0,0,
+S2_policed,year_2,JP,ann57_HoErTmEuYb,ann57,88.5305,6059.56,0.01461,False,0,2.12518,
+S2_policed,year_2,JP,ann58_anode_lfp,anode_lfp_mix,15238.3,63020.2,0.241801,False,0,33.3462,
+S2_policed,year_2,JP,diamond_powder_710510,diamond_powder,70.0239,76.3996,0.916548,False,0,19.7161,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_policed,year_2,JP,magnets_DyTb_SmCo,magnets,0,2435.52,0,False,0,0,
+S2_policed,year_2,KR,ann57_HoErTmEuYb,ann57,19.8012,273.047,0.0725194,False,0,0.483182,
+S2_policed,year_2,KR,ann58_anode_lfp,anode_lfp_mix,10009.6,35019,0.285834,False,0,27.4895,
+S2_policed,year_2,KR,diamond_powder_710510,diamond_powder,36.5521,115.364,0.316841,False,0,15.2884,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_policed,year_2,KR,magnets_DyTb_SmCo,magnets,0,5921.01,0,False,0,0,
+S2_policed,year_2,NL,magnets_DyTb_SmCo,magnets,0,784.851,0,False,0,0,
+S2_policed,year_2,TW,ann57_HoErTmEuYb,ann57,3.64072,35.31,0.103107,False,0,0.0888397,
+S2_policed,year_2,TW,ann58_anode_lfp,anode_lfp_mix,1662.3,11385,0.146007,False,0,2.38527,
+S2_policed,year_2,TW,diamond_powder_710510,diamond_powder,1.8522,7.56839,0.244728,False,0,0.33525,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_policed,year_2,US,ann57_HoErTmEuYb,ann57,15.1944,426.709,0.0356084,False,0,0.372573,
+S2_policed,year_2,US,ann58_anode_lfp,anode_lfp_mix,6384.81,63410.9,0.100689,False,0,17.4088,
+S2_policed,year_2,US,diamond_powder_710510,diamond_powder,11.4447,144.016,0.0794686,False,0,1.94624,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S2_policed,year_2,US,magnets_DyTb_SmCo,magnets,0,7446.03,0,False,0,0,
+S0q_squeezed,year_1,JP,gallium,gallium,16.7211,56.7213,0.294794,False,0,5.38057,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+S0q_squeezed,year_1,JP,graphite,graphite,53610.5,153012,0.350368,False,0,49.5468,
+S0q_squeezed,year_1,JP,heavy_re_dy_tb,heavy_re_dy_tb,110.926,181.958,0.609623,False,0,80.7777,
+S0q_squeezed,year_1,JP,magnets,magnets,1430.75,2435.52,0.587452,False,0,102.759,
+S0q_squeezed,year_1,JP,yttrium,yttrium,922.94,1595.72,0.578385,False,0,7.99848,
+S0q_squeezed,year_1,KR,graphite,graphite,20956.7,72279.2,0.289941,False,0,36.8228,
+S0q_squeezed,year_1,KR,magnets,magnets,1968.69,5921.01,0.332493,False,0,110.156,
+S0q_squeezed,year_1,NL,magnets,magnets,255.722,784.851,0.325822,False,0,13.3989,
+S0q_squeezed,year_1,US,gallium,gallium,1.77672,0,,True,0.594245,0.594245,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+S0q_squeezed,year_1,US,germanium,germanium,1.16584,0,,True,2.42192,2.42192,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+S0q_squeezed,year_1,US,graphite,graphite,15756,90530.2,0.174041,False,0,32.6572,
+S0q_squeezed,year_1,US,heavy_re_dy_tb,heavy_re_dy_tb,5.89643,51.7,0.114051,False,0,7.58423,
+S0q_squeezed,year_1,US,magnets_civil,magnets,2668.72,7446.03,0.358409,False,0,133.614,
+S0q_squeezed,year_1,US,magnets_defence,magnets,118.796,7446.03,0.0159543,False,0,5.91006,
+S0q_squeezed,year_1,US,yttrium,yttrium,337.178,856.475,0.393681,False,0,1.92295,
+S0q_squeezed,year_2,JP,gallium,gallium,10.1477,56.7213,0.178904,False,0,3.26508,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+S0q_squeezed,year_2,JP,graphite,graphite,39300.1,153012,0.256843,False,0,36.1977,
+S0q_squeezed,year_2,JP,heavy_re_dy_tb,heavy_re_dy_tb,102.295,181.958,0.562188,False,0,74.5358,
+S0q_squeezed,year_2,JP,magnets,magnets,1019.03,2435.52,0.418402,False,0,72.9453,
+S0q_squeezed,year_2,JP,yttrium,yttrium,871.262,1595.72,0.545999,False,0,7.54584,
+S0q_squeezed,year_2,KR,graphite,graphite,13040.2,72279.2,0.180414,False,0,22.9337,
+S0q_squeezed,year_2,KR,magnets,magnets,1112.4,5921.01,0.187873,False,0,61.859,
+S0q_squeezed,year_2,NL,magnets,magnets,132.85,784.851,0.169267,False,0,6.91317,
+S0q_squeezed,year_2,US,gallium,gallium,1.07942,0,,True,0.360505,0.360505,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+S0q_squeezed,year_2,US,germanium,germanium,0.877559,0,,True,1.81581,1.81581,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+S0q_squeezed,year_2,US,graphite,graphite,12161.9,90530.2,0.134341,False,0,25.2614,
+S0q_squeezed,year_2,US,heavy_re_dy_tb,heavy_re_dy_tb,5.83306,51.7,0.112825,False,0,7.51137,
+S0q_squeezed,year_2,US,magnets_civil,magnets,1866.42,7446.03,0.25066,False,0,93.4424,
+S0q_squeezed,year_2,US,magnets_defence,magnets,116.791,7446.03,0.0156849,False,0,5.80462,
+S0q_squeezed,year_2,US,yttrium,yttrium,312.708,856.475,0.36511,False,0,1.78677,
+S4_policed,year_1,JP,ann57_HoErTmEuYb,ann57,98.5894,6059.56,0.01627,False,0,2.34829,
+S4_policed,year_1,JP,ann58_hd_lfp,lfp_hd,361.3,135.816,2.66022,True,2.44351,3.91531,
+S4_policed,year_1,JP,diamond_powder_710510,diamond_powder,86.0864,76.3996,1.12679,True,2.75224,24.2462,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S4_policed,year_1,JP,gallium,gallium,27.5291,56.7213,0.485339,False,0,8.87165,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+S4_policed,year_1,JP,graphite,graphite,72894.1,153012,0.476395,False,0,67.2441,
+S4_policed,year_1,JP,heavy_re_dy_tb,heavy_re_dy_tb,122.842,181.958,0.67511,False,0,89.4112,
+S4_policed,year_1,JP,magnets,magnets,1880.23,2435.52,0.772003,False,0,134.692,
+S4_policed,year_1,JP,yttrium,yttrium,1056.43,1595.72,0.66204,False,0,9.13767,
+S4_policed,year_1,KR,ann57_HoErTmEuYb,ann57,25.6953,273.047,0.0941059,False,0,0.627525,
+S4_policed,year_1,KR,ann58_hd_lfp,lfp_hd,204.304,804.004,0.254108,False,0,1.51171,
+S4_policed,year_1,KR,diamond_powder_710510,diamond_powder,45.461,115.364,0.394066,False,0,19.0092,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S4_policed,year_1,KR,graphite,graphite,35081.6,72279.2,0.485363,False,0,61.6414,
+S4_policed,year_1,KR,magnets,magnets,3633.84,5921.01,0.613719,False,0,202.812,
+S4_policed,year_1,NL,magnets,magnets,506.583,784.851,0.645451,False,0,26.5276,
+S4_policed,year_1,TW,ann57_HoErTmEuYb,ann57,5.05809,35.31,0.143248,False,0,0.123104,
+S4_policed,year_1,TW,ann58_hd_lfp,lfp_hd,877.919,573.917,1.5297,True,1.72359,4.97751,
+S4_policed,year_1,TW,diamond_powder_710510,diamond_powder,2.30077,7.56839,0.303998,False,0,0.416597,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S4_policed,year_1,US,ann57_HoErTmEuYb,ann57,18.1516,426.709,0.0425387,False,0,0.441926,
+S4_policed,year_1,US,ann58_hd_lfp,lfp_hd,1479.84,45.167,32.7638,True,10.2929,10.6169,"state input not supported by China's own customs (CN8 28429040: 45 t to the US in 2024); passed to A2; flagged, not capped"
+S4_policed,year_1,US,diamond_powder_710510,diamond_powder,13.0828,144.016,0.090843,False,0,2.22624,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S4_policed,year_1,US,gallium,gallium,9.05122,0,,True,3.01513,3.01513,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+S4_policed,year_1,US,germanium,germanium,1.76405,0,,True,3.52207,3.52207,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+S4_policed,year_1,US,graphite,graphite,21185.8,90530.2,0.234019,False,0,43.95,
+S4_policed,year_1,US,heavy_re_dy_tb,heavy_re_dy_tb,6.20039,51.7,0.11993,False,0,7.83224,
+S4_policed,year_1,US,magnets_civil,magnets,4562.55,7446.03,0.61275,False,0,228.44,
+S4_policed,year_1,US,magnets_defence,magnets,152.557,7446.03,0.0204883,False,0,7.61463,
+S4_policed,year_1,US,yttrium,yttrium,404.375,856.475,0.472139,False,0,2.30634,
+S4_policed,year_2,JP,ann57_HoErTmEuYb,ann57,88.2013,6059.56,0.0145557,False,0,2.10295,
+S4_policed,year_2,JP,ann58_hd_lfp,lfp_hd,253.403,135.816,1.86578,True,1.27426,2.74606,
+S4_policed,year_2,JP,diamond_powder_710510,diamond_powder,70.7144,76.3996,0.925586,False,0,19.9189,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S4_policed,year_2,JP,gallium,gallium,26.947,56.7213,0.475077,False,0,8.68325,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+S4_policed,year_2,JP,graphite,graphite,60933.6,153012,0.398227,False,0,56.1582,
+S4_policed,year_2,JP,heavy_re_dy_tb,heavy_re_dy_tb,114.593,181.958,0.629778,False,0,83.3994,
+S4_policed,year_2,JP,magnets,magnets,1661.04,2435.52,0.682008,False,0,118.905,
+S4_policed,year_2,JP,yttrium,yttrium,1014.48,1595.72,0.635752,False,0,8.77765,
+S4_policed,year_2,KR,ann57_HoErTmEuYb,ann57,20.1978,273.047,0.0739717,False,0,0.494527,
+S4_policed,year_2,KR,ann58_hd_lfp,lfp_hd,139.584,804.004,0.173611,False,0,1.03283,
+S4_policed,year_2,KR,diamond_powder_710510,diamond_powder,36.9339,115.364,0.320151,False,0,15.4737,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S4_policed,year_2,KR,graphite,graphite,29617.2,72279.2,0.409761,False,0,52.1294,
+S4_policed,year_2,KR,magnets,magnets,2982.72,5921.01,0.503751,False,0,166.079,
+S4_policed,year_2,NL,magnets,magnets,414.582,784.851,0.52823,False,0,21.7029,
+S4_policed,year_2,TW,ann57_HoErTmEuYb,ann57,3.63211,35.31,0.102863,False,0,0.0888931,
+S4_policed,year_2,TW,ann58_hd_lfp,lfp_hd,599.354,573.917,1.04432,True,0.144222,3.39814,
+S4_policed,year_2,TW,diamond_powder_710510,diamond_powder,1.84946,7.56839,0.244366,False,0,0.335103,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S4_policed,year_2,US,ann57_HoErTmEuYb,ann57,15.286,426.709,0.035823,False,0,0.375119,
+S4_policed,year_2,US,ann58_hd_lfp,lfp_hd,1165.32,45.167,25.8002,True,8.03636,8.3604,"state input not supported by China's own customs (CN8 28429040: 45 t to the US in 2024); passed to A2; flagged, not capped"
+S4_policed,year_2,US,diamond_powder_710510,diamond_powder,11.3439,144.016,0.0787687,False,0,1.92753,"2024 is an HS6 annual record; CN8 lines start 2025, so the base is the greater of 2024 and 2025"
+S4_policed,year_2,US,gallium,gallium,8.88997,0,,True,2.96409,2.96409,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+S4_policed,year_2,US,germanium,germanium,1.73259,0,,True,3.46439,3.46439,"via_third / feedstock_third classes ship to third countries, so China-to-partner customs understates the base"
+S4_policed,year_2,US,graphite,graphite,19926.3,90530.2,0.220106,False,0,41.3655,
+S4_policed,year_2,US,heavy_re_dy_tb,heavy_re_dy_tb,6.12644,51.7,0.1185,False,0,7.73335,
+S4_policed,year_2,US,magnets_civil,magnets,3942.8,7446.03,0.529518,False,0,197.72,
+S4_policed,year_2,US,magnets_defence,magnets,151.021,7446.03,0.0202821,False,0,7.53268,
+S4_policed,year_2,US,yttrium,yttrium,385.898,856.475,0.450565,False,0,2.2026,

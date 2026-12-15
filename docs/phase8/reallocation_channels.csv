@@ -1,0 +1,59 @@
+param,grade,distribution,method,evidence_ids,value_low,value_central,value_high,channel,voi_score,rank_voi
+realloc.rest_floor,C,uniform,judgement,B15-030,0.3,0.6,0.9,policy,0.0,634
+realloc.intensity,C,uniform,bounding,B15-028,0,0.5,1,policy,0.0,614
+realloc.mix.reach,C,PERT,judgement,Q3-D-008;Q3-D-029;Q3-D-004,0.3,0.8,1.0,mix (the AI fabs' other products make way),0.0,620
+realloc.mix.lag_q,C,PERT,transformation,Q3-P12,0,0,4,mix (the AI fabs' other products make way),0.0,616
+realloc.mix.ramp_q,C,PERT,judgement,Q3-P13;Q3-D-004;RWEBRE-008,0,2,6,mix (the AI fabs' other products make way),0.0,618
+realloc.mix.ceiling,C,PERT,judgement,Q3-D-008;Q3-D-029;Q3-D-004,0,1,1,mix (the AI fabs' other products make way),0.0,615
+realloc.mix.lag_q.hbm,C,PERT,judgement,Q3-P16,1,2,4,mix (the AI fabs' other products make way),0.0,617
+realloc.mix.ramp_q.hbm,C,uniform,judgement,Q3-P17,2,5,8,mix (the AI fabs' other products make way),0.0,619
+realloc.mix.yield.hbm,C,PERT,judgement,Q3-P18;Q3-D-025;Q3-D-013;RWEBRE-006;RWEBRE-007;Q2-C-010;Q7-A-095;Q7-A-092;RHFE-006;RHFE-007;RHFE-009,0.14,0.2915,0.333,mix (the AI fabs' other products make way),0.0,621
+realloc.parts.reach,C,PERT,judgement,Q3-D-039;Q3-D-040;Q3-D-018-c1-q1;Q3-D-019;Q3-D-049,0.3,0.7,1,parts (harvested from the rest's running tools),0.0,625
+realloc.parts.lag_q,C,uniform,judgement,RFUZ-L01;RFUZ-L02;RFUZ-L03;B15-011;B15-040;B15-041;Q3-D-048,0,1,2,parts (harvested from the rest's running tools),0.0,623
+realloc.parts.ramp_q,C,uniform,judgement,Q3-D-039;Q3-D-040;Q3-D-018-c1-q1;Q3-D-019;Q3-D-049,0,2,4,parts (harvested from the rest's running tools),0.0,624
+realloc.parts.ceiling,C,PERT,judgement,Q3-D-039;Q3-D-040;Q3-D-018-c1-q1;Q3-D-019;Q3-D-049,0.3,1,1,parts (harvested from the rest's running tools),0.0,622
+realloc.parts.reach.etch,D,PERT,judgement,B15-010-c1,0.05,0.3,0.7,parts (harvested from the rest's running tools),0.0,631
+realloc.parts.reach.hbm,D,PERT,judgement,B15-035-c1,0,0.1,0.4,parts (harvested from the rest's running tools),0.0,632
+realloc.parts.yield,C,PERT,judgement,B15-012,0.2,0.5,0.9,parts (harvested from the rest's running tools),0.0,633
+realloc.parts.reach.b21.hbm_tsv,C,PERT,transformation,B21-029,0.05,0.3,0.6,parts (harvested from the rest's running tools),0.0,630
+realloc.parts.reach.b21.hbm_depo,D,PERT,transformation,B21-031-c1,0.05,0.3,0.6,parts (harvested from the rest's running tools),0.0,627
+realloc.parts.reach.b21.hbm_thin,D,PERT,transformation,B21-033-c1,0.2,0.5,0.9,parts (harvested from the rest's running tools),0.0,629
+realloc.parts.reach.b21.hbm_bond,D,PERT,transformation,B21-036-c1,0,0.1,0.3,parts (harvested from the rest's running tools),0.0,626
+realloc.parts.reach.b21.hbm_metro,C,PERT,judgement,RHBX-004;RHBX-005;RHBX-006;B21-038-c1,0.05,0.3,0.6,parts (harvested from the rest's running tools),0.0,628
+realloc.consumables.reach,C,PERT,judgement,B15-026,0.3,0.8,1.0,consumables (priority allocation),0.0,613
+realloc.consumables.lag_q,D,PERT,judgement,B15-027-c1,0,0,1,consumables (priority allocation),0.0,611
+realloc.consumables.ramp_q,C,uniform,judgement,Q3-D-085-c1;Q3-D-086;RWEBRE-021,0,1,2,consumables (priority allocation),0.0,612
+realloc.consumables.ceiling,C,PERT,judgement,EVK32-Q3-D-032,0,1,1,consumables (priority allocation),0.0,610
+realloc.tools.ramp_q,C,PERT,judgement,RWEBRE-022,1,4,10,whole tools (moved and requalified),0.0381757107755255,22
+realloc.tools.reach,C,PERT,judgement,B15-016,0,0.6,0.86,whole tools (moved and requalified),0.0,642
+realloc.tools.lag_q,C,PERT,judgement,EVK32-Q3-I-065-c1;Q3-D-087-c1;Q3-D-092;Q3-D-093-c1;Q3-D-091;Q3-I-095-g1;RFL-011;RFL-012,1,3,8,whole tools (moved and requalified),0.0,640
+realloc.tools.ceiling,none,PERT,judgement,,0.3,1,1,whole tools (moved and requalified),0.0,638
+realloc.tools.reach.etch,C,PERT,judgement,B15-018,0.05,0.3,0.7,whole tools (moved and requalified),0.0,648
+realloc.tools.lag_q.etch,C,PERT,judgement,Q3-P31;RFL-011;RFL-012,1,2,8,whole tools (moved and requalified),0.0,641
+realloc.tools.reach.hbm,D,PERT,judgement,B15-035-c1,0,0.1,0.4,whole tools (moved and requalified),0.0,649
+realloc.tools.derate,C,PERT,bounding,B15-021;B15-024,0.1,0.9,1,whole tools (moved and requalified),0.0,639
+realloc.tools.reach.b21.hbm_tsv,D,PERT,transformation,Q7-P56;B15-035-c1,0,0.1,0.4,whole tools (moved and requalified),0.0,647
+realloc.tools.reach.b21.hbm_depo,D,PERT,transformation,Q7-P57;B15-035-c1,0,0.1,0.4,whole tools (moved and requalified),0.0,644
+realloc.tools.reach.b21.hbm_thin,D,PERT,transformation,Q7-P54;B15-035-c1,0.05,0.2,0.5,whole tools (moved and requalified),0.0,646
+realloc.tools.reach.b21.hbm_bond,D,PERT,transformation,Q7-P53;B15-035-c1,0,0.15,0.5,whole tools (moved and requalified),0.0,643
+realloc.tools.reach.b21.hbm_metro,D,PERT,transformation,Q7-P55;B15-035-c1,0.05,0.2,0.5,whole tools (moved and requalified),0.0,645
+realloc.service.reach,C,PERT,judgement,B15-014,0,0.6,1.0,service (servicers redirected),0.0,637
+realloc.service.lag_q,D,PERT,judgement,B15-015-c1,0,1,3,service (servicers redirected),0.0,635
+realloc.service.ramp_q,C,uniform,judgement,Q3-D-088,0,2,4,service (servicers redirected),0.0,636
+idle.logic.share,C,PERT,judgement,Q3-I-038;Q3-I-040;Q3-I-036;Q3-D-016-q1;Q3-D-072;Q3-I-041-c1-q1;Q3-I-028-q1;EVK32-Q3-I-035;B14-025;B20-006;B20_inflow-009.1-g1;RFL-007;RFL-008,0,0.2,0.55,donor pools: idle tools,0.0,440
+idle.etch.share,C,PERT,transformation,Q3-P09;RFL-007;RFL-008,0,0.05,0.25,donor pools: idle tools,0.0,438
+idle.hbm.share,none,PERT,judgement,,0,0,0.1,donor pools: idle tools,0.0,439
+idle.warehoused.share,C,PERT,bounding,Q3-I-008;Q3-I-017;EVK32-Q3-D-053;Q3-I-001;Q3-I-002-q1;Q3-I-003-q1;Q3-I-004-q1;Q3-I-005-q1;Q3-I-006;Q3-I-007-q1,0,0,0.1,donor pools: idle tools,0.0,441
+fleet.rest.headroom,C,PERT,bounding,RFL-009;Q3-I-038;Q3-I-040;Q3-I-036;Q3-I-028-q1;Q3-I-041-c1-q1;RFL-007;RFL-008,0,0.062,0.1696,donor pools: the rest's spare capacity,0.0,306
+fleet.logic.ai_use_share,C,PERT,judgement,B14-005-q1;B14_fabs-001.5;B14_fabs-002.5-c1;B14_fabs-003.5-c1;RMGR-101;RMGR-102;RMGR-103;RMGR-104;RMGR-105;RVOL-013;RAIU-G01;RAIU-G02;RAIU-G12;RAIU-G20;RAIU-G24;C4-P01;C4-P03,0.05,0.1,0.33,"the AI subfleet (fleet split, inflow, qualification)",0.0385789119774717,21
+fleet.logic.ai_inflow_share,C,PERT,judgement,Q3-I-108-c1;B20-011,0.11,0.22,0.35,"the AI subfleet (fleet split, inflow, qualification)",0.0152764179864885,69
+fleet.hbm.ai_use_growth_q,none,PERT,judgement,,0,0,0.03,"the AI subfleet (fleet split, inflow, qualification)",0.0090922752946714,83
+fleet.logic.ai_fab_share,C,PERT,judgement,B14-002-q1;B14-003-c1;B14_fabs-020.1;C4-P01,0.18,0.33,0.53,"the AI subfleet (fleet split, inflow, qualification)",0.0,302
+fleet.etch.ai_fab_share,C,PERT,judgement,Q3-P02;B20_inflow-009.1-g1,0.12,0.3,0.43,"the AI subfleet (fleet split, inflow, qualification)",0.0,297
+fleet.logic.ai_use_growth_q,C,PERT,judgement,RAIU-G01;RAIU-G02;RAIU-G03;RAIU-G04;RAIU-G05;RAIU-G06;RAIU-G07;RAIU-G08;RAIU-G09;RAIU-G10;RAIU-G11;RAIU-G12;RAIU-G13;RAIU-G14;RAIU-G15;RAIU-G16;RAIU-G17;RAIU-G18;RAIU-G19;RAIU-G20;RAIU-G21;RAIU-G22;RAIU-G23;RAIU-G24;RAIU-G25;B14_fabs-001.5;B14-005-q1;RVOL-013;Q2-3-009;C4-P03;Q3-D-035,0,0.04,0.1,"the AI subfleet (fleet split, inflow, qualification)",0.0,304
+fleet.hbm.ai_fab_share,C,PERT,judgement,Q3-D-071;Q3-D-074;Q3-D-075-c1;Q3-D-023-c1;Q7-A-037;RWEBRE-024,0.15,0.85,1,"the AI subfleet (fleet split, inflow, qualification)",0.0,298
+fleet.hbm.ai_use_share,C,PERT,judgement,RWEBRE-024,0.05,0.95,1,"the AI subfleet (fleet split, inflow, qualification)",0.0,299
+fleet.pre_cut_conc,C,PERT,judgement,RWEBRE-023,0,0.7,1,"the AI subfleet (fleet split, inflow, qualification)",0.0,305
+fleet.logic.ai_divert_q,C,PERT,judgement,B20-012,0,0.6,2.5,"the AI subfleet (fleet split, inflow, qualification)",0.0,301
+fleet.logic.ai_hbm_share,C,PERT,transformation,Q3-P04;C4-P02;RHFE-005,0.3,0.5,0.65,"the AI subfleet (fleet split, inflow, qualification)",0.0,303
+fleet.import_qual_lag_q,C,uniform,judgement,RFL-011;RFL-012;RFL-013;Q3-I-049;Q3-I-093-q1;Q3-I-087;Q3-I-088;Q3-I-089-q1;Q3-P39;RCN2-015,1,5,9,"the AI subfleet (fleet split, inflow, qualification)",0.0,300

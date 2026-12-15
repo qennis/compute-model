@@ -1,0 +1,15 @@
+# the Netherlands eases alone, then the US imposes on its items (variant)
+id: match_nlsolo_reimp
+kind: policy
+label: the Netherlands eases alone, then the United States imposes on its items; no reallocation
+status: example
+sources:
+- D130
+base: match_nlsolo
+hits:
+  china:
+    reimpose_q:NL: allyfold.reimpose_lag_q
+    reimpose_u:NL: allyfold.reimpose_u
+    reimpose_prob:NL: allyfold.reimpose_prob
+note: Migrated from configs/toy.yaml phase6.allied['M-NLsolo-reimp'] (lane A1, D-RS-A1-01). the Netherlands eases alone, then the US
+  imposes on its items (variant).

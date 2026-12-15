@@ -1,0 +1,9 @@
+# D-RS-INT-A3-03: service_local (D-RS-A3-05) under the certification reading C-B-slow (slow: the (B) rules from cert.rule_q.slow), as lithowar's sloc_s.
+id: resp_service_local_s
+kind: response
+label: "Local service, certification C-B-slow (lithowar sloc_s)"
+status: example
+base: service_local
+sources: [D-RS-INT-A3-03, D-HC-49]
+hits: {}
+model_flags: {cert_scenario: {NL: C-B-slow, JP: C-B-slow, rest: as_NL}}

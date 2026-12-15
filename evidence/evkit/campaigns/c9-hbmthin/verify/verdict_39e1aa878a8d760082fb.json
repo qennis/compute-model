@@ -1,0 +1,17 @@
+{
+ "packet_id": "39e1aa878a8d760082fb",
+ "packet_sha": "39e1aa878a8d760082fb",
+ "status": "rejected",
+ "grade": "B",
+ "primary": false,
+ "independence_key": "Epoch AI 'Will Huawei catch up to Nvidia by 2030?' (huaweis-roadmap-to-2031), 2026; HBM path from SemiAnalysis CXMT wafer starts",
+ "mapping_expr": "x",
+ "mapped_low": null,
+ "mapped_high": 0.16,
+ "matched_independent_copy": false,
+ "source_title": "Will Huawei catch up to Nvidia by 2030? (Epoch AI, huaweis-roadmap-to-2031)",
+ "source_date": "2026-09-04",
+ "better_original": "",
+ "kind": "upper_bound",
+ "notes": "Quote found exact (section 'Output implied by domestic HBM supply'). 240,000 / 1.5e6 = 0.16. Context: the 1.5M is Epoch's median 2026 Ascend output, made of 750k 950PR on non-HBM LPDDR, 430k 910C on the remaining foreign HBM stockpile plus 2025-smuggled HBM, 240k 950DT-96GB on CXMT+XMC HBM, 80k 950DT on smuggled HBM. Definition fit fails as an upper bound on hbm.headroom (model/china.py: domestic HBM chain chip-equivalent capacity at t=0, 2027Q1, over the AI logic chain's need, same chip unit h stacks; imported HBM excluded). (1) Numerator is Huawei's share only: Epoch models Huawei taking 75% of CXMT's HBM in 2026 (XMC 100%, XMC = CXMT/10), so the whole domestic chain is about 240k x ~1.3 = ~310k in 950DT-96GB units; the model's numerator is the whole chain (biases the record low). (2) Date: a 2026 annual figure with CXMT HBM wafer starts treated as exit rates rising 5k (end-2025) to 30k (end-2026) to 55k (end-2027) and a 5-month lag; the 2027Q1 output rate is plausibly well above 2x the 2026 average (biases the record low). (3) Denominator is Huawei's actual output, not the AI logic chain's capacity; 430k of it is 910C built largely on stockpiled TSMC logic, so 1.5M is not shown to be a lower bound on the domestic logic chain in the model's chip unit, and other designers (Cambricon etc.) on SMIC are outside it. (4) Units: the counts mix chips with different memory per chip (950DT 96GB vs 910C 128GB of HBM2E vs 950PR with none), so the ratio is not in the model's single chips'-worth unit without a stacks-per-chip judgement. Net: differences (1) and (2) raise the model's quantity above 0.16 and (3)-(4) make the direction indeterminate, so 0.16 is not an upper bound on hbm.headroom and no unit-factor mapping fits. Rejected for definition fit, not for the number. Grade B: think tank with stated method and a public input sheet; not independent of SemiAnalysis on the HBM supply path (relays its wafer starts). Same disclosure as the companion verdict: I glimpsed hbm.headroom's current range in one grep line of docs/ASSUMPTION_REGISTER.md; it played no part."
+}

@@ -1,0 +1,97 @@
+{
+ "what": "Phase 7, step E (TOY_MODEL_PHASE7.md, E.1 and E.2): the canonical run's reduced-draw replication on two platforms, each made from a fresh clone of the repository. On the second platform the full pipeline was started and logged; the VM's out-of-memory killer stopped it in the robustness step, after its checks and headline step. E.1 is therefore met by the prompt's alternative: registered reduced-draw replications, plus the full run started and logged.",
+ "commit": "4aee44c104f581049ceff6721d455e2b4822e7b1",
+ "canonical_run": "runs/p6-2c20f5afd7eb",
+ "draws": 200,
+ "tolerance": "Same draws (the canonical run's first 200): 5th, 50th and 95th percentiles within 0.05 months. All draws: the canonical run's percentiles within the replication's 95% bootstrap Monte Carlo interval (pipeline.runs.replication, lead slice p central, defect-limited).",
+ "replications": [
+  {
+   "run_id": "p6r200-darwin-arm64-2c20f5afd7eb",
+   "platform": "macOS arm64 (Darwin 27.0.0), CPython 3.12.12, numpy 2.1.3, scipy 1.18.1 (uv.lock)",
+   "made_in": "E.2: a fresh clone of 4aee44c; environment from uv.lock (make setup); raw layer from the local copy of the backup bundle (make restore)",
+   "draws": 200,
+   "commit": "4aee44c",
+   "command": "make replication",
+   "run_minutes": 8.5,
+   "outputs_compared": 4627,
+   "same_draws_percentiles_within_0.05_months": "13881 of 13881",
+   "same_draws_medians_within_0.05_months": "4627 of 4627",
+   "largest_per_draw_difference_months": 0.0,
+   "canonical_percentiles_within_95pct_monte_carlo_interval": "13531 of 13881",
+   "share_within_monte_carlo_interval": 0.9748,
+   "text_columns_equal_on_the_same_draws": "10 of 10",
+   "report": "validation/replication/p6r200-darwin-arm64-2c20f5afd7eb.md"
+  },
+  {
+   "run_id": "p6r200-linux-aarch64-2c20f5afd7eb",
+   "platform": "Linux aarch64 (Debian 13.7, Docker 29.5.2 under colima on the same Mac, 6 CPUs), CPython 3.12.12 (uv-managed), numpy 2.1.3, scipy 1.18.1 (uv.lock)",
+   "made_in": "E.1: a container of the image match:arm64 (23bb355f8ef2), built from the same fresh clone",
+   "draws": 200,
+   "commit": "4aee44c",
+   "command": "make replication",
+   "run_minutes": 7.3,
+   "outputs_compared": 4627,
+   "same_draws_percentiles_within_0.05_months": "13881 of 13881",
+   "same_draws_medians_within_0.05_months": "4627 of 4627",
+   "largest_per_draw_difference_months": 4.55e-13,
+   "canonical_percentiles_within_95pct_monte_carlo_interval": "13531 of 13881",
+   "share_within_monte_carlo_interval": 0.9748,
+   "text_columns_equal_on_the_same_draws": "10 of 10",
+   "report": "validation/replication/p6r200-linux-aarch64-2c20f5afd7eb.md"
+  }
+ ],
+ "verdict": "Both replications reproduce the canonical run within the tolerance. On macOS the 200 draws equal the canonical run's bit for bit; on Linux they differ in the last digits only (at most 4.6e-13 months).",
+ "comparison_note": "At 4aee44c `make replication` stops in its comparison step on both platforms: pipeline.runs.replication converts every column of the per-draw table to float, and the table has 10 text columns (regime, west_stage|<pair>): ValueError: could not convert string to float: 'hbm'. The model runs had finished. The counts above come from the module's own main() with compare() given the 4,627 numeric columns (an out-of-tree wrapper; the reports say so), the text columns checked draw by draw; the runs were then registered by `make replication`. Fixed after the run (FIX-015, commit 5dfdbb3): the module now compares the text columns as text; rerun on the macOS replication it gives the same counts.",
+ "fresh_checkout": {
+  "clone": "git clone + checkout 4aee44c: 11 s",
+  "setup": "make setup (uv sync --frozen): 178 packages, CPython 3.12.12; 1 s (uv cache warm)",
+  "restore": "make restore FROM=<local copy of the bundle>: tarball SHA-256 matches; 4,351 files restored and verified, 1,710 also against the raw manifests; 0 problems; 9 s",
+  "check": "make check: all 8 steps pass; 297 tests passed, 5 skipped (they need the per-draw Parquet or the database, which a fresh clone does not have); 3 min 29 s with 4 test workers",
+  "replication": "make replication: the run finished (8 min 33 s); the comparison step stops (comparison_note); 9 min 35 s",
+  "notes": [
+   "make check rewrites the tracked evidence/parquet/reproduction.parquet in a fresh clone (249 rows instead of 376): pipeline.evidence.build_db, run by tests/test_database.py, reads the gitignored build/reproduction/*.csv.",
+   "To save disk, the clone's copies of the four tracked phase 2-4 robustness draw files (6.3 GB, read by no step) were replaced after checkout by copy-on-write clones of the main tree's identical files (same git blob ids)."
+  ]
+ },
+ "second_platform": {
+  "how": "linux/arm64 under Docker (colima 0.10.3: vz, 6 CPUs, 10 GiB) on the same Mac; the image built from the fresh clone in 2 min. colima does not share the clone's directory (the session's scratchpad under /private/tmp) with its VM, so the containers ran on the image's own copy of the clone (4aee44c less what .dockerignore leaves out), with the restored raw payloads copied in for make check and make reproduce; results copied back with docker cp.",
+  "check": "make check: lint, types, secrets, raw (2,646 files verified), params, plan and forecasts pass; test: 295 passed, 6 skipped (the sixth: rclone is not in the image), 1 failed; 5 min 2 s. The failure, tests/test_phase7_q4q6.py::test_old_flags_reproduce_the_phase6_china_block_bit_for_bit, compares bit for bit with a snapshot made on macOS: on Linux 148 of its 44,064 values differ, by at most 5.7e-14 (relative 3.6e-16); none differ on macOS.",
+  "replication": "make replication: the run finished (7 min 19 s); the comparison step stops as on macOS (comparison_note); 10 min 20 s with the comparison and registration",
+  "platform_differences": "Not bit-identical to macOS: 115 of the replication's 118 files differ in the last digits (largest numeric difference 4.6e-13; the PNG figures differ in bytes). The sampling's functions differ between the platforms: scipy.stats beta.ppf (the PERT draws of decision 6) in 43% of 200,000 test evaluations, by up to 12 ulps; norm.ppf and numpy's exp, log and power by 1-3 ulps in under 0.2%. The random numbers are identical.",
+  "full_run": {
+   "command": "make reproduce",
+   "container_id": "8e637ba717cf17ad040df03ea425dd6c1d8e7266d6a5dc2ba6907eb874570464",
+   "container_name": "match-e1-full2",
+   "image": "match:arm64 (23bb355f8ef2)",
+   "started_at": "2026-10-17T04:26:25Z",
+   "finished_at": "2026-10-17T07:15:56Z",
+   "status": "Stopped by the VM's out-of-memory killer in the robustness step (p6robust), 2 h 49 min after the start: make reproduce exit 2 in rule canonical_run, step 9 of 28.",
+   "how_it_stopped": "docker inspect: OOMKilled true. The VM's kernel log (colima ssh -- sudo dmesg) records a global out-of-memory kill of the model run's python process (anon-rss 8,009,016 kB, total-vm 8.7 GB, memory cgroup of this container). phase2.robustness holds the whole robustness-draws table in memory before writing it: 282,000 rows by 1,245 columns, 6.4 GB as CSV. The macOS run of this step finished on a 16 GiB machine; the VM has 10 GiB.",
+   "completed": "The checks: the secret scan, the raw layer (2,646 files verified with the restored payloads), the parameters, the plan and the forecasts. Then the parameters table, the forecast scores and the quote check. In the canonical run, the audit step and the whole headline step (p6: six slices, the headline grid, the chain of changes). The run's log equals the macOS canonical run's first 2,536 lines, except six warning lines that differ only in the environment's path. The macOS log's next line is p6robust's output.",
+   "not_run": "The robustness (p6robust) and sensitivity (p6sens) steps, and every rule after the canonical run: the per-draw outputs, registration, the SMIC backtest, validation, the database and the documents.",
+   "comparison": {
+    "report": "validation/reproduction/docker-linux-aarch64-p6-2c20f5afd7eb.md (pipeline.runs.compare --report-only, against runs/p6-2c20f5afd7eb)",
+    "files": "125 of the reference: 4 identical, 115 differ, 6 missing",
+    "differ": "73 CSV files and 42 PNG figures (the PNGs in bytes). Every numeric difference in the CSVs is at most 7.1e-13, except 4 values of share_at_least_the_other in ally_levers5.csv (3 slices): each moves by 0.001, one draw in 1,000 on the other side of a near tie.",
+    "missing": "The robustness and sensitivity steps' files, never written: ROBUSTNESS.csv, p6_robustness_draws.csv, mechanism_effects6.csv, p6_morris.csv, p6_sobol.csv, narrow_next.csv."
+   },
+   "lead_slice": {
+    "report": "validation/replication/docker-linux-aarch64-p6-2c20f5afd7eb-lead.md (main's pipeline.runs.replication, all 1,000 draws of the lead slice, p central, defect-limited)",
+    "largest_per_draw_difference_months": "4.55e-13",
+    "same_draws_percentiles_within_0.05_months": "13881 of 13881 (10,027 bit-identical, the rest within 1.5e-13)",
+    "text_columns_equal_draw_for_draw": "10 of 10",
+    "example": "Fade + hold, no reallocation, relative delay in installed compute at 16 quarters: median 19.322898 months on both platforms."
+   },
+   "log": "build/logs/docker_full.log (make reproduce) and build/logs/p6-2c20f5afd7eb.log (the model run), in the stopped container and in the clone",
+   "first_attempt": "Container 50bf3a17f082 (started 2026-10-17T04:20:33Z) stopped after 4 minutes in the Snakefile's set_aside: Path.rename of the committed copy of runs/p6-2c20f5afd7eb to build/replaced_runs/ fails in a container (overlayfs cannot rename a directory of the image: Errno 18, Invalid cross-device link). The second attempt moves that copy to the same place by copy and delete before make reproduce; the pipeline's code is unchanged.",
+   "larger_vm": "Not tried. This Mac has 16 GiB, so a larger VM is not practical here. E.1 is met by the prompt's alternative: registered reduced-draw replications, plus the full run started and logged."
+  }
+ },
+ "amd64": "Not done: the full linux/arm64 run occupies the VM's 6 CPUs for hours, and emulated amd64 runs about 40 times slower (E.1's earlier test), so a 200-draw replication under QEMU would take hours on a loaded host; the earlier amd64 image is stale and would need a rebuild.",
+ "fixes_found": [
+  "FIX-015: the replication's comparison read text columns as numbers",
+  "FIX-016: set_aside could not move a run folder across file systems in a container",
+  "FIX-017: a test compared floating-point results bit for bit across platforms (SciPy's beta.ppf differs by up to 12 ulps)",
+  "FIX-018: a fresh clone's make check rewrote a tracked Parquet export (build_db read uncommitted comparison reports)"
+ ]
+}

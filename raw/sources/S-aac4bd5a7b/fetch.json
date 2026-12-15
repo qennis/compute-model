@@ -1,0 +1,26 @@
+{
+ "source_id": "S-aac4bd5a7b",
+ "url": "https://doi.org/10.1117/12.2048305",
+ "url_normalized": "https://doi.org/10.1117/12.2048305",
+ "retrieved_at": "2026-10-16T03:57:15Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.spiedigitallibrary.org/redirect/proceedings/proceeding?doi=10.1117/12.2048305",
+ "redirects": [
+  "https://doi.org/10.1117/12.2048305",
+  "http://proceedings.spiedigitallibrary.org/proceeding.aspx?doi=10.1117/12.2048305",
+  "https://proceedings.spiedigitallibrary.org/proceeding.aspx?doi=10.1117/12.2048305"
+ ],
+ "content_type": "text/html",
+ "bytes": 1164,
+ "sha256": "003c5b15fa8fda357641f2ce23299a721dee3cae60cd5f8342cf6d71cd43c108",
+ "payload": "raw/sources/S-aac4bd5a7b/payload.html",
+ "warc": "raw/sources/S-aac4bd5a7b/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "",
+ "wayback_timestamp": "",
+ "wayback_status": "",
+ "wayback_lookup": "ok",
+ "cdx_lookup": "ok, no capture with status 200"
+}

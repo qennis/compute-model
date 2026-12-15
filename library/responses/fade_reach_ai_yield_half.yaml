@@ -1,0 +1,13 @@
+# D-RS-FADE-06h: the reach headline with the tier-F rows' overlay / focus / cd yield channels on the
+# AI subfleet at half (cal_reach_F_ai_yield half): at N+2/N+3 the overlay margin sits at the tool spec, so a fab-run loop need not mean
+# no yield loss there. Uptime channels and the rest stay at tier F all. A NAMED SLICE, a headline candidate beside fade_reach_headline
+# (ai_yield all); never drawn or averaged. No evidence anchors "half": a marker. Tier assumptions: tier F all (tier F = dose, handling only
+# (the strict per-row map, D-RS-FADE-06k, 06l, 06m, 07d, 07e; research/FADEEV2/tier_map.csv)); AI yield channels half; tier O none; held light_source, bandwidth; coupling on F (its loop term
+# takes the AI yield level on the AI subfleet's yield channels).
+id: fade_reach_ai_yield_half
+kind: response
+label: "Reach fade, F all / AI yield half / O none, a named slice"
+status: stub
+sources: [D-RS-FADE-06, D-RS-FADE-06d, D-RS-FADE-06h, D-RS-FADE-06k]
+hits: {}
+model_flags: {fade_form: reach, cal_reach_F: all, cal_reach_F_ai_yield: half, cal_reach_O: none, reach_coupling: F}

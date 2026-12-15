@@ -1,0 +1,28 @@
+{
+ "queries": 42,
+ "unplanned_queries": 20,
+ "results": 415,
+ "seen": 351,
+ "captured": 57,
+ "packets": 3,
+ "packets_passed": 3,
+ "by_direction": {
+  "confirms": 2,
+  "shifts": 1
+ },
+ "queries_per_packet": 14.0,
+ "direction_seen": {
+  "none": 11,
+  "confirms": 9,
+  "widens": 2,
+  "unclear": 8
+ },
+ "widen_filed_vs_seen": 0.0,
+ "preregistered": "yes",
+ "zero_hit_queries_by_param": {
+  "fleet.logic.ai_fab_share": 1,
+  "fleet.etch.ai_fab_share": 1,
+  "realloc.mix.reach": 1
+ },
+ "notes": 21
+}

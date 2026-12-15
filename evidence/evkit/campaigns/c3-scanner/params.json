@@ -1,0 +1,10 @@
+{
+ "litho.light_src.delta_q": {"definition": "Quarters from an import cut of excimer light-source parts (chambers/modules) for scanners in China to the start of qualified domestic substitute supply.", "keywords": ["科益虹源", "RSLaser", "excimer laser", "准分子激光", "light source", "Gigaphoton", "Cymer"]},
+ "svc.scanner.handling.recal": {"definition": "Share of the unserviced uptime drift of scanner wafer/reticle handling (robots, pre-aligner, load ports) that Chinese servicers can correct on the tools they cover.", "keywords": ["wafer handl", "pre-?aligner", "load port", "robot", "re-?teach", "third[- ]party servic", "第三方"]},
+ "svc.scanner_q1.dose.drift_q": {"definition": "Gross unserviced yield-unit drift per quarter of scanner illumination and dose (energy monitor calibration).", "keywords": ["energy monitor", "dose (drift|stability|calibration)", "dose error", "pulse energy"]},
+ "svc.scanner_q1.handling.drift_q": {"definition": "Gross unserviced uptime loss per quarter of scanner wafer and reticle handling.", "keywords": ["wafer handl", "handler", "MTBF", "reticle handl"]},
+ "svc.scanner_q1.welle.drift_q": {"definition": "Gross unserviced yield-unit drift per quarter from contamination/transmission loss of the immersion last lens element (WELLE).", "keywords": ["WELLE", "last lens element", "lens contamination", "transmission loss", "final lens"]},
+ "svc.scanner_q1.setup.yield_loss": {"definition": "Share of a scanner's yield-value lost per major interruption when critical-layer qualification is not restored.", "keywords": ["requalif", "set-?up calibration", "qualification", "reference wafer"]},
+ "curve.n2.focus.d50": {"definition": "Added focus error (3-sigma-equivalent nm) that halves yield at SMIC N+2 (7nm-class multipatterning immersion).", "keywords": ["depth of focus", "DOF", "focus budget", "焦深", "process window"]},
+ "litho.light_src.k": {"definition": "Weibull shape parameter of the life distribution of an excimer light-source part (discharge chamber) for scanners.", "keywords": ["Weibull", "chamber life", "billion pulses", "Bpulse", "lifetime"]}
+}

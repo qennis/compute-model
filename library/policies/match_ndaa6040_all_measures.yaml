@@ -1,0 +1,25 @@
+# the NDAA vehicle with its own measures and RASA added (variant ndaa_all_measures)
+id: match_ndaa6040_all_measures
+kind: policy
+label: The NDAA vehicle with its own measures and RASA added (variant ndaa_all_measures)
+status: example
+sources:
+- D-HC-50
+- D261
+- D-HC-54
+- D302
+base: match_s4281
+hits: {}
+model_flags:
+  bill_text: SA6691
+  cert_scenario:
+    NL: C-B-fast
+    JP: C-B-fast
+    rest: as_NL
+  ca_layer: mirror
+  measures:
+  - RASA
+  - CSA
+  - OVERWATCH
+  licensed_cap_rise: none
+note: Migrated from configs/toy.yaml variants.ndaa_all_measures applied to phase6.allied['M'] (lane A1, D-RS-A1-01).

@@ -1,0 +1,22 @@
+# Settings of the pipeline (workflow/Snakefile). Model settings live in configs/; parameters in evidence/tables/derivations.csv.
+
+# The committed canonical run the pipeline's run is compared with, file by file (pipeline.runs.compare).
+reference_run: runs/20261015-162419
+reference_backtest: runs/20261015-smic-p6
+# strict: an unexplained difference from the reference stops the pipeline (a run of the reference's model must reproduce it).
+# report: the comparison is written but does not stop it (phase 7 changed the model; model.p7out's paired chain accounts for the change).
+compare_mode: report
+
+# The canonical run's steps (python -m model.run --steps ...): the phase-6 headline, robustness and sensitivity; phase 8b's headline
+# across the certification scenarios and the BIS response (p8bheadline: reads the slices' headline_grid6.csv) and the headline between
+# each counsel question's readings (p8bcounsel); the headline and the S. 4281 decision at fixed retal.TC.depth beside the drawn result
+# (hcdepth: hill-climb D-HC-12, deviation D210); the headline with one row held, beside it (hcheld: hill-climb block MT, FE3-9 and
+# FE1-1: etch.headroom, and the scanner fade's floor once its row exists). Every step but p6 runs in the model's second job
+# (Snakefile, CANON_REST).
+canonical_steps: audit,p6,p6robust,p6sens,p8bheadline,p8bcounsel,hcdepth,hcheld
+
+# Draws for the validation ensembles (episodes, prior predictive): as in the committed results.
+validation_draws: 1000
+
+# Draws for the reduced-draw replication (phase 7, E.1 and E.2: `make replication`): the canonical sample's first draws.
+replication_draws: 200

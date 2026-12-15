@@ -1,0 +1,26 @@
+# the executive folds (US fold, drawn: fold.u < fold.prob)
+id: match_fold
+kind: policy
+label: mirror, fade, US fold only; no reallocation
+status: example
+sources:
+- D108
+- D114
+- D144
+- D145
+- D182
+base: match_s4281
+hits:
+  china:
+    concession_q: fold.q
+    concession_u: fold.u
+    concession_prob: fold.prob
+    relief_levers: US
+    relief:goods: fold.relief_goods
+    relief:service: fold.relief_service
+    cert_extra:NL: fold.cert_extra_q
+    cert_extra:JP: fold.cert_extra_q
+    cert_extra:KR: fold.cert_extra_q
+    cert_extra:SG: fold.cert_extra_q
+note: 'Migrated from configs/toy.yaml phase6.allied[''M-fold''] (lane A1, D-RS-A1-01). the executive folds (US fold, drawn: fold.u <
+  fold.prob).'

@@ -1,0 +1,9 @@
+param_id,before,after,status,why
+nonfab.rented.rule_prob,0.03|0.2|0.5,0.8|1|1,applied,re-derive
+nonfab.rented.rule_enact_q,0|2|4,0|0|0,applied,re-derive
+nonfab.rented.cut_lag_q,2|4|8,0|0|1,applied,re-derive
+nonfab.rented.rule_reach,0.2|0.5|0.9,0.2|0.55|0.9,applied,re-derive
+nonfab.rented.wind_q,0.33|1.33|4,0.33|1.33|4,applied,re-derive
+nonfab.rented.runoff_gf_prob,0.1|0.3|0.5,0.1|0.3|0.5,applied,re-base
+nonfab.rented.cut_lag_q.RASA,2|4|8,0|0|1,applied,re-derive
+nonfab.rented.rule_enact_q.RASA,0|0|4,0|0|0,applied,re-derive

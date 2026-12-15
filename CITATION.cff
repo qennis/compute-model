@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this model, its data or its figures, please cite it as below."
+title: "ChinaTalk compute model"
+version: 1.0.0
+date-released: 2026-12-09
+authors:
+  - family-names: Ennis
+    given-names: Quinn
+    affiliation: ChinaTalk
+license: MIT
+abstract: >-
+  A stock-and-flow Monte Carlo model of how much the FY27 NDAA's chip and chipmaking-tool provisions delay China's installed AI
+  compute, net of China's response and of Chinese retaliation on the West's inputs, with its evidence base, parameter derivations,
+  results grid (run grid-20261209-bb59b233) and the code that makes every figure and number of the ChinaTalk article. Code: MIT;
+  data, documentation and figures: CC BY 4.0.
+keywords:
+  - export controls
+  - semiconductors
+  - AI compute
+  - Monte Carlo
+  - FY27 NDAA

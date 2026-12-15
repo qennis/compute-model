@@ -1,0 +1,106 @@
+input_id,country,split_id,basis_flag,table,split_total,allocated,unallocated,allocated_by_cited_concordance,allocated_by_writer_reading,magnet_chain,n_industries,note
+re_compounds,US,S_RE_US2021,COUNTRY,BEA2017_detail,1.000000,0.940000,0.060000,0.000000,0.940000,,7,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_compounds,JP,S_RE_JP,COUNTRY,JP2020_basic,1.000000,1.000000,0.000000,0.000000,1.000000,chained,10,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_compounds,NL,S_RE_EU2016_18,EU_FOR_NL,ICIO2023,1.000000,0.930000,0.070000,0.870000,0.060000,chained,7,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_compounds,KR,S_RE_WORLD2019,WORLD,ICIO2023,1.004000,0.914000,0.090000,0.910000,0.004000,chained,7,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_compounds,TW,S_RE_WORLD2019,WORLD,ICIO2023,1.004000,0.914000,0.090000,0.910000,0.004000,chained,7,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_metals,US,S_RE_US2021,COUNTRY,BEA2017_detail,1.000000,0.940000,0.060000,0.000000,0.940000,,7,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_metals,JP,S_RE_JP,COUNTRY,JP2020_basic,1.000000,1.000000,0.000000,0.000000,1.000000,chained,10,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_metals,NL,S_RE_EU2016_18,EU_FOR_NL,ICIO2023,1.000000,0.930000,0.070000,0.870000,0.060000,chained,7,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_metals,KR,S_RE_WORLD2019,WORLD,ICIO2023,1.004000,0.914000,0.090000,0.910000,0.004000,chained,7,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_metals,TW,S_RE_WORLD2019,WORLD,ICIO2023,1.004000,0.914000,0.090000,0.910000,0.004000,chained,7,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_yttrium,US,S_Y_EU,EU_AS_WORLD,BEA2017_detail,1.000000,0.920000,0.080000,0.000000,0.920000,,5,USGS (US and world) and JOGMEC (JP) list yttrium uses without shares
+re_yttrium,JP,S_Y_EU,EU_AS_WORLD,JP2020_basic,1.000000,0.920000,0.080000,0.000000,0.920000,,5,USGS (US and world) and JOGMEC (JP) list yttrium uses without shares
+re_yttrium,NL,S_Y_EU,EU_FOR_NL,ICIO2023,1.000000,0.920000,0.080000,0.920000,0.000000,,2,USGS (US and world) and JOGMEC (JP) list yttrium uses without shares
+re_yttrium,KR,S_Y_EU,EU_AS_WORLD,ICIO2023,1.000000,0.920000,0.080000,0.920000,0.000000,,2,USGS (US and world) and JOGMEC (JP) list yttrium uses without shares
+re_yttrium,TW,S_Y_EU,EU_AS_WORLD,ICIO2023,1.000000,0.920000,0.080000,0.920000,0.000000,,2,USGS (US and world) and JOGMEC (JP) list yttrium uses without shares
+re_nd,US,S_ND_EU,EU_AS_WORLD,BEA2017_detail,0.970000,0.870000,0.100000,0.370000,0.500000,chained,7,no world element split found; the EU split reflects a region that makes few magnets
+re_nd,JP,S_NDPR_JP,COUNTRY,JP2020_basic,1.000000,1.000000,0.000000,0.000000,1.000000,chained,1,no world element split found; the EU split reflects a region that makes few magnets
+re_nd,NL,S_ND_EU,EU_FOR_NL,ICIO2023,0.970000,0.870000,0.100000,0.870000,0.000000,chained,5,no world element split found; the EU split reflects a region that makes few magnets
+re_nd,KR,S_ND_EU,EU_AS_WORLD,ICIO2023,0.970000,0.870000,0.100000,0.870000,0.000000,chained,5,no world element split found; the EU split reflects a region that makes few magnets
+re_nd,TW,S_ND_EU,EU_AS_WORLD,ICIO2023,0.970000,0.870000,0.100000,0.870000,0.000000,chained,5,no world element split found; the EU split reflects a region that makes few magnets
+re_pr,US,S_PR_EU,EU_AS_WORLD,BEA2017_detail,1.000000,0.900000,0.100000,0.240000,0.660000,chained,8,no world element split found; the EU split reflects a region that makes few magnets
+re_pr,JP,S_NDPR_JP,COUNTRY,JP2020_basic,1.000000,1.000000,0.000000,0.000000,1.000000,chained,1,no world element split found; the EU split reflects a region that makes few magnets
+re_pr,NL,S_PR_EU,EU_FOR_NL,ICIO2023,1.000000,0.900000,0.100000,0.900000,0.000000,chained,6,no world element split found; the EU split reflects a region that makes few magnets
+re_pr,KR,S_PR_EU,EU_AS_WORLD,ICIO2023,1.000000,0.900000,0.100000,0.900000,0.000000,chained,6,no world element split found; the EU split reflects a region that makes few magnets
+re_pr,TW,S_PR_EU,EU_AS_WORLD,ICIO2023,1.000000,0.900000,0.100000,0.900000,0.000000,chained,6,no world element split found; the EU split reflects a region that makes few magnets
+re_dy,US,S_DY_EU,EU_AS_WORLD,BEA2017_detail,1.000000,1.000000,0.000000,1.000000,0.000000,chained,1,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_dy,JP,S_DY_EU,EU_AS_WORLD,JP2020_basic,1.000000,1.000000,0.000000,0.000000,1.000000,chained,1,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_dy,NL,S_DY_EU,EU_FOR_NL,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,chained,1,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_dy,KR,S_DY_EU,EU_AS_WORLD,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,chained,1,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_dy,TW,S_DY_EU,EU_AS_WORLD,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,chained,1,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_tb,US,S_TB_EU,EU_AS_WORLD,BEA2017_detail,1.000000,1.000000,0.000000,0.320000,0.680000,chained,2,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_tb,JP,S_TB_EU,EU_AS_WORLD,JP2020_basic,1.000000,1.000000,0.000000,0.000000,1.000000,chained,2,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_tb,NL,S_TB_EU,EU_FOR_NL,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,chained,2,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_tb,KR,S_TB_EU,EU_AS_WORLD,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,chained,2,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_tb,TW,S_TB_EU,EU_AS_WORLD,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,chained,2,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+magnets,US,S_MAG_US2020,COUNTRY,BEA2017_detail,0.999000,0.999000,0.000000,0.000000,0.999000,,13,NdFeB only (DOE)
+magnets,JP,S_MAG_WORLD2020,WORLD,JP2020_basic,1.000000,1.000000,0.000000,0.000000,1.000000,,10,NdFeB only (DOE)
+magnets,NL,S_MAG_WORLD2020,WORLD,ICIO2023,1.000000,1.000000,0.000000,0.000000,1.000000,,5,NdFeB only (DOE)
+magnets,KR,S_MAG_WORLD2020,WORLD,ICIO2023,1.000000,1.000000,0.000000,0.000000,1.000000,,5,NdFeB only (DOE)
+magnets,TW,S_MAG_WORLD2020,WORLD,ICIO2023,1.000000,1.000000,0.000000,0.000000,1.000000,,5,NdFeB only (DOE)
+magnets_smco,US,,NONE,BEA2017_detail,,,,,,,0,no SmCo application split found
+magnets_smco,JP,,NONE,JP2020_basic,,,,,,,0,no SmCo application split found
+magnets_smco,NL,,NONE,ICIO2023,,,,,,,0,no SmCo application split found
+magnets_smco,KR,,NONE,ICIO2023,,,,,,,0,no SmCo application split found
+magnets_smco,TW,,NONE,ICIO2023,,,,,,,0,no SmCo application split found
+gallium,US,S_GA_US2025,COUNTRY,BEA2017_detail,1.000000,0.990000,0.010000,0.990000,0.000000,,1,
+gallium,JP,S_GA_WORLD2019,WORLD,JP2020_basic,1.000000,0.970000,0.030000,0.000000,0.970000,chained,3,
+gallium,NL,S_GA_EU,EU_FOR_NL,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,,2,
+gallium,KR,S_GA_WORLD2019,WORLD,ICIO2023,1.000000,0.970000,0.030000,0.950000,0.020000,chained,3,
+gallium,TW,S_GA_WORLD2019,WORLD,ICIO2023,1.000000,0.970000,0.030000,0.950000,0.020000,chained,3,
+germanium,US,S_GE_WORLD2016,WORLD,BEA2017_detail,1.000000,0.900000,0.100000,0.590000,0.310000,,8,USGS MCS lists US uses without shares
+germanium,JP,S_GE_WORLD2016,WORLD,JP2020_basic,1.000000,0.900000,0.100000,0.000000,0.900000,,4,USGS MCS lists US uses without shares
+germanium,NL,S_GE_EU,EU_FOR_NL,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,,2,USGS MCS lists US uses without shares
+germanium,KR,S_GE_WORLD2016,WORLD,ICIO2023,1.000000,0.900000,0.100000,0.590000,0.310000,,3,USGS MCS lists US uses without shares
+germanium,TW,S_GE_WORLD2016,WORLD,ICIO2023,1.000000,0.900000,0.100000,0.590000,0.310000,,3,USGS MCS lists US uses without shares
+antimony,US,S_SB_US2025,COUNTRY,BEA2017_detail,1.000000,1.000000,0.000000,0.510000,0.490000,,9,
+antimony,JP,S_SB_EU,EU_AS_WORLD,JP2020_basic,1.000000,1.000000,0.000000,0.000000,1.000000,,6,
+antimony,NL,S_SB_EU,EU_FOR_NL,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,,4,
+antimony,KR,S_SB_EU,EU_AS_WORLD,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,,4,
+antimony,TW,S_SB_EU,EU_AS_WORLD,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,,4,
+superhard,US,,NONE,BEA2017_detail,,,,,,,0,USGS lists the consuming sectors of industrial diamond without shares
+superhard,JP,,NONE,JP2020_basic,,,,,,,0,USGS lists the consuming sectors of industrial diamond without shares
+superhard,NL,,NONE,ICIO2023,,,,,,,0,USGS lists the consuming sectors of industrial diamond without shares
+superhard,KR,,NONE,ICIO2023,,,,,,,0,USGS lists the consuming sectors of industrial diamond without shares
+superhard,TW,,NONE,ICIO2023,,,,,,,0,USGS lists the consuming sectors of industrial diamond without shares
+graphite_natural,US,S_GR_WORLD2014,WORLD,BEA2017_detail,1.000000,0.810000,0.190000,0.770000,0.040000,,6,world split is 2014 (before the battery growth): stale
+graphite_natural,JP,S_GR_WORLD2014,WORLD,JP2020_basic,1.000000,0.810000,0.190000,0.000000,0.810000,,4,world split is 2014 (before the battery growth): stale
+graphite_natural,NL,S_GR_EU2016,EU_FOR_NL,ICIO2023,1.000000,0.730000,0.270000,0.730000,0.000000,,4,world split is 2014 (before the battery growth): stale
+graphite_natural,KR,S_GR_WORLD2014,WORLD,ICIO2023,1.000000,0.810000,0.190000,0.810000,0.000000,,3,world split is 2014 (before the battery growth): stale
+graphite_natural,TW,S_GR_WORLD2014,WORLD,ICIO2023,1.000000,0.810000,0.190000,0.810000,0.000000,,3,world split is 2014 (before the battery growth): stale
+graphite_artificial,US,,NONE,BEA2017_detail,,,,,,,0,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+graphite_artificial,JP,,NONE,JP2020_basic,,,,,,,0,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+graphite_artificial,NL,,NONE,ICIO2023,,,,,,,0,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+graphite_artificial,KR,,NONE,ICIO2023,,,,,,,0,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+graphite_artificial,TW,,NONE,ICIO2023,,,,,,,0,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+indium,US,S_IN_EU,EU_AS_WORLD,BEA2017_detail,1.000000,1.000000,0.000000,0.000000,1.000000,,4,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+indium,JP,S_IN_EU,EU_AS_WORLD,JP2020_basic,1.000000,1.000000,0.000000,0.000000,1.000000,,5,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+indium,NL,S_IN_EU,EU_FOR_NL,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,,3,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+indium,KR,S_IN_EU,EU_AS_WORLD,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,,3,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+indium,TW,S_IN_EU,EU_AS_WORLD,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,,3,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+fluorspar,US,S_FS_EU,EU_AS_WORLD,BEA2017_detail,0.990000,0.990000,0.000000,0.510000,0.480000,,8,USGS lists uses without shares
+fluorspar,JP,S_FS_EU,EU_AS_WORLD,JP2020_basic,0.990000,0.990000,0.000000,0.000000,0.990000,,9,USGS lists uses without shares
+fluorspar,NL,S_FS_EU,EU_FOR_NL,ICIO2023,0.990000,0.990000,0.000000,0.990000,0.000000,,5,USGS lists uses without shares
+fluorspar,KR,S_FS_EU,EU_AS_WORLD,ICIO2023,0.990000,0.990000,0.000000,0.990000,0.000000,,5,USGS lists uses without shares
+fluorspar,TW,S_FS_EU,EU_AS_WORLD,ICIO2023,0.990000,0.990000,0.000000,0.990000,0.000000,,5,USGS lists uses without shares
+hf,US,S_HF_PROXY,MATERIAL_PROXY,BEA2017_detail,1.000000,1.000000,0.000000,0.238095,0.761905,,7,"no HF split found: EU fluorspar split without steel, the writer's reading"
+hf,JP,S_HF_PROXY,MATERIAL_PROXY,JP2020_basic,1.000000,1.000000,0.000000,0.000000,1.000000,,8,"no HF split found: EU fluorspar split without steel, the writer's reading"
+hf,NL,S_HF_PROXY,MATERIAL_PROXY,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,,5,"no HF split found: EU fluorspar split without steel, the writer's reading"
+hf,KR,S_HF_PROXY,MATERIAL_PROXY,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,,5,"no HF split found: EU fluorspar split without steel, the writer's reading"
+hf,TW,S_HF_PROXY,MATERIAL_PROXY,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,,5,"no HF split found: EU fluorspar split without steel, the writer's reading"
+tungsten,US,S_W_US2025,COUNTRY,BEA2017_detail,1.000000,0.600000,0.400000,0.600000,0.000000,,5,
+tungsten,JP,S_W_EU,EU_AS_WORLD,JP2020_basic,1.000000,1.000000,0.000000,0.000000,1.000000,,7,
+tungsten,NL,S_W_EU,EU_FOR_NL,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,,4,
+tungsten,KR,S_W_EU,EU_AS_WORLD,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,,4,
+tungsten,TW,S_W_EU,EU_AS_WORLD,ICIO2023,1.000000,1.000000,0.000000,1.000000,0.000000,,4,
+wf6,US,,NONE,BEA2017_detail,,,,,,,0,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+wf6,JP,,NONE,JP2020_basic,,,,,,,0,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+wf6,NL,,NONE,ICIO2023,,,,,,,0,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+wf6,KR,,NONE,ICIO2023,,,,,,,0,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+wf6,TW,,NONE,ICIO2023,,,,,,,0,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+neon,US,S_NE_US2025,COUNTRY,BEA2017_detail,1.000000,0.970000,0.030000,0.000000,0.970000,,3,only USGS (US) states neon uses
+neon,JP,S_NE_US2025,US_AS_WORLD,JP2020_basic,1.000000,0.970000,0.030000,0.000000,0.970000,,4,only USGS (US) states neon uses
+neon,NL,S_NE_US2025,US_AS_WORLD,ICIO2023,1.000000,0.970000,0.030000,0.000000,0.970000,,2,only USGS (US) states neon uses
+neon,KR,S_NE_US2025,US_AS_WORLD,ICIO2023,1.000000,0.970000,0.030000,0.000000,0.970000,,2,only USGS (US) states neon uses
+neon,TW,S_NE_US2025,US_AS_WORLD,ICIO2023,1.000000,0.970000,0.030000,0.000000,0.970000,,2,only USGS (US) states neon uses

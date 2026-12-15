@@ -1,0 +1,919 @@
+# The parameter rows each phase-8b change moves (the paired chain of effects from phase 8's canonical run p6-66109b1a0114;
+# docs/prompts/TOY_MODEL_PHASE8B_Q8.md section 6.1). A row moved by more than one change is listed under the first in the chain's order.
+changes:
+  # Block EV8B, section 1: Q8's claims ingested (collection Q8) and cited. No value moves: Q8's ids are added to the derivations of the
+  # rows Q8 confirms (fold.cert_extra_q and its S. 4281 row, allyfold.reimpose_prob and _lag_q, the servicing relief rows of SA 6691,
+  # the House substitute and H.R. 8170); the only grade change is fold.cert_extra_q, none -> C (docs/phase8b/readings/EV8B.md).
+  Q8 evidence: []
+  # Block EV8B, section 4: the timing rows (new; params/china_phase8b_q8.csv). Read only where block CERT's machinery reads them.
+  timing:
+  - t.us_rule
+  - t.cert
+  - t.allied_rule
+  - t.NL_measure
+  - t.JP_measure
+  - t.apa_overlay
+  - surge.window_q   # 0.5|2.5|3 -> 0.5|2|4: the waiver covers the certification only, so the window is t.us_rule's (the lead's decision)
+  # Block EV8B, section 5.4: Q8's verdicts on Q5's legal_ceiling.csv (Q8-LC-01 to -06) through the census-correction rule. The four
+  # derivations that read a superseded Q5 proposal (fold.relief_goods.S4281, fold.relief_service.S4281, concession.relief_goods.S4281,
+  # concession.relief_service.S4281) now read Q8's rows; their values are confirmed and unchanged.
+  Q5 supersessions: []
+  # Block CERT, section 2: the certification switch at its default (C-B-fast for every ally; its old setting is the variant cert_legacy).
+  # New rows (params/china_phase8b_cert.csv): the (c)(3) rule's date on the two readings (the parts of t.allied_rule), the (e)(1)
+  # modification (read by C-B-partial only) and the KR and SG imposed-extra rows (read only under model.kr_sg_imposed jp_copy).
+  # The structure that reads EV8B's timing rows (t.allied_rule, t.apa_overlay) is this switch's: its step is this one.
+  certification:
+  - cert.rule_q.fast
+  - cert.rule_q.slow
+  - cert.modify_q
+  - cert.modify_relief
+  - ally.imposed_extra.KR
+  - ally.imposed_extra.SG
+  # Hill-climb D-HC-02 (block CA; D203): C-A's own leakage rows, read only by C-A under model.ca_layer own. No chain pair runs C-A
+  # (the chain's certification scenario is legacy or C-B-fast), so no step reads them. The chain's variants inherit configs/toy.yaml's
+  # ca_layer: own (cert.ca_layer's mirror fallback applies only to a config with no key at all; corrected by block FX2, D-HC-23, AR
+  # M2): a chain or reproduction that ever runs C-A must give its old steps ca_layer: mirror. Listed with the certification step, whose
+  # scenario they belong to, so every row belongs to a step until the hill-climb has a chain of its own.
+  - ally.leakage_ca.NL
+  - ally.leakage_ca.JP
+  # Block SVC (section 3; D198-D200): new rows, read only under model.service_reach q8 (the step turns it on: variant svc_old before,
+  # the default after); model.bis_response stays at its default (unspecified) in the chain.
+  servicing reach:
+  - reach.cur.us_firm
+  - reach.us.us_firm
+  - reach.cb.us_firm
+  - reach.cur.a5_us
+  - reach.us.a5_us
+  - reach.cb.a5_us
+  - reach.ca.a5_us
+  - reach.cur.us_firm_nonus
+  - reach.us.us_firm_nonus
+  - reach.cur.ally_home
+  - reach.cb.ally_home
+  - reach.cur.ally_china_sub
+  - reach.cb.ally_china_sub
+  - reach.cur.third_party
+  - reach.us.third_party
+  - reach.cb.third_party
+  - reach.cur.remote
+  - reach.us.remote
+  - reach.cb.remote
+  - NL.service_reach_if_NL_adopts_denial
+  - JP.service_reach_if_JP_acts
+  - reach.w.us.us_firm
+  - reach.w.us.a5_us
+  - reach.w.us.us_firm_nonus
+  - reach.w.us.third_party
+  - reach.w.us.remote
+  - reach.w.ally.us_firm
+  - reach.w.ally.a5_us
+  - reach.w.ally.ally_home
+  - reach.w.ally.ally_china_sub
+  - reach.w.ally.third_party
+  - reach.w.ally.remote
+  # FIX-046 (docs/reorg/FIX_LOG.md): the import pipeline's t=0 backlog taken out of <group>.N_W0 (model.import_backlog once; its old
+  # setting is the variant fix046_old). A structural fix: no parameter row moves.
+  FIX-046: []
+  # FIX-050 (hill-climb block HG; docs/reorg/FIX_LOG.md): hbm.growth_q read as the HBM chain's total capacity growth (model.growth_basis
+  # total; its old setting is the variant growth_per_tool). A structural fix: no value moves; hbm.growth_q's note says what the row now
+  # means.
+  FIX-050:
+  - hbm.growth_q
+  # Hill-climb D-HC-12 (block TD; debate 2): retal.TC.depth 0.1|0.9|1 -> 0.5|0.9|1 through its derivation (covers_evidence on
+  # B3-009-c1, P4S-011, P4S-004, P4S-051). A parameter change, no structure: its own step, after FIX-050, on the default model.
+  D-HC-12:
+  - retal.TC.depth
+  # Hill-climb block GR (D212, D213): etch's own import rate (model.import_rate own; its old setting is the variant import_rate_relative).
+  # The new row etch.rate_q (params/china_hillclimb_gr.csv), read only under own; etch.M0_rel's note now says it is read only under
+  # relative (no value moves).
+  import rate:
+  - etch.rate_q
+  - etch.M0_rel
+  # Hill-climb D-HC-15 (block ER): campaign 5's needs-human packets resolved by the lead. west.src_flex_lag_q 2|6|16 -> 1|6|16 through
+  # its derivation (range_of_values citing Bloom Energy's releases, C5-P08 and C5-P04, as lower-end facts). west.battery.stock_months
+  # cites Fluence's filings (C5-P01-P03) with its values unchanged, so it is not listed. A parameter change, no structure: its own step.
+  D-HC-15:
+  - west.src_flex_lag_q
+  # Hill-climb D-HC-13 (block RS; D215): allied leakage under denial runs off as a step after a grandfather window (model.leak_runoff
+  # step; its old setting, exponential, is the variant leak_runoff_exponential, which every earlier chain step runs). The new row
+  # ally.leakage.window_q is read only under step: its own step, last, on the default model.
+  D-HC-13:
+  - ally.leakage.window_q
+  # Hill-climb block TS (D-HC-12's split; D217): the truce collapse's depth by input group (model.tc_depth split; its old setting,
+  # shared, is the variant tc_depth_shared, which every earlier chain step runs). The new rows are read only under split: its own step,
+  # last, on the default model. retal.TC.depth's values do not move (its note says which inputs read it under the split).
+  # retal.TC.depth.metals is listed under D-HC-23 values, whose values it takes; until then it is at TS's values (phase8b.old_rows).
+  TC depth split:
+  - retal.TC.depth.ree
+  # Hill-climb block MG (D219): nd_magnet's Chinese share split into exposure x origin_share (model.nd_magnet_share split; its old
+  # setting, joint, is the variant nd_magnet_joint, which every earlier chain step runs). The new row is read only under split: its own
+  # step, last, on the default model. west.nd_magnet.origin_share is re-cited (MG1) with its values unchanged, so it is not listed.
+  nd_magnet split:
+  - west.nd_magnet.exposure
+  # Hill-climb block DY (D221): dy_magnet's Chinese share split into exposure x origin_share (model.dy_magnet_share split; its old
+  # setting, joint, is the variant dy_magnet_joint, which every earlier chain step runs). The new row is read only under split;
+  # west.dy_magnet.origin_share's values move (0.8|0.92|0.97 -> 0.6|0.85|0.97: China's share of the West's Dy-grade magnet supply by
+  # maker, on Census records MG1 and DY1) and it is read under both settings, so earlier steps keep its old values: its own step, last.
+  dy_magnet split:
+  - west.dy_magnet.exposure
+  - west.dy_magnet.origin_share
+  # Hill-climb block FX1 (D-HC-23; AR.md M1, D2, D3, D4, D6): FIX-051, the three truce-collapse depth rows drawn comonotonic
+  # (model.tc_depth_draw comonotonic; its old rule, fold, is the variant tc_depth_fold, which every earlier chain step runs): the rule
+  # only, every row at its old values. retal.TC.depth (D2) and west.src_flex_lag_q (D4) are re-reasoned with their values unchanged and
+  # west.dy_magnet.origin_share (D6) regraded, so they are not listed. Its own step, last.
+  FIX-051: []
+  # Hill-climb FX5 (AR2 M5, split from FIX-051's step so each step's paired effect is attributable): D-HC-23's value change,
+  # retal.TC.depth.metals 0.79|0.9|1 -> 0.6|0.9|1 (D3, P4S-021), on FIX-051's rule. A value change only, its own step, last.
+  D-HC-23 values:
+  - retal.TC.depth.metals
+  # Hill-climb block SO (D224): nd_magnet's supply capacity as a ratio of its own (model.nd_magnet_supply own; its old setting, common,
+  # is the variant nd_magnet_supply_common, which every earlier chain step runs). The new row is read only under own: its own step,
+  # last, on the default model. west.nd_magnet.supply_ratio0's values do not move (its note says it is read only under common).
+  # Hill-climb FX3 (D-HC-26 addendum): the new row enters at SO's values (0.6 | 1.8 | 3.6, phase8b.old_rows); its re-expressed values are
+  # step "D-HC-26 values".
+  nd_magnet supply_own: []
+  # Hill-climb block CS (D226): a part's shared pool from a row of its own (model.consumable_cover own; its old setting, scaled, is the
+  # variant consumable_cover_scaled, which every earlier chain step runs). The new row, hbm_thin.wheel_blade.cover_months, is read only
+  # under own: its own step, last, on the default model. hbm_thin.wheel_blade.cover_scale's values are unchanged, so it is not listed.
+  # Hill-climb FX3 (D-HC-26 addendum): the new row enters at CS's values (0.6 | 12 | 72, phase8b.old_rows); its re-expressed values are
+  # step "D-HC-26 values".
+  consumable cover: []
+  # Hill-climb FX3 (D-HC-26 addendum; AR2 E2; refitted by D-HC-27 and D-HC-32 to 0.62|1.5|4.2 and 2.0|9.8|51): the two own rows re-expressed as the old products' 1st, 50th and 99th percentiles on the
+  # canonical sampler (west.nd_magnet.supply_own 0.6|1.8|3.6 -> 0.73|1.7|3.3; hbm_thin.wheel_blade.cover_months 0.6|12|72 -> 2.6|14|39):
+  # a value change only, its own step, last, on the default model.
+  D-HC-26 values:
+  - west.nd_magnet.supply_own
+  - hbm_thin.wheel_blade.cover_months
+  # Evkit campaign 12 (D-HC-30): west.gallium.supply_growth widened 0.02|0.03|0.06 -> 0|0.03|0.06 on c12-ws-008 (USGS World minerals
+  # outlook to 2029, grade A, attainable: world primary gallium capacity flat 2026-2029). A value change only, its own step, last, on the
+  # default model.
+  D-HC-30 evidence:
+  - west.gallium.supply_growth
+  # Hill-climb block HB (D231; docs/hillclimb/readings/HH.md option (a)): the HBM chain's binding headroom as a row of its own
+  # (model.hbm_headroom binding; its old setting, common, is the variant hbm_headroom_common, which every earlier chain step runs). The
+  # new row, hbm.backend_headroom, is read only under binding and enters at its own values with this step: its own step, last, on the default model.
+  # hbm.headroom's values are unchanged (read only under common), so it is not listed.
+  hbm binding headroom:
+  - hbm.backend_headroom
+  # Hill-climb block MT (docs/hillclimb/readings/MT.md): four default changes, each its own step on the default model's other rules.
+  # Drift rows on a common severity factor (model.drift_draws common; old rule drift_independent): the rule only, no row moves.
+  MT drift common: []
+  # US leakage by class (model.leak_scope class; old rule leak_goods): the rule only; the class rows keep their values.
+  MT leak class: []
+  # The etch chucks on their tool vendors' levers (model.esc_follow_vendors true; old rule esc_origin_lever): the rule only.
+  MT esc vendors: []
+  # The cells' own truce-collapse depth (model.tc_cells own; old rule tc_cells_shared): the new row retal.TC.depth.cells, read only
+  # under own, enters with this step.
+  MT cells:
+  - retal.TC.depth.cells
+  # FIX (the GA verifier, hill-climb block MT): a retaliation's depth is the total share of the pre-control flow withheld, applied as its
+  # increment over pre_cut (model.retal_depth total; the rule before is the variant retal_depth_increment). The rule only, no row moves.
+  FIX depth total: []
+  # Hill-climb block MT (block WP): non-Chinese West supply capacity grows at least with the West's demand path (model.west_supply_growth
+  # demand; old rule west_supply_absolute). The rule only, no row moves.
+  MT supply demand: []
+  # Hill-climb block MT2 (FE8-3): the drift rows keep their own triangulars on Q1's ranges, coupled through a Gaussian copula on
+  # the severity rows' quantiles (model.drift_draws copula, model.drift_corr 0.5; old rule drift_common). The rule only, no row moves.
+  MT2 drift copula: []
+  # FIX-078 (block MT2, FE8-5): the effective, sub-tier-included Chinese shares split into direct share and the nodes' feed
+  # (model.subtier_shares net; old rule subtier_additive). The rule only, no row moves.
+  FIX-078: []
+  # Hill-climb block MT2 (FE7-3, PL's customs reading): a mirror lever's leak row and grandfather window apply to whole tools only;
+  # its parts leak at the US class row, its servicing bites from the lever's start (model.ally_leak_scope part; old rule ally_leak_all).
+  # The rule only, no row moves.
+  MT2 ally leak: []
+  # Hill-climb block MT2 (FE8-1): the West's compute per watt carried by each quarter's additions (model.west_perf embodied; old rule
+  # west_perf_fleet). The rule only, no row moves.
+  MT2 west perf embodied: []
+  # FIX-079 (block MT2, FE8-2): scenario.cut_start_q drawn uniform as its note intends (model.cut_start_draw uniform; old rule
+  # cut_start_pert). The rule only, no row moves (the row's draws change).
+  FIX-079: []
+  # Hill-climb block MT3 (FE10-1, D252): D250 reverted, the West's compute per watt on the whole fleet again (model.west_perf fleet;
+  # D250's rule is the variant west_perf_embodied). The rule only, no row moves.
+  MT3 west perf fleet: []
+  # FIX-080 (block MT3, FE10-5): the allied nodes' cascade withholds the netted depth (model.node_depth net; old rule
+  # node_depth_stated). The rule only, no row moves.
+  FIX-080: []
+  # D-HC-49 (D253): blocks STK and RST's verified values (docs/hillclimb/rederive/STK, RST/applied.csv); the scenario switches change no row
+  D-HC-49 values:
+  - surge.multiple
+  - surge.delivery_cap
+  - surge.parts.multiple
+  - import.pullforward_share
+  - litho.resist.cover_months
+  - litho.resist.dom_share0
+  - litho.resist.dom_start_yr
+  D-HC-49 certification: []
+  D-HC-49 resist: []
+  D-HC-49 stockpiling: []
+  # D-HC-50 (D255, block NDA): the NDAA vehicle's own rows, read only under model.bill_text SA6691 (variants vehicle_sa6691*)
+  # block PAP (D-HC-51; docs/hillclimb/rederive/PAP/applied.csv): the IEEE/SPIE papers' widenings; D256 changes no row
+  PAP values:
+  - svc.scanner_q1.coupling.U
+  - svc.scanner_q1.setup.yield_loss
+  D256 setup share: []
+  D259 ageing pulses: []          # block PAP2 (D259): no row changes; PAP2's eleven rows keep their values
+  FIX-083 mem basis: []           # block HBM2 (FIX-083): no row changes; mem.import_stock_q and import_flow keep their values in their evidence's unit
+  FIX-084 parts room: []          # FIX-084: no row changes
+  D-HC-54 values:                  # blocks RASA, BILLS, ENF, VOL (Dan Kim's reply; verified by Fable 5.1): widenings and the measures' new rows
+  - nonfab.rented.share
+  - nonfab.rented.rule_reach
+  - nonfab.rented.rule_prob
+  - conv.output_mh100e_q
+  - enf.us_slip_q
+  - enf.relief_goods
+  - enf.relief_service
+  - nonfab.rented.rule_enact_q.RASA
+  - nonfab.rented.cut_lag_q.RASA
+  - nonfab.rented.rasa_lag_q
+  - nonfab.smuggled.reach.NDAA
+  - nonfab.smuggled.csa_lag_q
+  - nonfab.licensed.reach.NDAA
+  - scenario.cut_effectiveness.part     # block MIRROR (D-HC-55): mirror trade on 8486.90, central 0.5 -> 0.7
+  - nonfab.smuggled.share               # block WEBRE (D-HC-56): IFP's low, 0.1 -> 0.07
+  - scenario.cut_effectiveness.tool     # block TT (D-HC-57): whole tools through third countries, central 0.85 -> 0.8
+  - nonfab.smuggled.growth_q_near       # block TT (D-HC-57): IFP's 2026-27 growth, high 0.06 -> 0.14
+  - realloc.mix.yield.hbm               # block HFE (D-HC-57): CXMT's own die and yields, low 0.25 -> 0.14
+  - nonfab.licensed.share_ration        # block TIDY (D-HC-57): the 2025 ration quarter, low 0.005 -> 0.002
+  - hbm_thin.wheel_blade.mean_yr        # block HBT (D-HC-58): DISCO, a blade about a day, low 0.02 -> 0.003 (reads nothing under consumable_cover own)
+  - mem.alt_inference_value             # block RTL (D-HC-58): a capacity-tier chip on prefill is worth about 1, high 0.85 -> 1
+  - west.tungsten.pre_cut               # block WFI (D-HC-58): WF6 uncontrolled, low 0.2 -> 0.1
+  - hbm_metro.A_rel_end                 # block HAR (D-HC-58): Skyverse's packaging-inspection share, high 0.9 -> 1.5
+  - west.dy_magnet.supply_growth        # block WSR (D-HC-58): Adamas's supply-limited growth, low 0.02 -> 0.01
+  - west.nd_magnet.soften_full_q        # block MGR (D-HC-59): its own finished-magnet row, low 16 -> 6
+  - etch.sic_ring.dom_share_end         # QDEC (D-HC-59): the placeholder central 0.5 -> FUZ's derived 0.25 (Quinn's delegation)
+  - hbm_tsv.tau_D_rel                   # block HBX (D-HC-59): Naura's and AMEC's TSV etchers (A), 0.2|0.5|1 -> 0.3|0.7|1
+  - hbm_depo.M0_rel                     # block HBX (D-HC-59): CXMT's 2027-28 HBM build-out against litho's import pace, high 2 -> 5.2
+  - etch.rf_gen.dom_end_yr            # block ETR (D-HC-59): the observed domestic pace (~2.7 points a year, flat in 2025), high 2036 -> 2040
+  - hbm_tsv.M0_rel                    # block ETR (D-HC-59): HBX's build-out derivation, high 2 -> 5.1
+  - hbm_thin.M0_rel                   # block ETR (D-HC-59): HBX's build-out derivation, high 2 -> 6.8
+  - hbm_bond.M0_rel                   # block ETR (D-HC-59): HBX's build-out derivation, high 2 -> 7.0
+  - hbm_metro.M0_rel                  # block ETR (D-HC-59): HBX's build-out derivation, high 2 -> 6.5
+  - conv.output_mh100e_q              # block OUT (D-HC-60): IFP's 2026-27 totals as a 2027Q1 rate, low 0.23 -> 0.19
+  - west.gallium.spare_china          # block WIN (D-HC-60): new row, USGS MCS 2026's gallium capacity table, 0.85|0.95|1 in place of the common 0.4|0.8|1
+  DR compliant stock:               # block DR item 3: the 2025-26 compliant cards in the starting stock (params/hillclimb_dr.csv)
+  - conv.compliant_stock0
+  SPL front-end split: []          # block SPL: model.front_end_split split; no row changes (fleet.logic.ai_hbm_share and curve.g4.* now unread)
+  TIDY near split: []              # block TIDY: model.near_split split; no row changes (fleet.logic.ai_hbm_share read again by the near pool)
+  MEMT share value:                # block MEMT: model.mem_value share; two new rows (params/hillclimb_memt.csv; mem.alt_inference_value now unread)
+  - mem.alt_prefill_share
+  - mem.alt_decode_value
+  FX11 licensed cap: []            # FX11 (AR11 #3): model.licensed_cap all; no row changes
+  FX13 lag basis: []               # FX13 (AR13 F3(a)): model.lag_basis falls_out; no row changes
+  FX13 offshore bound:             # FX13 (AR13 F3(b)): model.rent_fu_bound record; three new fixed rows (params/hillclimb_fx13.csv)
+  - conv.fu.rent_share_max.T1k
+  - conv.fu.rent_share_max.T2k
+  - conv.fu.rent_share_max.T10k
+  FX13 ration latch: []            # FX13 (AR13 F4): model.licensed_lift latch; no row changes
+  QV robustness rows:              # QV (AR13 F2(c)): two new fixed rows read only by the variant litho_uptime_floor (params/hillclimb_qv.csv);
+  - litho.uptime_floor             # unread under the default, so they ride on the last step and change nothing in the chain
+  - litho.uptime_floor_q
+  OBC outbid outside: []           # hill-climb OBC (MGR, AR13 F1): model.west_outbid_cap outside; no row changes
+  HIP hbm buildout:                # block HIP (HBX, ETR): model.hbm_import_pace buildout; five new rows (params/hillclimb_hip.csv; the HBM M0_rel rows now unread; hbm.growth_q's path now also the tools')
+  - hbm_tsv.build_rel
+  - hbm_depo.build_rel
+  - hbm_bond.build_rel
+  - hbm_thin.build_rel
+  - hbm_metro.build_rel
+  RFP rf pace:                     # block RFP (ETR, HIP): model.rf_ramp pace; one new row (params/hillclimb_rfp.csv; etch.rf_gen.dom_end_yr now unread)
+  - etch.rf_gen.dom_pace
+  FX16 response cap: []           # FX16 (FX15's finding): model.response_cap held; no row changes
+  HBC hbm beta: []                # block HBC (PRT): model.hbm_beta none; no row changes (the five HBM <group>.beta rows now unread)
+  v3 allies values:                # v3 change 2 (D-HC-62; docs/writeup/v3/allies/ALLIES.md sec. 3b): 0|0.5|1 -> 0|0.25|1, a judgement move under the handoff clause
+  - scenario.service_denial.aligned
+  v3 rented runoff:                # v3 change 1 (D-HC-61; docs/writeup/v3/rental/RENTAL.md): model.rented_runoff mixed; five new rows (params/hillclimb_v3.csv)
+  - nonfab.rented.runoff_now
+  - nonfab.rented.runoff_gf_prob
+  - nonfab.rented.runoff_gf_u
+  - nonfab.rented.wind_q
+  - nonfab.rented.contract_term_q
+  v3 west derisk rows:             # v3 change 3 (D-HC-63; docs/writeup/v3/us_exposure/US_EXPOSURE.md sec. 5): seven new twin rows read only under
+  - west.nd_magnet.soften_full_q.derisk   # model.west_derisk (variants west_derisk_invest, _stock, west_derisk); unread under the default, so they
+  - west.gallium.soften_full_q.derisk     # ride on the last step and change nothing in the chain
+  - west.nd_magnet.stock_months.derisk
+  - west.dy_magnet.stock_months.derisk
+  - west.gallium.stock_months.derisk
+  - west.germanium.stock_months.derisk
+  - west.tungsten.stock_months.derisk
+  v3 service compliance row:       # v3 allies proposal 4 (D-HC-64): one new row, scenario.service_compliance.imposed, tied to
+  - scenario.service_compliance.imposed   # scenario.service_denial.imposed (same range, comonotonic) and read only in the phase-2
+                                          # imposed scenarios and the cb_service_compliance condition, so it rides on the last step
+  DR demand response:               # block DR (FE2 F1): China's demand-side response to the cut (params/hillclimb_dr.csv)
+  - nonfab.licensed.kappa
+  - nonfab.response.lag_q
+  - nonfab.smuggled.e_short
+  CGH hbm growth: []              # block CGH (Quinn, 2026-10-29): model.chip_growth_hbm logic; no row changes (conv.chip_growth_tool_share now read)
+  CC compliant:                    # block CC (Quinn, 2026-10-29): the licence-free compliant cards as a fifth non-fab stream (params/hillclimb_cc.csv)
+  - nonfab.compliant.share
+  - nonfab.compliant.growth_q_near
+  - nonfab.compliant.growth_q_late
+  - nonfab.compliant.fu_share.T1k
+  - nonfab.compliant.fu_share.T2k
+  - nonfab.compliant.fu_share.T10k
+  LB drift combine:                # block LB (Quinn, 2026-10-29): the drift rows on a curved channel combine between their summed D and independent errors (params/hillclimb_lb.csv)
+  - svc.drift_combine
+  D-HC-50 rows:
+  - cert.rule_q.fast.SA6691
+  - t.apa_overlay.SA6691
+  - fold.cert_extra_q.SA6691
+  - concession.relief_service.SA6691
+  - reach.cb.us_firm.SA6691
+  - reach.cb.ally_home.SA6691
+  - reach.cb.ally_china_sub.SA6691
+  - reach.cb.third_party.SA6691
+  - litho.covered_share.SA6691          # D258: the covered-facility rows (read under nda_rest_scope and resist_facility only)
+  - track.covered_share.SA6691
+  - etch.covered_share.SA6691
+  - default.group.covered_share.SA6691
+  # Hill-climb re-derivation night (D-HC-41, D-HC-42; docs/hillclimb/rederive/*/applied.csv, readings WP, WM, ET, HB, LI, FL, SC):
+  # the rows the corpus re-derivation moved that no earlier change lists (a row also moved by an earlier change, e.g. retal.TC.depth,
+  # stays under that change, the first in the chain's order). Values only, on the default model. Regenerate the list with
+  # p7out.step_tables(table, cfg, "phase8b")[1] before the canonical run if more re-derivations land (agent TF).
+  D-HC-42 values:
+  - ally.leakage.JP
+  - ally.leakage.KR
+  - litho.light_src.us_share
+  - svc.scanner_q1.floor
+  - ally.leakage.NL
+  - conv.fu.idle_usable
+  - curve.g4.cd.beta
+  - curve.g4.cd.d50
+  - curve.g4.focus.beta
+  - curve.g4.focus.d50
+  - curve.g4.overlay_lin.beta
+  - curve.g4.overlay_lin.d50
+  - curve.g4.overlay_rss.beta
+  - curve.g4.overlay_rss.d50
+  - curve.n16.cd.beta
+  - curve.n16.cd.d50
+  - curve.n16.focus.beta
+  - curve.n16.focus.d50
+  - curve.n16.overlay_lin.beta
+  - curve.n16.overlay_lin.d50
+  - curve.n16.overlay_rss.beta
+  - curve.n16.overlay_rss.d50
+  - curve.n2.cd.beta
+  - curve.n2.cd.d50
+  - curve.n2.focus.beta
+  - curve.n2.focus.d50
+  - curve.n2.overlay_lin.beta
+  - curve.n2.overlay_lin_defect.d50
+  - curve.n2.overlay_lin_litho.d50
+  - curve.n2.overlay_rss.beta
+  - curve.n2.overlay_rss_defect.d50
+  - curve.n2.overlay_rss_litho.d50
+  - curve.n28.cd.beta
+  - curve.n28.cd.d50
+  - curve.n28.focus.beta
+  - curve.n28.focus.d50
+  - curve.n28.overlay_lin.beta
+  - curve.n28.overlay_lin.d50
+  - curve.n28.overlay_rss.beta
+  - curve.n28.overlay_rss.d50
+  - curve.n3.cd.beta
+  - curve.n3.cd.d50
+  - curve.n3.focus.beta
+  - curve.n3.focus.d50
+  - curve.n3.overlay_lin.beta
+  - curve.n3.overlay_lin_defect.d50
+  - curve.n3.overlay_lin_litho.d50
+  - curve.n3.overlay_rss.beta
+  - curve.n3.overlay_rss_defect.d50
+  - curve.n3.overlay_rss_litho.d50
+  - etch.esc.dom_share0
+  - etch.esc.omega_q
+  - etch.qual_lag_q
+  - etch.sic_ring.jp_share
+  - fleet.import_qual_lag_q
+  - fleet.rest.headroom
+  - litho.dom_jp_part.delta_q
+  - litho.gen_spares.r
+  - litho.light_src.delta_q
+  - litho.light_src.r
+  - litho.resist.cover_scale
+  - litho.resist.delta_q
+  - litho.stage_optics.delta_q
+  - litho.stage_optics.r
+  - nonfab.rented.reach
+  - retal.R1.depth
+  - retal.R2.depth
+  - retal.R3.depth
+  - stock.cover_months
+  - west.gallium.pre_cut
+  - west.gallium.resp_lag_q
+  - west.gate_growth
+  - west.nd_magnet.resp_lag_q
+  - west.optics_module.resp_lag_q
+  - west.optics_module.supply_growth
+  # D-HC-66 / D284 (MOD-W, 13 Nov 2026; registered by the gate fix, docs/writeup/v3/tonight/v2/GATE_FIX.md): the v4 West channels.
+  # Rule step 'v4 west channels' (model.west_v4 [optics, yttrium]; every earlier chain variant holds west_v4 [], the rule before):
+  # the .v4 twins and optics_parts' new rows (params/west_v4.csv).
+  v4 west channels:
+  - west.optics_module.outbid.v4
+  - west.optics_module.reroute.v4
+  - west.optics_module.stock_months.v4
+  - west.optics_module.sub_cover.v4
+  - west.optics_module.supply_own.v4
+  - west.optics_parts.alpha
+  - west.optics_parts.china_share
+  - west.optics_parts.dc_share
+  - west.optics_parts.design_lag_q
+  - west.optics_parts.design_out
+  - west.optics_parts.e
+  - west.optics_parts.lever
+  - west.optics_parts.outbid
+  - west.optics_parts.pre_cut
+  - west.optics_parts.q
+  - west.optics_parts.reroute
+  - west.optics_parts.resp_lag_q
+  - west.optics_parts.soften_full_q
+  - west.optics_parts.stock_months
+  - west.optics_parts.sub_cover
+  - west.optics_parts.sub_end_yr
+  - west.optics_parts.sub_start_yr
+  - west.optics_parts.supply_growth
+  - west.optics_parts.supply_own
+  - west.optics_parts.supply_ratio0
+  - west.yttrium.dc_share.v4
+  - west.yttrium.outbid.v4
+  - west.yttrium.pre_cut.v4
+  # D-HC-66 (5): channel power2's new rows (read only where model.west_v4 lists power2; they ride on the rule step, with the channel).
+  v4 power2 rows:
+  - west.chiller.alpha
+  - west.chiller.china_share
+  - west.chiller.dc_share
+  - west.chiller.e
+  - west.chiller.lever
+  - west.chiller.outbid
+  - west.chiller.q
+  - west.chiller.reroute
+  - west.chiller.resp_lag_q
+  - west.chiller.stock_months
+  - west.chiller.sub_cover
+  - west.chiller.sub_end_yr
+  - west.chiller.sub_start_yr
+  - west.chiller.supply_growth
+  - west.chiller.supply_own
+  - west.chiller.supply_ratio0
+  - west.genset.alpha
+  - west.genset.china_share
+  - west.genset.dc_share
+  - west.genset.e
+  - west.genset.lever
+  - west.genset.outbid
+  - west.genset.q
+  - west.genset.reroute
+  - west.genset.resp_lag_q
+  - west.genset.spare_china
+  - west.genset.stock_months
+  - west.genset.sub_cover
+  - west.genset.sub_end_yr
+  - west.genset.sub_start_yr
+  - west.genset.supply_growth
+  - west.genset.supply_own
+  - west.genset.supply_ratio0
+  - west.gtpart.alpha
+  - west.gtpart.china_share
+  - west.gtpart.dc_share
+  - west.gtpart.e
+  - west.gtpart.lever
+  - west.gtpart.outbid
+  - west.gtpart.q
+  - west.gtpart.reroute
+  - west.gtpart.resp_lag_q
+  - west.gtpart.stock_months
+  - west.gtpart.sub_cover
+  - west.gtpart.sub_end_yr
+  - west.gtpart.sub_start_yr
+  - west.gtpart.supply_growth
+  - west.gtpart.supply_own
+  - west.gtpart.supply_ratio0
+  - west.hvcable.alpha
+  - west.hvcable.china_share
+  - west.hvcable.dc_share
+  - west.hvcable.e
+  - west.hvcable.lever
+  - west.hvcable.outbid
+  - west.hvcable.q
+  - west.hvcable.reroute
+  - west.hvcable.resp_lag_q
+  - west.hvcable.stock_months
+  - west.hvcable.stock_own
+  - west.hvcable.sub_cover
+  - west.hvcable.sub_end_yr
+  - west.hvcable.sub_start_yr
+  - west.hvcable.supply_growth
+  - west.hvcable.supply_own
+  - west.hvcable.supply_ratio0
+  - west.hvcable.upkeep
+  - west.switchgear.alpha
+  - west.switchgear.china_share
+  - west.switchgear.dc_share
+  - west.switchgear.e
+  - west.switchgear.lever
+  - west.switchgear.outbid
+  - west.switchgear.q
+  - west.switchgear.reroute
+  - west.switchgear.resp_lag_q
+  - west.switchgear.stock_months
+  - west.switchgear.stock_own
+  - west.switchgear.sub_cover
+  - west.switchgear.sub_end_yr
+  - west.switchgear.sub_start_yr
+  - west.switchgear.supply_growth
+  - west.switchgear.supply_own
+  - west.switchgear.supply_ratio0
+  - west.switchgear.upkeep
+  # D-HC-67 / D285: deal.q (params/retal_rt.csv), read only by the conditions TCd and R4d, in no chain pair: rides on the rule step.
+  D-HC-67 deal row:
+  - deal.q
+  # D-HC-66 (6) and (3): the 47 West power rows from the Mac mini's evidence (v2/MODW/power_rows.md, audited in audit_power_rows.md)
+  # and P3's census rule on west.yttrium.pre_cut (central 0.7 -> 0.45). Values only, on the default model (step 'v4 power values').
+  v4 power values:
+  - west.battery.alpha
+  - west.battery.dc_share
+  - west.battery.outbid
+  - west.battery.q_site
+  - west.battery.resp_lag_q
+  - west.battery.site_alt
+  - west.battery.spare_china
+  - west.battery.stock_months
+  - west.battery.sub_cover
+  - west.battery.supply_growth
+  - west.battery.supply_own
+  - west.battery.upkeep
+  - west.gate_break_yr
+  - west.gate_ceiling
+  - west.gate_late_share
+  - west.goes.resp_lag_q
+  - west.goes.stock_months
+  - west.goes.sub_end_yr
+  - west.goes.supply_growth
+  - west.pv.dc_share
+  - west.pv.outbid
+  - west.pv.resp_lag_q
+  - west.pv.sub_cover
+  - west.pv.sub_end_yr
+  - west.pv.supply_growth
+  - west.pv.supply_own
+  - west.src.gas.input_dep
+  - west.src.gas.share
+  - west.src.grid.input_dep
+  - west.src.grid.share
+  - west.src.solar_storage.share
+  - west.transformer.china_share
+  - west.transformer.outbid
+  - west.transformer.stock_months
+  - west.transformer.sub_cover
+  - west.transformer.sub_end_yr
+  - west.transformer.supply_own
+  - west.transformer.supply_ratio0
+  - west.transformer.upkeep
+  - west.yttrium.dc_share
+  - west.yttrium.design_lag_q
+  - west.yttrium.design_out
+  - west.yttrium.outbid
+  - west.yttrium.pre_cut
+  - west.yttrium.reroute
+  - west.yttrium.stock_months
+  - west.yttrium.sub_end_yr
+  # D-HC-68 (ROWS2, 13 Nov 2026 night): channel ai_board's rows (P2b verifier), the two west.electronics .v4 twins it reads (MAG) and
+  # west.chip_margin_drift (CM1, read only under model.west_margin_path drift): new rows, ride on the rule step 'v4 west channels'.
+  D-HC-68 ai_board rows:
+  - west.ai_board.alpha
+  - west.ai_board.china_share
+  - west.ai_board.dc_share
+  - west.ai_board.design_lag_q
+  - west.ai_board.design_out
+  - west.ai_board.e
+  - west.ai_board.lever
+  - west.ai_board.outbid
+  - west.ai_board.pre_cut
+  - west.ai_board.q
+  - west.ai_board.reroute
+  - west.ai_board.resp_lag_q
+  - west.ai_board.soften_full_q
+  - west.ai_board.stock_months
+  - west.ai_board.sub_cover
+  - west.ai_board.sub_end_yr
+  - west.ai_board.sub_start_yr
+  - west.ai_board.supply_growth
+  - west.ai_board.supply_own
+  - west.ai_board.supply_ratio0
+  - west.chip_margin_drift
+  - west.electronics.china_share.v4
+  - west.electronics.dc_share.v4
+  # D-HC-68 (ROWS2): the verifiers' ACCEPT/ADJUST values of PLAN_TONIGHT_v2 sec. 7 (docs/writeup/v3/tonight/v2/ROWS2/rows2.csv) not
+  # already listed under an earlier change. Values only, on the default model (step 'v4 power values').
+  D-HC-68 values:
+  - scenario.service_denial.imposed
+  - west.chip_margin
+  - west.dy_magnet.dc_share
+  - west.dy_magnet.supply_ratio0
+  - west.electronics.outbid
+  - west.faraday.outbid
+  - west.gallium.outbid
+  - west.germanium.outbid
+  - west.goes.china_share
+  - west.goes.outbid
+  - west.hf.outbid
+  - west.hf.soften_full_q
+  - west.hw.power_electronics.essential
+  - west.inp.dc_share
+  - west.inp.pre_cut
+  - west.inp.supply_own
+  - west.nd_magnet.dc_share
+  - west.optics_module.outbid
+  - west.pv.china_share
+  - west.tungsten.china_share
+  - west.tungsten.dc_share
+  - west.tungsten.outbid
+  # D-HC-69 (block IFR, deviation D287): Commerce's remote-access rule (RIN 0694-AK50, 16 Nov 2026) in the baseline. Rows not already
+  # listed under an earlier phase-8b change (rule_prob, rule_reach, wind_q, runoff_gf_prob and the .RASA twins are). Values only, on the
+  # default model (step 'v4 power values').
+  D-HC-69 IFR rows:
+  - nonfab.rented.cut_lag_q
+  - nonfab.rented.rule_enact_q
+  # D-HC-87 (RN-04, deviation D358): the two rented growth rows re-derived on the record (block RN04). Values only, on the default model
+  # (step 'v4 power values').
+  D-HC-87 rented growth:
+  - nonfab.rented.growth_q_near
+  - nonfab.rented.growth_q_late
+  # D-HC-88 (W2-09 / W2-10; deviations D359-D361): the sub_cover rows re-derived on the record (block W2R) and the rerouting clock's
+  # 16 new rows (read only under model.west_reroute clock, which every chain step pins to instant). The other moved rows (wf6 and neon
+  # sub_cover and reroute, optics_module.sub_cover.v4, ai_board.sub_cover) are listed under their first step above. Values only, on
+  # the default model (step 'v4 power values').
+  D-HC-88 W2R rows:
+  - west.tungsten.sub_cover
+  - west.inp.sub_cover
+  - west.inp.sub_end_yr
+  - west.hf.sub_cover
+  - west.optics_module.sub_cover
+  - west.electronics.sub_cover
+  - west.tungsten.reroute_lag_q
+  - west.tungsten.reroute_q
+  - west.inp.reroute_lag_q
+  - west.inp.reroute_q
+  - west.hf.reroute_lag_q
+  - west.hf.reroute_q
+  - west.wf6.reroute_lag_q
+  - west.wf6.reroute_q
+  - west.neon.reroute_lag_q
+  - west.neon.reroute_q
+  - west.electronics.reroute_lag_q
+  - west.electronics.reroute_q
+  - west.ai_board.reroute_lag_q
+  - west.ai_board.reroute_q
+  - west.optics_module.reroute_lag_q
+  - west.optics_module.reroute_q
+  # D-HC-74 (fix round 1, deviation D298; review ADJ-07): litho.beta's central to 0 on the review's pre-registered bar (no grade-B source
+  # for a rework or multipatterning amplifier). Values only, on the default model (step 'v4 power values').
+  D-HC-74 litho.beta:
+  - litho.beta
+  # D-HC-75 (fix round 2, deviation D301; FIX-086): model.near_need logic, a code flag (no rows); the step 'R2 near need' runs the default.
+  R2 near need: []
+  # Retaliation build S4 (S4_DESIGN_B.md; deviations D310-D314): the months texts' depth rows (params/retal_s4.csv) and the West rows of
+  # channel tai_chips, the tool gate and buyer targeting (params/west_retal.csv), registered 2026-11-17 from the harvest
+  # evidence/provenance/hillclimb/rederive/S4/harvest_model.csv (register_new). Rows only; on the default model (step 'v4 power values').
+  retal S4 channels:
+  - retal.TCB.depth.ree
+  - retal.TCB.depth.metals
+  - retal.TCB.depth.nexperia
+  - retal.TCB.cascade
+  - retal.TAI.depth
+  - west.backend.china_share
+  - west.backend.stock_months
+  - west.backend.reroute
+  - west.backend.soften_full_q
+  - west.backend.dc_share
+  - west.backend.lever
+  - west.backend.q
+  - west.backend.e
+  - west.backend.supply_own
+  - west.backend.supply_ratio0
+  - west.backend.supply_growth
+  - west.backend.sub_cover
+  - west.backend.sub_start_yr
+  - west.backend.sub_end_yr
+  - west.backend.outbid
+  - west.backend.alpha
+  - west.backend.resp_lag_q
+  - west.backend.design_out
+  - west.backend.design_lag_q
+  - west.backend.pre_cut
+  - west.legacy_chips.china_share
+  - west.legacy_chips.stock_months
+  - west.legacy_chips.reroute
+  - west.legacy_chips.soften_full_q
+  - west.legacy_chips.dc_share
+  - west.legacy_chips.lever
+  - west.legacy_chips.q
+  - west.legacy_chips.e
+  - west.legacy_chips.supply_own
+  - west.legacy_chips.supply_ratio0
+  - west.legacy_chips.supply_growth
+  - west.legacy_chips.sub_cover
+  - west.legacy_chips.sub_start_yr
+  - west.legacy_chips.sub_end_yr
+  - west.legacy_chips.outbid
+  - west.legacy_chips.alpha
+  - west.legacy_chips.resp_lag_q
+  - west.legacy_chips.design_out
+  - west.legacy_chips.design_lag_q
+  - west.legacy_chips.pre_cut
+  - west.memory.china_share
+  - west.memory.stock_months
+  - west.memory.reroute
+  - west.memory.soften_full_q
+  - west.memory.dc_share
+  - west.memory.lever
+  - west.memory.q
+  - west.memory.e
+  - west.memory.supply_own
+  - west.memory.supply_ratio0
+  - west.memory.supply_growth
+  - west.memory.sub_cover
+  - west.memory.sub_start_yr
+  - west.memory.sub_end_yr
+  - west.memory.outbid
+  - west.memory.alpha
+  - west.memory.resp_lag_q
+  - west.memory.design_out
+  - west.memory.design_lag_q
+  - west.memory.pre_cut
+  - west.neon.china_share
+  - west.neon.stock_months
+  - west.neon.reroute
+  - west.neon.soften_full_q
+  - west.neon.dc_share
+  - west.neon.lever
+  - west.neon.q
+  - west.neon.e
+  - west.neon.supply_own
+  - west.neon.supply_ratio0
+  - west.neon.supply_growth
+  - west.neon.sub_cover
+  - west.neon.sub_start_yr
+  - west.neon.sub_end_yr
+  - west.neon.outbid
+  - west.neon.alpha
+  - west.neon.resp_lag_q
+  - west.neon.design_out
+  - west.neon.design_lag_q
+  - west.neon.pre_cut
+  - west.wf6.china_share
+  - west.wf6.stock_months
+  - west.wf6.reroute
+  - west.wf6.soften_full_q
+  - west.wf6.dc_share
+  - west.wf6.lever
+  - west.wf6.q
+  - west.wf6.e
+  - west.wf6.supply_own
+  - west.wf6.supply_ratio0
+  - west.wf6.supply_growth
+  - west.wf6.sub_cover
+  - west.wf6.sub_start_yr
+  - west.wf6.sub_end_yr
+  - west.wf6.outbid
+  - west.wf6.alpha
+  - west.wf6.resp_lag_q
+  - west.wf6.design_out
+  - west.wf6.design_lag_q
+  - west.wf6.pre_cut
+  - west.fabtool.china_share
+  - west.fabtool.stock_months
+  - west.fabtool.reroute
+  - west.fabtool.reroute_q
+  - west.fabtool.soften_full_q
+  - west.fabtool.k
+  - west.fabtool.lag_q
+  - west.fabtool.cap_share
+  - west.named_share
+  - west.named_share.narrow
+  - west.v2.reroute.level
+  - west.v2.stock_months.default
+  - retal.C1.depth.art4
+  # D339 (block DOMW: model.dom_n0, dom_n0_tied; harvest DOMW/harvest_domw.csv) and D342 (west_owner; OWN/proposals.csv), registered
+  # 2026-11-17: rows only, read only under their flagged variants, listed here as D333's retal.C1.depth.art4 is.
+  - etch.dom_n0_share
+  - track.dom_n0_share
+  - etch.dom_rf.us_share
+  - etch.dom_esc.jp_share
+  - west.ai_board.owned_offshore_share
+  - west.optics_module.owned_offshore_share
+  - west.optics_module.owned_offshore_share.all
+  - west.electronics.owned_offshore_share
+  - west.transformer.owned_offshore_share
+  # D324 (block LU: model.leak_rows, model.imposed_leak_floor; harvest LU/harvest_leak_units.csv), registered 2026-11-17: rows only,
+  # read only under their flagged variants (leak_units; cb_leak_floor*), listed here as D339's and D342's are.
+  - ally.leakage_ca.NL.leak_units
+  - ally.leak_floor_cb.NL
+  - ally.leak_floor_cb.NL.leak_units
+  - ally.leak_floor_cb.JP
+  # D334 (block DTP: model.dom_tool_parts lever, china.dom_kit; harvest DTP/harvest_dtp.csv), registered 2026-11-17: rows only, read
+  # only under the variant dom_tool_parts (lever), listed here as D324's, D339's and D342's are.
+  - etch.dom_imp.US
+  - etch.dom_imp.JP
+  - hbm_tsv.dom_imp.US
+  - hbm_tsv.dom_imp.JP
+  - hbm_depo.dom_imp.US
+  - hbm_depo.dom_imp.JP
+  - hbm_bond.dom_imp.US
+  - hbm_bond.dom_imp.JP
+  - hbm_thin.dom_imp.US
+  - hbm_thin.dom_imp.JP
+  - hbm_metro.dom_imp.US
+  - hbm_metro.dom_imp.JP
+  - track.dom_imp.US
+  - track.dom_imp.JP
+  - litho.dom_imp.US
+  - litho.dom_imp.JP
+  - dom_imp.stock_q
+  - dom_imp.loc_q
+  # D-HC-E1-01 (restructure lane E1, 2026-12-04): service.local_cover 0|0.3|0.7 -> 0|0.3|0.9 and service.local_lag_q 1|3|8 -> 0|3|8
+  # (widen only, expert interview XLG-001-q1, XLG-004-q1, grade C). Value changes only; both rows are read only under the variant
+  # service_local, so no default-model step moves. Claimed by the chain's last step, as later value changes are.
+  D-HC-E1-01 values:
+  - service.local_cover
+  - service.local_lag_q
+  # D-RS-RED-10 (lane REDFIX, 2026-12-07): the rows the restructure lanes moved or added, each by its own registered decision: lane C2
+  # (west.gate0, D-RS-C2-08 / D-RS-C2-G0; west_core.*), B1 (west.v2s.*, west.P_W0_gw, D-RS-B1-01..07), px2b (litho.N_W0,
+  # litho_cn.vintage.*), ussite (nonfab.rented.us_migr.*, D-RS-USS-01/02), D1 (conv.*N_Z0_quarters*). Claimed by the chain's last
+  # step, as D-HC-E1-01 values is; no value change here. The list: p7out.step_tables(table, cfg, 'phase8b')[1] at 1e1b84e3.
+  restructure (D-RS lanes):
+  - conv.N_Z0_quarters
+  - conv.N_Z0_quarters.in_china
+  - conv.fu.N_Z0_quarters.T10k
+  - conv.fu.N_Z0_quarters.T1k
+  - conv.fu.N_Z0_quarters.T2k
+  - conv.fu.N_Z0_quarters.T2k.in_china
+  - litho.N_W0
+  - litho_cn.vintage.2021
+  - litho_cn.vintage.2022
+  - litho_cn.vintage.2023
+  - litho_cn.vintage.2024
+  - nonfab.rented.us_migr.lag_q
+  - nonfab.rented.us_migr.m_cts
+  - nonfab.rented.us_migr.m_half
+  - nonfab.rented.us_migr.m_quarter
+  - nonfab.rented.us_migr.m_zero
+  - nonfab.rented.us_migr.ramp_q
+  - west.P_W0_gw
+  - west.gate0
+  - west.v2s.dy_magnet.soften_full_q
+  - west.v2s.faraday.cover_months
+  - west.v2s.faraday.soften_full_q
+  - west.v2s.gallium.cover_months
+  - west.v2s.germanium.cover_months
+  - west.v2s.magnet.cover_months
+  - west.v2s.nd_magnet.soften_full_q
+  - west_core.allies_share
+  - west_core.b300e_per_wafer.n3
+  - west_core.b300e_per_wafer.n4
+  - west_core.cn_sales.2022
+  - west_core.cn_sales.2023
+  - west_core.cn_sales.2024
+  - west_core.cn_sales.2025
+  - west_core.cn_sales.2026
+  - west_core.cn_sales.2027
+  - west_core.gw0.us
+  - west_core.h100e_per_b300e
+  - west_core.hbm_share.micron
+  - west_core.hbm_share.samsung
+  - west_core.hbm_share.skhynix
+  - west_core.hbm_spare
+  - west_core.install_lag_q
+  - west_core.kw_per_b300e
+  - west_core.n3_eff
+  - west_core.n3_share
+  - west_core.sales.2022
+  - west_core.sales.2023
+  - west_core.sales.2024
+  - west_core.sales.2025
+  - west_core.sales.2026
+  - west_core.sales.2027
+  - west_core.sales_scale
+  - west_core.ship_growth_yr
+  - west_core.us_flow_ratio.2027
+  - west_core.us_flow_ratio.2028
+  - west_core.us_share
+  - west_core.wafer_spare
+  - conv.P_Z_margin   # D-RS-RED-10a: unit label share -> ratio (D-RS-BF-01 item 5a), values unchanged
+  # D-RS-INT-38a (lane PINFIX, 2026-12-07): fadeswitch (D-RS-FADE-07, Quinn's 0a) moved params_resp/fade_reach.csv into params/, so its
+  # 12 rows are new rows of the canonical table, read only under model.fade_form reach; no value change. params/fade_reach.csv at 62ce67a8.
+  - parts.stocked.cover_months
+  - parts.stocked.litho_share
+  - parts.stocked.scale.gen_spares
+  - parts.stocked.scale.light_src
+  - parts.stocked.scale.stage_optics
+  - svc.scanner_q1.reach_F.all
+  - svc.scanner_q1.reach_F.half
+  - svc.scanner_q1.reach_F.none
+  - svc.scanner_q1.reach_O.all
+  - svc.scanner_q1.reach_O.half
+  - svc.scanner_q1.reach_O.none
+  - svc.scanner_q1.repair_down
+  # D-RS-LAGFIX-03 (lead, 2026-12-09): lane MDSWEEP's one moved value, conv.rho_phys high 0.003 -> 0.004 (D-RS-MDSWEEP-01a / 01c);
+  # MDSWEEP's other re-derived rows move notes, sources or grades only.
+  - conv.rho_phys

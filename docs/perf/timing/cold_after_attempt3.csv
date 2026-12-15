@@ -1,0 +1,29 @@
+kind,name,jobid,start,end,seconds,critical,status
+step,secret_scan,1,2026-10-22 02:30:57,2026-10-22 02:31:35,38.0,False,finished
+step,verify_raw,2,2026-10-22 02:30:57,2026-10-22 02:31:02,5.0,False,finished
+step,derive_params,3,2026-10-22 02:30:57,2026-10-22 02:30:57,0.0,True,finished
+step,plan_check,4,2026-10-22 02:30:57,2026-10-22 02:30:57,0.0,False,finished
+step,forecasts_check,5,2026-10-22 02:30:57,2026-10-22 02:31:10,13.0,False,finished
+step,parameters_table,17,2026-10-22 02:30:57,2026-10-22 02:32:16,79.0,False,finished
+step,audit_score,20,2026-10-22 02:30:57,2026-10-22 02:30:57,0.0,False,finished
+step,census_score,25,2026-10-22 02:30:57,2026-10-22 02:30:57,0.0,False,finished
+step,audit7_score,26,2026-10-22 02:30:57,2026-10-22 02:30:57,0.0,False,finished
+step,elicitation_package,33,2026-10-22 02:30:57,2026-10-22 02:30:57,0.0,False,finished
+step,quote_check,22,2026-10-22 02:31:10,2026-10-22 02:32:43,93.0,False,finished
+step,score_forecasts,23,2026-10-22 02:31:35,2026-10-22 02:31:36,1.0,False,finished
+step,canonical_run,7,2026-10-22 02:32:43,2026-10-22 02:44:26,703.0,True,finished
+step,reproduction,6,2026-10-22 02:44:26,2026-10-22 02:44:31,5.0,False,finished
+step,run_outputs,9,2026-10-22 02:44:26,2026-10-22 02:44:38,12.0,True,finished
+step,register_run,8,2026-10-22 02:44:38,2026-10-22 02:44:39,1.0,False,finished
+step,variance_share,19,2026-10-22 02:44:38,2026-10-22 02:46:48,130.0,True,finished
+step,voi,18,2026-10-22 02:46:48,2026-10-22 02:50:57,249.0,True,finished
+step,elicitation_targets,24,2026-10-22 02:50:57,2026-10-22 02:50:58,1.0,True,finished
+step,smic_backtest,11,2026-10-22 02:50:58,2026-10-22 02:51:07,9.0,False,finished
+step,smic_reproduction,10,2026-10-22 02:51:07,2026-10-22 02:51:07,0.0,False,finished
+step,register_smic,12,2026-10-22 02:51:07,2026-10-22 02:51:08,1.0,False,finished
+step,prior_predictive,15,2026-10-22 02:51:08,2026-10-22 02:51:13,5.0,False,finished
+step,episodes,14,2026-10-22 02:51:13,2026-10-22 02:51:31,18.0,False,finished
+step,calibrate,13,2026-10-22 02:51:31,2026-10-22 02:51:34,3.0,False,finished
+step,reconcile,16,2026-10-22 02:51:31,2026-10-22 02:51:33,2.0,False,finished
+step,build_db,21,2026-10-22 02:51:34,2026-10-22 02:51:38,4.0,True,error
+total,make reproduce (first start to last end),,2026-10-22 02:30:57,2026-10-22 02:51:38,1241.0,,finished

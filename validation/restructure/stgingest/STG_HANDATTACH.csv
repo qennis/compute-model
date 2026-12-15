@@ -1,0 +1,28 @@
+row,capture_file,capture_id,evkit_locator,token_check,where,attached,reason
+QS-CTS-022,fd5b2a27e8882e1b.pdf,C-df630100dedc8a1e,not found,PASS,p.92,yes,
+QS-CTS-023,fd5b2a27e8882e1b.pdf,C-df630100dedc8a1e,not found,PASS,p.92,yes,
+QS-DR-038,9626922271c7d32a.pdf,C-83798d416343004a,not found,PASS,p.4,yes,
+QS-FR-004a,9c104e1286db7e38.pdf,C-a37dbb70b661feff,not found,FAIL,,no,"the quote's tokens are not all found in order, within a window, in one page / sheet row / the raw HTML"
+QS-FR-004b,9c104e1286db7e38.pdf,C-a37dbb70b661feff,not found,FAIL,,no,"the quote's tokens are not all found in order, within a window, in one page / sheet row / the raw HTML"
+QS-FR-010,437f0adb9c7deae9.pdf,C-d39cfe7e87e2d438,too thin: quote shorter than 12 characters,PASS,p.4,yes,
+QS-FR-015,13ad4e142de06d0d.pdf,C-c56ef91c3295e3af,not found,PASS,p.20,yes,
+QS-FR-016,a49ed6aa3db732ec.pdf,C-123222a2c9a93e3a,not found,PASS,p.2,yes,
+QS-FR-024,bc25758e54da6cd4.pdf,C-eee6234901316f6b,meaning differs: n:72000.0 is not in the aligned passage,PASS,p.30,yes,
+QS-FR-037,c07d378113890604.pdf,C-8ce53b501cae3d30,meaning differs: word change: produce -> nt of the center at sandia duce is not in the aligned passage,PASS,p.1,yes,
+QS-HH-002,88eef401ee6a9814.xls,C-68411ea58c50baba,not found,FAIL,,no,an .xls the environment cannot read (no xlrd): not checked
+QS-HH-003,9570996a06cf3e45.xls,C-4cc3dac626907d8a,too thin: quote shorter than 12 characters,FAIL,,no,an .xls the environment cannot read (no xlrd): not checked
+QS-HH-005,1c376fb0f34d3b63.xls,C-c85c5a79ecfca55f,too thin: quote shorter than 12 characters,FAIL,,no,an .xls the environment cannot read (no xlrd): not checked
+QS-HH-007,296e2af0a5cb3ff3.xls,C-5c4717af73f515f1,too thin: quote shorter than 12 characters,FAIL,,no,an .xls the environment cannot read (no xlrd): not checked
+QS-HH-009,3edfb480b9bbe165.xls,C-47b18899eafdd256,not found,FAIL,,no,an .xls the environment cannot read (no xlrd): not checked
+QS-HH-011,81d97637de911006.xls,C-6ddf66b104431433,not found,FAIL,,no,an .xls the environment cannot read (no xlrd): not checked
+QS-HH-013,e09ba07b5ff040c3.xls,C-fc11bea71afa9252,not found,FAIL,,no,an .xls the environment cannot read (no xlrd): not checked
+QS-HH-015,67f77f74882820ad.xls,C-99f8b8973775ed13,not found,FAIL,,no,an .xls the environment cannot read (no xlrd): not checked
+QS-RT-020,7d2b27c41ce32f76.pdf,C-cad78f485082bfc7,meaning differs: word change: (none) -> mmo is not in the aligned passage,PASS,p.11,yes,
+QS-RT-021,5dc0334eb3d504e1.pdf,C-03943befd57edff3,not found,FAIL,,no,"the quote's tokens are not all found in order, within a window, in one page / sheet row / the raw HTML"
+QS-RW-024,66f92a76b0312868.pdf,C-59d35d2f988ffb42,not found,PASS,p.14,yes,
+QS-RW-026,9626922271c7d32a.pdf,C-83798d416343004a,not found,FAIL,,no,"the quote's tokens are not all found in order, within a window, in one page / sheet row / the raw HTML"
+QS-SEMI-010,5fd6fd212414eb60.png,C-ede3709eb9985b13,not found,FAIL,,no,an image: no text to check
+QS-SEMI-011,6a11116750aede6a.png,C-f882642bea359a2a,not found,FAIL,,no,an image: no text to check
+QS-SP-010,3c23db9eaaa15171.html,C-b406c2b688d9d77d,not found,FAIL,,no,"the quote's tokens are not all found in order, within a window, in one page / sheet row / the raw HTML"
+QS-SP-011,3c23db9eaaa15171.html,C-b406c2b688d9d77d,not found,FAIL,,no,"the quote's tokens are not all found in order, within a window, in one page / sheet row / the raw HTML"
+QS-USS-034,34eeb35c12df0908.html,C-794d2b4cf3c0dd46,not found,PASS,raw HTML (tags and meta included),yes,

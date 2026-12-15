@@ -1,0 +1,47 @@
+== pull exit 0
+/private/tmp/claude-501/-Users-q-Projects-MATCH/79e13fb0-cd1d-435b-9e04-00f3f7e69680/scratchpad/trade_rebuild/trade_data/scripts/pull.py:144: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  raw = pd.concat(frames, ignore_index=True)
+
+== comext exit 0
+02607
+                  value_usd  qty
+reporter y                      
+DEU      2019  4.550560e+08  0.0
+         2020  2.848088e+08  0.0
+         2021  4.027756e+08  0.0
+         2022  2.333858e+08  0.0
+         2023  2.460114e+08  0.0
+         2024  3.510148e+08  0.0
+         2025  4.743810e+08  0.0
+         2026  8.415644e+07  0.0
+NLD      2019  1.252061e+09  0.0
+         2020  2.378194e+09  0.0
+         2021  2.343500e+09  0.0
+         2022  2.248649e+09  0.0
+         2023  6.545991e+09  0.0
+         2024  9.689543e+09  0.0
+         2025  8.329602e+09  0.0
+         2026  1.873990e+09  0.0
+
+== hts_desc exit 0
+370
+
+== census exit 0
+219757 202201 202608
+
+== estat exit 0
+5130 202101 202608
+
+== gacc exit 0
+-Projects-MATCH/79e13fb0-cd1d-435b-9e04-00f3f7e69680/scratchpad/trade_rebuild/trade_data/scripts/gacc.py:46: FutureWarning: Downcasting behavior in Series and DataFrame methods 'where', 'mask', and 'clip' is deprecated. In a future version this will not infer object dtypes or cast all-round floats to integers. Instead call result.infer_objects(copy=False) for object inference, or cast round floats explicitly. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  "net_kg": d.qty.where(kg_first, d.qty2.where(d.unit2_cn.eq("千克"))), "source": "gacc_portal",
+
+== analysis exit 0
+wrote /private/tmp/claude-501/-Users-q-Projects-MATCH/79e13fb0-cd1d-435b-9e04-00f3f7e69680/scratchpad/trade_rebuild/trade_data/out/tables.md
+
+== mirror exit 0
+     0.12                          1.0
+141                 MLCCs 8532.24     MYS    pre 2023-01..2025-03      27     202503    136.77    176.77 -0.13  -0.20  -0.06            NaN               NaN                          1.0
+142                 MLCCs 8532.24     MYS  shock 2025-04..2025-07       4     202507     33.30     33.04  0.00  -0.02   0.01           0.13              1.00                          1.0
+143                 MLCCs 8532.24     MYS    post 2025-08..latest      13     202608    145.27    102.94  0.17   0.09   0.22           0.17              1.00                          1.0
+

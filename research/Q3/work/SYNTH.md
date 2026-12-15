@@ -1,0 +1,17 @@
+# Synthesis spec (round 2 verifiers write these, in `research/Q3/`)
+
+All numbers cite `claim_id`s (Q3-I-### / Q3-D-###, or Q1/Q2/B-file ids). Ranges low/central/high. Where sources conflict, keep both rows or both values in notes. Grades A/B/C/D as BRIEF; a cell with no source is `unsourced` and says so. Derived values: show steps in a `derivation` column or in the .md.
+
+## Team I
+- `fabs.csv`, one row per fab_id (include every canonical id in BRIEF plus any NEW_ ids; consolidated/company-level rows like NEW_CXMT_ALL allowed but flagged `level=company`). Columns: `fab_id, name_en, name_zh, owner_group, legal_entity, location, wafer_size, node, product (logic|DRAM|HBM|NAND|mature|power/analog|packaging), capacity_wpm_low, capacity_wpm_central, capacity_wpm_high, capacity_as_of, capacity_path (dated values, ';'-separated), ai_class (ai|ambiguous|rest|excluded), ai_evidence, entity_list (rule/date/footnote or 'no'), huawei_link, foreign_owned (y/n), pre_existing_exempt (y/n/unclear), scanners_central, etch_central, dep_central, idle_summary, claim_ids, grade, notes`.
+- `tools_by_fab.csv`: `fab_id, tool_type, vendor (or 'all'), vendor_country, count_low, count_central, count_high, unit (tools|chambers|customs units|RMB value), status (installed|planned|operating), as_of, claim_ids, grade, derivation, notes`. Include CTS-derived scanner rows (B14/CTS Appendix E) so scanners are complete, and every etch/dep/track/metrology/HBM row we have, plus explicit `no public count` rows for AI fabs × etch/dep so the gap is visible.
+- `idle_tools.csv`: `fab_id, idle_kind (warehoused|unqualified|under_utilised), tool_group, measure (count|share|RMB value|months dwell), low, central, high, as_of, evidence, claim_ids, grade, notes`.
+- `fleet_split.md`: AI subfleet vs rest by tool group (scanners, tracks, etch, deposition, metrology, HBM back end): located share (low/central/high) and working-on-AI share; reconciled to countrywide totals (CTS 312/343/383 Chinese-owned DUVi and Table 25 vintages; Dutch litho vintages in `trade_data/out/A3_*`; customs units for etch/dep from I3). A table of the reconciliation and a section "Where the reconciliation fails and why". Compare with the model's current rows `fleet.logic.ai_fab_share`, `fleet.etch.ai_fab_share`, `fleet.hbm.ai_fab_share`, `fleet.logic.ai_hbm_share`, `idle.*.share`, `etch.headroom`.
+
+## Team D
+- `reallocation.csv`: one row per channel (and sub-row per tool group where they differ): `channel (mix_logic|mix_hbm|idle|parts|parts_etch|parts_hbm|whole_tools_scanner|whole_tools_etch|whole_tools_hbm|servicers|consumables|qualification|wafer_routing|rest_floor|intensity), model_rows (exact param names), reach_low, reach_central, reach_high, lag_q_low, lag_q_central, lag_q_high, ramp_q_low, ramp_q_central, ramp_q_high, ceiling_low, ceiling_central, ceiling_high, derate_or_yield (if relevant), evidence_china (claim_ids), evidence_analogue (claim_ids), grade, binding_constraint, notes`. If a value has no source, write the current model value and mark `unsourced (model value kept)`.
+- `reallocation.md`: per channel, the narrative — what the evidence says, what binds it, where analogues were used and why they fit or don't, and how it differs from the current model row. Under two pages per channel at most; aim for concise.
+
+## Both
+- Append your round's process notes (what was opened, blocked, decisions) to `work/team<X>/LOG_team<X>.md` (create if needed) — the orchestrator compiles `LOG.md`.
+- Add your interview-only items to `work/team<X>/interview_items.md`.

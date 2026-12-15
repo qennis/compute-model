@@ -1,0 +1,1450 @@
+# Q5, fold, ally fold and concession: the parameter changes proposed by research/Q5/model_handoff.md (phase 7, step A.1),
+# in the schema of evidence/proposals/README.md. `section` is the handoff's heading, verbatim. Text suffixes of the bill:
+# S4281 = S. 4281, SA6691 = SA 6691, HR8170 = H.R. 8170, HSUB = the House substitute.
+# Read with it: research/Q5/SUMMARY.md, legal_ceiling.csv, timing_survival_summary.csv and timing_survival.md, judgement.csv,
+# work/current_fold_params.csv and work/foldq_mixture.csv.
+# Claims: the ids a row cites, ranges expanded. Ids not cited by id are mapped or matched, and each row's notes say which:
+# an episode (E..) to its claims through episodes.csv cand_ids; a Kaplan-Meier group the row quotes to its episodes through
+# timing_survival_summary.csv; the legal_ceiling.csv row a value is capped by to that row's cand_ids; a market, forecast or
+# fact the row states without an id to its claim (judgement.csv, claims.csv). Phase blocks cited (B3, B9b) are not evidence
+# ids and are not expanded. Every id below is in evidence/tables/evidence.csv.
+# Current values: every `current` agrees with params/*.csv (fold.*, sample.fold.* and allyfold.* in china_fleet.csv;
+# allyfold.NL.solo_prob_fold and NL.solo_after_us_q in china_phase6.csv; concession.* in scenario.csv except
+# licensed_add_ration and licensed_add_fill, in china_fleet.csv).
+# Keep rows: `proposed` repeats the unchanged value. Not transcribed (unchanged, with no new evidence and no note fix): fold.u
+# ("Draw."), allyfold.NL.follow_relief_goods/_service, allyfold.JP.follow_lag_q and the JP follow relief rows ("No new
+# evidence."), the solo lag and solo relief rows ("No new events."), concession.retal_relief ("B3.").
+
+proposals:
+  - id: Q5-P01
+    section: "US fold (`fold.*`)"
+    param: fold.prob
+    kind: existing
+    current: [0.3, 0.6, 0.9]
+    proposed: [0.2, 0.45, 0.8]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: probability
+    grade: C
+    method: "weighted: base rate 0.7 (Kaplan–Meier over dated episodes), structured judgement 0.3"
+    basis: >-
+      How the evidence is combined: The base rates carry weight 0.7. They come from Kaplan–Meier estimates over dated,
+      verified episodes (n = 12–24, grade A/B for the dates). Structured judgement carries weight 0.3: markets,
+      forecasters, and official and lobbying signals (R3). Judgement gets the smaller weight for three reasons. No market
+      or forecast prices MATCH, a fold, or servicing. The relevant Metaculus questions have 12–18 forecasters and the
+      Manifold ones 4–7 bettors. Official signals are negotiating positions. Judgement still gets some weight because the
+      base rates contain no statute of this kind. `fold.prob` derivation: Base rate, central 0.48. Retaliation or
+      deal-linked episodes, ever-fold: 0.67, 0.56 (dedup), 0.56 (strict) and 0.47 (dedup strict). Mean 0.565. Chip and SME
+      controls: 0.47 and 0.33 (strict). Mean 0.40. MATCH is a chip-tool control under retaliation, so the two families are
+      averaged: (0.565 + 0.40) / 2 = 0.48. Variant range 0.33–0.67. The 90% bootstrap for the retaliation group is
+      0.42–0.92. Judgement, central 0.35 (range 0.1–0.7). Metaculus gives 9.9% that a 2026 US–China AI agreement includes
+      export-control concessions, and 43.7% that the US tightens before 2027 (re-read 15 Oct 2026). USTR Greer (25 Sep
+      2026) put national-security export controls "off the table" in trade talks. Polymarket's chip-relief-at-summit
+      market peaked at 0.72 and resolved NO. Against these: China accounts for 30–34% of AMAT, Lam, KLA and TEL revenue,
+      and 54 LD-2 filings named MATCH in Q1–Q2 2026. Bipartisan sponsorship raises the oversight cost of a fold: 11
+      cosponsors including Schumer (Q5-V-002), and a 36–8 committee vote. Weighted. Central: 0.7 × 0.48 + 0.3 × 0.35 =
+      0.44. Low: 0.7 × 0.33 + 0.3 × 0.1 = 0.26, widened to 0.2. High: 0.7 × 0.67 + 0.3 × 0.7 = 0.68, widened to 0.8 so that
+      the bootstrap top is not excluded.
+    claims: [Q5-R1-001, Q5-R1-002, Q5-R1-003, Q5-R1-004, Q5-R1-007, Q5-R1-008, Q5-R1-009, Q5-R1-010, Q5-R1-011, Q5-R1-012,
+      Q5-R1-013, Q5-R1-014, Q5-R1-015, Q5-R1-016, Q5-R1-017, Q5-R1-018, Q5-R1-019, Q5-R1-020, Q5-R1-025, Q5-R1-030,
+      Q5-R1-032, Q5-R1-035, Q5-R1-038, Q5-R1-039, Q5-R1-042, Q5-R1-043, Q5-R1-049, Q5-R1-050, Q5-R1-051, Q5-R3-001,
+      Q5-R3-012, Q5-R3-013, Q5-R3-023, Q5-R3-024, Q5-R3-025, Q5-R3-026, Q5-R3-027, Q5-R3-030, Q5-R3-034, Q5-V-002]
+    structure: ""
+    notes: >-
+      The S. 4281 proposal; only the House substitute is raised (fold.prob.HSUB), so this value also stands for H.R. 8170
+      and SA 6691. Derivation check: the weighted central computes to 0.441 (0.443 with the unrounded base rate 0.4825),
+      which the handoff writes as 0.44, but the proposed central is 0.45; the handoff does not say why. Low 0.261 and high
+      0.679 compute and are widened as stated. The base rates agree with timing_survival_summary.csv (ever_fold_km:
+      US_retaliation_or_deal 0.667, dedup 0.556, strict 0.56, dedup strict 0.467; US_chip_SME 0.47, strict 0.333) and the
+      bootstrap 0.42–0.92 with timing_survival.md. Same width as now (0.6), moved down. The fold.q row adds: "Censoring
+      does not move this row. It moves fold.prob: no US fold happened after day 122." Notes for implementation 3: the
+      Affiliates Rule stay lapses on 10 Nov 2026 unless BIS extends it (none found as of 15 Oct); "Whether and when BIS
+      extends the stay is the next fold observation (E12)." Claims: Q5-V-002 cited by id. Matched by value in
+      judgement.csv: Q5-R3-013 (Metaculus 9.9%), Q5-R3-012 (Metaculus 43.7%), Q5-R3-030 (Greer), Q5-R3-001 (Polymarket,
+      peak 0.72), Q5-R3-023 to -026 (AMAT, Lam, KLA and TEL China shares 0.301, 0.338, 0.298, 0.341), Q5-R3-027 (54 LD-2
+      filings), Q5-R3-034 (the 36–8 vote). Mapped: the base-rate episodes, i.e. the US_retaliation_or_deal and US_chip_SME
+      groups of timing_survival_summary.csv (E01, E03, E04, E06, E07, E08, E09, E10, E11, E12, E13, E18, E23, E25, E31).
+    status: adopted
+    reason: >-
+      fold.prob's derivation is adopt_claim on Q5-P01 (0.2 / 0.45 / 0.8): S. 4281's row, which also stands for H.R. 8170 and SA
+      6691; the House substitute's is fold.prob.HSUB (Q5-P02), read under the flag fold_ceiling text.
+
+  - id: Q5-P02
+    section: "US fold (`fold.*`)"
+    param: fold.prob.HSUB
+    kind: new
+    current: null
+    proposed: [0.25, 0.5, 0.85]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: probability
+    grade: C
+    method: "weighted as fold.prob, raised by 0.05"
+    basis: >-
+      fold.prob, Proposed: 0.2 / 0.45 / 0.8 (House substitute: 0.25 / 0.5 / 0.85); Grade C. `fold.prob` derivation: House
+      substitute. Raised by 0.05 because lawful servicing discretion makes some softening cheap.
+    claims: [Q5-R1-001, Q5-R1-002, Q5-R1-003, Q5-R1-004, Q5-R1-007, Q5-R1-008, Q5-R1-009, Q5-R1-010, Q5-R1-011, Q5-R1-012,
+      Q5-R1-013, Q5-R1-014, Q5-R1-015, Q5-R1-016, Q5-R1-017, Q5-R1-018, Q5-R1-019, Q5-R1-020, Q5-R1-025, Q5-R1-030,
+      Q5-R1-032, Q5-R1-035, Q5-R1-038, Q5-R1-039, Q5-R1-042, Q5-R1-043, Q5-R1-049, Q5-R1-050, Q5-R1-051, Q5-R2-029,
+      Q5-R2-030, Q5-R3-001, Q5-R3-012, Q5-R3-013, Q5-R3-023, Q5-R3-024, Q5-R3-025, Q5-R3-026, Q5-R3-027, Q5-R3-030,
+      Q5-R3-034, Q5-V-002]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      Each end of fold.prob plus 0.05; the rest of the derivation is fold.prob's (see Q5-P01, including its 0.44 against
+      0.45). Claims: fold.prob's, plus the House substitute's licence-only servicing for "lawful servicing discretion"
+      (Q5-R2-029, -030, matched: the handoff cites them for this in the fold.relief_service row). The handoff's Notes for
+      implementation 2 asks for text-scoped names for the relief rows; this row needs the same.
+    status: adopted
+    reason: >-
+      A new row, fold.prob.HSUB (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P02; read in place of
+      fold.prob under the flag fold_ceiling text when bill_text is HSUB, through model.core.derived. S. 4281's fold.prob, which
+      also stands for H.R. 8170 and SA 6691, is the row itself (Q5-P01).
+
+  - id: Q5-P03
+    section: "US fold (`fold.*`)"
+    param: fold.q
+    kind: existing
+    current: [0.25, 0.5, 2]
+    proposed: null
+    alternative: [0.2, 0.45, 3]
+    alternative_note: "single-triangle fallback"
+    distribution: "mixture: Tri(0.15, 0.4, 0.75) with weight w_fast, else Tri(0.75, 1.5, 4)"
+    unit: quarters
+    grade: C
+    method: "mixture: fast mode from the record (dated folds), slow mode judgement"
+    basis: >-
+      Mixture: Tri(0.15, 0.4, 0.75) with weight `w_fast`, else Tri(0.75, 1.5, 4). `w_fast` = 0.5 for S. 4281 and H.R. 8170,
+      0.6 for SA 6691, 0.7 for the House substitute. Single-triangle fallback: 0.2 / 0.45 / 3. Fast mode: the record's
+      folds given that they happened, 18–53 days in the retaliation group and 1–122 in all US episodes. Slow mode:
+      licence-practice drift and rule rewrites under a statute, which the record never observed (judgement). S. 4281
+      median 0.72 q, p95 3.1 q; record-only median 0.43 q (`timing_survival.md`). Censoring does not move this row. It
+      moves `fold.prob`: no US fold happened after day 122. timing_survival.md: If the model needs a single triangle,
+      0.2 | 0.45 | 3 keeps the record's mode and adds the tail. It moves the median from 0.43 to about 1.1 q, which
+      over-slows the record mode, so the mixture is preferred.
+    claims: [Q5-R1-001, Q5-R1-002, Q5-R1-003, Q5-R1-004, Q5-R1-007, Q5-R1-008, Q5-R1-009, Q5-R1-010, Q5-R1-011, Q5-R1-012,
+      Q5-R1-013, Q5-R1-014, Q5-R1-015, Q5-R1-016, Q5-R1-017, Q5-R1-018, Q5-R1-019, Q5-R1-020, Q5-R1-021, Q5-R1-022,
+      Q5-R1-023, Q5-R1-024, Q5-R1-025, Q5-R1-026, Q5-R1-029, Q5-R1-030, Q5-R1-032, Q5-R1-035, Q5-R1-036, Q5-R1-037,
+      Q5-R1-038, Q5-R1-039, Q5-R1-042, Q5-R1-043, Q5-R1-049, Q5-R1-050, Q5-R1-051]
+    structure: "mixture of a fast and a slow mode; severity coupling acts on the share (down = more fast folds under heavier retaliation)"
+    notes: >-
+      Grade cell: "Fast mode B (dated folds); slow mode C" (C here is the lower); the now column reads "0.25 / 0.5 / 2
+      (B)". The values move to fold.q_fast, fold.q_slow, fold.q_fast_share.<TEXT> and the draw fold.q_fast_u (Notes for
+      implementation 1: "Severity coupling should act on the share, with `down` meaning more fast folds under heavier
+      retaliation, as the record suggests."). Mixture by text, work/foldq_mixture.csv (p5 / p50 / p95 / mean): record only
+      0.24 / 0.43 / 0.65 / 0.43; HSUB (w_fast 0.7) 0.25 / 0.51 / 2.83 / 0.93; SA6691 (0.6) 0.26 / 0.56 / 2.99 / 1.09;
+      S4281 and HR8170 (0.5) 0.27 / 0.72 / 3.1 / 1.26. These reproduce by simulation, except that the exact median at
+      w_fast 0.5 is 0.75 (both modes' densities vanish there), written 0.72. The fallback triangle's median computes to
+      1.11 q, as stated. Wider than now (support 0.15–4 against 0.25–2). Claims: the row cites no id; mapped: the 20
+      episodes of the US_all group in timing_survival_summary.csv (the fold times and the censored non-folds).
+    status: adopted
+    reason: >-
+      Adopted as structure: under the flag fold_timing mixture (default) fold.q is the mixture of the fast mode fold.q_fast
+      (Q5-P04) and the slow mode fold.q_slow (Q5-P05), the fast one where the draw fold.q_fast_u (Q5-P48) is below the text's
+      weight fold.q_fast_share.<bill_text> (Q5-P06 to P09), in model.core.derived, which china.simulate and west.simulate both
+      call, so the China block's concession and the West's end of retaliation read the same value; the draw is in the copula group
+      fold as down (more fast folds under heavier retaliation). The single row keeps its values and is read under the variant
+      fold_timing_single. The handoff's single-triangle fallback (0.2 / 0.45 / 3) is not used: the handoff prefers the mixture.
+
+  - id: Q5-P04
+    section: "US fold (`fold.*`)"
+    param: fold.q_fast
+    kind: new
+    current: null
+    proposed: [0.15, 0.4, 0.75]
+    alternative: null
+    alternative_note: ""
+    distribution: triangular
+    unit: quarters
+    grade: B
+    method: "record (dated folds)"
+    basis: >-
+      fold.q: Mixture: Tri(0.15, 0.4, 0.75) with weight `w_fast`, else Tri(0.75, 1.5, 4). Fast mode: the record's folds
+      given that they happened, 18–53 days in the retaliation group and 1–122 in all US episodes. timing_survival.md: Fast
+      mode, from the record: Tri(0.15, 0.4, 0.75). Fold times among the episodes that folded: US, retaliation or
+      deal-linked: 18, 21, 23, 35, 36, 39, 44, 53 days (0.20–0.58 quarters). All US: 1 to 122 days (0.01–1.34 quarters).
+    claims: [Q5-R1-001, Q5-R1-002, Q5-R1-003, Q5-R1-004, Q5-R1-007, Q5-R1-008, Q5-R1-009, Q5-R1-010, Q5-R1-012, Q5-R1-013,
+      Q5-R1-014, Q5-R1-015, Q5-R1-016, Q5-R1-017, Q5-R1-018, Q5-R1-019, Q5-R1-020, Q5-R1-021, Q5-R1-022, Q5-R1-023,
+      Q5-R1-024, Q5-R1-025, Q5-R1-026, Q5-R1-029, Q5-R1-030, Q5-R1-035, Q5-R1-038, Q5-R1-039, Q5-R1-043]
+    structure: "`fold.q` as a mixture: a new draw `fold.q_fast_u ~ U(0,1)` against `fold.q_fast_share` (per text), plus `fold.q_fast` and `fold.q_slow`"
+    notes: >-
+      Grade cell: "Fast mode B (dated folds)". The triangle spans 0.15–0.75 q (about 14–68 days): it covers the
+      retaliation group's folds (18–53 days), not the all-US extremes (1, 97 and 122 days); its median computes to 0.43 q,
+      the record-only median. Claims: the row cites no id; mapped: the 12 US folds of the US_all group (E01, E03, E09, E10,
+      E11, E12, E13, E14, E15, E17, E23, E31; 1–122 days).
+    status: adopted
+    reason: >-
+      A new row, fold.q_fast (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P04; read under the flag
+      fold_timing mixture (the default), through model.core.derived. Drawn triangular (stochastic.triangular), as the handoff
+      states, and in the copula group fold as down, as fold.q is.
+
+  - id: Q5-P05
+    section: "US fold (`fold.*`)"
+    param: fold.q_slow
+    kind: new
+    current: null
+    proposed: [0.75, 1.5, 4]
+    alternative: null
+    alternative_note: ""
+    distribution: triangular
+    unit: quarters
+    grade: C
+    method: judgement
+    basis: >-
+      fold.q: Mixture: Tri(0.15, 0.4, 0.75) with weight `w_fast`, else Tri(0.75, 1.5, 4). Slow mode: licence-practice drift
+      and rule rewrites under a statute, which the record never observed (judgement). timing_survival.md, "Why a statute
+      could still slow a fold (judgement, grade C)": Under MATCH the executive loses the record's usual currency, which is
+      suspending the newest rule. R2 finds no waiver of the controls in any text. Only certification deadlines can be
+      extended: by 90 days in S. 4281, SA 6691 and H.R. 8170, and by 60 days in the House substitute. What is left:
+      licence approvals; generous equivalence findings for allies; slow or minimal rulemaking (no text provides a remedy
+      for a missed date); open non-enforcement, TikTok-style. The first and last can be fast. Licence-practice drift and
+      rule rewrites are slow, and the record has no observation of them. China may also value a non-suspendable statute's
+      "concession" less, which lengthens bargaining. Nothing in the record measures these effects. They enter the
+      proposed distribution as a slow mode whose weight is judgement.
+    claims: []
+    structure: "`fold.q` as a mixture: a new draw `fold.q_fast_u ~ U(0,1)` against `fold.q_fast_share` (per text), plus `fold.q_fast` and `fold.q_slow`"
+    notes: >-
+      No claim cited: judgement. SUMMARY.md: "The slow mode of fold.q and the per-text weights are judgement. They are the
+      first thing the expert survey (elicitation_protocol.md, not sent) should test."
+    status: adopted
+    reason: >-
+      A new row, fold.q_slow (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P05; read under the flag
+      fold_timing mixture (the default), through model.core.derived. Drawn triangular (stochastic.triangular), as the handoff
+      states, and in the copula group fold as down, as fold.q is.
+
+  - id: Q5-P06
+    section: "US fold (`fold.*`)"
+    param: fold.q_fast_share.S4281
+    kind: new
+    current: null
+    proposed: [null, 0.5, null]
+    alternative: null
+    alternative_note: ""
+    distribution: fixed
+    unit: share
+    grade: C
+    method: judgement
+    basis: >-
+      fold.q: `w_fast` = 0.5 for S. 4281 and H.R. 8170, 0.6 for SA 6691, 0.7 for the House substitute. timing_survival.md:
+      The weights follow how much fast relief each text allows lawfully: S. 4281 and H.R. 8170: fast relief needs
+      non-enforcement. SA 6691: the presumption of denial is rebuttable. House substitute: servicing licensing is
+      discretionary.
+    claims: [Q5-R2-006, Q5-R2-007]
+    structure: "`fold.q` as a mixture: a new draw `fold.q_fast_u ~ U(0,1)` against `fold.q_fast_share` (per text), plus `fold.q_fast` and `fold.q_slow`"
+    notes: >-
+      Weight of the fast mode (fold.q_fast) in the fold.q mixture under S. 4281; the slow mode (fold.q_slow) takes the
+      rest. Mixture for this text (work/foldq_mixture.csv): p5 0.27, p25 0.43, p50 0.72, p75 1.98, p95 3.1, mean 1.26.
+      Grade C: the fold.q grade cell does not grade the weights; SUMMARY.md: "the per-text weights are judgement";
+      timing_survival.md heads the reasoning "(judgement, grade C)". Claims: matched, not cited in the fold.q row: S. 4281's
+      "policy of denying" (Q5-R2-006, -007, cited for it in the fold.relief_service row).
+    status: adopted
+    reason: >-
+      A new row, fold.q_fast_share.S4281 (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P06; the weight of
+      the fast mode, read under the flag fold_timing mixture when bill_text is S4281 (the default), through model.core.derived. A
+      fixed value, as the handoff states it.
+
+  - id: Q5-P07
+    section: "US fold (`fold.*`)"
+    param: fold.q_fast_share.HR8170
+    kind: new
+    current: null
+    proposed: [null, 0.5, null]
+    alternative: null
+    alternative_note: ""
+    distribution: fixed
+    unit: share
+    grade: C
+    method: judgement
+    basis: >-
+      fold.q: `w_fast` = 0.5 for S. 4281 and H.R. 8170, 0.6 for SA 6691, 0.7 for the House substitute. timing_survival.md:
+      The weights follow how much fast relief each text allows lawfully: S. 4281 and H.R. 8170: fast relief needs
+      non-enforcement.
+    claims: [Q5-R2-042, Q5-R2-043]
+    structure: "`fold.q` as a mixture: a new draw `fold.q_fast_u ~ U(0,1)` against `fold.q_fast_share` (per text), plus `fold.q_fast` and `fold.q_slow`"
+    notes: >-
+      Weight of the fast mode in the fold.q mixture under H.R. 8170; same mixture as S. 4281 (p50 0.72, p95 3.1, mean
+      1.26). Grade C as fold.q_fast_share.S4281. Claims: the handoff cites no H.R. 8170 claim; matched: H.R. 8170's "policy
+      of denial" for countrywide controls and for servicing (Q5-R2-043, -042, cand_ids of legal_ceiling.csv's HR8170
+      servicing row).
+    status: adopted
+    reason: >-
+      A new row, fold.q_fast_share.HR8170 (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P07; the weight of
+      the fast mode, read under the flag fold_timing mixture when bill_text is HR8170, through model.core.derived. A fixed value,
+      as the handoff states it.
+
+  - id: Q5-P08
+    section: "US fold (`fold.*`)"
+    param: fold.q_fast_share.SA6691
+    kind: new
+    current: null
+    proposed: [null, 0.6, null]
+    alternative: null
+    alternative_note: ""
+    distribution: fixed
+    unit: share
+    grade: C
+    method: judgement
+    basis: >-
+      fold.q: `w_fast` = 0.5 for S. 4281 and H.R. 8170, 0.6 for SA 6691, 0.7 for the House substitute. timing_survival.md:
+      The weights follow how much fast relief each text allows lawfully: SA 6691: the presumption of denial is rebuttable.
+    claims: [Q5-R2-019, Q5-R2-020]
+    structure: "`fold.q` as a mixture: a new draw `fold.q_fast_u ~ U(0,1)` against `fold.q_fast_share` (per text), plus `fold.q_fast` and `fold.q_slow`"
+    notes: >-
+      Mixture for this text (work/foldq_mixture.csv): p5 0.26, p25 0.4, p50 0.56, p75 1.75, p95 2.99, mean 1.09. Grade C as
+      fold.q_fast_share.S4281. Claims: matched, not cited in the fold.q row: SA 6691's presumption of denial (Q5-R2-019,
+      -020, cited for it in the fold.relief_service row).
+    status: adopted
+    reason: >-
+      A new row, fold.q_fast_share.SA6691 (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P08; the weight of
+      the fast mode, read under the flag fold_timing mixture when bill_text is SA6691, through model.core.derived. A fixed value,
+      as the handoff states it.
+
+  - id: Q5-P09
+    section: "US fold (`fold.*`)"
+    param: fold.q_fast_share.HSUB
+    kind: new
+    current: null
+    proposed: [null, 0.7, null]
+    alternative: null
+    alternative_note: ""
+    distribution: fixed
+    unit: share
+    grade: C
+    method: judgement
+    basis: >-
+      fold.q: `w_fast` = 0.5 for S. 4281 and H.R. 8170, 0.6 for SA 6691, 0.7 for the House substitute. timing_survival.md:
+      The weights follow how much fast relief each text allows lawfully: House substitute: servicing licensing is
+      discretionary.
+    claims: [Q5-R2-029, Q5-R2-030]
+    structure: "`fold.q` as a mixture: a new draw `fold.q_fast_u ~ U(0,1)` against `fold.q_fast_share` (per text), plus `fold.q_fast` and `fold.q_slow`"
+    notes: >-
+      Mixture for this text (work/foldq_mixture.csv): p5 0.25, p25 0.38, p50 0.51, p75 1.38, p95 2.83, mean 0.93. Grade C
+      as fold.q_fast_share.S4281. Claims: matched, not cited in the fold.q row: the House substitute's licence-only
+      servicing (Q5-R2-029, -030, cited for it in the fold.relief_service row).
+    status: adopted
+    reason: >-
+      A new row, fold.q_fast_share.HSUB (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P09; the weight of the
+      fast mode, read under the flag fold_timing mixture when bill_text is HSUB, through model.core.derived. A fixed value, as the
+      handoff states it.
+
+  - id: Q5-P10
+    section: "US fold (`fold.*`)"
+    param: fold.relief_goods
+    kind: existing
+    current: [0.2, 0.6, 1.0]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling as a cap per text; central min(record central 0.6, the ceiling's central)"
+    basis: >-
+      S. 4281 and H.R. 8170: 0.05 / 0.25 / 0.7. SA 6691: 0.05 / 0.35 / 0.75. House substitute: 0.05 / 0.3 / 0.75. Cap from
+      `legal_ceiling.csv` on the "goods: US-origin" row: lawful / aggressive-lawful / including non-enforcement. The
+      central is min(record central 0.6, the ceiling's central). The old high of 1.0 needs new legislation in every text.
+      How the evidence is combined: R2's legal ceiling is a hard cap per text. It is not weighted against anything. Below
+      the cap, the record's depths set the central value: about 0.6 on the softened instrument for chip and SME cases. The
+      low end of each range is what is lawful. The high end includes non-enforcement, which is unlawful but has been
+      practised (TikTok, EO 14166). Notes for implementation 2: Per-text relief rows need text-scoped parameter names (for
+      example `fold.relief_service.HSUB`) or a scenario override. The current single row is closest to nothing in the
+      texts.
+    claims: [Q5-R2-006, Q5-R2-008, Q5-R2-009, Q5-R2-013, Q5-R2-018, Q5-R2-019, Q5-R2-021, Q5-R2-022, Q5-R2-023, Q5-R2-025,
+      Q5-R2-030, Q5-R2-032, Q5-R2-036, Q5-R2-038, Q5-R2-039, Q5-R2-040, Q5-R2-043, Q5-R2-044, Q5-R2-046, Q5-R2-047,
+      Q5-R2-048, Q5-R2-050, Q5-R2-051, Q5-R2-053]
+    structure: "capped per text by the legal ceiling (legal_ceiling.csv): text-scoped rows"
+    notes: >-
+      Grade cell: "C (cap C/D)"; legal_ceiling.csv grades all four "goods: US-origin" rows D. Per-text values in
+      fold.relief_goods.S4281, .HR8170, .SA6691 and .HSUB, each compared with legal_ceiling.csv there: the highs agree in
+      every text; the low 0.05 is below every text's lawful value; the SA 6691 and House substitute centrals are 0.05 below
+      the ceiling's central, against the row's own min rule. Claims: the row cites no id; mapped: the cand_ids of the four
+      legal_ceiling.csv "goods: US-origin" rows.
+    status: adopted
+    reason: >-
+      Adopted as structure: under the flag fold_ceiling text (default) fold.relief_goods is replaced by the text's row
+      fold.relief_goods.<bill_text> (Q5-P11 to P14: the handoff's depths, capped by the legal ceiling), in model.core.derived. The
+      single row keeps its values and is read under the variant fold_uncapped.
+
+  - id: Q5-P11
+    section: "US fold (`fold.*`)"
+    param: fold.relief_goods.S4281
+    kind: new
+    current: null
+    proposed: [0.05, 0.25, 0.7]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling as a cap; central min(record central 0.6, the ceiling's central)"
+    basis: >-
+      S. 4281 and H.R. 8170: 0.05 / 0.25 / 0.7. Cap from `legal_ceiling.csv` on the "goods: US-origin" row: lawful /
+      aggressive-lawful / including non-enforcement. The central is min(record central 0.6, the ceiling's central). The
+      old high of 1.0 needs new legislation in every text.
+    claims: [Q5-R2-006, Q5-R2-008, Q5-R2-009, Q5-R2-013, Q5-R2-051, Q5-R2-053]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      legal_ceiling.csv S4281 "goods: US-origin": 0.1 / 0.25 / 0.7 (grade D, needs_congress y). The central (min(0.6,
+      0.25) = 0.25) and the high agree; the low 0.05 is below the ceiling's lawful 0.1 (inside the cap, though the handoff
+      says "The low end of each range is what is lawful"). Grade cell "C (cap C/D)". Replaces fold.relief_goods (now 0.2 /
+      0.6 / 1.0) for this text: lower and narrower. Claims: mapped, the cand_ids of that legal_ceiling.csv row.
+    status: adopted
+    reason: >-
+      A new row, fold.relief_goods.S4281 (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P11; read in place of
+      fold.relief_goods under the flag fold_ceiling text when bill_text is S4281 (the default), through model.core.derived. In the
+      copula group fold as up, as fold.relief_goods.
+
+  - id: Q5-P12
+    section: "US fold (`fold.*`)"
+    param: fold.relief_goods.HR8170
+    kind: new
+    current: null
+    proposed: [0.05, 0.25, 0.7]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling as a cap; central min(record central 0.6, the ceiling's central)"
+    basis: >-
+      S. 4281 and H.R. 8170: 0.05 / 0.25 / 0.7. Cap from `legal_ceiling.csv` on the "goods: US-origin" row: lawful /
+      aggressive-lawful / including non-enforcement. The central is min(record central 0.6, the ceiling's central). The
+      old high of 1.0 needs new legislation in every text.
+    claims: [Q5-R2-043, Q5-R2-044, Q5-R2-046, Q5-R2-047, Q5-R2-048, Q5-R2-050]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      legal_ceiling.csv HR8170 "goods: US-origin": 0.1 / 0.25 / 0.7 (grade D, needs_congress y). The central and the high
+      agree; the low 0.05 is below the ceiling's lawful 0.1. Grade cell "C (cap C/D)". Lower and narrower than the single
+      row now (0.2 / 0.6 / 1.0). Claims: mapped, the cand_ids of that legal_ceiling.csv row.
+    status: adopted
+    reason: >-
+      A new row, fold.relief_goods.HR8170 (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P12; read in place
+      of fold.relief_goods under the flag fold_ceiling text when bill_text is HR8170, through model.core.derived. In the copula
+      group fold as up, as fold.relief_goods.
+
+  - id: Q5-P13
+    section: "US fold (`fold.*`)"
+    param: fold.relief_goods.SA6691
+    kind: new
+    current: null
+    proposed: [0.05, 0.35, 0.75]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling as a cap; central min(record central 0.6, the ceiling's central)"
+    basis: >-
+      SA 6691: 0.05 / 0.35 / 0.75. Cap from `legal_ceiling.csv` on the "goods: US-origin" row: lawful / aggressive-lawful /
+      including non-enforcement. The central is min(record central 0.6, the ceiling's central). The old high of 1.0 needs
+      new legislation in every text.
+    claims: [Q5-R2-018, Q5-R2-019, Q5-R2-021, Q5-R2-022, Q5-R2-023, Q5-R2-025]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      legal_ceiling.csv SA6691 "goods: US-origin": 0.2 / 0.4 / 0.75 (grade D, needs_congress partly). The high agrees. The
+      central 0.35 is below the ceiling's 0.4, so it does not follow the row's own rule (min(0.6, 0.4) = 0.4); the handoff
+      gives no reason. The low 0.05 is below the lawful 0.2. Grade cell "C (cap C/D)". Claims: mapped, the cand_ids of that
+      legal_ceiling.csv row.
+    status: adopted
+    reason: >-
+      A new row, fold.relief_goods.SA6691 (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P13; read in place
+      of fold.relief_goods under the flag fold_ceiling text when bill_text is SA6691, through model.core.derived. In the copula
+      group fold as up, as fold.relief_goods. The handoff's central is used as written, though it sits 0.05 below the ceiling's
+      central that the row's own rule would give (docs/phase7/READINGS.md).
+
+  - id: Q5-P14
+    section: "US fold (`fold.*`)"
+    param: fold.relief_goods.HSUB
+    kind: new
+    current: null
+    proposed: [0.05, 0.3, 0.75]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling as a cap; central min(record central 0.6, the ceiling's central)"
+    basis: >-
+      House substitute: 0.05 / 0.3 / 0.75. Cap from `legal_ceiling.csv` on the "goods: US-origin" row: lawful /
+      aggressive-lawful / including non-enforcement. The central is min(record central 0.6, the ceiling's central). The
+      old high of 1.0 needs new legislation in every text.
+    claims: [Q5-R2-030, Q5-R2-032, Q5-R2-036, Q5-R2-038, Q5-R2-039, Q5-R2-040]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      legal_ceiling.csv HSUB "goods: US-origin": 0.15 / 0.35 / 0.75 (grade D, needs_congress partly). The high agrees. The
+      central 0.3 is below the ceiling's 0.35, so it does not follow the row's own rule (min(0.6, 0.35) = 0.35); the
+      handoff gives no reason. The low 0.05 is below the lawful 0.15. Grade cell "C (cap C/D)". Claims: mapped, the
+      cand_ids of that legal_ceiling.csv row.
+    status: adopted
+    reason: >-
+      A new row, fold.relief_goods.HSUB (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P14; read in place of
+      fold.relief_goods under the flag fold_ceiling text when bill_text is HSUB, through model.core.derived. In the copula group
+      fold as up, as fold.relief_goods. The handoff's central is used as written, though it sits 0.05 below the ceiling's central
+      that the row's own rule would give (docs/phase7/READINGS.md).
+
+  - id: Q5-P15
+    section: "US fold (`fold.*`)"
+    param: fold.relief_service
+    kind: existing
+    current: [0.2, 0.6, 1.0]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling as a cap per text"
+    basis: >-
+      S. 4281 and H.R. 8170: 0.05 / 0.2 / 0.8. SA 6691: 0.2 / 0.45 / 0.85. House substitute: 0.3 / 0.7 / 0.95. S. 4281
+      sec. 3(g)(7) and 3(c)(3)(B) fix a "policy of denying" (Q5-R2-006, -007). SA 6691 has a rebuttable presumption
+      (Q5-R2-019, -020). The House substitute 3(f)(3)(B) and 6(6) require a licence only, with no stated policy (Q5-R2-029,
+      -030), and Reuters reports this was deliberate (Q5-R2-066). Most US servicing is already gone in the baseline, so
+      this row matters less than the Dutch rows. Notes for implementation 2: Per-text relief rows need text-scoped
+      parameter names (for example `fold.relief_service.HSUB`) or a scenario override. The current single row is closest
+      to nothing in the texts.
+    claims: [Q5-R2-006, Q5-R2-007, Q5-R2-011, Q5-R2-012, Q5-R2-019, Q5-R2-020, Q5-R2-026, Q5-R2-029, Q5-R2-030, Q5-R2-042,
+      Q5-R2-043, Q5-R2-049, Q5-R2-066]
+    structure: "capped per text by the legal ceiling (legal_ceiling.csv): text-scoped rows"
+    notes: >-
+      Grade cell: "C; House substitute B". Per-text values in fold.relief_service.S4281, .HR8170, .SA6691 and .HSUB, each
+      compared with legal_ceiling.csv there: S. 4281 and H.R. 8170 equal the ceiling's "servicing" rows; SA 6691 and the
+      House substitute share the ceiling's high but have lower lows and centrals. Claims: Q5-R2-006, -007, -019, -020,
+      -029, -030 and -066 cited; mapped: Q5-R2-011, -012, -026, -042, -043 and -049, the other cand_ids of the four
+      legal_ceiling.csv "servicing" rows.
+    status: adopted
+    reason: >-
+      Adopted as structure: under the flag fold_ceiling text (default) fold.relief_service is replaced by the text's row
+      fold.relief_service.<bill_text> (Q5-P16 to P19), in model.core.derived. The single row keeps its values and is read under
+      the variant fold_uncapped.
+
+  - id: Q5-P16
+    section: "US fold (`fold.*`)"
+    param: fold.relief_service.S4281
+    kind: new
+    current: null
+    proposed: [0.05, 0.2, 0.8]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling as a cap"
+    basis: >-
+      S. 4281 and H.R. 8170: 0.05 / 0.2 / 0.8. S. 4281 sec. 3(g)(7) and 3(c)(3)(B) fix a "policy of denying" (Q5-R2-006,
+      -007). Most US servicing is already gone in the baseline, so this row matters less than the Dutch rows.
+    claims: [Q5-R2-006, Q5-R2-007, Q5-R2-011, Q5-R2-012]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      legal_ceiling.csv S4281 "servicing": 0.05 / 0.2 / 0.8 (grade C, needs_congress y): agrees at every end. Lower and
+      narrower than the single row now (0.2 / 0.6 / 1.0). Claims: Q5-R2-006, -007 cited; mapped: Q5-R2-011, -012 from that
+      legal_ceiling.csv row.
+    status: adopted
+    reason: >-
+      A new row, fold.relief_service.S4281 (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P16; read in place
+      of fold.relief_service under the flag fold_ceiling text when bill_text is S4281 (the default), through model.core.derived.
+      In the copula group fold as up, as fold.relief_service.
+
+  - id: Q5-P17
+    section: "US fold (`fold.*`)"
+    param: fold.relief_service.HR8170
+    kind: new
+    current: null
+    proposed: [0.05, 0.2, 0.8]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling as a cap"
+    basis: >-
+      S. 4281 and H.R. 8170: 0.05 / 0.2 / 0.8. Most US servicing is already gone in the baseline, so this row matters less
+      than the Dutch rows.
+    claims: [Q5-R2-042, Q5-R2-043, Q5-R2-049]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      legal_ceiling.csv HR8170 "servicing": 0.05 / 0.2 / 0.8 (grade C, needs_congress y): agrees at every end. The handoff
+      cites no H.R. 8170 claim; mapped: the cand_ids of that legal_ceiling.csv row (licence and policy of denial for
+      servicing, Q5-R2-042; countrywide policy of denial, -043; annual report certification, -049).
+    status: adopted
+    reason: >-
+      A new row, fold.relief_service.HR8170 (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P17; read in place
+      of fold.relief_service under the flag fold_ceiling text when bill_text is HR8170, through model.core.derived. In the copula
+      group fold as up, as fold.relief_service.
+
+  - id: Q5-P18
+    section: "US fold (`fold.*`)"
+    param: fold.relief_service.SA6691
+    kind: new
+    current: null
+    proposed: [0.2, 0.45, 0.85]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling as a cap"
+    basis: >-
+      SA 6691: 0.2 / 0.45 / 0.85. SA 6691 has a rebuttable presumption (Q5-R2-019, -020). Most US servicing is already
+      gone in the baseline, so this row matters less than the Dutch rows.
+    claims: [Q5-R2-019, Q5-R2-020, Q5-R2-026]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      legal_ceiling.csv SA6691 "servicing": 0.3 / 0.5 / 0.85 (grade C, needs_congress partly). The high agrees; the low 0.2
+      and the central 0.45 are below the ceiling's lawful 0.3 and central 0.5 (the goods rows' rule, min(0.6, 0.5), would
+      give 0.5). Claims: Q5-R2-019, -020 cited; mapped: Q5-R2-026 from that legal_ceiling.csv row.
+    status: adopted
+    reason: >-
+      A new row, fold.relief_service.SA6691 (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P18; read in place
+      of fold.relief_service under the flag fold_ceiling text when bill_text is SA6691, through model.core.derived. In the copula
+      group fold as up, as fold.relief_service.
+
+  - id: Q5-P19
+    section: "US fold (`fold.*`)"
+    param: fold.relief_service.HSUB
+    kind: new
+    current: null
+    proposed: [0.3, 0.7, 0.95]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: B
+    method: "legal ceiling as a cap"
+    basis: >-
+      House substitute: 0.3 / 0.7 / 0.95; grade: House substitute B. The House substitute 3(f)(3)(B) and 6(6) require a
+      licence only, with no stated policy (Q5-R2-029, -030), and Reuters reports this was deliberate (Q5-R2-066). Most US
+      servicing is already gone in the baseline, so this row matters less than the Dutch rows.
+    claims: [Q5-R2-029, Q5-R2-030, Q5-R2-066]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      legal_ceiling.csv HSUB "servicing": 0.7 / 0.85 / 0.95 (grade B, needs_congress n). The high agrees. The central 0.7
+      equals the ceiling's lawful value (SUMMARY.md: "lawful relief reaches 0.7") and is above the record central of about
+      0.6 that the depth rule would otherwise set; the low 0.3 is below the lawful 0.7. Claims: all cited (they are also
+      that legal_ceiling.csv row's cand_ids).
+    status: adopted
+    reason: >-
+      A new row, fold.relief_service.HSUB (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P19; read in place
+      of fold.relief_service under the flag fold_ceiling text when bill_text is HSUB, through model.core.derived. In the copula
+      group fold as up, as fold.relief_service.
+
+  - id: Q5-P20
+    section: "US fold (`fold.*`)"
+    param: fold.retal_relief
+    kind: keep
+    current: [0.3, 0.7, 1.0]
+    proposed: [0.3, 0.7, 1.0]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "record (Busan) and market; unchanged"
+    basis: >-
+      unchanged. Busan: China suspended its Oct 2025 package in full for a year but kept the April 2025 regime (B3).
+      Manifold puts the chance the suspension still holds on 30 Nov 2026 at 0.87 (Q5-R3-007, thin).
+    claims: [Q5-R3-007]
+    structure: ""
+    notes: >-
+      Grade cell: "C (B for the pattern)". B3 is a phase block, not an evidence id; the Busan suspension is not expanded to
+      ids. Q5-R3-007: 0.87 on 30 Nov 2026 (7 bettors), 0.84 on 31 Dec 2026 (6 bettors).
+    status: adopted
+    reason: >-
+      Kept: fold.retal_relief keeps its values; its derivation now cites the handoff's evidence (Q5-R3-007), and its reason says
+      that the Q5 handoff keeps it with this evidence. A judgement informed by evidence: its grade is now C.
+
+  - id: Q5-P21
+    section: "US fold (`fold.*`)"
+    param: fold.cert_extra_q
+    kind: existing
+    current: [0, 1, 4]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: {central: A, high: C}
+    method: "text: one lawful waiver"
+    basis: >-
+      S. 4281: 0 / 1 / 4. House substitute: 0 / 0.66 / 4. Central: one lawful waiver. That is 90 days in S. 4281, SA 6691
+      and H.R. 8170 (Q5-R2-004, -017, -044) and 60 days in the House substitute (Q5-R2-031). High: the allied-item
+      regulations carry no date in S. 4281 and H.R. 8170, and no text gives a remedy for a missed date (R2).
+    claims: [Q5-R2-003, Q5-R2-004, Q5-R2-017, Q5-R2-018, Q5-R2-031, Q5-R2-044]
+    structure: "per text (one lawful waiver: 90 days in S. 4281, SA 6691 and H.R. 8170; 60 days in the House substitute): text-scoped rows"
+    notes: >-
+      The now column reads "0 / 1 / 4 (placeholder)". Grade cell: "Central A (text); high C"; the low's grade is not
+      stated. Per-text values in fold.cert_extra_q.S4281 and fold.cert_extra_q.HSUB. The handoff states no row for SA 6691
+      or H.R. 8170. Its central (one 90-day waiver) covers both, but for SA 6691 legal_ceiling.csv counts the 90-day waiver
+      plus a one-time 30-day deferral (lawful 0.33 of 365 days = 120 days, if they stack), and SA 6691's allied regulations
+      are due with the certification (Q5-R2-016), so its high may differ. Citation: the handoff cites Q5-R2-017 for SA
+      6691's 90-day waiver, but Q5-R2-017 is SA 6691's 30-day deferral; the 90-day waiver is Q5-R2-018 (both listed).
+      Q5-R2-003 (S. 4281's allied-extension regulations, mandatory but undated) matched for the high.
+    status: adopted
+    reason: >-
+      Adopted as structure: under the flag fold_ceiling text (default) fold.cert_extra_q is replaced by the text's row where the
+      text has one: fold.cert_extra_q.S4281 (Q5-P22) and fold.cert_extra_q.HSUB (Q5-P23), in model.core.derived. The handoff
+      states no row for SA 6691 or H.R. 8170, so under those texts the single row (0 / 1 / 4, the same values as S. 4281's) is
+      read; it keeps its values and is read under the variant fold_uncapped too.
+
+  - id: Q5-P22
+    section: "US fold (`fold.*`)"
+    param: fold.cert_extra_q.S4281
+    kind: new
+    current: null
+    proposed: [0, 1, 4]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: {central: A, high: C}
+    method: "text: one lawful waiver"
+    basis: >-
+      S. 4281: 0 / 1 / 4. Central: one lawful waiver. That is 90 days in S. 4281, SA 6691 and H.R. 8170 (Q5-R2-004, -017,
+      -044) and 60 days in the House substitute (Q5-R2-031). High: the allied-item regulations carry no date in S. 4281
+      and H.R. 8170, and no text gives a remedy for a missed date (R2).
+    claims: [Q5-R2-003, Q5-R2-004]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      Same values as the single row now (0 / 1 / 4, a placeholder); the central is now grounded in the text (SUMMARY.md:
+      "Central now grounded in the text: 90-day waiver"); 90 days = 0.99 q. legal_ceiling.csv S4281 "certification timing"
+      (share of a 365-day horizon) is 0.25 / 0.6 / 1.0: the central equals the ceiling's lawful 0.25 (90 days) and the high
+      4 q its 1.0 (365 days); the ceiling's central 0.6 (about 2.4 q, for the undated allied regulations) is not used.
+      Claims: Q5-R2-004 cited (the S. 4281 waiver); Q5-R2-003 matched for the high (allied-extension regulations, mandatory
+      but undated).
+    status: adopted
+    reason: >-
+      A new row, fold.cert_extra_q.S4281 (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P22; read in place of
+      fold.cert_extra_q under the flag fold_ceiling text when bill_text is S4281 (the default), through model.core.derived. In the
+      copula group fold as up, as fold.cert_extra_q.
+
+  - id: Q5-P23
+    section: "US fold (`fold.*`)"
+    param: fold.cert_extra_q.HSUB
+    kind: new
+    current: null
+    proposed: [0, 0.66, 4]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: {central: A, high: C}
+    method: "text: one lawful waiver"
+    basis: >-
+      House substitute: 0 / 0.66 / 4. Central: one lawful waiver. That is ... 60 days in the House substitute (Q5-R2-031).
+      High: the allied-item regulations carry no date in S. 4281 and H.R. 8170, and no text gives a remedy for a missed
+      date (R2).
+    claims: [Q5-R2-031]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      60 days = 0.66 q (Q5-R2-031: a one-time waiver of the 240-day deadline, at most 60 days). legal_ceiling.csv HSUB
+      "certification timing" is 0.16 / 0.5 / 1.0: the central equals the ceiling's lawful 0.16 (60 days) and the high its
+      1.0 (365 days = 4 q); the ceiling's central 0.5 (about 2 q, for the undated (f)(3) imposition, Q5-R2-028) is not
+      used.
+    status: adopted
+    reason: >-
+      A new row, fold.cert_extra_q.HSUB (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P23; read in place of
+      fold.cert_extra_q under the flag fold_ceiling text when bill_text is HSUB, through model.core.derived. In the copula group
+      fold as up, as fold.cert_extra_q.
+
+  - id: Q5-P24
+    section: "US fold (`fold.*`)"
+    param: sample.fold.factor
+    kind: keep
+    current: [0, 0.5, 1]
+    proposed: [0, 0.5, 1]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quantile
+    grade: C
+    method: "record; unchanged"
+    basis: >-
+      unchanged. The record supports a positive link between severity and fold: 8 of 9 heavy-pressure US episodes folded
+      against 1 of 4 moderate ones. But it is confounded, because the moderate cases are the core SME rules (E06, E07).
+    claims: [Q5-R1-025, Q5-R1-049, Q5-R1-050]
+    structure: ""
+    notes: >-
+      One handoff row for sample.fold.factor and sample.fold.corr. E06 and E07 mapped through episodes.csv. The counts do
+      not reproduce from one group of episodes.csv: in the US_retaliation_or_deal group 7 of 8 heavy-pressure episodes
+      folded (partial folds counted) and 1 of 4 moderate ones (E04, E06, E07, E11); adding E09 (heavy, folded) gives 8 of 9.
+    status: adopted
+    reason: >-
+      Kept: sample.fold.factor keeps its values; its derivation now cites the handoff's evidence (Q5-R1-025, -049, -050), and its
+      reason says that the Q5 handoff keeps it with this evidence. A judgement informed by evidence: its grade is now C.
+
+  - id: Q5-P25
+    section: "US fold (`fold.*`)"
+    param: sample.fold.corr
+    kind: keep
+    current: [0, 0.5, 0.9]
+    proposed: [0, 0.5, 0.9]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: correlation
+    grade: C
+    method: "record; unchanged"
+    basis: >-
+      unchanged. The record supports a positive link between severity and fold: 8 of 9 heavy-pressure US episodes folded
+      against 1 of 4 moderate ones. But it is confounded, because the moderate cases are the core SME rules (E06, E07).
+    claims: [Q5-R1-025, Q5-R1-049, Q5-R1-050]
+    structure: ""
+    notes: >-
+      One handoff row for sample.fold.factor and sample.fold.corr; see Q5-P24 for the episode count.
+    status: adopted
+    reason: >-
+      Kept: sample.fold.corr keeps its values; its derivation now cites the handoff's evidence (Q5-R1-025, -049, -050), and its
+      reason says that the Q5 handoff keeps it with this evidence. A judgement informed by evidence: its grade is now C.
+
+  - id: Q5-P26
+    section: "Allies following a US fold (`allyfold.<NL|JP>.follow_*`)"
+    param: allyfold.NL.follow_prob
+    kind: keep
+    current: [0.15, 0.5, 0.9]
+    proposed: [0.15, 0.5, 0.9]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "record (one case); unchanged"
+    basis: >-
+      unchanged. One case, and it followed (Nexperia, a ministerial order, not SME). Dutch SME rules have never eased
+      (E29). Sjoerdsma (23 Jun 2026) called MATCH-style "cooperation by force" undesirable (Q5-R3-040). That supports
+      easing a MATCH-imposed layer, but it was not an SME easing.
+    claims: [Q5-R1-044, Q5-R1-045, Q5-R1-048, Q5-R3-040]
+    structure: ""
+    notes: >-
+      The handoff writes `NL.follow_prob`. Claims: Q5-R3-040 cited; E29 mapped to Q5-R1-048; Nexperia (episode E26, not
+      named by id in this row) mapped to Q5-R1-044 and -045 through episodes.csv.
+    status: adopted
+    reason: >-
+      Kept: allyfold.NL.follow_prob keeps its values; its derivation now cites the handoff's evidence (Q5-R1-044, -045, -048,
+      Q5-R3-040), and its reason says that the Q5 handoff keeps it with this evidence. The claims are listed after the sourcing
+      row the derivation adopts (B19-001), which still gives the values.
+
+  - id: Q5-P27
+    section: "Allies following a US fold (`allyfold.<NL|JP>.follow_*`)"
+    param: allyfold.NL.follow_lag_q
+    kind: keep
+    current: [0.1, 0.5, 3]
+    proposed: [0.1, 0.5, 3]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: C
+    method: "record (one case); unchanged"
+    basis: >-
+      unchanged. Nexperia came 9 days (0.1 q) after the US stay took effect (E26).
+    claims: [Q5-R1-044, Q5-R1-045]
+    structure: ""
+    notes: >-
+      The handoff writes `NL.follow_lag_q`. E26 mapped through episodes.csv; Q5-R1-045 gives the 9 days after the US
+      affiliates-rule suspension took legal effect (10 Nov 2025).
+    status: adopted
+    reason: >-
+      Kept: allyfold.NL.follow_lag_q keeps its values; its derivation now cites the handoff's evidence (Q5-R1-044, -045), and its
+      reason says that the Q5 handoff keeps it with this evidence. The claims are listed after the sourcing row the derivation
+      adopts (B19-003), which still gives the values.
+
+  - id: Q5-P28
+    section: "Allies following a US fold (`allyfold.<NL|JP>.follow_*`)"
+    param: allyfold.JP.follow_prob
+    kind: keep
+    current: [0.1, 0.4, 0.85]
+    proposed: [0.1, 0.4, 0.85]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "record; unchanged"
+    basis: >-
+      unchanged. No Japanese easing of any export control in the record (E27, E28).
+    claims: [Q5-R1-046, Q5-R1-047]
+    structure: ""
+    notes: >-
+      The handoff writes `JP.follow_prob`. E27 (Japan 2025–26, censored at 335 days) and E28 (the July 2023 METI
+      controls) mapped through episodes.csv.
+    status: adopted
+    reason: >-
+      Kept: allyfold.JP.follow_prob keeps its values; its derivation now cites the handoff's evidence (Q5-R1-046, -047), and its
+      reason says that the Q5 handoff keeps it with this evidence. The claims are listed after the sourcing row the derivation
+      adopts (B19-002), which still gives the values.
+
+  - id: Q5-P29
+    section: "An ally folding alone (`allyfold.<NL|JP>.solo_*`)"
+    param: allyfold.NL.solo_prob
+    kind: keep
+    current: [0.02, 0.1, 0.35]
+    proposed: [0.02, 0.1, 0.35]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "record; unchanged"
+    basis: >-
+      `NL.solo_prob` (US holds): unchanged. The only Dutch fold was joint with a US concession. Allies' ever-fold is 0.25
+      (n = 4).
+    claims: [Q5-R1-044, Q5-R1-045, Q5-R1-046, Q5-R1-047, Q5-R1-048]
+    structure: ""
+    notes: >-
+      "Allies' ever-fold is 0.25 (n = 4)" is the allies row of timing_survival_summary.csv (ever_fold_km 0.25; E26, E27,
+      E28, E29), mapped to claims through episodes.csv; the row cites no id. The current value is the US-holds case set by
+      phase 6 decision 4.
+    status: adopted
+    reason: >-
+      Kept: allyfold.NL.solo_prob keeps its values; its derivation now cites the handoff's evidence (Q5-R1-044 to -048), and its
+      reason says that the Q5 handoff keeps it with this evidence. A judgement informed by evidence (B19-009 and these): grade C.
+
+  - id: Q5-P30
+    section: "An ally folding alone (`allyfold.<NL|JP>.solo_*`)"
+    param: allyfold.JP.solo_prob
+    kind: existing
+    current: [0.02, 0.15, 0.45]
+    proposed: [0.02, 0.1, 0.45]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "record (censored episode)"
+    basis: >-
+      0.02 / 0.1 / 0.45 (central lowered). Japan has been censored at 335 days under the deepest targeted cut in the
+      record with no easing (E27). Japan also held through the 2023 seafood ban (B3). The high end is kept for the
+      Taiwan-specific nature of the 2025–26 dispute.
+    claims: [Q5-R1-046]
+    structure: ""
+    notes: >-
+      E27 mapped to Q5-R1-046 through episodes.csv (censored at 335 days, as in timing_survival_summary.csv). The 2023
+      seafood ban is cited from B3, a phase block, not expanded to ids. Only the central moves (0.15 to 0.1); the ends
+      stay.
+    status: adopted
+    reason: >-
+      allyfold.JP.solo_prob's derivation is adopt_claim on Q5-P30 (0.02 / 0.1 / 0.45: the central lowered from 0.15).
+
+  - id: Q5-P31
+    section: "The joint Dutch–US structure"
+    param: allyfold.NL.solo_prob_fold
+    kind: keep
+    current: [0.2, 0.55, 0.9]
+    proposed: [0.2, 0.55, 0.9]
+    alternative: [0.15, 0.45, 0.85]
+    alternative_note: "suggested sensitivity"
+    distribution: range
+    unit: share
+    grade: C
+    method: "Quinn's decision 4 (phase 6); unchanged"
+    basis: >-
+      Rows: `allyfold.NL.solo_prob_fold` (now 0.2 / 0.55 / 0.9) and `NL.solo_after_us_q` (now 0.05 / 0.1 / 1). Proposal:
+      unchanged. These are Quinn's decision 4. Grade C, and the evidence base is one case. What the joint structure means:
+      P(NL eases | US folds) has central 0.55; P(NL eases | US holds) has central 0.10. That implies a central odds ratio
+      of about 11. The Dutch easing lags the US fold by about 0.1 q. Caveat for Quinn: Nexperia (E26) is the only data
+      point, and it was a ministerial order rather than an SME control. When the US folded at Busan, the Dutch eased
+      Nexperia and left their SME rules untouched. But the US fold did not touch SME either, so that is not a test.
+      Suggested sensitivity: 0.15 / 0.45 / 0.85.
+    claims: [Q5-R1-044, Q5-R1-045, Q5-R1-048]
+    structure: ""
+    notes: >-
+      The odds ratio computes: (0.55 / 0.45) / (0.10 / 0.90) = 11.0. The sensitivity keeps the width and moves the row
+      down (ends by 0.05, central by 0.1). Claims: E26 cited, mapped to Q5-R1-044 and -045; E29 matched for "left their
+      SME rules untouched" (the handoff cites E29 for this in the NL.follow_prob row), mapped to Q5-R1-048.
+    status: adopted
+    reason: >-
+      Kept (Quinn's decision 4): allyfold.NL.solo_prob_fold keeps its values, and its judgement now cites the handoff's claims
+      (Q5-R1-044, -045, -048). The handoff's suggested sensitivity (its alternative, 0.15 / 0.45 / 0.85) is the new row
+      allyfold.NL.solo_prob_fold.sens, a judgement citing this proposal and the handoff's sentence (it is not an ingested row),
+      read in its place only under the variant nl_joint_sensitivity (flag nl_joint: sensitivity; default as_drawn), not a default
+      change.
+    rows: [allyfold.NL.solo_prob_fold.sens]
+
+  - id: Q5-P32
+    section: "The joint Dutch–US structure"
+    param: allyfold.NL.solo_after_us_q
+    kind: keep
+    current: [0.05, 0.1, 1]
+    proposed: [0.05, 0.1, 1]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: C
+    method: "Quinn's decision 4 (phase 6); unchanged"
+    basis: >-
+      Rows: `allyfold.NL.solo_prob_fold` (now 0.2 / 0.55 / 0.9) and `NL.solo_after_us_q` (now 0.05 / 0.1 / 1). Proposal:
+      unchanged. These are Quinn's decision 4. Grade C, and the evidence base is one case. The Dutch easing lags the US
+      fold by about 0.1 q. Caveat for Quinn: Nexperia (E26) is the only data point, and it was a ministerial order rather
+      than an SME control.
+    claims: [Q5-R1-044, Q5-R1-045]
+    structure: ""
+    notes: >-
+      Kept as its own row because the section names it among its rows and cites E26 for the joint structure; the
+      suggested sensitivity (0.15 / 0.45 / 0.85) is a probability and belongs to allyfold.NL.solo_prob_fold. E26 mapped
+      through episodes.csv; Q5-R1-045: Nexperia's order was suspended 9 days (0.1 q) after the US affiliates-rule
+      suspension took legal effect.
+    status: adopted
+    reason: >-
+      Kept: allyfold.NL.solo_after_us_q keeps its values; its derivation now cites the handoff's evidence (Q5-R1-044, -045), and
+      its reason says that the Q5 handoff keeps it with this evidence. A judgement informed by evidence: its grade is now C.
+
+  - id: Q5-P33
+    section: "Reimposition (`allyfold.reimpose_*`)"
+    param: allyfold.reimpose_prob
+    kind: keep
+    current: [0.2, 0.6, 0.95]
+    proposed: [0.2, 0.6, 0.95]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "unchanged; note fix"
+    basis: >-
+      unchanged; fix the note. The verifier found a 60-day reimposition duty in S. 4281 sec. 3(e)(2) as well, not only in
+      the House substitute 3(k) (Q5-V-001). It is triggered by the executive's own "materially weakened" determination, so
+      it binds only if the executive chooses to find one. Set to 0 in fold worlds, as now.
+    claims: [Q5-R2-035, Q5-V-001]
+    structure: ""
+    notes: >-
+      Note fix: the current note (params/china_fleet.csv) cites B1.md for "no recurring per-ally certification in S. 4281;
+      60-day reimposition clause in the House substitute sec. 3(k), only for allies whose US controls were once
+      terminated". S. 4281 sec. 3(e)(2) also obliges the Secretary of Commerce to reimpose an allied-item control within
+      60 days of determining that the ally "materially weakened, suspended, or revoked" the control that justified its
+      termination (Q5-V-001, the verifier's claim; it depends on Q5-R2-010). SUMMARY.md: "This corrects B19's reading."
+      Claims: Q5-V-001 cited; Q5-R2-035 (the House substitute 3(k)) matched. H.R. 8170 has a similar 60-day reimposition
+      (Q5-R2-045), which the handoff does not mention.
+    status: adopted
+    reason: >-
+      Kept: allyfold.reimpose_prob keeps its values; its derivation now cites the handoff's evidence (Q5-R2-035, Q5-V-001), and
+      its reason says that the Q5 handoff keeps it with this evidence. The claims are listed after the sourcing row the derivation
+      adopts (B19-017), which still gives the values. Its note is fixed as the handoff asks: S. 4281 sec. 3(e)(2) carries a 60-day
+      reimposition duty too (Q5-V-001), triggered by the executive's own 'materially weakened' determination.
+
+  - id: Q5-P34
+    section: "Reimposition (`allyfold.reimpose_*`)"
+    param: allyfold.reimpose_lag_q
+    kind: keep
+    current: [0.66, 1, 3]
+    proposed: [0.66, 1, 3]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: {low: A, high: C}
+    method: "text (60 days); unchanged"
+    basis: >-
+      unchanged. Grade: A (60 days in the text); C (high). (The reimpose_prob row: a 60-day reimposition duty in S. 4281
+      sec. 3(e)(2) as well, not only in the House substitute 3(k) (Q5-V-001).)
+    claims: [Q5-R2-035, Q5-V-001]
+    structure: ""
+    notes: >-
+      The handoff's evidence cell is empty; its grade cell raises the 60 days to A (the current note grades the row C,
+      B19). 60 days = 0.66 q, the low end; the central's grade is not stated. The current note says "60 days if the House
+      reimposition clause applies"; with Q5-V-001 the 60 days apply under S. 4281 too, the same note fix as
+      allyfold.reimpose_prob. Claims: none cited in this row; matched from the reimpose_prob row (Q5-V-001; Q5-R2-035 for
+      the House substitute 3(k)). H.R. 8170's 60-day clause is Q5-R2-045.
+    status: adopted
+    reason: >-
+      Kept: allyfold.reimpose_lag_q keeps its values; its derivation now cites the handoff's evidence (Q5-R2-035, Q5-V-001), and
+      its reason says that the Q5 handoff keeps it with this evidence. The claims are listed after the sourcing row the derivation
+      adopts (B19-018), which still gives the values.
+
+  - id: Q5-P35
+    section: "Concession variants (`concession.*`)"
+    param: concession.q
+    kind: existing
+    current: [1, 3, 12]
+    proposed: [0.25, 1, 6]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters after the cuts begin
+    grade: {low: B, central: B, high: C}
+    method: "record (dated US concessions); high kept long for statute slow-walks"
+    basis: >-
+      0.25 / 1 / 6. US concessions in the record fell 0.2–1.3 q from the trigger (A/B). The current high of 12 q rested on
+      China's own suspension of its December 2024 ban, which was a Chinese concession. The high is kept long for statute
+      slow-walks: Turkey/CAATSA ran 17 months, about 5.7 q (Q5-R2-069).
+    claims: [Q5-R1-001, Q5-R1-002, Q5-R1-003, Q5-R1-004, Q5-R1-007, Q5-R1-008, Q5-R1-009, Q5-R1-010, Q5-R1-012, Q5-R1-013,
+      Q5-R1-014, Q5-R1-015, Q5-R1-016, Q5-R1-017, Q5-R1-018, Q5-R1-019, Q5-R1-020, Q5-R1-025, Q5-R1-026, Q5-R1-029,
+      Q5-R1-030, Q5-R1-035, Q5-R1-038, Q5-R1-039, Q5-R1-043, Q5-R2-069]
+    structure: ""
+    notes: >-
+      Narrower than now (high 12 to 6), and the low and central move down (1 to 0.25, 3 to 1). 0.2–1.3 q matches the US
+      folds at 18–122 days in timing_survival_summary.csv (US_all: every US fold but TikTok's day 1, E14): E01, E03, E09,
+      E10, E11, E12, E13, E15, E17, E23, E31, mapped to claims through episodes.csv; the row cites only Q5-R2-069. 17
+      months is 5.7 q, as stated. The record's clock runs from the trigger (the date the pressure began,
+      timing_survival.md); the row's unit is quarters after the cuts begin.
+    status: adopted
+    reason: >-
+      concession.q's derivation is adopt_claim on Q5-P35 (0.25 / 1 / 6).
+
+  - id: Q5-P36
+    section: "Concession variants (`concession.*`)"
+    param: concession.relief_goods
+    kind: existing
+    current: [0, 0.3, 1]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling: same cap as the fold rows"
+    basis: >-
+      0 / 0.25 / 0.7 (S. 4281); as `fold.relief_goods` for the other texts. Same cap as the fold rows. Above 0.7 needs
+      legislation.
+    claims: [Q5-R2-006, Q5-R2-008, Q5-R2-009, Q5-R2-013, Q5-R2-018, Q5-R2-019, Q5-R2-021, Q5-R2-022, Q5-R2-023, Q5-R2-025,
+      Q5-R2-030, Q5-R2-032, Q5-R2-036, Q5-R2-038, Q5-R2-039, Q5-R2-040, Q5-R2-043, Q5-R2-044, Q5-R2-046, Q5-R2-047,
+      Q5-R2-048, Q5-R2-050, Q5-R2-051, Q5-R2-053]
+    structure: "capped per text by the legal ceiling (legal_ceiling.csv): text-scoped rows"
+    notes: >-
+      Per-text values in concession.relief_goods.S4281, .HR8170, .SA6691 and .HSUB; the last three are implied by "as
+      fold.relief_goods for the other texts", not stated. "Above 0.7 needs legislation" fits S. 4281 and H.R. 8170 (ceiling
+      high 0.7), not SA 6691 and the House substitute (ceiling high 0.75). Claims: the row cites no id; mapped: the
+      cand_ids of the four legal_ceiling.csv "goods: US-origin" rows (the fold rows' cap).
+    status: adopted
+    reason: >-
+      Adopted as structure: under the flag fold_ceiling text (default) concession.relief_goods is replaced by the text's row
+      concession.relief_goods.<bill_text> (Q5-P37 to P40), in model.core.derived, so the concession scenarios (M+conc-impl and the
+      phase-2 to phase-5 concession texts) read the text's cap. The single row keeps its values and is read under the variant
+      fold_uncapped.
+
+  - id: Q5-P37
+    section: "Concession variants (`concession.*`)"
+    param: concession.relief_goods.S4281
+    kind: new
+    current: null
+    proposed: [0, 0.25, 0.7]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling: same cap as the fold rows"
+    basis: >-
+      0 / 0.25 / 0.7 (S. 4281). Same cap as the fold rows. Above 0.7 needs legislation.
+    claims: [Q5-R2-006, Q5-R2-008, Q5-R2-009, Q5-R2-013, Q5-R2-051, Q5-R2-053]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      legal_ceiling.csv S4281 "goods: US-origin": 0.1 / 0.25 / 0.7: the central and high agree; the low 0 (the current
+      concession low) is below the lawful 0.1. Differs from fold.relief_goods.S4281 only at the low (0 against 0.05).
+      Narrower than the single row now (0 / 0.3 / 1): the high falls to 0.7. Claims: mapped, the cand_ids of that
+      legal_ceiling.csv row.
+    status: adopted
+    reason: >-
+      A new row, concession.relief_goods.S4281 (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P37; read in
+      place of concession.relief_goods under the flag fold_ceiling text when bill_text is S4281 (the default), through
+      model.core.derived.
+
+  - id: Q5-P38
+    section: "Concession variants (`concession.*`)"
+    param: concession.relief_goods.HR8170
+    kind: new
+    current: null
+    proposed: [0.05, 0.25, 0.7]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling: same cap as the fold rows"
+    basis: >-
+      as `fold.relief_goods` for the other texts. Same cap as the fold rows. Above 0.7 needs legislation. (fold.relief_goods:
+      S. 4281 and H.R. 8170: 0.05 / 0.25 / 0.7.)
+    claims: [Q5-R2-043, Q5-R2-044, Q5-R2-046, Q5-R2-047, Q5-R2-048, Q5-R2-050]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      Implied, not stated: "as fold.relief_goods for the other texts" gives fold.relief_goods.HR8170's 0.05 / 0.25 / 0.7.
+      For S. 4281 the concession row's low is 0 where the fold row's is 0.05, so the low here may be meant as 0; the
+      handoff does not say. legal_ceiling.csv HR8170 "goods: US-origin" 0.1 / 0.25 / 0.7: the central and high agree, the
+      low is below the lawful 0.1. Claims: mapped, the cand_ids of that legal_ceiling.csv row.
+    status: adopted
+    reason: >-
+      A new row, concession.relief_goods.HR8170 (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P38; read in
+      place of concession.relief_goods under the flag fold_ceiling text when bill_text is HR8170, through model.core.derived. Its
+      values are fold.relief_goods.<text>'s, the handoff's 'as fold.relief_goods for the other texts', taken as written (including
+      the low of 0.05; the handoff gives S. 4281's concession low as 0 and does not say whether the other texts' is meant as 0).
+
+  - id: Q5-P39
+    section: "Concession variants (`concession.*`)"
+    param: concession.relief_goods.SA6691
+    kind: new
+    current: null
+    proposed: [0.05, 0.35, 0.75]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling: same cap as the fold rows"
+    basis: >-
+      as `fold.relief_goods` for the other texts. Same cap as the fold rows. Above 0.7 needs legislation. (fold.relief_goods:
+      SA 6691: 0.05 / 0.35 / 0.75.)
+    claims: [Q5-R2-018, Q5-R2-019, Q5-R2-021, Q5-R2-022, Q5-R2-023, Q5-R2-025]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      Implied, not stated: "as fold.relief_goods for the other texts" gives fold.relief_goods.SA6691's 0.05 / 0.35 / 0.75;
+      the low may be meant as 0, as for S. 4281 (not said). The high 0.75 contradicts the row's "Above 0.7 needs
+      legislation" (the ceiling's high for SA 6691 is 0.75). legal_ceiling.csv SA6691 "goods: US-origin" 0.2 / 0.4 / 0.75:
+      the high agrees, the central 0.35 is below the ceiling's 0.4 (see fold.relief_goods.SA6691), the low is below the
+      lawful 0.2. Claims: mapped, the cand_ids of that legal_ceiling.csv row.
+    status: adopted
+    reason: >-
+      A new row, concession.relief_goods.SA6691 (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P39; read in
+      place of concession.relief_goods under the flag fold_ceiling text when bill_text is SA6691, through model.core.derived. Its
+      values are fold.relief_goods.<text>'s, the handoff's 'as fold.relief_goods for the other texts', taken as written (including
+      the low of 0.05; the handoff gives S. 4281's concession low as 0 and does not say whether the other texts' is meant as 0).
+
+  - id: Q5-P40
+    section: "Concession variants (`concession.*`)"
+    param: concession.relief_goods.HSUB
+    kind: new
+    current: null
+    proposed: [0.05, 0.3, 0.75]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling: same cap as the fold rows"
+    basis: >-
+      as `fold.relief_goods` for the other texts. Same cap as the fold rows. Above 0.7 needs legislation. (fold.relief_goods:
+      House substitute: 0.05 / 0.3 / 0.75.)
+    claims: [Q5-R2-030, Q5-R2-032, Q5-R2-036, Q5-R2-038, Q5-R2-039, Q5-R2-040]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      Implied, not stated: "as fold.relief_goods for the other texts" gives fold.relief_goods.HSUB's 0.05 / 0.3 / 0.75; the
+      low may be meant as 0, as for S. 4281 (not said). The high 0.75 contradicts the row's "Above 0.7 needs legislation"
+      (the ceiling's high for the House substitute is 0.75). legal_ceiling.csv HSUB "goods: US-origin" 0.15 / 0.35 / 0.75:
+      the high agrees, the central 0.3 is below the ceiling's 0.35 (see fold.relief_goods.HSUB), the low is below the
+      lawful 0.15. Claims: mapped, the cand_ids of that legal_ceiling.csv row.
+    status: adopted
+    reason: >-
+      A new row, concession.relief_goods.HSUB (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P40; read in
+      place of concession.relief_goods under the flag fold_ceiling text when bill_text is HSUB, through model.core.derived. Its
+      values are fold.relief_goods.<text>'s, the handoff's 'as fold.relief_goods for the other texts', taken as written (including
+      the low of 0.05; the handoff gives S. 4281's concession low as 0 and does not say whether the other texts' is meant as 0).
+
+  - id: Q5-P41
+    section: "Concession variants (`concession.*`)"
+    param: concession.relief_service
+    kind: existing
+    current: [0, 0.3, 1]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling: same cap as the fold rows"
+    basis: >-
+      0 / 0.2 / 0.8 (S. 4281); 0.3 / 0.7 / 0.95 (House substitute). As above. (Above, the concession.relief_goods row: Same
+      cap as the fold rows. Above 0.7 needs legislation.)
+    claims: [Q5-R2-006, Q5-R2-007, Q5-R2-011, Q5-R2-012, Q5-R2-029, Q5-R2-030, Q5-R2-066]
+    structure: "capped per text by the legal ceiling (legal_ceiling.csv): text-scoped rows"
+    notes: >-
+      Per-text values in concession.relief_service.S4281 and .HSUB. No values are stated for H.R. 8170 or SA 6691 (the
+      fold rows give 0.05 / 0.2 / 0.8 and 0.2 / 0.45 / 0.85), so they have no text-scoped rows here. Claims: the row cites
+      no id; mapped: the cand_ids of legal_ceiling.csv's S4281 and HSUB "servicing" rows (the fold rows' cap; the
+      fold.relief_service row cites Q5-R2-006, -007, -029, -030 and -066 by id).
+    status: adopted
+    reason: >-
+      Adopted as structure: under the flag fold_ceiling text (default) concession.relief_service is replaced by the text's row
+      where the text has one: concession.relief_service.S4281 (Q5-P42) and concession.relief_service.HSUB (Q5-P43), in
+      model.core.derived. The handoff states no values for H.R. 8170 or SA 6691, so under those texts the single row is read; it
+      keeps its values and is read under the variant fold_uncapped too.
+
+  - id: Q5-P42
+    section: "Concession variants (`concession.*`)"
+    param: concession.relief_service.S4281
+    kind: new
+    current: null
+    proposed: [0, 0.2, 0.8]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling: same cap as the fold rows"
+    basis: >-
+      0 / 0.2 / 0.8 (S. 4281). As above (same cap as the fold rows).
+    claims: [Q5-R2-006, Q5-R2-007, Q5-R2-011, Q5-R2-012]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      legal_ceiling.csv S4281 "servicing" 0.05 / 0.2 / 0.8: the central and high agree; the low 0 is below the lawful 0.05.
+      Differs from fold.relief_service.S4281 only at the low (0 against 0.05). Narrower than the single row now (0 / 0.3 /
+      1): the high falls to 0.8. Claims: mapped, the cand_ids of that legal_ceiling.csv row.
+    status: adopted
+    reason: >-
+      A new row, concession.relief_service.S4281 (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P42; read in
+      place of concession.relief_service under the flag fold_ceiling text when bill_text is S4281 (the default), through
+      model.core.derived.
+
+  - id: Q5-P43
+    section: "Concession variants (`concession.*`)"
+    param: concession.relief_service.HSUB
+    kind: new
+    current: null
+    proposed: [0.3, 0.7, 0.95]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: "legal ceiling: same cap as the fold rows"
+    basis: >-
+      0.3 / 0.7 / 0.95 (House substitute). As above (same cap as the fold rows).
+    claims: [Q5-R2-029, Q5-R2-030, Q5-R2-066]
+    structure: "text-scoped parameter names (for example `fold.relief_service.HSUB`) or a scenario override"
+    notes: >-
+      Equal to fold.relief_service.HSUB (graded B there; the concession row's grade is C). legal_ceiling.csv HSUB
+      "servicing" 0.7 / 0.85 / 0.95: the high agrees, the central equals the lawful 0.7, the low 0.3 is below it. Narrower
+      than the single row now (0 / 0.3 / 1): the low rises to 0.3. Claims: mapped, the cand_ids of that legal_ceiling.csv
+      row (cited by id in the fold.relief_service row).
+    status: adopted
+    reason: >-
+      A new row, concession.relief_service.HSUB (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P43; read in
+      place of concession.relief_service under the flag fold_ceiling text when bill_text is HSUB, through model.core.derived.
+
+  - id: Q5-P44
+    section: "Concession variants (`concession.*`)"
+    param: concession.licensed_add
+    kind: keep
+    current: null
+    proposed: [0, 0.05, 0.7]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: x fab output per quarter at 2027Q1
+    grade: C
+    method: "record (B9b); unchanged"
+    basis: >-
+      `concession.licensed_add`, `_ration`, `_fill`, `licensed_ramp_q`: as now; unchanged. New evidence agrees with B9b.
+      H200 was approved in Dec 2025 but deliveries stalled after the May 2026 summit (Q5-R1-017), and Nvidia took a USD
+      400m H200 inventory charge (Q5-R3-032).
+    claims: [Q5-R1-016, Q5-R1-017, Q5-R3-032]
+    structure: ""
+    notes: >-
+      The handoff states no numbers ("as now"); proposed repeats params/scenario.csv. Grade cell "B (ration)", which grades
+      the ration row; for this row the grade is SUMMARY.md's C for all unchanged rows including concession.licensed_* (the
+      current note reads "B9b, grade B (high end C)"). Claims: Q5-R1-017 and Q5-R3-032 cited; Q5-R1-016 matched ("H200
+      was approved in Dec 2025"). B9b is a phase block, not expanded.
+    status: rejected
+    reason: >-
+      Superseded by Q6's proposal on the same rows (the handoff on licensed flows; docs/phase7/READINGS.md).
+
+  - id: Q5-P45
+    section: "Concession variants (`concession.*`)"
+    param: concession.licensed_add_ration
+    kind: keep
+    current: null
+    proposed: [0, 0.01, 0.05]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: x fab output per quarter at 2027Q1
+    grade: B
+    method: "record (B9b); unchanged"
+    basis: >-
+      `concession.licensed_add`, `_ration`, `_fill`, `licensed_ramp_q`: as now; unchanged. Grade: B (ration). New
+      evidence agrees with B9b. H200 was approved in Dec 2025 but deliveries stalled after the May 2026 summit
+      (Q5-R1-017), and Nvidia took a USD 400m H200 inventory charge (Q5-R3-032).
+    claims: [Q5-R1-016, Q5-R1-017, Q5-R3-032]
+    structure: ""
+    notes: >-
+      The handoff states no numbers ("as now"); proposed repeats params/china_fleet.csv. Grade B from the handoff's cell
+      "B (ration)"; SUMMARY.md lists C for all unchanged rows including concession.licensed_*. The new evidence (Beijing
+      rationing the H200) speaks to this row. Claims: Q5-R1-017 and Q5-R3-032 cited; Q5-R1-016 matched ("H200 was
+      approved in Dec 2025"). B9b is a phase block, not expanded.
+    status: rejected
+    reason: >-
+      Superseded by Q6's proposal on the same rows (the handoff on licensed flows; docs/phase7/READINGS.md).
+
+  - id: Q5-P46
+    section: "Concession variants (`concession.*`)"
+    param: concession.licensed_add_fill
+    kind: keep
+    current: null
+    proposed: [0, 0.1, 0.4]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: x fab output per quarter at 2027Q1
+    grade: C
+    method: "record (B9b); unchanged"
+    basis: >-
+      `concession.licensed_add`, `_ration`, `_fill`, `licensed_ramp_q`: as now; unchanged. New evidence agrees with B9b.
+      H200 was approved in Dec 2025 but deliveries stalled after the May 2026 summit (Q5-R1-017), and Nvidia took a USD
+      400m H200 inventory charge (Q5-R3-032).
+    claims: [Q5-R1-016, Q5-R1-017, Q5-R3-032]
+    structure: ""
+    notes: >-
+      The handoff states no numbers ("as now"); proposed repeats params/china_fleet.csv (a placeholder). Grade cell
+      "B (ration)" grades the ration row; for this row the grade is SUMMARY.md's C for all unchanged rows including
+      concession.licensed_*. Claims: Q5-R1-017 and Q5-R3-032 cited; Q5-R1-016 matched. B9b is a phase block, not expanded.
+    status: adopted
+    reason: >-
+      Kept: concession.licensed_add_fill keeps its values; its derivation now cites the handoff's evidence (Q5-R1-016, -017,
+      Q5-R3-032), and its reason says that the Q5 handoff keeps it with this evidence. A judgement informed by evidence: its grade
+      is now C. The Q6 handoff keeps the row too (Q6-P24), with its own claims.
+
+  - id: Q5-P47
+    section: "Concession variants (`concession.*`)"
+    param: concession.licensed_ramp_q
+    kind: keep
+    current: null
+    proposed: [null, 4, null]
+    alternative: null
+    alternative_note: ""
+    distribution: fixed
+    unit: quarters
+    grade: C
+    method: "record (B9b); unchanged"
+    basis: >-
+      `concession.licensed_add`, `_ration`, `_fill`, `licensed_ramp_q`: as now; unchanged. New evidence agrees with B9b.
+      H200 was approved in Dec 2025 but deliveries stalled after the May 2026 summit (Q5-R1-017), and Nvidia took a USD
+      400m H200 inventory charge (Q5-R3-032).
+    claims: [Q5-R1-016, Q5-R1-017, Q5-R3-032]
+    structure: ""
+    notes: >-
+      The handoff states no numbers ("as now"); proposed repeats params/scenario.csv (a fixed 4, "B9b: within four
+      quarters"). Grade cell "B (ration)" grades the ration row; for this row the grade is SUMMARY.md's C for all
+      unchanged rows including concession.licensed_*. Claims: Q5-R1-017 and Q5-R3-032 cited; Q5-R1-016 matched. B9b is a
+      phase block, not expanded.
+    status: adopted
+    reason: >-
+      Kept: concession.licensed_ramp_q keeps its values; its derivation now cites the handoff's evidence (Q5-R1-016, -017,
+      Q5-R3-032), and its reason says that the Q5 handoff keeps it with this evidence. A judgement informed by evidence: its grade
+      is now C.
+
+  - id: Q5-P48
+    section: "Notes for implementation"
+    param: fold.q_fast_u
+    kind: new
+    current: null
+    proposed: [0, 0.5, 1]
+    alternative: null
+    alternative_note: ""
+    distribution: "uniform U(0,1)"
+    unit: quantile
+    grade: null
+    method: draw
+    basis: >-
+      1. `fold.q` as a mixture. It needs a new draw: `fold.q_fast_u ~ U(0,1)` against `fold.q_fast_share` (per text), plus
+      `fold.q_fast` and `fold.q_slow`. Severity coupling should act on the share, with `down` meaning more fast folds
+      under heavier retaliation, as the record suggests.
+    claims: []
+    structure: "`fold.q` as a mixture: a new draw `fold.q_fast_u ~ U(0,1)` against `fold.q_fast_share` (per text), plus `fold.q_fast` and `fold.q_slow`"
+    notes: >-
+      An event draw, as fold.u is against fold.prob: presumably the fast mode where fold.q_fast_u < fold.q_fast_share.<TEXT>.
+      [0, 0.5, 1] follows the params convention for uniform draws (fold.u: 0 / 0.5 / 1, quantile). No grade: a draw (the
+      handoff grades fold.u "—"). Last because the handoff states it only in Notes for implementation; it completes the
+      fold.q mixture of Q5-P03 to Q5-P09.
+    status: adopted
+    reason: >-
+      A new row, fold.q_fast_u (params/china_phase7_q5.csv), whose derivation is adopt_claim on Q5-P48; read under the flag
+      fold_timing mixture (the default), through model.core.derived. The mixture's draw (0 / 0.5 / 1, drawn uniform, not
+      triangular), in the copula group fold as down, so that heavier retaliation means more fast folds, as the handoff asks.

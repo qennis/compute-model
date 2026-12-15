@@ -1,0 +1,200 @@
+diff --git a/configs/toy.yaml b/configs/toy.yaml
+index 6d0bcb4..c83f8e8 100644
+--- a/configs/toy.yaml
++++ b/configs/toy.yaml
+@@ -704,7 +704,10 @@ model:
+   # per watt grows on the whole installed fleet, x x perf, which changes no ratio. embodied (variant west_perf_embodied, D250's rule, the
+   # default from MT2 to MT3): each quarter's net additions carry that quarter's compute per watt; DEFECT (FE10-1): a fall in the level
+   # removes no compute and every recovery is booked again as new hardware at the current perf, so a dip-and-recovery gives a negative
+-  # West delay and compute above the baseline's. Kept in the robustness set only so that earlier runs' tables classify.
++  # West delay and compute above the baseline's. Kept in the robustness set only so that earlier runs' tables classify. embodied2
++  # (variant west_perf_embodied2, the FE10-1 repair, W2-01; NOT filed: no real run before its deviation): vintages on the running peak
++  # of the level; rises above the peak enter at that quarter's perf, a fall idles the stack pro rata, a recovery to the peak restores the
++  # idled vintages at their own perf (a dip back to the same level gives the compute of no dip).
+   west_perf: fleet
+   # West supply capacity (hill-climb MT, block WP; west._sites, bwest._sites). demand (default): non-Chinese capacity grows at least with the
+   # West's demand path (the gate path), faster where the input's own supply_growth is faster. absolute (variant west_supply_absolute, the
+@@ -1077,6 +1080,7 @@ variants:
+   west_supply_demand: {west_supply_growth: demand}       # hill-climb MT (WP): West supply capacity grows at least with demand (the default)
+   west_supply_absolute: &wsg_old {west_supply_growth: absolute}   # hill-climb MT (WP): the rule before (capacity at its own supply_growth)
+   west_perf_embodied: &wperf_emb {west_perf: embodied}   # hill-climb MT (WP), D250's default MT2-MT3: per-quarter additions; DEFECT (FE10-1): a level fall removes no compute, a recovery is booked again (negative West delays)
++  west_perf_embodied2: {west_perf: embodied2}           # W2-01 / FE10-1 repair (draft EMB2, to be filed before any real run): vintages on the running peak, a fall idles pro rata, a recovery restores the idled vintages at their perf
+   west_perf_fleet: &wperf_old {west_perf: fleet}        # hill-climb MT2 (FE8-1), MT3 (D252): compute per watt on the whole fleet (the default again)
+   node_depth_stated: &fix080_old {node_depth: stated}   # FIX-080 (MT3, FE10-5): the rule before (the allied nodes' cascade at the stated depth)
+   pre_hc49: &hc49_old {cert_scenario: {NL: C-B-fast, JP: C-B-fast, rest: as_NL}, resist: companion, surge: false, pullforward: false, surge_parts: tool, surge_window: cut, surge_scope: all, setup_loss: exponent, ageing_basis: calendar, mem_basis: output, parts_room: none, compliant: none, drift_combine: sum, chip_growth_hbm: all, demand_response: "off", compliant_stock0: none, front_end_split: pooled, near_split: pooled, mem_value: constant, licensed_cap: true, lag_basis: level, rent_fu_bound: one, licensed_lift: quarterly, west_outbid_cap: inside, hbm_import_pace: flat, rf_ramp: endpoints, response_cap: step, hbm_beta: logic, rented_runoff: none, west_v4: [], near_need: pool}   # D-HC-49 (D253): the four rules before (and D256's, D259's, FIX-083's, FIX-084's, block CC's, block LB's, block CGH's, block DR's, block SPL's, block TIDY's, block MEMT's, FX11's licensed cap, FX13's three, block OBC's outbidding inside the West's recovery limit, block HIP's flat HBM imports, FX16's response cap at entry) (the chains only; not in the set)
+diff --git a/model/bseries.py b/model/bseries.py
+index 5b13e80..8b7cef9 100644
+--- a/model/bseries.py
++++ b/model/bseries.py
+@@ -364,7 +364,7 @@ def series(P, cfg, grid, pairs, extra=None, stock_all=False, cache=None):
+         for m in MEASURES:
+             lz_s, lz_0, lw_s, lw_0 = _level(z, m), _level(base_z, m), _level(w, m), _level(base_w, m)
+             zs, z0 = lz_s[:, qs], lz_0[:, qs]
+-            ws, w0 = west_perf(lw_s[:, qs], perf, cfg), west_perf(lw_0[:, qs], perf, cfg)     # phase2.west_perf (hill-climb MT, WP)
++            ws, w0 = west_perf(lw_s[:, qs], perf, cfg), west_perf(lw_0[:, qs], perf, cfg)     # phase2.west_perf (hill-climb MT, WP; embodied2 row by row)
+             if (id(lz_s), id(lz_0)) not in lags:
+                 lags[id(lz_s), id(lz_0)] = lag(zs, z0, basis)
+             if (id(lw_s), id(lw_0)) not in lags:
+@@ -399,7 +399,8 @@ def series(P, cfg, grid, pairs, extra=None, stock_all=False, cache=None):
+ 
+ 
+ def _perf(P, cfg, grid):
+-    """The West's compute per watt by quarter step (1.0 without model.west_perf_growth), as series reads it."""
++    """The West's compute per watt by quarter step (1.0 without model.west_perf_growth), as series reads it: a vector (one growth row)
++    or draws x quarters, which phase2.west_perf broadcasts row by row under every west_perf mode (fleet, embodied, embodied2)."""
+     qs = grid.quarter_steps
+     if cfg["model"].get("west_perf_growth"):
+         g = P["west.perf_growth_q"]
+diff --git a/model/phase2.py b/model/phase2.py
+index efdcede..086a677 100644
+--- a/model/phase2.py
++++ b/model/phase2.py
+@@ -96,12 +96,27 @@ def west_perf(x, perf, cfg):
+     """The West's compute path from its level path x (by quarter; a batch is draws x quarters) and compute per watt `perf`
+     (1.0 without model.west_perf_growth). west_perf (flag, hill-climb MT from block WP): fleet (default, the rule before): the whole
+     fleet's compute per watt grows, x x perf. embodied: each quarter's net additions carry that quarter's compute per watt and keep it
+-    (the t=0 fleet at perf[0]; a fall in the level takes nothing back), so a delay in building loses the newest hardware's gain too."""
+-    if cfg["model"].get("west_perf", "fleet") != "embodied" or np.ndim(perf) == 0:
++    (the t=0 fleet at perf[0]; a fall in the level takes nothing back), so a delay in building loses the newest hardware's gain too.
++    DEFECT FE10-1: a dip and recovery is booked twice. embodied2 (variant west_perf_embodied2, the FE10-1 repair): vintage accounting
++    on the running peak of the level. Each quarter's rise ABOVE the running peak enters at that quarter's compute per watt; a fall
++    below the peak idles the stack pro rata across vintages (the level is energised power, and a shortfall in it idles sites with no
++    regard to the vintage of the chips in them), so compute = x / peak x (the peak stack's embodied compute); a recovery up to the
++    prior peak restores the idled vintages at their own perf, and only growth above the peak is new hardware at the current perf.
++    Under a non-decreasing level it is embodied exactly; with a constant perf it is fleet; a dip back to the same level ends at the
++    compute of no dip. Row by row, so a batch equals its draws one at a time."""
++    mode = cfg["model"].get("west_perf", "fleet")
++    if mode not in ("embodied", "embodied2") or np.ndim(perf) == 0:
+         return x * perf
+     perf = np.broadcast_to(perf, np.shape(x))
+-    inc = np.concatenate((x[..., :1] * perf[..., :1], np.maximum(np.diff(x, axis=-1), 0.0) * perf[..., 1:]), axis=-1)
+-    return np.cumsum(inc, axis=-1)
++    if mode == "embodied":
++        inc = np.concatenate((x[..., :1] * perf[..., :1], np.maximum(np.diff(x, axis=-1), 0.0) * perf[..., 1:]), axis=-1)
++        return np.cumsum(inc, axis=-1)
++    x = np.asarray(x, dtype=float)
++    peak = np.maximum.accumulate(x, axis=-1)
++    inc = np.concatenate((peak[..., :1] * perf[..., :1], np.diff(peak, axis=-1) * perf[..., 1:]), axis=-1)
++    stock = np.cumsum(inc, axis=-1)                   # the embodied compute of every vintage built up to the running peak
++    use = np.divide(x, peak, out=np.zeros_like(x), where=peak > 0)   # the share of the peak stack energised (1.0 exactly at the peak)
++    return use * stock
+ 
+ 
+ def lag_basis(cfg):
+diff --git a/tests/test_west_perf_embodied2.py b/tests/test_west_perf_embodied2.py
+new file mode 100644
+index 0000000..9c052d3
+--- /dev/null
++++ b/tests/test_west_perf_embodied2.py
+@@ -0,0 +1,111 @@
++"""west_perf embodied2 (variant west_perf_embodied2; the FE10-1 repair, W2-01; draft EMB2, not yet filed): vintage accounting on the
++running peak of the West's level. Synthetic series only: no real run of this variant before its deviation is filed."""
++import subprocess
++import sys
++from pathlib import Path
++from types import SimpleNamespace
++
++import numpy as np
++import pytest
++import yaml
++
++from model import bseries, phase2
++
++ROOT = Path(__file__).resolve().parents[1]
++CFG = yaml.safe_load(open(ROOT / "configs" / "toy.yaml"))
++
++
++def _cfg(mode=None):
++    return dict(CFG, model={**CFG["model"], **({"west_perf": mode} if mode else {})})
++
++
++def _perf(g, n):
++    return (1 + g) ** np.arange(n)
++
++
++# a level that rises, holds (base) or dips and comes back to the same level (dip), then grows again
++BASE = np.array([1.0, 1.2, 1.4, 1.4, 1.4, 1.4, 1.4, 1.6, 1.8, 2.0])
++DIP = np.array([1.0, 1.2, 1.4, 1.0, 0.7, 1.1, 1.4, 1.6, 1.8, 2.0])
++
++
++def test_the_variant_is_named_and_the_default_stays_fleet():
++    assert CFG["model"]["west_perf"] == "fleet"
++    assert CFG["variants"]["west_perf_embodied2"] == {"west_perf": "embodied2"}
++
++
++def test_a_dip_and_recovery_to_the_same_level_ends_at_the_compute_of_no_dip_with_no_negative_west_delay():
++    perf, cfg = _perf(0.08, len(BASE)), _cfg("embodied2")
++    c0, cs = phase2.west_perf(BASE, perf, cfg), phase2.west_perf(DIP, perf, cfg)
++    back = DIP >= BASE
++    back[:3] = False                                                   # the quarters from the recovery on
++    assert np.allclose(cs[6:], c0[6:], rtol=0, atol=1e-12) and back[6:].all()
++    assert (cs[3:6] < c0[3:6]).all()                                   # the dip removes compute
++    assert np.isclose(cs[4], 0.7 / 1.4 * c0[4])                        # pro rata across the vintages
++    for basis in ("level", "falls_out"):
++        d, _ = phase2.lag(cs, c0, basis)
++        assert (d >= -1e-12).all() and (d[3:6] > 0).all() and np.allclose(d[6:], 0.0), (basis, d)
++    # FE10-1 (the existing embodied): the same path ends above the no-dip compute, a negative West delay
++    ce, ce0 = phase2.west_perf(DIP, perf, _cfg("embodied")), phase2.west_perf(BASE, perf, _cfg("embodied"))
++    assert ce[-1] > ce0[-1] and (phase2.lag(ce, ce0, "level")[0] < 0).any()
++
++
++def test_with_no_perf_growth_embodied2_is_fleet():
++    rng = np.random.default_rng(1)
++    x = np.cumsum(rng.normal(0.05, 0.2, (6, 12)), axis=1) + 3.0         # rises and falls
++    for perf in (np.ones(12), np.full(12, 1.7), np.full((6, 12), 2.5)):
++        assert np.allclose(phase2.west_perf(x, perf, _cfg("embodied2")), phase2.west_perf(x, perf, _cfg("fleet")), rtol=1e-14, atol=0)
++    assert np.array_equal(phase2.west_perf(x, 1.0, _cfg("embodied2")), x * 1.0)   # perf off (a scalar): fleet's own branch
++
++
++def test_under_monotone_growth_embodied2_is_embodied():
++    rng = np.random.default_rng(2)
++    x = 1.0 + np.cumsum(np.maximum(rng.normal(0.05, 0.1, (6, 12)), 0.0), axis=1)   # non-decreasing, with flat quarters
++    perf = (1 + rng.uniform(0.0, 0.1, (6, 1))) ** np.arange(12)
++    assert np.array_equal(phase2.west_perf(x, perf, _cfg("embodied2")), phase2.west_perf(x, perf, _cfg("embodied")))
++
++
++def test_batch_equals_per_draw():
++    rng = np.random.default_rng(3)
++    n = 12
++    x0 = 1.0 + np.cumsum(np.abs(rng.normal(0.05, 0.05, (5, n))), axis=1)
++    xs = x0 * np.where((np.arange(n) >= 3) & (np.arange(n) < 7), rng.uniform(0.5, 1.0, (5, 1)), 1.0)   # dips and recoveries
++    cfg, grid = _cfg("embodied2"), SimpleNamespace(quarter_steps=np.arange(n))
++    for P in ({"west.perf_growth_q": 0.07}, {"west.perf_growth_q": rng.uniform(0.0, 0.12, 5)}):
++        perf = bseries._perf(P, dict(cfg, model={**cfg["model"], "west_perf_growth": True}), grid)
++        ws, w0 = phase2.west_perf(xs, perf, cfg), phase2.west_perf(x0, perf, cfg)
++        prow = np.broadcast_to(perf, xs.shape)
++        for i in range(5):
++            assert np.array_equal(ws[i], phase2.west_perf(xs[i], prow[i], cfg))
++            assert np.array_equal(w0[i], phase2.west_perf(x0[i], prow[i], cfg))
++        for basis in ("level", "falls_out"):
++            db, _ = bseries.lag(ws, w0, basis)
++            for i in range(5):
++                assert np.array_equal(db[i], phase2.lag(ws[i], w0[i], basis)[0])
++
++
++def test_growth_missed_in_the_dip_and_built_later_is_new_hardware_at_the_later_perf():
++    """Not FE10-1: a level that recovers onto a GROWING baseline builds, above its own prior peak, the growth the baseline built during
++    the dip; embodied2 books it at the later quarter's perf (as embodied does on monotone paths), so after the catch-up the West's
++    compute is above the baseline's and its delay is negative. Only a recovery to the same level (above) gives the compute of no dip."""
++    x0 = np.array([1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9])
++    xs = np.array([1.0, 1.1, 1.2, 1.0, 1.0, 1.0, 1.6, 1.7, 1.8, 1.9])
++    perf, cfg = _perf(0.08, 10), _cfg("embodied2")
++    cs, c0 = phase2.west_perf(xs, perf, cfg), phase2.west_perf(x0, perf, cfg)
++    assert np.isclose(cs[6] - c0[6], sum(0.1 * (perf[6] - perf[k]) for k in (3, 4, 5)))
++    assert (phase2.lag(cs, c0, "level")[0][6:] < 0).all()
++
++
++def test_the_default_fleet_is_byte_identical():
++    rng = np.random.default_rng(4)
++    x = np.abs(rng.normal(2.0, 0.5, (4, 12)))
++    perf = _perf(0.06, 12)
++    for cfg in (_cfg(), _cfg("fleet")):
++        assert phase2.west_perf(x, perf, cfg).tobytes() == (x * perf).tobytes()
++        assert phase2.west_perf(x[0], perf, cfg).tobytes() == (x[0] * perf).tobytes()
++
++
++@pytest.mark.snapshot
++def test_the_40_draw_replication_is_unchanged():
++    """The default (fleet) on the canonical run's first 40 draws equals its snapshot (tests/test_snapshots.py's check)."""
++    r = subprocess.run([sys.executable, "-m", "pipeline.runs.replicate", "--check"], cwd=ROOT, capture_output=True, text=True)
++    assert r.returncode == 0, r.stdout[-2000:] + r.stderr[-2000:]

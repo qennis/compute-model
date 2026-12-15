@@ -1,0 +1,19 @@
+# companion: S. 4281 plus Japanese ArF photoresist (under model.resist bill this equals the headline)
+id: match_s4281_jpresist
+kind: policy
+label: S. 4281 plus Japanese ArF photoresist to covered facilities (within the text's reach under 3(c)(3)(C) and 3(g)(3); implementation
+  contested; under model.resist bill, D-HC-49, resist is in M itself and this companion equals M; it differs only under variant resist_companion)
+status: example
+sources:
+- D099
+- D-HC-49
+field_sources:
+  hits.china: D099
+base: match_s4281
+hits:
+  china:
+    JPX: 1
+    leak:JPX: ally.leakage.JP
+    lag:JPX: ally.cert_q
+note: 'Migrated from configs/toy.yaml phase6.allied[''M+JPresist''] (lane A1, D-RS-A1-01). companion: S. 4281 plus Japanese ArF photoresist
+  (under model.resist bill this equals the headline).'

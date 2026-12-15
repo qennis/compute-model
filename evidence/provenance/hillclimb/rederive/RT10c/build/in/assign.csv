@@ -1,0 +1,160 @@
+input_id,country,variant,split_id,basis_flag,controlled,note
+re_compounds,US,main,S_RE_US2021,COUNTRY,no,NOT CONTROLLED as a material (RT1): kept for reference only. RT2b inputs re_compounds and re_metals: one all-rare-earth split serves both; the US and JP splits are mostly La and Ce
+re_compounds,JP,main,S_RE_JP,COUNTRY,no,NOT CONTROLLED as a material (RT1): kept for reference only. RT2b inputs re_compounds and re_metals: one all-rare-earth split serves both; the US and JP splits are mostly La and Ce
+re_compounds,NL,main,S_RE_EU2016_18,EU_FOR_NL,no,NOT CONTROLLED as a material (RT1): kept for reference only. RT2b inputs re_compounds and re_metals: one all-rare-earth split serves both; the US and JP splits are mostly La and Ce
+re_compounds,KR,main,S_RE_WORLD2019,WORLD,no,NOT CONTROLLED as a material (RT1): kept for reference only. RT2b inputs re_compounds and re_metals: one all-rare-earth split serves both; the US and JP splits are mostly La and Ce
+re_compounds,TW,main,S_RE_WORLD2019,WORLD,no,NOT CONTROLLED as a material (RT1): kept for reference only. RT2b inputs re_compounds and re_metals: one all-rare-earth split serves both; the US and JP splits are mostly La and Ce
+re_metals,US,main,S_RE_US2021,COUNTRY,no,NOT CONTROLLED as a material (RT1): kept for reference only. RT2b inputs re_compounds and re_metals: one all-rare-earth split serves both; the US and JP splits are mostly La and Ce
+re_metals,JP,main,S_RE_JP,COUNTRY,no,NOT CONTROLLED as a material (RT1): kept for reference only. RT2b inputs re_compounds and re_metals: one all-rare-earth split serves both; the US and JP splits are mostly La and Ce
+re_metals,NL,main,S_RE_EU2016_18,EU_FOR_NL,no,NOT CONTROLLED as a material (RT1): kept for reference only. RT2b inputs re_compounds and re_metals: one all-rare-earth split serves both; the US and JP splits are mostly La and Ce
+re_metals,KR,main,S_RE_WORLD2019,WORLD,no,NOT CONTROLLED as a material (RT1): kept for reference only. RT2b inputs re_compounds and re_metals: one all-rare-earth split serves both; the US and JP splits are mostly La and Ce
+re_metals,TW,main,S_RE_WORLD2019,WORLD,no,NOT CONTROLLED as a material (RT1): kept for reference only. RT2b inputs re_compounds and re_metals: one all-rare-earth split serves both; the US and JP splits are mostly La and Ce
+re_nd,US,main,S_ND_EU,EU_AS_WORLD,no,"NOT CONTROLLED as a material (RT1): kept for reference only. no world element split found; the EU split reflects a region that makes few magnets; JP: JOGMEC's one named use (magnets), the writer's reading"
+re_nd,JP,main,S_NDPR_JP,JP_ONE_USE_READING,no,"NOT CONTROLLED as a material (RT1): kept for reference only. no world element split found; the EU split reflects a region that makes few magnets; JP: JOGMEC's one named use (magnets), the writer's reading"
+re_nd,NL,main,S_ND_EU,EU_FOR_NL,no,"NOT CONTROLLED as a material (RT1): kept for reference only. no world element split found; the EU split reflects a region that makes few magnets; JP: JOGMEC's one named use (magnets), the writer's reading"
+re_nd,KR,main,S_ND_EU,EU_AS_WORLD,no,"NOT CONTROLLED as a material (RT1): kept for reference only. no world element split found; the EU split reflects a region that makes few magnets; JP: JOGMEC's one named use (magnets), the writer's reading"
+re_nd,TW,main,S_ND_EU,EU_AS_WORLD,no,"NOT CONTROLLED as a material (RT1): kept for reference only. no world element split found; the EU split reflects a region that makes few magnets; JP: JOGMEC's one named use (magnets), the writer's reading"
+re_pr,US,main,S_PR_EU,EU_AS_WORLD,no,"NOT CONTROLLED as a material (RT1): kept for reference only. no world element split found; the EU split reflects a region that makes few magnets; JP: JOGMEC's one named use (magnets), the writer's reading"
+re_pr,JP,main,S_NDPR_JP,JP_ONE_USE_READING,no,"NOT CONTROLLED as a material (RT1): kept for reference only. no world element split found; the EU split reflects a region that makes few magnets; JP: JOGMEC's one named use (magnets), the writer's reading"
+re_pr,NL,main,S_PR_EU,EU_FOR_NL,no,"NOT CONTROLLED as a material (RT1): kept for reference only. no world element split found; the EU split reflects a region that makes few magnets; JP: JOGMEC's one named use (magnets), the writer's reading"
+re_pr,KR,main,S_PR_EU,EU_AS_WORLD,no,"NOT CONTROLLED as a material (RT1): kept for reference only. no world element split found; the EU split reflects a region that makes few magnets; JP: JOGMEC's one named use (magnets), the writer's reading"
+re_pr,TW,main,S_PR_EU,EU_AS_WORLD,no,"NOT CONTROLLED as a material (RT1): kept for reference only. no world element split found; the EU split reflects a region that makes few magnets; JP: JOGMEC's one named use (magnets), the writer's reading"
+re_sm,US,main,S_SM_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),"EU 6 t; JOGMEC (JP 80 t) names SmCo magnets and other, no shares"
+re_sm,JP,main,S_SM_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),"EU 6 t; JOGMEC (JP 80 t) names SmCo magnets and other, no shares"
+re_sm,NL,main,S_SM_EU,EU_FOR_NL,yes (Ann. 18 of 2025),"EU 6 t; JOGMEC (JP 80 t) names SmCo magnets and other, no shares"
+re_sm,KR,main,S_SM_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),"EU 6 t; JOGMEC (JP 80 t) names SmCo magnets and other, no shares"
+re_sm,TW,main,S_SM_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),"EU 6 t; JOGMEC (JP 80 t) names SmCo magnets and other, no shares"
+re_gd,US,main,S_GD_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),EU 12 t; Figure 399 split; Table 151 of the same study says magnets 97%; JOGMEC gives no JP demand ('-')
+re_gd,JP,main,S_GD_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),EU 12 t; Figure 399 split; Table 151 of the same study says magnets 97%; JOGMEC gives no JP demand ('-')
+re_gd,NL,main,S_GD_EU,EU_FOR_NL,yes (Ann. 18 of 2025),EU 12 t; Figure 399 split; Table 151 of the same study says magnets 97%; JOGMEC gives no JP demand ('-')
+re_gd,KR,main,S_GD_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),EU 12 t; Figure 399 split; Table 151 of the same study says magnets 97%; JOGMEC gives no JP demand ('-')
+re_gd,TW,main,S_GD_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),EU 12 t; Figure 399 split; Table 151 of the same study says magnets 97%; JOGMEC gives no JP demand ('-')
+re_tb,US,main,S_TB_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),EU 23 t; no optics (Faraday rotator) category anywhere; JOGMEC gives no JP demand ('-')
+re_tb,JP,main,S_TB_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),EU 23 t; no optics (Faraday rotator) category anywhere; JOGMEC gives no JP demand ('-')
+re_tb,NL,main,S_TB_EU,EU_FOR_NL,yes (Ann. 18 of 2025),EU 23 t; no optics (Faraday rotator) category anywhere; JOGMEC gives no JP demand ('-')
+re_tb,KR,main,S_TB_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),EU 23 t; no optics (Faraday rotator) category anywhere; JOGMEC gives no JP demand ('-')
+re_tb,TW,main,S_TB_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),EU 23 t; no optics (Faraday rotator) category anywhere; JOGMEC gives no JP demand ('-')
+re_dy,US,main,S_DY_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),EU 14 t; JOGMEC gives no JP demand ('-')
+re_dy,JP,main,S_DY_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),EU 14 t; JOGMEC gives no JP demand ('-')
+re_dy,NL,main,S_DY_EU,EU_FOR_NL,yes (Ann. 18 of 2025),EU 14 t; JOGMEC gives no JP demand ('-')
+re_dy,KR,main,S_DY_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),EU 14 t; JOGMEC gives no JP demand ('-')
+re_dy,TW,main,S_DY_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),EU 14 t; JOGMEC gives no JP demand ('-')
+re_lu,US,main,S_LU_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate; lutetium's listed uses (phosphors, PET detectors, glass) carried at central 0 with a range"
+re_lu,JP,main,S_LU_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate; lutetium's listed uses (phosphors, PET detectors, glass) carried at central 0 with a range"
+re_lu,NL,main,S_LU_EU,EU_FOR_NL,yes (Ann. 18 of 2025),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate; lutetium's listed uses (phosphors, PET detectors, glass) carried at central 0 with a range"
+re_lu,KR,main,S_LU_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate; lutetium's listed uses (phosphors, PET detectors, glass) carried at central 0 with a range"
+re_lu,TW,main,S_LU_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate; lutetium's listed uses (phosphors, PET detectors, glass) carried at central 0 with a range"
+re_sc,US,main,S_SC_W,WORLD,yes (Ann. 18 of 2025),"global end uses 2012-2016 (Lipmann Walton via EU CRM 2020; an expert called the data outdated); USGS MCS 2026 names aerospace alloys and SOFCs, no shares"
+re_sc,JP,main,S_SC_W,WORLD,yes (Ann. 18 of 2025),"global end uses 2012-2016 (Lipmann Walton via EU CRM 2020; an expert called the data outdated); USGS MCS 2026 names aerospace alloys and SOFCs, no shares"
+re_sc,NL,main,S_SC_W,WORLD,yes (Ann. 18 of 2025),"global end uses 2012-2016 (Lipmann Walton via EU CRM 2020; an expert called the data outdated); USGS MCS 2026 names aerospace alloys and SOFCs, no shares"
+re_sc,KR,main,S_SC_W,WORLD,yes (Ann. 18 of 2025),"global end uses 2012-2016 (Lipmann Walton via EU CRM 2020; an expert called the data outdated); USGS MCS 2026 names aerospace alloys and SOFCs, no shares"
+re_sc,TW,main,S_SC_W,WORLD,yes (Ann. 18 of 2025),"global end uses 2012-2016 (Lipmann Walton via EU CRM 2020; an expert called the data outdated); USGS MCS 2026 names aerospace alloys and SOFCs, no shares"
+re_yttrium,US,main,S_Y_WORLD2025,WORLD,yes (Ann. 18 of 2025),"world 2025 (S&P Global draft report); USGS (US, world) and JOGMEC (JP) list uses without shares"
+re_yttrium,JP,main,S_Y_WORLD2025,WORLD,yes (Ann. 18 of 2025),"world 2025 (S&P Global draft report); USGS (US, world) and JOGMEC (JP) list uses without shares"
+re_yttrium,NL,main,S_Y_EU,EU_FOR_NL,yes (Ann. 18 of 2025),"world 2025 (S&P Global draft report); USGS (US, world) and JOGMEC (JP) list uses without shares"
+re_yttrium,KR,main,S_Y_WORLD2025,WORLD,yes (Ann. 18 of 2025),"world 2025 (S&P Global draft report); USGS (US, world) and JOGMEC (JP) list uses without shares"
+re_yttrium,TW,main,S_Y_WORLD2025,WORLD,yes (Ann. 18 of 2025),"world 2025 (S&P Global draft report); USGS (US, world) and JOGMEC (JP) list uses without shares"
+re_yttrium,US,alt_eu,S_Y_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),"alternative: the EU 2016-2018 split, US rows by USGS's yttrium mapping (VERIFY.md section 5)"
+re_yttrium,JP,alt_eu,S_Y_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),"alternative: the EU 2016-2018 split, US rows by USGS's yttrium mapping (VERIFY.md section 5)"
+re_yttrium,KR,alt_eu,S_Y_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),"alternative: the EU 2016-2018 split, US rows by USGS's yttrium mapping (VERIFY.md section 5)"
+re_yttrium,TW,alt_eu,S_Y_EU,EU_AS_WORLD,yes (Ann. 18 of 2025),"alternative: the EU 2016-2018 split, US rows by USGS's yttrium mapping (VERIFY.md section 5)"
+re_ho,US,main,S_HOGRP_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_ho,JP,main,S_HOGRP_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_ho,NL,main,S_HOGRP_EU,EU_FOR_NL,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_ho,KR,main,S_HOGRP_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_ho,TW,main,S_HOGRP_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_tm,US,main,S_HOGRP_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_tm,JP,main,S_HOGRP_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_tm,NL,main,S_HOGRP_EU,EU_FOR_NL,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_tm,KR,main,S_HOGRP_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_tm,TW,main,S_HOGRP_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_yb,US,main,S_HOGRP_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_yb,JP,main,S_HOGRP_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_yb,NL,main,S_HOGRP_EU,EU_FOR_NL,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_yb,KR,main,S_HOGRP_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_yb,TW,main,S_HOGRP_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"grade-D judgement row: EU column Ho+Tm+Lu+Yb (9 t together), which the study says it could not estimate"
+re_er,US,main,S_ER_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),EU 9 t
+re_er,JP,main,S_ER_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),EU 9 t
+re_er,NL,main,S_ER_EU,EU_FOR_NL,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),EU 9 t
+re_er,KR,main,S_ER_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),EU 9 t
+re_er,TW,main,S_ER_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),EU 9 t
+re_eu,US,main,S_EU_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"EU 23 t; JOGMEC (JP 9 t) names phosphors and optical glass, no shares"
+re_eu,JP,main,S_EU_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"EU 23 t; JOGMEC (JP 9 t) names phosphors and optical glass, no shares"
+re_eu,NL,main,S_EU_EU,EU_FOR_NL,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"EU 23 t; JOGMEC (JP 9 t) names phosphors and optical glass, no shares"
+re_eu,KR,main,S_EU_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"EU 23 t; JOGMEC (JP 9 t) names phosphors and optical glass, no shares"
+re_eu,TW,main,S_EU_EU,EU_AS_WORLD,yes (Ann. 57 of 2025; suspended to 10 Jan 2027),"EU 23 t; JOGMEC (JP 9 t) names phosphors and optical glass, no shares"
+magnets,US,main,S_MAG_WORLD2019R,WORLD,no,DECISIONS rule B (main's reply 017): the magnet applications are the Roskill 2019 world split (EU CRM 2020 Figure 325); 'other NdFeB' 28% stays unallocated
+magnets,JP,main,S_MAG_WORLD2019R,WORLD,no,DECISIONS rule B (main's reply 017): the magnet applications are the Roskill 2019 world split (EU CRM 2020 Figure 325); 'other NdFeB' 28% stays unallocated
+magnets,NL,main,S_MAG_WORLD2019R,WORLD,no,DECISIONS rule B (main's reply 017): the magnet applications are the Roskill 2019 world split (EU CRM 2020 Figure 325); 'other NdFeB' 28% stays unallocated
+magnets,KR,main,S_MAG_WORLD2019R,WORLD,no,DECISIONS rule B (main's reply 017): the magnet applications are the Roskill 2019 world split (EU CRM 2020 Figure 325); 'other NdFeB' 28% stays unallocated
+magnets,TW,main,S_MAG_WORLD2019R,WORLD,no,DECISIONS rule B (main's reply 017): the magnet applications are the Roskill 2019 world split (EU CRM 2020 Figure 325); 'other NdFeB' 28% stays unallocated
+magnets,US,sens_doe,S_MAG_US2020,COUNTRY_DEMAND,no,"sensitivity (rule B): DOE 2020, NdFeB only; US Table 10 is magnets in products US buyers demand, imports included"
+magnets,JP,sens_doe,S_MAG_WORLD2020,WORLD,no,"sensitivity (rule B): DOE 2020, NdFeB only; US Table 10 is magnets in products US buyers demand, imports included"
+magnets,NL,sens_doe,S_MAG_WORLD2020,WORLD,no,"sensitivity (rule B): DOE 2020, NdFeB only; US Table 10 is magnets in products US buyers demand, imports included"
+magnets,KR,sens_doe,S_MAG_WORLD2020,WORLD,no,"sensitivity (rule B): DOE 2020, NdFeB only; US Table 10 is magnets in products US buyers demand, imports included"
+magnets,TW,sens_doe,S_MAG_WORLD2020,WORLD,no,"sensitivity (rule B): DOE 2020, NdFeB only; US Table 10 is magnets in products US buyers demand, imports included"
+magnets_smco,US,main,,NONE,no,no SmCo application split found
+magnets_smco,JP,main,,NONE,no,no SmCo application split found
+magnets_smco,NL,main,,NONE,no,no SmCo application split found
+magnets_smco,KR,main,,NONE,no,no SmCo application split found
+magnets_smco,TW,main,,NONE,no,no SmCo application split found
+gallium,US,main,S_GA_US2025,COUNTRY,no,
+gallium,JP,main,S_GA_WORLD2019,WORLD,no,
+gallium,NL,main,S_GA_EU,EU_FOR_NL,no,
+gallium,KR,main,S_GA_WORLD2019,WORLD,no,
+gallium,TW,main,S_GA_WORLD2019,WORLD,no,
+germanium,US,main,S_GE_WORLD2016,WORLD,no,USGS MCS lists US uses without shares
+germanium,JP,main,S_GE_WORLD2016,WORLD,no,USGS MCS lists US uses without shares
+germanium,NL,main,S_GE_EU,EU_FOR_NL,no,USGS MCS lists US uses without shares
+germanium,KR,main,S_GE_WORLD2016,WORLD,no,USGS MCS lists US uses without shares
+germanium,TW,main,S_GE_WORLD2016,WORLD,no,USGS MCS lists US uses without shares
+antimony,US,main,S_SB_US2025,COUNTRY,no,the EU study calls three of the five shares global
+antimony,JP,main,S_SB_EU,EU_AS_WORLD,no,the EU study calls three of the five shares global
+antimony,NL,main,S_SB_EU,EU_FOR_NL,no,the EU study calls three of the five shares global
+antimony,KR,main,S_SB_EU,EU_AS_WORLD,no,the EU study calls three of the five shares global
+antimony,TW,main,S_SB_EU,EU_AS_WORLD,no,the EU study calls three of the five shares global
+superhard,US,main,,NONE,no,USGS lists the consuming sectors of industrial diamond without shares
+superhard,JP,main,,NONE,no,USGS lists the consuming sectors of industrial diamond without shares
+superhard,NL,main,,NONE,no,USGS lists the consuming sectors of industrial diamond without shares
+superhard,KR,main,,NONE,no,USGS lists the consuming sectors of industrial diamond without shares
+superhard,TW,main,,NONE,no,USGS lists the consuming sectors of industrial diamond without shares
+graphite_natural,US,main,S_GR_WORLD2014,WORLD,no,world split is 2014 (before the battery growth): stale; Figure 200 labels
+graphite_natural,JP,main,S_GR_WORLD2014,WORLD,no,world split is 2014 (before the battery growth): stale; Figure 200 labels
+graphite_natural,NL,main,S_GR_EU2016,EU_FOR_NL,no,world split is 2014 (before the battery growth): stale; Figure 200 labels
+graphite_natural,KR,main,S_GR_WORLD2014,WORLD,no,world split is 2014 (before the battery growth): stale; Figure 200 labels
+graphite_natural,TW,main,S_GR_WORLD2014,WORLD,no,world split is 2014 (before the battery growth): stale; Figure 200 labels
+graphite_artificial,US,main,,NONE,no,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+graphite_artificial,JP,main,,NONE,no,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+graphite_artificial,NL,main,,NONE,no,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+graphite_artificial,KR,main,,NONE,no,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+graphite_artificial,TW,main,,NONE,no,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+indium,US,main,S_IN_EU,EU_AS_WORLD,no,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+indium,JP,main,S_IN_EU,EU_AS_WORLD,no,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+indium,NL,main,S_IN_EU,EU_FOR_NL,no,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+indium,KR,main,S_IN_EU,EU_AS_WORLD,no,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+indium,TW,main,S_IN_EU,EU_AS_WORLD,no,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+fluorspar,US,main,S_FS_EU,EU_AS_WORLD,no,USGS lists uses without shares
+fluorspar,JP,main,S_FS_EU,EU_AS_WORLD,no,USGS lists uses without shares
+fluorspar,NL,main,S_FS_EU,EU_FOR_NL,no,USGS lists uses without shares
+fluorspar,KR,main,S_FS_EU,EU_AS_WORLD,no,USGS lists uses without shares
+fluorspar,TW,main,S_FS_EU,EU_AS_WORLD,no,USGS lists uses without shares
+hf,US,main,S_HF_PROXY,MATERIAL_PROXY,no,no HF split found: EU fluorspar split without steel (the writer's reading) plus a semiconductor row at 0 with a grade-D range
+hf,JP,main,S_HF_PROXY,MATERIAL_PROXY,no,no HF split found: EU fluorspar split without steel (the writer's reading) plus a semiconductor row at 0 with a grade-D range
+hf,NL,main,S_HF_PROXY,MATERIAL_PROXY,no,no HF split found: EU fluorspar split without steel (the writer's reading) plus a semiconductor row at 0 with a grade-D range
+hf,KR,main,S_HF_PROXY,MATERIAL_PROXY,no,no HF split found: EU fluorspar split without steel (the writer's reading) plus a semiconductor row at 0 with a grade-D range
+hf,TW,main,S_HF_PROXY,MATERIAL_PROXY,no,no HF split found: EU fluorspar split without steel (the writer's reading) plus a semiconductor row at 0 with a grade-D range
+tungsten,US,main,S_W_US2025,COUNTRY,no,
+tungsten,JP,main,S_W_EU,EU_AS_WORLD,no,
+tungsten,NL,main,S_W_EU,EU_FOR_NL,no,
+tungsten,KR,main,S_W_EU,EU_AS_WORLD,no,
+tungsten,TW,main,S_W_EU,EU_AS_WORLD,no,
+wf6,US,main,,NONE,no,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+wf6,JP,main,,NONE,no,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+wf6,NL,main,,NONE,no,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+wf6,KR,main,,NONE,no,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+wf6,TW,main,,NONE,no,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+neon,US,main,S_NE_US2025,COUNTRY,no,only USGS (US) states neon uses
+neon,JP,main,S_NE_US2025,US_AS_WORLD,no,only USGS (US) states neon uses
+neon,NL,main,S_NE_US2025,US_AS_WORLD,no,only USGS (US) states neon uses
+neon,KR,main,S_NE_US2025,US_AS_WORLD,no,only USGS (US) states neon uses
+neon,TW,main,S_NE_US2025,US_AS_WORLD,no,only USGS (US) states neon uses

@@ -1,0 +1,23 @@
+claim_id,verdict,notes
+RHB-001,accept,"Quote found in capture C-1e93b37ba6e15843 (dfcfw PDF, HTTP 200, hash intact), Q3 of the 2026-07-08..10 record; translation faithful."
+RHB-002,accept,"Quote found in capture C-f8c2377df7168168, Q6; translation faithful; 'customers mainly OSATs and IDMs' refers to the China-made blades."
+RHB-003,accept,"Quote found in C-f8c2377df7168168, Q5 (the answer continues '客户反馈良好'; omission does not change the meaning)."
+RHB-004,accept,"Quote found in C-1e93b37ba6e15843, Q1."
+RHB-005,accept,"Quote found in C-806f02367ce6287c, Q1: 2025 superhard-abrasive tools revenue about RMB 6.7亿 = 0.67bn; the claim's note that it covers semiconductor and non-semiconductor uses matches the answer."
+RHB-006,accept,"Quote found in C-806f02367ce6287c, Q2; translation faithful."
+RHB-007,accept,"Quote found in C-806f02367ce6287c, Q1 (said of the superhard-abrasive products as a whole)."
+RHB-008,accept,"Quote found in corpus payload raw/filings/cn/sinyang/ir_activity_record/2019-05-29_3199b8008ebdb639.pdf, Q12; 2015/2016/2018 dates as stated."
+RHB-009,accept,"Quote found in C-79829de4b16dd5b1, Q3. Note: 'won market recognition and achieved batch sales' is said collectively of the epitaxy and thinning tools ('...减压外延设备及减薄设备等，相关产品...'), which the claim's wording ('among its ... tools') conveys."
+RHB-010,accept,"Quote found in Piotech 2025 annual report payload; RMB 65.19亿 = 6.519bn, FY2025."
+RHB-011,accept,Quote found; backlog about RMB 110亿 at end of the reporting period (2025-12-31). Derivation 110/65.19 = 1.687 yr = 6.75 q correct.
+RHB-012,accept,Quote and table row (半导体专用设备 台 342 188 325) found; 325/188 = 1.73 correct. The printed page marker beside the table is 56/276 (claim says p.55); not material.
+RHB-013,accept,"Quote found in the SSE roadshow JSON, answer by chairman 吕光泉 on 2025-05-27: about RMB 94亿 at end 2024."
+RHB-014,accept,"Table found: 产能利用率 98.02% 97.91% 95.43% 94.42% with columns 2026年1-3月, 2025年, 2024年, 2023年 as the note says; value/low 0.9442 (2023), high 0.9802 (2026Q1) correct; NAND Flash products."
+RHB-015,accept,"Table row found (2025: 供应商A 108,476.63 万元 贸易商 备品备件 6.68%); 108,476.63 万元 = RMB 1,084.8m. Note's supplier B 6.19% (trader, spares) and E 3.33% (OEM spares) also confirmed; 2026 Q1 supplier B 23.04% trader spares."
+RHB-016,accept,"Quote found; the answer by chairman 朱一明 (2026-07-15 17:38) is to a question asking about HBM technology level, mass production and capacity. Recorded absence correctly described; 'HBM' confirmed absent from CXMT's final prospectus and H1 2026 report."
+RHB-017,accept,"Quote found; the answer by GM 赵纶 (2026-09-07 15:58) is to a three-part question on HBM progress, customer introduction, mass-production timing and disclosure."
+RHB-018,accept,"The identical answer appears twice in the payload; the 2026-07-31 item (id 2325697140330278912) answers '通富微电是否承接长鑫科技的HBM封装订单？... 长鑫科技的HBM3E，通富能封装吗？', as claimed; the 2026-09-21 item answers the compute-chip + HBM integration question, as the note says."
+RHB-019,accept,Quote found on p.16 of Hanmi's FY2023 business report (DART); translation faithful; the report names no Chinese memory maker.
+RHB-020,accept,"Quote found in C-4584c68d58134f37, Q5; translation faithful."
+RHB-021,accept,"Quote found in C-4584c68d58134f37, Q7; translation faithful."
+RHB-022,accept,"Quote found in C-4584c68d58134f37, Q4: H1 2026 year-on-year growth about 40% of the products applied in the semiconductor field (diamond tools and precision ceramics together), as the note says."

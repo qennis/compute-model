@@ -1,0 +1,22 @@
+# executive case: the US rules issued late; the allies' certification slips with them
+id: match_exec_late
+kind: policy
+label: the executive issues the US rules late (enf.us_slip_q); the allies' certification slips with them
+status: example
+sources:
+- D261
+- D263
+- D-HC-54
+field_sources:
+  hits.china: D261
+base: match_s4281
+hits:
+  china:
+    concession_q: 0
+    lag:US: enf.us_slip_q
+    cert_extra:NL: enf.us_slip_q
+    cert_extra:JP: enf.us_slip_q
+    cert_extra:KR: enf.us_slip_q
+    cert_extra:SG: enf.us_slip_q
+note: 'Migrated from configs/toy.yaml phase6.allied[''M-execlate''] (lane A1, D-RS-A1-01). executive case: the US rules issued late;
+  the allies'' certification slips with them.'

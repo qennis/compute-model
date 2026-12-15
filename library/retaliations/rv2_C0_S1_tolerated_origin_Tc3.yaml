@@ -1,0 +1,11 @@
+# C0_S1_tolerated_origin, contract variant Tc3 (the allocation stage-1 period; D-RS-A2-03).
+id: rv2_C0_S1_tolerated_origin_Tc3
+kind: retaliation
+label: "US-only ban returns (C0), leaky, origin reading (labelled variant, D378 C378-52); contracts / pro rata for 3 months (Tc3)"
+status: example
+base: rv2_C0_S1_tolerated_origin
+sources: [D-RS-A2-03]
+hits:
+  west_econ:
+    rows:
+      contract: we.contract.Tc3

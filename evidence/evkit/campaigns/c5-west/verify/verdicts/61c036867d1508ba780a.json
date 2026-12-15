@@ -1,0 +1,16 @@
+{
+ "packet_id": "61c036867d1508ba780a",
+ "status": "needs-human",
+ "grade": "B",
+ "primary": false,
+ "independence_key": "Bloom Energy press release 24 Jul 2025 (Oracle collaboration)",
+ "mapping_expr": "",
+ "mapped_low": 0.99,
+ "mapped_high": 0.99,
+ "source_title": "Oracle and Bloom Energy Collaborate to Deliver Power to Data Centers at the Speed of AI",
+ "source_date": "2025-07-24",
+ "notes": "Checked the release (quote exact, first paragraph; subhead 'deliver onsite power to Oracle AI data centers within 90 days'). Context: a forward-looking vendor commitment for 'select' OCI sites, under a forward-looking-statements disclaimer; it does not say from what event the 90 days run or for how many MW. Definition (card, D-HC-09): the lag is the whole delay from a solar-plus-storage shortfall to energised replacement power from grid or on-site gas for the moved share, built at once with no capacity check. The card lists fuel-cell lead times as a proxy, so the option fits, but this is a promised upper limit for the single fastest option at one customer, excluding the time from shortfall to order; the extractor itself says it bounds the lower end of the parameter, not its central, yet files it as a point value. Mapping 90/365x4 = 0.986 quarters is unit-factor; how a lower-end bound constrains the range is a person's call. Grade B (producer's own statement of a commitment, not a record of a realised lag; marketing context). Realised figure: Bloom's 13 Apr 2026 release reports 55 days (see packet 6b55346c070e6ba4fe60).",
+ "packet_sha": "61c036867d1508ba780a",
+ "better_original": "",
+ "matched_independent_copy": false
+}

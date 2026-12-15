@@ -1,0 +1,89 @@
+diff --git a/configs/toy.yaml b/configs/toy.yaml
+index e568f3d..41f4840 100644
+--- a/configs/toy.yaml
++++ b/configs/toy.yaml
+@@ -176,6 +176,12 @@ model:
+   # D323 (S6 wiring, months side): v1 (default) reads the West mirrors of the dollar step's rows as registered; v2 (variant retal_v2)
+   # re-ranges those the frozen v2 spec's s6_mapping maps to the v2 rows' values, each at its own quantile (west.retal_v2; core.retal_rows).
+   retal_rows: v1
++  # OWN (main's 105 item 4; L9_REPORT_C2c.md): whose plants a Chinese export control reaches on the months side. origin (default, the
++  # headline): exports from PRC territory only, as the registered west.<j>.china_share rows read. owner (an in-memory named variant of
++  # the runners, evidence/provenance/hillclimb/rederive/C12M/owner_runner.py): Chinese-owned plants abroad too, each hardware input's
++  # share raised to origin + (1 - origin) x west.<j>.owned_offshore_share. No model code reads this key; core.unread_rows reads it to
++  # list the owned_offshore_share rows as unread, since no run of the model draws on them.
++  west_owner: origin
+   # D333 (S6, Quinn's cases; main's 083-reply): the months texts of case 1 (C1: TCB + Ann. 61 art. 4 on the tool gate), case 2 (C2: C1
+   # stacked with TAI-dc) and TAI-dc (TAI, target dc: n = 1, outbid 0). off (the rule before): a text with case C1 or C2, target dc or a
+   # stacked depth (a list) is refused; on (variant west_case_texts): read.
+diff --git a/model/core.py b/model/core.py
+index 2998cd1..da9df5a 100644
+--- a/model/core.py
++++ b/model/core.py
+@@ -1223,6 +1223,12 @@ def unread_rows(cfg: dict, params: Iterable[str]) -> dict[str, str]:
+         out["ally.leakage.decay_q"] = "model.leak_runoff: step reads ally.leakage.window_q (the grandfather window) in its place"
+     else:
+         out["ally.leakage.window_q"] = "model.leak_runoff: exponential reads ally.leakage.decay_q"
++    # OWN (main's 105 item 4): the owned-offshore shares are read only by the in-memory OWNER variant of the runners (owner_runner.py);
++    # under model.west_owner origin (the default, and the only value the model knows) no run draws on them
++    if m.get("west_owner", "origin") == "origin":
++        for p in params:
++            if re.fullmatch(r"west\.\w+\.owned_offshore_share(\.all)?", p):
++                out[p] = "model.west_owner: origin reads no owned_offshore_share row (OWNER is the runners' in-memory variant)"
+     # FIX-085 (review ADJ-52): sorted by row name; `params` is a set, so the insertion order above follows the hash seed
+     return {k: out[k] for k in sorted(out) if k in params}
+ 
+diff --git a/tests/test_west_owner.py b/tests/test_west_owner.py
+new file mode 100644
+index 0000000..b82f6d8
+--- /dev/null
++++ b/tests/test_west_owner.py
+@@ -0,0 +1,49 @@
++"""OWN (main's 105 item 4; L9_REPORT_C2c.md): the owned-offshore shares west.<j>.owned_offshore_share (and optics' .all reference)
++are read only by the runners' in-memory OWNER variant. Under model.west_owner origin (the default) core.unread_rows lists them, with
++a reason core.screened accepts, so the sensitivity screens and VOI rank them as unread; the model itself never reads them (adding
++the rows moves no output)."""
++import copy
++
++import numpy as np
++import pandas as pd
++import yaml
++
++from model import phase2
++from model.core import PARAM_COLUMNS, apply_overrides, load_params, make_grid, ranged, screened, unread_rows
++from model.scenarios import variant_cfg
++
++OWN = {"west.optics_module.owned_offshore_share": ("0.53", "0.65", "0.77"), "west.optics_module.owned_offshore_share.all": ("0.45", "0.52", "0.62"),
++       "west.ai_board.owned_offshore_share": ("0.05", "0.15", "0.35"), "west.electronics.owned_offshore_share": ("0", "0.04", "0.12"),
++       "west.transformer.owned_offshore_share": ("0", "0.02", "0.08")}
++
++
++def _tables():
++    cfg = variant_cfg(yaml.safe_load(open("configs/toy.yaml")), "default")
++    t0 = apply_overrides(load_params(cfg["params_dir"]), cfg.get("overrides"))
++    new = [dict(param=k, block="west", value_low=v[0], value_central=v[1], value_high=v[2], unit="share", placeholder="y", ledger_id="", note="")
++           for k, v in OWN.items() if k not in t0.index]
++    t1 = pd.concat([t0, pd.DataFrame(new, columns=PARAM_COLUMNS).set_index("param")]) if new else t0
++    return cfg, t0, t1
++
++
++def test_default_lists_the_own_rows():
++    cfg, _, t1 = _tables()
++    assert cfg["model"]["west_owner"] == "origin"
++    un = unread_rows(cfg, t1.index)
++    assert set(OWN) <= set(un)
++    assert all(un[k].startswith("model.west_owner: origin") for k in OWN)
++    sc = screened(cfg, ranged(t1))
++    assert all(sc[k] == "unread under model.west_owner: origin" for k in OWN)
++    assert not set(OWN) & set(unread_rows(dict(cfg, model=dict(cfg["model"], west_owner="owner")), t1.index))
++
++
++def test_the_model_never_reads_them():
++    cfg, t0, t1 = _tables()
++    c = copy.deepcopy(cfg)
++    pc = dict(c["phase6"]); pc["report"] = {"gap": [["M", "TC"], ["M-mix", "R0"]]}
++    c = dict(c, phase2=pc, stochastic=dict(c["stochastic"], draws=6))
++    grid = make_grid(c["horizon"])
++    a, b = phase2.ensemble(t0, c, grid)[2], phase2.ensemble(t1, c, grid)[2]
++    for k in a:
++        for s in ("delay_china_installed", "delay_west_installed"):
++            assert np.array_equal(a[k][s], b[k][s]), (k, s)

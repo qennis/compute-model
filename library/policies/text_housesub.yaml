@@ -1,0 +1,18 @@
+# phase 2-3 text: the House substitute (licence, no stated policy; sunset stops new actions only)
+id: text_housesub
+kind: policy
+label: 'House substitute: licence with no stated policy; sunset stops new actions only'
+status: example
+sources:
+- D082
+- D093
+base: text_s4281
+hits:
+  china:
+    sunset: false
+    service:US: scenario.service_denial
+    lag:US: scenario.substitute_lag_q
+    lag:NL: scenario.substitute_lag_q+scenario.waiver_q
+    lag:JP: scenario.substitute_lag_q+scenario.waiver_q
+note: 'Migrated from configs/toy.yaml phase2.allied[''HouseSub''] (lane A1, D-RS-A1-01). phase 2-3 text: the House substitute (licence,
+  no stated policy; sunset stops new actions only).'

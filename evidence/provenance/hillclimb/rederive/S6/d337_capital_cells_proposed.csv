@@ -1,0 +1,94 @@
+input,country,category,industry,industry_name,source
+lasers,JP,io_663210,663210,,IO_SHARED_OTHER
+lasers,JP,io_611101,611101,,IO_SHARED_OTHER
+lasers,JP,io_593101,593101,,IO_OWN_ROW
+lasers,NL,io_f,F,,IO_SHARED_OTHER
+lasers,NL,io_h49,H49,,IO_SHARED_OTHER
+lasers,NL,io_j61,J61,,IO_SHARED_OTHER
+lasers,NL,io_j62_63,J62_63,,IO_SHARED_OTHER
+lasers,KR,io_f,F,,IO_SHARED_OTHER
+lasers,KR,io_h49,H49,,IO_SHARED_OTHER
+lasers,KR,io_j62_63,J62_63,,IO_SHARED_OTHER
+lasers,TW,io_f,F,,IO_SHARED_OTHER
+lasers,TW,io_j62_63,J62_63,,IO_SHARED_OTHER
+optics,US,io_812900,812900,Other personal services,IO_SHARED_OTHER
+optics,US,io_621500,621500,Medical and diagnostic laboratories,IO_SHARED_OTHER
+optics,US,io_561400,561400,Business support services,IO_SHARED_OTHER
+optics,US,io_811200,811200,Electronic and precision equipment repair and maintenance,IO_SHARED_OTHER
+optics,US,io_621300,621300,Offices of other health practitioners,IO_SHARED_OTHER
+optics,US,io_230301,230301,Nonresidential maintenance and repair,IO_SHARED_OTHER
+optics,US,io_230302,230302,Residential maintenance and repair,IO_SHARED_OTHER
+optics,US,io_518200,518200,"Data processing, hosting, and related services",IO_SHARED_OTHER
+optics,JP,io_663210,663210,,IO_SHARED_OTHER
+optics,JP,io_595101,595101,,IO_SHARED_OTHER
+optics,JP,io_611201,611201,,IO_SHARED_OTHER
+optics,JP,io_611101,611101,,IO_SHARED_OTHER
+optics,JP,io_593101,593101,,IO_OWN_ROW
+optics,NL,io_q,Q,,IO_SHARED_OTHER
+optics,NL,io_j62_63,J62_63,,IO_SHARED_OTHER
+optics,KR,io_q,Q,,IO_SHARED_OTHER
+optics,KR,io_j62_63,J62_63,,IO_SHARED_OTHER
+optics,TW,io_q,Q,,IO_SHARED_OTHER
+optics,TW,io_j62_63,J62_63,,IO_SHARED_OTHER
+optics_module,US,io_518200,518200,"Data processing, hosting, and related services",JUDGEMENT_SPLIT
+optics_module,US,io_517110,517110,Wired telecommunications carriers,JUDGEMENT_SPLIT
+optics_module,US,io_517210,517210,Wireless telecommunications carriers (except satellite),JUDGEMENT_SPLIT
+optics_module,US,io_517a00,517A00,"Satellite, telecommunications resellers, and all other telecommunications",JUDGEMENT_SPLIT
+optics_module,JP,io_663210,663210,,IO_SHARED_OTHER
+optics_module,JP,io_611101,611101,,IO_SHARED_OTHER
+optics_module,JP,io_681100,681100,,IO_SHARED_OTHER
+optics_module,JP,io_593101,593101,,IO_SHARED_OTHER
+optics_module,NL,io_g,G,,IO_SHARED_OTHER
+optics_module,NL,io_j62_63,J62_63,,IO_SHARED_OTHER
+optics_module,NL,io_f,F,,IO_SHARED_OTHER
+optics_module,NL,io_j61,J61,,IO_SHARED_OTHER
+optics_module,NL,io_n,N,,IO_SHARED_OTHER
+optics_module,NL,io_m,M,,IO_SHARED_OTHER
+optics_module,NL,io_q,Q,,IO_SHARED_OTHER
+optics_module,NL,io_o,O,,IO_SHARED_OTHER
+optics_module,NL,io_k,K,,IO_SHARED_OTHER
+optics_module,NL,io_j58t60,J58T60,,IO_SHARED_OTHER
+optics_module,KR,io_m,M,,IO_SHARED_OTHER
+optics_module,KR,io_j62_63,J62_63,,IO_SHARED_OTHER
+optics_module,KR,io_g,G,,IO_SHARED_OTHER
+optics_module,KR,io_s,S,,IO_SHARED_OTHER
+optics_module,KR,io_f,F,,IO_SHARED_OTHER
+optics_module,KR,io_q,Q,,IO_SHARED_OTHER
+optics_module,KR,io_j61,J61,,IO_SHARED_OTHER
+optics_module,KR,io_n,N,,IO_SHARED_OTHER
+optics_module,KR,io_o,O,,IO_SHARED_OTHER
+optics_module,KR,io_j58t60,J58T60,,IO_SHARED_OTHER
+optics_module,TW,io_f,F,,IO_SHARED_OTHER
+optics_module,TW,io_g,G,,IO_SHARED_OTHER
+optics_module,TW,io_j62_63,J62_63,,IO_SHARED_OTHER
+optics_module,TW,io_m,M,,IO_SHARED_OTHER
+tool_parts,JP,io_593101,593101,,IO_OWN_ROW
+turbine_parts,US,io_562000,562000,Waste management and remediation services,IO_SHARED_OTHER
+turbine_parts,US,io_s00203,S00203,Other state and local government enterprises,IO_SHARED_OTHER
+turbine_parts,US,io_s00500,S00500,Federal general government (defense),IO_SHARED_OTHER
+turbine_parts,US,io_561700,561700,Services to buildings and dwellings,IO_SHARED_OTHER
+turbine_parts,US,io_518200,518200,"Data processing, hosting, and related services",IO_SHARED_OTHER
+turbine_parts,JP,io_663210,663210,,IO_SHARED_OTHER
+turbine_parts,JP,io_411202,411202,,IO_SHARED_OTHER
+turbine_parts,JP,io_411201,411201,,IO_SHARED_OTHER
+turbine_parts,JP,io_593101,593101,,IO_OWN_ROW
+turbine_parts,NL,io_m,M,,IO_SHARED_OTHER
+turbine_parts,NL,io_o,O,,IO_SHARED_OTHER
+turbine_parts,NL,io_j62_63,J62_63,,IO_SHARED_OTHER
+turbine_parts,KR,io_m,M,,IO_SHARED_OTHER
+turbine_parts,KR,io_j62_63,J62_63,,IO_SHARED_OTHER
+turbine_parts,TW,io_j62_63,J62_63,,IO_SHARED_OTHER
+vacuum_pumps,JP,io_663210,663210,,IO_SHARED_OTHER
+vacuum_pumps,JP,io_669909,669909,,IO_SHARED_OTHER
+vacuum_pumps,JP,io_593101,593101,,IO_OWN_ROW
+vacuum_pumps,NL,io_f,F,,IO_SHARED_OTHER
+vacuum_pumps,NL,io_g,G,,IO_SHARED_OTHER
+vacuum_pumps,NL,io_j61,J61,,IO_SHARED_OTHER
+vacuum_pumps,NL,io_i,I,,IO_SHARED_OTHER
+vacuum_pumps,NL,io_j62_63,J62_63,,IO_SHARED_OTHER
+vacuum_pumps,KR,io_f,F,,IO_SHARED_OTHER
+vacuum_pumps,KR,io_i,I,,IO_SHARED_OTHER
+vacuum_pumps,KR,io_j62_63,J62_63,,IO_SHARED_OTHER
+vacuum_pumps,TW,io_f,F,,IO_SHARED_OTHER
+vacuum_pumps,TW,io_i,I,,IO_SHARED_OTHER
+vacuum_pumps,TW,io_j62_63,J62_63,,IO_SHARED_OTHER

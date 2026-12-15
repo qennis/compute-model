@@ -1,0 +1,16 @@
+{
+ "packet_id": "7f6c26367d5ad13176ea",
+ "packet_sha": "7f6c26367d5ad13176ea",
+ "status": "accepted",
+ "grade": "C",
+ "primary": false,
+ "independence_key": "Center for Technology & Statecraft (Brown & Khan), DUV Immersion Lithography report, Appendix E fab-allocation Monte Carlo (2026Q1)",
+ "mapping_expr": "",
+ "mapped_low": 0.45,
+ "mapped_high": 0.45,
+ "source_title": "DUV Immersion Lithography: The Foundation of the US AI Advantage (Center for Technology & Statecraft; Brown & Khan), Appendix E and Appendix F 'AI Allocation'",
+ "source_date": "2026-09-26",
+ "better_original": "",
+ "notes": "Quote exact; inputs 44, 5, 6 (advanced DRAM: NXT:1980i, 2050i, 2100i medians) and 57, 10 (advanced logic NXT:1980i, 2050i medians) are in the quote, as of 2026Q1 (Appendix E stockpile through 2026Q1). Formula (44+5+6)/(44+5+6+57+10) = 55/122 = 0.451 -> 0.45 checked. Definition (configs/toy.yaml china.hbm_share; model/china.py kept()/yield_map): fleet.logic.ai_hbm_share is the share of the AI subfleet's scanners on the HBM curve (CXMT), the rest on the logic curve. Since the model gives the AI fabs a single ai_use_share, the AI subfleet's CXMT share equals the AI-fab immersion fleet's CXMT share, so a fab-level split fits. Mismatches: numerator is all CTS 'advanced DRAM' (44 NXT:1980i medians vs CXMT's own 33: also SwaySure, JHICC etc.), denominator adds CTS's wider advanced logic (Hua Hong, other Shanghai/Beijing/provincial pools) - a wider set on both sides than the model's; ratio of summed component medians, not CTS's joint central (CTS gives none for this ratio); the 2/4/6 unallocated NXT:2050i split evenly by CTS's assumption. Identity mapping. Grade C: the source (B quality) does not state this ratio; it is the extractor's arithmetic over medians with a fab-set choice. Same document as packets d99501b4 and 5798b788: one source for independence. Packet 5798b788 is the closer fit to the model's named fab set.",
+ "matched_independent_copy": false
+}

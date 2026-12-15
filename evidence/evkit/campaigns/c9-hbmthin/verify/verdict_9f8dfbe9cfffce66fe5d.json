@@ -1,0 +1,17 @@
+{
+ "packet_id": "9f8dfbe9cfffce66fe5d",
+ "packet_sha": "9f8dfbe9cfffce66fe5d",
+ "status": "rejected",
+ "grade": "B",
+ "primary": false,
+ "independence_key": "SemiAnalysis newsletter 'Huawei Ascend Production Ramp' 8 Sep 2025 (Patel, AJ, Xie)",
+ "mapping_expr": "x",
+ "mapped_low": null,
+ "mapped_high": 0.06,
+ "matched_independent_copy": false,
+ "source_title": "Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck",
+ "source_date": "2025-09-08",
+ "better_original": "",
+ "kind": "upper_bound",
+ "notes": "Quote found exact in the served capture (section 'CXMT Production Forecast'); the elided text between the two sentences is one line on yields and capacity conversion and does not change the meaning. 'Next year' in a post dated 8 Sep 2025 is 2026, so as_of 2026 is right (the gate's year flag is settled); the '1,175k in 2025' in the same sentence is the source's own slip for 'this year'. Arithmetic holds: 300,000 / 5e6 = 0.06 (250,000 / 5e6 = 0.05); 'over 5 million' makes it an upper bound on SemiAnalysis's 2026 ratio. Definition fit fails as a bound on hbm.headroom. In model/china.py (_groups, _chain_output) each HBM group's t=0 capacity is headroom x hbm.headroom x conv.cap0 x (d y_L h / y_H), i.e. hbm.headroom x cap0 x d x y_L chips' worth, against the logic chain's cap0 x d x y_L: the domestic HBM chain's chip-equivalent throughput at 2027Q1 over the AI logic chain's need, imported/stockpiled HBM excluded (memory_tiers). Differences, all biasing the model's quantity ABOVE the record's ratio: (1) date: a 2026 annual forecast while CXMT's HBM allocation is ramping steeply (the companion Epoch packet relays SemiAnalysis's 5k wpm end-2025 to 30k end-2026 to 55k end-2027), so the 2027Q1 run rate of the numerator is plausibly 2x or more the 2026 average; (2) denominator: 'all leading edge logic die capacity' is broader than the model's AI logic chain (it includes non-AI leading-edge use of SMIC capacity and, in this article's framing of die banks, stockpiled TSMC dies), so the model's denominator is smaller; (3) a forecast of output under yields still improving, not capacity. Because each difference raises the model quantity relative to the 2026 ratio, 0.06 does not bound hbm.headroom from above, and no unit-factor mapping turns it into a bound of either side or a point. Rejected for definition fit (date and denominator), not for the number. Grade B: named analyst firm with partly stated method (paid post, free section). Disclosure: while reading model code via grep I saw one line of docs/ASSUMPTION_REGISTER.md that states hbm.headroom's current range; this verdict rests only on the source and the definition above."
+}

@@ -1,0 +1,118 @@
+## 1. Dies per wafer (CTS formula, 294 mm usable diameter)
+  910B/910C compute die                665.6 mm2  DPW   76.7
+  950 compute die (Epoch ~400)         400.0 mm2  DPW  137.1
+  950 die (upper, 430)                 430.0 mm2  DPW  126.4
+  Kirin 9020/9030 (137)                137.0 mm2  DPW  439.7
+
+## 2. D0 implied by the reported yields on the 665.6 mm2 die (the reports do not define 'yield')
+  Y = 0.20 : Poisson 0.242  Murphy 0.286  NegBin(a=2) 0.371
+  Y = 0.30 : Poisson 0.181  Murphy 0.204  NegBin(a=2) 0.248
+  Y = 0.40 : Poisson 0.138  Murphy 0.150  NegBin(a=2) 0.175
+  Y = 0.50 : Poisson 0.104  Murphy 0.111  NegBin(a=2) 0.124
+  Epoch illustration: Kirin 137 mm2 at 70% -> Poisson D0 0.260; its 800 mm2 yield 0.125 (Epoch: 12%)
+
+## 3. Die yield and good dies per wafer, by die and D0
+  910B 665.6: DPW 77
+    Poisson      Y  D0=0.06: 0.67 D0=0.10: 0.51 D0=0.15: 0.37 D0=0.20: 0.26 D0=0.25: 0.19 D0=0.30: 0.14 D0=0.40: 0.07
+                 GDW         51.4          39.4          28.3          20.3          14.5          10.4           5.4
+    Murphy       Y  D0=0.06: 0.68 D0=0.10: 0.53 D0=0.15: 0.40 D0=0.20: 0.31 D0=0.25: 0.24 D0=0.30: 0.19 D0=0.40: 0.12
+                 GDW         52.1          40.9          30.7          23.4          18.2          14.4           9.4
+    NegBin(a=2)  Y  D0=0.06: 0.69 D0=0.10: 0.56 D0=0.15: 0.44 D0=0.20: 0.36 D0=0.25: 0.30 D0=0.30: 0.25 D0=0.40: 0.18
+                 GDW         53.3          43.2          34.1          27.6          22.8          19.2          14.1
+  950 400: DPW 137
+    Poisson      Y  D0=0.06: 0.79 D0=0.10: 0.67 D0=0.15: 0.55 D0=0.20: 0.45 D0=0.25: 0.37 D0=0.30: 0.30 D0=0.40: 0.20
+                 GDW        107.8          91.9          75.2          61.6          50.4          41.3          27.7
+    Murphy       Y  D0=0.06: 0.79 D0=0.10: 0.68 D0=0.15: 0.57 D0=0.20: 0.47 D0=0.25: 0.40 D0=0.30: 0.34 D0=0.40: 0.25
+                 GDW        108.3          93.1          77.5          64.9          54.8          46.5          34.1
+    NegBin(a=2)  Y  D0=0.06: 0.80 D0=0.10: 0.69 D0=0.15: 0.59 D0=0.20: 0.51 D0=0.25: 0.44 D0=0.30: 0.39 D0=0.40: 0.31
+                 GDW        109.3          95.2          81.1          69.9          60.9          53.5          42.3
+  950 430: DPW 126
+    Poisson      Y  D0=0.06: 0.77 D0=0.10: 0.65 D0=0.15: 0.52 D0=0.20: 0.42 D0=0.25: 0.34 D0=0.30: 0.28 D0=0.40: 0.18
+                 GDW         97.6          82.2          66.3          53.5          43.1          34.8          22.6
+    Murphy       Y  D0=0.06: 0.78 D0=0.10: 0.66 D0=0.15: 0.54 D0=0.20: 0.45 D0=0.25: 0.38 D0=0.30: 0.32 D0=0.40: 0.23
+                 GDW         98.2          83.5          68.6          56.9          47.5          39.9          28.8
+    NegBin(a=2)  Y  D0=0.06: 0.78 D0=0.10: 0.68 D0=0.15: 0.57 D0=0.20: 0.49 D0=0.25: 0.42 D0=0.30: 0.37 D0=0.40: 0.29
+                 GDW         99.1          85.6          72.3          61.8          53.5          46.7          36.5
+
+## 4. Packages a year from Ascend wafer starts (2 compute dies a package)
+  Columns: wafer starts/month; D0; yield model; packaging yield -> packages/year (M)
+  910C (2 x 665.6)           7000 wpm  D0 0.10:   1.24 -  1.72 M packages/yr
+  910C (2 x 665.6)           7000 wpm  D0 0.20:   0.64 -  1.10 M packages/yr
+  910C (2 x 665.6)           7000 wpm  D0 0.30:   0.33 -  0.77 M packages/yr
+  910C (2 x 665.6)           7000 wpm  D0 0.40:   0.17 -  0.56 M packages/yr
+  910C (2 x 665.6)          13000 wpm  D0 0.10:   2.31 -  3.20 M packages/yr
+  910C (2 x 665.6)          13000 wpm  D0 0.20:   1.18 -  2.05 M packages/yr
+  910C (2 x 665.6)          13000 wpm  D0 0.30:   0.61 -  1.42 M packages/yr
+  910C (2 x 665.6)          13000 wpm  D0 0.40:   0.31 -  1.05 M packages/yr
+  910C (2 x 665.6)          18000 wpm  D0 0.10:   3.19 -  4.43 M packages/yr
+  910C (2 x 665.6)          18000 wpm  D0 0.20:   1.64 -  2.84 M packages/yr
+  910C (2 x 665.6)          18000 wpm  D0 0.30:   0.84 -  1.97 M packages/yr
+  910C (2 x 665.6)          18000 wpm  D0 0.40:   0.43 -  1.45 M packages/yr
+  910C (2 x 665.6)          20000 wpm  D0 0.10:   3.55 -  4.92 M packages/yr
+  910C (2 x 665.6)          20000 wpm  D0 0.20:   1.82 -  3.15 M packages/yr
+  910C (2 x 665.6)          20000 wpm  D0 0.30:   0.94 -  2.19 M packages/yr
+  910C (2 x 665.6)          20000 wpm  D0 0.40:   0.48 -  1.61 M packages/yr
+  950 (2 x 400)              7000 wpm  D0 0.10:   2.89 -  3.80 M packages/yr
+  950 (2 x 400)              7000 wpm  D0 0.20:   1.94 -  2.79 M packages/yr
+  950 (2 x 400)              7000 wpm  D0 0.30:   1.30 -  2.14 M packages/yr
+  950 (2 x 400)              7000 wpm  D0 0.40:   0.87 -  1.69 M packages/yr
+  950 (2 x 400)             13000 wpm  D0 0.10:   5.37 -  7.05 M packages/yr
+  950 (2 x 400)             13000 wpm  D0 0.20:   3.60 -  5.18 M packages/yr
+  950 (2 x 400)             13000 wpm  D0 0.30:   2.42 -  3.97 M packages/yr
+  950 (2 x 400)             13000 wpm  D0 0.40:   1.62 -  3.13 M packages/yr
+  950 (2 x 400)             18000 wpm  D0 0.10:   7.44 -  9.77 M packages/yr
+  950 (2 x 400)             18000 wpm  D0 0.20:   4.99 -  7.17 M packages/yr
+  950 (2 x 400)             18000 wpm  D0 0.30:   3.34 -  5.49 M packages/yr
+  950 (2 x 400)             18000 wpm  D0 0.40:   2.24 -  4.34 M packages/yr
+  950 (2 x 400)             20000 wpm  D0 0.10:   8.27 - 10.85 M packages/yr
+  950 (2 x 400)             20000 wpm  D0 0.20:   5.54 -  7.97 M packages/yr
+  950 (2 x 400)             20000 wpm  D0 0.30:   3.72 -  6.10 M packages/yr
+  950 (2 x 400)             20000 wpm  D0 0.40:   2.49 -  4.82 M packages/yr
+  950 (2 x 430)              7000 wpm  D0 0.10:   2.59 -  3.42 M packages/yr
+  950 (2 x 430)              7000 wpm  D0 0.20:   1.68 -  2.47 M packages/yr
+  950 (2 x 430)              7000 wpm  D0 0.30:   1.10 -  1.86 M packages/yr
+  950 (2 x 430)              7000 wpm  D0 0.40:   0.71 -  1.46 M packages/yr
+  950 (2 x 430)             13000 wpm  D0 0.10:   4.81 -  6.34 M packages/yr
+  950 (2 x 430)             13000 wpm  D0 0.20:   3.13 -  4.58 M packages/yr
+  950 (2 x 430)             13000 wpm  D0 0.30:   2.04 -  3.46 M packages/yr
+  950 (2 x 430)             13000 wpm  D0 0.40:   1.32 -  2.71 M packages/yr
+  950 (2 x 430)             18000 wpm  D0 0.10:   6.66 -  8.78 M packages/yr
+  950 (2 x 430)             18000 wpm  D0 0.20:   4.33 -  6.34 M packages/yr
+  950 (2 x 430)             18000 wpm  D0 0.30:   2.82 -  4.79 M packages/yr
+  950 (2 x 430)             18000 wpm  D0 0.40:   1.83 -  3.75 M packages/yr
+  950 (2 x 430)             20000 wpm  D0 0.10:   7.40 -  9.76 M packages/yr
+  950 (2 x 430)             20000 wpm  D0 0.20:   4.81 -  7.05 M packages/yr
+  950 (2 x 430)             20000 wpm  D0 0.30:   3.13 -  5.32 M packages/yr
+  950 (2 x 430)             20000 wpm  D0 0.40:   2.04 -  4.16 M packages/yr
+
+## 5. Wafer starts a month needed for the model's 2027Q1 Huawei output
+  low     0.30 M H100e/q (Huawei 0.24) at 0.50 H100e/pkg: 0.48 M pkg/q = 1.92 M/yr pace
+      950 (2x400) D0 0.10:   3.5 -   4.6 k wafer starts/month
+      950 (2x400) D0 0.20:   4.8 -   6.9 k wafer starts/month
+      950 (2x400) D0 0.30:   6.3 -  10.3 k wafer starts/month
+      950 (2x400) D0 0.40:   8.0 -  15.4 k wafer starts/month
+  low     0.30 M H100e/q (Huawei 0.24) at 0.60 H100e/pkg: 0.40 M pkg/q = 1.60 M/yr pace
+      950 (2x400) D0 0.10:   2.9 -   3.9 k wafer starts/month
+      950 (2x400) D0 0.20:   4.0 -   5.8 k wafer starts/month
+      950 (2x400) D0 0.30:   5.2 -   8.6 k wafer starts/month
+      950 (2x400) D0 0.40:   6.6 -  12.8 k wafer starts/month
+  central 0.36 M H100e/q (Huawei 0.29) at 0.50 H100e/pkg: 0.58 M pkg/q = 2.32 M/yr pace
+      950 (2x400) D0 0.10:   4.3 -   5.6 k wafer starts/month
+      950 (2x400) D0 0.20:   5.8 -   8.4 k wafer starts/month
+      950 (2x400) D0 0.30:   7.6 -  12.5 k wafer starts/month
+      950 (2x400) D0 0.40:   9.6 -  18.6 k wafer starts/month
+  central 0.36 M H100e/q (Huawei 0.29) at 0.60 H100e/pkg: 0.48 M pkg/q = 1.93 M/yr pace
+      950 (2x400) D0 0.10:   3.6 -   4.7 k wafer starts/month
+      950 (2x400) D0 0.20:   4.9 -   7.0 k wafer starts/month
+      950 (2x400) D0 0.30:   6.3 -  10.4 k wafer starts/month
+      950 (2x400) D0 0.40:   8.0 -  15.5 k wafer starts/month
+  high    0.50 M H100e/q (Huawei 0.42) at 0.50 H100e/pkg: 0.84 M pkg/q = 3.36 M/yr pace
+      950 (2x400) D0 0.10:   6.2 -   8.1 k wafer starts/month
+      950 (2x400) D0 0.20:   8.4 -  12.1 k wafer starts/month
+      950 (2x400) D0 0.30:  11.0 -  18.1 k wafer starts/month
+      950 (2x400) D0 0.40:  13.9 -  27.0 k wafer starts/month
+  high    0.50 M H100e/q (Huawei 0.42) at 0.60 H100e/pkg: 0.70 M pkg/q = 2.80 M/yr pace
+      950 (2x400) D0 0.10:   5.2 -   6.8 k wafer starts/month
+      950 (2x400) D0 0.20:   7.0 -  10.1 k wafer starts/month
+      950 (2x400) D0 0.30:   9.2 -  15.1 k wafer starts/month
+      950 (2x400) D0 0.40:  11.6 -  22.5 k wafer starts/month

@@ -1,0 +1,1085 @@
+
+
+
+
+<!DOCTYPE html>
+<html>
+  <head>
+    
+    
+
+      
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+        <meta name="robots" content="NONE,NOARCHIVE" />
+      
+
+      <title>REST API | LDA.gov</title>
+
+      
+    
+        
+          <link rel="stylesheet" type="text/css" href="/static/rest_framework/css/bootstrap.min.css"/>
+          <link rel="stylesheet" type="text/css" href="/static/rest_framework/css/bootstrap-tweaks.css"/>
+        
+
+        <link rel="stylesheet" type="text/css" href="/static/rest_framework/css/prettify.css"/>
+        <link rel="stylesheet" type="text/css" href="/static/rest_framework/css/default.css"/>
+        <style>pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.highlight .hll { background-color: #ffffcc }
+.highlight { background: #f8f8f8; }
+.highlight .c { color: #008800; font-style: italic } /* Comment */
+.highlight .err { border: 1px solid #FF0000 } /* Error */
+.highlight .k { color: #AA22FF; font-weight: bold } /* Keyword */
+.highlight .o { color: #666666 } /* Operator */
+.highlight .ch { color: #008800; font-style: italic } /* Comment.Hashbang */
+.highlight .cm { color: #008800; font-style: italic } /* Comment.Multiline */
+.highlight .cp { color: #008800 } /* Comment.Preproc */
+.highlight .cpf { color: #008800; font-style: italic } /* Comment.PreprocFile */
+.highlight .c1 { color: #008800; font-style: italic } /* Comment.Single */
+.highlight .cs { color: #008800; font-weight: bold } /* Comment.Special */
+.highlight .gd { color: #A00000 } /* Generic.Deleted */
+.highlight .ge { font-style: italic } /* Generic.Emph */
+.highlight .gr { color: #FF0000 } /* Generic.Error */
+.highlight .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+.highlight .gi { color: #00A000 } /* Generic.Inserted */
+.highlight .go { color: #888888 } /* Generic.Output */
+.highlight .gp { color: #000080; font-weight: bold } /* Generic.Prompt */
+.highlight .gs { font-weight: bold } /* Generic.Strong */
+.highlight .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+.highlight .gt { color: #0044DD } /* Generic.Traceback */
+.highlight .kc { color: #AA22FF; font-weight: bold } /* Keyword.Constant */
+.highlight .kd { color: #AA22FF; font-weight: bold } /* Keyword.Declaration */
+.highlight .kn { color: #AA22FF; font-weight: bold } /* Keyword.Namespace */
+.highlight .kp { color: #AA22FF } /* Keyword.Pseudo */
+.highlight .kr { color: #AA22FF; font-weight: bold } /* Keyword.Reserved */
+.highlight .kt { color: #00BB00; font-weight: bold } /* Keyword.Type */
+.highlight .m { color: #666666 } /* Literal.Number */
+.highlight .s { color: #BB4444 } /* Literal.String */
+.highlight .na { color: #BB4444 } /* Name.Attribute */
+.highlight .nb { color: #AA22FF } /* Name.Builtin */
+.highlight .nc { color: #0000FF } /* Name.Class */
+.highlight .no { color: #880000 } /* Name.Constant */
+.highlight .nd { color: #AA22FF } /* Name.Decorator */
+.highlight .ni { color: #999999; font-weight: bold } /* Name.Entity */
+.highlight .ne { color: #D2413A; font-weight: bold } /* Name.Exception */
+.highlight .nf { color: #00A000 } /* Name.Function */
+.highlight .nl { color: #A0A000 } /* Name.Label */
+.highlight .nn { color: #0000FF; font-weight: bold } /* Name.Namespace */
+.highlight .nt { color: #008000; font-weight: bold } /* Name.Tag */
+.highlight .nv { color: #B8860B } /* Name.Variable */
+.highlight .ow { color: #AA22FF; font-weight: bold } /* Operator.Word */
+.highlight .w { color: #bbbbbb } /* Text.Whitespace */
+.highlight .mb { color: #666666 } /* Literal.Number.Bin */
+.highlight .mf { color: #666666 } /* Literal.Number.Float */
+.highlight .mh { color: #666666 } /* Literal.Number.Hex */
+.highlight .mi { color: #666666 } /* Literal.Number.Integer */
+.highlight .mo { color: #666666 } /* Literal.Number.Oct */
+.highlight .sa { color: #BB4444 } /* Literal.String.Affix */
+.highlight .sb { color: #BB4444 } /* Literal.String.Backtick */
+.highlight .sc { color: #BB4444 } /* Literal.String.Char */
+.highlight .dl { color: #BB4444 } /* Literal.String.Delimiter */
+.highlight .sd { color: #BB4444; font-style: italic } /* Literal.String.Doc */
+.highlight .s2 { color: #BB4444 } /* Literal.String.Double */
+.highlight .se { color: #BB6622; font-weight: bold } /* Literal.String.Escape */
+.highlight .sh { color: #BB4444 } /* Literal.String.Heredoc */
+.highlight .si { color: #BB6688; font-weight: bold } /* Literal.String.Interpol */
+.highlight .sx { color: #008000 } /* Literal.String.Other */
+.highlight .sr { color: #BB6688 } /* Literal.String.Regex */
+.highlight .s1 { color: #BB4444 } /* Literal.String.Single */
+.highlight .ss { color: #B8860B } /* Literal.String.Symbol */
+.highlight .bp { color: #AA22FF } /* Name.Builtin.Pseudo */
+.highlight .fm { color: #00A000 } /* Name.Function.Magic */
+.highlight .vc { color: #B8860B } /* Name.Variable.Class */
+.highlight .vg { color: #B8860B } /* Name.Variable.Global */
+.highlight .vi { color: #B8860B } /* Name.Variable.Instance */
+.highlight .vm { color: #B8860B } /* Name.Variable.Magic */
+.highlight .il { color: #666666 } /* Literal.Number.Integer.Long */</style>
+      
+    <style type="text/css">
+        body {
+            background: none;
+        }
+        body a {
+            color: #014B85;
+        }
+        body a:hover {
+            color: #002039;
+        }
+        .navbar {
+            border-top-color: #024B84;
+            background: #024B84;
+        }
+        .navbar-inverse .navbar-brand {
+            color: #fff;
+        }
+    </style>
+
+
+    
+    <!-- Fav and touch icons -->
+    <link rel="apple-touch-icon" sizes="144x144"    href="/static/shared/images/touch-icon-144.png">
+    <link rel="apple-touch-icon" sizes="114x114"    href="/static/shared/images/touch-icon-114.png">
+    <link rel="apple-touch-icon" sizes="72x72"      href="/static/shared/images/touch-icon-72.png">
+    <link rel="apple-touch-icon"                    href="/static/shared/images/touch-icon-57.png">
+    <link rel="shortcut icon"    type="image/x-icon" href="/static/shared/images/favicon.ico">
+
+  </head>
+
+  
+  <body class="">
+
+    <div class="wrapper">
+      
+        <div class="navbar navbar-static-top navbar-inverse"
+             role="navigation" aria-label="navbar">
+          <div class="container">
+            <span>
+              
+<span>
+    <a class='navbar-brand' rel="nofollow" href="/api/">        
+        <span class="navbar-brand-type">
+            LDA.gov REST API <span class="version">1</span>
+        </span>
+     </a>
+</span>
+
+            </span>
+            <ul class="nav navbar-nav pull-right">
+              
+                
+                  
+                
+              
+            </ul>
+          </div>
+        </div>
+      
+
+      <div class="container">
+        
+          <ul class="breadcrumb">
+            
+              
+                <li><a href="/api/v1/">Api Root</a></li>
+              
+            
+              
+                <li><a href="/api/v1/filings/">Filing List</a></li>
+              
+            
+              
+                <li class="active"><a href="/api/v1/filings/4c672149-926c-4ee7-8577-ce569ca8113b/">Filing Instance</a></li>
+              
+            
+          </ul>
+        
+
+        <!-- Content -->
+        <div id="content" role="main" aria-label="content">
+          
+
+          <div class="region"  aria-label="request form">
+          
+
+          
+            <form id="get-form" class="pull-right">
+              <fieldset>
+                
+                  <div class="btn-group format-selection">
+                    <a class="btn btn-primary js-tooltip" href="/api/v1/filings/4c672149-926c-4ee7-8577-ce569ca8113b/" rel="nofollow" title="Make a GET request on the Filing Instance resource">GET</a>
+
+                    <button class="btn btn-primary dropdown-toggle js-tooltip" data-toggle="dropdown" title="Specify a format for the GET request">
+                      <span class="caret"></span>
+                    </button>
+                    <ul class="dropdown-menu">
+                      
+                        <li>
+                          <a class="js-tooltip format-option" href="/api/v1/filings/4c672149-926c-4ee7-8577-ce569ca8113b/?format=json" rel="nofollow" title="Make a GET request on the Filing Instance resource with the format set to `json`">json</a>
+                        </li>
+                      
+                        <li>
+                          <a class="js-tooltip format-option" href="/api/v1/filings/4c672149-926c-4ee7-8577-ce569ca8113b/?format=api" rel="nofollow" title="Make a GET request on the Filing Instance resource with the format set to `api`">api</a>
+                        </li>
+                      
+                    </ul>
+                  </div>
+                
+              </fieldset>
+            </form>
+          
+
+          
+
+          
+
+          
+
+          
+
+          
+          </div>
+
+            <div class="content-main" role="main"  aria-label="main content">
+              <div class="page-header">
+                <h1>Filing Instance</h1>
+              </div>
+              <div class="pull-left">
+                
+              </div>
+
+              
+
+              <div class="request-info" aria-label="request info">
+                <pre class="prettyprint"><b>GET</b> /api/v1/filings/4c672149-926c-4ee7-8577-ce569ca8113b/</pre>
+              </div>
+
+              <div class="response-info" aria-label="response info">
+                <pre class="prettyprint"><span class="meta nocode"><b>HTTP 200 OK</b>
+<b>Allow:</b> <span class="lit">GET</span>
+<b>Content-Type:</b> <span class="lit">application/json</span>
+<b>Vary:</b> <span class="lit">Accept</span>
+
+</span>{
+    &quot;url&quot;: &quot;<a href="https://lda.gov/api/v1/filings/4c672149-926c-4ee7-8577-ce569ca8113b/" rel="nofollow">https://lda.gov/api/v1/filings/4c672149-926c-4ee7-8577-ce569ca8113b/</a>&quot;,
+    &quot;filing_uuid&quot;: &quot;4c672149-926c-4ee7-8577-ce569ca8113b&quot;,
+    &quot;filing_type&quot;: &quot;Q2&quot;,
+    &quot;filing_type_display&quot;: &quot;2nd Quarter - Report&quot;,
+    &quot;filing_year&quot;: 2026,
+    &quot;filing_period&quot;: &quot;second_quarter&quot;,
+    &quot;filing_period_display&quot;: &quot;2nd Quarter (Apr 1 - June 30)&quot;,
+    &quot;filing_document_url&quot;: &quot;<a href="https://lda.gov/filings/public/filing/4c672149-926c-4ee7-8577-ce569ca8113b/print/" rel="nofollow">https://lda.gov/filings/public/filing/4c672149-926c-4ee7-8577-ce569ca8113b/print/</a>&quot;,
+    &quot;filing_document_content_type&quot;: &quot;text/html&quot;,
+    &quot;income&quot;: null,
+    &quot;expenses&quot;: &quot;460000.00&quot;,
+    &quot;expenses_method&quot;: &quot;C&quot;,
+    &quot;expenses_method_display&quot;: &quot;C&quot;,
+    &quot;posted_by_name&quot;: &quot;David Isaacs&quot;,
+    &quot;dt_posted&quot;: &quot;2026-07-17T11:56:51-04:00&quot;,
+    &quot;termination_date&quot;: null,
+    &quot;registrant_country&quot;: &quot;United States of America&quot;,
+    &quot;registrant_ppb_country&quot;: null,
+    &quot;registrant_address_1&quot;: &quot;1101 K Street, NW&quot;,
+    &quot;registrant_address_2&quot;: &quot;Suite 450&quot;,
+    &quot;registrant_different_address&quot;: false,
+    &quot;registrant_city&quot;: &quot;Washington&quot;,
+    &quot;registrant_state&quot;: &quot;DC&quot;,
+    &quot;registrant_zip&quot;: &quot;20005&quot;,
+    &quot;registrant&quot;: {
+        &quot;id&quot;: 34821,
+        &quot;url&quot;: &quot;<a href="https://lda.gov/api/v1/registrants/34821/" rel="nofollow">https://lda.gov/api/v1/registrants/34821/</a>&quot;,
+        &quot;house_registrant_id&quot;: 31040,
+        &quot;name&quot;: &quot;SEMICONDUCTOR INDUSTRY ASSOCIATION&quot;,
+        &quot;description&quot;: null,
+        &quot;address_1&quot;: &quot;1101 K Street NW&quot;,
+        &quot;address_2&quot;: &quot;Suite 450&quot;,
+        &quot;address_3&quot;: null,
+        &quot;address_4&quot;: null,
+        &quot;city&quot;: &quot;Washington&quot;,
+        &quot;state&quot;: &quot;DC&quot;,
+        &quot;state_display&quot;: &quot;District of Columbia&quot;,
+        &quot;zip&quot;: &quot;20005&quot;,
+        &quot;country&quot;: &quot;US&quot;,
+        &quot;country_display&quot;: &quot;United States of America&quot;,
+        &quot;ppb_country&quot;: &quot;US&quot;,
+        &quot;ppb_country_display&quot;: &quot;United States of America&quot;,
+        &quot;contact_name&quot;: &quot;DAVID ISAACS&quot;,
+        &quot;contact_telephone&quot;: &quot;+1 202-446-1700&quot;,
+        &quot;dt_updated&quot;: &quot;2026-07-09T15:59:43.510071-04:00&quot;
+    },
+    &quot;client&quot;: {
+        &quot;id&quot;: 143063,
+        &quot;url&quot;: &quot;<a href="https://lda.gov/api/v1/clients/143063/" rel="nofollow">https://lda.gov/api/v1/clients/143063/</a>&quot;,
+        &quot;client_id&quot;: 12,
+        &quot;name&quot;: &quot;SEMICONDUCTOR INDUSTRY ASSOCIATION&quot;,
+        &quot;general_description&quot;: null,
+        &quot;client_government_entity&quot;: false,
+        &quot;client_self_select&quot;: true,
+        &quot;state&quot;: &quot;DC&quot;,
+        &quot;state_display&quot;: &quot;District of Columbia&quot;,
+        &quot;country&quot;: &quot;US&quot;,
+        &quot;country_display&quot;: &quot;United States of America&quot;,
+        &quot;ppb_state&quot;: &quot;DC&quot;,
+        &quot;ppb_state_display&quot;: &quot;District of Columbia&quot;,
+        &quot;ppb_country&quot;: &quot;US&quot;,
+        &quot;ppb_country_display&quot;: &quot;United States of America&quot;,
+        &quot;effective_date&quot;: &quot;2007-08-14&quot;
+    },
+    &quot;lobbying_activities&quot;: [
+        {
+            &quot;general_issue_code&quot;: &quot;BUD&quot;,
+            &quot;general_issue_code_display&quot;: &quot;Budget/Appropriations&quot;,
+            &quot;description&quot;: &quot;Federal expenditures on semiconductor R&amp;D, semiconductor manufacturing incentives, basic research and education (Appropriations for Dept of Commerce, NSF, NIST, DARPA, Dept of Defense, Dept of Energy), as authorized by CHIPS &amp; Science Act (P.L. 117-167).&quot;,
+            &quot;foreign_entity_issues&quot;: &quot;&quot;,
+            &quot;lobbyists&quot;: [
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 54612,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;DAVID&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;ISAACS&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 140756,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;MOLLY&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;O&#x27;LEARY&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 153383,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;JAMES&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;REDSTONE&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: &quot;Professional Staff Member, House Committee on Appropriations&quot;,
+                    &quot;new&quot;: false
+                }
+            ],
+            &quot;government_entities&quot;: [
+                {
+                    &quot;id&quot;: 25,
+                    &quot;name&quot;: &quot;Defense, Dept of (DOD)&quot;
+                },
+                {
+                    &quot;id&quot;: 33,
+                    &quot;name&quot;: &quot;Energy, Dept of&quot;
+                },
+                {
+                    &quot;id&quot;: 11,
+                    &quot;name&quot;: &quot;Executive Office of the President (EOP)&quot;
+                },
+                {
+                    &quot;id&quot;: 2,
+                    &quot;name&quot;: &quot;HOUSE OF REPRESENTATIVES&quot;
+                },
+                {
+                    &quot;id&quot;: 219,
+                    &quot;name&quot;: &quot;Natl Institute of Standards &amp; Technology (NIST)&quot;
+                },
+                {
+                    &quot;id&quot;: 76,
+                    &quot;name&quot;: &quot;Natl Science Foundation (NSF)&quot;
+                },
+                {
+                    &quot;id&quot;: 1,
+                    &quot;name&quot;: &quot;SENATE&quot;
+                }
+            ]
+        },
+        {
+            &quot;general_issue_code&quot;: &quot;IMM&quot;,
+            &quot;general_issue_code_display&quot;: &quot;Immigration&quot;,
+            &quot;description&quot;: &quot;Visa Policy &amp; Procedures, Visas for Highly Skilled Immigrants &amp; Foreign Graduates of U.S. Universities; Executive action on high skilled immigration. Issues related to expanding and increasing employment-based immigration for high-skilled workers in STEM; Policy issues related to increasing efficiency and flexibility of employment-based immigration programs.&quot;,
+            &quot;foreign_entity_issues&quot;: &quot;&quot;,
+            &quot;lobbyists&quot;: [
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 54612,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;DAVID&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;ISAACS&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 140756,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;MOLLY&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;O&#x27;LEARY&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 153383,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;JAMES&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;REDSTONE&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: &quot;Professional Staff Member, House Committee on Appropriations&quot;,
+                    &quot;new&quot;: false
+                }
+            ],
+            &quot;government_entities&quot;: [
+                {
+                    &quot;id&quot;: 11,
+                    &quot;name&quot;: &quot;Executive Office of the President (EOP)&quot;
+                },
+                {
+                    &quot;id&quot;: 201,
+                    &quot;name&quot;: &quot;Homeland Security, Dept of (DHS)&quot;
+                },
+                {
+                    &quot;id&quot;: 2,
+                    &quot;name&quot;: &quot;HOUSE OF REPRESENTATIVES&quot;
+                },
+                {
+                    &quot;id&quot;: 1,
+                    &quot;name&quot;: &quot;SENATE&quot;
+                }
+            ]
+        },
+        {
+            &quot;general_issue_code&quot;: &quot;TRD&quot;,
+            &quot;general_issue_code_display&quot;: &quot;Trade (domestic/foreign)&quot;,
+            &quot;description&quot;: &quot;Export Control Reform Act (P.L. 115-232) implementation, potential controls on emerging and foundational technologies, matters related to Commerce Department Entity list and export licenses, issues related to increasing demand and market access for U.S. manufactured semiconductors, strengthening trusted semiconductor supply chains, issues related to countering unfair trade practices and barriers, ongoing trade investigations concerning semiconductors (Section 232 and 301 investigations), and issues related to sectoral tariffs.&quot;,
+            &quot;foreign_entity_issues&quot;: &quot;&quot;,
+            &quot;lobbyists&quot;: [
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 54612,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;DAVID&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;ISAACS&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 140756,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;MOLLY&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;O&#x27;LEARY&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 153383,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;JAMES&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;REDSTONE&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: &quot;Professional Staff Member, House Committee on Appropriations&quot;,
+                    &quot;new&quot;: false
+                }
+            ],
+            &quot;government_entities&quot;: [
+                {
+                    &quot;id&quot;: 24,
+                    &quot;name&quot;: &quot;Commerce, Dept of (DOC)&quot;
+                },
+                {
+                    &quot;id&quot;: 25,
+                    &quot;name&quot;: &quot;Defense, Dept of (DOD)&quot;
+                },
+                {
+                    &quot;id&quot;: 11,
+                    &quot;name&quot;: &quot;Executive Office of the President (EOP)&quot;
+                },
+                {
+                    &quot;id&quot;: 2,
+                    &quot;name&quot;: &quot;HOUSE OF REPRESENTATIVES&quot;
+                },
+                {
+                    &quot;id&quot;: 198,
+                    &quot;name&quot;: &quot;Natl Economic Council (NEC)&quot;
+                },
+                {
+                    &quot;id&quot;: 16,
+                    &quot;name&quot;: &quot;Natl Security Council (NSC)&quot;
+                },
+                {
+                    &quot;id&quot;: 1,
+                    &quot;name&quot;: &quot;SENATE&quot;
+                },
+                {
+                    &quot;id&quot;: 39,
+                    &quot;name&quot;: &quot;State, Dept of (DOS)&quot;
+                },
+                {
+                    &quot;id&quot;: 41,
+                    &quot;name&quot;: &quot;Treasury, Dept of&quot;
+                },
+                {
+                    &quot;id&quot;: 184,
+                    &quot;name&quot;: &quot;U.S. Customs &amp; Border Protection&quot;
+                },
+                {
+                    &quot;id&quot;: 22,
+                    &quot;name&quot;: &quot;U.S. Trade Representative (USTR)&quot;
+                },
+                {
+                    &quot;id&quot;: 12,
+                    &quot;name&quot;: &quot;White House Office&quot;
+                }
+            ]
+        },
+        {
+            &quot;general_issue_code&quot;: &quot;DEF&quot;,
+            &quot;general_issue_code_display&quot;: &quot;Defense&quot;,
+            &quot;description&quot;: &quot;Export control reform initiatives, cybersecurity, industrial base policy, National Semiconductor Technology Center, DARPA Microelectronics Commons, Trusted and Assured Microelectronics Program, and certain DOD appropriations; issues related to U.S national security and semiconductor supply chain resiliency; implementation of the CHIPS and Science Act of 2022 (PL 117-167). Policy matters related to the Export Administration Regulations (EAR) controls on advanced computing integrated circuits (ICs), computer commodities that contain such ICs, certain semiconductor manufacturing items, the illicit diversion of semiconductors, and related legislative policy matters, including: the Chip Security Act (H.R. 3447/S. 1705), the CHIP Equip Act (H.R. 6207/S.3301), AI OVERWATCH Act (H.R. 6875/S.4456), SAFE Chips Act (S. 3374), MATCH Act (H.R. 8170), STRIDE Act (H.R. 6058), Interagency Coordination in Export Controls Act (H.R. 8036), (H.R. 6996), Export Controls Enforcement Act (H.R. 4505), BIS Licensing Efficiency Act (H.R. 8289), Semiconductor Controls Effectiveness Act (H.R. 8287), BIS STRENGTH Act (H.R. 7003), Chip EQUIP Act (H.R. 6207/S. 3301), and related amendments proposed to the National Defense Authorization Act for Fiscal Year 2027 (H.R. 8800/S. 4784).&quot;,
+            &quot;foreign_entity_issues&quot;: &quot;&quot;,
+            &quot;lobbyists&quot;: [
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 54612,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;DAVID&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;ISAACS&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 140756,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;MOLLY&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;O&#x27;LEARY&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 153383,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;JAMES&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;REDSTONE&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: &quot;Professional Staff Member, House Committee on Appropriations&quot;,
+                    &quot;new&quot;: false
+                }
+            ],
+            &quot;government_entities&quot;: [
+                {
+                    &quot;id&quot;: 24,
+                    &quot;name&quot;: &quot;Commerce, Dept of (DOC)&quot;
+                },
+                {
+                    &quot;id&quot;: 25,
+                    &quot;name&quot;: &quot;Defense, Dept of (DOD)&quot;
+                },
+                {
+                    &quot;id&quot;: 11,
+                    &quot;name&quot;: &quot;Executive Office of the President (EOP)&quot;
+                },
+                {
+                    &quot;id&quot;: 201,
+                    &quot;name&quot;: &quot;Homeland Security, Dept of (DHS)&quot;
+                },
+                {
+                    &quot;id&quot;: 2,
+                    &quot;name&quot;: &quot;HOUSE OF REPRESENTATIVES&quot;
+                },
+                {
+                    &quot;id&quot;: 16,
+                    &quot;name&quot;: &quot;Natl Security Council (NSC)&quot;
+                },
+                {
+                    &quot;id&quot;: 1,
+                    &quot;name&quot;: &quot;SENATE&quot;
+                },
+                {
+                    &quot;id&quot;: 39,
+                    &quot;name&quot;: &quot;State, Dept of (DOS)&quot;
+                },
+                {
+                    &quot;id&quot;: 41,
+                    &quot;name&quot;: &quot;Treasury, Dept of&quot;
+                },
+                {
+                    &quot;id&quot;: 12,
+                    &quot;name&quot;: &quot;White House Office&quot;
+                }
+            ]
+        },
+        {
+            &quot;general_issue_code&quot;: &quot;ENV&quot;,
+            &quot;general_issue_code_display&quot;: &quot;Environment/Superfund&quot;,
+            &quot;description&quot;: &quot;PFAS legislative and regulatory policy. Permitting reform, including streamlining of NEPA processes (SPEED Act - H.R 4776). Reforms to the Toxic Substances Control Act (TSCA) draft bills in House and Senate. HFC application specific allowances and Technology Transfer Rule (TTR) under the AIM Act (P.L.116-260).&quot;,
+            &quot;foreign_entity_issues&quot;: &quot;&quot;,
+            &quot;lobbyists&quot;: [
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 54612,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;DAVID&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;ISAACS&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 140756,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;MOLLY&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;O&#x27;LEARY&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 153383,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;JAMES&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;REDSTONE&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: &quot;Professional Staff Member, House Committee on Appropriations&quot;,
+                    &quot;new&quot;: false
+                }
+            ],
+            &quot;government_entities&quot;: [
+                {
+                    &quot;id&quot;: 148,
+                    &quot;name&quot;: &quot;Bureau of Land Management (BLM)&quot;
+                },
+                {
+                    &quot;id&quot;: 49,
+                    &quot;name&quot;: &quot;Environmental Protection Agency (EPA)&quot;
+                },
+                {
+                    &quot;id&quot;: 11,
+                    &quot;name&quot;: &quot;Executive Office of the President (EOP)&quot;
+                },
+                {
+                    &quot;id&quot;: 65,
+                    &quot;name&quot;: &quot;General Services Administration (GSA)&quot;
+                },
+                {
+                    &quot;id&quot;: 2,
+                    &quot;name&quot;: &quot;HOUSE OF REPRESENTATIVES&quot;
+                },
+                {
+                    &quot;id&quot;: 1,
+                    &quot;name&quot;: &quot;SENATE&quot;
+                },
+                {
+                    &quot;id&quot;: 12,
+                    &quot;name&quot;: &quot;White House Office&quot;
+                }
+            ]
+        },
+        {
+            &quot;general_issue_code&quot;: &quot;SCI&quot;,
+            &quot;general_issue_code_display&quot;: &quot;Science/Technology&quot;,
+            &quot;description&quot;: &quot;Science Research Funding, NIST Funding, Funding for Regional Technology and Innovation Hubs, NSF funding, research and funding related to Trusted and Assured Microelectronics, STEM Education and research Initiatives as authorized by CHIPS &amp; Science Act (P.L. 117-167).&quot;,
+            &quot;foreign_entity_issues&quot;: &quot;&quot;,
+            &quot;lobbyists&quot;: [
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 54612,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;DAVID&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;ISAACS&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 140756,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;MOLLY&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;O&#x27;LEARY&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 153383,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;JAMES&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;REDSTONE&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: &quot;Professional Staff Member, House Committee on Appropriations&quot;,
+                    &quot;new&quot;: false
+                }
+            ],
+            &quot;government_entities&quot;: [
+                {
+                    &quot;id&quot;: 116,
+                    &quot;name&quot;: &quot;Defense Advanced Research Projects Agency (DARPA)&quot;
+                },
+                {
+                    &quot;id&quot;: 25,
+                    &quot;name&quot;: &quot;Defense, Dept of (DOD)&quot;
+                },
+                {
+                    &quot;id&quot;: 33,
+                    &quot;name&quot;: &quot;Energy, Dept of&quot;
+                },
+                {
+                    &quot;id&quot;: 11,
+                    &quot;name&quot;: &quot;Executive Office of the President (EOP)&quot;
+                },
+                {
+                    &quot;id&quot;: 2,
+                    &quot;name&quot;: &quot;HOUSE OF REPRESENTATIVES&quot;
+                },
+                {
+                    &quot;id&quot;: 219,
+                    &quot;name&quot;: &quot;Natl Institute of Standards &amp; Technology (NIST)&quot;
+                },
+                {
+                    &quot;id&quot;: 76,
+                    &quot;name&quot;: &quot;Natl Science Foundation (NSF)&quot;
+                },
+                {
+                    &quot;id&quot;: 21,
+                    &quot;name&quot;: &quot;Office of Science &amp; Technology Policy (OSTP)&quot;
+                },
+                {
+                    &quot;id&quot;: 1,
+                    &quot;name&quot;: &quot;SENATE&quot;
+                }
+            ]
+        },
+        {
+            &quot;general_issue_code&quot;: &quot;TEC&quot;,
+            &quot;general_issue_code_display&quot;: &quot;Telecommunications&quot;,
+            &quot;description&quot;: &quot;Implementation and funding of the CHIPS and Science Act of 2022 (P.L. 117-167). Chip EQUIP Act (H.R. 6207/S. 3301). Matters relating to the AI Action Plan and AI Export Promotion Plan.&quot;,
+            &quot;foreign_entity_issues&quot;: &quot;&quot;,
+            &quot;lobbyists&quot;: [
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 54612,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;DAVID&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;ISAACS&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 140756,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;MOLLY&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;O&#x27;LEARY&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 153383,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;JAMES&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;REDSTONE&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: &quot;Professional Staff Member, House Committee on Appropriations&quot;,
+                    &quot;new&quot;: false
+                }
+            ],
+            &quot;government_entities&quot;: [
+                {
+                    &quot;id&quot;: 24,
+                    &quot;name&quot;: &quot;Commerce, Dept of (DOC)&quot;
+                },
+                {
+                    &quot;id&quot;: 2,
+                    &quot;name&quot;: &quot;HOUSE OF REPRESENTATIVES&quot;
+                },
+                {
+                    &quot;id&quot;: 1,
+                    &quot;name&quot;: &quot;SENATE&quot;
+                }
+            ]
+        },
+        {
+            &quot;general_issue_code&quot;: &quot;TAX&quot;,
+            &quot;general_issue_code_display&quot;: &quot;Taxation/Internal Revenue Code&quot;,
+            &quot;description&quot;: &quot;Policy issues related to the extension of the advanced manufacturing investment credit (IRC section 48D) and direct payment of the credit; tax policy issues related to incentivizing semiconductor manufacturing, research and development, and design activities. All sections of the United States-Taiwan Expedited Double-Tax Relief Act (S. 199 and H.R. 33), Semiconductor Technology Advancement and Research (STAR) Act (H.R. 802), SEMI Investment Act (H.R. 6055 /S. 1642), and BASIC Act (H.R. 3204).&quot;,
+            &quot;foreign_entity_issues&quot;: &quot;&quot;,
+            &quot;lobbyists&quot;: [
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 54612,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;DAVID&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;ISAACS&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 140756,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;MOLLY&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;O&#x27;LEARY&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 153383,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;JAMES&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;REDSTONE&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: &quot;Professional Staff Member, House Committee on Appropriations&quot;,
+                    &quot;new&quot;: false
+                }
+            ],
+            &quot;government_entities&quot;: [
+                {
+                    &quot;id&quot;: 2,
+                    &quot;name&quot;: &quot;HOUSE OF REPRESENTATIVES&quot;
+                },
+                {
+                    &quot;id&quot;: 1,
+                    &quot;name&quot;: &quot;SENATE&quot;
+                }
+            ]
+        },
+        {
+            &quot;general_issue_code&quot;: &quot;LBR&quot;,
+            &quot;general_issue_code_display&quot;: &quot;Labor Issues/Antitrust/Workplace&quot;,
+            &quot;description&quot;: &quot;Technical education and work-based learning opportunities, including for veterans, opportunity and affordability in STEM and innovation, and increased funding for apprenticeship programs. Funding for workforce development as authorized by the CHIPS &amp; Science Act (P.L. 117-167), Reauthorization of the Workforce Innovation and Opportunity Act (WIOA) including the Modernizing Access to Talents, Credentials, and Hiring (MATCH) Act (H.R. 8183), and Perkins Career and Technical Education Act, efforts related to the establishment of workforce development programs associated with the CHIPS and Science Act (P.L. 117-167) and implemented by NSF and the Dept. of Commerce.&quot;,
+            &quot;foreign_entity_issues&quot;: &quot;&quot;,
+            &quot;lobbyists&quot;: [
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 54612,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;DAVID&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;ISAACS&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 140756,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;MOLLY&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;O&#x27;LEARY&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: null,
+                    &quot;new&quot;: false
+                },
+                {
+                    &quot;lobbyist&quot;: {
+                        &quot;id&quot;: 153383,
+                        &quot;prefix&quot;: null,
+                        &quot;prefix_display&quot;: null,
+                        &quot;first_name&quot;: &quot;JAMES&quot;,
+                        &quot;nickname&quot;: null,
+                        &quot;middle_name&quot;: null,
+                        &quot;last_name&quot;: &quot;REDSTONE&quot;,
+                        &quot;suffix&quot;: null,
+                        &quot;suffix_display&quot;: null
+                    },
+                    &quot;covered_position&quot;: &quot;Professional Staff Member, House Committee on Appropriations&quot;,
+                    &quot;new&quot;: false
+                }
+            ],
+            &quot;government_entities&quot;: [
+                {
+                    &quot;id&quot;: 24,
+                    &quot;name&quot;: &quot;Commerce, Dept of (DOC)&quot;
+                },
+                {
+                    &quot;id&quot;: 2,
+                    &quot;name&quot;: &quot;HOUSE OF REPRESENTATIVES&quot;
+                },
+                {
+                    &quot;id&quot;: 38,
+                    &quot;name&quot;: &quot;Labor, Dept of (DOL)&quot;
+                },
+                {
+                    &quot;id&quot;: 76,
+                    &quot;name&quot;: &quot;Natl Science Foundation (NSF)&quot;
+                },
+                {
+                    &quot;id&quot;: 1,
+                    &quot;name&quot;: &quot;SENATE&quot;
+                },
+                {
+                    &quot;id&quot;: 12,
+                    &quot;name&quot;: &quot;White House Office&quot;
+                }
+            ]
+        }
+    ],
+    &quot;conviction_disclosures&quot;: [],
+    &quot;foreign_entities&quot;: [],
+    &quot;affiliated_organizations&quot;: []
+}</pre>
+              </div>
+            </div>
+
+            
+              
+
+              
+            
+          
+        </div><!-- /.content -->
+      </div><!-- /.container -->
+    </div><!-- ./wrapper -->
+
+    
+
+    
+      <script type="application/json" id="drf_csrf">
+        {
+          "csrfHeaderName": "X-CSRFTOKEN",
+          "csrfToken": "nLtOnWJBLkbdX6m0NvFKJJ0gvAS1Vy7MmUKfcz1LiSZogioxKl3nebMnUX5YTtUK"
+        }
+      </script>
+      <script src="/static/rest_framework/js/jquery-3.7.1.min.js"></script>
+      <script src="/static/rest_framework/js/ajax-form.js"></script>
+      <script src="/static/rest_framework/js/csrf.js"></script>
+      <script src="/static/rest_framework/js/bootstrap.min.js"></script>
+      <script src="/static/rest_framework/js/prettify-min.js"></script>
+      <script src="/static/rest_framework/js/default.js"></script>
+      <script src="/static/rest_framework/js/load-ajax-form.js"></script>
+    
+
+  </body>
+  
+</html>

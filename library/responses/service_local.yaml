@@ -1,0 +1,11 @@
+# D-RS-A3-05: the OEMs' locally hired field staff keep servicing after a lag (model.service_local: service.local_cover is
+# added to the Chinese service cover after service.local_lag_q). Today: the variant / p6robust spec `service_local` (lithowar's
+# Aishengna cell sloc_* on main). Lane E1 (48724fb): the flag reaches the fade only through the recal share, so it moves little
+# (-0.20 mo at 16q as is); its re-derived rows are E1's, not this entry's.
+id: service_local
+kind: response
+label: "Local service: the OEMs' China staff keep servicing after a lag"
+status: example
+sources: [service.local_cover, service.local_lag_q]
+hits: {}
+model_flags: {service_local: true}

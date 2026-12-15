@@ -1,0 +1,167 @@
+[project]
+name = "match-model"
+version = "0.7.0"
+description = "MATCH Act compute-gap model: Monte Carlo model of China's AI-compute delay under S. 4281, with its evidence database, derivations, pipeline and validation"
+requires-python = "==3.12.*"
+# The model's own dependencies, pinned to the versions the canonical runs were made with (.venv at commit 7ff820b),
+# so that the canonical results reproduce bit for bit. Transitive pins are in [tool.uv] constraint-dependencies.
+dependencies = [
+    "numpy==2.1.3",
+    "pandas==2.2.3",
+    "scipy==1.18.1",
+    "matplotlib==3.9.2",
+    "PyYAML==6.0.2",
+    "SALib==1.5.1",
+    "numba==0.61.2",
+]
+
+[project.scripts]
+# the evidence kit's command (pipeline/evkit; docs/evkit/README.md)
+evkit = "pipeline.evkit.cli:main"
+
+[build-system]
+# packaged (editable) only so that the `evkit` command is installed; the model and the pipeline still run from the checkout
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["pipeline*"]
+
+[dependency-groups]
+# Evidence database, raw layer, derivations, pipeline, validation and report.
+pipeline = [
+    "duckdb",
+    "pyarrow",
+    "pandera",
+    "pydantic",
+    "pint",
+    "requests",
+    "warcio",
+    "beautifulsoup4",
+    "lxml",
+    "pypdf",
+    "pdfminer.six",
+    "rapidfuzz",
+    "scikit-learn",
+    "snakemake",
+    "tabulate",
+    "trafilatura>=2.3.1",
+    "pymupdf>=2.0",
+    "xlrd==2.0.2",
+    "playwright>=1.64.0",
+]
+report = [
+    "quarto-cli",
+    "jupyter-client",
+    "nbclient",
+    "nbformat",
+    "ipykernel",
+]
+dev = [
+    "pytest==8.3.3",
+    "hypothesis",
+    "ruff",
+    "mypy",
+    "types-PyYAML",
+    "types-requests",
+    "pytest-xdist>=3.8.0",
+]
+
+[tool.uv]
+package = true
+default-groups = ["pipeline", "report", "dev"]
+# Transitive dependencies of the model, pinned to the canonical environment.
+constraint-dependencies = [
+    "contourpy==1.4.0",
+    "cycler==0.12.1",
+    "dill==0.4.1",
+    "fonttools==4.66.1",
+    "iniconfig==2.3.1",
+    "kiwisolver==1.5.1",
+    "multiprocess==0.70.19",
+    "packaging==26.3",
+    "pillow==12.3.0",
+    "pluggy==1.6.0",
+    "pyparsing==3.3.3",
+    "python-dateutil==2.9.0.post0",
+    "pytz==2026.5",
+    "six==1.17.0",
+    "tzdata==2026.5",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: long-running tests (full replication, large ensembles)",
+    "snapshot: regression snapshot tests on canonical outputs",
+]
+
+[tool.ruff]
+line-length = 160
+target-version = "py312"
+extend-exclude = ["archive", "research", "trade_data", "runs", "raw", "pair1_china_tool_parts", "pair2_china_litho_materials", "pair3_us_grid_power", "pair4_us_minerals_components",
+    # Archived run scripts: kept exactly as they ran (D-RS-RELCLEAN-01c).
+    "evidence/provenance",
+    # Hash-pinned: exact bytes are recorded as a pin or run provenance (D-RS-RELCLEAN-01a/b); never reformat.
+    "econ/west_econ/pool_firms.py",
+    "econ/west_econ/waterfall_firms.py",
+    "econ/west_econ/waterfall_v2.py",
+    "pipeline/validation/voi.py",
+    "pipeline/validation/evppi.py",
+    "pipeline/retal/__init__.py",
+    "pipeline/retal/backtest.py",
+    "pipeline/retal/build_backtest_spec.py",
+    "pipeline/retal/build_backtest_spec_v2.py",
+    "pipeline/retal/build_c1_rows.py",
+    "pipeline/retal/build_d336_rows.py",
+    "pipeline/retal/build_dc_rows.py",
+    "pipeline/retal/build_kint.py",
+    "pipeline/retal/decomp.py",
+    "pipeline/retal/devparams.py",
+    "pipeline/retal/dollar.py",
+    "pipeline/retal/draws.py",
+    "pipeline/retal/magnets.py",
+    "pipeline/retal/params.py",
+    "pipeline/retal/stockout.py",
+    "pipeline/retal/toolrev.py",
+    "pipeline/retal/value.py",
+    "pipeline/retal/variance.py",
+    "evidence/provenance/hillclimb/rederive/C12M/c12_runner.py",
+    "evidence/provenance/hillclimb/rederive/C12M/c2b_runner.py",
+    "evidence/provenance/hillclimb/rederive/C12M/c2_decomp.py",
+    "evidence/provenance/hillclimb/rederive/C12M/owner_runner.py",
+    "evidence/provenance/hillclimb/rederive/C12M/domw_runner.py",
+    "evidence/provenance/hillclimb/rederive/C12M/neon_replay.py",
+    "evidence/provenance/hillclimb/rederive/DTP/dtp_runner.py",
+    "evidence/provenance/hillclimb/rederive/LU/lu_runner.py",
+    "evidence/provenance/hillclimb/rederive/RENTF/rn04_runner.py",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+# The model's idiom (kept, per the reorganisation's rule to read like the surrounding code): long lines, named lambdas, several
+# statements on a line in compact table-building code, and zip over sequences of equal length by construction.
+ignore = [
+    "E501", "E731", "E702", "B905",
+    # D-RS-RELCLEAN-02d (RCB-04): classes kept as written, not auto-fixed (a rewrite would only move code, and import order is never
+    # auto-fixed: scripts set sys.path before their imports).
+    "I001",  # import blocks are grouped by hand (project modules beside the code that needs them)
+    "E402",  # deliberate late imports: after a sys.path insert, a guard, or a constant the imported module reads
+    "E741",  # short names (l, O) in table-building code, read in a monospace font
+    "B007",  # loop names kept to document the tuple being unpacked
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B023", "E741"]
+# D-RS-RELCLEAN-02d: an unused local that documents a value read from a table (removing it would hide what the row holds)
+"pipeline/derivations/apply_rederive.py" = ["F841"]
+"pipeline/restructure/semip_checks.py" = ["F841"]
+"pipeline/restructure/semip_mirror.py" = ["F841"]
+"pipeline/restructure/stg_round5.py" = ["F841"]
+"pipeline/restructure/ti_ingest.py" = ["F841"]
+"tests/test_verify_pass.py" = ["F841"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+files = ["model", "pipeline", "library", "draws", "grid"]

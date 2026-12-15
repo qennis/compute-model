@@ -1,0 +1,43 @@
+{
+ "parameter": "west.optics_module.reroute_lag_q,west.optics_module.reroute_q,west.ai_board.reroute_lag_q,west.ai_board.reroute_q,west.electronics.reroute_lag_q,west.electronics.reroute_q,west.hf.reroute_lag_q,west.hf.reroute_q,west.tungsten.reroute_lag_q,west.tungsten.reroute_q,west.wf6.reroute_lag_q,west.wf6.reroute_q,west.neon.reroute_lag_q,west.neon.reroute_q,west.inp.reroute_lag_q,west.inp.reroute_q",
+ "current": {
+  "west.<j>.reroute_lag_q": "no row (new): rerouting applies in full from the cut's first quarter (lag 0); unit quarters",
+  "west.<j>.reroute_q": "no row (new): ramp 0 quarters (instant); the analogue west.fabtool.reroute_q is 1 | 2 | 6 quarters (a line from 0 to 1, no lag)"
+ },
+ "narrows_if": "A dated monthly or quarterly customs series (US Census by origin, Japan e-Stat, Eurostat Comext, China GACC by destination) or a peer-reviewed / official study that dates (a) the first month third-country flows of the restricted Chinese goods rose after a dated restriction (lag) and (b) the month they levelled off (ramp), for gallium/germanium 2023-25, rare-earth magnets Apr 2025, Section 301 goods 2018-19 (electronics, PCBs, components), yttria 2025-26; a CBP/Commerce anti-circumvention finding that dates the start of transshipped flows. Two or more such episodes for one input class with lags and ramps inside a narrow band narrow that class's range. No point margins: these are new rows, graded by judgement.",
+ "widens_if": "Records that rerouting took more than 6 quarters to appear or to level off (e.g. trade diversion through Vietnam/Mexico building over 2-4 years), or that it appeared within the first month (a lag of 0, as the model now has), or that it never levelled off before enforcement closed it; records that the observed 'rerouting' was in fact licence approvals or substitution (which would mean no rerouting episode measures the clock).",
+ "queries": [
+  "corpus: transship",
+  "corpus: rerout",
+  "corpus: third countr",
+  "corpus: (gallium|germanium).{0,80}(Belgium|Germany|Canada|third)",
+  "corpus: (magnet|rare earth).{0,80}(May|June|July) 2025",
+  "corpus: circumvent.{0,80}(Vietnam|Malaysia|Thailand|Mexico)",
+  "data: gallium|germanium",
+  "data: magnet|8505",
+  "data: yttri",
+  "web: trade diversion timing Section 301 tariffs Vietnam imports months after tariffs",
+  "web: Fajgelbaum Khandelwal trade war reallocation Vietnam bystander countries",
+  "web: Freund Mattoo Mulabdic Ruta US-China decoupling rise of third countries",
+  "web: Alfaro Chor great reallocation supply chains",
+  "web: CBP EAPA transshipment determination China Vietnam Malaysia evasion",
+  "web: Commerce anti-circumvention determination Chinese components assembled Vietnam Malaysia Thailand Cambodia",
+  "web: gallium germanium China export controls Belgium Germany US imports third countries 2024",
+  "web: China gallium germanium smuggling transshipment third countries Reuters 2025",
+  "web: rare earth magnet exports May 2025 fell recovered June July licences",
+  "web: China rare earth magnets exports to US by month 2025",
+  "web: China rare earth transshipment third countries 2025 magnets smuggling",
+  "web: neon supply 2022 Ukraine re-sourcing months chipmakers",
+  "web: Japan Korea hydrogen fluoride export controls 2019 Korea imports Taiwan China months",
+  "web: Korea hydrogen fluoride imports Japan 2019 2020 fell China Taiwan rerouting",
+  "web: tungsten China export controls February 2025 imports third countries",
+  "web: antimony China export ban transshipment Thailand Mexico 2025",
+  "web: printed circuit boards Section 301 imports shift Taiwan Thailand Vietnam timing",
+  "web: indium phosphide China export controls indium imports 2025",
+  "web: optical transceiver modules Thailand production shift Chinese makers tariffs",
+  "openalex: trade diversion US-China tariffs third countries timing",
+  "openalex: export controls rerouting third countries critical minerals"
+ ],
+ "source_classes": ["customs data (US Census by origin, Japan e-Stat, China GACC by destination, Korea KITA/KCS, Eurostat Comext) incl. the project's own trade_data/out and raw/trade pulls", "peer-reviewed and working papers on 2018-19 trade diversion (Fajgelbaum et al., Freund et al., Alfaro and Chor)", "US CBP EAPA determinations and Commerce anti-circumvention findings (federal register)", "official and government reports (USGS MCS, Korea MOTIE)", "news and analyst reporting (Reuters, Bloomberg, Nikkei, FT, Fastmarkets, Project Blue) dating rerouted flows", "project corpus and prior research tables"],
+ "stop_rule": "stop after 12 consecutive queries with no new source, or 45 queries"
+}

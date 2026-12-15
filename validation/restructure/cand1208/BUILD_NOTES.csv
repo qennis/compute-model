@@ -1,0 +1,23 @@
+section,item,value,source
+build,run,"grid-20261208-f247787f on integration f247787f (branch restructure/cand1208, outputs a8421223); grid.freeze from a clean gate worktree; seeds 1-5 x 2,000; --jobs 2; 323,783 rows; GRID.csv sha256 95ae0f71e57970c4...",GRID_MANIFEST.json
+build,status,"CANONICAL: registered 8 Dec (D-RS-CAND-05); Quinn: ""refreeze to current / full model / short plain text ok""","Quinn via main, note 230"
+build,run id,"rebuilt at the same commit as grid-20261208-f247787f because grid-20261207r-f247787f broke grid_docs' run-id format (grid-YYYYMMDD-xxxxxxxx); every grid file byte-identical once the run id is masked; the manifest differs only in build time, command path, dates and timings; the re-derivation and waterfall (value checks, run on the 20261207r build) carry over",RUNID_EQUIVALENCE.csv
+headline,relative q16,p50 7.651 (5-95%: 2.256 to 14.937); mean 7.935; share > 1 month 0.990,GRID.csv; REDERIVE_HEADLINE.csv
+headline,relative q28,p50 18.553 (7.267 to 33.270),GRID.csv
+headline,relative q8,p50 0.757 (-0.276 to 3.846),GRID.csv
+headline,china q16 / q28,7.816 (2.494 to 15.082) / 18.710 (7.557 to 33.395),GRID.csv
+headline,vs 42e3ce37 (cand1207),"paired delta q16 median -0.006 (p05 -0.83, p95 +0.49), q28 +0.186 (-0.80 to +1.07); shift in medians -0.076 / +0.255 (7.727 -> 7.651; 18.298 -> 18.553)",WATERFALL_CAND1207R.csv
+headline,movers,"0b E undo (six sales rows to CTS a38): paired q16 0.000 / q28 0.000, shift in medians +0.009 / +0.038; 0a fade_form reach: paired q16 -0.015 / q28 +0.173, shift -0.084 / +0.217; correctness lanes (papers2b, INT-39 storefix, vrmerge, pinfix, floortrace fix (1), requote, testfix): exactly 0 in every cell and draw",WATERFALL_CAND1207R.csv
+check,independent re-derivation,PASS (Fable): 135 of 135 cells re-derived from regenerated draws with independent quantile code; max diff 1.8e-15; manifest headline table 33 of 33,REDERIVE_HEADLINE.csv
+check,waterfall end points,S0 reproduces the cand1207 GRID (3.6e-15); S3 reproduces this GRID (8.9e-16); S0-S2 agree with the earlier waterfall_0b0a (6 s.f.),WATERFALL_CAND1207R.csv
+check,generate / plan,"7475/7475 reproduce, parameter-table version 830cb6901174; plan check 406 deviations, 0 problems",
+check,candidate suite (cand-merge3 fc7f3d54),"1 failed (test_evidence legacy_row: raw/filings sparse, allowed) / 2948 passed / 604 skipped / 6 xfailed","lead, 7 Dec 19:04"
+named states,"fade states (separate, never blended)","q16 p50: coupling-O 7.976, both none 8.000, both all 5.425, parts_dry 11.729 (headline 7.651); paired deltas +0.206, +0.226, -1.826, +3.493",NAMED_STATES.csv
+named states,US-site / remote migration,"q16 p50: m=0 7.651 (= headline), m=0.25 7.365 (paired -0.179), m=0.5 7.135, m=0.64 (CTS-implied) 7.003",NAMED_STATES.csv
+text-only,three re-quotes (main 17:30: no quote that drops a negation ships),"RMGR-007 -> RMGR-007-rq1 (whole 73-word span, negation and speaker labels kept); Q7-C-029 -> -rq2 and Q3-I-060 -> -rq2 (fragments in source order); no value, grade or status change; Fable PASS FB-RQ-01..12",D-RS-RQ-01/01a; validation/restructure/requote/
+limit,historical chain steps (FB-PIN-04),chain7/8/8b historical steps now run under fade_form reach and the new sales rows; 0a and 0b are not named chain steps; they are attributed by this build's waterfall; the release drops the old chains,main 17:55; D-RS-INT-38b
+limit,test_qv bars (release cleanup),FB-TF-31..34: the two model-rule exceptions are slightly wider than the code (used at ~0 steps); FB-TF-42: bar C bounds the stock from below only,main 17:55
+held,not in the build,VERELIDE (D-RS-VE-01) post-freeze 2 after a Fable check of 01a; EVK32-Q7-A-041 waits for it; EUNDO-2 and the power-form switch post-freeze 2,main 17:30; note 230
+registration,not done,no push; main untouched,note 230
+tests,full suite on the build tree,"2 failed (test_evidence legacy_row; test_grid_figures docs_hook: both in cand1207's allowed set) / 2946 passed / 605 skipped / 6 xfailed (-n 5, 25.6 min), in a full (non-sparse) checkout at f247787f with this build's grid files; generate --check 7475 at 830cb6901174","lead, 8 Dec 02:52"
+registration,backup bundle,<offload volume>/backup/rb10_cand1208.bundle (git bundle --all; verified; 2853616782 bytes) sha256 acb0601d711579a4e8d8f62ecc7b6f98964e4f4fffa8aa5c13d8be6eee894f7d; heads include restructure/cand1208 bf8f054b and restructure/integration f247787f,"lead, 8 Dec 02:55"

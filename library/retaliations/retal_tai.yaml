@@ -1,0 +1,34 @@
+# The targeted cut on the AI build-out (the TAI case, D-HC-70; months text TAI in configs/toy.yaml phase6.retaliation, D310; its chips-layer inputs via the tai_chips channel, D-RS-FILL237-02a):
+# optics, server boards, chip and fab materials, power and grid gear, and the toolmakers' inputs, each at retal.TAI.depth, case TAI
+# (model.west_v4_by_case reads each channel's TAI entry), no cascade. Key for key the config's TAI text (D-RS-FILL237-02;
+# tests/test_fill237_tai.py). The grid runs it alone and with ndaa_fy27_final (grid.build EXTRA_PAIRS).
+id: retal_tai
+kind: retaliation
+label: "targeted cut on the AI build-out (TAI: optics, boards, fab materials)"
+status: example
+sources: [D-RS-FILL237-02, D-HC-70, D310]
+field_sources:
+  hits.west.cascade: D310
+hits:
+  west:
+    case: TAI
+    optics_module: retal.TAI.depth
+    optics_parts: retal.TAI.depth
+    inp: retal.TAI.depth
+    gallium: retal.TAI.depth
+    germanium: retal.TAI.depth
+    dy_magnet: retal.TAI.depth
+    nd_magnet: retal.TAI.depth
+    ai_board: retal.TAI.depth
+    electronics: retal.TAI.depth
+    transformer: retal.TAI.depth
+    switchgear: retal.TAI.depth
+    hvcable: retal.TAI.depth
+    genset: retal.TAI.depth
+    gtpart: retal.TAI.depth
+    yttrium: retal.TAI.depth
+    chiller: retal.TAI.depth
+    battery: retal.TAI.depth
+    hf: retal.TAI.depth
+    tungsten: retal.TAI.depth
+    cascade: 0

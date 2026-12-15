@@ -1,0 +1,663 @@
+
+<!-- include file = "companyinfo_inc.asp" -->
+
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>Revenue of RMB19.3 billion, Net Profit Surged by 273%: Victory Giant Technology Launches Hong Kong IPO</title>
+<meta charset="utf-8" />
+<meta name="keywords" content="acn newswire" />
+<meta name="description" content="On April 13, Victory Giant Technology launched its Hong Kong IPO, with joint sponsors including JPMorgan Chase, CITIC Securities International, and GF Securities. " />
+<link href="https://www.acnnewswire.com/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://www.acnnewswire.com/css/css.css" rel="stylesheet">
+<script language="javascript" type="text/javascript" src="https://www.acnnewswire.com/scripts/jcn.js"></script>
+<script type="text/javascript" src="https://www.acnnewswire.com/jquery/jquery-latest.min.js"></script>
+<script type="text/javascript" src="https://www.acnnewswire.com/jquery/jquery.fancybox.pack.js?v=2.1.5"></script>
+<link rel="stylesheet" type="text/css" href="https://www.acnnewswire.com/jquery/jquery.fancybox.css?v=2.1.5" media="screen">
+<script type="text/javascript">
+
+var weekdaystxt=["Sun", "Mon", "Tues", "Wed", "Thurs", "Fri", "Sat"]
+
+function showLocalTime(container, servermode, offsetMinutes, displayversion){
+if (!document.getElementById || !document.getElementById(container)) return
+this.container=document.getElementById(container)
+this.displayversion=displayversion
+var servertimestring=(servermode=="s")? '10/16/2026 12:12:40 PM' : ''
+this.localtime=this.serverdate=new Date(servertimestring)
+this.localtime.setTime(this.serverdate.getTime()+offsetMinutes*60*1000) //add user offset to server time
+this.updateTime()
+this.updateContainer()
+}
+
+showLocalTime.prototype.updateTime=function(){
+var thisobj=this
+this.localtime.setSeconds(this.localtime.getSeconds()+1)
+setTimeout(function(){thisobj.updateTime()}, 1000) //update time every second
+}
+
+showLocalTime.prototype.updateContainer=function(){
+var thisobj=this
+if (this.displayversion=="long")
+this.container.innerHTML=this.localtime.toLocaleString()
+else{
+var hour=this.localtime.getHours()
+var minutes=this.localtime.getMinutes()
+var seconds=this.localtime.getSeconds()
+var ampm=(hour>=12)? "PM" : "AM"
+var dayofweek=weekdaystxt[this.localtime.getDay()]
+//this.container.innerHTML=formatField(hour, 1)+":"+formatField(minutes)+":"+formatField(seconds)+" "+ampm+" ("+dayofweek+")"
+this.container.innerHTML=formatField(hour, 1)+":"+formatField(minutes)+":"+formatField(seconds)+" "+ampm + " HKT"
+}
+setTimeout(function(){thisobj.updateContainer()}, 1000) //update container every second
+}
+
+function formatField(num, isHour){
+if (typeof isHour!="undefined"){ //if this is the hour field
+var hour=(num>12)? num-12 : num
+return (hour==0)? 12 : hour
+}
+return (num<=9)? "0"+num : num//if this is minute or sec field
+}
+</script>
+
+<style>
+.leftTable {
+    border-left: 1px solid #E7E6E6;
+	border-right: none;
+	border-top: 1px solid #E7E6E6;
+	border-bottom: 1px solid #E7E6E6;
+    background-color: #ffffff;
+}
+.rightside {
+    border-left: none; 
+    background-color: #ffffff;
+    border-bottom: 1px solid #E7E6E6;
+    border-right: 1px solid #E7E6E6;
+}
+</style>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<body>
+<table class="container">
+  <tr><td>
+	<!-- Top -->
+<table width="960" border="0" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+  <td align="left">
+<!-- ENGLISH -->
+
+<tr><td>
+<table width="960" border="0" cellspacing="0" cellpadding="0" align="center">
+ <tr valign= "top">
+  <td align="left">
+<table width="100%" cellpadding="0" cellspacing="0" class="TopBanner_Border">
+  <tr><td class="span6">
+<Table width="96%" align="center">
+<tr><td style="padding-bottom:18px;"></td></tr>
+<tr><td>
+  <a href="https://www.acnnewswire.com" title="Back to Home Page"><img src="/images/hp_top.gif" width="250" height="33" border=0></a>
+  </td></tr>
+<tr><td style="padding-bottom:18px;"></td></tr>
+  </Table>
+  </td>
+  <td class="span6" align="right" valign="top">
+  <table width="100%" cellpadding=0 cellspacing=0>
+  <tr><td>
+  <table width="70%" align="right" style="margin-top:10px;">
+  <tr valign="top" height="">
+  <td align="center" class="langBtn"><a href="https://en.acnnewswire.com" class="NlangBtnLNK" title="English">English</a></td>
+  <td class="langBtn1">|</td>
+  <td class="langBtn" align="center"><a href="https://ch.acnnewswire.com" class="NlangBtnLNK" title="Simp. Chinese">简体中文</a></td>
+  <td class="langBtn1">|</td>
+  <td class="langBtn" align="center"><a href="https://ct.acnnewswire.com" class="NlangBtnLNK" title="Trad. Chinese">繁體中文</a></td>
+  <td class="langBtn1">|</td>
+  <td align="center" class="langBtn"><a href="https://kr.acnnewswire.com" class="NlangBtnLNK" title="Korean">한국어</a></td>
+  <td class="langBtn1">|</td>
+  <td align="center" class="langBtn"><a href="https://www.jcnnewswire.com/japanese/" target="_blank" class="NlangBtnLNK" title="Japanese">日本語</a></td>
+  </tr>
+  </table>
+</td></tr>
+</table>
+  </td>
+  </tr>
+   <tr><td style="padding-bottom:5px;" colspan="2"></td></tr>
+  </table>
+   </td>
+  </tr>
+<tr><td style="padding-bottom:3px;background-color:#ccc;"></td></tr>
+  <tr><td bgcolor="#3e63a5">
+  <div class="row">
+<span class="span12">
+<div class="navbar">
+    <ul class="nav">
+      <li><a href="/" title="Home">Home</a></li>
+		<li class="line">|</li>
+      <li><a href="/aboutus/" title="About us">About us</a></li>
+	  <li class="line">|</li>
+      <li><a href="/services/" title="Services">Services</a></li>
+	  <li class="line">|</li>
+	  <li><a href="/partners/" title="Partners">Partners</a></li>
+	  <li class="line">|</li>
+	  <li><a href="/allevents/" title="Events">Events</a></li>
+	  <li class="line">|</li>
+	  <li><a href="/contactus/" title="Contact us">Contact us</a></li>
+	  <li class="line">|</li>
+	  <li><a href="/client/login.aspx" title="Login">Login</a></li>
+    </ul>
+	<ul class="nav pull-right">
+	<li>
+	<span style="font-family:verdana;font-size:10px;color:#fff;">Friday, October 16, 2026 
+  <!--Live Time-->
+  <span id="timecontainer"></span>
+  <script type="text/javascript">
+  //new showLocalTime("timecontainer", "s", -60, "short")
+	new showLocalTime("timecontainer", "s", 0, "short")
+  </script>
+  </span>
+	</li>
+	</ul>
+</div>
+</span>
+</div>
+</td></tr> 
+<tr><td style="padding: 3px;"></td></tr>
+
+<tr><td align="center" bgcolor="#f2f2f2" style="border:1px solid #cccccc;height:104px;">
+<img src="/images/banners/acn_banner.gif" width="800" height="100">
+</td></tr>
+<tr><td style="padding: 3px;"></td></tr>
+	<!-- Body -->
+  <tr><td><table width="960"  border="0" cellspacing="0" cellpadding="0" class="borderLine">
+  <tr valign="top">
+  <td class="span8-1 leftTable">
+<table cellpadding="4">
+<tr valign="top"><td>
+<table class="bodytext">
+<tr><td style="padding: 3px;"></td></tr>
+
+
+<tr><td>
+<table cellpadding="0" cellspacing="0" width="100%" align="center" style="font-size:10px;font-weight:none;color:#666;"><tr><td><table cellpadding="0" cellspacing="0" width="100%"><tr><td width="50%">Monday, 13 April 2026, 19:16 HKT/SGT</td><td align="right" width="50%"><table width="60%" align="right"><tr><td style="font-size:10px;font-weight:none;color:#666;">Share: </td><td align="right"><div class="addthis_toolbox addthis_default_style"><a class="addthis_button_facebook"></a><a class="addthis_button_twitter"></a><a class="addthis_button_email"></a><a class="addthis_button_google"></a><a class="addthis_button_linkedin"></a><a class="addthis_button_compact"></a></div><script type="text/javascript">var addthis_config = {"data_track_clickback":true};</script><script type="text/javascript" src="https://s7.addthis.com/js/250/addthis_widget.js#pubid=jcnnewswire"></script></td></tr></table></td></tr></table></td></tr><tr><td style="padding: 10px;"></td></tr></table>
+</td></tr>
+<tr><td style="padding: 5x;"></td></tr>
+<tr><td class="header">Revenue of RMB19.3 billion, Net Profit Surged by 273%: Victory Giant Technology Launches Hong Kong IPO</td></tr>
+
+
+
+
+<tr><td>
+		
+		<BR>		
+		<p align="justify"><strong>HONG KONG, Apr 13, 2026 - (ACN Newswire) -</strong> On April 13, Victory Giant Technology launched its Hong Kong IPO, with joint sponsors including JPMorgan Chase, CITIC Securities International, and GF Securities. As a leading supplier of advanced printed circuit boards (PCBs) products for AI and high-performance computing (HPC), the company ranked No.1 globally in the AI/HPC PCB market in 1H25, surpassing several international peers.&nbsp;We believe the IPO could provide incremental funding to support capacity expansion and reinforce its technology leadership, amid accelerating investments in AI infrastructure.</p>
+<p align="justify"><strong>Rising to the Top in Half a Year: A Precisely Timed Market Breakthrough</strong></p>
+<p align="justify">According to Frost &amp; Sullivan,&nbsp;Victory Giant Technology&rsquo;s global market share in AI and HPC PCBs reached 13.8% in the first half of 2025, ranking first, compared with only 1.7% (seventh place) for the full year of 2024. This rapid rise within just half a year was not coincidental, but rather the result of accurately capturing the surge in demand for high-build-up HDI boards used in AI servers. Supporting data shows that in 2025, Victory Giant&rsquo;s HDI revenue reached RMB7.42&nbsp;billion, representing a year-on-year increase of 388.2%, while its share of total revenue rose from 14.2% in 2024 to 38.5%.</p>
+<p align="justify">The Company also delivered impressive financial performance. In 2025, total revenue reached RMB19.3&nbsp;billion, up 79.8% year-on-year, while net profit climbed to RMB4.31&nbsp;billion, marking a sharp increase of 273.5%.&nbsp;Gross margin improved significantly from 22.7% in 2024 to 35.2%, mainly driven by high-margin, high-build-up&nbsp;HDI products.&nbsp;During the same period, net cash generated from operating activities amounted to RMB4.62&nbsp;billion, demonstrating a solid cash flow foundation for its earnings growth. For the 2024 financial year&iuml;&frac14;&OElig;the company also declared dividends of RMB260 million, returning value to shareholders through its stable cash generation.</p>
+<p align="justify">Victory Giant&nbsp;Technology is&nbsp;able to manufacture high-layer-count MLPCBs with more than 100 layers. We are also one of the first companies globally to achieve mass production of 24-layer HDIs with a 6+12+6 build-up, as well as the technical capabilities for 30-layer HDIs with a 10+10+10 build-up, and 16-layer any-layer interconnect HDIs. Its core products include multi-layer PCBs (MLPCB) and high-build-up high-density interconnects (HDI) boards, which supporting&nbsp;the evolving needs of fast-growing industries such as AI, EV and high-speed telecommunications equipment. As demand for AI computing shifts from concept to large-scale deployment, Victory Giant&nbsp;Technology has already established its technological roadmap in advance.</p>
+<p align="justify"><strong>Diversified Barriers and Global Layout Forge a Competitive Moat</strong></p>
+<p align="justify">AI computing PCBs are far more demanding than traditional PCBs in terms of material performance, processing precision and interlayer alignment, making traditional equipment inadequate for such applications. To address this, Victory Giant Technology has equipped its production lines with a full suite of advanced manufacturing systems tailored for AI computing, and established long-term partnerships with leading global equipment suppliers, maintaining a strong lead in smart manufacturing and large-scale production. Compared with traditional production facilities, its smart factories have shortened lead times by 3-5 days, reduced manpower needs by approximately 50%, and increased production capacity by approximately 40%. Such manufacturing efficiency constitutes dual advantages in cost and delivery in the capital-intensive industry.</p>
+<p align="justify">These advantages are further amplified by deep customer engagement. Victory Giant Technology typically participates in joint development at the outset of the end-product&nbsp;lifecycle. This strategy of early involvement and full-process tracking has significantly strengthened customer stickiness.&nbsp;In 2025, the top five customers collectively contributed 51% of total revenue, representing a substantial increase from 25.1% in 2024. Notably, sales from the single largest customer reached RMB5.74 billion, accounting for 29.7% of total revenue. The rapid rise in customer concentration, on the one hand, corroborates the explosive growth in orders for AI computing, and on the other hand, puts the Company&rsquo;s capabilities in capacity expansion and supply chain risk management to the test.</p>
+<p align="justify">In terms of its global layout, Victory Giant Technology operates five major production centers centered around its Huizhou headquarters. Concurrently, it is establishing new production facilities for HDIs and MLPCBs in Thailand and Vietnam and further automating its production processes in Melaka, Malaysia. Of greater strategic significance are two key acquisitions: the acquisition of PSL in 2023 (which owns MFSS, a globally recognized FPC manufacturer), establishing a comprehensive &ldquo;RPCB + FPC&rdquo; product matrix. This move has further broaden its customer base to companies in sectors such as automotive electronics (including automotive sensors and display modules), industrial control and high-end medical devices. In 2024, the Company acquired APCB Electronics (Thailand) Co., Ltd., upgraded and renovated its production lines, and introduced high-end manufacturing capacity, thereby strengthening its global delivery network serving overseas customers.</p>
+<p align="justify">Looking ahead, the rapid development of artificial intelligence, 5G communications and the Internet of Things is driving structural growth in the global PCB market. According to public data, the global market sizes of multilayer PCBs, HDI PCBs (High Density Interconnect PCBs), FPCs (Flexible Printed Circuits) and package substrates are projected to reach US$34.5 billion, US$16.9 billion, US$15.5 billion and US$17.8 billion respectively by 2029. Victory Giant Technology (HuiZhou) Co., Ltd. has conducted 2&ndash;3 years of advanced technological R&amp;D reserves focused on core AI computing fields such as GPU (Graphics Processing Unit) and CPU (Central Processing Unit). The Company has prioritized breakthroughs in cutting-edge markets including AI computing power, AI servers, intelligent driving systems and humanoid robots, and will continue to maintain its leading technological edge.</p>
+
+
+	<!-- ########################## Contact #############################-->
+
+		<!-- ########################## END Contact #############################-->
+
+<br /><br />
+<span class="smallbodytext">
+<i>Topic:&nbsp;Press release summary</i>
+
+
+<i>Sectors:&nbsp;<a href="https://www.acnnewswire.com/acn/ReleaseByIndustry/IndustryRelease.aspx?secid=105&lid=0">Electronics</a></i>
+
+<br><i><a href="https://www.acnnewswire.com">https://www.acnnewswire.com</a></i>
+<BR><i>From the Asia Corporate News Network</i>
+</span>
+<BR><br><p class=bodytext><i>Copyright &copy; 2026 ACN Newswire. All rights reserved. A division of Asia Corporate News Network.</i></p>
+ </span>
+	</P>	 
+		</td>
+		</tr>
+<tr><td>
+
+<table width="100%"><tr><td>
+<!-- AddThis Button BEGIN -->
+<div class="addthis_toolbox addthis_default_style addthis_32x32_style">
+<!--<a class="addthis_button_facebook_like" fb:like:layout="button_count"></a>-->
+<a class="addthis_button_facebook"></a>
+<a class="addthis_button_twitter"></a>
+<a class="addthis_button_email"></a>
+<a class="addthis_button_google"></a>
+<a class="addthis_button_linkedin"></a>
+<a class="addthis_button_compact"></a>
+</div>
+<script type="text/javascript">var addthis_config = {"data_track_clickback":true};</script>
+<script type="text/javascript" src="https://s7.addthis.com/js/250/addthis_widget.js#pubid=jcnnewswire"></script>
+<!-- AddThis Button END -->
+</td></tr></table>
+
+</td></tr>
+
+</table></td></tr>
+
+
+<tr><td align="center">
+<a href="https://www.jcnnewswire.com" Alt="JCN Newswire" target="_blank">
+<img src="https://www.acnnewswire.com/images/banners/jcn_banner_ads_eng.gif" width=468 height=60 border=0></a>
+</td></tr>
+<tr><td style="padding:7px;"></td></tr>
+
+
+
+</table>
+	</td>
+    <td class="span4-1 rightside">
+    
+<table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" height="70">
+	<tr><td>&nbsp;</td></tr>
+	
+	<tr><Td>
+
+
+<!--AttachFile-->
+
+
+<br />
+
+<div style="font-size:14px;font-weight:bold;text-align:center;color:#615F5F;padding:10px;background-color: #DCD9D9;margin:5px;">Latest Press Releases</div>
+
+<table width="100%">
+<tr valign=top><td>
+<table width="100%" cellpadding="2" cellspacing="2">
+
+
+<!--Img logo for press release-->
+
+<tr valign="middle">
+<td class="span6-1"><a class="newslink" href="https://en.acnnewswire.com/press-release/english/110842/islamic-finance-takes-center-stage-as-a-driver-of-sustainable-economic-growth-at-global-forum" title="Islamic Finance Takes Center Stage as a Driver of Sustainable Economic Growth at Global Forum">
+Islamic Finance Takes Center Stage as a Driver of Sustainable Economic Growth at Global Forum</a>&nbsp;<img src="https://www.acnnewswire.com/images/icon_camera.gif">&nbsp;
+<span class="note">
+
+<br>
+Oct 16, 2026 11:00 HKT/SGT
+
+</span></td>
+<td class="span2-1" align="center">
+
+<a href="https://bankbsn.co.id" target="_blank" title="Bank Syariah Nasional"><img src="https://www.acnnewswire.com/images/toppage/BSN_40.jpg" border=0></a>
+
+</td>
+
+</tr>
+<tr><td style="padding-bottom: 15px;"></td></tr>
+
+
+<!--Img logo for press release-->
+
+<tr valign="middle">
+<td class="span6-1"><a class="newslink" href="https://en.acnnewswire.com/press-release/english/110829/openworld-signs-term-sheet-to-finance-solar-powered,-distributed-ai-computing-network-initially-integrated-with-residential-battery-storage-with-token" title="OpenWorld Signs Term Sheet to Finance Solar-Powered, Distributed AI Computing Network Initially Integrated with Residential Battery Storage with Tokenized Financing Program of up to $1 Billion">
+OpenWorld Signs Term Sheet to Finance Solar-Powered, Distributed AI Computing Network Initially Integrated with Residential Battery Storage with Tokenized Financing Program of up to $1 Billion</a>&nbsp;<img src="https://www.acnnewswire.com/images/icon_camera.gif">&nbsp;
+<span class="note">
+
+<br>
+Oct 15, 2026 21:00 HKT/SGT
+
+</span></td>
+<td class="span2-1" align="center">
+
+<a href="https://openworld.dev" target="_blank" title="OpenWorld, Inc."><img src="https://www.acnnewswire.com/images/toppage/OpenWorldSmall.jpg" border=0></a>
+
+</td>
+
+</tr>
+<tr><td style="padding-bottom: 15px;"></td></tr>
+
+
+<!--Img logo for press release-->
+
+<tr valign="middle">
+<td class="span6-1"><a class="newslink" href="https://en.acnnewswire.com/press-release/english/110823/omp-and-eastman-show-decision-velocity-in-practice-at-gartner-supply-chain-planning-summit-2026" title="OMP and Eastman Show Decision Velocity in Practice at Gartner Supply Chain Planning Summit 2026">
+OMP and Eastman Show Decision Velocity in Practice at Gartner Supply Chain Planning Summit 2026</a>&nbsp;&nbsp;
+<span class="note">
+
+<br>
+Oct 15, 2026 21:00 HKT/SGT
+
+</span></td>
+<td class="span2-1" align="center">
+
+<a href="https://omp.com" target="_blank" title="OMP"><img src="https://www.acnnewswire.com/images/toppage/OMP-50.jpg" border=0></a>
+
+</td>
+
+</tr>
+<tr><td style="padding-bottom: 15px;"></td></tr>
+
+
+<!--Img logo for press release-->
+
+<tr valign="middle">
+<td class="span6-1"><a class="newslink" href="https://en.acnnewswire.com/press-release/english/110827/senestech-reports-record-preliminary-third-quarter-revenue-exceeding-$1-million,-the-highest-in-company-history,-with-40-sequential-growth" title="SenesTech Reports Record Preliminary Third Quarter Revenue Exceeding $1 Million, the Highest in Company History, with 40% Sequential Growth">
+SenesTech Reports Record Preliminary Third Quarter Revenue Exceeding $1 Million, the Highest in Company History, with 40% Sequential Growth</a>&nbsp;<img src="https://www.acnnewswire.com/images/icon_camera.gif">&nbsp;
+<span class="note">
+
+<br>
+Oct 15, 2026 20:30 HKT/SGT
+
+</span></td>
+<td class="span2-1" align="center">
+
+<a href="https://senestech.com/" target="_blank" title="SenesTech"><img src="https://www.acnnewswire.com/images/toppage/SenesTech_Evolve68.jpg" border=0></a>
+
+</td>
+
+</tr>
+<tr><td style="padding-bottom: 15px;"></td></tr>
+
+
+<!--Img logo for press release-->
+
+<tr valign="middle">
+<td class="span6-1"><a class="newslink" href="https://en.acnnewswire.com/press-release/english/110825/focus-graphite-advances-lac-knife-toward-construction-readiness-with-up-to-c$1.93-million-in-combined-government-infrastructure-support" title="Focus Graphite Advances Lac Knife Toward Construction Readiness with Up to C$1.93 Million in Combined Government Infrastructure Support">
+Focus Graphite Advances Lac Knife Toward Construction Readiness with Up to C$1.93 Million in Combined Government Infrastructure Support</a>&nbsp;&nbsp;
+<span class="note">
+
+<br>
+Oct 15, 2026 17:29 HKT/SGT
+
+</span></td>
+<td class="span2-1" align="center">
+
+<a href="https://www.focusgraphite.com" target="_blank" title="Focus Graphite Inc"><img src="https://www.acnnewswire.com/images/toppage/FocusGraphite68.jpg" border=0></a>
+
+</td>
+
+</tr>
+<tr><td style="padding-bottom: 15px;"></td></tr>
+
+
+<!--Img logo for press release-->
+
+<tr valign="middle">
+<td class="span6-1"><a class="newslink" href="https://en.acnnewswire.com/press-release/english/110815/duiba-reports-first-profit-for-ai-short-drama-unit,-with-three-consecutive-months-of-triple-digit-monthly-growth" title="Duiba Reports First Profit for AI Short Drama Unit, with Three Consecutive Months of Triple-Digit Monthly Growth">
+Duiba Reports First Profit for AI Short Drama Unit, with Three Consecutive Months of Triple-Digit Monthly Growth</a>&nbsp;&nbsp;
+<span class="note">
+
+<br>
+Oct 15, 2026 11:33 HKT/SGT
+
+</span></td>
+<td class="span2-1" align="center">
+
+</td>
+
+</tr>
+<tr><td style="padding-bottom: 15px;"></td></tr>
+
+
+<!--Img logo for press release-->
+
+<tr valign="middle">
+<td class="span6-1"><a class="newslink" href="https://en.acnnewswire.com/press-release/english/110814/'ai--retail'-dual-drive-creates-compound-growth:-huitongda-network-(9878.hk)-empowers-e-commerce-merchants-to-improve-quality-and-efficiency-with-'da" title="'AI + Retail' Dual-Drive Creates Compound Growth: Huitongda Network (9878.HK) Empowers E-commerce Merchants to Improve Quality and Efficiency with 'Dabi AI'">
+'AI + Retail' Dual-Drive Creates Compound Growth: Huitongda Network (9878.HK) Empowers E-commerce Merchants to Improve Quality and Efficiency with 'Dabi AI'</a>&nbsp;<img src="https://www.acnnewswire.com/images/icon_camera.gif">&nbsp;
+<span class="note">
+
+<br>
+Oct 15, 2026 11:09 HKT/SGT
+
+</span></td>
+<td class="span2-1" align="center">
+
+</td>
+
+</tr>
+<tr><td style="padding-bottom: 15px;"></td></tr>
+
+
+<!--Img logo for press release-->
+
+<tr valign="middle">
+<td class="span6-1"><a class="newslink" href="https://en.acnnewswire.com/press-release/english/110802/doubleview-reports-first-2026-drill-assays-from-hat-project;-h109-returns-541.2-metres-of-0.27-cueq-and-h113-h114-add-south-west-extension-data" title="Doubleview Reports First 2026 Drill Assays from Hat Project; H109 Returns 541.2 Metres of 0.27% CuEq and H113-H114 Add South-West Extension Data">
+Doubleview Reports First 2026 Drill Assays from Hat Project; H109 Returns 541.2 Metres of 0.27% CuEq and H113-H114 Add South-West Extension Data</a>&nbsp;&nbsp;
+<span class="note">
+
+<br>
+Oct 14, 2026 20:59 HKT/SGT
+
+</span></td>
+<td class="span2-1" align="center">
+
+<a href="https://www.doubleview.ca" target="_blank" title="Doubleview Gold Corp."><img src="https://www.acnnewswire.com/images/toppage/Doubleview30.jpg" border=0></a>
+
+</td>
+
+</tr>
+<tr><td style="padding-bottom: 15px;"></td></tr>
+
+
+<!--Img logo for press release-->
+
+<tr valign="middle">
+<td class="span6-1"><a class="newslink" href="https://en.acnnewswire.com/press-release/english/110796/openworld-(nasdaq:-opnw)-signs-term-sheet-to-finance-and-operate-a-solar-powered-ai-computing-network-built-on-tesla-powerwall-batteries" title="OpenWorld (NASDAQ: OPNW) Signs Term Sheet to Finance and Operate a Solar-Powered AI Computing Network Built on Tesla Powerwall Batteries">
+OpenWorld (NASDAQ: OPNW) Signs Term Sheet to Finance and Operate a Solar-Powered AI Computing Network Built on Tesla Powerwall Batteries</a>&nbsp;<img src="https://www.acnnewswire.com/images/icon_camera.gif">&nbsp;
+<span class="note">
+
+<br>
+Oct 14, 2026 20:30 HKT/SGT
+
+</span></td>
+<td class="span2-1" align="center">
+
+<a href="https://openworld.dev" target="_blank" title="OpenWorld, Inc."><img src="https://www.acnnewswire.com/images/toppage/OpenWorldSmall.jpg" border=0></a>
+
+</td>
+
+</tr>
+<tr><td style="padding-bottom: 15px;"></td></tr>
+
+
+<!--Img logo for press release-->
+
+<tr valign="middle">
+<td class="span6-1"><a class="newslink" href="https://en.acnnewswire.com/press-release/english/110766/oritain-launches-supplier-intelligence-report,-revealing-a-new-era-of-supply-chain-collaboration" title="Oritain Launches Supplier Intelligence Report, Revealing a New Era of Supply Chain Collaboration">
+Oritain Launches Supplier Intelligence Report, Revealing a New Era of Supply Chain Collaboration</a>&nbsp;&nbsp;
+<span class="note">
+
+<br>
+Oct 14, 2026 19:00 HKT/SGT
+
+</span></td>
+<td class="span2-1" align="center">
+
+<a href="https://oritain.com/" target="_blank" title="Oritain"><img src="https://www.acnnewswire.com/images/toppage/Oritain-68.jpg" border=0></a>
+
+</td>
+
+</tr>
+<tr><td style="padding-bottom: 15px;"></td></tr>
+
+
+<tr><td style="padding-bottom: 3px;"></td></tr>
+<tr><td colspan=2 align="center">
+<a href="https://en.acnnewswire.com/morenews/1" class="notelink" title="More Press release">
+	<b>More Press release >></b></a></td></tr>
+
+</table></td></tr>
+</table>
+
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+<tr><td style="padding: 3px;"></td></tr>
+</table>
+
+
+<table cellpadding="0" cellspacing="0" width="95%" align="center" style="border:1px solid #E3E2E2;" bgcolor="#ffffff">
+<tr><td style="padding: 3px;"></td></tr>
+<tr><td><span class="HeadText">&nbsp;Events:</span></td></tr>
+
+
+<tr><td style="font-family:verdana;font-size:12px;margin-left:100px;border-bottom:1px solid #ccc;padding-bottom: 10px;padding-top: 10px;">
+<div class="leftMargin">
+
+<a href="http://www.energexasia.com" target="_blank" class="newslink">
+
+<b>
+EnerGex 2026
+</b><br />
+
+
+21 &nbsp;-&nbsp; 22 &nbsp; October
+
+
+<br />
+Kuala Lumpur, Malaysia
+</a>
+
+</td></tr>
+
+
+
+<tr><td style="font-family:verdana;font-size:12px;margin-left:100px;border-bottom:1px solid #ccc;padding-bottom: 10px;padding-top: 10px;">
+<div class="leftMargin">
+
+<a href="http://www.terrapinn.com/EDUtechAsia2026ACN" target="_blank" class="newslink">
+
+<b>
+EDUtech Asia
+</b><br />
+
+
+4 &nbsp;-&nbsp; 5 &nbsp; November
+
+
+<br />
+Singapore
+</a>
+
+</td></tr>
+
+
+
+<tr><td style="font-family:verdana;font-size:12px;margin-left:100px;border-bottom:1px solid #ccc;padding-bottom: 10px;padding-top: 10px;">
+<div class="leftMargin">
+
+<a href="http://sgurbanmobility.com/?utm_source=mediapartner-acn-newswire&utm_medium=event-listing" target="_blank" class="newslink">
+
+<b>
+Singapore Urban Mobility Week
+</b><br />
+
+
+4 &nbsp;-&nbsp; 6 &nbsp; November
+
+
+<br />
+Singapore
+</a>
+
+</td></tr>
+
+
+
+<tr><td style="font-family:verdana;font-size:12px;margin-left:100px;border-bottom:1px solid #ccc;padding-bottom: 10px;padding-top: 10px;">
+<div class="leftMargin">
+
+<a href="http://aseanceramics.com/vietnam/" target="_blank" class="newslink">
+
+<b>
+ceramics Vietnam 2026
+</b><br />
+
+
+2 &nbsp;-&nbsp; 4 &nbsp; December
+
+
+<br />
+Vietnam
+</a>
+
+</td></tr>
+
+
+
+<tr><td align="center" style="padding: 10px;"><a href="/allevents/" class="notelink1"><b>More events >></b> </a></td></tr>
+</table>
+
+
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+<tr><td style="padding: 6px;"></td></tr>
+</table>
+</Td></tr>
+</table>
+
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+<tr><td style="padding: 3px;"></td></tr>
+</table>
+	</td>
+  </tr>
+</table>
+<!--Footer-->
+<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+<tr><td style="padding: 3px;"></td></tr>
+</table>
+	</td>
+  </tr>
+  <tr><td><table width="960" cellpadding="0" cellspacing="0"  align="center" border="0">
+<tr height=20 valign="middle"><td bgcolor="#3e63a5" align="center" colspan="2"><span class="fotter">Copyright &copy; 2026 ACN Newswire - Asia Corporate News Network</span></td></tr>
+<tr>
+<td class="span8">
+<table width="100%">
+<tr><td colspan=5 bgcolor="#f2f2f2" style="padding-bottom:5px;"></td></tr>
+
+ <tr><td align="center" class="fotter">
+ <span class="afoter"><font color="#808080">
+<a href="/" title="Home">Home</a> | <a href="/aboutus/" title="About us">About us</a> | <a href="/services/" title="Services">Services</a> | <a href="/partners/" title="Partners">Partners</a> | <a href="/allevents/" title="Events">Events</a> | <a href="/client/login.aspx" title="Login">Login</a>  | <a href="/contactus/" title="Contact us">Contact us</a>  | <a href="/cookies/" title="Cookies Policy">Cookies Policy</a> | <a href="/privacy/" title="Privacy Policy">Privacy Policy</a> | <a href="/disclaimer/" title="Disclaimer">Disclaimer</a> | <a href="/terms/" title="Terms of Use">Terms of Use</a> | <a href="/rss/" title="RSS">RSS</a></font></span>
+</td></tr>
+<tr><td colspan=5 bgcolor="#f2f2f2" style="padding-bottom:2px;"></td></tr>
+<tr><td align="center">
+<span class="fotter"><font color="gray">
+US: +1 214 890 4418 | China: +86 181 2376 3721 | Hong Kong: +852 8192 4922 | Singapore: +65 6549 7068 |  Tokyo: +81 3 6859 8575</font>
+</span>
+ </td></tr>
+ <tr><td colspan=5 bgcolor="#f2f2f2" style="padding-bottom:5px;"></td></tr>
+ </td>
+  </tr></table>
+  </td>
+ <td class="span4" align="center"><br />&nbsp;
+ <a href="https://twitter.com/acnnewswire" target="_blank"><i class="fa-brands fa-square-x-twitter fa-lg"></i></a>&nbsp;
+ <a href="https://www.facebook.com/acnnewswire" target="_blank"><i class="fa-brands fa-facebook-f fa-lg"></i></a>&nbsp;
+  <a href="https://www.linkedin.com/company/acnnewswire/" target="_blank"><i class="fa-brands fa-linkedin fa-lg"></i></a>&nbsp;
+ <a href="/rss"><i class="fa-solid fa-square-rss fa-lg"></i></a>
+ </td>
+</tr>
+</table>
+
+<script src="https://kit.fontawesome.com/9e8b40900a.js" crossorigin="anonymous"></script>
+</td></tr>
+</table>
+	<script type="text/javascript">
+	$(document).ready(function() {
+	    $("#single_1").fancybox({
+	          helpers: {
+	              title : {
+	                  type : 'float'
+	              }
+	          }
+	      });
+	});
+	</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-568736-5', 'auto');
+  ga('send', 'pageview');
+
+</script>
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a4b43a019f04e6f2',t:'MTc5MjEyMzk2MA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920" integrity="sha512-L0ha0OXavK/8okipN9F8BtP84dg9DUhPERbBXzwI6dgTA55d2+yweo3pn5CSFYs45/r8md2+xvUPtTdvTNRfjA==" data-cf-beacon='{"version":"2024.11.0","token":"7d1f47ecb8314da4b640392ba94223e8","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

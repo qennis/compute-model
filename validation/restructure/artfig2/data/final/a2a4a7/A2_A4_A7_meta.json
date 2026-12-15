@@ -1,0 +1,55 @@
+{
+ "build": "bb59b233",
+ "git_head": "c076997f",
+ "run_id": "artfig2-a2a4a7 seeds 1-5 n 10000 (scripts c076997f, model bb59b233, R0, China only)",
+ "n": 10000,
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "decision": "D-RS-ARTFIG2-04",
+ "qexport_checks_max_abs": {
+  "match_ndaa10323 s1": 0.0,
+  "ndaa_fy27_final s1": 0.0,
+  "match_ndaa10323 s2": 0.0,
+  "ndaa_fy27_final s2": 0.0,
+  "match_ndaa10323 s3": 0.0,
+  "ndaa_fy27_final s3": 0.0,
+  "match_ndaa10323 s4": 0.0,
+  "ndaa_fy27_final s4": 0.0,
+  "match_ndaa10323 s5": 0.0,
+  "ndaa_fy27_final s5": 0.0
+ },
+ "classes": {
+  "litho": "litho",
+  "etch": "other_logic",
+  "track": "other_logic",
+  "hbm_tsv": "hbm",
+  "hbm_depo": "hbm",
+  "hbm_bond": "hbm",
+  "hbm_thin": "hbm",
+  "hbm_metro": "hbm"
+ },
+ "quarter_labels": [
+  "2027Q1",
+  "2027Q2",
+  "2027Q3",
+  "2027Q4",
+  "2028Q1",
+  "2028Q2",
+  "2028Q3",
+  "2028Q4",
+  "2029Q1",
+  "2029Q2",
+  "2029Q3",
+  "2029Q4",
+  "2030Q1",
+  "2030Q2",
+  "2030Q3",
+  "2030Q4"
+ ],
+ "seconds": 43
+}

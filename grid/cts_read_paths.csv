@@ -1,0 +1,8 @@
+pattern,path,reason
+svc.*.setup.p_low,none,"read only when model.setup_p is low (model/china.py, bchina.py: p[f'svc.{table}.setup.p_{setup_p}']); no grid combo sets it"
+svc.*.setup.p_high,none,"read only when model.setup_p is high; no grid combo sets it"
+litho_cn.vintage.*,china,"read by the China core's vintage ages (model/bchina.py, foreign_fix on in configs/toy.yaml)"
+west_core.*,west,"the West core (model/west_core.py)"
+west.*,west,"the West core's build-out and power block (model/bwest.py)"
+econ.cn.*,china_econ,"lanes B4 / B5 (econ/china_econ): China usd lines"
+econ.*,west_econ,"lanes A2 / F1 (econ/west_econ): West usd lines"

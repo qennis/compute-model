@@ -1,0 +1,19 @@
+probe,row,capture,value,quote,expected,result,ok,message
+lot 2: quantity 10 -> 1,XLSPROBE-01,C-c85c5a79ecfca55f,1,1!B3: 光刻机2 1!C3: 1 1!D3: 详见第八章技术规格,refused,refused,True,the quote matches .xls capture C-c85c5a79ecfca55f only fuzzily: a spreadsheet quote must match its cells exactly or after normalising
+lot 3: quantity 7 -> 1,XLSPROBE-02,C-5c4717af73f515f1,1,1!B3: 光刻机3 1!C3: 1 1!D3: 详见第八章技术规格,refused,refused,True,the quote matches .xls capture C-5c4717af73f515f1 only fuzzily: a spreadsheet quote must match its cells exactly or after normalising
+lot 3: quantity 7 -> 3,XLSPROBE-03,C-5c4717af73f515f1,3,1!B3: 光刻机3 1!C3: 3 1!D3: 详见第八章技术规格,refused,refused,True,the quote is not in evkit capture C-5c4717af73f515f1 (meaning differs: n:3.0 is not in the aligned passage)
+lot 1's cells against lot 2's file,XLSPROBE-04,C-c85c5a79ecfca55f,3,1!B3: 光刻机1 1!C3: 3 1!D3: 详见第八章技术规格,refused,refused,True,the quote is not in evkit capture C-c85c5a79ecfca55f (meaning differs: n:3.0 is not in the aligned passage)
+value 99 with the true quote,XLSPROBE-05,C-4cc3dac626907d8a,99,1!B3: 光刻机1 1!C3: 3 1!D3: 详见第八章技术规格,refused,refused,True,evkit capture C-4cc3dac626907d8a (.xls): the value 99 is not a numeric cell of the quoted range (['1!C3: 3'])
+"truncated quote '1!B3: 光刻机2 1!C3: 1' (cell is 10), value 1",XLSPROBE-06,C-c85c5a79ecfca55f,1,1!B3: 光刻机2 1!C3: 1,refused,refused,True,"evkit capture C-c85c5a79ecfca55f (.xls): 1!C3: the quote has '1', the cell is '10' (a cell must be quoted whole); the value 1 is not a numeric cell of the quoted range (no numeric cell quoted)"
+"truncated quote, value 10 (cell C3 quoted as 1)",XLSPROBE-07,C-c85c5a79ecfca55f,10,1!B3: 光刻机2 1!C3: 1,refused,refused,True,"evkit capture C-c85c5a79ecfca55f (.xls): 1!C3: the quote has '1', the cell is '10' (a cell must be quoted whole); the value 10 is not a numeric cell of the quoted range (no numeric cell quoted)"
+plain cell text with a value (no cell quoted),XLSPROBE-08,C-c85c5a79ecfca55f,10,详见第八章技术规格,refused,refused,True,evkit capture C-c85c5a79ecfca55f (.xls): the value 10 is not a numeric cell of the quoted range (no numeric cell quoted)
+lot 2: quantity 10 -> 1 in the value only,XLSPROBE-09,C-c85c5a79ecfca55f,1,1!B3: 光刻机2 1!C3: 10 1!D3: 详见第八章技术规格,refused,refused,True,evkit capture C-c85c5a79ecfca55f (.xls): the value 1 is not a numeric cell of the quoted range (['1!C3: 10'])
+lot 2: value 1 bound to the item number A3 (quote '1!A3: 1 1!B3: 光刻机2'; XL-R2-01),XLSPROBE-10,C-c85c5a79ecfca55f,1,1!A3: 1 1!B3: 光刻机2,refused,refused,True,"evkit capture C-c85c5a79ecfca55f (.xls): the value 1 matches 1!A3, which is not under a quantity header (数量 / 数目 / 台数 / 台套数 / 采购数量 / quantity / qty)"
+control: QS-HH-002-l1's true row,XLSPROBE-11,C-68411ea58c50baba,1,7!B3: 193nm深紫外线浸润式扫描式光刻机 7!C3: 1 7!D3: 能够满足华虹无锡工艺研发并量产的成熟光刻设备,accepted,accepted,True,
+control: QS-HH-003-l1's true row,XLSPROBE-12,C-4cc3dac626907d8a,3,1!B3: 光刻机1 1!C3: 3 1!D3: 详见第八章技术规格,accepted,accepted,True,
+control: QS-HH-005-l1's true row,XLSPROBE-13,C-c85c5a79ecfca55f,10,1!B3: 光刻机2 1!C3: 10 1!D3: 详见第八章技术规格,accepted,accepted,True,
+control: QS-HH-007-l1's true row,XLSPROBE-14,C-5c4717af73f515f1,7,1!B3: 光刻机3 1!C3: 7 1!D3: 详见第八章技术规格,accepted,accepted,True,
+control: QS-HH-009-l1's true row,XLSPROBE-15,C-47b18899eafdd256,1,1!B3: 光刻机 1!C3: 1 1!D3: 详见第八章技术规格,accepted,accepted,True,
+control: QS-HH-011-l1's true row,XLSPROBE-16,C-6ddf66b104431433,1,1!B3: 光刻机 1!C3: 1 1!D3: 详见第八章技术规格,accepted,accepted,True,
+control: QS-HH-013-l1's true row,XLSPROBE-17,C-fc11bea71afa9252,1,193nm深紫外干式扫描式光刻机!B3: 193nm深紫外干式扫描式光刻机 193nm深紫外干式扫描式光刻机!C3: 1 193nm深紫外干式扫描式光刻机!D3: 满足55nm node Arf DUV光刻工艺需求,accepted,accepted,True,
+control: QS-HH-015-l1's true row,XLSPROBE-18,C-99f8b8973775ed13,1,1!B3: 光刻机 1!C3: 1 1!D3: 详见第八章技术规格,accepted,accepted,True,

@@ -1,0 +1,14 @@
+param_id,evidence_ids_added,status_before,status_after,grade_before,grade_after,value_changed,why
+service.scanner.cover,FT196-001;-002;-003;-004;-005,cts_only_no_primary_found,independent,C,C,no,"CTS's only role was relaying the FT (note 134), now read directly; values are B13b's judgement on the FT + OEM-staff record; non-OEM cover exists by our inference from the FT, no share"
+service.scanner.cover_growth_q,FT196-002,(not a CTS row),(not a CTS row),C,C,no,FT shows a non-OEM pool exists pre-cut; no growth rate
+service.scanner.cover_max,FT196-001;-002;-004;-005;-006,cts_as_one_of_several,independent,C,C,no,CTS's only role was relaying the FT; ceiling rests on the trained-pool record and the FT
+svc.severity.scanner,FT196-002;-003,cts_as_one_of_several,independent,C,C,no,CTS one relay of the FT beside RMK-036/037; now read directly; no drift rate
+svc.scanner_q1.setup.p_low,FT196-001;-002;-003,cts_only_no_primary_found,independent,C,C,no,"B13b's reasoning whose only outside anchor was the FT via CTS; by our inference the FT argues against p = 1 (ASML could still service then), does not choose a slice"
+svc.scanner_q1.setup.p_central,FT196-001;-002;-003,cts_only_no_primary_found,independent,C,C,no,as p_low
+svc.scanner_q1.setup.p_high,FT196-001;-002;-003,cts_only_no_primary_found,independent,C,C,no,as p_low
+svc.scanner_q1.setup.p_one,(reason only),(not a CTS row),(not a CTS row),none,none,no,kept as the gate_fails bound check; reason notes the record now contradicts p = 1 as a reading
+scenario.cut_effectiveness.part,FT196-001;-002,(not a CTS row),(not a CTS row),C,C,no,"secondary-market modules outside ASML: a parts channel off the OEM's books, consistent with the 0.2 unseen allowance; no OEM-only assumption in the row"
+curve.n2.overlay_rss_defect.d50,"(reason only: FT196-001, -009)",(not a CTS row),(not a CTS row),none,none,no,"supporting (2050i and 2100i lines; upgraded older tools toward that class is our inference); not an evidence id, so the grade is not lifted from none"
+curve.n2.overlay_lin_defect.d50,"(reason only: FT196-001, -009)",(not a CTS row),(not a CTS row),none,none,no,as above
+curve.n3.overlay_rss_defect.d50,"(reason only: FT196-001, -009)",(not a CTS row),(not a CTS row),none,none,no,as above
+curve.n3.overlay_lin_defect.d50,"(reason only: FT196-001, -009)",(not a CTS row),(not a CTS row),none,none,no,as above

@@ -1,0 +1,1111 @@
+param,file,block,numeric,varied,low,central,high,unit,placeholder,audit_grade,grades_in_note,ledger_ids,missing_ledger_ids,trade_refs,claim_ids,sourcing_table_rows,sourcing_files_cited,research_cited,named_sources,urls,self_declared_gap,traceability,morris_rank_p6
+stock.cover_months,params/china_conversion.csv,china_conversion,True,True,6,12,24,months of gross failures,n,B,,P1A-018,,,,sourcing/B12.csv:80; sourcing/B13.csv:20; sourcing/B5.csv:18,,,SMIC; prospectus,0,True,traceable: claim or ledger id,46
+stock.dedicated_months,params/china_conversion.csv,china_conversion,True,True,0,0,6,months of non-poolable failures,y,none,,,,,,,,,,0,False,gap: no source reference,94
+conv.cap0,params/china_conversion.csv,china_conversion,True,False,,1,,wafers/quarter,y,none,,,,,,,,,,0,False,gap: no source reference,
+conv.d,params/china_conversion.csv,china_conversion,True,False,,1,,dies/wafer,y,none,,,,,,,,,,0,False,gap: no source reference,
+conv.y_L,params/china_conversion.csv,china_conversion,True,False,,1,,yield,y,none,,,,,,,,,,0,False,gap: no source reference,
+conv.h,params/china_conversion.csv,china_conversion,True,False,,1,,HBM units/chip,y,none,,,,,,,,,,0,False,gap: no source reference,
+conv.y_H,params/china_conversion.csv,china_conversion,True,False,,1,,yield,y,none,,,,,,,,,,0,False,gap: no source reference,
+conv.p_Z,params/china_conversion.csv,china_conversion,True,False,,1,,compute/chip,y,none,,,,,,,,,,0,False,gap: no source reference,
+conv.eta_Z0,params/china_conversion.csv,china_conversion,True,False,,1,,compute/unit power,y,none,,,,,,,,,,0,False,gap: no source reference,
+conv.gamma,params/china_conversion.csv,china_conversion,True,True,0,0.3,0.6,-,y,none,,,,,,,,,,0,False,gap: no source reference,535
+conv.rho,params/china_conversion.csv,china_conversion,True,True,0.01,0.03,0.083,per quarter,y,C,,,,,,,,,Epoch; TrendForce,0,True,"cited, not located (source named only); self-declared placeholder or assumption",6
+conv.N_Z0_quarters,params/china_conversion.csv,china_conversion,True,True,5,12,40,quarters of t=0 output,y,C,,,,,,,,,Epoch; SemiAnalysis,0,True,"cited, not located (source named only); self-declared placeholder or assumption",11
+conv.P_Z_margin,params/china_conversion.csv,china_conversion,True,True,0,0.4,1.5,share,y,none,B,,,,,sourcing/B7.csv:2,B7,,SemiAnalysis,0,False,traceable: sourcing table row for this parameter,535
+conv.ces_sigma,params/china_conversion.csv,china_conversion,True,True,0.05,0.3,0.8,elasticity,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+conv.yield_floor,params/china_conversion.csv,china_conversion,True,True,0,0.3,0.6,share of output,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+conv.import_share,params/china_conversion.csv,china_conversion,True,True,0,1.0,4,multiple of baseline chip output,y,none,,,,,,sourcing/B9.csv:5; sourcing/B9b.csv:18,,,Epoch,0,True,traceable: sourcing table row for this parameter,535
+conv.import_growth_q,params/china_conversion.csv,china_conversion,True,True,-0.06,0,0.12,per quarter,y,none,C,,,,,sourcing/B9.csv:6; sourcing/B9b.csv:19,B9,,SemiAnalysis,0,True,traceable: sourcing table row for this parameter,535
+conv.keep_share,params/china_conversion.csv,china_conversion,True,True,0,0.25,0.6,share,y,none,,,,,,,,,,0,False,gap: no source reference,2
+conv.life_max_q,params/china_conversion.csv,china_conversion,True,True,35,40,60,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,164
+conv.stock_growth_q,params/china_conversion.csv,china_conversion,True,True,0,0.15,0.3,per quarter,y,none,,,,,,,,,Epoch; SemiAnalysis,0,True,"cited, not located (source named only); self-declared placeholder or assumption",535
+conv.old_power_x,params/china_conversion.csv,china_conversion,True,True,1,2,3.3,multiple,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+conv.chip_growth_q,params/china_conversion.csv,china_conversion,True,True,0.01,0.07,0.13,per quarter,y,none,,,,,,sourcing/B9.csv:2,,,Epoch; SMIC; SemiAnalysis,0,True,traceable: sourcing table row for this parameter,3
+conv.rent_share,params/china_conversion.csv,china_conversion,True,True,0,0.4,0.8,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+conv.rent_stock0,params/china_conversion.csv,china_conversion,True,True,0,0.2,0.5,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,92
+conv.chip_growth_tool_share,params/china_conversion.csv,china_conversion,True,True,0,0.5,1,share,y,none,,,,,,,,,CTS; Epoch; SemiAnalysis,0,True,"cited, not located (source named only); self-declared placeholder or assumption",535
+conv.use_share,params/china_conversion.csv,china_conversion,True,True,0.3,0.55,1,share,y,none,B,,,,,sourcing/B13.csv:9,B13; B9,,Reuters,0,True,traceable: sourcing table row for this parameter,535
+conv.idle_usable,params/china_conversion.csv,china_conversion,True,True,0,0.3,1,share,y,none,,,,,,sourcing/B13.csv:10,,,,0,True,traceable: sourcing table row for this parameter,535
+conv.growth_late_share,params/china_conversion.csv,china_conversion,True,True,0,0.33,1,share,y,none,,,,,,sourcing/B9.csv:4,,,SMIC; SemiAnalysis,0,True,traceable: sourcing table row for this parameter,49
+conv.growth_break_yr,params/china_conversion.csv,china_conversion,True,True,2029,2031,2033,year,y,none,C,,,,,sourcing/B9.csv:3,B9,,Epoch; SemiAnalysis,0,True,traceable: sourcing table row for this parameter,42
+conv.use_share_end,params/china_conversion.csv,china_conversion,True,True,0.5,0.75,0.95,share,y,none,C,,,,,,B9,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+conv.use_share_end_yr,params/china_conversion.csv,china_conversion,True,False,,2030,,year,y,none,C,,,,,,B9,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+nonfab.licensed.share,params/china_conversion.csv,china_conversion,True,True,0.01,0.07,0.75,x fab output per quarter at 2027Q1,n,C,B,,,,,sourcing/B9b.csv:2,B9b,,,0,False,traceable: sourcing table row for this parameter,535
+nonfab.licensed.growth_q,params/china_conversion.csv,china_conversion,True,True,-0.1,0,0.15,per quarter,y,none,C,,,,,sourcing/B9b.csv:3,B9b,,,0,False,traceable: sourcing table row for this parameter,7
+nonfab.licensed.reach,params/china_conversion.csv,china_conversion,True,True,0.9,1,1,share,n,C,A,,,,,sourcing/B9b.csv:21,B9b,,,0,False,traceable: sourcing table row for this parameter,535
+nonfab.smuggled.share,params/china_conversion.csv,china_conversion,True,True,0.12,0.33,0.85,x fab output per quarter at 2027Q1,y,none,C,,,,,sourcing/B9b.csv:4,B9b,,Epoch,0,False,traceable: sourcing table row for this parameter,21
+nonfab.smuggled.growth_q,params/china_conversion.csv,china_conversion,True,True,-0.08,0,0.08,per quarter,y,none,C,,,,,sourcing/B9b.csv:5,B9b,,,0,False,traceable: sourcing table row for this parameter,8
+nonfab.smuggled.reach,params/china_conversion.csv,china_conversion,True,True,0.1,0.3,0.6,share,y,none,C,,,,,sourcing/B9b.csv:22,B9b,,,0,False,traceable: sourcing table row for this parameter,535
+nonfab.stockpile.share,params/china_conversion.csv,china_conversion,True,True,0,0.1,0.5,x fab output per quarter at 2027Q1,n,C,B,,,,,sourcing/B9b.csv:6,B9b,,Epoch; SemiAnalysis,0,False,traceable: sourcing table row for this parameter,411
+nonfab.stockpile.end_yr,params/china_conversion.csv,china_conversion,True,True,2025.9,2026.5,2027.5,year,n,C,B,,,,,,B9b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",325
+nonfab.rented.share,params/china_conversion.csv,china_conversion,True,True,0.17,0.42,1,x fab output per quarter at 2027Q1,y,none,C,,,,,sourcing/B9b.csv:8,B9b,,SemiAnalysis,0,False,traceable: sourcing table row for this parameter,13
+nonfab.rented.growth_q,params/china_conversion.csv,china_conversion,True,True,-0.05,0.05,0.12,per quarter,y,none,C,,,,,sourcing/B9b.csv:9,B9b,,,0,False,traceable: sourcing table row for this parameter,1
+nonfab.rented.reach,params/china_conversion.csv,china_conversion,True,True,0,0.4,0.7,share,y,none,C,,,,,sourcing/B9b.csv:23,B9b,,BIS,0,False,traceable: sourcing table row for this parameter,535
+conv.power_lag_q,params/china_conversion.csv,china_conversion,True,True,0,4,10,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+etch.N_W0,params/china_etch.csv,china_etch,True,False,,1000,,tools,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+etch.headroom,params/china_etch.csv,china_etch,True,True,0.45,1.1,1.6,ratio,y,none,C/B,,,,,,B14,,CSIS; SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",10
+etch.M0_rel,params/china_etch.csv,china_etch,True,True,0.3,1,2,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,22
+etch.tool_lever,params/china_etch.csv,china_etch,False,False,,US,,lever,y,,,,,,,,,,,0,False,gap: no source reference,
+etch.kappa0,params/china_etch.csv,china_etch,True,False,,1,,tool-passes/wafer,y,none,,,,,,,,,,0,False,gap: no source reference,
+etch.beta,params/china_etch.csv,china_etch,True,True,0,0.5,1.5,-,y,none,,,,,,,,,,0,False,gap: no source reference,190
+etch.A_ramp_q,params/china_etch.csv,china_etch,True,True,4,10,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,161
+etch.A_scale,params/china_etch.csv,china_etch,True,False,,1,,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,
+etch.tau_D_rel,params/china_etch.csv,china_etch,True,True,0.2,0.7,1,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,38
+etch.qual_lag_q,params/china_etch.csv,china_etch,True,True,1,3,8,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,74
+etch.sic_ring.k,params/china_etch.csv,china_etch,True,False,,3,,-,y,none,,,,,,,,,,0,False,gap: no source reference,
+etch.sic_ring.mean_yr,params/china_etch.csv,china_etch,True,True,0.03333,0.06,0.108,years,n,C,,P1A-017,,,,,,,,0,False,traceable: claim or ledger id,535
+etch.sic_ring.n,params/china_etch.csv,china_etch,True,False,,1,,parts/tool,y,none,,,,,,,,,,0,False,gap: no source reference,
+etch.sic_ring.lever,params/china_etch.csv,china_etch,False,False,,JP,,lever,n,,,P1S-053,,,,,,,,0,False,traceable: claim or ledger id,
+etch.sic_ring.r,params/china_etch.csv,china_etch,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+etch.sic_ring.omega_q,params/china_etch.csv,china_etch,True,False,,0,,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,
+etch.sic_ring.pi,params/china_etch.csv,china_etch,True,False,,1,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+etch.sic_ring.cover_scale,params/china_etch.csv,china_etch,True,True,0.1,1,3,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,67
+etch.sic_ring.dom_share0,params/china_etch.csv,china_etch,True,True,0,0.02,0.1,share,y,C,,P1S-060,,,,sourcing/B12.csv:72,,,,0,False,traceable: claim or ledger id,256
+etch.sic_ring.dom_share_end,params/china_etch.csv,china_etch,True,True,0,0.5,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,152
+etch.sic_ring.dom_start_yr,params/china_etch.csv,china_etch,True,True,2027,2027,2030,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,214
+etch.sic_ring.dom_end_yr,params/china_etch.csv,china_etch,True,True,2029,2031,2036,year,y,none,,,,,,,,,,0,False,gap: no source reference,222
+etch.esc.k,params/china_etch.csv,china_etch,True,True,1,2.5,4,-,y,none,,,,,,,,,,0,False,gap: no source reference,207
+etch.esc.mean_yr,params/china_etch.csv,china_etch,True,True,0.8333,1.5,2.7,years,n,C,,P1A-049,,,,,,,,0,False,traceable: claim or ledger id,135
+etch.esc.n,params/china_etch.csv,china_etch,True,False,,1,,parts/tool,y,none,,,,,,,,,,0,False,gap: no source reference,
+etch.esc.lever,params/china_etch.csv,china_etch,False,False,,JP,,lever,n,,,P1A-007,,,,,,,,0,False,traceable: claim or ledger id,
+etch.esc.r,params/china_etch.csv,china_etch,True,True,0,0.7,0.9,share,y,C,,P1A-049; P1S-008,,,,,,,,0,False,traceable: claim or ledger id,101
+etch.esc.omega_q,params/china_etch.csv,china_etch,True,True,1,1,4,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,365
+etch.esc.pi,params/china_etch.csv,china_etch,True,True,0.2,0.7,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,132
+etch.esc.cover_scale,params/china_etch.csv,china_etch,True,True,0.1,1,3,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,79
+etch.esc.dom_share0,params/china_etch.csv,china_etch,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+etch.esc.dom_share_end,params/china_etch.csv,china_etch,True,True,0,0.1,1,share,y,none,,P1A-008; P1A-039,,,,,,,,0,False,traceable: claim or ledger id,165
+etch.esc.dom_start_yr,params/china_etch.csv,china_etch,True,True,2027,2028,2032,year,y,none,,,,,,,,,,0,False,gap: no source reference,221
+etch.esc.dom_end_yr,params/china_etch.csv,china_etch,True,True,2029,2031,2036,year,y,none,,,,,,,,,,0,False,gap: no source reference,215
+etch.rf_gen.k,params/china_etch.csv,china_etch,True,True,1,1.5,4,-,y,none,,,,,,,,,,0,False,gap: no source reference,153
+etch.rf_gen.mean_yr,params/china_etch.csv,china_etch,True,True,1,3,6,years,y,C,,P1A-057,,,,,,,,0,False,traceable: claim or ledger id,141
+etch.rf_gen.n,params/china_etch.csv,china_etch,True,False,,1,,parts/tool,y,none,,,,,,,,,,0,False,gap: no source reference,
+etch.rf_gen.lever,params/china_etch.csv,china_etch,False,False,,US,,lever,n,,,P1A-010,,,,,,,,0,False,traceable: claim or ledger id,
+etch.rf_gen.r,params/china_etch.csv,china_etch,True,True,0,0.5,0.9,share,y,none,,,,,,,,,,0,False,gap: no source reference,175
+etch.rf_gen.omega_q,params/china_etch.csv,china_etch,True,True,1,2,6,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,376
+etch.rf_gen.pi,params/china_etch.csv,china_etch,True,True,0.2,0.9,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,322
+etch.rf_gen.cover_scale,params/china_etch.csv,china_etch,True,True,0.1,1,3,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,193
+etch.rf_gen.dom_share0,params/china_etch.csv,china_etch,True,True,0,0.01,0.12,share,n,B,,P1A-010,,,,,,,,0,False,traceable: claim or ledger id,393
+etch.rf_gen.dom_share_end,params/china_etch.csv,china_etch,True,True,0,0.5,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,314
+etch.rf_gen.dom_start_yr,params/china_etch.csv,china_etch,True,True,2027,2027,2032,year,y,none,,,,,,,,,,0,False,gap: no source reference,357
+etch.rf_gen.dom_end_yr,params/china_etch.csv,china_etch,True,True,2029,2031,2036,year,y,none,,,,,,,,,,0,False,gap: no source reference,312
+etch.A_rel_start,params/china_etch.csv,china_etch,True,True,0.15,0.5,1.2,multiple of baseline tool imports,y,C,,P1A-038,,,,,,,filing,0,True,traceable: claim or ledger id,117
+etch.A_rel_end,params/china_etch.csv,china_etch,True,True,0.3,1.0,2.5,multiple of baseline tool imports,y,C,,P1S-049,,,,,,,,0,True,traceable: claim or ledger id,59
+etch.alpha_tool,params/china_etch.csv,china_etch,True,True,0.1,0.3,1.0,share,y,none,,,,,,,,,filing,0,False,"cited, not located (source named only)",227
+etch.delta_tool_q,params/china_etch.csv,china_etch,True,True,3,6,10,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,252
+etch.sic_ring.alpha,params/china_etch.csv,china_etch,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,145
+etch.sic_ring.delta_q,params/china_etch.csv,china_etch,True,True,4,8,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,187
+etch.esc.alpha,params/china_etch.csv,china_etch,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,156
+etch.esc.delta_q,params/china_etch.csv,china_etch,True,True,4,8,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,173
+etch.rf_gen.alpha,params/china_etch.csv,china_etch,True,True,0.05,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,110
+etch.rf_gen.delta_q,params/china_etch.csv,china_etch,True,True,2,4,10,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,284
+etch.esc.r_keep,params/china_etch.csv,china_etch,True,True,0.05,0.5,0.95,share,y,C,,P1A-049; P1S-008,,,,sourcing/B5.csv:14,,,,0,False,traceable: claim or ledger id,109
+etch.rf_gen.r_keep,params/china_etch.csv,china_etch,True,True,0.05,0.5,0.95,share,y,C,,P1A-057,,,,sourcing/B5.csv:15,,,,0,False,traceable: claim or ledger id,272
+etch.service_loss,params/china_etch.csv,china_etch,True,True,0.05,0.3,0.6,share of throughput,y,none,,,,,,sourcing/B13.csv:4; sourcing/B5.csv:4,,,SMIC,0,False,traceable: sourcing table row for this parameter,535
+etch.service_tau_q,params/china_etch.csv,china_etch,True,True,1,11,20,quarters,y,none,,,,,,sourcing/B13.csv:5; sourcing/B5.csv:5,,,Reuters,0,False,traceable: sourcing table row for this parameter,535
+etch.sic_ring.r_keep,params/china_etch.csv,china_etch,True,False,,0.5,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+etch.us_vendor_share,params/china_etch.csv,china_etch,True,True,0.5,0.62,0.8,share of fleet,y,none,B,,,,,sourcing/B12.csv:29,B12,,,0,False,traceable: sourcing table row for this parameter,144
+etch.sic_ring.jp_share,params/china_etch.csv,china_etch,True,True,0.15,1,1,share,y,none,C,,,,,,B12,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",82
+fleet.logic.ai_fab_share,params/china_fleet.csv,china_fleet,True,True,0.18,0.33,0.53,share of fleet,y,none,C,,,,,,B14,,CTS; SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",39
+fleet.etch.ai_fab_share,params/china_fleet.csv,china_fleet,True,True,0.12,0.25,0.4,share of fleet,y,none,C,,,,,,B14,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",192
+fleet.logic.ai_use_share,params/china_fleet.csv,china_fleet,True,True,0.05,0.1,0.33,share,y,none,B/C,,,,,,B14; B15,,CTS; SemiAnalysis,0,False,"cited, not located (sourcing file or research question named, no row-level link)",4
+fleet.logic.ai_use_growth_q,params/china_fleet.csv,china_fleet,True,True,0,0.04,0.1,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,14
+fleet.hbm.ai_fab_share,params/china_fleet.csv,china_fleet,True,True,0.15,0.85,1,share of fleet,y,none,C,,,,,,B14,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",158
+fleet.hbm.ai_use_share,params/china_fleet.csv,china_fleet,True,True,0.05,0.95,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,163
+fleet.hbm.ai_use_growth_q,params/china_fleet.csv,china_fleet,True,True,0,0,0.03,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,343
+fleet.pre_cut_conc,params/china_fleet.csv,china_fleet,True,True,0,0.7,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,104
+realloc.mix.reach,params/china_fleet.csv,china_fleet,True,True,0.3,0.8,1.0,share of the donor pool,y,none,B,,,,,,B15,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",45
+realloc.mix.lag_q,params/china_fleet.csv,china_fleet,True,True,0,1,4,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,182
+realloc.mix.ramp_q,params/china_fleet.csv,china_fleet,True,True,0,2,6,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,242
+realloc.mix.ceiling,params/china_fleet.csv,china_fleet,True,True,0,1,1,share of the gap,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,19
+realloc.parts.reach,params/china_fleet.csv,china_fleet,True,True,0.3,0.7,1,share of the donor pool,y,none,C,,,,,,B15,,CSIS,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",249
+realloc.parts.lag_q,params/china_fleet.csv,china_fleet,True,True,0,1,2,quarters,y,none,,,,,,sourcing/B15.csv:12,,,,0,False,traceable: sourcing table row for this parameter,460
+realloc.parts.ramp_q,params/china_fleet.csv,china_fleet,True,True,0,2,4,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,473
+realloc.parts.ceiling,params/china_fleet.csv,china_fleet,True,True,0.3,1,1,share of the gap,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,234
+realloc.consumables.reach,params/china_fleet.csv,china_fleet,True,True,0.3,0.8,1.0,share of the donor pool,y,none,C,,,,,,B15,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",330
+realloc.consumables.lag_q,params/china_fleet.csv,china_fleet,True,True,0,0,1,quarters,y,none,,,,,,sourcing/B15.csv:28,,,,0,False,traceable: sourcing table row for this parameter,519
+realloc.consumables.ramp_q,params/china_fleet.csv,china_fleet,True,True,0,1,2,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,522
+realloc.consumables.ceiling,params/china_fleet.csv,china_fleet,True,True,0,1,1,share of the gap,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,60
+realloc.tools.reach,params/china_fleet.csv,china_fleet,True,True,0,0.6,0.86,share of the donor pool,y,none,C,,,,,,B15,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",20
+realloc.tools.lag_q,params/china_fleet.csv,china_fleet,True,True,1,3,8,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,55
+realloc.tools.ramp_q,params/china_fleet.csv,china_fleet,True,True,1,4,10,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,189
+realloc.tools.ceiling,params/china_fleet.csv,china_fleet,True,True,0.3,1,1,share of the gap,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,89
+realloc.service.reach,params/china_fleet.csv,china_fleet,True,True,0,0.6,1.0,share of the donor pool,y,none,C,,,,,,B15,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",32
+realloc.service.lag_q,params/china_fleet.csv,china_fleet,True,True,0,1,3,quarters,y,none,,,,,,sourcing/B15.csv:16,,,,0,False,traceable: sourcing table row for this parameter,166
+realloc.service.ramp_q,params/china_fleet.csv,china_fleet,True,True,0,2,4,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,288
+realloc.parts.reach.etch,params/china_fleet.csv,china_fleet,True,True,0.05,0.3,0.7,share of the donor pool,y,none,,,,,,,B15,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",291
+realloc.tools.reach.etch,params/china_fleet.csv,china_fleet,True,True,0.05,0.3,0.7,share of the donor pool,y,none,C,,,,,,B15,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",225
+realloc.tools.lag_q.etch,params/china_fleet.csv,china_fleet,True,True,1,2,4,quarters,y,none,C,,,,,sourcing/B15.csv:21,B15,,SMIC,0,False,traceable: sourcing table row for this parameter,535
+realloc.parts.reach.hbm,params/china_fleet.csv,china_fleet,True,True,0,0.1,0.4,share of the donor pool,y,none,C,,,,,,B15,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+realloc.tools.reach.hbm,params/china_fleet.csv,china_fleet,True,True,0,0.1,0.4,share of the donor pool,y,none,C,,,,,,B15,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+realloc.parts.yield,params/china_fleet.csv,china_fleet,True,True,0.2,0.5,0.9,share,y,none,C,,,,,,B15,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",140
+realloc.tools.derate,params/china_fleet.csv,china_fleet,True,True,0.1,0.9,1,ratio,y,none,C,,,,,,B15,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",31
+realloc.rest_floor,params/china_fleet.csv,china_fleet,True,True,0.3,0.6,0.9,share of baseline output,y,none,C,,,,,sourcing/B15.csv:31,B15,,,0,False,traceable: sourcing table row for this parameter,535
+realloc.intensity,params/china_fleet.csv,china_fleet,True,True,0,0.5,1,share,y,none,C/B,,,,,sourcing/B15.csv:29,B15,,,0,False,traceable: sourcing table row for this parameter,535
+service.scanner.cover,params/china_fleet.csv,china_fleet,True,True,0.02,0.1,0.3,share of tools,y,none,C,,,,,,B13b,,CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",91
+service.scanner.cover_growth_q,params/china_fleet.csv,china_fleet,True,True,0,0.04,0.15,per quarter,y,none,C,,,,,,B13b,,CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",80
+service.scanner.cover_max,params/china_fleet.csv,china_fleet,True,True,0.3,0.7,0.95,share of tools,y,none,C,,,,,,B13b,,CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",102
+service.etch.cover,params/china_fleet.csv,china_fleet,True,True,0.2,0.8,1,share of tools,y,none,B,,,,,,B13b,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",77
+service.etch.cover_growth_q,params/china_fleet.csv,china_fleet,True,True,0,0.03,0.1,per quarter,y,none,B,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",63
+service.etch.cover_max,params/china_fleet.csv,china_fleet,True,False,,1,,share of tools,y,none,B,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+service.hbm.cover,params/china_fleet.csv,china_fleet,True,True,0.3,0.6,0.9,share of tools,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",331
+service.hbm.cover_growth_q,params/china_fleet.csv,china_fleet,True,True,0,0.03,0.1,per quarter,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",351
+service.hbm.cover_max,params/china_fleet.csv,china_fleet,True,False,,1,,share of tools,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+service.local_cover,params/china_fleet.csv,china_fleet,True,True,0,0.3,0.7,share of tools,y,none,B,,,,,,B18,,ASML,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",535
+service.local_lag_q,params/china_fleet.csv,china_fleet,True,True,1,3,8,quarters,y,none,C,,,,,,B18,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner.light_source.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.01,0.04,share per quarter,y,none,C,,,,,sourcing/B13c.csv:2,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.scanner.light_source.recal,params/china_fleet.csv,china_fleet,True,True,0.2,0.8,1,share,y,none,C,,,,,,B13b,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",206
+svc.scanner.bandwidth.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.01,0.04,share per quarter,y,none,C,,,,,sourcing/B13c.csv:3,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.scanner.bandwidth.recal,params/china_fleet.csv,china_fleet,True,True,0.2,0.5,0.8,share,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",241
+svc.scanner.bandwidth.node_x,params/china_fleet.csv,china_fleet,True,True,1.5,3.0,7.5,multiple,y,none,C,,,,,sourcing/B13c.csv:21,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.scanner.lens.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.025,0.11,share per quarter,y,none,C,,,,,sourcing/B13c.csv:4,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.scanner.lens.recal,params/china_fleet.csv,china_fleet,True,True,0.31,0.62,0.93,share,y,none,C,,,,,sourcing/B13c.csv:18,B13b,,,0,True,traceable: sourcing table row for this parameter,108
+svc.scanner.lens.node_x,params/china_fleet.csv,china_fleet,True,True,1.7,3.4,8.5,multiple,y,none,C,,,,,sourcing/B13c.csv:22,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.scanner.stages.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.025,0.1,share per quarter,y,none,C,,,,,sourcing/B13c.csv:5,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.scanner.stages.recal,params/china_fleet.csv,china_fleet,True,True,0.28,0.72,1,share,y,none,C,,,,,,B13b,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",105
+svc.scanner.stages.node_x,params/china_fleet.csv,china_fleet,True,True,1.7,3.4,8.5,multiple,y,none,C,,,,,sourcing/B13c.csv:23,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.scanner.sensors.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.015,0.07,share per quarter,y,none,C,,,,,sourcing/B13c.csv:6,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.scanner.sensors.recal,params/china_fleet.csv,china_fleet,True,True,0.3,0.7,1,share,y,none,C,,,,,,B13b,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",134
+svc.scanner.sensors.node_x,params/china_fleet.csv,china_fleet,True,True,1.8,3.5,8.8,multiple,y,none,C,,,,,sourcing/B13c.csv:24,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.scanner.immersion.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.01,0.04,share per quarter,y,none,C,,,,,sourcing/B13c.csv:7,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.scanner.immersion.recal,params/china_fleet.csv,china_fleet,True,True,0.2,0.8,1,share,y,none,C,,,,,sourcing/B13c.csv:19,B13b,,,0,True,traceable: sourcing table row for this parameter,167
+svc.scanner.handling.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.003,0.015,share per quarter,y,none,C,,,,,sourcing/B13c.csv:8,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.scanner.handling.recal,params/china_fleet.csv,china_fleet,True,True,0.1,0.9,1,share,y,none,C,,,,,,B13b,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",202
+svc.scanner.calibration.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.025,0.12,share per quarter,y,none,C,,,,,sourcing/B13c.csv:9,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.scanner.calibration.recal,params/china_fleet.csv,china_fleet,True,True,0.3,0.6,0.9,share,y,none,C,,,,,sourcing/B13c.csv:20,B13b,,,0,False,traceable: sourcing table row for this parameter,151
+svc.scanner.calibration.node_x,params/china_fleet.csv,china_fleet,True,True,2.3,4.6,11.5,multiple,y,none,C,,,,,sourcing/B13c.csv:25,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.scanner.diagnostics.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.01,0.04,share per quarter,y,none,C,,,,,sourcing/B13c.csv:11,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.scanner.diagnostics.recal,params/china_fleet.csv,china_fleet,True,True,0.3,0.6,0.9,share,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",129
+svc.etch.chamber.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.02,0.06,share per quarter,y,none,C,,,,,sourcing/B13c.csv:12,B13b,,,0,False,traceable: sourcing table row for this parameter,35
+svc.etch.chamber.recal,params/china_fleet.csv,china_fleet,True,True,0.15,0.85,1,share,y,none,C,,,,,,B13b,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",56
+svc.etch.chamber.node_x,params/china_fleet.csv,china_fleet,True,True,1.2,2.5,6.2,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.etch.rf.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.01,0.04,share per quarter,y,none,C,,,,,sourcing/B13c.csv:13,B13b,,,0,False,traceable: sourcing table row for this parameter,57
+svc.etch.rf.recal,params/china_fleet.csv,china_fleet,True,True,0.2,0.8,1,share,y,none,C,,,,,,B13b,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",96
+svc.etch.software.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.01,0.03,share per quarter,y,none,C,,,,,sourcing/B13c.csv:14,B13b,,,0,False,traceable: sourcing table row for this parameter,78
+svc.etch.software.recal,params/china_fleet.csv,china_fleet,True,True,0.15,0.85,1,share,y,none,C,,,,,,B13b,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",131
+svc.tsv.profile.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.02,0.06,share per quarter,y,none,C,,,,,sourcing/B13c.csv:15,B13b,,,0,False,traceable: sourcing table row for this parameter,398
+svc.tsv.profile.recal,params/china_fleet.csv,china_fleet,True,True,0.2,0.8,1,share,y,none,C,,,,,,B13b,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",430
+svc.tsv.profile.node_x,params/china_fleet.csv,china_fleet,True,True,1.0,1.0,2.0,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.bond.alignment.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.03,0.08,share per quarter,y,none,C,,,,,sourcing/B13c.csv:16,B13b,,,0,False,traceable: sourcing table row for this parameter,465
+svc.bond.alignment.recal,params/china_fleet.csv,china_fleet,True,True,0.3,0.7,1,share,y,none,C,,,,,,B13b,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",458
+svc.bond.alignment.node_x,params/china_fleet.csv,china_fleet,True,True,1.0,1.5,3.8,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.hbm_other.process.drift_q,params/china_fleet.csv,china_fleet,True,True,0,0.02,0.06,share per quarter,y,none,C,,,,,sourcing/B13c.csv:17,B13b,,,0,False,traceable: sourcing table row for this parameter,237
+svc.hbm_other.process.recal,params/china_fleet.csv,china_fleet,True,True,0.25,0.75,1,share,y,none,C,,,,,,B13b,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",257
+svc.hbm_other.process.node_x,params/china_fleet.csv,china_fleet,True,True,1.0,1.0,2.0,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+brick.u,params/china_fleet.csv,scenario,True,True,0,0.5,1,quantile,y,none,,,,,,,,,,0,False,gap: no source reference,535
+brick.possible,params/china_fleet.csv,scenario,True,True,0,0.2,0.6,probability,y,none,C,,,,,sourcing/B18.csv:2,B18,,,0,False,traceable: sourcing table row for this parameter,535
+brick.exposed_share,params/china_fleet.csv,scenario,True,True,0.05,0.4,1.0,share of fleet,y,none,C,,,,,sourcing/B18.csv:3,B18,,,0,False,traceable: sourcing table row for this parameter,535
+brick.delay_q,params/china_fleet.csv,scenario,True,True,0,1,4,quarters,y,none,C,,,,,sourcing/B18.csv:4,B18,,,0,False,traceable: sourcing table row for this parameter,535
+brick.teardown.rate_mult,params/china_fleet.csv,scenario,True,True,1,1.15,2.15,multiple,y,none,C,,,,,sourcing/B18.csv:6,B18,,,0,True,traceable: sourcing table row for this parameter,535
+brick.teardown.lag_cut_q,params/china_fleet.csv,scenario,True,True,0,1,4,quarters,y,none,C,,,,,sourcing/B18.csv:7,B18,,,0,False,traceable: sourcing table row for this parameter,535
+brick.teardown.already_captured,params/china_fleet.csv,scenario,True,True,0.3,0.7,1,share,y,none,C,,,,,sourcing/B18.csv:5,B18,,ASML; Reuters,0,True,traceable: sourcing table row for this parameter,535
+ally.leakage.NL,params/china_fleet.csv,scenario,True,True,0.1,0.45,0.9,share,y,none,,,,,,sourcing/B17.csv:27,B17,,,0,False,traceable: sourcing table row for this parameter,16
+ally.leakage.JP,params/china_fleet.csv,scenario,True,True,0.2,0.6,1.0,share,y,none,C,,,,,sourcing/B17.csv:33,B17,,,0,False,traceable: sourcing table row for this parameter,23
+ally.leakage.decay_q,params/china_fleet.csv,scenario,True,True,0.5,2,20,quarters,y,none,,,,,,sourcing/B17.csv:35,B17,,,0,False,traceable: sourcing table row for this parameter,9
+ally.cert_q,params/china_fleet.csv,scenario,True,True,0,1,4,quarters,y,none,A,,,,,,B17,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",69
+fold.u,params/china_fleet.csv,scenario,True,True,0,0.5,1,quantile,y,none,,,,,,,,,,0,False,gap: no source reference,34
+fold.prob,params/china_fleet.csv,scenario,True,True,0.3,0.6,0.9,probability,y,none,C,,,,,sourcing/B18.csv:23,B18,,,0,False,traceable: sourcing table row for this parameter,41
+fold.q,params/china_fleet.csv,scenario,True,True,0.25,0.5,2,quarters,n,C,B,,,,,,B18,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",318
+fold.relief_goods,params/china_fleet.csv,scenario,True,True,0.2,0.6,1.0,share,y,none,C,,,,,,B18,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",218
+fold.relief_service,params/china_fleet.csv,scenario,True,True,0.2,0.6,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,282
+fold.retal_relief,params/china_fleet.csv,scenario,True,True,0.3,0.7,1.0,share,y,none,,,,,,,B3,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",179
+fold.cert_extra_q,params/china_fleet.csv,scenario,True,True,0,1,4,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,97
+retal.TC.depth,params/china_fleet.csv,scenario,True,True,0.1,0.9,1,share,y,none,,,,,,,B3,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",12
+sample.fold.factor,params/china_fleet.csv,sampling,True,True,0,0.5,1,quantile,y,none,,,,,,,,,,0,False,gap: no source reference,535
+sample.fold.corr,params/china_fleet.csv,sampling,True,True,0,0.5,0.9,correlation,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+nonfab.licensed.u,params/china_fleet.csv,china_conversion,True,True,0,0.5,1,quantile,y,none,,,,,,,,,,0,False,gap: no source reference,15
+nonfab.licensed.fill_prob,params/china_fleet.csv,china_conversion,True,True,0.05,0.3,0.7,probability,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,29
+nonfab.licensed.share_ration,params/china_fleet.csv,china_conversion,True,True,0.01,0.07,0.15,x fab output per quarter at 2027Q1,n,C,B,,,,,,B9b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",62
+nonfab.licensed.share_fill,params/china_fleet.csv,china_conversion,True,True,0.27,0.55,0.825,x fab output per quarter at 2027Q1,y,none,B,,,,,,B9b,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",47
+concession.licensed_add_ration,params/china_fleet.csv,scenario,True,True,0,0.01,0.05,x fab output per quarter at 2027Q1,n,C,B,,,,,,B9b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+concession.licensed_add_fill,params/china_fleet.csv,scenario,True,True,0,0.1,0.4,x fab output per quarter at 2027Q1,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+import.pullforward_share,params/china_fleet.csv,china_fleet,True,True,0,0.15,0.4,share,y,none,C/B,,,,,sourcing/B18.csv:13,B18,,CTS,0,False,traceable: sourcing table row for this parameter,535
+import.pullforward_decay_q,params/china_fleet.csv,china_fleet,True,True,4,8,16,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+surge.multiple,params/china_fleet.csv,china_fleet,True,True,1,1.4,2.4,multiple of baseline pace,y,none,C/A,,,,,sourcing/B18.csv:15,B18,,ASML,0,True,traceable: sourcing table row for this parameter,535
+surge.delivery_cap,params/china_fleet.csv,china_fleet,True,True,1,1.6,2.6,multiple of baseline pace,y,none,C,,,,,sourcing/B18.csv:16,B18,,,0,True,traceable: sourcing table row for this parameter,535
+surge.window_q,params/china_fleet.csv,china_fleet,True,True,0.5,2.5,3,quarters,n,C,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+idle.logic.share,params/china_fleet.csv,china_fleet,True,True,0,0.2,0.55,share of fleet,y,none,C/C/B,,,,,,B14; B18,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+idle.etch.share,params/china_fleet.csv,china_fleet,True,True,0,0.05,0.25,share of fleet,y,none,C,,,,,sourcing/B14.csv:32; sourcing/B18.csv:10,B14; B18,,SMIC,0,False,traceable: sourcing table row for this parameter,535
+idle.hbm.share,params/china_fleet.csv,china_fleet,True,True,0,0,0.1,share of fleet,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+litho_cn.vintage.2016,params/china_fleet.csv,china_litho,True,False,,32,,tools (weight),n,C,B,,,,,,B14,,CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+litho_cn.vintage.2019,params/china_fleet.csv,china_litho,True,False,,8,,tools (weight),n,C,B,,,,,,B14,,CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+litho_cn.vintage.2020,params/china_fleet.csv,china_litho,True,False,,15,,tools (weight),n,C,B,,,,,,B14,,CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+litho_cn.vintage.2021,params/china_fleet.csv,china_litho,True,False,,16,,tools (weight),n,C,B,,,,,,B14,,CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+litho_cn.vintage.2022,params/china_fleet.csv,china_litho,True,False,,21,,tools (weight),n,C,B,,,,,,B14,,CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+litho_cn.vintage.2023,params/china_fleet.csv,china_litho,True,False,,57,,tools (weight),n,C,B,,,,,,B14,,CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+litho_cn.vintage.2024,params/china_fleet.csv,china_litho,True,False,,90,,tools (weight),n,C,B,,,,,,B14,,CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+litho_cn.vintage.2025,params/china_fleet.csv,china_litho,True,False,,94,,tools (weight),n,C,B,,,,,,B14,,CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+litho_cn.vintage.2026,params/china_fleet.csv,china_litho,True,False,,58,,tools (weight),n,C,B,,,,,,B14,,CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+sample.ally.factor,params/china_fleet.csv,sampling,True,True,0,0.5,1,quantile,y,none,,,,,,,B17,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+sample.ally.corr,params/china_fleet.csv,sampling,True,True,0,0.5,0.9,correlation,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+svc.severity.scanner,params/china_fleet.csv,china_fleet,True,True,0,1,3.3,multiple,y,none,C,,,,,sourcing/B13c.csv:26,B13b,,,0,False,traceable: sourcing table row for this parameter,535
+svc.severity.process,params/china_fleet.csv,china_fleet,True,True,0,1,3.3,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner.light_source.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner.bandwidth.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner.lens.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner.stages.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner.sensors.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner.immersion.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner.handling.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner.calibration.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner.diagnostics.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.etch.chamber.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.etch.rf.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.etch.software.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.tsv.profile.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.bond.alignment.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.hbm_other.process.dev,params/china_fleet.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,C,,,,,,B13b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+allyfold.NL.follow_prob,params/china_fleet.csv,scenario,True,True,0.15,0.5,0.9,share,y,none,C,,,,,sourcing/B19.csv:2,B17; B19,,,0,False,traceable: sourcing table row for this parameter,535
+allyfold.JP.follow_prob,params/china_fleet.csv,scenario,True,True,0.1,0.4,0.85,share,y,none,C,,,,,sourcing/B19.csv:3,B17; B19,,CSIS; TrendForce,0,False,traceable: sourcing table row for this parameter,535
+allyfold.NL.follow_lag_q,params/china_fleet.csv,scenario,True,True,0.1,0.5,3,quarters,y,none,C,,,,,sourcing/B19.csv:4,B17; B19,,,0,False,traceable: sourcing table row for this parameter,535
+allyfold.JP.follow_lag_q,params/china_fleet.csv,scenario,True,True,0.25,1,4,quarters,y,none,C,,,,,sourcing/B19.csv:5,B17; B19,,,0,False,traceable: sourcing table row for this parameter,535
+allyfold.NL.follow_relief_goods,params/china_fleet.csv,scenario,True,True,0.1,0.5,1,share,y,none,C,,,,,sourcing/B19.csv:6,B17; B19,,,0,False,traceable: sourcing table row for this parameter,535
+allyfold.NL.follow_relief_service,params/china_fleet.csv,scenario,True,True,0.2,0.7,1,share,y,none,B/C,,,,,sourcing/B19.csv:7,B1; B17; B19,,,0,False,traceable: sourcing table row for this parameter,535
+allyfold.JP.follow_relief_goods,params/china_fleet.csv,scenario,True,True,0.1,0.4,1,share,y,none,C,,,,,sourcing/B19.csv:8,B17; B19,,,0,False,traceable: sourcing table row for this parameter,535
+allyfold.JP.follow_relief_service,params/china_fleet.csv,scenario,True,True,0.2,0.6,1,share,y,none,C,,,,,sourcing/B19.csv:9,B17; B19,,CTS,0,False,traceable: sourcing table row for this parameter,535
+allyfold.NL.solo_prob,params/china_fleet.csv,scenario,True,True,0.02,0.1,0.35,share,y,none,C,,,,,sourcing/B19.csv:10,B17; B19; B3,,,0,False,traceable: sourcing table row for this parameter,85
+allyfold.JP.solo_prob,params/china_fleet.csv,scenario,True,True,0.02,0.15,0.45,share,y,none,C,,,,,sourcing/B19.csv:11,B19,,TrendForce,0,False,traceable: sourcing table row for this parameter,535
+allyfold.NL.solo_lag_q,params/china_fleet.csv,scenario,True,True,0.25,0.75,3,quarters,y,none,C,,,,,sourcing/B19.csv:12,B17; B19; B3,,,0,False,traceable: sourcing table row for this parameter,276
+allyfold.JP.solo_lag_q,params/china_fleet.csv,scenario,True,True,0.5,2,8,quarters,y,none,C,,,,,sourcing/B19.csv:13,B19; B3,,,0,False,traceable: sourcing table row for this parameter,535
+allyfold.NL.solo_relief_goods,params/china_fleet.csv,scenario,True,True,0,0.3,0.8,share,y,none,C,,,,,sourcing/B19.csv:14,B17; B19,,,0,False,traceable: sourcing table row for this parameter,118
+allyfold.NL.solo_relief_service,params/china_fleet.csv,scenario,True,True,0,0.5,1,share,y,none,C,,,,,sourcing/B19.csv:15,B1; B17; B19,,,0,False,traceable: sourcing table row for this parameter,24
+allyfold.JP.solo_relief_goods,params/china_fleet.csv,scenario,True,True,0,0.25,0.7,share,y,none,C,,,,,sourcing/B19.csv:16,B19,,,0,False,traceable: sourcing table row for this parameter,535
+allyfold.JP.solo_relief_service,params/china_fleet.csv,scenario,True,True,0,0.4,1,share,y,none,C,,,,,sourcing/B19.csv:17,B17; B19,,,0,False,traceable: sourcing table row for this parameter,535
+allyfold.reimpose_prob,params/china_fleet.csv,scenario,True,True,0.2,0.6,0.95,share,y,none,C,,,,,,B1; B17; B18; B19,,ASML; CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+allyfold.reimpose_lag_q,params/china_fleet.csv,scenario,True,True,0.66,1,3,quarters,y,none,C,,,,,,B1; B17; B19,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+allyfold.NL.follow_u,params/china_fleet.csv,scenario,True,True,0,0.5,1,quantile,y,none,,,,,,,,,,0,False,gap: no source reference,535
+allyfold.NL.solo_u,params/china_fleet.csv,scenario,True,True,0,0.5,1,quantile,y,none,,,,,,,,,,0,False,gap: no source reference,18
+allyfold.JP.follow_u,params/china_fleet.csv,scenario,True,True,0,0.5,1,quantile,y,none,,,,,,,,,,0,False,gap: no source reference,535
+allyfold.JP.solo_u,params/china_fleet.csv,scenario,True,True,0,0.5,1,quantile,y,none,,,,,,,,,,0,False,gap: no source reference,535
+allyfold.reimpose_u,params/china_fleet.csv,scenario,True,True,0,0.5,1,quantile,y,none,,,,,,,,,,0,False,gap: no source reference,535
+ally.imposed_extra.NL,params/china_fleet.csv,scenario,True,True,0,0.3,0.7,share,y,none,C,,,,,,B17,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",138
+ally.imposed_extra.JP,params/china_fleet.csv,scenario,True,True,0,0.3,0.7,share,y,none,C,,,,,,B17,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",211
+svc.gate.coupling_q,params/china_fleet.csv,china_fleet,True,True,0,0.25,1.25,per quarter,y,none,D,,,,,sourcing/B13c.csv:29,B13c,Q1,,0,False,traceable: sourcing table row for this parameter,535
+fleet.logic.ai_inflow_share,params/china_fleet.csv,china_fleet,True,True,0.11,0.22,0.35,share,y,none,C,,,,,,B20,,CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",90
+fleet.logic.ai_divert_q,params/china_fleet.csv,china_fleet,True,True,0,0.6,2.5,tools/quarter,y,none,C,,,,,,B20,,CTS; SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",147
+hbm.headroom,params/china_hbm.csv,china_hbm,True,True,0.15,0.6,1.6,ratio,y,none,,,,,,,,,Reuters; SemiAnalysis; prospectus,0,False,"cited, not located (source named only)",5
+hbm_bond.N_W0,params/china_hbm.csv,china_hbm,True,False,,100,,tools,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+hbm_bond.tool_lever,params/china_hbm.csv,china_hbm,False,False,,KR,,lever,n,,,,,,,,,,,0,False,gap: no source reference,
+hbm_bond.A_rel_start,params/china_hbm.csv,china_hbm,True,True,0.03333,0.1,0.3,multiple of baseline tool imports,y,none,,,,,,sourcing/B21.csv:42,,,,0,True,traceable: sourcing table row for this parameter,499
+hbm_bond.A_rel_end,params/china_hbm.csv,china_hbm,True,True,0.1,0.3,0.9,multiple of baseline tool imports,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,445
+hbm_bond.alpha_tool,params/china_hbm.csv,china_hbm,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,527
+hbm_bond.delta_tool_q,params/china_hbm.csv,china_hbm,True,True,2,6,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,524
+hbm_bond.bond_head.lever,params/china_hbm.csv,china_hbm,False,False,,KR,,lever,y,,,,,,,,,,,0,False,gap: no source reference,
+hbm_bond.bond_head.mean_yr,params/china_hbm.csv,china_hbm,True,True,1.0,2.0,4.0,years,y,none,,,,,,,,,,0,False,gap: no source reference,535
+hbm_bond.bond_head.cover_scale,params/china_hbm.csv,china_hbm,True,True,0.1,1,3,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,535
+hbm_bond.bond_head.alpha,params/china_hbm.csv,china_hbm,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+hbm_bond.bond_head.delta_q,params/china_hbm.csv,china_hbm,True,True,2,6,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,535
+hbm_bond.headroom,params/china_hbm.csv,china_hbm,True,True,0.6,1,1.8,multiplier on hbm.headroom,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,121
+hbm_bond.beta,params/china_hbm.csv,china_hbm,True,True,0,0.5,1.5,-,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,459
+hbm_bond.M0_rel,params/china_hbm.csv,china_hbm,True,True,0.3,1,2,ratio,y,none,,,,,,,,,Epoch,0,True,"cited, not located (source named only); self-declared placeholder or assumption",250
+hbm_bond.tau_D_rel,params/china_hbm.csv,china_hbm,True,True,0.2,0.5,1,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,403
+hbm_bond.qual_lag_q,params/china_hbm.csv,china_hbm,True,True,1,4,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,401
+hbm_bond.bond_head.k,params/china_hbm.csv,china_hbm,True,True,1,2,4,-,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+hbm_bond.bond_head.r,params/china_hbm.csv,china_hbm,True,True,0,0.25,0.9,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+hbm_bond.bond_head.pi,params/china_hbm.csv,china_hbm,True,True,0.2,1,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+hbm_bond.bond_head.dom_share_end,params/china_hbm.csv,china_hbm,True,True,0,0,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+hbm_depo.N_W0,params/china_hbm.csv,china_hbm,True,False,,100,,tools,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+hbm_depo.tool_lever,params/china_hbm.csv,china_hbm,False,False,,US,,lever,n,,,,,,,,,,,0,False,gap: no source reference,
+hbm_depo.A_rel_start,params/china_hbm.csv,china_hbm,True,True,0.06667,0.2,0.6,multiple of baseline tool imports,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,476
+hbm_depo.A_rel_end,params/china_hbm.csv,china_hbm,True,True,0.1667,0.5,1.5,multiple of baseline tool imports,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,360
+hbm_depo.alpha_tool,params/china_hbm.csv,china_hbm,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,513
+hbm_depo.delta_tool_q,params/china_hbm.csv,china_hbm,True,True,3,6,10,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,490
+hbm_depo.depo_kit.lever,params/china_hbm.csv,china_hbm,False,False,,US,,lever,y,,,,,,,,,,,0,False,gap: no source reference,
+hbm_depo.depo_kit.mean_yr,params/china_hbm.csv,china_hbm,True,True,1.0,2.0,4.0,years,y,none,,,,,,,,,,0,False,gap: no source reference,488
+hbm_depo.depo_kit.cover_scale,params/china_hbm.csv,china_hbm,True,True,0.1,1,3,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,384
+hbm_depo.depo_kit.alpha,params/china_hbm.csv,china_hbm,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,451
+hbm_depo.depo_kit.delta_q,params/china_hbm.csv,china_hbm,True,True,2,6,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,429
+hbm_depo.headroom,params/china_hbm.csv,china_hbm,True,True,0.6,1,1.8,multiplier on hbm.headroom,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,66
+hbm_depo.beta,params/china_hbm.csv,china_hbm,True,True,0,0.5,1.5,-,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,420
+hbm_depo.M0_rel,params/china_hbm.csv,china_hbm,True,True,0.3,1,2,ratio,y,none,,,,,,,,,Epoch,0,True,"cited, not located (source named only); self-declared placeholder or assumption",68
+hbm_depo.tau_D_rel,params/china_hbm.csv,china_hbm,True,True,0.4,0.8,1,ratio,y,none,,,,,,,,,annual report,0,True,"cited, not located (source named only); self-declared placeholder or assumption",402
+hbm_depo.qual_lag_q,params/china_hbm.csv,china_hbm,True,True,1,4,8,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,379
+hbm_depo.depo_kit.k,params/china_hbm.csv,china_hbm,True,True,1,2,4,-,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,493
+hbm_depo.depo_kit.r,params/china_hbm.csv,china_hbm,True,True,0,0.25,0.9,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,417
+hbm_depo.depo_kit.pi,params/china_hbm.csv,china_hbm,True,True,0.2,1,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,408
+hbm_depo.depo_kit.dom_share_end,params/china_hbm.csv,china_hbm,True,True,0,0,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,440
+hbm_metro.N_W0,params/china_hbm.csv,china_hbm,True,False,,100,,tools,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+hbm_metro.tool_lever,params/china_hbm.csv,china_hbm,False,False,,US,,lever,n,,,,,,,,,,,0,False,gap: no source reference,
+hbm_metro.A_rel_start,params/china_hbm.csv,china_hbm,True,True,0.03333,0.1,0.3,multiple of baseline tool imports,y,none,,,,,,sourcing/B21.csv:43,,,,0,True,traceable: sourcing table row for this parameter,494
+hbm_metro.A_rel_end,params/china_hbm.csv,china_hbm,True,True,0.1,0.3,0.9,multiple of baseline tool imports,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,443
+hbm_metro.alpha_tool,params/china_hbm.csv,china_hbm,True,True,0,0.2,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,528
+hbm_metro.delta_tool_q,params/china_hbm.csv,china_hbm,True,True,2,6,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,472
+hbm_metro.sensor_module.lever,params/china_hbm.csv,china_hbm,False,False,,US,,lever,y,,,,,,,,,,,0,False,gap: no source reference,
+hbm_metro.sensor_module.mean_yr,params/china_hbm.csv,china_hbm,True,True,1.5,3.0,6.0,years,y,none,,,,,,,,,,0,False,gap: no source reference,338
+hbm_metro.sensor_module.cover_scale,params/china_hbm.csv,china_hbm,True,True,0.1,1,3,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,306
+hbm_metro.sensor_module.alpha,params/china_hbm.csv,china_hbm,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,410
+hbm_metro.sensor_module.delta_q,params/china_hbm.csv,china_hbm,True,True,2,6,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,500
+hbm_metro.headroom,params/china_hbm.csv,china_hbm,True,True,0.6,1,1.8,multiplier on hbm.headroom,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,231
+hbm_metro.beta,params/china_hbm.csv,china_hbm,True,True,0,0.5,1.5,-,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,348
+hbm_metro.M0_rel,params/china_hbm.csv,china_hbm,True,True,0.3,1,2,ratio,y,none,,,,,,,,,Epoch,0,True,"cited, not located (source named only); self-declared placeholder or assumption",212
+hbm_metro.tau_D_rel,params/china_hbm.csv,china_hbm,True,True,0.2,0.5,1,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,406
+hbm_metro.qual_lag_q,params/china_hbm.csv,china_hbm,True,True,1,4,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,374
+hbm_metro.sensor_module.k,params/china_hbm.csv,china_hbm,True,True,1,2,4,-,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,454
+hbm_metro.sensor_module.r,params/china_hbm.csv,china_hbm,True,True,0,0.25,0.9,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,428
+hbm_metro.sensor_module.pi,params/china_hbm.csv,china_hbm,True,True,0.2,1,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,469
+hbm_metro.sensor_module.dom_share_end,params/china_hbm.csv,china_hbm,True,True,0,0,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,413
+hbm_thin.N_W0,params/china_hbm.csv,china_hbm,True,False,,100,,tools,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+hbm_thin.tool_lever,params/china_hbm.csv,china_hbm,False,False,,JP,,lever,n,,,,,,,,,,,0,False,gap: no source reference,
+hbm_thin.A_rel_start,params/china_hbm.csv,china_hbm,True,True,0.03333,0.1,0.3,multiple of baseline tool imports,y,C,,,,,,sourcing/B21.csv:41,,,,0,True,traceable: sourcing table row for this parameter,362
+hbm_thin.A_rel_end,params/china_hbm.csv,china_hbm,True,True,0.1,0.3,0.9,multiple of baseline tool imports,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,267
+hbm_thin.alpha_tool,params/china_hbm.csv,china_hbm,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,373
+hbm_thin.delta_tool_q,params/china_hbm.csv,china_hbm,True,True,2,6,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,344
+hbm_thin.wheel_blade.lever,params/china_hbm.csv,china_hbm,False,False,,JP,,lever,y,,,,,,,,,,,0,False,gap: no source reference,
+hbm_thin.wheel_blade.mean_yr,params/china_hbm.csv,china_hbm,True,True,0.02,0.05,0.25,years,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+hbm_thin.wheel_blade.cover_scale,params/china_hbm.csv,china_hbm,True,True,0.1,1,3,multiplier,y,C,,P1A-018,,,,,,,SMIC,0,True,traceable: claim or ledger id,95
+hbm_thin.wheel_blade.alpha,params/china_hbm.csv,china_hbm,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,126
+hbm_thin.wheel_blade.delta_q,params/china_hbm.csv,china_hbm,True,True,2,6,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,209
+hbm_thin.headroom,params/china_hbm.csv,china_hbm,True,True,0.6,1,1.8,multiplier on hbm.headroom,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,106
+hbm_thin.beta,params/china_hbm.csv,china_hbm,True,True,0,0.5,1.5,-,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,329
+hbm_thin.M0_rel,params/china_hbm.csv,china_hbm,True,True,0.3,1,2,ratio,y,none,,,,,,,,,Epoch,0,True,"cited, not located (source named only); self-declared placeholder or assumption",183
+hbm_thin.tau_D_rel,params/china_hbm.csv,china_hbm,True,True,0.2,0.5,1,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,298
+hbm_thin.qual_lag_q,params/china_hbm.csv,china_hbm,True,True,1,4,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,197
+hbm_thin.wheel_blade.k,params/china_hbm.csv,china_hbm,True,False,,2,,-,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+hbm_thin.wheel_blade.r,params/china_hbm.csv,china_hbm,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_thin.wheel_blade.pi,params/china_hbm.csv,china_hbm,True,False,,1,,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+hbm_thin.wheel_blade.dom_share_end,params/china_hbm.csv,china_hbm,True,True,0,0,1,share,y,C,,,,,,,,,,0,False,gap: no source reference,204
+hbm_tsv.N_W0,params/china_hbm.csv,china_hbm,True,False,,100,,tools,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+hbm_tsv.tool_lever,params/china_hbm.csv,china_hbm,False,False,,US,,lever,n,,,,,,,,,,TrendForce,0,False,"cited, not located (source named only)",
+hbm_tsv.A_rel_start,params/china_hbm.csv,china_hbm,True,True,0.06667,0.2,0.6,multiple of baseline tool imports,y,none,,,,,,sourcing/B21.csv:40,,,,0,True,traceable: sourcing table row for this parameter,421
+hbm_tsv.A_rel_end,params/china_hbm.csv,china_hbm,True,True,0.1667,0.5,1.5,multiple of baseline tool imports,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,370
+hbm_tsv.alpha_tool,params/china_hbm.csv,china_hbm,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,487
+hbm_tsv.delta_tool_q,params/china_hbm.csv,china_hbm,True,True,3,6,10,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,505
+hbm_tsv.chamber_kit.lever,params/china_hbm.csv,china_hbm,False,False,,US,,lever,y,,,,,,,,,,,0,False,gap: no source reference,
+hbm_tsv.chamber_kit.mean_yr,params/china_hbm.csv,china_hbm,True,True,0.8333,1.5,2.7,years,y,C,,P1A-049,,,,,,,,0,False,traceable: claim or ledger id,299
+hbm_tsv.chamber_kit.cover_scale,params/china_hbm.csv,china_hbm,True,True,0.1,1,3,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,385
+hbm_tsv.chamber_kit.alpha,params/china_hbm.csv,china_hbm,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,319
+hbm_tsv.chamber_kit.delta_q,params/china_hbm.csv,china_hbm,True,True,2,6,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,441
+hbm_tsv.headroom,params/china_hbm.csv,china_hbm,True,True,0.6,1,1.8,multiplier on hbm.headroom,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,154
+hbm_tsv.beta,params/china_hbm.csv,china_hbm,True,True,0,0.5,1.5,-,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,404
+hbm_tsv.M0_rel,params/china_hbm.csv,china_hbm,True,True,0.3,1,2,ratio,y,none,,,,,,,,,Epoch,0,True,"cited, not located (source named only); self-declared placeholder or assumption",223
+hbm_tsv.tau_D_rel,params/china_hbm.csv,china_hbm,True,True,0.2,0.5,1,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,397
+hbm_tsv.qual_lag_q,params/china_hbm.csv,china_hbm,True,True,1,4,8,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,364
+hbm_tsv.chamber_kit.k,params/china_hbm.csv,china_hbm,True,True,1,2,4,-,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,432
+hbm_tsv.chamber_kit.r,params/china_hbm.csv,china_hbm,True,True,0,0.5,0.9,share,y,C,,P1A-049,,,,,,,,0,True,traceable: claim or ledger id,305
+hbm_tsv.chamber_kit.pi,params/china_hbm.csv,china_hbm,True,True,0.2,1,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,390
+hbm_tsv.chamber_kit.dom_share_end,params/china_hbm.csv,china_hbm,True,True,0,0,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,482
+hbm_thin.wheel_blade.dom_start_yr,params/china_hbm.csv,china_hbm,True,True,2027,2028,2032,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,172
+hbm_tsv.chamber_kit.r_keep,params/china_hbm.csv,china_hbm,True,True,0.05,0.5,0.95,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,353
+hbm_depo.depo_kit.r_keep,params/china_hbm.csv,china_hbm,True,True,0.05,0.5,0.95,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,438
+hbm_bond.bond_head.r_keep,params/china_hbm.csv,china_hbm,True,True,0.05,0.5,0.95,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+hbm_metro.sensor_module.r_keep,params/china_hbm.csv,china_hbm,True,True,0.05,0.5,0.95,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,418
+hbm_tsv.kappa0,params/china_hbm.csv,china_hbm,True,False,,1,,tool-passes/unit,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_tsv.A_ramp_q,params/china_hbm.csv,china_hbm,True,True,2,4,12,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,426
+hbm_tsv.A_scale,params/china_hbm.csv,china_hbm,True,False,,1,,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_tsv.service_loss,params/china_hbm.csv,china_hbm,True,True,0.05,0.3,0.95,share of throughput,y,none,,,,,,,,,,0,False,gap: no source reference,535
+hbm_tsv.service_tau_q,params/china_hbm.csv,china_hbm,True,True,1,11,20,quarters,y,none,,,,,,,,,ASML; Reuters,0,False,"cited, not located (source named only)",535
+hbm_depo.kappa0,params/china_hbm.csv,china_hbm,True,False,,1,,tool-passes/unit,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_depo.A_ramp_q,params/china_hbm.csv,china_hbm,True,True,2,4,12,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,316
+hbm_depo.A_scale,params/china_hbm.csv,china_hbm,True,False,,1,,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_depo.service_loss,params/china_hbm.csv,china_hbm,True,True,0.05,0.3,0.95,share of throughput,y,none,,,,,,,,,,0,False,gap: no source reference,535
+hbm_depo.service_tau_q,params/china_hbm.csv,china_hbm,True,True,1,11,20,quarters,y,none,,,,,,,,,ASML; Reuters,0,False,"cited, not located (source named only)",535
+hbm_bond.kappa0,params/china_hbm.csv,china_hbm,True,False,,1,,tool-passes/unit,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_bond.A_ramp_q,params/china_hbm.csv,china_hbm,True,True,2,4,12,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,501
+hbm_bond.A_scale,params/china_hbm.csv,china_hbm,True,False,,1,,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_bond.service_loss,params/china_hbm.csv,china_hbm,True,True,0.05,0.5,0.95,share of throughput,y,none,,,,,,,,,,0,False,gap: no source reference,535
+hbm_bond.service_tau_q,params/china_hbm.csv,china_hbm,True,True,1,11,20,quarters,y,none,,,,,,,,,ASML; Reuters,0,False,"cited, not located (source named only)",535
+hbm_thin.kappa0,params/china_hbm.csv,china_hbm,True,False,,1,,tool-passes/unit,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_thin.A_ramp_q,params/china_hbm.csv,china_hbm,True,True,2,4,12,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,337
+hbm_thin.A_scale,params/china_hbm.csv,china_hbm,True,False,,1,,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_thin.service_loss,params/china_hbm.csv,china_hbm,True,True,0.05,0.5,0.95,share of throughput,y,none,,,,,,,,,,0,False,gap: no source reference,535
+hbm_thin.service_tau_q,params/china_hbm.csv,china_hbm,True,True,1,11,20,quarters,y,none,,,,,,,,,ASML; Reuters,0,False,"cited, not located (source named only)",535
+hbm_metro.kappa0,params/china_hbm.csv,china_hbm,True,False,,1,,tool-passes/unit,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_metro.A_ramp_q,params/china_hbm.csv,china_hbm,True,True,2,4,12,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,498
+hbm_metro.A_scale,params/china_hbm.csv,china_hbm,True,False,,1,,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_metro.service_loss,params/china_hbm.csv,china_hbm,True,True,0.05,0.5,0.95,share of throughput,y,none,,,,,,,,,,0,False,gap: no source reference,535
+hbm_metro.service_tau_q,params/china_hbm.csv,china_hbm,True,True,1,11,20,quarters,y,none,,,,,,,,,ASML; Reuters,0,False,"cited, not located (source named only)",535
+hbm_tsv.chamber_kit.n,params/china_hbm.csv,china_hbm,True,False,,1,,parts/tool,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_tsv.chamber_kit.omega_q,params/china_hbm.csv,china_hbm,True,True,1,2,6,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,452
+hbm_tsv.chamber_kit.dom_share0,params/china_hbm.csv,china_hbm,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_tsv.chamber_kit.dom_start_yr,params/china_hbm.csv,china_hbm,True,True,2027,2028,2032,year,y,none,,,,,,,,,,0,False,gap: no source reference,456
+hbm_tsv.chamber_kit.dom_end_yr,params/china_hbm.csv,china_hbm,True,True,2029,2031,2036,year,y,none,,,,,,,,,,0,False,gap: no source reference,508
+hbm_depo.depo_kit.n,params/china_hbm.csv,china_hbm,True,False,,1,,parts/tool,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_depo.depo_kit.omega_q,params/china_hbm.csv,china_hbm,True,True,1,2,6,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,489
+hbm_depo.depo_kit.dom_share0,params/china_hbm.csv,china_hbm,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_depo.depo_kit.dom_start_yr,params/china_hbm.csv,china_hbm,True,True,2027,2028,2032,year,y,none,,,,,,,,,,0,False,gap: no source reference,480
+hbm_depo.depo_kit.dom_end_yr,params/china_hbm.csv,china_hbm,True,True,2029,2031,2036,year,y,none,,,,,,,,,,0,False,gap: no source reference,516
+hbm_bond.bond_head.n,params/china_hbm.csv,china_hbm,True,False,,1,,parts/tool,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_bond.bond_head.omega_q,params/china_hbm.csv,china_hbm,True,True,1,2,6,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,535
+hbm_bond.bond_head.dom_share0,params/china_hbm.csv,china_hbm,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_bond.bond_head.dom_start_yr,params/china_hbm.csv,china_hbm,True,True,2027,2028,2032,year,y,none,,,,,,,,,,0,False,gap: no source reference,535
+hbm_bond.bond_head.dom_end_yr,params/china_hbm.csv,china_hbm,True,True,2029,2031,2036,year,y,none,,,,,,,,,,0,False,gap: no source reference,535
+hbm_thin.wheel_blade.n,params/china_hbm.csv,china_hbm,True,False,,1,,parts/tool,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_thin.wheel_blade.omega_q,params/china_hbm.csv,china_hbm,True,False,,2,,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_thin.wheel_blade.dom_share0,params/china_hbm.csv,china_hbm,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_thin.wheel_blade.dom_end_yr,params/china_hbm.csv,china_hbm,True,True,2029,2031,2036,year,y,none,,,,,,,,,,0,False,gap: no source reference,251
+hbm_thin.wheel_blade.r_keep,params/china_hbm.csv,china_hbm,True,False,,0.5,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_metro.sensor_module.n,params/china_hbm.csv,china_hbm,True,False,,1,,parts/tool,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_metro.sensor_module.omega_q,params/china_hbm.csv,china_hbm,True,True,1,2,6,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,453
+hbm_metro.sensor_module.dom_share0,params/china_hbm.csv,china_hbm,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+hbm_metro.sensor_module.dom_start_yr,params/china_hbm.csv,china_hbm,True,True,2027,2028,2032,year,y,none,,,,,,,,,,0,False,gap: no source reference,341
+hbm_metro.sensor_module.dom_end_yr,params/china_hbm.csv,china_hbm,True,True,2029,2031,2036,year,y,none,,,,,,,,,,0,False,gap: no source reference,422
+hbm.growth_q,params/china_hbm.csv,china_hbm,True,True,0,0.12,0.22,per quarter,y,none,,,,,,sourcing/B6.csv:2; sourcing/B9.csv:7,,,Epoch; SemiAnalysis,0,True,traceable: sourcing table row for this parameter,26
+hbm_tsv.us_vendor_share,params/china_hbm.csv,china_hbm,True,False,,1,,share of fleet,y,none,,,,,,,,,TrendForce,0,False,"cited, not located (source named only)",
+hbm_depo.us_vendor_share,params/china_hbm.csv,china_hbm,True,True,0.8,0.87,0.95,share of fleet,y,none,,,,,,,,,,0,False,gap: no source reference,535
+hbm.pre_cut.US,params/china_hbm.csv,china_hbm,True,True,0,0.5,1,share of fleet,y,none,,,,,,,,,TrendForce,0,True,"cited, not located (source named only); self-declared placeholder or assumption",290
+mem.import_stock_q,params/china_hbm.csv,china_hbm,True,True,0,0.1,0.7,quarters of t=0 chip output,y,none,C,,,,,,B6,,Epoch,0,False,"cited, not located (sourcing file or research question named, no row-level link)",98
+mem.import_flow,params/china_hbm.csv,china_hbm,True,True,0,0.05,0.15,share of t=0 chip output per quarter,y,none,C,,,,,,B6,,Epoch,0,False,"cited, not located (sourcing file or research question named, no row-level link)",253
+mem.alt_share_max,params/china_hbm.csv,china_hbm,True,True,0.3,1,1,share of logic output,y,none,,,,,,,B6,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",84
+mem.alt_inference_value,params/china_hbm.csv,china_hbm,True,True,0.3,0.6,0.85,share,y,none,C,,,,,,B6,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",81
+mem.alt_training_value,params/china_hbm.csv,china_hbm,True,True,0.05,0.3,0.5,share,y,none,C,,,,,,B6,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",130
+mem.inference_share,params/china_hbm.csv,china_hbm,True,True,0.5,0.65,0.8,share,y,none,B,,,,,,B6,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",246
+mem.inference_share_end,params/china_hbm.csv,china_hbm,True,True,0.6,0.8,0.92,share,y,none,,,,,,,,,,0,False,gap: no source reference,317
+mem.alt_b_start_yr,params/china_hbm.csv,china_hbm,True,True,2029,2032,2040,year,y,none,C,,,,,,B6,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",240
+mem.alt_b_ramp_q,params/china_hbm.csv,china_hbm,True,True,6,12,24,quarters,y,none,C,,,,,,B6,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",354
+mem.alt_b_inference_value,params/china_hbm.csv,china_hbm,True,True,0.3,0.8,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,311
+litho.N_W0,params/china_litho.csv,china_litho,True,True,330,390,420,tools,n,B,,P2S-001,,trade:A3,,sourcing/B17.csv:24,,,ASML; CTS,0,False,traceable: claim or ledger id,103
+litho.tool_lever,params/china_litho.csv,china_litho,False,False,,NL,,lever,n,,,P2S-001,,,,,,,ASML,0,False,traceable: claim or ledger id,
+litho.headroom,params/china_litho.csv,china_litho,True,False,,1,,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,
+litho.kappa0,params/china_litho.csv,china_litho,True,False,,1,,tool-passes/wafer,y,none,,,,,,,,,,0,False,gap: no source reference,
+litho.beta,params/china_litho.csv,china_litho,True,True,0,0.5,1.5,-,y,none,,,,,,,,,,0,False,gap: no source reference,25
+litho.A_start,params/china_litho.csv,china_litho,True,True,0.5,1.25,3,tools/quarter,y,none,,P2A-015,,,,,,,Reuters,0,False,traceable: claim or ledger id,260
+litho.A_end,params/china_litho.csv,china_litho,True,True,2,5,12,tools/quarter,y,none,,,,,,,,,,0,False,gap: no source reference,48
+litho.A_ramp_q,params/china_litho.csv,china_litho,True,True,2,4,12,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,148
+litho.A_scale,params/china_litho.csv,china_litho,True,True,0.33,1,3,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,37
+litho.tau_D_rel,params/china_litho.csv,china_litho,True,True,0.1,0.4,0.65,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,50
+litho.qual_lag_q,params/china_litho.csv,china_litho,True,True,3,6,12,quarters,y,none,,,,,,,,,SMIC,0,False,"cited, not located (source named only)",53
+litho.light_src.k,params/china_litho.csv,china_litho,True,True,1,3,4,-,y,none,,,,,,,,,,0,False,gap: no source reference,124
+litho.light_src.mean_yr,params/china_litho.csv,china_litho,True,True,0.5,0.9,2.7,years,n,A,,P2A-032; P2A-045,,,,sourcing/B13b.csv:20; sourcing/B5.csv:10,,,,0,False,traceable: claim or ledger id,61
+litho.light_src.n,params/china_litho.csv,china_litho,True,False,,1,,parts/tool,y,none,,,,,,,,,,0,False,gap: no source reference,
+litho.light_src.us_share,params/china_litho.csv,china_litho,True,True,0.2,0.6,0.9,share of fleet,y,C,,P2A-052,,,,sourcing/B17.csv:60,,,,0,False,traceable: claim or ledger id,70
+litho.light_src.lever_us,params/china_litho.csv,china_litho,False,False,,US,,lever,n,,,P2A-052,,,,,,,,0,False,traceable: claim or ledger id,
+litho.light_src.lever_jp,params/china_litho.csv,china_litho,False,False,,JP,,lever,n,,,P2A-052,,,,,,,,0,False,traceable: claim or ledger id,
+litho.light_src.r,params/china_litho.csv,china_litho,True,True,0,0.3,0.9,share,y,C,,P2S-021; P2S-068,,,,,,,ASML,0,True,traceable: claim or ledger id,52
+litho.light_src.omega_q,params/china_litho.csv,china_litho,True,True,1,2,6,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,264
+litho.light_src.pi,params/china_litho.csv,china_litho,True,True,0.2,0.8,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,142
+litho.light_src.cover_scale,params/china_litho.csv,china_litho,True,True,0.1,1,3,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,36
+litho.light_src.dom_share0,params/china_litho.csv,china_litho,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+litho.light_src.dom_share_end,params/china_litho.csv,china_litho,True,True,0,0,1,share,y,none,,P2A-033,,,,,,,,0,False,traceable: claim or ledger id,83
+litho.light_src.dom_start_yr,params/china_litho.csv,china_litho,True,True,2027,2028,2032,year,y,none,,,,,,,,,,0,False,gap: no source reference,162
+litho.light_src.dom_end_yr,params/china_litho.csv,china_litho,True,True,2029,2031,2036,year,y,none,,,,,,,,,,0,False,gap: no source reference,181
+litho.stage_optics.k,params/china_litho.csv,china_litho,True,True,1,2,4,-,y,none,,,,,,,,,,0,False,gap: no source reference,278
+litho.stage_optics.mean_yr,params/china_litho.csv,china_litho,True,True,3,6,10.8,years,y,none,,,,,,,,,,0,False,gap: no source reference,157
+litho.stage_optics.n,params/china_litho.csv,china_litho,True,False,,1,,parts/tool,y,none,,,,,,,,,,0,False,gap: no source reference,
+litho.stage_optics.lever,params/china_litho.csv,china_litho,False,False,,NL,,lever,y,,,,,,,,,,,0,False,gap: no source reference,
+litho.stage_optics.r,params/china_litho.csv,china_litho,True,True,0,0.2,0.9,share,y,none,,,,,,,,,,0,False,gap: no source reference,304
+litho.stage_optics.omega_q,params/china_litho.csv,china_litho,True,True,1,4,12,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,381
+litho.stage_optics.pi,params/china_litho.csv,china_litho,True,True,0.2,0.6,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,302
+litho.stage_optics.cover_scale,params/china_litho.csv,china_litho,True,True,0.1,1,3,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,195
+litho.stage_optics.dom_share0,params/china_litho.csv,china_litho,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+litho.stage_optics.dom_share_end,params/china_litho.csv,china_litho,True,True,0,0,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,327
+litho.stage_optics.dom_start_yr,params/china_litho.csv,china_litho,True,True,2027,2028,2032,year,y,none,,,,,,,,,,0,False,gap: no source reference,313
+litho.stage_optics.dom_end_yr,params/china_litho.csv,china_litho,True,True,2029,2031,2036,year,y,none,,,,,,,,,,0,False,gap: no source reference,359
+litho.gen_spares.k,params/china_litho.csv,china_litho,True,True,1,1.5,4,-,y,none,,,,,,,,,,0,False,gap: no source reference,180
+litho.gen_spares.mean_yr,params/china_litho.csv,china_litho,True,True,1,2,4,years,y,none,,,,,,,,,,0,False,gap: no source reference,100
+litho.gen_spares.n,params/china_litho.csv,china_litho,True,False,,1,,kits/tool,y,none,,,,,,,,,,0,False,gap: no source reference,
+litho.gen_spares.lever,params/china_litho.csv,china_litho,False,False,,NL,,lever,y,,,,,,,,,,,0,False,gap: no source reference,
+litho.gen_spares.r,params/china_litho.csv,china_litho,True,True,0,0.5,0.9,share,y,none,,,,,,,,,,0,False,gap: no source reference,136
+litho.gen_spares.omega_q,params/china_litho.csv,china_litho,True,True,1,1,4,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,342
+litho.gen_spares.pi,params/china_litho.csv,china_litho,True,True,0.2,0.9,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,169
+litho.gen_spares.cover_scale,params/china_litho.csv,china_litho,True,True,0.1,1,3,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,72
+litho.gen_spares.dom_share0,params/china_litho.csv,china_litho,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+litho.gen_spares.dom_share_end,params/china_litho.csv,china_litho,True,True,0,0,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,174
+litho.gen_spares.dom_start_yr,params/china_litho.csv,china_litho,True,True,2027,2028,2032,year,y,none,,,,,,,,,,0,False,gap: no source reference,205
+litho.gen_spares.dom_end_yr,params/china_litho.csv,china_litho,True,True,2029,2031,2036,year,y,none,,,,,,,,,,0,False,gap: no source reference,238
+litho.M0,params/china_litho.csv,china_litho,True,True,8,16,30,tools/quarter,n,B,,P2S-002; P2S-003,,trade:A3,,,,,ASML; CTS,0,False,traceable: claim or ledger id,17
+litho.alpha_tool,params/china_litho.csv,china_litho,True,True,0,0.05,0.3,share,y,none,,,,,,,,,,0,False,gap: no source reference,375
+litho.delta_tool_q,params/china_litho.csv,china_litho,True,True,6,12,20,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,355
+litho.light_src.alpha,params/china_litho.csv,china_litho,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,75
+litho.light_src.delta_q,params/china_litho.csv,china_litho,True,True,2,6,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,107
+litho.stage_optics.alpha,params/china_litho.csv,china_litho,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,289
+litho.stage_optics.delta_q,params/china_litho.csv,china_litho,True,True,2,6,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,280
+litho.gen_spares.alpha,params/china_litho.csv,china_litho,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,115
+litho.gen_spares.delta_q,params/china_litho.csv,china_litho,True,True,2,6,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,178
+litho.vintage.2019,params/china_litho.csv,china_litho,True,False,,12.1,,tools (relative weights),n,B,,P2S-001; P2S-002,,trade:A3,,,,,CTS,0,True,traceable: claim or ledger id,
+litho.vintage.2020,params/china_litho.csv,china_litho,True,False,,18.1,,tools (relative weights),n,B,,P2S-001; P2S-002,,trade:A3,,,,,CTS,0,True,traceable: claim or ledger id,
+litho.vintage.2021,params/china_litho.csv,china_litho,True,False,,18.8,,tools (relative weights),n,B,,P2S-001; P2S-002,,trade:A3,,,,,CTS,0,True,traceable: claim or ledger id,
+litho.vintage.2022,params/china_litho.csv,china_litho,True,False,,12.4,,tools (relative weights),n,B,,P2S-001; P2S-002,,trade:A3,,,,,CTS,0,True,traceable: claim or ledger id,
+litho.vintage.2023,params/china_litho.csv,china_litho,True,False,,71.9,,tools (relative weights),n,B,,P2S-001; P2S-002,,trade:A3,,,,,CTS,0,True,traceable: claim or ledger id,
+litho.vintage.2024,params/china_litho.csv,china_litho,True,False,,98.6,,tools (relative weights),n,B,,P2S-001; P2S-002,,trade:A3,,,,,CTS,0,True,traceable: claim or ledger id,
+litho.vintage.2025,params/china_litho.csv,china_litho,True,False,,116.2,,tools (relative weights),n,B,,P2S-001; P2S-002,,trade:A3,,,,,CTS,0,True,traceable: claim or ledger id,
+litho.light_src.r_keep,params/china_litho.csv,china_litho,True,True,0.05,0.5,0.95,share,y,C,,P2S-068,,,,sourcing/B5.csv:11,,,ASML,0,True,traceable: claim or ledger id,87
+litho.stage_optics.r_keep,params/china_litho.csv,china_litho,True,True,0.05,0.5,0.95,share,y,C,,P2S-066,,,,sourcing/B5.csv:12,,,,0,False,traceable: claim or ledger id,261
+litho.gen_spares.r_keep,params/china_litho.csv,china_litho,True,True,0.05,0.5,0.95,share,y,none,,,,,,sourcing/B5.csv:13,,,,0,True,traceable: sourcing table row for this parameter,120
+litho.vintage.2026,params/china_litho.csv,china_litho,True,False,,47,,tools (relative weights),n,B,,,,trade:A3,,,,Q4,,0,False,traceable: claim or ledger id,
+litho.service_loss,params/china_litho.csv,china_litho,True,True,0.05,0.5,1,share of throughput,y,C,,P2S-066,,,,sourcing/B13.csv:2; sourcing/B13b.csv:22; sourcing/B5.csv:2,,,ASML,0,False,traceable: claim or ledger id,535
+litho.service_tau_q,params/china_litho.csv,china_litho,True,True,1,11,40,quarters,y,none,C,,,,,sourcing/B13.csv:3; sourcing/B5.csv:3,B13,,Reuters,0,False,traceable: sourcing table row for this parameter,535
+litho.dom_jp_part.fleet_share,params/china_litho.csv,china_litho,True,True,0,0.5,1,share of domestic litho tools,y,C,,P2A-016; P2A-040,,,,,,,Reuters,0,False,traceable: claim or ledger id,279
+litho.dom_jp_part.lever,params/china_litho.csv,china_litho,False,False,,JP,,lever,y,,,P2A-016,,,,,,,,0,False,traceable: claim or ledger id,
+litho.dom_jp_part.mean_yr,params/china_litho.csv,china_litho,True,True,1,3,6,years,y,none,,,,,,,,,,0,False,gap: no source reference,232
+litho.dom_jp_part.cover_scale,params/china_litho.csv,china_litho,True,True,0.1,1,3,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,387
+litho.dom_jp_part.alpha,params/china_litho.csv,china_litho,True,True,0,0.3,1.0,share,y,none,,,,,,,,,,0,False,gap: no source reference,368
+litho.dom_jp_part.delta_q,params/china_litho.csv,china_litho,True,True,2,6,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,391
+litho.dom_jp_part.r_keep,params/china_litho.csv,china_litho,True,True,0.05,0.5,0.95,share,y,none,,,,,,,,,,0,False,gap: no source reference,447
+litho.M0_rel,params/china_litho.csv,china_litho,True,False,,1,,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,
+litho.dom_jp_part.n,params/china_litho.csv,china_litho,True,False,,1,,parts/tool,y,none,,,,,,,,,,0,False,gap: no source reference,
+litho.dom_jp_part.k,params/china_litho.csv,china_litho,True,True,1,2,4,-,y,none,,,,,,,,,,0,False,gap: no source reference,395
+litho.dom_jp_part.r,params/china_litho.csv,china_litho,True,True,0,0,0.9,share,y,none,,,,,,,,,,0,False,gap: no source reference,409
+litho.dom_jp_part.omega_q,params/china_litho.csv,china_litho,True,True,1,2,6,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,415
+litho.dom_jp_part.pi,params/china_litho.csv,china_litho,True,True,0.2,1,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,483
+litho.dom_jp_part.dom_share0,params/china_litho.csv,china_litho,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+litho.dom_jp_part.dom_share_end,params/china_litho.csv,china_litho,True,True,0,0,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,382
+litho.dom_jp_part.dom_start_yr,params/china_litho.csv,china_litho,True,True,2027,2028,2032,year,y,none,,,,,,,,,,0,False,gap: no source reference,448
+litho.dom_jp_part.dom_end_yr,params/china_litho.csv,china_litho,True,True,2029,2031,2036,year,y,none,,,,,,,,,,0,False,gap: no source reference,433
+litho.covered_share,params/china_litho.csv,china_litho,True,True,0.3,0.8,1,share of fleet,y,C,,P2S-001,,,,,,,CTS; Reuters,0,True,traceable: claim or ledger id,535
+logic.pre_cut.US,params/china_litho.csv,china_litho,True,True,0.1,0.6,1,share of fleet,y,none,,,,,,sourcing/B5.csv:17,,,SMIC,0,True,traceable: sourcing table row for this parameter,58
+logic.pre_cut.NL,params/china_litho.csv,china_litho,True,False,,0,,share of fleet,y,none,,,,,,sourcing/B17.csv:42; sourcing/B5.csv:16,,,ASML; Reuters; SMIC,0,True,traceable: sourcing table row for this parameter,
+track.N_W0,params/china_litho.csv,china_litho,True,False,,390,,tools,y,none,,,,,,,,,,0,False,gap: no source reference,
+track.tool_lever,params/china_litho.csv,china_litho,False,False,,JP,,lever,n,,B,,,,,,B12,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+track.headroom,params/china_litho.csv,china_litho,True,True,0.9,1.1,1.6,x cap0,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,33
+track.M0_rel,params/china_litho.csv,china_litho,True,True,0.5,1,1.5,x litho imports per tool,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,65
+track.A_rel_start,params/china_litho.csv,china_litho,True,True,0.03,0.09,0.2,x imports,n,C,B,,,,,,B12,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",273
+track.A_rel_end,params/china_litho.csv,china_litho,True,True,0.05,0.3,1.5,x imports,y,none,C,,,,,,B12,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",139
+track.A_ramp_q,params/china_litho.csv,china_litho,True,True,4,12,32,quarters,y,none,C,,,,,,B12,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",219
+track.A_scale,params/china_litho.csv,china_litho,True,False,,1,,,n,C,,,,,,,,,,0,False,gap: no source reference,
+track.alpha_tool,params/china_litho.csv,china_litho,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,294
+track.delta_tool_q,params/china_litho.csv,china_litho,True,True,4,8,20,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,268
+track.tau_D_rel,params/china_litho.csv,china_litho,True,True,0.3,0.7,1,x Western tool,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,168
+track.qual_lag_q,params/china_litho.csv,china_litho,True,True,1,4,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,133
+track.beta,params/china_litho.csv,china_litho,True,True,0,0.5,1.5,,y,none,,,,,,,,,,0,False,gap: no source reference,285
+track.kappa0,params/china_litho.csv,china_litho,True,False,,1,,,n,C,,,,,,,,,,0,False,gap: no source reference,
+track.service_loss,params/china_litho.csv,china_litho,True,True,0.05,0.3,0.6,share of throughput,y,none,,,,,,,B12,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",535
+track.service_tau_q,params/china_litho.csv,china_litho,True,True,1,11,20,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,535
+track.covered_share,params/china_litho.csv,china_litho,True,True,0.3,0.8,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+litho.resist.lever,params/china_litho.csv,china_litho,False,False,,JPX,,lever,n,,,,,,,,B12,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+litho.resist.jp_share,params/china_litho.csv,china_litho,True,True,0.5,0.7,0.9,share,n,C,B/A,,,,,,B12,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",307
+litho.resist.mean_yr,params/china_litho.csv,china_litho,True,False,,0.25,,years,n,C,,,,,,,,,,0,False,gap: no source reference,
+litho.resist.cover_scale,params/china_litho.csv,china_litho,True,True,0.25,0.5,1,x stock.cover_months,y,none,C,,,,,,B12,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",265
+litho.resist.alpha,params/china_litho.csv,china_litho,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+litho.resist.delta_q,params/china_litho.csv,china_litho,True,True,4,10,24,quarters,y,none,C,,,,,,B12,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+litho.resist.dom_share0,params/china_litho.csv,china_litho,True,False,,0.01,,share,n,C,B,,,,,,B12,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+litho.resist.dom_share_end,params/china_litho.csv,china_litho,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+litho.resist.dom_start_yr,params/china_litho.csv,china_litho,True,True,2027,2028,2031,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,531
+litho.resist.dom_end_yr,params/china_litho.csv,china_litho,True,True,2029,2031,2036,year,y,none,C,,,,,,B12,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+litho.resist.n,params/china_litho.csv,china_litho,True,False,,1,,,n,C,,,,,,,,,,0,False,gap: no source reference,
+litho.resist.r,params/china_litho.csv,china_litho,True,False,,0,,,n,C,,,,,,,,,,0,False,gap: no source reference,
+litho.resist.pi,params/china_litho.csv,china_litho,True,False,,1,,,n,C,,,,,,,,,,0,False,gap: no source reference,
+litho.resist.omega_q,params/china_litho.csv,china_litho,True,False,,0,,,n,C,,,,,,,,,,0,False,gap: no source reference,
+litho.resist.k,params/china_litho.csv,china_litho,True,False,,2,,,n,C,,,,,,,,,,0,False,gap: no source reference,
+litho.resist.r_keep,params/china_litho.csv,china_litho,True,False,,0.5,,,n,C,,,,,,,,,,0,False,gap: no source reference,
+svc.scanner_q1.light_source.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.005,0.0175,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",137
+svc.scanner_q1.light_source.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.bandwidth.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.01,0.04,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",170
+svc.scanner_q1.bandwidth.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.dose.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.005,0.02,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",243
+svc.scanner_q1.dose.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.lens_ageing.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.01,0.04,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",194
+svc.scanner_q1.lens_ageing.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.lens_heating_up.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.001,0.005,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",258
+svc.scanner_q1.lens_heating_up.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.lens_heating.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.002,0.02,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",259
+svc.scanner_q1.lens_heating.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.welle_up.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.0025,0.01,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",217
+svc.scanner_q1.welle_up.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.welle.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.0025,0.01,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",301
+svc.scanner_q1.welle.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.grid.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.01,0.04,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",200
+svc.scanner_q1.grid.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.table.drift_q,params/china_phase6.csv,china_fleet,True,True,0.002,0.01,0.045,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",198
+svc.scanner_q1.table.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.clamp.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0,0.002,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",414
+svc.scanner_q1.clamp.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.reticle.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.005,0.02,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",255
+svc.scanner_q1.reticle.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.level.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.005,0.03,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",226
+svc.scanner_q1.level.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.alignment.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.01,0.04,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",213
+svc.scanner_q1.alignment.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.immersion_up.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.005,0.02,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",119
+svc.scanner_q1.immersion_up.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.immersion.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.005,0.02,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",247
+svc.scanner_q1.immersion.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.handling.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.003,0.015,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",160
+svc.scanner_q1.handling.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.setup_up.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.015,0.069,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.setup_up.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.setup.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.04,0.1,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.setup.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.matching_up.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.0075,0.03,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",99
+svc.scanner_q1.matching_up.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.matching.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.0075,0.03,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",224
+svc.scanner_q1.matching.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.diagnostics.drift_q,params/china_phase6.csv,china_fleet,True,True,0,0.01,0.056,share per quarter,y,none,D,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",51
+svc.scanner_q1.diagnostics.dev,params/china_phase6.csv,china_fleet,True,True,0.5,1,1.5,multiple,y,none,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.overlay_share,params/china_phase6.csv,china_fleet,True,True,0.25,0.5,0.75,share,y,none,D,,,,,,,Q2,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",333
+svc.scanner_q1.setup.lambda_q,params/china_phase6.csv,china_fleet,True,True,0.1,0.2,0.3,per tool-quarter,y,none,D,,,,W1-130; W1-212,,B13b,Q1,ASML,0,False,traceable: claim or ledger id,123
+svc.scanner_q1.setup.yield_loss,params/china_phase6.csv,china_fleet,True,True,0,0.2,0.33,share per event,y,none,D,,,,,,,Q1,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",159
+svc.scanner_q1.setup.hours,params/china_phase6.csv,china_fleet,True,True,0,160,500,hours per event,y,none,D,,,,W1-127; W4-023,,,Q1,,0,False,traceable: claim or ledger id,86
+svc.scanner_q1.setup.hours_q,params/china_phase6.csv,china_fleet,True,False,,2184,,hours per quarter,n,C,,,,,,,,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+svc.scanner_q1.setup.p_low,params/china_phase6.csv,china_fleet,True,False,,0.1,,probability,y,none,D,,,,,,B13b,Q1,ASML,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+svc.scanner_q1.setup.p_central,params/china_phase6.csv,china_fleet,True,False,,0.4,,probability,y,none,D,,,,,,B13b,Q1,ASML,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+svc.scanner_q1.setup.p_high,params/china_phase6.csv,china_fleet,True,False,,0.7,,probability,y,none,D,,,,,,B13b,Q1,ASML,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+svc.scanner_q1.setup.p_one,params/china_phase6.csv,china_fleet,True,False,,1,,probability,y,none,,,,,,,,Q1,ASML,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+svc.scanner_q1.coupling.U,params/china_phase6.csv,china_fleet,True,True,0.3,0.5,1,share per quarter,y,none,D,,,,,,,Q1,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",113
+svc.scanner_q1.coupling.r,params/china_phase6.csv,china_fleet,True,True,0,0.02,0.05,per quarter,y,none,D,,,,,,,Q1,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",64
+curve.n28.overlay_rss.beta,params/china_phase6.csv,china_curves,True,True,3.191,3.545,4.091,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n28.overlay_rss.d50,params/china_phase6.csv,china_curves,True,True,11.074,13.64,17.328,nm,y,none,C,,,,,,,Q2,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n28.overlay_lin.beta,params/china_phase6.csv,china_curves,True,True,2.456,2.749,3.155,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n28.overlay_lin.d50,params/china_phase6.csv,china_curves,True,True,8.292,10.784,14.373,nm,y,none,C,,,,,,,Q2,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n28.focus.beta,params/china_phase6.csv,china_curves,True,True,2.315,2.624,3.14,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n28.focus.d50,params/china_phase6.csv,china_curves,True,True,157.728,217.272,295.073,nm,y,none,C,,,,,,,Q2,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n28.cd.beta,params/china_phase6.csv,china_curves,True,True,2.109,2.417,4.817,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n28.cd.d50,params/china_phase6.csv,china_curves,True,True,8.562,13.047,17.749,nm,y,none,C,,,,,,,Q2,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n16.overlay_rss.beta,params/china_phase6.csv,china_curves,True,True,3.049,3.531,3.985,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n16.overlay_rss.d50,params/china_phase6.csv,china_curves,True,True,5.623,6.755,8.301,nm,y,none,C,,,,,,,Q2,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n16.overlay_lin.beta,params/china_phase6.csv,china_curves,True,True,1.881,2.308,2.752,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n16.overlay_lin.d50,params/china_phase6.csv,china_curves,True,True,3.229,4.248,5.681,nm,y,none,C,,,,,,,Q2,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n16.focus.beta,params/china_phase6.csv,china_curves,True,True,2.887,3.267,3.575,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n16.focus.d50,params/china_phase6.csv,china_curves,True,True,99.903,125.929,152.31,nm,y,none,C,,,,,,,Q2,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n16.cd.beta,params/china_phase6.csv,china_curves,True,True,2.857,3.208,4.12,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n16.cd.d50,params/china_phase6.csv,china_curves,True,True,6.764,8.494,10.515,nm,y,none,C,,,,,,,Q2,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n2.overlay_rss.beta,params/china_phase6.csv,china_curves,True,True,2.192,3.284,4.772,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS; SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",235
+curve.n2.overlay_lin.beta,params/china_phase6.csv,china_curves,True,True,1.165,1.931,3.212,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS; SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n2.focus.beta,params/china_phase6.csv,china_curves,True,True,2.562,3.559,4.248,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS; SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",308
+curve.n2.focus.d50,params/china_phase6.csv,china_curves,True,True,51.469,65.072,78.926,nm,y,none,C,,,,,,,Q2,SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",191
+curve.n2.cd.beta,params/china_phase6.csv,china_curves,True,True,1.463,3.306,4.78,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS; SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",266
+curve.n2.cd.d50,params/china_phase6.csv,china_curves,True,True,3.477,5.274,7.008,nm,y,none,C,,,,,,,Q2,SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",199
+curve.n3.overlay_rss.beta,params/china_phase6.csv,china_curves,True,True,2.021,2.422,4.027,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS; SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n3.overlay_lin.beta,params/china_phase6.csv,china_curves,True,True,1.051,1.309,2.483,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS; SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n3.focus.beta,params/china_phase6.csv,china_curves,True,True,2.055,2.893,4.154,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS; SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n3.focus.d50,params/china_phase6.csv,china_curves,True,True,30.28,44.208,63.733,nm,y,none,C,,,,,,,Q2,SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n3.cd.beta,params/china_phase6.csv,china_curves,True,True,1.156,1.779,3.825,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS; SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n3.cd.d50,params/china_phase6.csv,china_curves,True,True,1.867,3.551,5.315,nm,y,none,C,,,,,,,Q2,SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.g4.overlay_rss.beta,params/china_phase6.csv,china_curves,True,True,1.84,2.152,2.556,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",233
+curve.g4.overlay_rss.d50,params/china_phase6.csv,china_curves,True,True,6.559,9.085,12.034,nm,y,none,C,,,,,,,Q2,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",112
+curve.g4.overlay_lin.beta,params/china_phase6.csv,china_curves,True,True,1.145,1.465,1.857,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.g4.overlay_lin.d50,params/china_phase6.csv,china_curves,True,True,4.106,6.451,9.363,nm,y,none,C,,,,,,,Q2,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.g4.focus.beta,params/china_phase6.csv,china_curves,True,True,1.44,1.659,2.014,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",230
+curve.g4.focus.d50,params/china_phase6.csv,china_curves,True,True,119.425,181.37,262.78,nm,y,none,C,,,,,,,Q2,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",146
+curve.g4.cd.beta,params/china_phase6.csv,china_curves,True,True,1.734,2.15,2.623,Weibull shape,y,none,C,,,,,,,Q2,ASML; CTS,0,False,"cited, not located (sourcing file or research question named, no row-level link)",245
+curve.g4.cd.d50,params/china_phase6.csv,china_curves,True,True,8.65,12.188,16.482,nm,y,none,C,,,,,,,Q2,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",216
+curve.n2.overlay_rss_defect.d50,params/china_phase6.csv,china_curves,True,True,2.46,3.77,5.13,nm,y,none,C,,,,,,,Q2,SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",127
+curve.n2.overlay_rss_litho.d50,params/china_phase6.csv,china_curves,True,True,2.12,2.78,3.924,nm,y,none,C,,,,,,,Q2,SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n2.overlay_lin_defect.d50,params/china_phase6.csv,china_curves,True,True,0.94,2.085,3.5,nm,y,none,C,,,,,,,Q2,SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n2.overlay_lin_litho.d50,params/china_phase6.csv,china_curves,True,True,0.48,0.818,1.576,nm,y,none,C,,,,,,,Q2,SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n3.overlay_rss_defect.d50,params/china_phase6.csv,china_curves,True,True,1.71,2.675,3.82,nm,y,none,C,,,,,,,Q2,SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n3.overlay_rss_litho.d50,params/china_phase6.csv,china_curves,True,True,1.712,2.112,2.7,nm,y,none,C,,,,,,,Q2,SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n3.overlay_lin_defect.d50,params/china_phase6.csv,china_curves,True,True,0.49,1.213,2.31,nm,y,none,C,,,,,,,Q2,SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+curve.n3.overlay_lin_litho.d50,params/china_phase6.csv,china_curves,True,True,0.34,0.496,0.812,nm,y,none,C,,,,,,,Q2,SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+fleet.logic.ai_hbm_share,params/china_phase6.csv,china_fleet,True,True,0.3,0.45,0.65,share,y,none,C,,,,,,B14,,CTS; SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",44
+fleet.rest.headroom,params/china_phase6.csv,china_fleet,True,True,0,0.15,0.5,share,y,none,,,,,,,B14,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",535
+allyfold.NL.solo_prob_fold,params/china_phase6.csv,scenario,True,True,0.2,0.55,0.9,share,y,none,C,,,,,,B17; B19,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+allyfold.NL.solo_after_us_q,params/china_phase6.csv,scenario,True,True,0.05,0.1,1,quarters,y,none,C,,,,,,B17; B19,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+svc.scanner_q1.immersion.node_x,params/china_phase6.csv,china_fleet,True,True,1.8,3.5,8.8,multiple,y,none,C,,,,,,B13b,Q1,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+hbm.tsv.share_us,params/china_phase6.csv,china_hbm,True,True,0.2,0.5,0.8,share of group,y,none,C/C,,,,,sourcing/B21.csv:2,B21,,TrendForce,0,False,traceable: sourcing table row for this parameter,369
+hbm.tsv.share_jp,params/china_phase6.csv,china_hbm,True,True,0.02,0.1,0.3,share of group,y,none,C/C,,,,,sourcing/B21.csv:3,B14; B21,,SemiAnalysis,0,False,traceable: sourcing table row for this parameter,380
+hbm.depo.share_us,params/china_phase6.csv,china_hbm,True,True,0.3,0.5,0.75,share of group,y,none,C/C,,,,,sourcing/B21.csv:7,B21,,TrendForce,0,False,traceable: sourcing table row for this parameter,356
+hbm.depo.share_jp,params/china_phase6.csv,china_hbm,True,True,0.05,0.12,0.3,share of group,y,none,C/C,,,,,sourcing/B21.csv:8,B21,,,0,False,traceable: sourcing table row for this parameter,405
+hbm.metro.share_us,params/china_phase6.csv,china_hbm,True,True,0.25,0.45,0.65,share of group,y,none,C/C,,,,,sourcing/B21.csv:23,B21,,,0,False,traceable: sourcing table row for this parameter,407
+hbm.metro.share_jp,params/china_phase6.csv,china_hbm,True,True,0.03,0.1,0.25,share of group,y,none,C/C,,,,,sourcing/B21.csv:25,B21,,,0,False,traceable: sourcing table row for this parameter,367
+hbm.thin.share_us,params/china_phase6.csv,china_hbm,True,True,0,0.02,0.1,share of group,y,none,C/B,,,,,sourcing/B21.csv:12,B21,,,0,False,traceable: sourcing table row for this parameter,434
+hbm.thin.share_jp,params/china_phase6.csv,china_hbm,True,True,0.6,0.85,0.97,share of group,y,none,C/B/B,,,,,sourcing/B21.csv:11,B21,,,0,False,traceable: sourcing table row for this parameter,347
+hbm.bond.share_us,params/china_phase6.csv,china_hbm,True,True,0,0.03,0.1,share of group,y,none,C/C,,,,,sourcing/B21.csv:20,B21,,,0,False,traceable: sourcing table row for this parameter,506
+hbm.bond.share_jp,params/china_phase6.csv,china_hbm,True,True,0.05,0.15,0.3,share of group,y,none,C/C,,,,,sourcing/B21.csv:18,B21,,,0,False,traceable: sourcing table row for this parameter,471
+realloc.tools.reach.b21.hbm_tsv,params/china_phase6.csv,china_hbm,True,True,0.05,0.3,0.65,share of the donor pool,y,none,C,,,,,,B15; B21,,SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",427
+realloc.tools.reach.b21.hbm_depo,params/china_phase6.csv,china_hbm,True,True,0.05,0.25,0.55,share of the donor pool,y,none,C,,,,,,B15; B21,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",511
+realloc.tools.reach.b21.hbm_thin,params/china_phase6.csv,china_hbm,True,True,0.15,0.5,0.9,share of the donor pool,y,none,C,,,,,,B15; B21,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",396
+realloc.tools.reach.b21.hbm_bond,params/china_phase6.csv,china_hbm,True,True,0,0.1,0.3,share of the donor pool,y,none,C,,,,,,B15; B21,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",431
+realloc.tools.reach.b21.hbm_metro,params/china_phase6.csv,china_hbm,True,True,0.1,0.35,0.6,share of the donor pool,y,none,C,,,,,,B15; B21,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",457
+realloc.parts.reach.b21.hbm_tsv,params/china_phase6.csv,china_hbm,True,True,0.05,0.3,0.6,share of the donor pool,y,none,C,,,,,,B15; B21,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+realloc.parts.reach.b21.hbm_depo,params/china_phase6.csv,china_hbm,True,True,0.05,0.3,0.6,share of the donor pool,y,none,C,,,,,,B15; B21,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",525
+realloc.parts.reach.b21.hbm_thin,params/china_phase6.csv,china_hbm,True,True,0.2,0.5,0.9,share of the donor pool,y,none,C,,,,,,B15; B21,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+realloc.parts.reach.b21.hbm_bond,params/china_phase6.csv,china_hbm,True,True,0,0.1,0.3,share of the donor pool,y,none,C,,,,,,B15; B21,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",517
+realloc.parts.reach.b21.hbm_metro,params/china_phase6.csv,china_hbm,True,True,0.05,0.3,0.6,share of the donor pool,y,none,C,,,,,,B15; B21,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",534
+default.group.headroom,params/defaults.csv,defaults,True,False,,1.1,,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.group.kappa0,params/defaults.csv,defaults,True,False,,1,,tool-passes/unit,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.group.beta,params/defaults.csv,defaults,True,False,,0.5,,-,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.group.M0_rel,params/defaults.csv,defaults,True,False,,1,,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.group.A_ramp_q,params/defaults.csv,defaults,True,False,,4,,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.group.A_scale,params/defaults.csv,defaults,True,False,,1,,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.group.tau_D_rel,params/defaults.csv,defaults,True,False,,0.5,,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.group.qual_lag_q,params/defaults.csv,defaults,True,False,,4,,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.part.n,params/defaults.csv,defaults,True,False,,1,,parts/tool,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.part.k,params/defaults.csv,defaults,True,False,,2,,-,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.part.r,params/defaults.csv,defaults,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.part.omega_q,params/defaults.csv,defaults,True,False,,2,,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.part.pi,params/defaults.csv,defaults,True,False,,1,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.part.cover_scale,params/defaults.csv,defaults,True,False,,1,,multiplier,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.part.dom_share0,params/defaults.csv,defaults,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.part.dom_share_end,params/defaults.csv,defaults,True,False,,0,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.part.dom_start_yr,params/defaults.csv,defaults,True,False,,2028,,year,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.part.dom_end_yr,params/defaults.csv,defaults,True,False,,2031,,year,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.part.r_keep,params/defaults.csv,defaults,True,False,,0.5,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.group.service_loss,params/defaults.csv,defaults,True,False,,0.15,,share of throughput,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.group.service_tau_q,params/defaults.csv,defaults,True,False,,8,,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,
+default.group.service_recover,params/defaults.csv,defaults,True,True,0,0.5,1,share,y,none,,,,,,sourcing/B5.csv:6,,,SMIC,0,False,traceable: sourcing table row for this parameter,535
+default.group.service_learn_q,params/defaults.csv,defaults,True,True,2,8,20,quarters,y,none,,,,,,sourcing/B13.csv:6; sourcing/B5.csv:9,,,SMIC,0,True,traceable: sourcing table row for this parameter,535
+default.group.covered_share,params/defaults.csv,defaults,True,True,0.3,0.8,1,share of fleet,y,none,,,,,,,,,CTS; SMIC,0,True,"cited, not located (source named only); self-declared placeholder or assumption",535
+sample.west_adjust.factor,params/sampling.csv,sampling,True,True,0,0.5,1,quantile,y,none,,,,,,,,,,0,False,gap: no source reference,535
+sample.west_adjust.corr,params/sampling.csv,sampling,True,True,0,0.5,1,correlation,y,none,,,,,,,,,,0,False,gap: no source reference,535
+sample.china_soften.factor,params/sampling.csv,sampling,True,True,0,0.5,1,quantile,y,none,,,,,,,,,,0,False,gap: no source reference,535
+sample.china_soften.corr,params/sampling.csv,sampling,True,True,0,0.5,1,correlation,y,none,,,,,,,,,,0,False,gap: no source reference,535
+scenario.cut_start_q,params/scenario.csv,scenario,True,True,-0.49,2,5.49,quarters after 2027Q1,y,none,,,,,,,,,,0,False,gap: no source reference,27
+scenario.cut_effectiveness,params/scenario.csv,scenario,True,True,0.2,0.7,1,share,y,none,,,,,,,,,ASML; SMIC,0,True,"cited, not located (source named only); self-declared placeholder or assumption",30
+scenario.sunset_q,params/scenario.csv,scenario,True,True,16,17,20,quarters after the cut begins,n,C,,P1S-026,,,,,,,,0,False,traceable: claim or ledger id,535
+scenario.service_denial,params/scenario.csv,scenario,True,True,0,0.5,1,share,y,C,,P2S-048,,,,,,,Reuters,0,False,traceable: claim or ledger id,535
+scenario.import_reach,params/scenario.csv,scenario,True,True,0,0.4,0.85,share,y,none,,,,,,sourcing/B9b.csv:20,,,BIS; Epoch,0,True,traceable: sourcing table row for this parameter,535
+scenario.cut_effectiveness.tool,params/scenario.csv,scenario,True,True,0.2,0.85,1,share,y,none,,,,,,,,,BIS,0,True,"cited, not located (source named only); self-declared placeholder or assumption",535
+scenario.cut_effectiveness.part,params/scenario.csv,scenario,True,True,0.1,0.5,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+scenario.cut_effectiveness.service,params/scenario.csv,scenario,True,True,0.2,0.9,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+scenario.partial_exponent,params/scenario.csv,scenario,True,True,1,2,3,exponent,y,none,,,,,,,,,SMIC,0,True,"cited, not located (source named only); self-declared placeholder or assumption",535
+scenario.eff.aligned,params/scenario.csv,scenario,True,True,0.2,0.7,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+scenario.eff.imposed,params/scenario.csv,scenario,True,True,0.2,0.7,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+scenario.service_denial.aligned,params/scenario.csv,scenario,True,True,0,0.5,1,share,y,none,,,,,,sourcing/B17.csv:41,B1,,,0,False,traceable: sourcing table row for this parameter,535
+scenario.service_denial.imposed,params/scenario.csv,scenario,True,True,0.2,0.8,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+scenario.service_denial.presumption,params/scenario.csv,scenario,True,True,0.5,0.9,1,share,y,none,,,,,,,B1,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",535
+scenario.waiver_q,params/scenario.csv,scenario,True,True,0,0,1,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,40
+scenario.impose_lag_q,params/scenario.csv,scenario,True,True,0,1,6,quarters,y,none,,,,,,,B1,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",535
+scenario.substitute_lag_q,params/scenario.csv,scenario,True,False,,1,,quarters,n,C,,,,,,,,,,0,False,gap: no source reference,
+concession.q,params/scenario.csv,scenario,True,True,1,3,12,quarters after the cuts begin,y,none,,,,,,,B3,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+concession.retal_relief,params/scenario.csv,scenario,True,True,0,0.6,1,share,y,none,A,,,,,,B3,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+concession.relief_goods,params/scenario.csv,scenario,True,True,0,0.3,1,share,y,none,,,,,,,B3,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+concession.relief_service,params/scenario.csv,scenario,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+retal.R1.depth,params/scenario.csv,scenario,True,True,0.25,0.5,0.8,share,n,C,A,,,,,sourcing/B3.csv:8,B3,,,0,False,traceable: sourcing table row for this parameter,535
+retal.R1.acute_q,params/scenario.csv,scenario,True,True,1,1,2,quarters,n,C,A,,,,,,B3,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+retal.R1.acute_relief,params/scenario.csv,scenario,True,True,0,0.4,1,share,y,none,B,,,,,,B3,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+retal.R2.depth,params/scenario.csv,scenario,True,True,0.6,0.9,1,share,n,C,A,,,,,sourcing/B3.csv:10,B3,,,0,False,traceable: sourcing table row for this parameter,535
+retal.R3.depth,params/scenario.csv,scenario,True,True,0.5,0.85,1,share,n,C,A,,,,,sourcing/B3.csv:11,B3,,,0,False,traceable: sourcing table row for this parameter,535
+retal.R4.depth,params/scenario.csv,scenario,True,True,0.4,0.9,1,share,y,none,C,,,,,sourcing/B3.csv:12,B3,,,0,False,traceable: sourcing table row for this parameter,535
+concession.licensed_add,params/scenario.csv,scenario,True,True,0,0.05,0.7,x fab output per quarter at 2027Q1,n,C,B,,,,,,B9b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+concession.licensed_ramp_q,params/scenario.csv,scenario,True,False,,4,,quarters,n,C,,,,,,,B9b,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+retal.cascade,params/scenario.csv,scenario,True,True,0,0.5,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+node.stock_q,params/scenario.csv,scenario,True,True,1.5,3.5,8,quarters,y,none,A,,,,,,B11,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",262
+node.soften_full_q,params/scenario.csv,scenario,True,True,12,28,40,quarters,y,none,,,,,,,B11,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",332
+node.soften_ceiling,params/scenario.csv,scenario,True,True,0,0.5,1,share,y,none,C,,,,,,B11,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",287
+west.P_W0,params/west.csv,west,True,False,,1,,power,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.gate0,params/west.csv,west,True,True,0.03,0.13,0.2,share of P_W0 per quarter,y,none,,,,,,sourcing/B9.csv:8,,Q1,Epoch; SemiAnalysis,0,False,traceable: sourcing table row for this parameter,73
+west.gate_growth,params/west.csv,west,True,True,-0.02,0.03,0.09,per quarter,y,none,,,,,,,,,SemiAnalysis,0,False,"cited, not located (source named only)",116
+west.chip_margin,params/west.csv,west,True,True,-0.2,0,0.2,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,125
+west.p_W,params/west.csv,west,True,False,,1,,compute/chip,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.eta_W,params/west.csv,west,True,False,,1,,compute/unit power,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.transformer.china_share,params/west.csv,west,True,True,0.015,0.04,0.2,share,n,B,,P3S-001; P3S-047,,,,,,,Census,0,False,traceable: claim or ledger id,535
+west.transformer.stock_months,params/west.csv,west,True,True,1,3,12,months,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.transformer.lever,params/west.csv,west,False,False,,Z,,lever,y,,,,,,,,,,,0,False,gap: no source reference,
+west.transformer.q,params/west.csv,west,True,False,,1,,units/unit power,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.transformer.e,params/west.csv,west,True,False,,0,,units/quarter,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.transformer.supply_ratio0,params/west.csv,west,True,True,0.6,1.2,1.8,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.transformer.supply_growth,params/west.csv,west,True,True,0.02,0.05,0.07,per quarter,y,none,,,,,,,,,Census,0,False,"cited, not located (source named only)",464
+west.transformer.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.transformer.sub_start_yr,params/west.csv,west,True,False,,2027,,year,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.transformer.sub_end_yr,params/west.csv,west,True,True,2028,2029,2033,year,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.battery.china_share,params/west.csv,west,True,True,0.25,0.65,0.9,share,n,A,,P3A-018; P3S-016; P3S-066,,,,,,Q2,,0,False,traceable: claim or ledger id,150
+west.battery.stock_months,params/west.csv,west,True,True,1,2,12,months,y,C,,P3S-063; P3S-065,,,,,,,,0,False,traceable: claim or ledger id,201
+west.battery.lever,params/west.csv,west,False,False,,Z,,lever,n,,,P3S-016,,,,,,,,0,False,traceable: claim or ledger id,
+west.battery.q,params/west.csv,west,True,False,,1,,units/unit power,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.battery.e,params/west.csv,west,True,False,,0,,units/quarter,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.battery.supply_ratio0,params/west.csv,west,True,True,0.6,1.2,1.8,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.battery.supply_growth,params/west.csv,west,True,True,0.02,0.03,0.06,per quarter,y,none,,,,,,,,,,0,False,gap: no source reference,244
+west.battery.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,C,,P3A-018; P3A-055; P3S-054; P3S-066; P3S-067,,,,,,,,0,False,traceable: claim or ledger id,188
+west.battery.sub_start_yr,params/west.csv,west,True,False,,2027,,year,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.battery.sub_end_yr,params/west.csv,west,True,True,2028,2029,2033,year,y,C,,P3S-064; P3S-067,,,,,,,,0,False,traceable: claim or ledger id,326
+west.storage_share,params/west.csv,west,True,True,0.05,0.15,0.4,share of power additions,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.ups_share,params/west.csv,west,True,True,0.05,0.3,0.95,share of the storage/UPS segment,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.bess_delay_q,params/west.csv,west,True,True,1,4,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.goes.china_share,params/west.csv,west,True,True,0.05,0.15,0.35,share,y,C,,P3S-001; P3S-042; P3S-060,,,,,,,Census,0,False,traceable: claim or ledger id,535
+west.goes.stock_months,params/west.csv,west,True,True,1,2,12,months,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,491
+west.goes.lever,params/west.csv,west,False,False,,Z,,lever,y,,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.goes.q,params/west.csv,west,True,False,,1,,units/unit power,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.goes.e,params/west.csv,west,True,False,,0,,units/quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.goes.supply_ratio0,params/west.csv,west,True,True,0.6,1.2,1.8,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.goes.supply_growth,params/west.csv,west,True,True,0.02,0.03,0.06,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,423
+west.goes.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,C,,P3S-026; P3S-028,,,,,,,,0,True,traceable: claim or ledger id,535
+west.goes.sub_start_yr,params/west.csv,west,True,False,,2027,,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.goes.sub_end_yr,params/west.csv,west,True,True,2028,2029,2033,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.dy_magnet.china_share,params/west.csv,west,True,True,0,0.1,0.6,share,y,C,,P4S-050,,,,sourcing/B2.csv:2,,,IEA,0,True,traceable: claim or ledger id,149
+west.dy_magnet.stock_months,params/west.csv,west,True,True,1,2.5,12,months,y,C,,P4S-007,,,,sourcing/B2.csv:7,,,,0,False,traceable: claim or ledger id,208
+west.dy_magnet.lever,params/west.csv,west,False,False,,Z,,lever,y,,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.dy_magnet.q,params/west.csv,west,True,False,,1,,units/unit power,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.dy_magnet.e,params/west.csv,west,True,False,,0,,units/quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.dy_magnet.supply_ratio0,params/west.csv,west,True,True,0.6,1.2,1.8,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,274
+west.dy_magnet.supply_growth,params/west.csv,west,True,True,0.02,0.03,0.06,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,277
+west.dy_magnet.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,C,,P4S-062,,,,,,,,0,True,traceable: claim or ledger id,340
+west.dy_magnet.sub_start_yr,params/west.csv,west,True,False,,2027,,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.dy_magnet.sub_end_yr,params/west.csv,west,True,True,2028,2029,2033,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,345
+west.electronics.china_share,params/west.csv,west,True,True,0.15,0.45,0.8,share,y,C,,P4S-057; P4S-059; P4S-060,,,,,,,Census,0,True,traceable: claim or ledger id,535
+west.electronics.stock_months,params/west.csv,west,True,True,0.5,2,6,months,y,C,,P4S-042,,,,,,,,0,True,traceable: claim or ledger id,492
+west.electronics.lever,params/west.csv,west,False,False,,Z,,lever,y,,,,,,,,,,,0,False,gap: no source reference,
+west.electronics.q,params/west.csv,west,True,False,,1,,units/unit power,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.electronics.e,params/west.csv,west,True,False,,0,,units/quarter,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.electronics.supply_ratio0,params/west.csv,west,True,True,0.6,1.2,1.8,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.electronics.supply_growth,params/west.csv,west,True,True,0.02,0.03,0.06,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.electronics.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,C,,P4S-028; P4S-065,,,,,,,,0,True,traceable: claim or ledger id,535
+west.electronics.sub_start_yr,params/west.csv,west,True,False,,2027,,year,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.electronics.sub_end_yr,params/west.csv,west,True,True,2028,2029,2033,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.src.grid.share,params/west.csv,west,True,True,0.3,0.55,0.75,weight,y,none,,,,,,,,,,0,False,gap: no source reference,315
+west.src.gas.share,params/west.csv,west,True,True,0.2,0.35,0.6,weight,y,none,,P3A-020,,,,,,,,0,False,traceable: claim or ledger id,300
+west.src.solar_storage.share,params/west.csv,west,True,True,0.02,0.12,0.4,weight,y,none,,,,,,,,,,0,False,gap: no source reference,177
+west.src_flex,params/west.csv,west,True,True,0,0.5,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,310
+west.src_flex_lag_q,params/west.csv,west,True,True,2,6,16,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,339
+west.site_gate_ratio,params/west.csv,west,True,True,0.5,1,1.5,ratio,y,none,,,,,,sourcing/B9.csv:10,,,,0,True,traceable: sourcing table row for this parameter,128
+west.catchup,params/west.csv,west,True,True,0,0.3,1,share of gate,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,263
+west.battery.q_site,params/west.csv,west,True,True,0.005,0.04,0.5,units/unit power,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,203
+west.transformer.dc_share,params/west.csv,west,True,True,0.05,0.15,0.4,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.transformer.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.transformer.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.transformer.resp_lag_q,params/west.csv,west,True,True,4,8,20,quarters,y,none,,,,,,,,,Reuters,0,True,"cited, not located (source named only); self-declared placeholder or assumption",535
+west.goes.dc_share,params/west.csv,west,True,True,0.05,0.15,0.4,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.goes.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.goes.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.goes.resp_lag_q,params/west.csv,west,True,True,2,6,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.dy_magnet.dc_share,params/west.csv,west,True,True,0.003,0.02,0.1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.dy_magnet.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,436
+west.dy_magnet.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,479
+west.dy_magnet.resp_lag_q,params/west.csv,west,True,True,1,3,16,quarters,y,none,A,,,,,,B11,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",416
+west.battery.dc_share,params/west.csv,west,True,True,0.02,0.2,0.5,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,515
+west.battery.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,334
+west.battery.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,419
+west.battery.resp_lag_q,params/west.csv,west,True,True,2,6,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,321
+west.electronics.dc_share,params/west.csv,west,True,True,0.1,0.3,0.6,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.electronics.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.electronics.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.electronics.resp_lag_q,params/west.csv,west,True,True,2,6,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.pv.dc_share,params/west.csv,west,True,True,0.02,0.1,0.6,share,y,none,,,,,,,,Q3,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",535
+west.pv.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.pv.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.pv.resp_lag_q,params/west.csv,west,True,True,2,6,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.pv.china_share,params/west.csv,west,True,True,0.02,0.3,0.9,share,y,none,,,,,,,,,IEA,0,True,"cited, not located (source named only); self-declared placeholder or assumption",535
+west.pv.stock_months,params/west.csv,west,True,True,2,6,24,months,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,521
+west.pv.lever,params/west.csv,west,False,False,,Z,,lever,y,,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.pv.q,params/west.csv,west,True,False,,1,,,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.pv.e,params/west.csv,west,True,False,,0,,,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.pv.sub_start_yr,params/west.csv,west,True,False,,2027,,,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.pv.supply_ratio0,params/west.csv,west,True,True,0.6,1.2,1.8,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.pv.supply_growth,params/west.csv,west,True,True,0.02,0.03,0.06,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,507
+west.pv.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.pv.sub_end_yr,params/west.csv,west,True,True,2028,2029,2033,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.battery.upkeep,params/west.csv,west,True,True,0.01,0.03,0.06,share of installed per quarter,y,none,,,,,,,,,,0,False,gap: no source reference,196
+west.dy_magnet.upkeep,params/west.csv,west,True,True,0.005,0.02,0.05,share of installed per quarter,y,none,,,,,,,,,,0,False,gap: no source reference,270
+west.electronics.upkeep,params/west.csv,west,True,True,0.01,0.04,0.08,share of installed per quarter,y,none,,,,,,,,,,0,False,gap: no source reference,530
+west.transformer.upkeep,params/west.csv,west,True,True,0.0005,0.002,0.006,share of installed per quarter,y,none,,,,,,,,,,0,False,gap: no source reference,504
+west.inp.china_share,params/west.csv,west,True,True,0.1,0.4,0.95,share,y,C,,P4A-017; P4A-018; P4S-025,,,,sourcing/B4.csv:3,,,,0,False,traceable: claim or ledger id,293
+west.inp.stock_months,params/west.csv,west,True,True,1,2,6,months,y,none,,,,,,sourcing/B4.csv:5,,,,0,False,traceable: sourcing table row for this parameter,295
+west.inp.lever,params/west.csv,west,False,False,,Z,,,y,,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.inp.q,params/west.csv,west,True,False,,1,,,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.inp.e,params/west.csv,west,True,False,,0,,,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.inp.sub_start_yr,params/west.csv,west,True,False,,2027,,,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.inp.supply_ratio0,params/west.csv,west,True,True,0.4,0.85,1.2,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.inp.supply_growth,params/west.csv,west,True,True,0.03,0.08,0.15,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,372
+west.inp.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,none,,P4A-009; P4A-048,,,,,,,,0,False,traceable: claim or ledger id,229
+west.inp.sub_end_yr,params/west.csv,west,True,True,2028,2029,2033,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,383
+west.inp.dc_share,params/west.csv,west,True,True,0.2,0.4,0.9,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,435
+west.inp.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,425
+west.inp.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,484
+west.inp.resp_lag_q,params/west.csv,west,True,True,2,6,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.gallium.china_share,params/west.csv,west,True,True,0.3,0.7,0.98,share,y,C,,P4A-040; P4S-019; P4S-020; P4S-038,,,,sourcing/B4.csv:8,,,,0,False,traceable: claim or ledger id,437
+west.gallium.stock_months,params/west.csv,west,True,True,1.5,2.2,6,months,y,none,,P4S-038,,,,sourcing/B4.csv:9,,,USGS,0,False,traceable: claim or ledger id,503
+west.gallium.lever,params/west.csv,west,False,False,,Z,,,y,,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.gallium.q,params/west.csv,west,True,False,,1,,,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.gallium.e,params/west.csv,west,True,False,,0,,,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.gallium.sub_start_yr,params/west.csv,west,True,False,,2027,,,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.gallium.supply_ratio0,params/west.csv,west,True,True,0.6,1.2,1.8,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,389
+west.gallium.supply_growth,params/west.csv,west,True,True,0.02,0.03,0.06,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,446
+west.gallium.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,none,,P4A-009; P4A-048,,,,,,,,0,False,traceable: claim or ledger id,495
+west.gallium.sub_end_yr,params/west.csv,west,True,True,2028,2029,2033,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,444
+west.gallium.dc_share,params/west.csv,west,True,True,0.02,0.1,0.3,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.gallium.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.gallium.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.gallium.resp_lag_q,params/west.csv,west,True,True,2,6,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.germanium.china_share,params/west.csv,west,True,True,0.2,0.5,0.9,share,y,C,,P4A-010; P4S-021,,,,sourcing/B4.csv:12,,,USGS,0,False,traceable: claim or ledger id,535
+west.germanium.stock_months,params/west.csv,west,True,True,1,2,8,months,y,none,C,,,,,sourcing/B4.csv:13,B4,,,0,True,traceable: sourcing table row for this parameter,532
+west.germanium.lever,params/west.csv,west,False,False,,Z,,,y,,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.germanium.q,params/west.csv,west,True,False,,1,,,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.germanium.e,params/west.csv,west,True,False,,0,,,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.germanium.sub_start_yr,params/west.csv,west,True,False,,2027,,,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.germanium.supply_ratio0,params/west.csv,west,True,True,0.6,1.2,1.8,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,510
+west.germanium.supply_growth,params/west.csv,west,True,True,0.02,0.03,0.06,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,509
+west.germanium.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,none,,P4A-009; P4A-048,,,,,,,,0,False,traceable: claim or ledger id,535
+west.germanium.sub_end_yr,params/west.csv,west,True,True,2028,2029,2033,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.germanium.dc_share,params/west.csv,west,True,True,0.1,0.25,0.5,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.germanium.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.germanium.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.germanium.resp_lag_q,params/west.csv,west,True,True,2,6,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.hw.chips.essential,params/west.csv,west,True,False,,1,,share,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.hw.optics.essential,params/west.csv,west,True,True,0.2,0.6,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,186
+west.hw.power_electronics.essential,params/west.csv,west,True,True,0.2,0.6,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,377
+west.faraday.china_share,params/west.csv,west,True,True,0,0.6,0.95,share,y,C,,P4S-050,,,,,,,,0,True,traceable: claim or ledger id,361
+west.faraday.stock_months,params/west.csv,west,True,True,1,2,6,months,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,378
+west.faraday.lever,params/west.csv,west,False,False,,Z,,lever,y,,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.faraday.q,params/west.csv,west,True,False,,1,,units/unit,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.faraday.e,params/west.csv,west,True,False,,0,,units/quarter,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.faraday.sub_start_yr,params/west.csv,west,True,False,,2027,,year,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.faraday.supply_ratio0,params/west.csv,west,True,True,0.6,1.2,1.8,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,320
+west.faraday.supply_growth,params/west.csv,west,True,True,0.02,0.03,0.06,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,462
+west.faraday.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,467
+west.faraday.sub_end_yr,params/west.csv,west,True,True,2028,2029,2033,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,439
+west.faraday.dc_share,params/west.csv,west,True,True,0.1,0.3,0.6,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.faraday.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,388
+west.faraday.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.faraday.resp_lag_q,params/west.csv,west,True,True,2,6,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,475
+west.tungsten.china_share,params/west.csv,west,True,True,0.1,0.4,0.95,share,y,C,C,P4S-022; P4S-023,,,,sourcing/B4.csv:17,B11,,,0,False,traceable: claim or ledger id,269
+west.tungsten.stock_months,params/west.csv,west,True,True,1,4,12,months,y,none,B,,,,,sourcing/B4.csv:16,B4,,,0,True,traceable: sourcing table row for this parameter,400
+west.tungsten.lever,params/west.csv,west,False,False,,Z,,lever,y,,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.tungsten.q,params/west.csv,west,True,False,,1,,units/unit,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.tungsten.e,params/west.csv,west,True,False,,0,,units/quarter,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.tungsten.sub_start_yr,params/west.csv,west,True,False,,2027,,year,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.tungsten.supply_ratio0,params/west.csv,west,True,True,0.6,1.2,1.8,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,394
+west.tungsten.supply_growth,params/west.csv,west,True,True,0.02,0.03,0.06,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,363
+west.tungsten.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,336
+west.tungsten.sub_end_yr,params/west.csv,west,True,True,2028,2029,2033,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,442
+west.tungsten.dc_share,params/west.csv,west,True,True,0.01,0.05,0.2,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.tungsten.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,399
+west.tungsten.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.tungsten.resp_lag_q,params/west.csv,west,True,True,2,6,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.inp.pre_cut,params/west.csv,west,True,True,0,0.2,0.9,share,y,none,A,,,,,sourcing/B4.csv:2,B4,,,0,False,traceable: sourcing table row for this parameter,220
+west.tungsten.pre_cut,params/west.csv,west,True,True,0.2,0.45,0.9,share,y,none,B,,,,,sourcing/B4.csv:14,B4,,,0,False,traceable: sourcing table row for this parameter,486
+west.faraday.pre_cut,params/west.csv,west,True,True,0,0.4,0.9,share,y,none,,P4S-013,,,,,,,,0,False,traceable: claim or ledger id,297
+west.inp.reroute,params/west.csv,west,True,True,0,0.4,0.8,share,y,C,,P4A-040; P4A-060; P4S-020,,,,sourcing/B4.csv:4,,,,0,False,traceable: claim or ledger id,371
+west.gallium.reroute,params/west.csv,west,True,True,0,0.4,1.0,share,y,C,,P4A-040; P4A-060; P4S-020,,,,sourcing/B4.csv:7,,,USGS,0,False,traceable: claim or ledger id,412
+west.germanium.reroute,params/west.csv,west,True,True,0,0.2,1.0,share,y,C,A,P4A-040; P4A-060; P4S-020,,,,sourcing/B4.csv:11,B4,,USGS,0,False,traceable: claim or ledger id,535
+west.faraday.reroute,params/west.csv,west,True,True,0,0.2,0.8,share,y,C,,P4A-040; P4A-060; P4S-020,,,,,,,,0,False,traceable: claim or ledger id,323
+west.tungsten.reroute,params/west.csv,west,True,True,0,0.4,1.0,share,y,C,,P4A-040; P4A-060; P4S-020,,,,sourcing/B4.csv:15,B4,,,0,False,traceable: claim or ledger id,535
+west.inp.design_out,params/west.csv,west,True,True,0,0.3,0.8,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,309
+west.gallium.design_out,params/west.csv,west,True,True,0,0.3,0.8,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,455
+west.germanium.design_out,params/west.csv,west,True,True,0,0.3,0.8,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.faraday.design_out,params/west.csv,west,True,True,0,0.3,0.8,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,248
+west.tungsten.design_out,params/west.csv,west,True,True,0,0.3,0.8,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,485
+west.inp.design_lag_q,params/west.csv,west,True,True,4,8,20,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,275
+west.gallium.design_lag_q,params/west.csv,west,True,True,4,8,20,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.germanium.design_lag_q,params/west.csv,west,True,True,4,8,20,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.faraday.design_lag_q,params/west.csv,west,True,True,4,8,20,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,286
+west.tungsten.design_lag_q,params/west.csv,west,True,True,4,8,20,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.hw_life_q,params/west.csv,west,True,True,16,24,40,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,296
+west.supply_slack,params/west.csv,west,True,True,1,1.5,2,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,171
+west.spare_china_share,params/west.csv,west,True,True,0.4,0.8,1,share,y,none,,,,,,,,,IEA,0,True,"cited, not located (source named only); self-declared placeholder or assumption",324
+west.hw.optics.fail,params/west.csv,west,True,True,0.001,0.005,0.02,share per quarter,y,none,,,,,,,,,,0,False,gap: no source reference,335
+west.hw.chips.lead_q,params/west.csv,west,True,True,1,3,6,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,239
+west.hw.optics.lead_q,params/west.csv,west,True,True,0.51,1.5,4,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,292
+west.hw.power_electronics.lead_q,params/west.csv,west,True,True,0.51,1.5,4,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,346
+west.inp.q_growth,params/west.csv,west,True,True,0,0.02,0.05,per quarter,y,none,,,,,,,,,,0,False,gap: no source reference,463
+west.gallium.pre_cut,params/west.csv,west,True,True,0.3,0.85,0.97,share,y,none,A,,,,,sourcing/B4.csv:6,B4,,GACC,0,False,traceable: sourcing table row for this parameter,449
+west.germanium.pre_cut,params/west.csv,west,True,True,0.4,0.8,0.97,share,y,none,A,,,,,sourcing/B4.csv:10,B4,,,0,False,traceable: sourcing table row for this parameter,461
+west.hw_keep_share,params/west.csv,west,True,True,0.5,0.85,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,520
+west.transformer.supply_own,params/west.csv,west,True,True,0.65,0.8,1.05,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,481
+west.goes.supply_own,params/west.csv,west,True,True,0.65,0.9,1.5,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,512
+west.battery.supply_own,params/west.csv,west,True,True,0.8,1.8,3,ratio,y,none,,P3S-067,,,,,,,IEA,0,False,traceable: claim or ledger id,155
+west.pv.supply_own,params/west.csv,west,True,True,1,1.9,2.5,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,497
+west.inp.supply_own,params/west.csv,west,True,True,0.4,0.85,1.2,ratio,y,none,,,,,,,,,,0,False,gap: no source reference,283
+west.battery.spare_china,params/west.csv,west,True,True,0.6,0.9,1,share,y,none,,,,,,,,,IEA,0,False,"cited, not located (source named only)",386
+west.pv.spare_china,params/west.csv,west,True,True,0.6,0.9,1,share,y,none,,,,,,,,,IEA,0,False,"cited, not located (source named only)",535
+west.src.grid.input_dep,params/west.csv,west,True,True,0.1,0.3,0.6,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.src.gas.input_dep,params/west.csv,west,True,True,0.3,0.6,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.yttrium.china_share,params/west.csv,west,True,True,0.5,0.9,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.yttrium.stock_months,params/west.csv,west,True,True,3,9,24,months,y,none,,,,,,,,,Reuters,0,True,"cited, not located (source named only); self-declared placeholder or assumption",535
+west.yttrium.lever,params/west.csv,west,False,False,,Z,,lever,y,,,,,,,,,,,0,False,gap: no source reference,
+west.yttrium.q,params/west.csv,west,True,False,,1,,,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.yttrium.e,params/west.csv,west,True,False,,0,,,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.yttrium.supply_ratio0,params/west.csv,west,True,True,0.6,1.2,1.8,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.yttrium.supply_growth,params/west.csv,west,True,True,0.02,0.03,0.06,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.yttrium.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.yttrium.sub_start_yr,params/west.csv,west,True,False,,2028,,year,y,none,,,,,,,,,,0,False,gap: no source reference,
+west.yttrium.sub_end_yr,params/west.csv,west,True,True,2029,2030,2034,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.yttrium.dc_share,params/west.csv,west,True,True,0.005,0.03,0.15,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.yttrium.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.yttrium.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.yttrium.resp_lag_q,params/west.csv,west,True,True,4,8,14,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.yttrium.pre_cut,params/west.csv,west,True,True,0.3,0.7,0.95,share,y,none,,,,,,,,,Reuters,0,True,"cited, not located (source named only); self-declared placeholder or assumption",535
+west.yttrium.reroute,params/west.csv,west,True,True,0,0.3,0.8,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.yttrium.design_out,params/west.csv,west,True,True,0,0.3,0.8,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.yttrium.design_lag_q,params/west.csv,west,True,True,4,8,16,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.electronics.supply_own,params/west.csv,west,True,True,0.45,0.7,1.2,ratio,y,none,,,,,,,,,TrendForce,0,False,"cited, not located (source named only)",533
+west.electronics.spare_china,params/west.csv,west,True,True,0,0.3,0.8,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+west.electronics.reroute,params/west.csv,west,True,True,0,0.4,0.8,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.outbid_lag_q,params/west.csv,west,True,True,0,4,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.battery.site_alt,params/west.csv,west,True,True,0.2,0.7,1,share,y,none,,,,,,,,,,0,False,gap: no source reference,185
+west.battery.site_alt_lag_q,params/west.csv,west,True,True,0,2,8,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,254
+west.use_share,params/west.csv,west,True,True,0.6,0.95,1,share,y,none,C,,,,,sourcing/B9.csv:14,B9,,SemiAnalysis,0,True,traceable: sourcing table row for this parameter,535
+west.idle_usable,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.transformer.stock_own,params/west.csv,west,True,True,0,0.5,3,months,y,none,,,,,,,,,Reuters,0,True,"cited, not located (source named only); self-declared placeholder or assumption",468
+west.soften_full_q,params/west.csv,west,True,True,4,20,60,quarters,y,none,,,,,,sourcing/B3.csv:2,,,Reuters; USGS,0,True,traceable: sourcing table row for this parameter,184
+west.goes.reroute,params/west.csv,west,True,True,0,0.4,0.8,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.dy_magnet.pre_cut,params/west.csv,west,True,True,0,0.1,0.5,share,y,C,A,P4S-013,,,,sourcing/B2.csv:5,B2,,Census; Reuters,0,False,traceable: claim or ledger id,210
+west.soften_delay,params/west.csv,west,True,True,0,0.25,0.5,share of soften_full_q,y,none,,,,,,,,,USGS,0,True,"cited, not located (source named only); self-declared placeholder or assumption",111
+west.dy_magnet.soften_full_q,params/west.csv,west,True,True,16,28,60,quarters,y,none,,,,,,sourcing/B3.csv:3,,,USGS,0,True,traceable: sourcing table row for this parameter,281
+west.gallium.soften_full_q,params/west.csv,west,True,True,16,28,60,quarters,y,none,,,,,,sourcing/B3.csv:4,,,USGS,0,True,traceable: sourcing table row for this parameter,535
+west.germanium.soften_full_q,params/west.csv,west,True,True,16,28,60,quarters,y,none,,,,,,sourcing/B3.csv:5,,,USGS,0,True,traceable: sourcing table row for this parameter,535
+west.tungsten.soften_full_q,params/west.csv,west,True,True,16,28,60,quarters,y,none,,,,,,sourcing/B3.csv:6,,,USGS,0,True,traceable: sourcing table row for this parameter,474
+west.electronics.soften_full_q,params/west.csv,west,True,True,5,10,16,quarters,y,none,,,,,,sourcing/B3.csv:7,,,,0,True,traceable: sourcing table row for this parameter,535
+west.dy_magnet.design_out,params/west.csv,west,True,True,0,0.7,0.95,share,y,none,,,,,,sourcing/B2.csv:8,,,,0,False,traceable: sourcing table row for this parameter,228
+west.dy_magnet.design_lag_q,params/west.csv,west,True,True,2,6,16,quarters,y,none,,,,,,sourcing/B2.csv:9,,,,0,True,traceable: sourcing table row for this parameter,328
+west.gate_ceiling,params/west.csv,west,True,True,3.8,6.4,10.3,multiple of P_W0,y,none,,,,,,sourcing/B9.csv:9,,,IEA,0,True,traceable: sourcing table row for this parameter,122
+west.gate_break_yr,params/west.csv,west,True,True,2029,2031,2034,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.gate_late_share,params/west.csv,west,True,True,0,0.33,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.dy_magnet.origin_share,params/west.csv,west,True,True,0.8,0.92,0.97,share,n,C,A,,,,,sourcing/B2.csv:6,B2,,IEA,0,False,traceable: sourcing table row for this parameter,358
+west.dy_magnet.japan_share,params/west.csv,west,True,True,0.05,0.08,0.15,share,y,none,,,,,,,B3,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+west.gallium.japan_share,params/west.csv,west,True,True,0.1,0.22,0.35,share,y,none,,,,,,,B3,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+west.tungsten.japan_share,params/west.csv,west,True,True,0.1,0.25,0.4,share,y,none,,,,,,,B3,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+west.germanium.japan_share,params/west.csv,west,True,True,0.02,0.1,0.3,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.inp.japan_share,params/west.csv,west,True,True,0.2,0.5,0.8,share,y,none,C,,,,,,,,,0,False,gap: no source reference,535
+west.faraday.japan_share,params/west.csv,west,True,True,0.3,0.6,0.9,share,y,none,C,,,,,,,,,0,False,gap: no source reference,535
+west.perf_growth_q,params/west.csv,west,True,True,0.02,0.05,0.09,per quarter,n,C,B,,,,,,B9,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",43
+west.slack.priority,params/west.csv,west,True,True,0,0.5,0.95,share,y,none,C,,,,,,B11,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+west.slack.lag_q,params/west.csv,west,True,True,0,2,8,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+node.JP.dy_magnet.share,params/west.csv,west,True,True,0.37,0.6,0.75,share,n,C,A,,,,,,B11,,Census,0,False,"cited, not located (sourcing file or research question named, no row-level link)",478
+node.JP.dy_magnet.upstream,params/west.csv,west,True,True,0.6,0.75,0.95,share,n,C,B/A,,,,,,B11,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",477
+node.EU.dy_magnet.share,params/west.csv,west,True,True,0.05,0.15,0.3,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,466
+node.EU.dy_magnet.upstream,params/west.csv,west,True,True,0.6,0.9,1,share,y,none,C,,,,,,B11,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",470
+node.JP.gallium.share,params/west.csv,west,True,True,0.1,0.22,0.35,share,y,none,,,,,,,B3,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",424
+node.JP.gallium.upstream,params/west.csv,west,True,True,0.2,0.4,0.65,share,n,C,B,,,,,,B11,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",496
+node.EU.gallium.share,params/west.csv,west,True,True,0.1,0.3,0.6,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,502
+node.EU.gallium.upstream,params/west.csv,west,True,True,0.05,0.3,0.85,share,n,C,A,,,,,,B11,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",518
+node.JP.tungsten.share,params/west.csv,west,True,True,0.1,0.25,0.4,share,y,none,,,,,,,,,,0,False,gap: no source reference,523
+node.JP.tungsten.upstream,params/west.csv,west,True,True,0.3,0.85,0.95,share,y,none,C/C,,,,,sourcing/B18.csv:32,B11; B18,,,0,False,traceable: sourcing table row for this parameter,529
+node.JP.inp.share,params/west.csv,west,True,True,0.2,0.5,0.8,share,y,none,,,,,,,,,,0,False,gap: no source reference,352
+node.JP.inp.upstream,params/west.csv,west,True,True,0,0.2,0.6,share,y,none,C,,,,,,B11,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",350
+node.JP.faraday.share,params/west.csv,west,True,True,0.3,0.6,0.9,share,y,none,,,,,,,,,,0,False,gap: no source reference,392
+node.JP.faraday.upstream,params/west.csv,west,True,True,0.3,0.7,1,share,y,none,C,,,,,,B11,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",303
+node.JP.germanium.share,params/west.csv,west,True,True,0.02,0.1,0.3,share,y,none,,,,,,,,,,0,False,gap: no source reference,535
+node.JP.germanium.upstream,params/west.csv,west,True,True,0.1,0.3,0.75,share,y,none,C,,,,,,B11,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",526
+node.SEA.electronics.share,params/west.csv,west,True,True,0.2,0.4,0.6,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+node.SEA.electronics.upstream,params/west.csv,west,True,True,0.3,0.55,0.8,share,y,none,C/A,,,,,,B10; B11,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+west.optics_module.china_share,params/west.csv,west,True,True,0.3,0.55,0.7,share,n,C,B/A,,,,,,B10,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+west.optics_module.stock_months,params/west.csv,west,True,True,1,2,4,months,y,none,,,,,,sourcing/B10.csv:5,,,,0,True,traceable: sourcing table row for this parameter,535
+west.optics_module.lever,params/west.csv,west,False,False,,Z,,lever,y,,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.optics_module.q,params/west.csv,west,True,False,,1,,units/unit,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.optics_module.e,params/west.csv,west,True,False,,0,,units/quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.optics_module.sub_start_yr,params/west.csv,west,True,False,,2027,,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.optics_module.supply_ratio0,params/west.csv,west,True,True,0.6,1.2,1.8,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.optics_module.supply_growth,params/west.csv,west,True,True,0.02,0.03,0.06,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.optics_module.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.optics_module.sub_end_yr,params/west.csv,west,True,True,2028,2029,2033,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.optics_module.dc_share,params/west.csv,west,True,True,0.4,0.7,0.85,share,y,none,C,,,,,,B11,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+west.optics_module.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.optics_module.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.optics_module.resp_lag_q,params/west.csv,west,True,True,2,6,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.optics_module.reroute,params/west.csv,west,True,True,0,0.2,0.6,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.optics_module.design_out,params/west.csv,west,True,False,,0,,share,n,C,,,,,,,,,,0,False,gap: no source reference,
+west.optics_module.design_lag_q,params/west.csv,west,True,True,4,8,20,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.optics_module.soften_full_q,params/west.csv,west,True,True,4,8,12,,y,none,C,,,,,,B10,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+west.hf.china_share,params/west.csv,west,True,True,0.5,0.8,0.95,share,n,C,A,,,,,,B10,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+west.hf.stock_months,params/west.csv,west,True,True,1,2,6,months,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.hf.lever,params/west.csv,west,False,False,,Z,,lever,y,,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.hf.q,params/west.csv,west,True,False,,1,,units/unit,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.hf.e,params/west.csv,west,True,False,,0,,units/quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.hf.sub_start_yr,params/west.csv,west,True,False,,2027,,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.hf.supply_ratio0,params/west.csv,west,True,True,0.6,1.2,1.8,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.hf.supply_growth,params/west.csv,west,True,True,0.02,0.03,0.06,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.hf.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.hf.sub_end_yr,params/west.csv,west,True,True,2028,2029,2033,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.hf.dc_share,params/west.csv,west,True,True,0.05,0.15,0.4,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.hf.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.hf.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.hf.resp_lag_q,params/west.csv,west,True,True,2,6,12,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.hf.reroute,params/west.csv,west,True,True,0,0.4,0.8,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.hf.design_out,params/west.csv,west,True,False,,0,,share,n,C,,,,,,,,,,0,False,gap: no source reference,
+west.hf.design_lag_q,params/west.csv,west,True,True,4,8,20,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.hf.soften_full_q,params/west.csv,west,True,True,2,6,12,quarters,y,none,C,,,,,,B10,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+west.nd_magnet.china_share,params/west.csv,west,True,True,0.05,0.35,0.8,share,y,none,,,,,,,B10,,,0,True,"cited, not located (sourcing file or research question named, no row-level link); self-declared placeholder or assumption",28
+west.nd_magnet.stock_months,params/west.csv,west,True,True,1,2.5,12,months,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,54
+west.nd_magnet.lever,params/west.csv,west,False,False,,Z,,lever,y,,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.nd_magnet.q,params/west.csv,west,True,False,,1,,units/unit power,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.nd_magnet.e,params/west.csv,west,True,False,,0,,units/quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.nd_magnet.supply_ratio0,params/west.csv,west,True,True,0.6,1.2,1.8,ratio,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,114
+west.nd_magnet.supply_growth,params/west.csv,west,True,True,0.02,0.03,0.06,per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,271
+west.nd_magnet.sub_cover,params/west.csv,west,True,True,0,0.5,1,share of China share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,143
+west.nd_magnet.sub_start_yr,params/west.csv,west,True,False,,2027,,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,
+west.nd_magnet.sub_end_yr,params/west.csv,west,True,True,2028,2029,2033,year,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,176
+west.nd_magnet.dc_share,params/west.csv,west,True,True,0.003,0.02,0.1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+west.nd_magnet.outbid,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,366
+west.nd_magnet.alpha,params/west.csv,west,True,True,0,0.3,1,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,450
+west.nd_magnet.resp_lag_q,params/west.csv,west,True,True,2,8,16,quarters,y,none,,,,,,,,,,0,False,gap: no source reference,514
+west.nd_magnet.upkeep,params/west.csv,west,True,True,0.005,0.02,0.05,share of installed per quarter,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,93
+west.nd_magnet.soften_full_q,params/west.csv,west,True,True,16,28,60,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,76
+west.nd_magnet.design_out,params/west.csv,west,True,True,0,0.7,0.95,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,71
+west.nd_magnet.design_lag_q,params/west.csv,west,True,True,2,6,16,quarters,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,88
+west.nd_magnet.origin_share,params/west.csv,west,True,True,0.6,0.75,0.9,share,n,C,A,,,,,,B10,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+node.JP.hf.share,params/west.csv,west,True,True,0.3,0.6,0.9,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,535
+node.JP.hf.upstream,params/west.csv,west,True,True,0.8,0.95,1,share,n,C,A,,,,,,B10,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",535
+node.KR.battery.share,params/west.csv,west,True,True,0.3,0.6,0.8,share,y,none,,,,,,,,,,0,True,gap: self-declared placeholder or assumption,236
+node.KR.battery.upstream,params/west.csv,west,True,True,0.66,0.8,0.93,share,n,C,A,,,,,,B10,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",349
+smic.nl_eff,params_smic/smic.csv,smic_backtest,True,False,0.05,0.1,0.2,share,n,,A,,,,,,B17,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+smic.jp_eff,params_smic/smic.csv,smic_backtest,True,False,0,0.1,0.8,share,y,,C,,,,,,B17,,,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+smic.litho.headroom,params_smic/smic.csv,smic_backtest,True,False,1.3,1.8,2.3,ratio,y,,C,,,,,,B14; B20,,CSIS; SMIC,0,False,"cited, not located (sourcing file or research question named, no row-level link)",
+ymtc.us_share,params_ymtc/ymtc.csv,ymtc_backtest,True,False,0.4,0.6,0.8,share of fleet,y,,,P1S-039,,,,,,,,0,False,traceable: claim or ledger id,

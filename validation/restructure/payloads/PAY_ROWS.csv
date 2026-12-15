@@ -1,0 +1,123 @@
+evidence_id,cid,payload,checked_capture,grade,verification_status,quote,category,locator_status,locator_note,locator,value_in_quote,action,cid_action
+E1-BIS-001-t2,C-9f4cba7ee5a257c2,"re-fetched, identical bytes",C-9f4cba7ee5a257c2,A,verified,f.1.b.2. A maximum 'dedicated chuck overlay' value greater than 1.50 nm and less than or equal to 2.40 nm.,exact,exact,,xml,in quote (none),kept,kept
+E1-BIS-002-t1,C-9f4cba7ee5a257c2,"re-fetched, identical bytes",C-9f4cba7ee5a257c2,A,verified,f.1.b.2. A maximum 'dedicated chuck overlay' value of less than or equal to 1.50 nm,exact,exact,,xml,in quote (none),kept,kept
+PX2-R-001,C-044022b9de2f4d8f,lost,C-da4d9776f21d9477,A,unverified,"DATES: Effective dates: This rule is effective November 17, 2023, except for amendatory instruction 5, which is effective January 1, 2026.",normalised,normalised,,html:main,no value,capture moved to C-da4d9776f21d9477,capture moved to C-da4d9776f21d9477
+PX2-R-002,C-044022b9de2f4d8f,lost,C-da4d9776f21d9477,A,unverified,expand the license requirement to Macau and destinations specified in Country Group D:5; (6) revises the de minimis provisions to add a 0% de minimis rule for i,normalised,normalised,,html:main,no value,capture moved to C-da4d9776f21d9477,capture moved to C-da4d9776f21d9477
+RC-001,C-a0125f21c12993ea,"re-fetched, identical bytes",C-a0125f21c12993ea,B,unverified,Still Hyperscaler-only; the monthly average range widens and reaches the low $8s.,exact,exact,,html:main,not in quote,kept,kept
+RC-002,C-a0125f21c12993ea,"re-fetched, identical bytes",C-a0125f21c12993ea,B,unverified,"A clear tiering appears: Hyperscaler ~$9+, Marketplace/Neocloud ~$2.5–$3.0.",exact,exact,,html:main,not in quote,kept,kept
+RC-003,C-a0125f21c12993ea,"re-fetched, identical bytes",C-a0125f21c12993ea,B,unverified,Marketplace continues lower (~$2.3). Neocloud shows a wider spread (up to ~$4.19). Hyperscaler remains near ~$9.,exact,exact,,html:main,not in quote,kept,kept
+RC-004,C-a0125f21c12993ea,"re-fetched, identical bytes",C-a0125f21c12993ea,B,unverified,"Post-shift stabilization: Marketplace clusters near ~$2, Neocloud near ~$3.3, Hyperscaler near ~$6.3.",exact,exact,,html:main,not in quote,kept,kept
+RC-005,C-06ccc0fded29e026,lost,C-abd714b47b81c2af,B,unverified,"On DeepSeek’s debut, the H100 price went up mildly to $2.50 per hour, but that was still in the $2.40 per hour to $2.60 per hour range from the months before.",exact,exact,,html:main,not in quote,flag PAYLOAD_LOST,flag PAYLOAD_LOST
+RC-006,C-bd65c6f347605e46,"re-fetched, identical bytes",C-bd65c6f347605e46,B,unverified,"$2.57 on May 4, $2.73 by the end of May, and $2.75 on July 27 after a June round trip.",exact,exact,,html:main,not in quote,kept,kept
+RC-007,C-d96a51106592eedd,"re-fetched, identical bytes",C-d96a51106592eedd,B,unverified,"entered September at 5.62 dollars per GPU-hour, up 27.6% year to date",exact,exact,,html:main,not in quote,kept,kept
+RC-008,C-d96a51106592eedd,"re-fetched, identical bytes",C-d96a51106592eedd,B,unverified,"The term-implied forward rate, the market's price for a B200-hour at a future date rather than a contract running to it, was 5.68 three months out, 5.41 at six ",exact,exact,,html:main,not in quote,kept,kept
+RC-009,C-736694c42cc88364,"re-fetched, identical bytes",C-736694c42cc88364,B,unverified,"The SD B200 rental index was $6.94/hr on Nov 24, up 28% since late May.",exact,exact,,html:main,not in quote,kept,kept
+RC-010,C-736694c42cc88364,"re-fetched, identical bytes",C-736694c42cc88364,B,unverified,B300 spot rates are already at $7.58/hr on our curves.,exact,exact,,html:main,in quote (none),kept,kept
+RC-011,C-18d75adc06ff15d5,"re-fetched, identical bytes",C-18d75adc06ff15d5,B,unverified,"Rents rose instead of falling. The H100 and B200 rental indices are each up 57% over the past year, to $3.08 and $7.21 per GPU-hour.",exact,exact,,html:main,not in quote,kept,kept
+RC-020,C-9d55bd1af82ec1a2,lost,,C,unverified,一张卡年初的市场报价在12-18万/月之间浮动，如今降到7.5万,missing,"no capture (payload lost, not re-captured)",,,,flag PAYLOAD_LOST,flag PAYLOAD_LOST
+RC-021,C-cfad6de54b3e7bb9,lost,C-e4b348b28ae0f70f,C,unverified,正常的租赁价是五六万，最低的时候都到四五万了，现在加上机柜以后大概八、九万。,exact,exact,,html:main,not in quote,flag PAYLOAD_LOST,flag PAYLOAD_LOST
+RC-022,C-cfad6de54b3e7bb9,lost,C-e4b348b28ae0f70f,C,unverified,一台在2025年2月以245万采购的H200，用了一年多后，目前价值接近300万。,exact,exact,,html:main,in quote (as-written),capture moved to C-e4b348b28ae0f70f,capture moved to C-e4b348b28ae0f70f
+RC-023,C-8d761bbb7069d57b,"re-fetched, identical bytes",C-8d761bbb7069d57b,A,unverified,"observation_date,DEXCHUS
+2024-01-01,7.1885",exact,exact,,csv,not in quote,kept,kept
+RC-024,C-3b2cf6482e4ad17a,lost,C-4779f0618b2c7c1a,B,unverified,We find that a linear regression through all of our data shows a doubling time of 2.46 years (95% CI: 2.24 to 2.72 years).,exact,exact,,html:main,not in quote,flag PAYLOAD_LOST,flag PAYLOAD_LOST
+RC-025,C-4c5c347bd44b178e,lost,C-258f3ca6497a3da4,B,unverified,"Nvidia plans to sell its Blackwell GPU for AI and HPC workloads for $30,000 to $40,000.",exact,exact,,html:main,not in quote,flag PAYLOAD_LOST,flag PAYLOAD_LOST
+RRENTF-006,C-3c4f616701be4f81,restored from the laptop sync,C-3c4f616701be4f81,B,unverified,"It hosts an estimated 154k H100-equivalents of AI compute, supported by 113 MW of IT power at a capital cost of $4.3 B. In Q3 2028, we project it to rise to 585",exact,exact,,html:main,in quote (thousands),kept,kept
+RRENTF-007,C-715d1676cfcb9475,restored from the laptop sync,C-715d1676cfcb9475,C,unverified,Part of the facility’s capacity has been contracted by an undisclosed US-based offtaker while the remaining will be utilised by YTL Power for its large-language,exact,exact,,html:main,no value,kept,kept
+RRENTF-008,C-d46744431f993b19,restored from the laptop sync,C-d46744431f993b19,B,unverified,"It hosts an estimated 221k H100-equivalents of AI compute, supported by 243 MW of IT power",exact,exact,,html:main,in quote (none),kept,kept
+S0-P-001,C-271f030998372f6b,lost,C-25fa87aaee65a768,A,unverified,We are not assuming any Data Center compute revenue from China in our outlook.,exact,exact,,html:full,not in quote,flag PAYLOAD_LOST,flag PAYLOAD_LOST
+W2R09-002,C-4ae7da2bf1b0f777,restored from the laptop sync,C-4ae7da2bf1b0f777,C,unverified,"the processing plant designed to handle about 640,000 tonnes of ore annually, yielding roughly 2,300 tonnes of tungsten concentrate per year, Almonty said this ",missing,not found,,,in quote (none),kept,flag NO_CAPTURE
+W2R09-002,C-50fd5607a2a266d3,restored from the laptop sync,C-50fd5607a2a266d3,C,unverified,"the processing plant designed to handle about 640,000 tonnes of ore annually, yielding roughly 2,300 tonnes of tungsten concentrate per year, Almonty said this ",exact,exact,,html:main,in quote (none),kept,kept
+W2R09-003,C-50fd5607a2a266d3,restored from the laptop sync,C-50fd5607a2a266d3,C,unverified,"At full capacity, Sangdong is expected to supply about 40% of global tungsten demand outside China, Almonty said.",exact,exact,,html:main,in quote (percent->fraction),kept,kept
+W2R09-004,C-585d58743a7b61f7,restored from the laptop sync,C-585d58743a7b61f7,C,unverified,Sangdong is expected to supply more than 80% of global non-China tungsten production once it reaches full capacity.,exact,exact,,html:main,in quote (percent->fraction),kept,kept
+W2R09-005,C-dd6dd02c4adcaa0b,restored from the laptop sync,C-dd6dd02c4adcaa0b,B,unverified,has decided to undertake capital investment of up to JPY 120 billion1) over the next four years in order to further strengthen its production capacity of indium,exact,exact,,html:main,in quote (none),kept,kept
+W2R09-006,C-8a88e12de383df30,restored from the laptop sync,C-8a88e12de383df30,C,unverified,Production capacity is expected to reach 7–10 times its fiscal 2025 level.,exact,exact,,html:main,in quote (none),kept,kept
+W2R09-007,C-f726a7af800cf28e,restored from the laptop sync,C-f726a7af800cf28e,C,unverified,the total capital investment is now about ¥3.3bn to increase InP substrate production capacity by about 50% compared to 2025 levels,exact,exact,,html:main,in quote (percent->fraction),kept,kept
+W2R09-008,C-7e1bb9a7f35db679,restored from the laptop sync,C-7e1bb9a7f35db679,C,unverified,"Market leaders AXT and Sumitomo together account for almost 80% of global InP substrate manufacturing, while JX Advanced Metals makes up around 10%.",exact,exact,,html:main,in quote (percent->fraction),kept,kept
+W2R09-012,C-e00c08d3930dfcef,restored from the laptop sync,C-e00c08d3930dfcef,C,unverified,South Korea (107K tons) ranked third in terms of total consumption with a 9.6% share.,exact,exact,,html:main,in quote (none),kept,kept
+W2R09-013,C-306e8df2fb2c2ea9,restored from the laptop sync,C-306e8df2fb2c2ea9,C,unverified,"South Korean AHF producers including Solbrain, ENF Technology, and Huseong have begun sourcing anhydrous hydrogen fluoride from China starting this month, with ",exact,exact,,html:main,in quote (percent->fraction),kept,kept
+W2R09-015,C-903c8e1634bce444,restored from the laptop sync,C-903c8e1634bce444,C,unverified,We plan to complete quality verification next year and begin full-scale supply of rare gases for semiconductors from 2028.,exact,exact,,html:main,in quote (none),kept,kept
+W2R09-017,C-b9d1ac47e1adcf85,restored from the laptop sync,C-b9d1ac47e1adcf85,C,unverified,"Building 10 totals 2.0 million square feet, with about 250,000 square feet expected to be ready by end-June 2026 and completion running through calendar 2026.",exact,exact,,html:main,in quote (none),kept,kept
+W2R09-018,C-20191b2267dadc7a,restored from the laptop sync,C-20191b2267dadc7a,C,unverified,"TTM Technologies is putting another USD 400 million into expanding production of advanced PCBs for AI data centres. Rather than building new plants, the company",exact,exact,,html:main,in quote (none),kept,kept
+W2R09-019,C-e76c9ea133bcd6cd,restored from the laptop sync,C-e76c9ea133bcd6cd,C,unverified,Murata plans to invest about JPY 1 trillion (about EUR 5.7 billion) over five years to expand its global production capacity for multilayer ceramic capacitors,exact,exact,,html:main,in quote (none),kept,kept
+W2R09-021,C-fb63ea30ea6df8fd,restored from the laptop sync,C-fb63ea30ea6df8fd,C,unverified,"칸토덴카와 센트럴글래스는 그동안 글로벌 육불화텅스텐 공급량의 25%를 책임져왔다. 글로벌 육불화텅스텐의 연 생산량은 약 8000~9000메트릭톤으로 추산되는데, 두 업체가 약 2000~2200 메트릭톤을 생산해왔다",exact,exact,,html:main,in quote (none),kept,kept
+W2R09-022,C-9f5f6957344d40bc,restored from the laptop sync,C-9f5f6957344d40bc,B,unverified,"Facility: Anhydrous Hydrogen Fluoride (AHF) Production Plant (50,000 tons/year) - Scope of Work: Engineering, Procurement, and Construction (EPC) - Completion: ",normalised,normalised,,html:main,in quote (none),kept,kept
+W2R09-023,C-20411e0a48b2a6c0,restored from the laptop sync,C-20411e0a48b2a6c0,C,unverified,"The factory has an annual production capacity of 130,000 normal cubic meters, equivalent to roughly 52 percent of South Korea's total rare gas demand from the s",exact,exact,,html:main,in quote (percent->fraction),kept,kept
+W2R09-024,C-629d2e7cb9693cef,restored from the laptop sync,C-629d2e7cb9693cef,C,unverified,"AOI said that footprint could eventually support monthly production of as many as 700,000 combined 800G and 1.6T transceivers, while increasing its laser fabric",exact,exact,,html:main,in quote (none),kept,kept
+W2R09-025,C-38e0e77439c796b8,restored from the laptop sync,C-38e0e77439c796b8,C,unverified,"According to SunSirs, SK Specialty has signed a long-term supply agreement with Samsung for 150 tons per month",exact,exact,,html:main,in quote (none),kept,kept
+W2R10-008,C-d9c34e6ccca85cd9,restored from the laptop sync,C-d9c34e6ccca85cd9,B,unverified,"The US imported 3,834 metric tons of antimony oxides from Thailand and Mexico between December and April, US customs data show. That was more than almost the pr",exact,exact,,html:main,in quote (none),kept,kept
+W2R10-009,C-d9c34e6ccca85cd9,restored from the laptop sync,C-d9c34e6ccca85cd9,B,unverified,"Unipet shipped at least 3,366 tons of antimony products from Thailand to the US between December and May, according to 36 bills of lading recorded by trade plat",exact,exact,,html:main,in quote (none),kept,kept
+W2R10-010,C-d9c34e6ccca85cd9,restored from the laptop sync,C-d9c34e6ccca85cd9,B,unverified,"Levi Parker, CEO and founder of US-based Gallant Metals, told Reuters how he obtains about 200 kg of gallium a month from China, without identifying the parties",exact,exact,,html:main,in quote (none),kept,kept
+W2R10-021,C-fab6001653101043,restored from the laptop sync,C-fab6001653101043,B,unverified,An event-study design supports the identification strategy. Pre-treatment coefficients show no evidence of differential trends. Post-2018 effects build over tim,normalised,normalised,,p.2,in quote (none),kept,kept
+W2R10-022,C-bd14a0f68d34f11a,restored from the laptop sync,C-bd14a0f68d34f11a,B,unverified,"$[91][1]: CHINA
+$[91][2]: 8112926000
+$[91][3]: 2700
+$[91][4]: 2700
+$[91][5]: 2
+$[91][6]: KG
+$[91][7]: 0
+$[91][8]: -
+$[91][9]: 2023-09",exact,exact,,json,in quote (none),kept,kept
+W2R10-023,C-bd14a0f68d34f11a,restored from the laptop sync,C-bd14a0f68d34f11a,B,unverified,"$[93][1]: CHINA
+$[93][2]: 8112926000
+$[93][3]: 0
+$[93][4]: 0
+$[93][5]: 0
+$[93][6]: KG
+$[93][7]: 0
+$[93][8]: -
+$[93][9]: 2023-11",exact,exact,,json,in quote (none),kept,kept
+W2R10-024,C-e8dc99efd3bd6a04,restored from the laptop sync,C-e8dc99efd3bd6a04,B,unverified,"$[85][1]: CHINA
+$[85][2]: 8112926000
+$[85][3]: 172750
+$[85][4]: 172750
+$[85][5]: 127
+$[85][6]: KG
+$[85][7]: 0
+$[85][8]: -
+$[85][9]: 2024-01",exact,exact,,json,in quote (none),kept,kept
+W2R10-025,C-e8dc99efd3bd6a04,restored from the laptop sync,C-e8dc99efd3bd6a04,B,unverified,"$[86][1]: CHINA
+$[86][2]: 8112926000
+$[86][3]: 750600
+$[86][4]: 750600
+$[86][5]: 500
+$[86][6]: KG
+$[86][7]: 0
+$[86][8]: -
+$[86][9]: 2024-02",exact,exact,,json,in quote (none),kept,kept
+W2R10-026,C-d391919c090c38f2,restored from the laptop sync,C-d391919c090c38f2,B,unverified,"$[67][1]: CHINA
+$[67][2]: 8112926000
+$[67][3]: 1223508
+$[67][4]: 1223508
+$[67][5]: 501
+$[67][6]: KG
+$[67][7]: 0
+$[67][8]: -
+$[67][9]: 2025-03",exact,exact,,json,in quote (none),kept,kept
+W2R10-027,C-d391919c090c38f2,restored from the laptop sync,C-d391919c090c38f2,B,unverified,"$[71][1]: CHINA
+$[71][2]: 8112926000
+$[71][3]: 0
+$[71][4]: 0
+$[71][5]: 0
+$[71][6]: KG
+$[71][7]: 0
+$[71][8]: -
+$[71][9]: 2025-07",exact,exact,,json,in quote (none),kept,kept
+W2R10-028,C-bd14a0f68d34f11a,restored from the laptop sync,C-bd14a0f68d34f11a,B,unverified,"$[58][1]: CHINA
+$[58][2]: 8112921000
+$[58][3]: 240000
+$[58][4]: 240000
+$[58][5]: 500
+$[58][6]: KG
+$[58][7]: 0
+$[58][8]: -
+$[58][9]: 2023-12",exact,exact,,json,in quote (none),kept,kept
+W2R10-029,C-bd14a0f68d34f11a,restored from the laptop sync,C-bd14a0f68d34f11a,B,unverified,"$[92][1]: CHINA
+$[92][2]: 8112926000
+$[92][3]: 432111
+$[92][4]: 432111
+$[92][5]: 290
+$[92][6]: KG
+$[92][7]: 0
+$[92][8]: -
+$[92][9]: 2023-10",exact,exact,,json,in quote (none),kept,kept
+YM-001,C-9c8c96120b4ea266,lost,C-a66ac97fcbd6b5f4,B,unverified,YMTC’s wafer ramp-up is effectively capped at 115K to 120K wafers per month and its technology roadmap on hold due to a lack of support from key equipment vendo,exact,exact,,html:main,not in quote,flag PAYLOAD_LOST,flag PAYLOAD_LOST

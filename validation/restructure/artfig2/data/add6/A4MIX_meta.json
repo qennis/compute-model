@@ -1,0 +1,51 @@
+{
+ "part": "a4mix",
+ "build": "cc616859",
+ "git_head": "b8cae029",
+ "run_id": "artfig2-a4mix seeds 1-5 n 10000 (scripts b8cae029, model cc616859, R0, China only)",
+ "n": 10000,
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "decision": "D-RS-ARTFIG2-05",
+ "checks": {
+  "ndaa_fy27_final+retal_tc+realloc_mix s1": 0.0,
+  "ndaa_fy27_final+retal_tc+realloc_mix s2": 0.0,
+  "ndaa_fy27_final+retal_tc+realloc_mix s3": 0.0,
+  "ndaa_fy27_final+retal_tc+realloc_mix s4": 0.0,
+  "ndaa_fy27_final+retal_tc+realloc_mix s5": 0.0
+ },
+ "classes": {
+  "litho": "litho",
+  "etch": "other_logic",
+  "track": "other_logic",
+  "hbm_tsv": "hbm",
+  "hbm_depo": "hbm",
+  "hbm_bond": "hbm",
+  "hbm_thin": "hbm",
+  "hbm_metro": "hbm"
+ },
+ "quarter_labels": [
+  "2027Q1",
+  "2027Q2",
+  "2027Q3",
+  "2027Q4",
+  "2028Q1",
+  "2028Q2",
+  "2028Q3",
+  "2028Q4",
+  "2029Q1",
+  "2029Q2",
+  "2029Q3",
+  "2029Q4",
+  "2030Q1",
+  "2030Q2",
+  "2030Q3",
+  "2030Q4"
+ ],
+ "seconds": 7
+}

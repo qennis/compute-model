@@ -1,0 +1,22 @@
+quarter,measure,unit,p05,p50,p95,record,draws
+2023Q4,"loss vs no-cut path, continuous",points,0.0,11.16,25.09,"YMTC utilisation 94.42% (FADE-214-08, A)",200
+2023Q4,"loss vs no-cut path, reach (headline tiers)",points,0.0,11.16,25.09,"YMTC utilisation 94.42% (FADE-214-08, A)",200
+2023Q4,"loss vs no-cut path, service_mode none (no service fade)",points,0.0,6.62,18.09,"YMTC utilisation 94.42% (FADE-214-08, A)",200
+2023Q4,"service fade's share of the loss: continuous - service_mode none, paired per draw",points,0.0,3.7,9.96,"YMTC utilisation 94.42% (FADE-214-08, A)",200
+2023Q4,"reach - continuous, paired per draw",points,0.0,0.0,0.0,"YMTC utilisation 94.42% (FADE-214-08, A)",200
+2024Q4,"loss vs no-cut path, continuous",points,0.0,17.63,40.2,"YMTC utilisation 95.43% (FADE-214-08, A)",200
+2024Q4,"loss vs no-cut path, reach (headline tiers)",points,0.0,17.63,40.2,"YMTC utilisation 95.43% (FADE-214-08, A)",200
+2024Q4,"loss vs no-cut path, service_mode none (no service fade)",points,0.0,11.43,33.27,"YMTC utilisation 95.43% (FADE-214-08, A)",200
+2024Q4,"service fade's share of the loss: continuous - service_mode none, paired per draw",points,0.0,5.23,11.96,"YMTC utilisation 95.43% (FADE-214-08, A)",200
+2024Q4,"reach - continuous, paired per draw",points,0.0,0.0,0.0,"YMTC utilisation 95.43% (FADE-214-08, A)",200
+2025Q4,"loss vs no-cut path, continuous",points,0.0,22.47,45.01,"YMTC utilisation 97.91% (FADE-214-08, A)",200
+2025Q4,"loss vs no-cut path, reach (headline tiers)",points,0.0,22.47,45.01,"YMTC utilisation 97.91% (FADE-214-08, A)",200
+2025Q4,"loss vs no-cut path, service_mode none (no service fade)",points,0.0,14.28,38.35,"YMTC utilisation 97.91% (FADE-214-08, A)",200
+2025Q4,"service fade's share of the loss: continuous - service_mode none, paired per draw",points,0.0,5.65,11.58,"YMTC utilisation 97.91% (FADE-214-08, A)",200
+2025Q4,"reach - continuous, paired per draw",points,0.0,0.0,0.0,"YMTC utilisation 97.91% (FADE-214-08, A)",200
+2026Q1,"loss vs no-cut path, continuous",points,0.0,23.26,45.3,"YMTC utilisation 98.02% (FADE-214-08, A)",200
+2026Q1,"loss vs no-cut path, reach (headline tiers)",points,0.0,23.26,45.3,"YMTC utilisation 98.02% (FADE-214-08, A)",200
+2026Q1,"loss vs no-cut path, service_mode none (no service fade)",points,0.0,14.57,38.8,"YMTC utilisation 98.02% (FADE-214-08, A)",200
+2026Q1,"service fade's share of the loss: continuous - service_mode none, paired per draw",points,0.0,5.66,11.62,"YMTC utilisation 98.02% (FADE-214-08, A)",200
+2026Q1,"reach - continuous, paired per draw",points,0.0,0.0,0.0,"YMTC utilisation 98.02% (FADE-214-08, A)",200
+all,reading,,,,,"Reach is inert here (reach - continuous is 0 on every draw): configs/ymtc.yaml cuts only US etch and deposition; litho is untouched and its scanners read the 'scanner' table, not scanner_q1. The record is utilisation (no fall); the model's measure is output against the no-cut path, which includes expansion YMTC did not make (Fab 2 stalled), so part of any gap is the measure. A utilisation backtest cannot falsify a yield-channel loss (note 217): utilisation can hold while yield falls (SMIC 2025Q1), and YMTC is NAND, looser overlay than logic N+2. Every figure above is computed by this script; none is typed. CXMT: no config or replay (open item).",200

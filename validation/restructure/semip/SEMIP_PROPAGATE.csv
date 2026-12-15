@@ -1,0 +1,53 @@
+kind,id,matched,in_force,grade,cited_by,relation,consequence
+evidence,B9b-005,(chain id),False,B,,superseded by B9b-005-c1,not in force
+evidence,B9b-006,(chain id),False,B,,superseded by B9b-006-g1,not in force
+evidence,Q6-3-005,$0.5b,True,A,,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,Q4-1-024,2.9M,True,C,,"context: die counts vs the 2.9M bank, not reconciled",inherits for the bank comparison only
+evidence,Q4-1-039,2.9 million,True,C,,relay (The Substrate): 2.9M worth ~$500M,inherits; not independent
+evidence,Q7-A-007,2.9M,True,C,,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,P4S-062-c1,500 million,True,A,west.dy_magnet.sub_cover;west.dy_magnet.sub_end_yr;west.dy_magnet.supply_growth;west.faraday.alpha,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,B9b-005-c1,(chain id),True,C,mem.import_stock_q;nonfab.stockpile.share,memo: bank of 2.9M as context for the stockpile share,context
+evidence,EVK32-Q7-C-088,500 million,True,C,,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,DY1-003,2.9m,True,A,west.dy_magnet.origin_share,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,RHB-005,2.9m,True,A,hbm_thin.wheel_blade.alpha,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,B9b-006-g1,(chain id),True,C,nonfab.stockpile.end_yr,"memo: run-out year, SemiAnalysis's 9 months",context
+evidence,RASC-021,$500 million,True,B,nonfab.stockpile.end_yr,"chain: same quote as QS-SEMI-023 ($500M), teardown TSMC origin",the TSMC-origin part (teardowns) stands; the $500M part inherits
+evidence,RASC-023,2.9M,True,B,nonfab.stockpile.end_yr;nonfab.stockpile.share,chain: SemiAnalysis 'more than 2.9M' (B),possible shared basis; cited by nonfab.stockpile.share and .end_yr
+evidence,RASC-025,2.9M,True,B,nonfab.stockpile.end_yr;nonfab.stockpile.share;scenario.eff.imposed,"CSIS (7 Mar 2025): more than 2M 910B logic dies, US officials",INDEPENDENT of the fine (published a month before the fine report): a floor on the bank that stands whatever the $500M's basis
+evidence,RASC-029,2.9 million,True,B,nonfab.stockpile.end_yr,relay (The Substrate): 2.9M,inherits; not independent
+evidence,RASC-036,2.9M,True,C,nonfab.stockpile.end_yr;nonfab.stockpile.share,derived: run-out if the bank is exactly 2.9M,inherits the possible flag; cited by nonfab.stockpile.end_yr's covers
+evidence,RMISS-003,2.9M,True,B,,context: 2.9M named beside teardown foundry evidence,the teardown finding (TSMC dies) stands; the count is context
+evidence,PW-NEWA-027,$500M,True,B,west.switchgear.alpha;west.switchgear.resp_lag_q;west.switchgear.sub_end_yr;west.switchgear.supply_growth,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,PW-NEWA-039,$500M,True,A,west.hvcable.resp_lag_q;west.hvcable.sub_end_yr;west.hvcable.supply_growth,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,D1-027,$500M,True,B,,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,RT11-048,fined $1 b,True,B,,"the fine: 'could face $1B or more' (Reuters, sources); no penalty announced","the fine itself is unconfirmed (RT11-046/049): a basis resting on it is a reported possible penalty, not a settlement"
+evidence,RT11-051,2.9M,True,B,,relay (Reuters): nearly 3M chips (Heim),inherits; RT11-051's notes already say not independent of RASC-023
+evidence,RT11-052,2.9M,True,B,,relay (CFR McGuire): nearly 3M,inherits; not independent
+evidence,RT11-053,2.9 million,True,B,,relay (The Substrate): 2.9M worth ~$500M,inherits; not independent
+evidence,RT11-054,2.9M,True,C,,"derived from RASC-023/025/026, RT11-051/052",inherits; adds no independent source (its notes say so)
+evidence,RT20b-018,2.9M,True,C,,"derived: forced SMIC dies = max(0, dies - 2.9M)",inherits; context row
+evidence,NFG-030,2.9 million,True,C,,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,AREF-003,US$500,True,B,,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,USC1-CTS-008,"2,900,000",True,B,,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,USC1-CTS-010,2.9M,True,B,,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,B3-W-003,$500 million,True,B,,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,B3-W-018,$500 million,True,A,,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,D1E-IFP-007,2.9 million,True,B,levels.stock0_share.domestic;levels.stock0_share.licensed;levels.stock0_share.smuggled,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,PX2-SC-SCOPE-2,2.9m,False,A,,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,PX2-SC-SCOPE-2-q1,2.9m,True,A,litho.N_W0;litho_cn.vintage.2021;litho_cn.vintage.2022;litho_cn.vintage.2023;litho_cn.vintage.2024,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine)",none
+evidence,QS-SEMI-012,2.9M,True,C,,context: TSMC chart bars sum to 2.9M,inherits for the TSMC part only
+evidence,QS-SEMI-029,2.9M,True,D,,context: die-bank figure a 2025 revision,none (qualitative)
+evidence,QS-SEMI-045,2.9 million,True,C,,relay: Patel talk 'billion-dollar fine for $500 million of revenue' and ~3M chips,inherits; supports the shared-basis reading
+evidence,QS-SEMI-042,2900000,True,C,,"chain: Heim's ~3M (Reuters 8 Apr 2025), same article as the fine; the 2x-transactions rule implies ~$500M","C already (D-RS-STG-01b 3); if the 2.9M is fine arithmetic the row is not a count: flag stays, nothing cites it"
+evidence,QS-SEMI-023,$500 million,True,C,,chain: the ~$500M itself (SemiAnalysis Apr 2025),possible shared basis with the fine; C; cited by no derivation
+evidence,QS-SEMI-024,2.9 million,True,C,,chain: 2.9M split 0.8M 910B + 1.05M 910C,inherits the possible flag; C; cited by no derivation
+evidence,QS-SEMI-047,half a billion,True,D,,chain relay: $0.5B = ~2.9M dies,inherits; D
+evidence,QS-SEMI-004,2.9M,True,C,,chain: 'more than 2.9M' (Sep 2025),inherits; C; cited by no derivation
+evidence,QS-SEMIP-019,2.9 million,True,D,,chain: same source as QS-SEMI-024 (this lane),inherits; D
+evidence,QS-SEMIP-020,fined $1 b,True,C,,"the fine, adjacent to the $500M (this lane)",no inference of a basis recorded
+parameter / derivation,nonfab.stockpile.share,2.9M,True,,B9b-005-c1;RASC-023;RASC-025;RASC-036,"judgement 0|0.1|0.5; the size of the flow is 150k 910C x 0.76 H100e (RASC-030, Q4-4-047), not the bank count; the bank ('2.0-2.9M and more') is context",(a) stands: the value does not rest on 2.9M; CSIS's >2M floor (RASC-025) is independent of the fine; no move
+parameter / derivation,nonfab.stockpile.end_yr,2.9M,True,,B9b-006-g1;RASC-021;RASC-023;RASC-025;RASC-029;RASC-036,"covers_evidence 2025.9|2026.5|2027.5; covers RASC-024 [2026.45] (SemiAnalysis's own projection) and RASC-036 [2026.0-2026.8, from exactly 2.9M]","(a) stands: if 2.9M is fine arithmetic the bank size is unknown above CSIS's >2M floor; a smaller bank ends earlier (low end 2025.9 covers it), a larger later (high 2027.5); the range already spans both and is not narrowed on RASC-036; RASC-024 shares the SemiAnalysis group; no move"
+parameter / derivation,conv.N_Z0_quarters,2.9M,True,,,its parameter-row note has 'cumulative 2024-26 of ~2.5-2.9M' Ascend shipments,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine); no move"
+parameter / derivation,hbm_thin.wheel_blade.alpha,2.9m,True,,,'2.9m' is USD 162.9m of grinding-wheel imports,"different quantity (the matched figure is not the die bank, the Sophgo wafers or the fine); no move"
+parameter / derivation,mem.import_stock_q,cites B9b-005-c1,True,,B9b-005-c1,"cites B9b-005-c1 (memo), whose context names the 2.9M bank; the row is the foreign HBM stock (stacks), not the die bank","(a) stands: the value rests on the HBM-stack record (B6-007, RHBM2-*), not on 2.9M; no move"
+parameter / derivation,scenario.eff.imposed,cites RASC-025,True,,RASC-025,"cites RASC-025 (CSIS >2M, US officials)",(a) stands: RASC-025 predates the fine report and is independent of it; no move

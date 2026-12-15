@@ -1,0 +1,15 @@
+# phase 2-3 concession: softer implementation and looser chip licensing
+id: text_s4281_concession
+kind: policy
+label: 'S. 4281, concession: softer implementation and looser chip licensing'
+status: example
+sources:
+- D083
+- D100
+- D171
+base: text_s4281_conc_impl
+hits:
+  china:
+    licensed_add: concession.licensed_add
+note: 'Migrated from configs/toy.yaml phase2.allied[''S4281+concession''] (lane A1, D-RS-A1-01). phase 2-3 concession: softer implementation
+  and looser chip licensing.'

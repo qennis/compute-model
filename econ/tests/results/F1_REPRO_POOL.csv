@@ -1,0 +1,27 @@
+table,file,kind,passed,note
+z7_main,pool_firms exit,exit,True,exit 0; log ~/match_data/restructure_f1/gate/pool_z7_main/pool.log
+z7_main,FINAL_FIRMS_D438M2Z7.csv,pooled table bytes,True,a6cceac1f17d
+z7_main,FINAL_FIRM_TOTALS_D438M2Z7.csv,pooled table bytes,True,f01e6fb52e10
+z7_main,FINAL_FIRM_TOTALS_D438M2Z7_VS_K.csv,pooled table bytes,True,942cd52452a6
+z7_main,FINAL_COUNTRY_SECTOR_D438M2Z7.csv,pooled table bytes,True,626ca1054537
+z7_main,FINAL_FILLED_EFFECT_D438M2Z7.csv,pooled table bytes,True,d93c6a9250ad
+z7_main,FINAL_FIRMS_REFUSED_D438M2Z7.csv,pooled table bytes,True,855d856471c9
+z7_main,FINAL_FIRMS_EMBODIED_D438M2Z7.csv,pooled table bytes,True,63d42ca5108c
+z7_main,FINAL_FIRMS_INPUT_QUESTIONS_D438M2Z7.csv,pooled table bytes,True,839f523d235f
+z7_main,FIRM_TABLE_NOTES_D438M2Z7.csv,pooled table bytes,True,7287e4080432
+z7_main,GATE_HEADLINE_D438M2Z7.csv,gate rows (only the G4 pairing note may differ),True,4700 rows; 0 differ in []; all passed: True
+z7_main,GATE_D438N_D438M2Z7.csv,gate rows (only the G4 pairing note may differ),True,2807 rows; 20 differ in ['note']; all passed: False
+z7_main,MANIFEST_FINAL_FIRMS_D438M2Z7.json,headline gate (D438-n G1-G5),True,D438-n: G1-G5 (D438-run (4) only where no filled field reaches a result)
+z7_notesla,pool_firms exit,exit,True,exit 0; log ~/match_data/restructure_f1/gate/pool_z7_notesla/pool.log
+z7_notesla,FINAL_FIRMS_D438M2Z7_NO_TESLA.csv,pooled table bytes,True,00725eaf6f16
+z7_notesla,FINAL_FIRM_TOTALS_D438M2Z7_NO_TESLA.csv,pooled table bytes,True,42b087151261
+z7_notesla,FINAL_FIRM_TOTALS_D438M2Z7_VS_K_NO_TESLA.csv,pooled table bytes,True,1de7bbc9f68c
+z7_notesla,FINAL_COUNTRY_SECTOR_D438M2Z7_NO_TESLA.csv,pooled table bytes,True,08056eb0f7fe
+z7_notesla,FINAL_FILLED_EFFECT_D438M2Z7_NO_TESLA.csv,pooled table bytes,True,ba80e6b22cdc
+z7_notesla,FINAL_FIRMS_REFUSED_D438M2Z7_NO_TESLA.csv,pooled table bytes,True,024ebbb8d4f5
+z7_notesla,FINAL_FIRMS_EMBODIED_D438M2Z7_NO_TESLA.csv,pooled table bytes,True,3e8da263179c
+z7_notesla,FINAL_FIRMS_INPUT_QUESTIONS_D438M2Z7_NO_TESLA.csv,pooled table bytes,True,d5ad1dc0b332
+z7_notesla,FIRM_TABLE_NOTES_D438M2Z7_NO_TESLA.csv,pooled table bytes,True,0e7ed0eb58c7
+z7_notesla,GATE_HEADLINE_D438M2Z7_NO_TESLA.csv,gate rows (only the G4 pairing note may differ),True,7100 rows; 0 differ in []; all passed: False
+z7_notesla,GATE_D438N_D438M2Z7_NO_TESLA.csv,gate rows (only the G4 pairing note may differ),True,2907 rows; 20 differ in ['note']; all passed: False
+z7_notesla,MANIFEST_FINAL_FIRMS_D438M2Z7_NO_TESLA.json,headline gate (D438-n G1-G5),True,D438-n: G1-G5 (D438-run (4) only where no filled field reaches a result)

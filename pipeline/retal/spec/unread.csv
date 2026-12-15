@@ -1,0 +1,51 @@
+pattern,reason
+rc.*.loo_rb*,leave-one-out twin: read only by the backtests (S5; backtest.py)
+rc.bt.*,backtest replay rows (S5; backtest.py)
+rc.backend.amd_china_share,AMD's own back-end share: evidence behind rc.backend.dc_chips_china_share (the row the step reads); a sensitivity at most
+rc.backend.amd_penang_share,AMD's Penang share: as rc.backend.amd_china_share
+rc.mem.*,the memory rows rc.share.memory.<c> is computed from at S3 (S4 gap 4); the step reads rc.share.memory
+rc.depth.tcb.ann55,"Ann. 55 (superhard materials): no input of the build is a superhard material, so no input carries this depth"
+rc.depth.tcb.ann56,"Ann. 56 (rare-earth equipment and raw materials): no input row of the build is rare-earth equipment, so no input carries this depth"
+rc.k.chiller,capital good: priced as delayed investment (shortfall x the year's investment; S4 design A step 11); no k enters
+rc.k.genset,capital good: as rc.k.chiller
+rc.k.hv_cable,capital good: as rc.k.chiller
+rc.k.storage_cell,capital good: as rc.k.chiller
+rc.k.switchgear,capital good: as rc.k.chiller
+rc.k.transformer,capital good: as rc.k.chiller
+rc.stockpile.us,"US stockpile release is 0 in the headline (S4 design A step 5; 50 U.S.C. 98f); no row gives the National Defense Stockpile's holdings in weeks, so the share has nothing to multiply"
+rc.sub.lag_q.hre_free,no step of the dollar method reads the HRE-free magnet lag; the magnet clock is rc.clock.sub_full_q.magnet
+rc.clock.*.ree,"Taiwan's rare earths read their own elements' clocks; the ree token stands in only for the stock (rc.stock.ree.tw)"
+rc.price.routeb_us_defl.*,route B (a sensitivity; sensitivity.py)
+rc.price.fx_table.jp,route B only (Japan's MIC table is in yen; route A needs no table-year rate)
+rc.share.ree_*,SENSITIVITY ONLY: the rare-earth basket (the headline reads the per-element rows)
+rc.import_share.ree_*,SENSITIVITY ONLY: the rare-earth basket
+rc.imports_supply.ree_*,SENSITIVITY ONLY: the rare-earth basket
+rc.reroute.yttrium.jp,"SENSITIVITY ONLY: Japan's yttria rerouting; the headline credits the same 2026 observation as stock (rc.stock.yttrium.jp)"
+rc.import_share.legacy_chips.mx,Mexico is in no case's country list (RB3's MX lines are the backtest's)
+rc.imports_supply.legacy_chips.mx,as rc.import_share.legacy_chips.mx
+rc.*.fluorspar.jp,"fluorspar is reached only by TCB's entity measures, which act on US firms (no instrument names fluorspar; TAI names HF, not its ore)"
+rc.enduse.fluorspar.jp.*,as rc.*.fluorspar.jp
+rc.*.fluorspar.kr,"fluorspar is reached only by TCB's entity measures, which act on US firms (no instrument names fluorspar; TAI names HF, not its ore)"
+rc.enduse.fluorspar.kr.*,as rc.*.fluorspar.kr
+rc.*.fluorspar.nl,"fluorspar is reached only by TCB's entity measures, which act on US firms (no instrument names fluorspar; TAI names HF, not its ore)"
+rc.enduse.fluorspar.nl.*,as rc.*.fluorspar.nl
+rc.*.fluorspar.tw,"fluorspar is reached only by TCB's entity measures, which act on US firms (no instrument names fluorspar; TAI names HF, not its ore)"
+rc.enduse.fluorspar.tw.*,as rc.*.fluorspar.tw
+rc.*.indium.jp,"indium is reached only by TCB's entity measures on US firms (no instrument names it; Ann. 10 of 2025 stands in the baseline); TAI's InP is compound_wafers"
+rc.enduse.indium.jp.*,as rc.*.indium.jp
+rc.*.indium.kr,"indium is reached only by TCB's entity measures on US firms (no instrument names it; Ann. 10 of 2025 stands in the baseline); TAI's InP is compound_wafers"
+rc.enduse.indium.kr.*,as rc.*.indium.kr
+rc.*.indium.nl,"indium is reached only by TCB's entity measures on US firms (no instrument names it; Ann. 10 of 2025 stands in the baseline); TAI's InP is compound_wafers"
+rc.enduse.indium.nl.*,as rc.*.indium.nl
+rc.*.indium.tw,"indium is reached only by TCB's entity measures on US firms (no instrument names it; Ann. 10 of 2025 stands in the baseline); TAI's InP is compound_wafers"
+rc.enduse.indium.tw.*,as rc.*.indium.tw
+rc.go.jp.301603,an industry reached only through inputs no case cuts in Japan (its rows are kept for those inputs' splits)
+rc.vago.jp.301603,as rc.go.jp.301603
+rc.upva.jp.301603,as rc.go.jp.301603
+rc.go.us.327910,an industry reached only through inputs no case cuts in the US (its rows are kept for those inputs' splits)
+rc.vago.us.327910,as rc.go.us.327910
+rc.upva.us.327910,as rc.go.us.327910
+rc.go.us.333991,as rc.go.us.327910
+rc.vago.us.333991,as rc.go.us.327910
+rc.upva.us.333991,as rc.go.us.327910
+rc.v2.*,v2 backtest rows (S5 v2; D319-D321): read only by the v2 backtests and by S6 through its mapping

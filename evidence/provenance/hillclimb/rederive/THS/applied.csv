@@ -1,0 +1,11 @@
+param_id,before,after,status,why
+svc.scanner_q1.coupling.U,0.13|0.5|1,0.13|0.5|1,applied,keep
+svc.scanner_q1.coupling.r,0|0.02|0.05,0|0.02|0.05,applied,keep
+svc.scanner_q1.setup.yield_loss,0|0.2|0.8,0|0.2|0.8,applied,keep
+svc.scanner.calibration.recal,0.3|0.6|0.9,0.3|0.6|0.9,applied,keep
+svc.scanner_q1.lens_heating.drift_q,0|0.002|0.02,0|0.002|0.02,applied,keep
+svc.scanner_q1.level.drift_q,0|0.005|0.03,0|0.005|0.03,applied,keep
+etch.service_loss,0.05|0.3|0.6,0.05|0.3|0.6,applied,keep
+service.etch.cover,0.2|0.8|1,0.2|0.8|1,applied,keep
+stock.cover_months,3|12|24,3|12|24,applied,keep
+stock.dedicated_months,0|0|6,0|0|6,applied,keep

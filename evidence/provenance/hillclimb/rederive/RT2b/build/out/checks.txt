@@ -1,0 +1,74 @@
+BEA 2017 row 334413: wholesale columns held 30,492 of 69,809 USD mn intermediate use (0.4368); zeroed (largest: 424200 26,156)
+BEA 2017 row 33441A: wholesale columns held 6,961 of 37,942 USD mn intermediate use (0.1835); zeroed (largest: 424200 5,941)
+BEA 2017: 402 commodities x 402 industries; industry output 33,772,568 USD mn; value added 18,916,542
+BEA industries without an ICIO industry: []
+Japan 2020 basic table: 445 rows x 391 columns; domestic output 1,026,153,987 JPY mn; value added 561,501,043; max |sum of rows - endogenous total row| = 0.0; rows with no column of their own (kept as input rows, not propagated): [('0172001', '内水面漁業・養殖業'), ('1631021', '古紙'), ('2612011', '鉄屑'), ('2712011', '非鉄金属屑'), ('4611001', '電気')]; all L finite: True; min diag L 0.973
+ICIO 2019: 3465 country-industries; world output 170,744,713 USD mn; L finite: True; max |L F - OUT| / OUT = 6.27e-03
+ICIO 2020: 3465 country-industries; world output 166,488,566 USD mn; L finite: True; max |L F - OUT| / OUT = 7.48e-03
+ACES 2017 table 7a: 20 industry sectors read (manufacturing as durable and nondurable); equipment types: ['Total equipment by industry and type', 'Information-processing equipment', 'Industrial equipment', 'Transportation equipment', 'Energy, electrical, and related equipment', 'Miscellaneous equipment', 'Other equipment, not listed elsewhere']
+ACES 2017 type 'Information-processing equipment': sum over sectors 306,442 USD mn; table total 308625
+ACES 2017 type 'Industrial equipment': sum over sectors 188,947 USD mn; table total 189010
+ACES 2017 type 'Transportation equipment': sum over sectors 243,213 USD mn; table total 243421
+ACES 2017 type 'Energy, electrical, and related equipment': sum over sectors 90,554 USD mn; table total 90570
+ACES 2017 type 'Miscellaneous equipment': sum over sectors 127,724 USD mn; table total 128348
+ACES 2017 type 'Other equipment, not listed elsewhere': sum over sectors 9,087 USD mn; table total 9090
+Japan fixed capital matrix, 3311-021 変圧器・変成器: total column 250,281 JPY mn; sum of leaf sectors 250,281
+Japan fixed capital matrix, 3311-031 開閉制御装置・配電盤: total column 1,541,366 JPY mn; sum of leaf sectors 1,541,366
+Japan fixed capital matrix, 3311-011 発電機器: total column 386,364 JPY mn; sum of leaf sectors 386,364
+Japan fixed capital matrix, 2911-021 タービン: total column 395,033 JPY mn; sum of leaf sectors 395,033
+Japan fixed capital matrix, 2914-011 冷凍機・温湿調整装置: total column 1,150,935 JPY mn; sum of leaf sectors 1,150,935
+Japan fixed capital matrix, 3017-011 半導体製造装置: total column 1,297,455 JPY mn; sum of leaf sectors 1,297,455
+BEA 2017 commodity 335311 (transformers): intermediate use 1,408; equipment investment (F02E00 private + government E columns) 7,917; all final uses 8,493 USD mn
+BEA 2017 commodity 335313 (switchgear): intermediate use 10,323; equipment investment (F02E00 private + government E columns) 7,790; all final uses 10,156 USD mn
+BEA 2017 commodity 335920 (hv_cable): intermediate use 18,838; equipment investment (F02E00 private + government E columns) 791; all final uses 6,427 USD mn
+BEA 2017 commodity 335312 (gensets): intermediate use 18,748; equipment investment (F02E00 private + government E columns) 3,855; all final uses 9,341 USD mn
+BEA 2017 commodity 333611 (turbines): intermediate use 3,841; equipment investment (F02E00 private + government E columns) 7,861; all final uses 14,969 USD mn
+BEA 2017 commodity 333415 (cooling): intermediate use 42,286; equipment investment (F02E00 private + government E columns) 14,930; all final uses 26,962 USD mn
+BEA 2017 commodity 335911 (storage_cells): intermediate use 8,866; equipment investment (F02E00 private + government E columns) 112; all final uses 11,165 USD mn
+BEA 2017 commodity 333242 (tools): intermediate use 1,494; equipment investment (F02E00 private + government E columns) 6,564; all final uses 20,568 USD mn
+content_share sums per input x country x table x year x origin: min 1.000000, max 1.000000; groups 1678; groups summing to 0: 0
+d290_default table per input and country:
+country                             JP                 KR                 NL                 TW              US
+input_id                                                                                                       
+antimony                  JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+ccl                  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+chips                     JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+compound_wafers      ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+cooling                   JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+discretes                 JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+fluorspar                 JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+gallium                   JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+gensets                   JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+germanium                 JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+glass_fabric              JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+graphite_artificial       JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+graphite_natural          JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+hf                        JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+hv_cable                  JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+indium                    JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+lasers                    JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+magnets                   JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+mlcc                      JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+neon                      JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+optical_modules           JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+optics                    JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+pcb                       JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+phosphoric_acid           JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+photoresist               JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+power_supplies            JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+quartzware                JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+re_compounds              JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+re_metals                 JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+re_yttrium                JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+storage_cells             JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+superhard                 JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+switchgear                JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+tantalum                  JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+tool_parts                JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+transformers              JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+tungsten                  JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+turbine_parts             JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+vacuum_pumps              JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+wf6                       JP2020_basic  ICIO2023_split_US  ICIO2023_split_US  ICIO2023_split_US  BEA2017_detail
+every input x country has exactly one default group: True; cells 200 of 200
+all shares finite: True; rows: mapping 101144, va_go 1243, capital_goods 2496

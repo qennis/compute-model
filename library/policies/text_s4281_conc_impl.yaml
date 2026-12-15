@@ -1,0 +1,16 @@
+# phase 2-3 concession: softer implementation only
+id: text_s4281_conc_impl
+kind: policy
+label: 'S. 4281, concession: softer implementation only'
+status: example
+sources:
+- D083
+- D100
+base: text_s4281
+hits:
+  china:
+    concession_q: concession.q
+    relief:goods: concession.relief_goods
+    relief:service: concession.relief_service
+note: 'Migrated from configs/toy.yaml phase2.allied[''S4281+conc-impl''] (lane A1, D-RS-A1-01). phase 2-3 concession: softer implementation
+  only.'

@@ -1,0 +1,50 @@
+# The questions (CONVENTIONS.md section 2 (c) 3): quantities practitioners see, never model constructs. Each is asked as a
+# low (5th percentile), most likely value, and high (95th percentile), for ArF immersion scanners in volume production at
+# multipatterning nodes. DRAFT: not registered.
+version: draft-1
+tool_class: ArF immersion scanners (NXT:19xx/20xx class) in volume production
+questions:
+  - id: F1
+    observable: hard-down or major-interruption events per tool-year (table swap, WELLE, alignment module, light-source
+      re-alignment, any event after which a full set-up calibration is needed)
+    unit: events per tool-year
+    basis: one tool, one calendar year, in volume production
+    maps_to: svc.scanner_q1.setup.lambda_q (per tool-quarter = F1 / 4; pipeline.derivations.fade_map:map_f1)
+    note: lambda_q is (c)-eligible per D-RS-CROWS-01c (lane crows, restructure/crows 4b20fddb, CROWS_150.csv), pending merge and
+      main's OK; until that merges, the answer is recorded and may only widen (D-RS-FADE-06c).
+  - id: F2
+    observable: overlay or focus drift per quarter between baseline runs, (a) with OEM field visits and (b) without them
+    unit: nm per quarter (overlay); nm per quarter (focus)
+    basis: one tool, matched-machine overlay, between two baseline (monitor-wafer) runs
+    maps_to: none (recorded only; no fixed map from nm of drift to the model's share-per-quarter loss exists, so a map would be
+      a free judgement and would cap the result at D). Bears on D-RS-RULE-02.
+  - id: F3
+    observable: share of that drift the fab's own baseline loop removes without OEM help
+    unit: share (0-1)
+    basis: same tool and period as F2
+    maps_to: none (recorded only; bears on D-RS-RULE-02 and on the drift rows' Chinese correction, which is not mapped here)
+  - id: F4
+    observable: life of a fab-made reference (monitor) wafer set before requalification fails
+    unit: months
+    basis: one wafer set in normal use
+    maps_to: none (recorded only)
+  - id: F5
+    observable: share of post-swap / post-interruption set-ups restored to spec by the fab or a non-OEM servicer without the OEM
+    unit: share (0-1)
+    basis: set-ups after the events of F1, on tools with no OEM support
+    maps_to: svc.scanner_q1.setup.p_low / p_central / p_high (p = 1 - F5, ends reversed, pipeline.derivations.fade_map:map_f5;
+      rows of elicitations.csv carry param_id svc.scanner_q1.setup.p, the slice set; methods.elicited_slice re-anchors the
+      three slices, never draws or averages them; p_one untouched)
+  - id: F6
+    observable: spares runout timing - months after OEM supply stops until a fab's own spares inventory no longer covers
+      a module failure that needs an OEM part, for the module that runs out first
+    unit: months
+    basis: a large Chinese fab's ArF immersion fleet, with its inventory at the time supply stops
+    maps_to: none (recorded only; the mechanism is the section 4 question D-RS-RULE-02, outside the range rule)
+  - id: F7
+    observable: share of the OEM-only calibrations its OEM schedule prescribes (lens calibration, base calibration) that the fab
+      can run itself without an OEM service key
+    unit: share (0-1)
+    basis: one ArF immersion tool in volume production; the calibrations, not the hardware repairs
+    maps_to: none (recorded only; no fixed map to a model row exists. Bears on D-RS-RULE-02 and the section 4 events-vs-drift
+      question, i.e. servicing reach, note 207)

@@ -1,0 +1,8 @@
+# Test fixture: China does not reallocate (china.realloc_policy none).
+id: realloc_none
+kind: response
+label: "No reallocation"
+status: example
+sources: [D-HC-50]
+hits: {}
+model_flags: {realloc: none}

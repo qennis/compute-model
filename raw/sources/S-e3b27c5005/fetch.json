@@ -1,0 +1,23 @@
+{
+ "source_id": "S-e3b27c5005",
+ "url": "https://www.huxiu.com/article/4877456.html",
+ "url_normalized": "https://www.huxiu.com/article/4877456.html",
+ "retrieved_at": "2026-10-16T03:54:42Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.huxiu.com/article/4877456.html",
+ "redirects": [],
+ "content_type": "text/html;charset=utf-8",
+ "bytes": 76240,
+ "sha256": "124f18e80fffd7908c206e109fedb390d8c53ab9d813158f8b7b21386bc66d65",
+ "payload": "raw/sources/S-e3b27c5005/payload.html",
+ "warc": "raw/sources/S-e3b27c5005/capture.warc.gz",
+ "access_status": "incomplete (connection dropped mid-transfer)",
+ "error": "stream-error: ReadTimeoutError",
+ "wayback_url": "http://web.archive.org/web/20260723144718/https://www.huxiu.com/article/4877456.html",
+ "wayback_timestamp": "20260723144718",
+ "wayback_status": "200",
+ "wayback_lookup": "ok",
+ "cdx_lookup": "ok",
+ "wayback_mime": "text/html"
+}

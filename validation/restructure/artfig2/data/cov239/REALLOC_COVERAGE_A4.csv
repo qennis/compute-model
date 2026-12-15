@@ -1,0 +1,24 @@
+key,old_value,new_value,old_run,new_run
+realloc_cost_pp_y2_floor,0.0-3.7 percentage points,0.0-5.0 percentage points,"artfig2-fill-realloc n 10000, model cc616859","artfig2-fill-realloc n 10000, model 7cb3c624 (grid-20261209-7cb3c624 cells)"
+realloc_cost_usd_y2_floor,$0.0-2.6bn a year,$0.0-3.5bn a year,"artfig2-fill-realloc n 10000, model cc616859","artfig2-fill-realloc n 10000, model 7cb3c624 (grid-20261209-7cb3c624 cells)"
+realloc_cost_pp_y2_mix,0.6-4.1 percentage points,0.6-4.1 percentage points,"artfig2-fill-realloc n 10000, model cc616859","artfig2-fill-realloc n 10000, model 7cb3c624 (grid-20261209-7cb3c624 cells)"
+realloc_cost_usd_y2_mix,$0.4-2.9bn a year,$0.4-2.9bn a year,"artfig2-fill-realloc n 10000, model cc616859","artfig2-fill-realloc n 10000, model 7cb3c624 (grid-20261209-7cb3c624 cells)"
+realloc_cost_pp_y2_full,0.9-6.7 percentage points,0.9-13.1 percentage points,"artfig2-fill-realloc n 10000, model cc616859","artfig2-fill-realloc n 10000, model 7cb3c624 (grid-20261209-7cb3c624 cells)"
+realloc_cost_usd_y2_full,$0.5-4.7bn a year,$0.6-8.9bn a year,"artfig2-fill-realloc n 10000, model cc616859","artfig2-fill-realloc n 10000, model 7cb3c624 (grid-20261209-7cb3c624 cells)"
+cut_share_nonAI_y2,44% (5-95%: 21-67%),44% (5-95%: 21-67%),"artfig2-fill-realloc n 10000, model cc616859","artfig2-fill-realloc n 10000, model 7cb3c624 (grid-20261209-7cb3c624 cells)"
+A10 realloc_cost_usd_2028_mix (in 2028),$0.0-1.9bn,$0.0-1.9bn,grid-20261209-fabf1bc8 GRID.csv,grid-20261209-7cb3c624 GRID.csv
+A10 realloc_cost_usd_2028_floor (in 2028),$0.0-1.4bn,$0.0-1.6bn,grid-20261209-fabf1bc8 GRID.csv,grid-20261209-7cb3c624 GRID.csv
+A10 realloc_cost_usd_2028_full (in 2028),$0.0-2.7bn,$0.0-3.1bn,grid-20261209-fabf1bc8 GRID.csv,grid-20261209-7cb3c624 GRID.csv
+A10 fade_loss_rest_fleet_usd_2028 (in 2028),$0.2-9.8bn,$0.2-9.8bn,grid-20261209-fabf1bc8 GRID.csv,grid-20261209-7cb3c624 GRID.csv
+A10 realloc_cost_usd_2030_mix (in 2030),$0.4-3.1bn,$0.4-3.1bn,grid-20261209-fabf1bc8 GRID.csv,grid-20261209-7cb3c624 GRID.csv
+A10 realloc_cost_usd_2030_floor (in 2030),$0.0-2.9bn,$0.0-5.6bn,grid-20261209-fabf1bc8 GRID.csv,grid-20261209-7cb3c624 GRID.csv
+A10 realloc_cost_usd_2030_full (in 2030),$0.6-5.4bn,$0.7-14.2bn,grid-20261209-fabf1bc8 GRID.csv,grid-20261209-7cb3c624 GRID.csv
+A10 fade_loss_rest_fleet_usd_2030 (in 2030),$3.8-17.6bn,$3.8-17.6bn,grid-20261209-fabf1bc8 GRID.csv,grid-20261209-7cb3c624 GRID.csv
+delay_realloc_none_2028,0.5-7.2 months,0.5-7.2 months,grid-20261209-50709811 export (cells = fabf1bc8),grid-20261209-7cb3c624 export
+delay_realloc_none_2030,3.3-16.7 months,3.3-16.7 months,grid-20261209-50709811 export (cells = fabf1bc8),grid-20261209-7cb3c624 export
+delay_realloc_floor_2028,0.3-6.5 months,0.3-6.5 months,grid-20261209-50709811 export (cells = fabf1bc8),grid-20261209-7cb3c624 export
+delay_realloc_floor_2030,0.5-15.6 months,0.5-15.6 months,grid-20261209-50709811 export (cells = fabf1bc8),grid-20261209-7cb3c624 export
+delay_realloc_mix_2028,0.3-2.6 months,0.3-2.6 months,grid-20261209-50709811 export (cells = fabf1bc8),grid-20261209-7cb3c624 export
+delay_realloc_mix_2030,0.5-5.9 months,0.5-5.9 months,grid-20261209-50709811 export (cells = fabf1bc8),grid-20261209-7cb3c624 export
+delay_realloc_full_2028,0.3-1.9 months,0.3-1.9 months,grid-20261209-50709811 export (cells = fabf1bc8),grid-20261209-7cb3c624 export
+delay_realloc_full_2030,0.3-3.5 months,0.3-3.7 months,grid-20261209-50709811 export (cells = fabf1bc8),grid-20261209-7cb3c624 export

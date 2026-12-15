@@ -1,0 +1,27 @@
+{
+ "part": "rental",
+ "build": "cc616859",
+ "git_head": "b8cae029",
+ "run_id": "artfig2-rental seeds 1-5 n 10000 (scripts b8cae029, model cc616859, R0, China only)",
+ "n": 10000,
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "decision": "D-RS-ARTFIG2-06",
+ "checks": {
+  "ndaa_fy27_final+retal_tc s1": 0.0,
+  "ndaa_fy27_final+retal_tc s2": 0.0,
+  "ndaa_fy27_final+retal_tc s3": 0.0,
+  "ndaa_fy27_final+retal_tc s4": 0.0,
+  "ndaa_fy27_final+retal_tc s5": 0.0,
+  "max_abs_leaky_minus_pkg_2028": 12.685767656551548
+ },
+ "leak_row": "nonfab.rented.reach.NDAA10321e",
+ "leak_value": 0.262,
+ "rented_rule": "none",
+ "seconds": 9
+}

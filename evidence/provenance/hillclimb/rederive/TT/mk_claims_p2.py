@@ -1,0 +1,55 @@
+"""Block TT, Part 2 claims (smuggling trend 2026-27): web captures found by the TT search worker, quotes checked against the payloads."""
+from mk_claims import row
+
+W = dict(source_type="press / analysis", provenance="independent", uncertainty_type="point", date="2026-10")
+P2 = [
+    row(claim_id="RTT-010", **{**W, "uncertainty_type": "range of values"},
+        quantity="Shenzhen spot price of one NVIDIA B300 server (smuggled; not exportable to China) against the US factory price, Apr-Oct 2026",
+        item="NVIDIA B300 server, Shenzhen spot", value="17", low="5.5", high="17", unit="CNY million per server", as_of="2026-04..2026-10-10",
+        source_title="格隆汇 (Gelonghui) live note summarising Caijing 财经, 《倒卖B300：看似暴利，满地陷阱》, 11 Oct 2026",
+        url="https://m.gelonghui.com/live/2705278", page_or_figure="live note body",
+        quote="深圳现货报价4月为550万至700万元人民币、9月超1500万元、10月10日超1700万元",
+        quote_en="Shenzhen spot quotes: CNY 5.5-7 million in April, over 15 million in September, over 17 million on 10 October",
+        grade="C",
+        derivation=("Same note: US factory price about USD 550k (about CNY 3.7 million). Ratio China spot / US price: April 1.5-1.9; September over 4.1; "
+                    "10 Oct over 4.6. Caijing's full text (wallstreetcn repost, C-3f299b6382ccf8da) gives futures to Shenzhen USD 1.35M (CNY 9.06M) in early "
+                    "August and CNY 10.3M on 8 September."),
+        notes="Traders' quotes in one outlet; the direction (a premium rising several-fold through 2026) is what is used, not the multiple. A rising premium with demand also rising implies the smuggled quantity did not grow.",
+        capture_id="C-faafd9d43a71ad04"),
+    row(claim_id="RTT-011", **W,
+        quantity="Black-market price of an NVIDIA DGX B300 server in China, late 2025 to June 2026 (FT, relayed)",
+        item="NVIDIA DGX B300, China black market", value="8", low="4", high="", unit="CNY million per server", as_of="2026-06",
+        source_title="网易智能 (NetEase) relaying the Financial Times, 25 Jun 2026", url="https://news.qq.com/rain/a/20260625A096L400",
+        page_or_figure="opening paragraph", quote="在黑市上的价格已从半年前的400万元，飙升至800万元以上",
+        quote_en="the black-market price has soared from CNY 4 million six months ago to over CNY 8 million", grade="B",
+        derivation="Doubling in six months (CNY 4M late 2025 -> over 8M June 2026). Same FT story via Tom's Hardware (C-80cefaff4a544207): A100 servers roughly tripled since late 2025.",
+        notes="FT attributes the rise to tighter US enforcement against illegal chip exports and China's customs freeze on approved H200s.",
+        capture_id="C-871deefdde5794a0"),
+    row(claim_id="RTT-012", **{**W, "uncertainty_type": "90% interval"},
+        quantity="AI chips smuggled into China in 2026 (forecast made Feb 2026), in B300-equivalents",
+        item="smuggled AI chips to China, 2026", value="20000", low="2000", high="100000", unit="B300-equivalents", as_of="2026",
+        source_title="Erich Grunewald, 'Where will China get its compute in 2026?', The Substrate, 13 Feb 2026",
+        url="https://www.the-substrate.net/p/where-will-china-get-its-compute", page_or_figure="smuggling section",
+        quote="or about 20,000 B300-equivalents (90% CI: 2,000 to 100,000)", grade="B",
+        derivation=("About 10% of China's 2026 acquisition. Same piece states the trend: 'smuggling was at a moderately high level ... in 2024, then grew in 2025 "
+                    "after the NVIDIA H20 was banned, and will now shrink again as H200s are allowed'. At about 3-4 H100e per B300 the central is roughly "
+                    "60-80k H100e, far below IFP's 341k (RWEBRE-017)."),
+        notes="Premise (legal H200s fill most demand) failed: China held H200s at customs until mid-2026 and licensed H200 sales were under 1% of NVIDIA data-centre revenue (RTT-013). Read for direction (2026 below 2025), not level.",
+        capture_id="C-aebdc4fa833ccacc"),
+    row(claim_id="RTT-013", **W,
+        quantity="NVIDIA's first licensed H200 sales to China as a share of its data-centre revenue, quarter to 26 Jul 2026",
+        item="NVIDIA H200 to China, FY27Q2", value="0.01", low="", high="0.01", unit="share (upper bound)", as_of="2026Q2 (quarter ended 26 Jul 2026)",
+        source_title="SCMP, 'Nvidia ships first H200s to China, forecasts no data-centre computing revenue', 27 Aug 2026",
+        url="https://www.scmp.com/tech/big-tech/article/3365383/nvidia-ships-first-h200s-china-forecasts-no-data-centre-computing-revenue",
+        page_or_figure="body", quote="the sales accounted for less than 1 per cent of the", grade="B",
+        derivation="Under 1% of USD 89 billion = under USD 0.89 billion in the quarter.",
+        notes="Licensed supply did not displace smuggling demand in 2026.", capture_id="C-af94ba1155c909ca"),
+    row(claim_id="RTT-014", **{**W, "uncertainty_type": "range of values"},
+        quantity="Share of Chinese orders for licence-free RTX PRO 5500 cards NVIDIA told partners it might fill",
+        item="NVIDIA RTX PRO 5500, Chinese orders", value="0.075", low="0.05", high="0.10", unit="share of quantities requested", as_of="2026-10",
+        source_title="Reuters via BNN Bloomberg, 'ByteDance, Alibaba, Tencent place over US$35 billion worth of Nvidia chip orders', 20 Oct 2026",
+        url="https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive",
+        page_or_figure="body", quote="might receive only five per cent to 10 per cent of the quantities requested", grade="B",
+        derivation="value = midpoint of 5-10%.",
+        notes="Legal substitutes are rationed, so the demand behind smuggling did not fall in 2026.", capture_id="C-3f8e647504f0f4ee"),
+]

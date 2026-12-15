@@ -1,0 +1,57 @@
+claim_id,verdict,notes
+RT7-001,accept,"Quote found in the 20-F payload (normalised), section 'China's Rare Earth Controls'. Qualitative; definition-fit note correct."
+RT7-002,accept,Quote found (normalised). 'Material' is ASML's threshold; not a tool count. Correctly used as a 0 = 'none stated' observable.
+RT7-003,amend,"Quote amended to the payload's text as extracted: the 20-F HTML splits 'remain' across two elements, so the stored text reads 'remai n' (the writer's 'remain' matched only fuzzily). Meaning unchanged. Context checked: the sentence follows 'China has suspended its export restrictions on rare earth materials for one year, until November 10, 2026.'"
+RT7-004,accept,"Both fragments found (normalised), Risk factors, supply chain. General to all parts, as noted."
+RT7-005,accept,"Quote found (normalised). A classification threshold (>12 weeks, one of three alternative criteria), correctly recorded as a lower bound only."
+RT7-006,accept,Diagram text found (normalised): '272 business- critical suppliers generate 89% of product- related spend'. Value share of spend.
+RT7-007,accept,'€16.2bn Total' exact; product 72% / non-product 28% in the same diagram. 16.2/32.667 = 49.6% checked. Spend is not cost of sales: proxy only.
+RT7-008,accept,"Table row exact; EUR m, calendar 2025, US GAAP. System 24,474.3 + service 8,193.0 = 32,667.3 checked."
+RT7-009,accept,"Table row exact. 32,667.3 - 15,409.3 = 17,258.0 (52.8%) checked against the filing's gross profit line."
+RT7-010,accept,"Inventory note row exact (EUR m; 2024 4,911.2, 2025 5,298.5). Recomputed 5,298.5/15,409.3 x 52 = 17.88 weeks; 5,298.5/(16,200 x 0.72) x 52 = 23.62 weeks. Firm-wide, all raw materials."
+RT7-011,amend,"Quote amended: the sentence spans two Whisper segments, so it is now two fragments joined by '...' (the writer's single string did not occur in the JSON payload: mismatch). Words checked against segments 3096.26-3107.3 s; preceded by 'As I mentioned before,' and the question was on gross-margin headwinds and tailwinds. Speaker is not labelled in the transcript, so 'CFO' is the writer's attribution (plausible, unverified). Provenance set to official (ASML's own webcast audio, transcribed by the project), grade stays B because a machine transcript is lossy (its PROVENANCE field says to check the audio before print). Same answer: 2025 'dry sales ... fairly low', and earlier in the call ASML named customers' fab space as a limit on 2026 shipments."
+RT7-012,accept,"Both fragments exact in the FY2026Q1 Whisper JSON (Q&A, 866-892 s); next segment: 'that would primarily flow to the non-Chinese customers'. Speaker not labelled ('CFO' unverified). Provenance set to official (ASML's own audio), grade B (machine transcript)."
+RT7-013,accept,"Quote found (normalised) in ASML's own prepared-remarks PDF (grade A right). Derivation inputs checked in the corpus: 2022 net sales EUR 21,173m (2022 20-F) and 'about €3.1 billion of fast shipments went into 2023' (ASML Q4 2022 video transcript). 2.8/21.2 = 13%."
+RT7-014,accept,"Quote exact (10-K FY to 30 Jun 2026, Item 1A)."
+RT7-015,accept,"Quote exact. World shares, unsourced ('It is estimated'): grade B right; must not be used as china_share_ic."
+RT7-016,accept,Quote exact (Item 2).
+RT7-017,accept,"Both fragments exact (Item 1, Manufacturing)."
+RT7-018,accept,"Row found (normalised), USD thousands. 13,579,476 - 5,255,060 = 8,324,416 (61.3%) checked; FY to 30 Jun 2026."
+RT7-019,accept,"Note 4 row found (normalised), USD thousands. Recomputed 1,849.676/5,255.060 x 52 = 18.30 weeks. Customer service parts 622,714 separate, checked."
+RT7-020,accept,"Quote exact (KLA FY2026Q2 call, roic, prepared remarks). Checked: V. Arya asked for a quantification and B. Higgins gave none ('virtually sold out'). Same call: CEO R. Wallace said 'the biggest long-lead-time aspect of our bill of materials is in optical components' and customers are 'constrained by the ability to build new fabs and new shells'. Third-party transcript: B right."
+RT7-021,accept,"Both fragments exact; speaker B. Higgins (CFO) checked. '20% over the first half' is guidance/expectation, as unit says."
+RT7-022,accept,Quote exact. Non-Chinese input; no output loss stated.
+RT7-023,accept,"Quote exact (10-K FY to 28 Jun 2026, Item 1A)."
+RT7-024,accept,"Quote exact (10-Q to 27 Sep 2026, filed 22 Oct 2026). Checked across the corpus: the past-tense wording 'decreased the availability' appears first in this 10-Q (not in the 10-K of Aug 2026 or earlier 10-Qs), i.e. it is new while the suspension was in force."
+RT7-025,accept,Quote exact (Item 2); China listed only for service/support/sales.
+RT7-026,accept,Quote exact (Item 1).
+RT7-027,accept,"Row found (normalised), USD thousands. 23,232,690 - 11,725,308 = 11,507,382 COGS; 50.5% checked against the filing's own line."
+RT7-028,accept,"Note 10 row found (normalised). Recomputed 2,551.150/11,507.382 x 52 = 11.53 weeks."
+RT7-029,accept,"Quote exact; speaker CEO T. Archer, answering H. Sur, checked. A self-assessment. Corroborated in kind by KLA's CEO (same quarter: customers constrained by new fabs and shells) and by ASML (Jan 2026: availability of customers' fab space shapes 2026 shipments)."
+RT7-030,accept,"Quote exact (CFO, prepared remarks). 'Revenue for the quarter came in at $4.23 billion' checked; 200/4,230 = 4.7%."
+RT7-031,accept,"Quote exact. Derivation input checked: Lam FY2023Q1 call (Oct 2022), D. Bettinger: 'a normalized level of deferred revenue would be somewhere between 500 and a $1 billion'; $4.64bn June-quarter revenue checked. (2.2-1.0)/4.64 = 26%, (2.2-0.5)/4.64 = 37%."
+RT7-032,amend,Notes amended: the writer called Applied's wording weaker than Lam's/KLA's; the same 10-K says the controlled rare earth minerals 'are used in certain of our products' (and the FY2026 10-Qs repeat it). Quote checked exactly.
+RT7-033,amend,"Notes amended: cross-reference corrected (RT7-033 -> RT7-034). Quote, item and site list checked."
+RT7-034,accept,Quote exact (Item 1).
+RT7-035,accept,Quote exact (Item 1).
+RT7-036,amend,"Notes amended: cross-reference corrected (RT7-036 -> RT7-037). 28,368 / 14,560 / 13,808 checked (USD m, FY to 26 Oct 2025); 13,808/28,368 = 48.7%."
+RT7-037,amend,"Notes amended: cross-reference corrected (RT7-035 -> RT7-036). Segment table checked; 11,268/20,798 = 54.2% (the filing prints 54.2%)."
+RT7-038,amend,"Derivation amended: cross-reference corrected (RT7-035 -> RT7-036). Recomputed 2,007/14,560 x 52 = 7.17 weeks; spares 1,786 separate, checked."
+RT7-039,accept,"Quote exact; speaker CFO B. Hill answering M. Hosseini, checked. '$6.52 billion' Q3 revenue checked; 300/6,520 = 4.6%. A recollection ('I think'), B right."
+RT7-040,accept,"Quote exact (yuho p.16, 事業等のリスク (4))."
+RT7-041,accept,"Quote found (normalised). Same paragraph names 地政学リスク without country or material, as noted."
+RT7-042,accept,"Row found (normalised): 建物1,511 機械397 土地- その他623 合計2,532 (JPY m), 52 employees. Miyagi row 153,334 / 2,217 checked; 2,532/153,334 = 1.65%."
+RT7-043,accept,"Row found (normalised), JPY m, FY Apr 2025-Mar 2026. 1,107,880/2,443,533 = 45.3%."
+RT7-044,amend,"Derivation amended: cross-reference corrected (RT7-042 -> RT7-043). Recomputed 216,494/1,335,652 x 52 = 8.43 weeks; prior year 267,580/1,285,280 x 52 = 10.83 weeks. Balance-sheet line 原材料及び貯蔵品 (raw materials and supplies), JPY m, checked."
+RT7-045,accept,Quote exact. '主たる製造拠点である中国製造子会社' also checked in the same filing.
+RT7-046,accept,Quote found (normalised).
+RT7-047,accept,Both fragments found (normalised); the ellipsis drops only the cobalt/Congo clause of the same sentence. Translation in quantity faithful.
+RT7-048,accept,"Quote found (normalised), Q&A summary of 27 Jan 2026 briefing, p. 5/7."
+RT7-049,amend,"Quote amended to the payload's text as extracted: the PDF text layer splits 'magnetic' as 'm agnetic' (the writer's 'magnetic' matched only fuzzily). Meaning unchanged. Document checked: Shin-Etsu's summary of the 24 Jul 2026 briefing, p. 2/7."
+RT7-050,accept,"Quote exact (MKS 10-K 2025, Item 1A)."
+RT7-051,accept,"Quote exact. Same paragraph: costs rising 'in our existing manufacturing locations in China, Mexico and Romania'."
+RT7-052,accept,"Quote exact (AE 10-K 2025, Item 1)."
+RT7-053,amend,"as_of amended to the patent's dates (filed 2005-11-15, granted 2008-12-02; assignee ASML Netherlands B.V.), checked in capture C-f0667935228a12e6. Quote found (normalised). Capture text has no 'neodym', 'NdFeB', 'rare earth', 'samarium' or 'ferrite': material not named, as the writer says. Grade A only for what the patent describes (a 2005 design), not for what ships today."
+RT7-054,amend,"as_of amended to the patent's dates (filed 2009-10-06, granted 2013-02-12; ASML Netherlands B.V.), capture C-2dbb03103484d1a0. Notes amended: the quote is Background text describing prior-art actuators (EP 1.286.222, US 2005/0200208), and the capture never says 'permanent magnet' nor names a material. Quote found (normalised)."
+RT7-055,amend,"as_of amended (priority 2011-07-28, granted 2016-02-23; assignees Edwards Japan and Societe de Mecanique Magnetique), capture C-fa101490a3b40e79. Quote exact; 'magnetic bearing' and 'motor' appear in the background as the writer says; no magnet material named. Note it is a pump-maker's patent, not a toolmaker's."
+RT7-056,amend,"as_of amended (priority 1999-02-12, filed 2000-04-11, granted 2001-02-06; Applied Materials), capture C-b021251762c4b69a. Quote exact; NdBFe named as an example ('such as') for the magnet core. A 25-year-old design: evidence that NdFeB is used in PVD magnetrons, not of today's content or quantity."

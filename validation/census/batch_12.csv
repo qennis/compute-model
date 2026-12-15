@@ -1,0 +1,411 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B13-004","read by a derivation","B13","","etch.service_tau_q","1|11|20","1.0","11.0","20.0","quarters","2025-05","","","","C","","","T-926b74c3d5","same as etch.service_loss","","","","","",""
+"B13c-020","read by a derivation","B13c","","svc.scanner.bandwidth.node_x","1.1|5.0|10.8","1.1","5.0","10.8","multiple","2026-10-14","","","","C","","","L-99ce14b07f","research/Q2/curves/node_factor.csv (CD channel): SMIC N+2 vs 16/14 nm P50 5.0; vs 28 nm P50 10.8; CXMT G4 vs 28 nm 1.1","","research/Q2/curves/node_factor.csv","","","",""
+"B14-031","read by a derivation","B14","","idle.etch.share","0.0|0.05|0.2","0.0","0.05","0.2","share of fleet","2025-2026","","","","C","","","S-f27f166443","https://www.trendforce.com/news/2026/08/17/news-chinas-top-two-foundries-hit-capacity-crunch-whats-next-for-smic-and-hua-hongs-expansion-plans/; itiger on Nexchip; sourcing/B5.md; https://csis-website-prod.s3.amazonaws.com/s3fs-public/2025-03/250307_Allen_AI_Race.pdf","https://www.trendforce.com/news/2026/08/17/news-chinas-top-two-foundries-hit-capacity-crunch-whats-next-for-smic-and-hua-hongs-expansion-plans/","raw/sources/S-f27f166443","","","",""
+"B15-010","read by a derivation","B15","","realloc.parts.compatible_share.etch","0.05|0.3|0.7","0.05","0.3","0.7","","2026-10-13","","","","C","","","","Own reasoning; Lam FY2026 10-K as read in B5 (third-party and domestic spare-part makers in China); CSIS","","","","","",""
+"B20-001","read by a derivation","B20","","smic.N0","4|9|16","4.0","9.0","16.0","","2022Q4","","","","C","","","T-157be6f5d6","SemiAnalysis, 'China AI & Semiconductors Rise', 2023-09-12 (opened): 'well over 30' ArFi at SMIC; first 7nm fab to hold '15 total ArFi tools' when 'fully populated by the end of Q2 2024'. CTS Appendix E Tables 27, 28, 30 (opened). B18 capacity 2-10k wpm at end-2022.","","","","","",""
+"B21-002","cited by a handoff proposal; read by a derivation","B21","","hbm.tsv.share_jp","0.02|0.1|0.3","0.02","0.1","0.3","share of group","2026","","","","C","","","T-c41b4cc38b","same as above; TEL, Samco, ULVAC TSV etch product lines (recall)","","","","","",""
+"B21-042","read by a derivation","B21","","hbm_metro.A_rel_start","0.03|0.1|0.3","0.03","0.1","0.3","multiple of baseline tool imports","2025-12","","","","C","","","T-e833be7753","Kaiyuan (6-8% domestic metrology); Skyverse first HBM unit (ICViews)","","","","","",""
+"B4-003","read by a derivation","B4","","west.inp.reroute","0|0.4|0.8","0.0","0.4","0.8","share","2026-08-13","","","","C","","","T-fc7dcfea8b","AXT 10-Q Q2 2026 (opened); AXT Q1 2026 call (summary)","","","","","",""
+"B5-003","read by a derivation","B5","","etch.service_loss","0.05|0.3|0.6","0.05","0.3","0.6","share of throughput","2025-12","","","","B","","","T-7560c68fda","CXMT prospectus (SSE, opened); SMIC 2025 results; YMTC press relays of prospectus; McGuire testimony","","","","","",""
+"B5-004","read by a derivation","B5","","etch.service_tau_q","1|11|20","1.0","11.0","20.0","quarters","2025-12","","","","C","","","T-926b74c3d5","same as etch.service_loss","","","","","",""
+"B5-017","read by a derivation","B5","","stock.cover_months","6|12|24","6.0","12.0","24.0","months of gross failures","2025-12-30","","","","A","","","T-62a100f405","CXMT prospectus (opened): raw-material stock over annual purchases 7.9 / 8.7 / 8.6 / 8.5 months at end 2022, 2023, 2024, 2025H1","","","","","",""
+"B6-007","read by a derivation","B6","","mem.import.stock0_q","0|0.1|0.7","0.0","0.1","0.7","","2026-09-04","","","","C","","","T-35be62b0f9","Epoch AI (opened): 13M 16 GB stacks, 80% to Huawei, 'expected to run out in 2026'; AI Frontiers 2 Feb 2026 (opened): 7M + 6M stacks = about 1.6M Ascend 910C; Reuters Aug 2024 (snippet)","","","","","",""
+"B9b-002","read by a derivation","B9b","","nonfab.licensed.growth_q","-0.10|0|0.15","-0.1","0.0","0.15","per quarter","2026-10","","","","C","","","T-a03dd001d2","No source. Own reasoning: low = Beijing's domestic-sourcing policy; high = cap of 0.9M H100e a year reached over 16 quarters","","","","","",""
+"B9b-006","read by a derivation","B9b","","nonfab.stockpile.runout_yr","2025.9|2026.5|2027.5","2025.9","2026.5","2027.5","","2026-09","","","","B","","","T-de9bd08a7c","SemiAnalysis Sep 2025: die bank gone 'within the next 9 months' (leads; snippet), foreign HBM 'most likely ran out ... in late 2025' (via The Substrate, opened); Epoch: spent in 2026 (opened); own count on Epoch chip-sales data (epoch.ai/data/ai-chip-sales, downloaded 13 Oct 2026): up to 2.76M of 2.9M dies used by mid-2026","","","","","",""
+"P4S-025","read by a derivation","pair4_us_minerals_components","Indium / InP (transceivers)","share","China refines 69% of global indium (2025); InP added to Chinese controls Feb 2025; 6-inch InP wafer prices +250% since control; CPO raises not lowers InP demand per laser","","","","%","2026-09","","","","B","","","T-b6fa7d3d2d","China, the FCC, and the Logic of Transceivers (Quinn Ennis, ChinaTalk)","/mnt/user-data/outputs/MATCH/_shared/transceivers_piece.pdf","","","","",""
+"P4S-062","read by a derivation","pair4_us_minerals_components","Heavy REE - Lynas nameplate","substitution","Lynas Malaysia HRE facility: up to 5,000 t/yr HRE feed; target nameplate 250 t/yr Dy oxide + 50 t/yr Tb oxide; capacity within ~2 yrs of Oct 2025 (i.e. ~late 2027), subject to approvals; nameplate 'is not a production target'; full output needs non-Mt Weld feed (e.g., Malaysian ionic clays) still to be developed; capex A$180M (since raised to ~A$294M)","","","","t/yr","2025-10-29","","","","A","","","S-80cc025c91","Lynas ASX announcement: expanded heavy rare earths separation facility in Malaysia","https://announcements.asx.com.au/asxpdf/20251029/pdf/06r5yjts631s6j.pdf","raw/sources/S-80cc025c91","","","",""
+"Q3-D-008","cited by a handoff keep row","Q3","priority_policy / SMIC_SN","SMIC stated capacity-allocation principles in 2026 shortage: long-term strategic customers and existing supply agreements first; not allocated to highest bidder; ~95% utilisation target with 5% of capacity reserved for R&D; AI-chip orders (logic, BCD power, optical module) crowd out NOR Flash and other traditional products; AI chips not a separate reporting category (spread across Industrial and Consumer)","qualitative; 5% of capacity reserved for R&D","","","","","2026-08-14","SMIC has established clear principles for capacity allocation: prioritizing the fulfillment of commitments with long-term strategic customers, honoring the capacity building and supply agreements already reached with existing customers, and refusing to simply allocate capacity to the highest bidder, thereby upholding the value of long-term cooperation.","same","section 'Price increases contribute more than product mix optimization'","C","","","S-6547c8c2d4","SMIC Earnings Call Details (Tiger Brokers summary of SMIC 2Q26 call)","https://www.itiger.com/news/1107066954","raw/sources/S-6547c8c2d4","build/source_text/S-6547c8c2d4-2a2ce49e23-v3.txt","exact","archived source (live capture)","ne, under the original expansion plan, the depreciation peak is expected in 2027. However, due to this year's AI demand significantly exceeding expectations, the company is dynamically adjusting its expansion plans and optimizing factory layout. New capital expenditures will continue to be capitalized and depreciated, creating some uncertainty regarding the depreciation peak, which will be updated dynamically. Regarding capacity, Zhao Haijun stated that the company's capacity utilization rate will remain around 95%, with 5% of capacity reserved for R&D. The company will not squeeze R&D resources to further increase utilization rates. Against the backdrop of an industry-wide capacity crunch, SMIC has established clear principles for capacity allocation: prioritizing the fulfillment of commitments with long-term strategic customers, honoring the capacity building and supply agreements already reached with existing customers, and refusing to simply allocate capacity to the highest bidder, thereby upholding the value of long-term cooperation."",""kind"":""news"",""is_publish_news"":true,""is_publish_highlight"":false,""is_publish_live"":false,""is_publish_wemedia"":true,""editions"":null,""column"":"""",""sentiment"":""0"",""news_tag"":""dataReport"",""news_rank"":0,""isVideo"":false,""video"":null,""symbols"":[],""gpt_button"":0,""need_auth"":false,""need_login_tip"":false,""code"":""91000000"",""status"":""200""}}} 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+"
+"Q3-D-037","cited by a handoff proposal","Q3","line_qualification / SMIC_SN","Reuters (Nov 2024): Ascend 910C on SMIC N+2: samples to customers by Aug 2024 and orders taken by Nov 2024, mass production targeted Q1 2025; yield ~20% (910C) and ~50% (910B) on older stockpiled equipment; Huawei prioritises 'strategic government and corporate orders'; ByteDance ordered >100k 910B in 2024, received <30k by July","about 2 quarters from samples (Aug 2024) to targeted mass production (1Q25); yield 20% (910C), 50% (910B)","20.0","","50.0","quarters; yield percent","2024-11-21","Huawei knows there is no short-term solution, given the lack of EUVs, so it will give priority to strategic government and corporate orders","same","article body","C","Aug 2024 (samples, per WaPo/SemiAnalysis cited in article) to 1Q25 mass production = about 2 quarters","","S-39e1392663","China's Huawei, SMIC 'to Ramp Production' of Newest AI Chip (Reuters via Asia Financial)","https://www.asiafinancial.com/chinas-huawei-smic-to-ramp-production-of-newest-ai-chip","raw/sources/S-39e1392663","build/source_text/S-39e1392663-27e03dca94-v3.txt","exact","archived source (live capture)"," the most advanced chipmaking systems — extreme ultraviolet lithography (EUV) technology — since 2020. That was after the US barred Dutch manufacturer ASML — a firm with a near-monopoly in the production of EUV systems — from selling those machines to China. 
+ Starting this year, ASML has also been restricted from selling its most advanced versions of second-tier deep ultraviolet lithography (DUV) machines to China. Some Chinese fabs are also restricted from buying older ASML DUV models. 
+ The restrictions have hampered Huawei’s ability to improve the yield of its advanced AI chips. And low yields mean the firm will continue to struggle to make enough chips to meet wider demand in China. 
+ “Huawei knows there is no short-term solution, given the lack of EUVs, so it will give priority to strategic government and corporate orders,” a source told Reuters. 
+ It remains to be seen how many of those orders Huawei will manage to fill, however. 
+ TikTok’s Chinese parent, ByteDance, for instance, ordered more than 100,000 Ascend 910B chips this year. But its had received fewer than 30,000 as of July, a pace too slow meet the company’s needs. 
+ Other Chinese technology companies that have ordered from Huawei have complained of similar problems, sources told Reuters. 
+   
+ Challenge for Nvidia 
+ Still, Huawei and SMIC’s ability to mass produce the 910C in any capacity will prove to be a challenge for Nvidia. 
+ The US chipmaker — currently the most valuable company in the world — commanded a roughly 90% share of China’s AI ch"
+"Q3-D-075","cited by a handoff keep row; cited by a handoff proposal","Q3","product_mix / NEW_CXMT_ALL","CXMT 1H2026 report (first periodic report after the 2026-07-27 listing; consolidated Hefei Ph1, Ph2, Beijing): no HBM / TSV / stacking text in 192 pages; revenue RMB 150.31bn (+873.64% y/y); DDR series 46.2% vs LPDDR series 52.0% of revenue (DDR 31.87% in FY2025, 13.26% in FY2024); utilisation 'kept at a high level' (no number); CIP RMB 36.78bn (31.79bn at 2025-12); the three main lines' CIP RMB 22.77bn, 96-98% complete by cost, RMB 12.09bn transferred to fixed assets in the half.","DDR share 46.2%; LPDDR 52.0%; CIP of three main lines 22.77bn, transfers 12.09bn per half-year","","","","% of revenue; RMB bn","2026-06-30","商品类型DDR 系列 69,471,819,759.21 8,091,415,641.79LPDDR 系列 78,191,165,316.44 13,602,386,587.64其他 2,647,091,682.35 1,240,678,427.37合计 150,310,076,758.00 22,934,480,656.80","Revenue by product type (RMB): DDR 69.47bn, LPDDR 78.19bn, other 2.65bn, total 150.31bn (cost 22.93bn).","p.17 (MD&A), p.62 (balance sheet), p.128 (重要在建工程), p.144 (revenue by product)","A","DDR share = 69.472/150.310 = 46.22%; LPDDR = 78.191/150.310 = 52.02%. Three-line CIP dwell = closing CIP 22.77bn / annualised transfers (12.09bn x 2 = 24.18bn) = 0.94 years = about 11 months (upper bound for installation-to-commissioning of tool CIP; mixes buildings and tools).","Q3-I-049","S-df0284ceea","长鑫科技集团股份有限公司2026年半年度报告","https://static.cninfo.com.cn/finalpage/2026-08-29/1225529543.PDF","raw/sources/S-df0284ceea","build/source_text/S-df0284ceea-34afa44e03-v3.txt","normalised","archived source (live capture)",""
+"Q3-P39","a handoff proposal","Q3","proposed values for the model parameter fleet.import_qual_lag_q (Q3 handoff, 4. Structural points for the modeller)","fleet.import_qual_lag_q","2|8","2","","8","quarters","2026-10-15","","","4. Structural points for the modeller","C","Qualification pipeline on new tools. Imported tools sit 2.5-28 months between arrival and production (CIP dwell, Q3-I-049/093, C; SMIC site-group dwell 9-69 months including buildings, Q3-I-087/088/089). If the model counts imports as productive on arrival, a lag of about 2-8 quarters on `ai_inflow` would match the record. Not a reallocation row; flagged because it interacts with `idle`.","Q3-I-049;Q3-I-093;Q3-I-087;Q3-I-088;Q3-I-089","T-4387a45edd","research/Q3/model_handoff.md, section 4. Structural points for the modeller","","","","","",""
+"Q4-2-004","cited by a handoff proposal","Q4","cluster_size / Ascend 910C / domestic","Epoch-estimated cumulative Ascend 910C packages at VNET Bayin Ulanqab by 2025-12 (satellite/power based, downweighted; installed estimate)","161296","","161296.0","","910C packages (Epoch estimate)","2025-12","VNET Bayin Ulanqab | 2025-12 | Ascend 910C | 161296 | owner: VNET #confident | user: ByteDance #speculative","Epoch rows; current H100e 122,789; 221 MW","data_centers_chip_quantities.csv rows for VNET Bayin Ulanqab","C","Rows (cumulative): 2025-07 27,568; 2025-11 124,512; 2025-12 161,296. Current H100e 122,789 = 161,296 x 0.761. Power 221 MW.","","S-8c04db6206","Epoch AI, AI data centers database: VNET Bayin Ulanqab","https://epoch.ai/data/data_centers/data_centers_chip_quantities.csv","raw/sources/S-8c04db6206","build/source_text/S-8c04db6206-14729c47ac-v3.txt","mismatch","archived source (live capture)","ance."",VNET Bayin Ulanqab,2025-11-01
+Ascend 910C at Huawei Wuhu on 2025-11-01T00:00:00.000Z,2025-11-01,Ascend 910C,100700,Estimate,Estimate,Huawei #confident,,Check this guesstimate/squiggle model for understanding the factor applied to downweight the number of estimated chips: link.,Huawei Wuhu,2025-11-01
+B200 at CoreWeave Ellendale ND on 2025-11-24T00:00:00.000Z,2025-11-24,B200,36900,Estimate,Estimate,CoreWeave #confident,,""Building 1 reached full service on this date, but the chip count uses the sheet's cooling-based modeled Building 1 IT load of 67.7 MW instead of the officially disclosed 100 MW critical IT load."",CoreWeave Ellendale ND,2025-11-24
+Ascend 910C at VNET Bayin Ulanqab on 2025-12-01T00:00:00.000Z,2025-12-01,Ascend 910C,161296,Estimate,Estimate,VNET #confident,ByteDance #speculative,""Ascend 910C is assumed based on it being the best and most-produced domestic chip at the time. Speculative to likely on User, given general partnership between VNET and ByteDance."",VNET Bayin Ulanqab,2025-12-01
+B300 at Microsoft SAT40 on 2025-12-01T00:00:00.000Z,2025-12-01,B300,12750,Estimate,Estimate,Microsoft #confident,,Type estimated based on chip sales data. # of units estimated based on power for Building 2.,Microsoft SAT40,2025-12-01
+B300 at Meta Eagle Mountain on 2025-12-07T00:00:00.000Z,2025-12-07,B300,59906,Estimate,Estimate,Meta #confident,Meta #confident,B300 NVL72 assumed from commissioning timeline and estimates from https://epoch.ai/data/ai-chip-owners. Count = Total IT pow"
+"Q4-2-005","cited by a handoff proposal","Q4","cluster_size / Ascend 910C / domestic","Epoch-estimated cumulative Ascend 910C packages at Huawei Horinger by 2026-07 (installed estimate)","118000","","118000.0","","910C packages (Epoch estimate)","2026-07","Huawei Horinger | 2026-07 | Ascend 910C | 118000 | owner: Huawei #confident","Epoch row; current H100e 89,439; 184.3 MW","data_centers_chip_quantities.csv rows for Huawei Horinger","C","Rows (cumulative): 2025-06 23,131; 2025-07 47,365; 2026-02 72,691; 2026-07 118,000. H100e 89,439 = 118,000 x 0.758. 184.3 MW.","","S-8c04db6206","Epoch AI, AI data centers database: Huawei Horinger","https://epoch.ai/data/data_centers/data_centers_chip_quantities.csv","raw/sources/S-8c04db6206","build/source_text/S-8c04db6206-14729c47ac-v3.txt","mismatch","archived source (live capture)","lay). Chip type and quantity derived from Timeline power, TPU_Production power shares, and Parameters TDP."",Google Omaha,2026-06-30
+TPU v7 at Google Omaha on 2026-06-30T00:00:00.000Z,2026-06-30,TPU v7,41901,Estimate,Estimate,Google #confident,Google DeepMind #likely,""Building 3 (Q2 FY26 mix for new capacity; lagged one quarter from the operational date to account for purchase-to-operation delay). Buildings 4 and 5 are omitted because their lagged quarters (Q4 FY27, Q2 FY28) are extrapolated with no per-version mix. Chip type and quantity derived from Timeline power, TPU_Production power shares, and Parameters TDP."",Google Omaha,2026-06-30
+Ascend 910C at Huawei Horinger on 2026-07-01T00:00:00.000Z,2026-07-01,Ascend 910C,118000,Estimate,Estimate,Huawei #confident,,Check this guesstimate/squiggle model for understanding the factor applied to downweight the number of estimated chips: link.,Huawei Horinger,2026-07-01
+TPU v7 at Google Midlothian on 2026-07-01T00:00:00.000Z,2026-07-01,TPU v7,48994,Estimate,Estimate,,,""Cumulative total after the expanded cooling row is completed; added capacity uses the Q2 FY26 mix (lagged one quarter from the date to account for purchase-to-operation delay). Chip type and quantity derived from Timeline power, TPU_Production power shares, and Parameters TDP."",Google Midlothian,2026-07-01
+TPU v6e at Google Midlothian on 2026-07-01T00:00:00.000Z,2026-07-01,TPU v6e,31636,Estimate,Estimate,,,""Cumulative total after the expanded c"
+"Q4-2-006","cited by a handoff proposal","Q4","cluster_size / Ascend 910C / domestic","Epoch-estimated cumulative Ascend 910C packages at Huawei Wuhu by 2025-11 (installed estimate)","100700","","100700.0","","910C packages (Epoch estimate)","2025-11","Huawei Wuhu | 2025-11 | Ascend 910C | 100700 | owner: Huawei #confident","Epoch row; current H100e 76,326; 157 MW","data_centers_chip_quantities.csv rows for Huawei Wuhu","C","Rows (cumulative): 2025-01 28,536; 2025-03 76,214; 2025-11 100,700. H100e 76,326 = 100,700 x 0.758. 157 MW.","","S-8c04db6206","Epoch AI, AI data centers database: Huawei Wuhu","https://epoch.ai/data/data_centers/data_centers_chip_quantities.csv","raw/sources/S-8c04db6206","build/source_text/S-8c04db6206-14729c47ac-v3.txt","mismatch","archived source (live capture)","Google DeepMind #likely,""Building 2 (Q3 FY25 mix for new capacity; lagged one quarter from the operational date to account for purchase-to-operation delay). Chip type and quantity derived from Timeline power, TPU_Production power shares, and Parameters TDP."",Google Lancaster,2025-10-31
+Ascend 910C at VNET Bayin Ulanqab on 2025-11-01T00:00:00.000Z,2025-11-01,Ascend 910C,124512,Estimate,Estimate,VNET #confident,ByteDance #speculative,""Ascend 910C is assumed based on it being the best and most-produced domestic chip at the time. Speculative to likely on User, given general partnership between VNET and ByteDance."",VNET Bayin Ulanqab,2025-11-01
+Ascend 910C at Huawei Wuhu on 2025-11-01T00:00:00.000Z,2025-11-01,Ascend 910C,100700,Estimate,Estimate,Huawei #confident,,Check this guesstimate/squiggle model for understanding the factor applied to downweight the number of estimated chips: link.,Huawei Wuhu,2025-11-01
+B200 at CoreWeave Ellendale ND on 2025-11-24T00:00:00.000Z,2025-11-24,B200,36900,Estimate,Estimate,CoreWeave #confident,,""Building 1 reached full service on this date, but the chip count uses the sheet's cooling-based modeled Building 1 IT load of 67.7 MW instead of the officially disclosed 100 MW critical IT load."",CoreWeave Ellendale ND,2025-11-24
+Ascend 910C at VNET Bayin Ulanqab on 2025-12-01T00:00:00.000Z,2025-12-01,Ascend 910C,161296,Estimate,Estimate,VNET #confident,ByteDance #speculative,""Ascend 910C is assumed based on it being the best "
+"Q4-2-007","cited by a handoff proposal","Q4","cluster_size / H20 / licensed","Epoch-estimated cumulative H20 GPUs at Alibaba Zhangbei by 2026-01","213211","","213211.0","","H20 GPUs (Epoch estimate)","2026-01","Alibaba Zhangbei | 2026-01 | H20 | 213211 | owner: Alibaba #confident","Epoch row; current H100e 31,885; 169 MW","data_centers_chip_quantities.csv rows for Alibaba Zhangbei","C","Rows (cumulative): 2025-09 106,606; 2026-01 213,211. H100e 31,885 = 213,211 x 0.1496. 169 MW; 169e6 W / 213k = 793 W per H20 all-in.","","S-8c04db6206","Epoch AI, AI data centers database: Alibaba Zhangbei","https://epoch.ai/data/data_centers/data_centers_chip_quantities.csv","raw/sources/S-8c04db6206","build/source_text/S-8c04db6206-14729c47ac-v3.txt","mismatch","archived source (live capture)","ba Zhangbei on 2025-09-17T00:00:00.000Z,2025-09-17,H20,106606,Estimate,Estimate,Alibaba #confident,,""Assume Nvidia H20 because it had the biggest volume of any AI chip available in China by unit count, Alibaba is unlikely to use Huawei chips, and H20s are available on Alibaba cloud (https://web.archive.org/web/20250923164329/https://www.alibabacloud.com/help/en/ecs/user-guide/gpu-accelerated-compute-optimized-and-vgpu-accelerated-instance-families-1). Assume the same chip-to-IT power multiplier as the DGX H100. SemiAnalysis estimated 11112W per H100 DGX including networking (https://newsletter.semianalysis.com/p/ai-datacenter-energy-dilemma-race), compared to 700W per chip, with 8 chips per DGX."",Alibaba Zhangbei,2025-09-17
+B200 at OpenAI Stargate Abilene on 2025-09-26T00:00:00.000Z,2025-09-26,B200,50400,Company disclosure,Company disclosure,Oracle #confident,OpenAI #confident,""[Crusoe Impact Report 2024, p.19](https://cdn.prod.website-files.com/6855c1aa175582ee23e0aa19/68710273a71bb7c11049ba28_Crusoe_Impact_Report_2024.pdf#page=19)"",OpenAI Stargate Abilene,2025-09-26
+TPU v6e at Google Columbus on 2025-10-01T00:00:00.000Z,2025-10-01,TPU v6e,172060,Estimate,Estimate,Google #confident,Google DeepMind #likely,""Cumulative through Building 3 (Q3 FY25 mix for new capacity; lagged one quarter from the operational date to account for purchase-to-operation delay). Chip type and quantity derived from Timeline power, TPU_Production power shares, and Parame"
+"Q4-2-008","cited by a handoff proposal","Q4","cluster_size / A100 / H100 / B200 (mixed) / rented","Epoch-estimated chips at Bridge MY06 (A100 65,857 by 2023-05; H100 44,720 by 2024-11; B200 61,573 by 2025-05); operator Bridge, user ByteDance (likely)","172150","","172150.0","","GPUs (sum of per-type latest rows; Epoch estimate)","2025-05","Bridge Data Centres MY06 | 2022-12 | A100 | 20513; 2023-05 | A100 | 65857; 2024-11 | H100 | 44720; 2025-05 | B200 | 61573 | owner ByteDance #likely | user ByteDance #likely","Epoch rows; current H100e 221,052; 243 MW","data_centers_chip_quantities.csv rows for Bridge Data Centres MY06","C","65,857+44,720+61,573 = 172,150 (assumes per-type rows are cumulative per type; A100 20,513 at 2022-12 rose to 65,857 at 2023-05). Current H100e 221,052.","","S-8c04db6206","Epoch AI, AI data centers database: Bridge Data Centres MY06","https://epoch.ai/data/data_centers/data_centers_chip_quantities.csv","raw/sources/S-8c04db6206","build/source_text/S-8c04db6206-14729c47ac-v3.txt","fuzzy","research agent's saved excerpt","Handle,Date,Chip type,Number of Units,Chip type source,Number of Units source,Owner,User,Notes,Data center,Timeline
+A100 at Microsoft Project Osmium on 2021-01-01T00:00:00.000Z,2021-01-01,A100,25000,Estimate,Estimate,Microsoft #confident,OpenAI #speculative,""[Semianalysis](https://newsletter.semianalysis.com/p/microsofts-ai-strategy-deconstructed) believes """"~25k A100 chips"""" are in Building 1, taking 2/5 data halls in the building. "",Microsoft Project Osmium,2021-01-01
+A100 at Bridge Data Centres MY06 on 2022-12-31T00:00:00.000Z,2022-12-31,A100,20513,Estimate,Estimate,ByteDance #likely,ByteDance #likely,Building 1. Chip type based on NVIDIA chip sales in preceding quarter: https://epoch.ai/data/ai-chip-sales?view=graph&tab=count&designerSelect=nvidia&cumulative=false. ByteDance was reported as the anchor tenant for MY06 in 2022 (https://www.mida.gov.my/media-release/bridge-data-centres-and-bytedance-celebrate-grand-opening-of-the-first-phase-hyperscale-data-centre-my06-in-johor-malaysia/).,Bridge Data Centres MY06,2022-12-31
+TPU v4 at Google Papillion on 2023-01-23T00:00:00.000Z,2023-01-23,TPU v4,115242,Estimate,Estimate,Google Cloud #confident,Google #likely,""Building 1 (Q1 FY23 mix for new capacity. The one-quart"
+"Q4-2-009","cited by a handoff proposal","Q4","cluster_size / B200 / B300 / rented","Epoch-estimated Blackwell GPUs at Oracle Batam: B200 15,999 (2025-05) + B300 17,397 (2026-04); owner Oracle, user Tencent speculative","33396","","33396.0","","GPUs (Epoch estimate)","2026-04","Oracle Batam | 2025-05 | B200 | 15999; 2026-04 | B300 | 17397 | owner Oracle #likely | user Tencent #speculative","Epoch rows; current H100e 84,386; 72 MW","data_centers_chip_quantities.csv rows for Oracle Batam","C","15,999+17,397 = 33,396 chips; H100e 84,386 (2.5 per Blackwell).","","S-8c04db6206","Epoch AI, AI data centers database: Oracle Batam","https://epoch.ai/data/data_centers/data_centers_chip_quantities.csv","raw/sources/S-8c04db6206","build/source_text/S-8c04db6206-14729c47ac-v3.txt","fuzzy","research agent's saved excerpt","Handle,Date,Chip type,Number of Units,Chip type source,Number of Units source,Owner,User,Notes,Data center,Timeline
+A100 at Microsoft Project Osmium on 2021-01-01T00:00:00.000Z,2021-01-01,A100,25000,Estimate,Estimate,Microsoft #confident,OpenAI #speculative,""[Semianalysis](https://newsletter.semianalysis.com/p/microsofts-ai-strategy-deconstructed) believes """"~25k A100 chips"""" are in Building 1, taking 2/5 data halls in the building. "",Microsoft Project Osmium,2021-01-01
+A100 at Bridge Data Centres MY06 on 2022-12-31T00:00:00.000Z,2022-12-31,A100,20513,Estimate,Estimate,ByteDance #likely,ByteDance #likely,Building 1. Chip type based on NVIDIA chip sales in preceding quarter: https://epoch.ai/data/ai-chip-sales?view=graph&tab=count&designerSelect=nvidia&cumulative=false. ByteDance was reported as the anchor tenant for MY06 in 2022 (https://www.mida.gov.my/media-release/bridge-data-centres-and-bytedance-celebrate-grand-opening-of-the-first-phase-hyperscale-data-centre-my06-in-johor-malaysia/).,Bridge Data Centres MY06,2022-12-31
+TPU v4 at Google Papillion on 2023-01-23T00:00:00.000Z,2023-01-23,TPU v4,115242,Estimate,Estimate,Google Cloud #confident,Google #lik"
+"Q4-3-024","cited by a handoff keep row","Q4","rental_price / V100 32GB, A100 SXM4 80GB, A800 80GB, H800 80GB, H20 96GB, RTX 3090 / mixed","List price, yuan per GPU-hour (on-demand, ordinary user), at five dates: V100 32GB 2.28 (2023-10), 2.28 (2025-01), 2.28 (2025-06), 2.28 (2026-07), 1.88 (2026-10); A100 SXM4 80GB 6.68 (2023-10, 2024-01, 2025-01, 2025-06), absent from 2026-07 and 2026-10 tables; A800 5.98 (2025-01, 2025-06), 4.98 (2026-07), 5.59 (2026-10); H800 13.98 (2025-06), 8.88 (2026-07), 9.98 (2026-10); H20 6.98 (2025-06), 7.58 (2026-07), 9.98 (2026-10).","0.0","-0.18","0.0","0.0","V100 list price change 2023-10 to 2026-10: 0% to 2026-07, -17.5% by 2026-10","2023-10-16 to 2026-10-15","NVIDIA V100 / 32GB 单精 15.7 TFLOPS / 半精 125 Tensor TFLOPS ￥2.28 /时 会员95折","NVIDIA V100 / 32GB: half-precision 125 Tensor TFLOPS, 2.28 yuan per hour, 5% member discount","炼丹会员及租用价格 table","A","V100: 2.28 constant 2023-10 to 2026-07 (33 months), 1.88/2.28 = 0.825 by 2026-10. V100/H800 price ratio: 2.28/13.98 = 0.163 (2025-06), 2.28/8.88 = 0.257 (2026-07), 1.88/9.98 = 0.188 (2026-10). Old-chip rents did not rise while H800 rents fell 36% from 2025-06 to 2026-07 (13.98 to 8.88) and partly recovered (9.98).","","S-96992c5277","AutoDL home page price table, Wayback snapshots","https://web.archive.org/web/20250626025444/https://www.autodl.com/home","raw/sources/S-96992c5277","","mismatch","research agent's saved excerpt",""
+"Q5-R1-014","cited by a handoff proposal","Q5","fold depth / E09","Trump: US takes 15% of Nvidia H20 China revenue; Huang asked for restrictions to be eased; Trump says ""I'm giving you a release""","0.15","","0.15","","revenue share to US","2025-08-11","""And I said if I'm going to do that, I want you to pay us as a country something, because I'm giving you a release,"" Trump said.","","","C","","","S-877e1ba700","Trump says Nvidia will hand the U.S. 15% of its H20 chip sales to China (NPR)","https://www.knau.org/npr-news/2025-08-11/trump-says-nvidia-will-hand-the-u-s-15-of-its-h20-chip-sales-to-china","raw/sources/S-877e1ba700","build/source_text/S-877e1ba700-fe4e4931cc-v3.txt","exact","archived source (live capture)","ter 
+ 
+ 
+ 
+ LinkedIn 
+ 
+ 
+ 
+ Email 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                    Listen  •  1:58
+                 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Michel Euler 
+ / 
+ AP NVIDIA CEO Jensen Huang delivers his keynote address Wednesday, June 11, 2025 at the Vivatech fair in Paris. 
+ 
+ 
+ 
+ 
+ 
+ The U.S. government will take 15% of the revenue that chipmaker Nvidia pulls in from sales in China of its H20 microchip, which is used in the development of artificial intelligence, President Trump said on Monday. 
+At a news conference at the White House, Trump said Nvidia CEO Jensen Huang asked for restrictions on exports to be eased so that Nvidia could sell H20s into the Chinese market. 
+""And I said if I'm going to do that, I want you to pay us as a country something, because I'm giving you a release,"" Trump said. 
+Trump said that he asked for a 20% cut and that Huang haggled him down to 15%. 
+Trump called the H20 ""obsolete"" and ""an old chip that China already has … in a different form, different name."" To comply with export controls, Nvidia designed the H20 to be less powerful than the company's top-of-the-line microchips. 
+It is unclear under what executive authority the unprecedented payment agreement was forged and whether it is considered a tax. 
+In a statement, Nvidia said it follows ""rules the U.S. government sets for our participation in worldwide markets,"" although a spokesperson declined to elaborate and did not confirm the 15% figure. Reports in the  Financial Times  and other news outlets"
+"Q5-R3-007","cited by a handoff keep row","Q5","market / manifold-china-suspension-oct2025-controls","Manifold: P(China's suspension of its 9 Oct 2025 export controls still in effect on 30 Nov 2026) and on 31 Dec 2026","0.87","0.84","0.87","0.87","probability (Nov 30: 0.87, n=7 bettors; Dec 31: 0.84, n=6)","2026-10-15","This market resolves YES if, on November 30, 2026, China's suspension of its October 9, 2025 export-control measures is still in effect. That suspension currently runs under MOFCOM/GAC Announcement No. 70 of 2025, and an extension or successor suspension also counts.","","market Uy68lUshPc (Nov 30), SEyp... (Dec 31); api.manifold.markets/v0/market/Uy68lUshPc","A","Read 2026-10-15: Nov 30 p=0.870 (7 bettors, vol 857 mana); Dec 31 p=0.84 (6 bettors). Implied 1-p = 0.13-0.16 = chance the Chinese suspension lapses (a truce-collapse proxy) over 6-11 weeks. Created 2026-09-23.","","S-a558cdb8a7","Manifold: Will China's suspension of its October 2025 rare-earth export controls still be in effect on November 30, 2026? (and Dec 31, 2026 sibling)","https://manifold.markets/MikhailTal/will-chinas-suspension-of-its-octob","raw/sources/S-a558cdb8a7","build/source_text/S-a558cdb8a7-c91d50b51f-v3.txt","exact","archived source (live capture)","Will China's suspension of its October 2025 rare-earth export controls still be in effect on November 30, 2026? | Manifold Skip to main content MANIFOLD Browse Election Predictle About App Sign up Get   1,000   to start trading! Open options More MANIFOLD Sign up   Open options Will China's suspension of its October 2025 rare-earth export controls still be in effect on November 30, 2026? Mikhail Tal 7 Ṁ1k Ṁ857 Nov 30 87% chance 1H 6H 1D 1W 1M ALL Bet   YES Bet   NO This market resolves YES if, on November 30, 2026, China's suspension of its October 9, 2025 export-control measures is still in effect. That suspension currently runs under MOFCOM/GAC Announcement No. 70 of 2025, and an extension or successor suspension also counts. It resolves NO if any of the suspended measures has taken effect by that date: MOFCOM/GAC Announcements No. 55-58 and MOFCOM Announcements No. 61-62 of 2025. Those measures cover holmium, erbium, thulium, europium and ytterbium, rare-earth equipment and technology, the 0.1% extraterritorial rule, lithium-battery and graphite anode items, and superhard materials. China's separate April 2025 licensing regime for seven medium and heavy rare earths staying in force does not affect this market. Background: Announcement No. 70 (November 7, 2025) suspended these measures until November 10, 2026, following the Busan Trump-Xi meeting. Sources: MOFCOM and General Administration of Customs announcemen"
+"Q5-R3-025","cited by a handoff proposal","Q5","revenue exposure / kla-china-share","KLA revenue from China and share of total, FY2022-FY2026 (FYE 30 June)","0.298","0.273","0.298","0.428","share of total revenue, FY2026 (range = FY2022-FY2026)","2026-08-01","Revenues by region, based on ship-to location, for the periods indicated were as follows:Year Ended June 30,(Dollar amounts in thousands)202620252024China$4,048,358 29.8 %$4,042,567 33.3 %$4,196,727 42.8 %","","MD&A ""Revenues by region""; FY2024 10-K https://www.sec.gov/Archives/edgar/data/319201/000031920124000021/klac-20240630.htm","A","FY2022 2,660,438/9,211,883 = 28.9% (10-K states 29%); FY2023 2,867,443/10,496,056 = 27.3% (27%); FY2024 42.8% (43%); FY2025 33.3%; FY2026 29.8%.","","S-eca2e0a8d5","KLA Corporation Form 10-K FY2026 and FY2024","https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm","raw/sources/S-eca2e0a8d5","","not checkable","none",""
+"Q5-R3-034","cited by a handoff proposal","Q5","legal: congressional / HR8170-cosponsors-markup","H.R. 8170: sponsor Baumgartner (R-WA) + 31 cosponsors (21 R, 10 D) incl. Moolenaar, Huizenga, Stefanik, Khanna, Sherman, Castro; HFAC ordered reported as amended 36-8 on 22 Apr 2026; no floor action recorded as of 2 Oct 2026 update","36","8.0","36.0","36.0","HFAC yeas (36) and nays (8)","2026-10-02","Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 36 - 8.","","actions and cosponsors elements","A","","","S-ca557e6fc8","GovInfo BILLSTATUS H.R. 8170 (119th Congress)","https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8170.xml","raw/sources/S-ca557e6fc8","build/source_text/S-ca557e6fc8-f9c4f780a2-v3.txt","exact","archived source (live capture)","2026-10-02T08:05:57Z 
+ 2026-10-02T08:05:57Z 
+ House 
+ H 
+ HR 
+ 2026-04-02 
+ 119 
+ https://www.congress.gov/bill/119th-congress/house-bill/8170 
+ [Congressional Record Volume 172, Number 61 (Thursday, April 2, 2026)][House]From the Congressional Record Online through the Government Publishing Office [ www.gpo.gov ]By Mr. BAUMGARTNER:H.R. 8170.Congress has the power to enact this legislation pursuantto the following:Article 1, Section 8[Page H2821]]]> 
+ 
+ 
+ hsfa00 
+ Foreign Affairs Committee 
+ House 
+ Standing 
+ 
+ 
+ Markup By 
+ 2026-04-22T20:40:00Z 
+ 
+ 
+ Referred To 
+ 2026-04-02T12:32:15Z 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2026-04-22 
+ 
+ 
+ hsfa00 
+ Foreign Affairs Committee 
+ 
+ 
+ 
+ 1 
+ House committee actions 
+ 
+ Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 36 - 8. 
+ Committee 
+ 
+ 
+ 2026-04-22 
+ 
+ 
+ hsfa00 
+ Foreign Affairs Committee 
+ 
+ 
+ 
+ 1 
+ House committee actions 
+ 
+ Committee Consideration and Mark-up Session Held 
+ Committee 
+ 
+ 
+ 2026-04-02 
+ Referred to the House Committee on Foreign Affairs. 
+ IntroReferral 
+ H11100 
+ 
+ 2 
+ House floor actions 
+ 
+ 
+ 
+ hsfa00 
+ Foreign Affairs Committee 
+ 
+ 
+ 
+ 
+ 2026-04-02 
+ Introduced in House 
+ IntroReferral 
+ Intro-H 
+ 
+ 9 
+ Library of Congress 
+ 
+ 
+ 
+ 2026-04-02 
+ Introduced in House 
+ IntroReferral 
+ 1000 
+ 
+ 9 
+ Library of Congress 
+ 
+ 
+ 
+ 
+ 
+ B001322 
+ Rep. Baumgartner, Michael [R-WA-5] 
+ Michael 
+ Baumgartner 
+ R 
+ WA 
+ 5 
+ N 
+ 
+ 
+ 
+ 
+ M001194 
+ Rep. Moolenaar, John R. [R-MI-2] 
+ John 
+ Moolenaar 
+ "
+"Q6-1-009","cited by a handoff proposal","Q6","rented_cluster / rented","Epoch-estimated chips at DayOne Nusajaya: H100 34,400 (2024-12-31) + B300 97,870 (2026-01-22) rising to 217,467 B300 (2026-10-02); current H100e 583,837; 473 MW IT (662 MW facility) at 2026-10-02","583837","","583837.0","","H100e (Epoch; 2026-10-02)","2026-10-02","DayOne Nusajaya,2024-12-31,H100,34400,ByteDance #likely | DayOne Nusajaya,2026-01-22,B300,97870,ByteDance #likely | DayOne Nusajaya,2026-10-02,B300,217467,ByteDance #likely","","rows 'DayOne Nusajaya'","B","H100e = 34,400 + 217,467 x 2.527 = 583,9k (matches Epoch 583,837). Timeline: 281,670 H100e (2026-01-22) to 583,837 (2026-10-02) = +302k in 8.4 months.","","S-8c04db6206","Epoch AI data centers database: data_centers.csv, data_centers_chip_quantities.csv, data_center_timelines.csv (updated 2026-10-12)","https://epoch.ai/data/data_centers/data_centers_chip_quantities.csv","raw/sources/S-8c04db6206","build/source_text/S-8c04db6206-14729c47ac-v3.txt","fuzzy","research agent's saved excerpt","Handle,Date,Chip type,Number of Units,Chip type source,Number of Units source,Owner,User,Notes,Data center,Timeline
+A100 at Microsoft Project Osmium on 2021-01-01T00:00:00.000Z,2021-01-01,A100,25000,Estimate,Estimate,Microsoft #confident,OpenAI #speculative,""[Semianalysis](https://newsletter.semianalysis.com/p/microsofts-ai-strategy-deconstructed) believes """"~25k A100 chips"""" are in Building 1, taking 2/5 data halls in the building. "",Microsoft Project Osmium,2021-01-01
+A100 at Bridge Data Centres MY06 on 2022-12-31T00:00:00.000Z,2022-12-31,A100,20513,Estimate,Estimate,ByteDance #likely,ByteDance #likely,Building 1. Chip type based on NVIDIA chip sales in preceding quarter: https://epoch.ai/data/ai-chip-sales?view=graph&tab=count&designerSelect=nvidia&cumulative=false. ByteDance was reported as the anchor tenant for MY06 in 2022 (https://www.mida.gov.my/media-release/bridge-data-centres-and-bytedance-celebrate-grand-opening-of-the-first-phase-hyperscale-data-centre-my06-in-johor-malaysia/).,Bridge Data Centres MY06,2022-12-31
+TPU v4 at Google Papillion on 2023-01-23T00:00:00.000Z,2023-01-23,TPU v4,115242,Estimate,Estimate,Google Cloud #confident,Google #likely,""Building 1 (Q1 FY23 mix for new capacity. The one-quarter purchase lag from the operational date points to Q4 FY22, whic"
+"Q6-1-010","cited by a handoff proposal","Q6","rented_cluster / rented","Epoch-estimated B300 at DayOne Kempas: 36,179 (2026-01-22), 100,714 (2026-06-01), 145,475 (2026-09-01), 190,237 (2026-10-01); current H100e 480,639; 422 MW IT (590 MW facility) at 2026-10-01","480639","","480639.0","","H100e (Epoch; 2026-10-01)","2026-10-01","DayOne Kempas,2026-01-22,B300,36179,ByteDance #likely | DayOne Kempas,2026-06-01,B300,100714 | DayOne Kempas,2026-09-01,B300,145475 | DayOne Kempas,2026-10-01,B300,190237","","rows 'DayOne Kempas'","B","H100e = 190,237 x 2.527 = 480.7k (matches 480,639). Timeline H100e: 91,408 (2026-01-22) -> 254,456 (2026-06-01) -> 367,547 (2026-09-01) -> 480,639 (2026-10-01): +389k in 8.3 months, ~+113k/month recent.","","S-8c04db6206","Epoch AI data centers database (updated 2026-10-12)","https://epoch.ai/data/data_centers/data_centers_chip_quantities.csv","raw/sources/S-8c04db6206","build/source_text/S-8c04db6206-14729c47ac-v3.txt","mismatch","archived source (live capture)","300 at Meta Gallatin on 2026-08-24T00:00:00.000Z,2026-08-24,B300,39453,Estimate,Estimate,Meta #confident,Meta #confident,GB300 NVL72 assumed from commissioning timeline and estimates from https://epoch.ai/data/ai-chip-owners . Count = Total IT power / IT overhead / server power x 72.,Meta Gallatin,2026-08-24
+B200 at Coreweave Helios on 2026-08-30T00:00:00.000Z,2026-08-30,B200,63151,Estimate,Estimate,CoreWeave #confident,CoreWeave #confident,""GB200 NVL72 assumed from rack density specs (130-140 kW, matching NVL72). Phase I (1 building, 200 MW). Count = reported facility power / PUE / IT overhead / server power × 72."",Coreweave Helios,2026-08-30
+B300 at Meta Prometheus on 2026-08-31T00:00:00.000Z,2026-08-31,B300,166015,Estimate,Estimate,Meta #confident,Meta #confident,,Meta Prometheus,2026-08-31
+B300 at DayOne Kempas on 2026-09-01T00:00:00.000Z,2026-09-01,B300,145475,Estimate,Estimate,""ByteDance #likely, Oracle #likely"",,""B300 based on the timing of total chip sales in the prior quarter (https://epoch.ai/data/ai-chip-sales), plus DayOne's partnership with NVIDIA (they mention using GB200 here: https://dayonedc.com/our-solutions). Owners carried over from our Nusajaya sheet; as of Jul 2026 we found no Kempas-specific tenant reporting. ByteDance likely: https://asiatimes.com/2026/03/nvidia-chip-curbs-turn-singapore-into-ai-hub-for-china/, https://english.cw.com.tw/article/article.action?id=4385. Oracle likely: https://newsletter.semianalysis.com/p/how-oracle-is-winning-the-ai-compute-market"",DayOne Kempas,2026-09-01
+B300 at Meta Temple on 2026-09-3"
+"Q6-1-013","cited by a handoff proposal","Q6","rule_us / rented","Remote Access Security Act (H.R. 2683 passed House; S. 3519 in Senate): Senate text covers IaaS only; BIS advisory opinions 2009/2011/2014 hold cloud services are not controllable items; IAPS: 670k H100e rented would raise China's access by ~60% in 2026","60","","60.0","","percent (IAPS illustration: 670,000 H100e = +60% of China's advanced compute access)","2026-07-15","BIS does not interpret its authorities to include cloud services as a controllable item, per several advisory opinions published since 2009.","","Key takeaways; Endnotes 1-2","B","","","S-12257896cd","Remote Access Security Act (RASA) (IAPS issue brief, Cassia King)","https://www.iaps.ai/research/remote-access-security-act","raw/sources/S-12257896cd","build/source_text/S-12257896cd-c193cfd171-v3.txt","exact","archived source (live capture)","cation number (ECCN) with a defined set of technical specifications and license requirements that is added to the Commerce Control List (CCL). Advanced AI chips are included under ECCN 3A090, which prohibits chips of a certain performance threshold from being exported to foreign adversary countries, including China. While there are license requirements placed on the physical chips matching 3A090 specifications, that same level of compute performance is still accessed remotely by otherwise prohibited end users, even though companies are abiding by export rules. The minimum amount of compute that China is reportedly accessing could boost China’s compute access by at least 60 percent in 2026.¹ BIS does not interpret its authorities to include cloud services as a controllable item, per several advisory opinions published since 2009.² By amending the Export Control Reform Act, RASA would clarify BIS statutory authority over cloud services and equip BIS to close the gap in its export control regime through which China is still accessing advanced US compute. RASA could also impact how the Bureau interprets its authorities over remote access to other items subject to the EAR, such as electronic design automation (EDA) software and AI models.  RASA: Scope to Include Relevant Cloud Services, While Avoiding Overreach on Low-Risk Software Services The Senate text includes scoped clarifications to the amendments it makes to ECRA on remote access services. It defines “remote access” as access to items on the CCL by a foreign per"
+"Q6-2-001","cited by a handoff keep row; cited by a handoff proposal","Q6","nvidia_revenue / licensed","Nvidia's Q3 FY2027 (quarter ending ~Oct 25 2026) revenue guidance assumption for Data Center compute revenue from China","0","","0.0","","USD (guidance assumes none)","guidance issued 2026-08-26 for quarter ending Oct 2026","Revenue is expected to be $108.0 billion, plus or minus 2%. We are not assuming any Data Center compute revenue from China in our outlook.","","Outlook","A","","","S-1baf34d507","CFO Commentary on Second Quarter Fiscal 2027 Results (EX-99.2, Form 8-K)","https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27cfocommentary.htm","raw/sources/S-1baf34d507","","exact","research agent's saved excerpt",""
+"Q6-2-002","cited by a handoff keep row; cited by a handoff proposal","Q6","licensed_volume / licensed","Share of Nvidia Data Center revenue from Hopper shipments to China, quarter ended 26 Jul 2026 (shipments, not billing HQ)","0.01","0.0","0.01","0.01","share of Data Center revenue ($89,023M) (upper bound: under 1%, i.e. under $0.89bn)","quarter ended 2026-07-26","Shipments of Data Center Hopper products to China during the quarter were less than 1% of Data Center revenue.","","Revenue paragraph; Revenue by Market Platform table","A","1% x $89,023M = $0.89bn ceiling; at ~$25k/H200 (B9b) that is under ~36,000 chips; at Epoch H200=1.0 H100e under 0.036M H100e in the quarter.","","S-1baf34d507","CFO Commentary on Second Quarter Fiscal 2027 Results (EX-99.2, Form 8-K)","https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27cfocommentary.htm","raw/sources/S-1baf34d507","","not checkable","none",""
+"Q6-P25","a handoff proposal","Q6","proposed values for the model parameter nonfab.rented.termination_yr (Q6 handoff, 2. Functional form)","nonfab.rented.termination_yr","0.03","0","0.03","0.15","share per year","2026-10-15","","","2. Functional form","C","Operator terminations (0-0.15 a year, central 0.03) are a small separate drain.","Q6-1-011;Q6-1-012;Q6-1-038;Q6-1-019","T-69845de605","research/Q4/Q6/model_handoff.md, section 2. Functional form","","","","","",""
+"Q6-P26","a handoff proposal","Q6","proposed values for the model parameter nonfab.rented.frontier_share (Q6 handoff, 2. Functional form)","nonfab.rented.frontier_share","0.6","0.3","0.6","0.9","share","2026-10-15","","","2. Functional form","D","Rented compute is counted as frontier-usable; the share used for frontier training is unmeasured (0.3 / 0.6 / 0.9, D) and is a flag, not a discount.","Q6-1-018;Q6-1-037;Q6-1-016;Q6-1-028;Q6-1-007","T-69845de605","research/Q4/Q6/model_handoff.md, section 2. Functional form","","","","","",""
+"Q6-P27","a handoff proposal","Q6","proposed values for the model parameter nonfab.smuggled.csa_prob (Q6 handoff, 2. Functional form)","nonfab.smuggled.csa_prob","0.2","0.05","0.2","0.4","probability","2026-10-15","","","2. Functional form","D","Smuggled: [...] the Chip Security Act as an optional step (P enacted by end-2027 0.05 / 0.2 / 0.4, D; affects new transfers 2+ quarters after enactment).","Q6-3-022;Q6-3-023","T-69845de605","research/Q4/Q6/model_handoff.md, section 2. Functional form","","","","","",""
+"Q6-P28","a handoff proposal","Q6","proposed values for the model parameter nonfab.smuggled.csa_lag_q (Q6 handoff, 2. Functional form)","nonfab.smuggled.csa_lag_q","2","","2","","quarters","2026-10-15","","","2. Functional form","A","Smuggled: [...] the Chip Security Act as an optional step (P enacted by end-2027 0.05 / 0.2 / 0.4, D; affects new transfers 2+ quarters after enactment).","Q6-3-022","T-69845de605","research/Q4/Q6/model_handoff.md, section 2. Functional form","","","","","",""
+"Q7-A-086","cited by a handoff proposal","Q7","vendor_mix / TONGFU / Preferred (planned) packaging/test equipment for Tongfu's four 2026 placement projects, by country of brand with named suppliers","PLANNED 'preferred' (首选) equipment for Tongfu's four 2026 placement projects (memory packaging, automotive, wafer-level, HPC/comms), by brand country, RMB 10k: China 56,744.62 (17.98%; KingSemi, Jinhaitong, Beijing Huafeng, Changchuan, NAURA); Japan 133,855.46 (42.41%; Advantest, DISCO, TOWA, Fasford); US 36,699.55 (11.63%; Lam, K&S, Teradyne, KLA); Singapore 36,616.56 (11.60%; Besi, ASM, STI); Taiwan 19,640.97 (6.22%); Korea 12,898.32 (4.09%; Hanmi, Vision Semicon); listed total 296,455.48 = 93.92% of all planned equipment (implied total RMB ~3.156bn). Not HBM-specific: no project or tool in the reply is HBM/TSV; Tongfu says the projects buy 'conventional packaging equipment, not advanced wafer fabrication' and that no planned tool is currently trade-restricted.","296455.48","","296455.48","","RMB 10k (table sum)","2026-06-01 (reply to Shenzhen Stock Exchange inquiry)","国产品牌 中国 56,744.62 17.98% 芯源微电子、金海通、北京华峰、长川科技、北方华创等 海外品牌 日本 133,855.46 42.41% 爱德万、DISCO、TOWA、fasfordtechnology 美国 36,699.55 11.63% LAM、KulickeandSoffaPte（K&S）、泰瑞达、KLA 新加坡 36,616.56 11.60% Besi、ASM、STI 中国台湾 19,640.97 6.22% 鸿劲精密、GPTC、捷智 韩国 12,898.32 4.09% Hanmi、visionsemicon","Domestic brands, China RMB 567.4m (17.98%): Kingsemi, Jinhaitong, Huafeng, Changchuan, NAURA etc. Foreign brands: Japan RMB 1,338.6m (42.41%): Advantest, DISCO, TOWA, fasford; US RMB 367.0m (11.63%): Lam, K&S, Teradyne, KLA; Singapore RMB 366.2m (11.60%): Besi, ASM, STI; Taiwan RMB 196.4m (6.22%); Korea RMB 129.0m (4.09%): Hanmi, Vision Semicon. Total RMB 2,964.6m (93.92%).","PDF pp.89-90 (document pp.7-1-88 to 7-1-89), question 'equipment sources and suppliers'","A","foreign sum = 133,855.46+36,699.55+36,616.56+19,640.97+12,898.32 = 239,710.86 (RMB 10k) = RMB 2.397bn, matching the 75.95% in the risk factor; total = 296,455.48 / 0.9392 = 315,647","","S-108d21170f","通富微电子股份有限公司与国泰海通证券股份有限公司关于通富微电子股份有限公司申请向特定对象发行股票的审核问询函的回复","https://pdf.dfcfw.com/pdf/H2_AN202606011823126700_1.pdf","raw/sources/S-108d21170f","build/source_text/S-108d21170f-1ad5f35f3f-v3.txt","normalised","archived source (live capture)","性水平及量产工艺能力等方面持续提升。公司相
+关技术储备既能够支撑现有产品的持续迭代， 亦能够为未来根据市场需求导入新
+产品、新工艺提供基础。 
+序号 技术方向 技术储备情况 
+1 存储方向 
+公司持续围绕存储封装在高堆叠、 高密度、 高良率等方向开展技术
+储备和工艺优化，持续提升存储封测产品的性能与可靠性。例如，
+公司已掌握 3D NAND 多芯片堆叠技术、 3Ds 2/4H Strip Level 
+DRAM 技术、PoP 技术，具备 LPDDR 12DP 工程能力开发基础，
+在高层数存储堆叠封装领域形成了较为扎实的技术积累。 
+2 车载方向 
+公司持续围绕车载封装在高可靠性、 高一致性等方向开展技术储备
+和工艺优化， 例如具备大尺寸QFN/LQFP 车载芯片的技术能力， 主
+要应用于车载控制类芯片；开发具有轻薄特征的 TSSOP 技术，以
+应用于高边开关等车载产品；开发 FCBGA、FCCSP、FOWLP 基板
+类及圆片级车载品，以应用于微控制、智能座舱、毫米波雷达等车
+载产品； 采用高性能新型材料、 优化引线框架与基板结构设计及提
+升晶圆切割、装片、键合、塑封等关键工序能力，提升封装产品的
+质量与可靠性等。 
+3 晶圆级封装方向 
+公司持续围绕晶圆级封装在性能、 集成度、 良率等方向开展技术储
+备和工艺优化，针对市场更高阶晶圆、更薄型产品的需求，构建起
+多层次 Bumping/WLCSP 产品技术布局，持续推进 12 寸 Bumping
+晶圆背面金属化及先进节点晶圆 Bumping 封装技术量产应用， 并在
+8 寸/12 寸薄芯片 WLCSP 封装技术方面形成技术积累， 具体包括背
+面金属化、低应力 PI 材料工艺、关键工艺参数控制及超薄芯片封
+装等方面。 
+4 高性能计算与通信方向 
+公司持续围绕 FC 及 SiP 封装在制程、尺寸、集成度等方向开展工
+艺开发与平台建设，已覆盖 3nm FCCSP 、国产 GPU Lid FCCSP 、
+19× 19大尺寸 FCCSP、适应 FCBGA 高导热材料的开发、双面 SiP
+等技术方向，已形成较为完整的技术布局和较强的工程化能力。 
+5 其他关键领域 
+公司在其他关键封装方向（如功率、光通讯、2D+、Chiplet 等）持
+续进行技术开发与工艺优化， 例如储备技术包括高电压大电流的车
+载功率器件封装技术、光电合封技术（CPO）、5G 光链接封装技
+术、基于芯粒的高性能计算芯片高密度封装技术等。 
+综上， 公司具备较为完善的封测技术储备， 本次募投项目涉及的技术路线符
+合当前半导体行业技术发展趋势以及下游市场需求趋势，属于行业主流技术路径，
+预计达产后能够满足市场需求，被其他技术替代的风险较低。 
+（三）相关风险披露情况 
+发行人已在募集说明书“重大风险提示”、“第六节 与本次发行相关的风
+ 
+7-1-87 
+险因素”之“五、本次募投项目相关风险”中对相关风险予以补充披露，具体补
+充披露内容如下： 
+“（三）募集资金投资项目受行业周期波动和技术迭代的风险 
+半导体行业具有一定周期性波动特征，募投项目建设及达产过程中，如宏
+观经济、行业景气度、终端市场需求或同行业竞争格局发生不利变化，可能导
+致存储、汽车电子、高性能计算、通信等下游领域需求不及预期，从而对本次
+募投项目的产能消化、产品价格、毛利率及效益实现造成不利影响。与此同时，
+封测行业技术迭代虽总体呈渐进升级、并行发展的特征，但若未来先进封装技
+术路线加快演进、主要竞争对手在相关领域实现更快突破，或公司技术升级、
+工艺优化及客户导入进度不及预期，则募投项目达产后相关产品及技术可能存
+在无法及时满足市场需求的风险，进而影响募投项目预期收益的实现。” 
+（四）核查程序和核查意见 
+1、核查程序 
+保荐人、申报会计师主要履行了如下核查程序： 
+（1）查阅行业研究报告，历史行业数据，同行业可比公司历史经营情况； 
+（2）查阅行业技术相关资料，同行业可比公司公开资料中关于技术布局和
+储备的相"
+"Q7-A-088","cited by a handoff keep row; cited by a handoff proposal","Q7","vendor_mix / TONGFU / Tongfu's own list of foreign vs domestic suppliers for the same tool, by function: die attach/placement, bonder, plating, laser dicing, grinder, litho, handler, tester, AOI","Qualitative table: for each of 9 tool functions, foreign examples and domestic examples that 'can supply the same equipment'. Memory project (存储芯片封测产能提升项目) main equipment types: grinders (磨片机), die attach (装片机), laser dicing (激光切割机), bonders (键合机).","","","","","qualitative","2026-06-01","磨片机 DISCO、TSK 沈阳和研、苏州迈为、浙江晶盛、华海清科 ... 键合机 Kulicke and SoffaPte（K&S）、ASM、SHINKAWA 奥特维 ... 电镀机 LAM、Applied Materials 上海盛美","Grinders: foreign DISCO, TSK; domestic Shenyang Heyan, Maxwell, Zhejiang Jingsheng, Hwatsing. Bonders: foreign K&S, ASM, Shinkawa; domestic Autowell. Plating: foreign Lam, Applied Materials; domestic ACM Shanghai.","PDF pp.89-90 (7-1-88, 7-1-89)","A","","","S-108d21170f","通富微电 审核问询函的回复 (same document as A2-103)","https://pdf.dfcfw.com/pdf/H2_AN202606011823126700_1.pdf","raw/sources/S-108d21170f","build/source_text/S-108d21170f-1ad5f35f3f-v3.txt","normalised","archived source (live capture)",""
+"Q7-A-089","cited by a handoff keep row; cited by a handoff proposal","Q7","vendor_mix / TONGFU / Korean-brand share of Tongfu planned equipment (Hanmi, Vision Semicon), as an upper bound on Korean TC bonders","Tongfu's planned Korean-brand equipment (Hanmi, Vision Semicon) across the four 2026 projects: RMB 128.98m (4.09%) ~ US$18m. Bound: at most ~9-18 TC bonders if every Korean-brand yuan were a US$1-2m TCB. This caps Tongfu's PLANNED Korean purchases in these projects only (3-year build, all Tongfu sites); it is not a cap on Korean TCBs into China and not HBM-specific.","128.98","","128.98","128.98","RMB million (planned purchase value, Korean brands, all tool types)","2026-06-01","韩国 12,898.32 4.09% Hanmi、visionsemicon","Korea RMB 128.98m, 4.09%: Hanmi, Vision Semicon","PDF p.89","C","RMB 128.98m / 7.1-7.2 RMB per USD = about USD 18m; at USD 1-2m per TC bonder (A1-022, Nomad Semi) that is at most about 9-18 TC bonders if every Korean dollar were a TCB; Vision Semicon (vision/ placement tools) is in the same bucket so the real figure is lower","","S-108d21170f","通富微电 审核问询函的回复 (same document as A2-103)","https://pdf.dfcfw.com/pdf/H2_AN202606011823126700_1.pdf","raw/sources/S-108d21170f","build/source_text/S-108d21170f-1ad5f35f3f-v3.txt","exact","archived source (live capture)","、募投项目拟购置主要设备的类型、来源地及主要供应商情况，是否涉
+及关键设备依赖境外采购的情形；相关设备采购是否受到出口管制、贸易限制
+或其他贸易政策变化的影响，是否对募投项目建设产生不利影响。 
+（一）募投项目拟购置主要设备的类型、来源地及主要供应商情况，是否
+涉及关键设备依赖境外采购的情形 
+ 
+7-1-88 
+1、本次募投项目的主要设备类型 
+本次募投项目主要采购的设备类型如下： 
+序号 项目 主要采购设备类型 
+1 存储芯片封测产能提升项目 磨片机、装片机、激光切割机、键合机等 
+2 汽车等新兴应用领域封测产能提升项目 键合机、装片机、高端测试机、机械手等 
+3 晶圆级封测产能提升项目 电镀机、自动光学检测机、 曝光机、 装片机、测试机等 
+4 高性能计算及通信领域封测产能提升项目 贴片机、印刷机、激光切割机、测试机、自动光学检测机等 
+2、本次募投项目拟购置设备的来源地和供应商情况 
+本次募投项目首选设备的主要来源地和供应商情况如下： 
+单位：万元 
+项目 国家和地区 采购金额 比例 主要供应商 
+国产品牌 中国 56,744.62 17.98% 芯源微电子、金海通、北京华峰、长川科技、北方华创等 
+海外品牌 
+日本 133,855.46 42.41% 爱德万、DISCO、TOWA、fasfordtechnology 
+美国 36,699.55 11.63% LAM、KulickeandSoffaPte（K&S）、泰瑞达、KLA 
+新加坡 36,616.56 11.60% Besi、ASM、STI 
+中国台湾 19,640.97 6.22% 鸿劲精密、GPTC、捷智 
+韩国 12,898.32 4.09% Hanmi、visionsemicon 
+合计 296,455.48 93.92% - 
+（二）相关设备采购是否受到出口管制、贸易限制或其他贸易政策变化的
+影响，是否对募投项目建设产生不利影响 
+公司主营业务是集成电路封装和测试， 公司本次募投项目建设均采购常规封
+测设备， 不涉及先进晶圆制造领域， 本次募投项目拟采购设备当前不存在受到国
+际贸易限制政策影响的情形。 本次募投项目侧重于高端产品的封测产能提升， 公
+司出于设备可靠性和量产良率考虑，设备供应商包含外资厂商，以日本、美国、
+新加坡等地区的封装设备为主， 该情况亦符合半导体封测行业的实际情况。 针对
+所有核心设备， 发行人已储备多家来自不同地区的备选供应商， 有效分散了供应
+风险。 不存在依赖单一外资厂商的情形。 报告期内， 发行人采购设备的核心境外
+供应商均为全球半导体行业内的知名企业， 合作年限较长， 具备完善的供应链体
+ 
+7-1-89 
+系和稳定的产能供给能力。 此外， 发行人已逐步加大国内供应商的培育和合作力
+度， 部分核心设备的国内替代能力持续提升， 进一步降低了对境外供应商的依赖
+程度。 
+设备名称 境外可提供同类设备的供应商示例 国内可提供同类设备的供应商示例 
+装片机 Besi、ASM 鑫益邦 
+键合机 Kulicke and SoffaPte（K&S）、ASM、SHINKAWA 奥特维 
+电镀机 LAM、Applied Materials 上海盛美 
+激光切割
+机 DISCO、TSK 苏州德龙激光、 苏州迈为、 苏州海杰兴 
+磨片机 DISCO、TSK 沈阳和研、 苏州迈为、 浙江晶盛、 华海清科 
+曝光机 Canon 上海芯上微装、合"
+"Q7-B-066","cited by a handoff proposal","Q7","vendor_china_exposure / GLOBAL / inspection/metrology systems","sales to China as share of total revenue, calendar 2025, company-wide (not HBM-specific; no named Chinese HBM customer)","49","","49.0","","% of total revenue","CY2025","In 2025, our sales in the Asia Pacific region (mainly China, Taiwan and South Korea) accounted for approximately 91% of our total revenues with sales to China being 49% of our total revenues.","","Item 3.D","A","","","S-43abecd80a","Camtek Ltd, Form 20-F FY2025","https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm","raw/sources/S-43abecd80a","build/source_text/S-43abecd80a-974c4230c0-v3.txt","exact","research agent's saved excerpt","CAMTEK LTD - 1109138 - 2026 
+ 
+ Including non-deductible share-based compensation and FRT transaction expenses. 
+ Expected life for the periods presented was determined according to the simplified method. The Company determined that the simplified method is appropriate due to substantial changes in vesting periods of options granted which cause existing historical experience to be irrelevant to expectations for current grants. 
+ 0001109138 FY false Long-lived assets are comprised of property, plant and equipment, net, and intangible assets excluding goodwill 
+ includes systems at customer locations not yet sold, as of December 31, 2025 and 2024, in the amount of $12,305 and $12,447 respectively. 
+ 2030-09-30    2026-12-01 Including shipping and handling costs 
+ Other, net includes foreign currency income (expense) resulting from transactions not denominated in U.S. Dollars amounting to $(1,103), $37, and $(78) in 2025, 2024 and 2023, respectively. 
+ 
+ 
+ 
+ 
+ 0001109138 
+ 2024-01-01 
+ 2024-12-31 
+ 
+ 0001109138 
+ 2023-01-01 
+ 2023-12-31 
+ 
+ 0001109138 
+ 2025-01-01 
+ 2025-12-31 
+ 
+ 0001109138 
+ 2024-12-31 
+ 
+ 0001109138 
+ 2025-12-31 
+ 
+ 0001109138 srt:MinimumMember us-gaap:IsraelTaxAuthorityMember 
+ 2025-01-01 
+ 2025-12-31 
+ 
+ 0001109138 country:IL 
+ 2025-01-01"
+"Q7-B-114","cited by a handoff proposal","Q7","servicing / CN_ALL / US metrology/inspection vendor statement on servicing China advanced-DRAM facilities (KLA)","KLA statement on service restrictions at China advanced-DRAM facilities; China share of KLA revenue (products and services) FY2026/FY2025/FY2024","30 / 33 / 43","","","","% of revenue from China (products and services), FY2026 / FY2025 / FY2024","2026-06-30","In December 2024 and January 2025, Commerce again issued incremental 2024 BIS Rules and 2025 BIS Rules, adding even more companies to the U.S. Entity List and revising the definition of advanced DRAM, further restricting our ability to provide certain items and services to facilities in China producing advanced DRAM ICs.","","10-K Item 1A, export controls risk factor (p.~12)","A","","Q7-B-045;Q7-B-061","S-eca2e0a8d5","KLA Corporation Form 10-K for fiscal year ended June 30, 2026 (Risk factors, export controls)","https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm","raw/sources/S-eca2e0a8d5","","exact","research agent's saved excerpt",""
+"Q7-C-082","cited by a handoff keep row; cited by a handoff proposal","Q7","localisation_share / CN_ALL / wafer-fab equipment by category (Bernstein, as relayed): etch, deposition, CMP, clean, coat/develop, metrology/inspection, litho","Domestic share of China's wafer-fab equipment in 2025 by category (Bernstein via TMTPost; basis presumably value): etch ~31%, deposition ~27%, CMP ~39%, clean ~29%, coat/develop ~6%, metrology/inspection ~10%, litho <1%; overall 16% (2024) to 21% (2025); Goldman 2028 forecast 28%","10","6.0","10.0","39.0","% domestic share, metrology/inspection ~10% (low/high = coat-develop 6% to CMP 39% across categories)","2025","刻蚀约31%、薄膜沉积约27%、CMP约39%、清洗约29%，四类设备是国产厂商核心突破赛道；涂胶显影约 6%、量检测约 10%","etch about 31%, thin-film deposition about 27%, CMP about 39%, cleaning about 29%... coat/develop about 6%, metrology/inspection about 10%","section 国产化梯度","C","","","S-267df90207","三年翻倍的“超级周期”，国产半导体设备的机会在哪里？ (钛媒体 TMTPost)","https://www.tmtpost.com/8054054.html","raw/sources/S-267df90207","build/source_text/S-267df90207-42a53e1013-v3.txt","exact","archived source (live capture)","经过多年技术迭代，刻蚀、清洗、CMP、薄膜沉积设备已具备对标海外龙头的商用实力；需求端海外设备交付周期拉长至 12-18 个月，叠加多国出口管制收紧，国内晶圆厂为保障扩产进度，主动加快国产设备验证导入节奏。 多重因素共振之下，国产替代逻辑完成转变，从以往政策驱动转向真实市场驱动，国内厂商同步收获市场扩容与份额提升双重红利。 存储扩产，数百亿设备订单正在释放 长鑫科技和长江存储的扩产，是眼下国产设备商最直接的订单来源。 6月长鑫科技拿到科创板IPO注册批复，5月长江存储启动IPO辅导。据经济观察报报道，两家公司2026年合计扩产预期已从年初的10-12万片/月上调至15万片/月， 对应设备采购额数百亿元。 刻蚀与薄膜沉积两类设备约占DRAM产线设备投资的一半，恰好是北方华创和中微公司的核心阵地。 长鑫科技新一代工艺平台的国产设备占比有望超过四成，长江存储三期产线已突破50%。这个比例几年前难以想象。伯恩斯坦指出，2023-2024年进口数据中确有“提前囤货”因素，但2025年国产设备商的份额增长已是“真实的技术和商业突破”。 不过，国产设备的渗透并不均衡。 在刻蚀领域，北方华创和中微公司已稳居国内前两名；但光刻、涂胶显影、高端量检测等环节，国产化率仍不足10%，海外供应商依然占据绝对主导。 放眼全球，三星、SK 海力士、美光等存储大厂 2026-2028 年多条新产线陆续投产，将为设备行业带来长期稳定订单。 国产化梯度：刻蚀突破31%，光刻不足1% 理清市场规模与替代趋势后，不难发现国产设备突破节奏由技术壁垒高低决定，各环节国产化进度存在明显分层。 伯恩斯坦报告梳理出清晰梯队 ：刻蚀约31%、薄膜沉积约27%、CMP约39%、清洗约29%，四类设备是国产厂商核心突破赛道；涂胶显影约 6%、量检测约 10%，仍是行业亟待攻坚的短板；光刻设备国产化率不足 1%，高度依赖海外进口。 刻蚀、清洗、CMP 能够率先实现突围，背后存在统一行业规律。 刻蚀是国产化进度最快的赛道，中微介质刻蚀设备切入全球 5nm 先进产线，北方华创主导国内 ICP 刻蚀市场。 一方面赛道技术路径丰富，国内厂商可差异化创新规避专利壁垒；另一方面存储产线刻蚀设备用量高，NAND 产线设备价值占比 25%、DRAM 达 20%，充足市场空间持续支撑产品迭代。 薄膜沉积国产化率约 27%，赛道整体市场空间广阔，技术路线覆盖 PVD、ALD、EPI 等多个品类。 国内厂商大多从单一工艺切入，逐步向平台化发展，拓荆科技 2026 年一季度营收同比增长 57%，2025 年末在手订单 110 亿元；北方华创薄膜沉积业务年收入突破百亿元。 CMP 与清洗设备门槛相对温和，细分赛道机会充足。 华海清科是国内唯一实现 12 英寸 CMP 商用化的企业，订单饱满、产能紧张，这也是企业敲定 37.95 亿元上海新建基地定增的核心原因；盛美上海跻身全球清洗设备行业第四。 涂胶显影、量检测突破缓慢，根源在于设备与晶圆工艺深度绑定，客户更换供应商需要数年周期验证。 东京电子垄断全球 87% 涂胶显影市场，量检测赛道由科磊主导，本土厂商短期难以实现大规模替代。 整体来看，国产设备突破遵循技术壁垒由低到高的客观节奏，行业很难一步完成全链条替代， 判断赛道价值的核心在于技术壁垒何时能够实现跨越。 三重推力：国产替代为何恰在此时加速？ 多重因素叠加，共同推动当前国产替代节奏明显提速。 据经济观察报援引国金证券分析师的观点，当前是三重需求的叠加： "

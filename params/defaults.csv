@@ -1,0 +1,25 @@
+param,block,value_low,value_central,value_high,unit,placeholder,ledger_id,note
+default.group.headroom,defaults,,1.1,,ratio,y,,"Fallback only: every current group and part has its own row, so this is not varied."
+default.group.kappa0,defaults,,1,,tool-passes/unit,y,,Normalized.
+default.group.beta,defaults,,0.5,,-,y,,"Fallback only: every current group and part has its own row, so this is not varied."
+default.group.M0_rel,defaults,,1,,ratio,y,,"Fallback only: every current group and part has its own row, so this is not varied."
+default.group.A_ramp_q,defaults,,4,,quarters,y,,
+default.group.A_scale,defaults,,1,,multiplier,y,,
+default.group.tau_D_rel,defaults,,0.5,,ratio,y,,"Fallback only: every current group and part has its own row, so this is not varied."
+default.group.qual_lag_q,defaults,,4,,quarters,y,,"Fallback only: every current group and part has its own row, so this is not varied."
+default.part.n,defaults,,1,,parts/tool,y,,
+default.part.k,defaults,,2,,-,y,,"Fallback only: every current group and part has its own row, so this is not varied."
+default.part.r,defaults,,0,,share,y,,"Fallback only: every current group and part has its own row, so this is not varied."
+default.part.omega_q,defaults,,2,,quarters,y,,
+default.part.pi,defaults,,1,,share,y,,"Fallback only: every current group and part has its own row, so this is not varied."
+default.part.cover_scale,defaults,,1,,multiplier,y,,
+default.part.dom_share0,defaults,,0,,share,y,,
+default.part.dom_share_end,defaults,,0,,share,y,,"Fallback only: every current group and part has its own row, so this is not varied."
+default.part.dom_start_yr,defaults,,2028,,year,y,,
+default.part.dom_end_yr,defaults,,2031,,year,y,,
+default.part.r_keep,defaults,,0.5,,share,y,,"Share of repair capability that survives a full cut on this part's lever. Used only with repair_mode: cut_dependent. Fallback, not varied."
+default.group.service_loss,defaults,,0.15,,share of throughput,y,,"Long-run throughput loss of Western tools without OEM service, for groups without their own row. Used only with service_mode: decay. No data: every natural experiment is a partial cut (P1 memo)."
+default.group.service_tau_q,defaults,,8,,quarters,y,,Time constant of the fade. Used only with service_mode: decay. No data.
+default.group.service_recover,defaults,0,0.5,1,share,y,,"Used only with model.service_shape: recover, by every group (one draw: in-house service is a shared capability). Share of the service loss that comes back as in-house and third-party service is learned; 0 is the plateau. service_loss is then the loss the fade heads for before any learning, and the long-run loss is service_loss x (1 - this). Not the same as alpha_tool (new domestic tools for lost imports, which do not fade) or r_keep (part repair kept, constant). No basis for a number: YMTC (2023 plan cut about 10%, 98% utilisation by 2026Q1) and SMIC (2025 maintenance incident, about 5% of revenue for two quarters, then recovered) point near 1 for US etch and deposition tools while TEL service and grey-market parts continued; nothing for a cut by every vendor or for scanners. Full range."
+default.group.service_learn_q,defaults,2,8,20,quarters,y,,"Used only with model.service_shape: recover. Time constant of that recovery, counted from the start of the cut. Low end: SMIC guided recovery two quarters after its 2025 incident; YMTC was back to plan in about 4-8 quarters. High end as service_tau_q. Placeholder."
+default.group.covered_share,defaults,0.3,0.8,1,share of fleet,y,,"Used only with model.service_scope: facility or facility_named, by every group without its own row (one draw: etch and the five HBM groups). Share of a group's Western tools at facilities the bill's servicing rule reaches (H.R. 8170 IH sec. 3(c)(3)(B) covered facilities; substitute sec. 3(f)(3)(B) key facilities; SA 6691 sec. 6040(c)(2)(A)(ii)(II)); the rest keeps OEM service and repair. 1 is the fleet-wide cut. The fleets are Chinese-owned fabs (CTS), so the exempt foreign-owned fabs are already outside them. High end 1 is what the texts give for the tools that make AI chips: an advanced-node fab that is Chinese-owned is covered by definition in every text, as are SMIC, YMTC and CXMT. Below 1 stands for tools at unlisted or mature-node fabs (Hua Hong and Huawei are not named in the substitute) and for the listing lag of about two years (House Select Committee, Oct 2025). No count of etch or deposition tools by fab exists; low end is a wide placeholder."

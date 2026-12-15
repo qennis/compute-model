@@ -1,0 +1,139 @@
+# Each counsel question's readings (research/Q8/questions_for_counsel.md, Q1-Q12) as model settings, for the value of information by
+# counsel question (docs/prompts/TOY_MODEL_PHASE8B_Q8.md 6.4; model.p8bout.counsel, step p8bcounsel, counsel_readings8b.csv).
+#
+# A reading is the settings its rows of docs/phase8b/COUNSEL_MAP.csv point to (`source`: the map's data rows, numbered from 1 after
+# the header):
+#   set:  model switches (model.<key>: value), on top of the question's `base`;
+#   hold: tagged parameters held at the end of their range the reading points to (low | central | high: the row's own value in the
+#         canonical parameter table), the other parameters drawn as in the canonical run, on the same draws.
+# `base`: model switches both readings share, where the parameters a question moves are read only under another setting than the
+# default (e.g. an ally's own-law reach is read only under C-A); empty means the canonical default (C-B-fast for every ally).
+# `unread`: what the question moves that the model does not read at the base setting (said, not run).
+# Readings, not weights: no reading is drawn and no row averages over them. Where a question's readings choose among certification
+# scenarios (Q1, Q2, Q9, Q11), the setting is the scenario the reading makes lawful and the other does not (which limb is filed stays
+# the executive's choice, reported side by side in the headline tables).
+questions:
+  Q1:
+    title: '"Same practical effect" in 3(c)(2)(A)(i)-(ii)'
+    base: {}
+    readings:
+    - {reading: broad equivalence, source: [1], set: {cert_scenario: C-A}}
+    - {reading: strict, source: [2], set: {cert_scenario: C-B-fast}}
+    unread: >-
+      Q8-LC-05 (no value: the reading decides which scenarios are lawful); cert.modify_relief (read by C-B-partial only; row 39).
+  Q2:
+    title: '"All semiconductor manufacturing equipment" in (A)(i)'
+    base: {}
+    readings:
+    - {reading: structural (covered SME), source: [5], set: {cert_scenario: C-A}}
+    - {reading: literal (all SME), source: [4], set: {cert_scenario: C-B-fast}}
+    unread: >-
+      (A) is attainable on the structural reading only if Q1's broad reading also holds: the same two settings as Q1.
+  Q3:
+    title: The existing-fab carve-out in 3(g)(7)
+    base: {}
+    readings:
+    - {reading: exports only (strict), source: [6, 40], hold: {reach.us.us_firm: high}}
+    - {reading: carve-out read loosely (covers servicing), source: [7, 40], hold: {reach.us.us_firm: low}}
+    unread: >-
+      The grandfathered foreign-owned fabs' own reach cells (no weight: the model's fleets are the Chinese-owned fleet); the relief rows
+      (row 8: no value moves on either reading).
+  Q4:
+    title: The distributive 'or' in 3(g)(7); 'specified items'
+    base: {}
+    readings:
+    - {reading: distributive (each act licensed), source: [9, 11, 41],
+       hold: {reach.us.us_firm: high, reach.us.us_firm_nonus: high, fold.relief_service.S4281: low, concession.relief_service.S4281: low}}
+    - {reading: disjunctive (any one act suffices), source: [10, 11, 41],
+       hold: {reach.us.us_firm: low, reach.us.us_firm_nonus: low, fold.relief_service.S4281: high, concession.relief_service.S4281: high}}
+    unread: >-
+      reach.us.a5_us, .third_party and .remote are tagged Q5 (or none), not Q4: left as drawn. The concession rows act only in the
+      concession scenarios, not in the S. 4281 pair.
+  Q5:
+    title: Who must hold the servicing licence (Readings A / B / C)
+    base: {}
+    readings:
+    - {reading: A or C (a licence binding any servicer), source: [12, 14, 42],
+       hold: {reach.us.a5_us: high, reach.us.us_firm_nonus: high, reach.us.third_party: high, reach.cb.us_firm: high, reach.cb.a5_us: high,
+              reach.cb.ally_home: high, reach.cb.ally_china_sub: high, reach.cb.third_party: high}}
+    - {reading: B (foreign persons reached only through items), source: [13, 15, 42],
+       hold: {reach.us.a5_us: low, reach.us.us_firm_nonus: low, reach.us.third_party: low, reach.cb.us_firm: low, reach.cb.a5_us: low,
+              reach.cb.ally_home: low, reach.cb.ally_china_sub: low, reach.cb.third_party: low}}
+    unread: >-
+      model.bis_response (rows 14, 15: R-direct with A or C, R-component with B) maps the 3(c)(3) cells' draws onto the same ends the
+      held cells take, so it adds nothing here. ally.imposed_extra.KR and .SG (row 43) are read only under model.kr_sg_imposed jp_copy.
+  Q6:
+    title: The APA and ECRA sec. 1762 for S. 4281
+    base: {}
+    readings:
+    - {reading: rules exempt (1762 functions) or 553(a)(1) / good cause used, source: [16],
+       hold: {t.apa_overlay: low, fold.relief_goods.S4281: high, concession.relief_goods.S4281: high}}
+    - {reading: APA applies (no exemption used; review available), source: [17, 19],
+       hold: {t.apa_overlay: high, fold.relief_goods.S4281: low, concession.relief_goods.S4281: low}}
+    unread: >-
+      t.us_rule and t.cert are read by no scenario; lowering the timing highs under 706(1) review (row 18) is "a case for lowering the
+      highs, not made before counsel answers": not set. surge.window_q is read only under model.surge (off by default).
+  Q7:
+    title: 3(c)(3) has no date (an implied reasonable time?)
+    base: {}
+    readings:
+    - {reading: implied reasonable time tied to the certification, source: [20, 22, 23, 44],
+       set: {cert_scenario: C-B-fast}, hold: {fold.cert_extra_q.S4281: low}}
+    - {reading: no enforceable date, source: [21, 22, 44], set: {cert_scenario: C-B-slow}, hold: {fold.cert_extra_q.S4281: high}}
+    unread: >-
+      t.allied_rule itself is read by C-B-partial only; its two readings' parts are cert.rule_q.fast and .slow, which C-B-fast and
+      C-B-slow read. fold.cert_extra_q (the single row) is not read under model.fold_ceiling text.
+  Q8:
+    title: '"Also subject to the jurisdiction of the allied supplier country" in 3(c)(3)(B)'
+    base: {}
+    readings:
+    - {reading: J1 (items within the ally's export-control reach), source: [24, 45],
+       hold: {reach.cb.us_firm: low, reach.cb.a5_us: low, reach.cb.ally_home: low, reach.cb.ally_china_sub: low, reach.cb.third_party: low,
+              reach.cb.remote: low}}
+    - {reading: J2 (ally-origin items wherever located), source: [25, 45],
+       hold: {reach.cb.us_firm: high, reach.cb.a5_us: high, reach.cb.ally_home: high, reach.cb.ally_china_sub: high, reach.cb.third_party: high,
+              reach.cb.remote: high}}
+    unread: >-
+      ally.imposed_extra.KR and .SG (row 43) are read only under model.kr_sg_imposed jp_copy.
+  Q9:
+    title: 3(c)(2)(B)(i), the partial adopter
+    base: {}
+    readings:
+    - {reading: a country with one set of controls but not the other qualifies, source: [26, 46],
+       set: {cert_scenario: {NL: C-B-partial, JP: C-B-fast, rest: as_NL}}}
+    - {reading: does not qualify, source: [27, 46], set: {cert_scenario: {NL: C-none, JP: C-B-fast, rest: as_NL}}}
+    unread: >-
+      On "does not qualify" a partial adopter's lawful routes are C-A (only with Q1's broad reading) or nothing filed; the setting is
+      C-none (C-A is Q1's). The partial adopter is the Netherlands (model_handoff.md: "a partial-Dutch world"); KR and SG follow NL.
+      cert.modify_q and cert.modify_relief are drawn as in the canonical run under C-B-partial.
+  Q10:
+    title: 'Dutch law: on-site servicing without new legislation; Sanctiewet 1977 Art 2(1)'
+    base: {cert_scenario: {NL: C-A, JP: C-B-fast, rest: C-B-fast}}
+    readings:
+    - {reading: the Minister can license on-site maintenance without an Act, source: [28, 31],
+       hold: {NL.service_reach_if_NL_adopts_denial: high, ally.cert_q: low}}
+    - {reading: an Act of Parliament is needed, source: [29, 30], hold: {NL.service_reach_if_NL_adopts_denial: central, ally.cert_q: high}}
+    unread: >-
+      The Dutch split and the Dutch measure's timing are read only where the Netherlands' own law applies (C-A): at the default (C-B-fast)
+      the question moves nothing. t.NL_measure is not read: its counterpart is ally.cert_q (block CERT's readings, section 4), held here
+      (the row is shared with Japan, which is on C-B-fast in this base and does not read it; KR and SG on C-B-fast too).
+  Q11:
+    title: 'Dutch / EU law: a facility end-user control on non-listed goods'
+    base: {}
+    readings:
+    - {reading: yes (Art 9(1) public security suffices), source: [32], set: {cert_scenario: {NL: C-A, JP: C-B-fast, rest: C-B-fast}}}
+    - {reading: no (proportionality or EU competence bars it), source: [33], set: {cert_scenario: C-B-fast}}
+    unread: >-
+      "yes" makes C-A available for the Netherlands only with Q1's broad reading. t.NL_measure (row 33: the high end) is read by
+      nothing; its counterpart ally.cert_q is Q10's.
+  Q12:
+    title: 'Japanese law: FEFTA Art 25(6) residents only; Art 48(3) without the Art 10(1) limb'
+    base: {cert_scenario: {NL: C-B-fast, JP: C-A, rest: C-B-fast}}
+    readings:
+    - {reading: non-resident servicing reachable; Cabinet Order route, source: [34, 36, 38],
+       hold: {JP.service_reach_if_JP_acts: high, ally.cert_q: low}}
+    - {reading: residents only; Art 10(1) limb needed, source: [35, 37], hold: {JP.service_reach_if_JP_acts: low, ally.cert_q: high}}
+    unread: >-
+      The Japanese split and measure timing are read only where Japan's own law applies (C-A): at the default the question moves nothing.
+      Its two sub-questions (servicing reach, the end-user route) are taken together, each reading at the end that shortens or
+      lengthens the delay alike. t.JP_measure is not read: its counterpart is ally.cert_q (shared with the Netherlands, on C-B-fast here).

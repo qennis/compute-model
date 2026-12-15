@@ -1,0 +1,4 @@
+param_id,before,after,status,why
+svc.scanner_q1.floor,0|0|0.6,0|0|0.6,applied,re-base (keep range) + flag
+svc.severity.scanner,0|1|3.3,0|1|3.3,applied,keep
+svc.scanner_q1.*.drift_q (22 rows),,,not applied: no such parameter,

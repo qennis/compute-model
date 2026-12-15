@@ -1,0 +1,48 @@
+from_subsystem,to_subsystem,relation,mechanism,claim_ids,grade
+fab metrology (YieldStar/scatterometer),software and calibration: stability loop,supplies,Reads monitor-wafer overlay/focus/CD that the loop corrects on,W1-113;W1-149;W1-183,A
+fab metrology (overlay/CD-SEM),"fab APC (product overlay, R2R)",supplies,Product overlay measurements fed back per lot/wafer group,W1-155;W1-227;W1-228;W1-250,A
+external: reference wafers (fab-made monitor wafers),software and calibration: stability loop,references,Baseline defined by the fab reference layer on monitor wafers; IBM/Samsung/TSMC made their own,W1-180;W1-191;W1-214,A
+external: special monitor reticle,software and calibration: stability loop,supplies,Reticle with scatterometry marks used to expose monitor wafers,W1-113,A
+ASML software: BaseLiner server / GridMapper,software and calibration: stability loop,supplies,OEM software computing loop corrections; licence status unknown,W1-191;W1-192,A
+external: OEM reference substrates (primary; machine-matched calibration wafers + error files),software and calibration: set-up calibration,references,Set-up and grid calibration need specially manufactured / machine-matched wafers,W1-082;W1-130;W1-213,A
+external: primary reference substrate,external: secondary reference substrates,references,Secondaries characterised from a primary; holder of primaries not found,W1-211,A
+software and calibration: set-up calibration,software and calibration: stability loop,gates,Loop reset after any interruption only after reference-wafer calibration is redone,W1-212;W1-130,A
+fab SPC limit on monitor wafers,software and calibration: set-up calibration,triggers,"Tool allowed to drift until SPC limit violated, then base calibration (condition-based)",W1-187,A
+software and calibration: stability loop,wafer stage: grid and encoders,corrects,Daily-weekly reset of grid/overlay fingerprint drift,W1-084;W1-120;W1-123;W1-154,A
+software and calibration: stability loop,reticle stage,corrects,Reticle slip and SUSD fingerprint corrected by stability module,W1-137,A
+software and calibration: stability loop,projection lens: ageing and manipulators,corrects,"Field fingerprint / focus drift from lens corrected by loop (overlay, focus)",W1-154;W1-169,A
+software and calibration: stability loop,level sensor,corrects,Focus baseline maintained by monitor-wafer loop,W1-169;W1-176,A
+alignment sensor,software and calibration: stability loop,supplies,Alignment/reticle-align reproducibility is the loop's noise floor,W1-160;W1-121;W1-161,A
+alignment sensor,wafer stage: grid and encoders,corrects,Grid calibration from measured alignment marks,W1-213;W1-223,A
+wafer stage: grid and encoders,alignment sensor,references,Mark positions are measured in encoder coordinates,W1-138;W1-158,C
+alignment sensor,wafer stage: grid and encoders,corrects (partial),Wafer alignment only partly corrects ~5 nm grid jumps at table recovery,W1-129,A
+wafer stage: wafer table and burls,software and calibration: set-up calibration,requires,"Table swap -> clamping-grid recalibration and up to +160 h to re-baseline control loops, with machine-matched wafers",W1-127;W1-213,A
+wafer stage: wafer table and burls,level sensor / focus,degrades,Burl wear and DLC corrosion -> edge focus and WLG drift,W1-134;W1-171;W1-194,A
+PARIS/ILIAS/TIS sensors on wafer stage,projection lens: heating,supplies,In-situ aberration data for lens-heating feed-forward model,W1-069;W1-075;W1-111,A
+PARIS/ILIAS/TIS sensors on wafer stage,projection lens: ageing and manipulators,supplies,Aberration measurement for daily Zernike drift and manipulator setting,W1-054;W1-075;W1-173,C
+PARIS/TIS sensors on wafer stage,reticle stage,supplies,Wafer-by-wafer reticle deformation measurement for RHC2,W1-177,A
+projection lens: ageing and manipulators,projection lens: heating; projection lens: ageing,corrects,Manipulators correct aberrations within limited range,W1-070;W1-076;W1-078;W1-105,A
+projection lens: contamination (WELLE),projection lens: ageing and manipulators,drives,WELLE degradation is the dominant Zernike-drift driver; drift grows after WELLE repair,W1-173;W1-174,C
+projection lens: contamination (WELLE),software and calibration: set-up calibration,requires,WELLE repair is a major interruption followed by lens set-up (inference from W1-174 'set-up actions' and W1-130),W1-130;W1-174,C
+immersion hood and water,projection lens: heating,references,Water temperature aberration handled in the lens loop; modules <10 mK,W1-096;W1-109,A
+immersion hood and water (coating degradation),level sensor,degrades,Hydrophilic coatings -> droplets -> focus misreads,W1-091;W1-094,A
+immersion hood and water (droplets),wafer stage: grid and encoders,degrades,Immersion droplets on grid plates cause grid errors,W1-143,A
+wafer stage: clamp ancillaries (CTC wafers),immersion hood and water,degrades,CTC particle build-up contaminates immersion unit; fab swaps every 4 days,W1-230,A
+"wafer stage: clamp ancillaries (E-pins, edge vacuum)",level sensor / overlay,degrades,E-pin build-up -> local defocus; edge vacuum -> clamping overlay,W1-229;W1-232,A
+light source: energy monitor,illumination and dose,supplies,Per-pulse energy feeds scanner dose loop; scanner re-fits laser V-E model,W1-019;W1-028,A
+light source: chamber,illumination and dose,supplies,Dropouts become dose errors; end of life on dose-error rate,W1-006;W1-028,A
+light source: line narrowing and bandwidth metrology,yield: CD/DOF,supplies,"E95 bandwidth sets CD (~3 nm/100 fm, simulated) and DOF",W1-012;W1-013,A
+wafer-level spot sensor,illumination and dose (energy sensor),references,In-tool energy sensor re-referenced to spot sensor at regular intervals,W1-018,C
+external: OEM external spectrometer (factory),light source: line narrowing and bandwidth metrology,references,Meter coefficients set against external high-resolution spectrometer; etalon degrades in service,W1-025;W1-026;W1-056;W1-241,A
+external: NIST-traceable commercial power meter,light source: energy monitor,references,Yearly PDM calibration (2003 design),W1-055,C
+external: Cymer OnLine/OnPulse and Gigaphoton remote data,light source (monitoring and service),supplies,"Vendor fleet data, fault library and predicted replacement",W1-008;W1-034;W1-048;W2-110;W4-025,A
+external: Cymer/Gigaphoton refurbishment centres,light source: chamber,supplies,Chamber overhaul by core return,W1-050;W4-020,A
+external: Zeiss SMT (sole optics source),projection lens: contamination; ageing,supplies,"Lens elements, rework and repair; made only in Oberkochen/Wetzlar",W1-088;W1-114,A
+"external: ASML remote support (BRES, AR) and CustomerNet",software and calibration: remote diagnostics,supplies,Remote log/diagnostic access; ASML-specific software tools and documentation,W2-043;W2-044;W2-087;W1-101,A
+external: ASML maintenance manuals (IRM/MRM/PMM),whole tool PM,references,Optics warranty conditional on manuals (PAS); manuals not public,W1-197,A
+software and calibration: in-tool scheduler,in-tool recurring calibrations,runs,Scheduler starts calibrations on time intervals in idle time,W1-215;W1-218,C
+skipped/postponed PM,fab APC,shifts correction burden to,Under heavy WIP PM is skipped; APC absorbs drift,W1-184,A
+external: ASML China field staff (local),all class-(c) tasks,supplies,"800+ CSEs, 95% of problems resolved locally (journalist)",W2-117,C
+external: third-party Cymer service (JSGMT/Jiangsu Fengyue),light source: chamber; energy monitor,supplies (claimed),"Chamber/optics refurbishment, power calibration, pressure-sensor calibration",W1-242;W1-243;W2-187,C
+external: secondary-market modules + third-party engineers (FT),wafer stage; projection lens; alignment sensor,supplies,"NXT:1980i upgraded with bought-in stages, lenses, alignment sensors; who calibrated, against what, unknown",W4-031,C
+external: ASML software releases / SNEP,software and calibration: licences and updates,supplies,Only OEM upgrade path; upgrades change calibration state,W4-030;W2-124;W1-086,A

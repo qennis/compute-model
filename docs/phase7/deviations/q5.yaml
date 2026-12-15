@@ -1,0 +1,55 @@
+# Phase 7, block Q5 (research/Q5/model_handoff.md; TOY_MODEL_PHASE7.md B.2): the structural changes, in the fields of
+# analysis_plan/deviations.yaml, for the main session to merge there. Every change reads its rows through model.core.derived, which
+# china.simulate, west.simulate and phase2.series call, so each row has one value for every reader in every scenario of both blocks.
+- id: P7-Q5-01
+  type: new
+  date: '2026-10-16'
+  change: >-
+    Fold timing as a mixture. fold.q, the quarters from the cut to an executive concession (the US fold), is fold.q_fast (Tri(0.15, 0.4,
+    0.75), the record's dated folds) where a new draw, fold.q_fast_u (uniform 0-1), is below the weight of the fast mode for the text of
+    the bill the scenarios are written for, fold.q_fast_share.<bill_text> (S. 4281 and H.R. 8170 0.5, SA 6691 0.6, the House substitute
+    0.7; a new model setting bill_text, S4281 for the M family), and fold.q_slow (Tri(0.75, 1.5, 4), a statute's slow mode) where it is
+    not; before, fold.q was one range, 0.25 / 0.5 / 2. Both modes are drawn triangular (stochastic.triangular); the draw and both modes
+    join the copula group fold as down, as fold.q is, so heavier retaliation means more fast folds. The China block's concession, the
+    West's end of retaliation and the allies' easing dates (fold.q plus a lag) read the same value.
+  reason: >-
+    TOY_MODEL_PHASE7.md B.2 (Q5: fold timing from the censoring-aware survival curve), adopted under Quinn's decision 10. The handoff's
+    Kaplan-Meier analysis of dated, verified episodes finds no slow folds in the record, only non-folds (every US fold came within 122
+    days), so censoring moves fold.prob, not the timing; it adds a slow mode for licence-practice drift and rule rewrites under a statute,
+    which the record never observed, weighted by how much fast relief each text allows lawfully. It prefers the mixture to its own
+    single-triangle fallback (0.2 / 0.45 / 3), which over-slows the record mode.
+  results_seen_first: 'no'
+  flag_or_variant: '`fold_timing: mixture` (default; reads `bill_text`); variant `fold_timing_single` (the rule before); `fold_phase6` puts back P7-Q5-01 and -02 together'
+  evidence: 'Q5-P03 to Q5-P09 and Q5-P48; research/Q5/model_handoff.md, section "US fold (`fold.*`)" (the fold.q row) and "Notes for implementation" 1; research/Q5/timing_survival.md'
+- id: P7-Q5-02
+  type: new
+  date: '2026-10-16'
+  change: >-
+    Fold depth capped by the legal ceiling per text. fold.relief_goods, fold.relief_service and concession.relief_goods are the rows of
+    the text the scenarios are written for, <row>.<bill_text> (the handoff's depths, capped by research/Q5/legal_ceiling.csv), and so are
+    fold.cert_extra_q and concession.relief_service where the text has a row (S. 4281 and the House substitute) and fold.prob where it
+    has one (the House substitute; S. 4281's is fold.prob itself, which also stands for H.R. 8170 and SA 6691). Under S. 4281 the goods
+    relief of a fold is 0.05 / 0.25 / 0.7 and the servicing relief 0.05 / 0.2 / 0.8, against 0.2 / 0.6 / 1.0 for both before; a
+    concession's relief is 0 / 0.25 / 0.7 and 0 / 0.2 / 0.8, against 0 / 0.3 / 1. The fold's text rows join the copula group fold as up,
+    as the single rows they stand for (the concession rows are in no group, as theirs). Each text row has its own random stream, so
+    fold.cert_extra_q.S4281, with the single row's values, is a new draw. The single rows keep their values and are read under the variant.
+  reason: >-
+    TOY_MODEL_PHASE7.md B.2 (Q5: fold depth capped by the legal ceiling per text), adopted under Quinn's decision 10. The handoff takes
+    R2's legal ceiling as a hard cap per text, not weighted against anything; below it the record's depths set the central; the old high
+    of 1.0 needs new legislation in every text, and the single row "is closest to nothing in the texts" (Notes for implementation 2).
+  results_seen_first: 'no'
+  flag_or_variant: '`fold_ceiling: text` (default; reads `bill_text`); variant `fold_uncapped` (the rule before); `fold_phase6` puts back P7-Q5-01 and -02 together'
+  evidence: 'Q5-P02, Q5-P10 to Q5-P19, Q5-P21 to Q5-P23, Q5-P36 to Q5-P43; research/Q5/model_handoff.md, sections "US fold (`fold.*`)" and "Concession variants (`concession.*`)", and "Notes for implementation" 2; research/Q5/legal_ceiling.csv'
+- id: P7-Q5-03
+  type: new
+  date: '2026-10-16'
+  change: >-
+    A variant for the joint Dutch-US fold: under nl_joint sensitivity, allyfold.NL.solo_prob_fold (P(the Netherlands eases alone | the US
+    folds), 0.2 / 0.55 / 0.9) is read as allyfold.NL.solo_prob_fold.sens, 0.15 / 0.45 / 0.85. Not a default change: the default
+    (as_drawn) keeps Quinn's decision 4.
+  reason: >-
+    TOY_MODEL_PHASE7.md B.2 (Q5: joint Dutch-US fold probabilities). The handoff keeps the joint structure as Quinn's decision 4 and
+    suggests this sensitivity because the structure rests on one case (Nexperia, a ministerial order rather than an SME control).
+  results_seen_first: 'no'
+  flag_or_variant: '`nl_joint: as_drawn` (default, unchanged); variant `nl_joint_sensitivity`'
+  evidence: 'Q5-P31 (its alternative, the suggested sensitivity); research/Q5/model_handoff.md, section "The joint Dutch–US structure"'

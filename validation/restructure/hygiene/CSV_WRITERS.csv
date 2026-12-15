@@ -1,0 +1,49 @@
+writer,mode,target,lineterminator_at_c1f7a5e0,lineterminator_now,target_line_ends_now,action,reason
+pipeline/audit/inventory.py:168,w,docs/audit/inventory_files.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/audit/inventory.py:189,w,docs/audit/inventory_runs.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/audit/recover_scratchpad.py:137,w,archive/recovered_scratchpad/MANIFEST.csv,default (CRLF),default (CRLF),not in this checkout or not a fixed path,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/corpus/browser_ingest.py:84,w,raw/manifests/transcripts_browser.csv (via tmp),LF,LF,LF,none,already LF
+pipeline/corpus/cn.py:881,w,raw/manifests/filings_cn.csv (via tmp),default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/corpus/cn_coverage.py:223,w,docs/corpus/coverage_cn.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/corpus/cn_net.py:251,a,raw/manifests/filings_cn.csv and the cn state logs,default (CRLF),default (CRLF),CRLF,"listed, not changed","appends CRLF to a file whose every writer writes CRLF, so the file stays uniform; not an evidence table"
+pipeline/corpus/cn_text.py:139,a,build/corpus_text/cn/_extract_log.csv,default (CRLF),default (CRLF),not in this checkout or not a fixed path,"listed, not changed","appends CRLF to a file whose every writer writes CRLF, so the file stays uniform; not an evidence table"
+pipeline/corpus/derived_text.py:107,w,raw/manifests/derived_text.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/corpus/papers.py:262,w,raw/manifests/papers.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/corpus/theses.py:192,w,raw/manifests/theses.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/corpus/transcribe.py:160,w,raw/manifests/transcripts_audio.csv (via tmp),LF,LF,LF,none,already LF
+pipeline/corpus/west.py:110,w,raw/manifests/filings_west.csv (via tmp),default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/corpus/west_common.py:134,a,raw/manifests/filings_west.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed","appends CRLF to a file whose every writer writes CRLF, so the file stays uniform; not an evidence table"
+pipeline/corpus/west_common.py:154,a,docs/corpus/failures_west.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed","appends CRLF to a file whose every writer writes CRLF, so the file stays uniform; not an evidence table"
+pipeline/corpus/west_coverage.py:267,w,docs/corpus/coverage_west.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/corpus/west_ub.py:1236,w,raw/manifests/filings_west.csv (via tmp),default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/corpus/west_ub.py:295,w,raw/manifests/filings_west.csv (via tmp),default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/corpus/west_ub.py:557,w,docs/data_requests/transcripts_to_pull_west.csv,LF,LF,LF,none,already LF
+pipeline/derivations/generate.py:80,buffer,in-memory,LF,LF,,none,already LF
+pipeline/derivations/generate.py:94,buffer,in-memory,LF,LF,,none,already LF
+pipeline/derivations/history.py:52,w,evidence/tables/parameter_history.csv,default (CRLF),LF,LF,fixed: lineterminator='\n' added (D-RS-HYG-01 1(b)),writes an evidence table
+pipeline/evidence/ingest.py:342,a,evidence/tables/sources.csv,default (CRLF),LF,LF,fixed: lineterminator='\n' added (D-RS-HYG-01 1(b)),writes an evidence table
+pipeline/evidence/ingest.py:344,a,evidence/tables/evidence.csv,default (CRLF),LF,LF,fixed: lineterminator='\n' added (D-RS-HYG-01 1(b)),writes an evidence table
+pipeline/evidence/proposals.py:131,w,evidence/proposals/<block>_claims.csv,default (CRLF),default (CRLF),not in this checkout or not a fixed path,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/evidence/research_lists.py:1157,w,evidence/tables/open_questions.csv,default (CRLF),LF,LF,fixed: lineterminator='\n' added (D-RS-HYG-01 1(b)),writes an evidence table
+pipeline/evidence/research_lists.py:1161,w,evidence/tables/interview_targets.csv,default (CRLF),LF,LF,fixed: lineterminator='\n' added (D-RS-HYG-01 1(b)),writes an evidence table
+pipeline/evidence/verify.py:939,a,evidence/tables/verification_results.csv,default (CRLF),LF,LF,"fixed: lineterminator='\n' added (D-RS-EOL-01b; missed by D-RS-HYG-01, Fable FB-EOL-01)",writes an evidence table
+pipeline/raw/backup.py:194,w,backup part MANIFEST (outside the repo),default (CRLF),default (CRLF),not in this checkout or not a fixed path,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/raw/bills.py:59,w,raw/bills/MANIFEST.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/raw/legacy.py:44,w,raw/manifests/legacy.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/raw/manifest.py:38,w,raw/manifests/captures.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/raw/manifest.py:60,w,raw/manifests/sources.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/raw/save_page_now.py:72,a,raw/manifests/save_page_now.csv,default (CRLF),default (CRLF),not in this checkout or not a fixed path,"listed, not changed","appends CRLF to a file whose every writer writes CRLF, so the file stays uniform; not an evidence table"
+pipeline/raw/trade.py:52,w,raw/manifests/trade.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/raw/verify_trade_rebuild.py:86,w,raw/manifests/trade_rebuild.csv,default (CRLF),default (CRLF),CRLF,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/reports/grid_figures.py:558,w,<grid output dir>/FIGURE_CAPTIONS.csv,default (CRLF),default (CRLF),not in this checkout or not a fixed path,"listed, not changed",rewrites its whole file in CRLF (uniform; DuckDB reads uniform CRLF); not an evidence table; an LF writer would flip the whole file at its next run
+pipeline/retal/backtest.py:861,buffer,in-memory,LF,LF,,none,already LF
+pipeline/retal/build_backtest_spec.py:636,buffer,in-memory,LF,LF,,none,already LF
+pipeline/retal/build_d336_rows.py:146,buffer,in-memory,LF,LF,,none,already LF
+pipeline/retal/build_d336_rows.py:154,buffer,in-memory,LF,LF,,none,already LF
+pipeline/retal/build_kint.py:241,buffer,in-memory,LF,LF,,none,already LF
+pipeline/retal/devparams.py:95,buffer,in-memory,LF,LF,,none,already LF
+pipeline/retal/dollar.py:946,buffer,in-memory,LF,LF,,none,already LF
+pipeline/retal/variance.py:171,buffer,in-memory,LF,LF,,none,already LF
+pipeline/runs/register.py:122,a,evidence/tables/runs.csv,default (CRLF),LF,LF,fixed: lineterminator='\n' added (D-RS-HYG-01 1(b)),writes an evidence table
+pipeline/runs/register.py:96,w,evidence/tables/runs.csv,default (CRLF),LF,LF,fixed: lineterminator='\n' added (D-RS-HYG-01 1(b)),writes an evidence table
+pipeline/runs/roles.py:36,a,evidence/tables/run_roles.csv,default (CRLF),LF,LF,fixed: lineterminator='\n' added (D-RS-HYG-01 1(b)),writes an evidence table

@@ -1,0 +1,16 @@
+# phase 2-3 text: SA 6691 sec. 6040 (NDAA), presumption of denial, no sunset
+id: text_sa6691
+kind: policy
+label: 'SA 6691 sec. 6040: presumption of denial, no sunset'
+status: example
+sources:
+- D082
+- D-HC-50
+base: text_s4281
+hits:
+  china:
+    service:US: scenario.service_denial.presumption
+    service:NL: scenario.service_denial.presumption
+    service:JP: scenario.service_denial.presumption
+note: 'Migrated from configs/toy.yaml phase2.allied[''SA6691''] (lane A1, D-RS-A1-01). phase 2-3 text: SA 6691 sec. 6040 (NDAA), presumption
+  of denial, no sunset.'

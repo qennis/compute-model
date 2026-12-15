@@ -1,0 +1,36 @@
+kind,name,jobid,start,end,seconds,critical,status
+step,secret_scan,1,2026-10-22 05:22:21,2026-10-22 05:22:40,19.0,False,finished
+step,verify_raw,2,2026-10-22 05:22:21,2026-10-22 05:22:23,2.0,False,finished
+step,derive_params,3,2026-10-22 05:22:21,2026-10-22 05:22:21,0.0,True,finished
+step,plan_check,4,2026-10-22 05:22:21,2026-10-22 05:22:21,0.0,False,finished
+step,canonical_run,7,2026-10-22 05:22:21,2026-10-22 05:28:12,351.0,True,finished
+step,audit_score,20,2026-10-22 05:22:21,2026-10-22 05:22:21,0.0,False,finished
+step,census_score,25,2026-10-22 05:22:21,2026-10-22 05:22:21,0.0,False,finished
+step,audit7_score,26,2026-10-22 05:22:21,2026-10-22 05:22:21,0.0,False,finished
+step,elicitation_package,33,2026-10-22 05:22:21,2026-10-22 05:22:21,0.0,False,finished
+step,parameters_table,17,2026-10-22 05:22:23,2026-10-22 05:22:25,2.0,False,finished
+step,forecasts_check,5,2026-10-22 05:22:25,2026-10-22 05:22:36,11.0,False,finished
+step,score_forecasts,23,2026-10-22 05:22:36,2026-10-22 05:22:36,0.0,False,finished
+step,quote_check,22,2026-10-22 05:22:40,2026-10-22 05:22:58,18.0,False,finished
+step,smic_backtest,11,2026-10-22 05:22:58,2026-10-22 05:23:26,28.0,False,finished
+step,smic_reproduction,10,2026-10-22 05:23:26,2026-10-22 05:23:26,0.0,False,finished
+step,register_smic,12,2026-10-22 05:23:26,2026-10-22 05:23:27,1.0,False,finished
+step,prior_predictive,15,2026-10-22 05:23:27,2026-10-22 05:23:47,20.0,False,finished
+step,episodes,14,2026-10-22 05:23:47,2026-10-22 05:25:04,77.0,False,finished
+step,reconcile,16,2026-10-22 05:25:04,2026-10-22 05:25:09,5.0,False,finished
+step,reproduction,6,2026-10-22 05:28:12,2026-10-22 05:28:17,5.0,False,finished
+step,run_outputs,9,2026-10-22 05:28:12,2026-10-22 05:28:24,12.0,True,finished
+step,register_run,8,2026-10-22 05:28:24,2026-10-22 05:28:25,1.0,False,finished
+step,calibrate,13,2026-10-22 05:28:24,2026-10-22 05:28:28,4.0,False,finished
+step,variance_share,19,2026-10-22 05:28:24,2026-10-22 05:28:59,35.0,True,finished
+step,voi,18,2026-10-22 05:28:59,2026-10-22 05:33:10,251.0,True,finished
+step,elicitation_targets,24,2026-10-22 05:33:10,2026-10-22 05:33:11,1.0,True,finished
+step,build_db,21,2026-10-22 05:33:11,2026-10-22 05:33:15,4.0,True,finished
+step,assumption_register,27,2026-10-22 05:33:15,2026-10-22 05:33:15,0.0,False,finished
+step,dictionary,28,2026-10-22 05:33:15,2026-10-22 05:33:15,0.0,False,finished
+step,model_card,29,2026-10-22 05:33:15,2026-10-22 05:33:16,1.0,False,finished
+step,gap_list,30,2026-10-22 05:33:15,2026-10-22 05:33:15,0.0,False,finished
+step,report,31,2026-10-22 05:33:15,2026-10-22 05:33:22,7.0,True,finished
+step,reallocation_report,32,2026-10-22 05:33:15,2026-10-22 05:33:16,1.0,False,finished
+step,all,0,2026-10-22 05:33:22,2026-10-22 05:33:22,0.0,False,finished
+total,make reproduce (first start to last end),,2026-10-22 05:22:21,2026-10-22 05:33:22,661.0,,finished

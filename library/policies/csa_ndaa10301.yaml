@@ -1,0 +1,29 @@
+# FY27 NDAA Secs. 10301-10306 (Chip Security Act), House text H.R. 11244, 8 Dec 2026 5:30 pm (capture C-5395c35429c10b01;
+# D-RS-P3NDAA-01, -02, -02a). Supersedes, for the FY27 package, the old CSA measure (configs/toy.yaml measures.CSA, SA 6691 secs.
+# 6081-6086), which stays as history.
+id: csa_ndaa10301
+kind: policy
+label: FY27 NDAA Secs. 10301-10306 (Chip Security Act)
+status: example
+sources:
+- D-RS-P3NDAA-01
+- D-RS-P3NDAA-02
+- D-RS-P3NDAA-02a
+- RBILLS-024
+- RBILLS-026
+- RBILLS-027
+hits:
+  china:
+    CHIPS_smuggled: {value: 1, source: D-RS-P3NDAA-01}     # the lever on the smuggled stream only; its size is the reach row
+    reach:CHIPS_smuggled: nonfab.smuggled.reach.csa10301    # 0 | 0.2 | 0.5 (D-RS-P3NDAA-02a)
+    lag:CHIPS_smuggled: nonfab.smuggled.csa10301_lag_q      # 2 | 2.33 | 6.33 q after the cut start (enactment + day 150)
+    sunset: false                                           # no termination clause in Secs. 10301-10306
+note: >-
+  Sec. 10306(a)(1), p. 3806: within one year of enactment Commerce shall require a chip security mechanism enabling reliable
+  verification of diversion on covered data-centre IC products exported or transferred abroad (audits, US-HQ attestations, ping
+  checks or other mechanisms, 10303(2)); interim final rule within the year, with failure and tampering reporting
+  (10306(a)(3)(B)); 210-day report, 270-day proposed rule; waiver on three findings (10306(d)); enhanced mechanisms "may"
+  (10306(b)); kill switch / geofencing not required (10304(1)(A), not barred); non-GPU CPUs and switch ICs excluded.
+  Channel: the smuggled non-fab stream (CHIPS_smuggled); weaker than the old CSA measure by the penalty split (now Sec. 10322),
+  same timing (the text, not the brief). Written in hits.china, so it runs standalone (not through model.measures). Do not
+  compose with model.measures [CSA]: one reach row per lever key.

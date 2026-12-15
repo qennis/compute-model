@@ -1,0 +1,17 @@
+floor,draws,engine,arrays,differ,base_arrays_differ,missing_after
+off,lead (seed 1 x 64; china.simulate every 4th),china.simulate,11376,0,0,0
+off,lead (seed 1 x 64; china.simulate every 4th),bchina numpy,739,0,0,0
+off,lead (seed 1 x 64; china.simulate every 4th),bchina jit,739,0,0,0
+off,lead (seed 1 x 64; china.simulate every 4th),"bseries.series (M, TC)",30,0,0,0
+off,hard (seed 1 x 64; china.simulate every 4th),china.simulate,11376,0,0,0
+off,hard (seed 1 x 64; china.simulate every 4th),bchina numpy,739,0,0,0
+off,hard (seed 1 x 64; china.simulate every 4th),bchina jit,739,0,0,0
+off,hard (seed 1 x 64; china.simulate every 4th),"bseries.series (M, TC)",30,0,0,0
+record,lead (seed 1 x 64; china.simulate every 4th),china.simulate,11376,640,0,0
+record,lead (seed 1 x 64; china.simulate every 4th),bchina numpy,739,155,0,0
+record,lead (seed 1 x 64; china.simulate every 4th),bchina jit,739,155,0,0
+record,lead (seed 1 x 64; china.simulate every 4th),"bseries.series (M, TC)",30,10,0,0
+record,hard (seed 1 x 64; china.simulate every 4th),china.simulate,11376,1326,0,0
+record,hard (seed 1 x 64; china.simulate every 4th),bchina numpy,739,155,0,0
+record,hard (seed 1 x 64; china.simulate every 4th),bchina jit,739,155,0,0
+record,hard (seed 1 x 64; china.simulate every 4th),"bseries.series (M, TC)",30,10,0,0

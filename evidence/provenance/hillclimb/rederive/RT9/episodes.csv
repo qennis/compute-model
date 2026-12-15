@@ -1,0 +1,57 @@
+id,observable,unit,low,central,high,grade,evidence_ids
+RB1,"US value added lost, NAICS 336 (record; plan observable; high = detection ceiling from industrial production)",USD bn (2024 prices),0,0.09,1.7,C,RT9-016;RT9-015;RT9-008;RT9-009;RT9-011;RT9-012;RT9-014;RT9-013;RT9-085
+RB1,"US output, industrial production motor vehicles and parts (NAICS 3361-3), Apr-Jul 2025 vs 2024 mean",change (share),-0.0266,0.0099,0.0228,A,RT9-006;RT9-007
+RB1,"Depth at the border: share of China's 8505.1110 magnet exports to the US missing, Apr-Jul 2025 vs 2024 mean (high = May trough)",share,0.35,0.495,0.925,A,RT9-004;RT9-003;TD-022
+RB1,"Depth at arrival: share of US NdFeB imports (HTS 8505.11.0070) from China missing, Apr-Jul 2025 vs 2024 mean",share,0.14,0.226,0.31,A,RT9-005;TD-017
+RB1,Duration below baseline: months from the rule (4 Apr 2025) until border flow (Jul) and arrivals (Aug) were back at the 2024 mean,months,3,3.5,4,A,RT9-004;RT9-005;RT9-001
+RB1,"Stock at stop, Ford Chicago Assembly's magnet supplier: weeks from the rule to the stoppage (upper bound on stock in weeks of normal use)",weeks,6.4,6.4,7.3,B,RT9-010;RT9-008;RT9-085
+RB1,"Stock at stop, Suzuki Swift line (Japan): weeks from the rule to the halt (26 May 2025)",weeks,7.4,7.4,7.4,B,RT9-019
+RB1,"Stock at stop, European suppliers (CLEPA): weeks from the rule to the date by which lines were reported shut (4 Jun 2025)",weeks,,8.7,8.7,B,RT9-018
+RB1,"Essentiality test, US autos aggregate: output share lost per share of NdFeB supply missing at arrival, Apr-Jul 2025 (joint with stocks)",ratio,0,0,0.12,C,RT9-017;RT9-005;RT9-006
+RB2,Japan value added lost (record): no output loss reported; high = detection ceiling Dec 2025-Sep 2026 (affected industries Dec-Mar 0.83bn + all manufacturing Apr-Sep 3.15bn),USD bn (2024 prices),0,0,3.98,C,RT9-033;RT9-094;RT9-032;RT9-028;RT9-030
+RB2,"Japan industrial production, motor vehicles + electrical machinery + electronic parts (VA-weighted), Dec 2025-Mar 2026 vs Jan-Nov 2025 (low = minus 2 standard errors)",change (share),-0.0126,0.0278,0.0278,A,RT9-088;RT9-089;RT9-091;RT9-094
+RB2,"Japan industrial production, rotating electrical machines (motors), Dec 2025-Mar 2026 vs Jan-Nov 2025 (low = minus 2 standard errors)",change (share),-0.0309,-0.0146,-0.0146,A,RT9-090
+RB2,"Japan total manufacturing production (OECD), Apr-Sep 2026 vs Jan-Nov 2025 (low = minus 2 standard errors)",change (share),-0.008,0.0231,0.0231,A,RT9-092
+RB2,"Depth at the border: share of China's terbium oxide (2846.9016) exports to Japan missing, Jan-Sep 2026 vs Jan-Nov 2025",share,0.95,0.997,1.0,A,RT9-022
+RB2,"Depth at arrival: Japan's dysprosium imports (all origins), H1 2026 vs H1 2024, share missing",share,,0.82,,B,RT9-023
+RB2,"Depth at arrival: Japan's yttrium oxide imports from China, Jan-Aug 2026 vs 2024 mean, share missing",share,0.75,0.81,0.997,A,RT9-024;TD-021
+RB2,"Depth at arrival: Japan's other rare-earth compound imports from China (2846.90-290), Mar-Aug 2026 vs 2024 mean, share missing",share,0.13,0.51,0.78,A,RT9-025;TD-021
+RB2,"Depth on finished magnets to Japan (share missing; negative = rise), 2026 vs 2024",share,-0.17,-0.17,-0.01,A,RT9-026;RT9-027
+RB2,"Share of required rare-earth supply missing for Japanese manufacturers (Argus, Aug 2026)",share,0.25,0.33,0.4,B,RT9-031
+RB2,"Stock not exhausted: months from the de facto halt (Dec 2025) with no Japanese stoppage reported, chain stock plus government releases (lower bound)",months,7,8,11,C,RT9-032;RT9-028;RT9-029;RT9-033
+RB3,"Value added lost at the stopped US plants (Honda US, gross; low = net of Dec-Jan make-up)",USD bn (2024 prices),0.07,0.98,1.14,C,RT9-059;RT9-045;RT9-048;RT9-014
+RB3,"Honda US units lost, Oct-Nov 2025, gross",vehicles,46396,54432,62834,C,RT9-045;RT9-040;RT9-041
+RB3,"Honda North America units lost, Oct-Nov 2025, gross (Canada+Mexico = NA - US, about 46,000)",vehicles,81958,100616,105420,C,RT9-047;RT9-044;RT9-050;RT9-086
+RB3,Stock stated by ACEA on 16 Oct 2025: Nexperia chip stocks to last 'only a few weeks' (European part makers),weeks from 16 Oct,2,3,4,B,RT9-087
+RB3,Honda US units lost net of make-up by end-Jan 2026 (high = no make-up),vehicles,0,3962,54432,C,RT9-048;RT9-042;RT9-043
+RB3,"Japan lines that ship to the US: units lost (Nissan Kyushu 2,300; high adds Honda Japan's unattributed 4,910)",vehicles,2300,2300,7210,B,RT9-053;RT9-054;RT9-052
+RB3,"Essentiality test, output side: Honda US output share lost in Nov 2025 vs expected",share,0.47,0.574,0.594,C,RT9-046;RT9-041
+RB3,"Essentiality test, supply side: share of Nexperia shipments halted (from Dongguan); Honda's own parts share not published",share,0.5,0.7,0.8,B,RT9-035
+RB3,"Stock at stop, Honda North America: weeks from the ban (4 Oct 2025) to the first cuts (27-28 Oct)",weeks,3.0,3.3,3.4,B,RT9-039;RT9-034;RT9-037;RT9-038
+RB3,"Stock at which lines did not stop, Toyota (suppliers hold several months of chips)",months,2,3,6,B,RT9-056;RT9-055
+RB3,"Stock at near-stop, European tier-1s (Bosch, Aumovio, ZF, Hella): weeks from ban to 'days away' at resumption",weeks,5,5.5,6.5,B,RT9-057;RT9-058
+RB3,Duration of the acute ban: 4 Oct 2025 to the civilian-use exemptions (9 Nov),weeks,5.1,5.1,5.4,B,RT9-058;RT9-034
+RB4,"Depth at the border: China's gallium exports (both lines), all destinations, share missing (2023 vs 2022; low 2024; high Aug-Sep 2023)",share,0.36,0.53,1.0,A,RT9-062;RSC-012-c1
+RB4,"Depth at the border: China's germanium exports, all destinations, share missing (2024 vs 2022; low 2023; high Aug-Sep 2023)",share,0.05,0.42,1.0,A,RT9-063
+RB4,"Depth at the border: China's germanium exports direct to the US, share missing from Aug 2023",share,1.0,1.0,1.0,A,RT9-063
+RB4,"US gallium metal imports, all origins, change 2025 vs 2024 (11,000 -> 25,000 kg; 2023 vs 2022: 0)",change (share),0,1.27,1.27,A,RT9-064;TD-018
+RB4,"US germanium metal imports, all origins, change 2025 vs 2024 (21,000 -> 7,000 kg; dioxide +55%)",change (share),,-0.67,,A,RT9-067;P4A-010-q1
+RB4,"Depth at arrival: US unwrought germanium imports from China, share missing vs 2022 (2024 central; 2023 low; 2025 high)",share,0,0.59,0.85,A,RT9-068
+RB4,"Depth at arrival: Japan's unwrought germanium imports from China, share missing vs 2022 (2023 central; 2025 low)",share,0.72,0.96,0.96,A,RT9-069
+RB4,"Depth at arrival: Japan's imports from China of the 8112.92 line holding gallium, share missing vs 2022 (2023 central; 2024 low)",share,0.05,0.51,0.51,A,RT9-069
+RB4,"Price: US gallium import unit value, ratio 2025 to 2022 (low = 2023/2022)",ratio,0.84,1.34,1.34,A,RT9-065
+RB4,"Price: China low-purity gallium, ratio Oct 2024 to Jun 2023 (low = Jun 2024)",ratio,1.58,1.75,1.75,A,RT9-066
+RB4,"Price: germanium metal annual average, ratio 2025 to 2022 (low = 2024/2022)",ratio,1.54,3.17,3.17,A,RT9-067;P4S-021-q1
+RB4,"Recorded output loss, US and Japan: none quantified; ceiling = 2023 dip in US reported gallium consumption",share of one year's US Ga use,0,0,0.096,C,RT9-073;RT9-064;RT9-070;RT9-071;RT9-072
+RB5,"Depth at the border: China's natural graphite (2504.10) exports, all destinations, share missing Dec 2023-Feb 2024 vs Jun-Oct 2023 (low Feb, high Dec)",share,0.62,0.675,0.744,A,RT9-075
+RB5,"Depth at the border to Korea / Japan: 2504.10, Dec 2023-Feb 2024 share missing (central = Korea three-month; Japan three-month 0.62; low = Japan Feb 0.24; high = Japan Dec 0.99)",share,0.24,0.79,0.99,A,RT9-076;RT9-077
+RB5,"Depth at arrival, Korea: 2504.10 from China, Jan-Mar 2024 share missing vs Jun-Oct 2023 (low Mar, high Jan)",share,0.47,0.707,0.961,A,RT9-078
+RB5,"Depth at arrival, Japan: 2504.10 from China, Jan-Mar 2024 share missing vs Jun-Oct 2023 (low Mar, high Jan)",share,0.36,0.485,0.766,A,RT9-079
+RB5,Duration: months from the rule (1 Dec 2023) until arrivals in Korea and Japan were back at the Jun-Oct 2023 mean,months,4,4,4,A,RT9-078;RT9-079
+RB5,"Stock built before the rule: Nov-Dec 2023 imports above normal, months of normal imports from China (Korea low, Japan high)",months,1.83,1.9,1.97,C,RT9-080
+RB5,Stock stated at the anode maker (POSCO Future M),months,1.5,2.5,3,B,RT9-082
+RB5,"Artificial graphite (3801.10) from China to Korea / Japan, Jan-Mar 2024 vs Jun-Oct 2023 (not cut)",ratio,0.906,0.96,1.021,A,RT9-081
+RB5,"Recorded output loss, Korea and Japan: none reported; high = fall in Korea's Li-ion battery exports Dec 2023-Apr 2024 (unattributed; EV demand fell too)",share of output,0,0,0.171,C,RT9-084;RT9-098;RT9-097;RT9-083;RT9-080
+RB5,"Korea total manufacturing production (OECD), Dec 2023-Apr 2024 vs Jun-Nov 2023 (low = minus 2 standard errors)",change (share),-0.0235,0.0149,0.0149,A,RT9-095
+RB5,"Korea Li-ion battery exports (HS 8507.60), Dec 2023-Apr 2024 vs Jun-Nov 2023 (value)",change (share),-0.171,-0.171,-0.171,A,RT9-097
+RB5,"Detection ceiling in dollars, Korea all manufacturing, Dec 2023-Apr 2024 (record central 0)",USD bn,0,0,4.6,C,RT9-098;RT9-095;RT9-096

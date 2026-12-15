@@ -1,0 +1,15 @@
+mutant,kind,applied_to,caught,first_bar,first_failure
+nonlitho_after_end_-2%,model (source patch via monkeypatch),floor scenario runs,yes,(B2) the binding side has no less running capacity,"draw 0, response on, step 13, etch"
+nonlitho_in_window_-1%,model (source patch via monkeypatch),floor scenario runs,yes,(B2) the binding side has no less running capacity,"draw 0, response on, step 0, etch"
+consumables_drain_+20%,model (source patch via monkeypatch),floor scenario runs,yes,(B2) the binding side has no less running capacity,"draw 8 (s4d10), response on, step 11, etch"
+pools_take_floored_count,model (source patch via monkeypatch; U_parts after the floor),floor runs,yes,(A) a litho part's wear reads the floored count not U_parts,"draw 1, scenario on, light_src_us"
+floor_on_all_groups,model (source patch via monkeypatch; g == lg dropped),floor runs,yes,(B2) the binding side has no less running capacity,"draw 0, response on, step 13, etch"
+made_lost_outside_chain_0.3%,model (source patch via monkeypatch),floor scenario runs,yes,(B1) made lost beyond the binding side's chips,"draw 0, response on, step 0, etch"
+exposure_reads_floored_U,model (source patch via monkeypatch; Fable FB-TF-18: the exposure line reads U not U_parts),all runs,yes,(A) a litho part's exposure as used is not from the unfloored count,"draw 1, scenario on, light_src_us"
+condition,output (made 0.2% of cumulative lower at step 20 of draw 4 only),draw 4,yes,(B1) made lost beyond the binding side's chips,"draw 4, response on, step 20, litho"
+dip17_b,output (stock -0.3% from step 17; response off),draw 4,yes,(C) stock lower beyond the production lost and the stretch's retirement,"draw 4, response off, step 18"
+dip25_b,output (stock -0.3% from step 25; response off),draw 4,yes,(C) stock lower beyond the production lost and the stretch's retirement,"draw 4, response off, step 29"
+dip17_c,output (stock -0.3% from step 17; response on),draw 4,yes,(C) stock lower beyond the production lost and the stretch's retirement,"draw 4, response on, step 18"
+dip25_c,output (stock -0.3% from step 25; response on),draw 4,yes,(C) stock lower beyond the production lost and the stretch's retirement,"draw 4, response on, step 29"
+floor_disabled,config (flag off in the floor run),all,yes,(A) the scenario's uptime is below floor x fleet,draw 1
+floor_zero,parameter (litho.uptime_floor 0),all,yes,the floor held no scanner up in any draw,all draws

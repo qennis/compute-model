@@ -1,0 +1,22 @@
+chip,vendor,h100e_per_chip,basis,source_cand,notes
+V100,Nvidia,0.063,125 FP16 tensor /1979 (no 8-bit path),R4-032,computed by R4
+A100,Nvidia,0.315,624 INT8 dense TOPS / 1979,R4-001; R4-016,
+A800,Nvidia,0.315,624/1979,R4-001,
+H100,Nvidia,1.000,1979 FP8 dense,R4-001; R4-017,definition
+H800,Nvidia,1.000,1979/1979,R4-001,
+H20,Nvidia,0.150,296/1979,R4-001,low arithmetic but 4.0 TB/s HBM; understates inference value
+H200,Nvidia,1.000,1979/1979,R4-001; R4-018,141 GB 4.8 TB/s
+B200,Nvidia,2.527,Epoch 5000/1979 (Nvidia HGX dense 4500 => 2.27),R4-001; R4-019; R4-034,Epoch vs Nvidia conflict (GB200 rating +10%)
+B300,Nvidia,2.527,Epoch same 8-bit as B200,R4-001,FP4 dense 13.5 PF vs B200 9 PF
+Rubin,Nvidia,8.843,17500/1979 (Nvidia dense),R4-001; R4-033,matches Epoch
+MI308X,AMD,0.330,653.7/1979,R4-001,
+MI325X,AMD,1.314,2600/1979,R4-001,
+Ascend 910B,Huawei,0.34,560-800 INT8 TOPS (central 672)/1979 = 0.28-0.40; Epoch timelines 0.34-0.35,R4-028; R4-031; R4-002; R4-035,RESOLVED: chip_types 0.190 divides the 16-bit 376 TFLOPS by 1979 (inconsistent with the 8-bit rule used elsewhere). Use 0.34 (range 0.28-0.40)
+Ascend 910C,Huawei,0.760,1504 INT8 /1979 (first-party back-solve from CloudMatrix paper; Epoch assumes 2x FP16),R4-029; R4-028; R4-001,Epoch timelines 0.77-0.79
+Ascend 950PR,Huawei,0.505,1000 FP8/1979,R4-001; R4-003,"950DT product pages show 919 FP8 per NPU (0.46); no INT8 rating published"
+Ascend 960DT,Huawei,1.011,2000 FP8/1979 (Huawei HC2026),R4-039,roadmap; not shipped
+Ascend 970,Huawei,2.021,4000 FP8/1979 (Huawei HC2025),R4-003,roadmap; Epoch FP4 revision (14 PF) would imply ~3.5 if FP8=FP4/2
+Siyuan 590,Cambricon,0.259,512/1979,R4-001,no Cambricon datasheet
+MetaX C500,MetaX,0.283,560 INT8 (vendor claim)/1979,R4-043,computed by R4
+Biren BR100,Biren,1.035,2048 INT8 (launch claim)/1979,R4-044,paper only; not at volume
+Moore Threads S5000,Moore Threads,0.505,1000 FP8/1979,R4-027,

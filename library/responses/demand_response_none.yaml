@@ -1,0 +1,9 @@
+# D-RS-A3-04: no demand-side response (model.demand_response "off"): the rule before block DR. Today: the variant
+# `demand_response_off` (a p6robust spec).
+id: demand_response_none
+kind: response
+label: "No demand response"
+status: example
+sources: [D268]
+hits: {}
+model_flags: {demand_response: "off"}

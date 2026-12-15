@@ -1,0 +1,14 @@
+# D-RS-B4W-01, D-RS-B4W-04: per-group fleet wear as a NAMED SLICE beside the headline, never drawn into it or
+# averaged with it. model.fleet_wear by_group: each fab group's share of a tool group's part pool wears at its own utilisation (the AI
+# side, with the tools its top-ups take from the donors, at the AI chain's; the rest at the baseline's times its own bottleneck). It
+# holds the rest's binding group at its baseline utilisation after a cut (after a litho cut usually litho, ~0.77; D-RS-BU-01c), which both debate sides called a low end (DEBATE_FLEET_WEAR.csv);
+# the default (consistent) holds it at (1 + h) x that, the same pinning scaled by 1 + h. Since D-RS-B4A-05 the default is consistent (the same split, the rest at one output per run with the
+# uniform slack h); by_group is below it by 0.26 months at q16 and 0.35 at q28 (M x TC realloc_none, paired median; CONSISTENT_SLICE_SIZES.csv).
+# Not a response China chooses: a model reading. Batch engine only.
+id: fleet_wear_by_group
+kind: response
+label: "Per-group fleet wear, the rest pinned at its baseline utilisation (named slice beside the headline; the default sits 0.26 / 0.35 months above it at q16 / q28; not a response China chooses)"
+status: example
+sources: [D-RS-B4W-01, D-RS-B4W-04, D-RS-B4A-02, D-RS-B4A-05]
+hits: {}
+model_flags: {fleet_wear: by_group}

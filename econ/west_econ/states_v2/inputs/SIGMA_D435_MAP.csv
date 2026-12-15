@@ -1,0 +1,74 @@
+country_key,input_key,user_key,sigma_input,sigma_use,note
+*,gallium,opto_33441A,Ga,LEDs / opto (opto_33441A),
+*,gallium,*,Ga,"other (solar, semis_334413 mixed)","US semis_334413 named in the label; JP semis / ICs / components mixed uses, same ranges as the commercial GaAs / GaN row"
+*,germanium,ir_334511,Ge,"IR optics (ir_334511, optics_333314)",
+*,germanium,optics_333314,Ge,"IR optics (ir_334511, optics_333314)",
+*,germanium,fibre_335920,Ge,fibre (fibre_335920),
+*,germanium,semis_334413,Ge,electronics / semis (semis_334413),
+*,antimony,resins_325211,Sb,flame retardants (resins_325211),
+*,antimony,ammo_33299A,Sb,primers / munitions,
+*,antimony,other_uses,Sb,other_uses,
+*,graphite,batteries_*,graphite,battery anodes (batteries_*; ann58 anode share),
+*,graphite,refractories_*,graphite,"refractories / steel / EAF (refractories_*, steel_*)",
+*,graphite,steel_*,graphite,"refractories / steel / EAF (refractories_*, steel_*)",
+*,graphite,basic_metals_c24,graphite,"refractories / steel / EAF (refractories_*, steel_*)",KR basic metals = steel / EAF
+*,graphite,nonmetal_minerals_c23,graphite,"refractories / steel / EAF (refractories_*, steel_*)",KR C23 non-metallic minerals = refractories
+*,graphite,foundries_331510,graphite,foundry (foundries_331510),
+*,graphite,*,graphite,brakes / carbon products / other,"brakes, carbon / graphite products, other"
+*,ann58_hd_lfp,refractories_*,graphite,"refractories / steel / EAF (refractories_*, steel_*)",non-battery users of the Ann.58 block
+*,ann58_hd_lfp,*steel*,graphite,"refractories / steel / EAF (refractories_*, steel_*)",non-battery users of the Ann.58 block
+*,ann58_hd_lfp,basic_metals_c24,graphite,"refractories / steel / EAF (refractories_*, steel_*)",non-battery users of the Ann.58 block
+*,ann58_hd_lfp,carbon_graphite_259901,graphite,brakes / carbon products / other,non-battery users of the Ann.58 block
+*,ann58_hd_lfp,*,HD-LFP cathode,batteries (ann58_anode_lfp LFP share),battery / electrical / chemical users
+*,ann58_anode_lfp,refractories_*,graphite,"refractories / steel / EAF (refractories_*, steel_*)",non-battery users of the Ann.58 block
+*,ann58_anode_lfp,*steel*,graphite,"refractories / steel / EAF (refractories_*, steel_*)",non-battery users of the Ann.58 block
+*,ann58_anode_lfp,basic_metals_c24,graphite,"refractories / steel / EAF (refractories_*, steel_*)",non-battery users of the Ann.58 block
+*,ann58_anode_lfp,carbon_graphite_259901,graphite,brakes / carbon products / other,non-battery users of the Ann.58 block
+*,ann58_anode_lfp,*,graphite,battery anodes (batteries_*; ann58 anode share),battery users: the anode share (the label names ann58 anode share); the LFP share's generic row is not mixed in
+*,heavy_re_dy_tb,components_329909,Dy / Tb,other (non-magnet),JP components: not a magnet maker
+*,heavy_re_dy_tb,*,Dy / Tb,NdFeB magnets (grain-boundary diffusion thrift),
+*,magnets_civil,hdd_334112,NdFeB magnets,"HDD (hdd_334112, hdd_peripherals)",
+*,magnets_civil,wind_333611,NdFeB magnets,wind (wind_333611),
+*,magnets_civil,other_335999,NdFeB magnets,"consumer / other (other_335999, components)",
+*,magnets_civil,*,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)","autos, auto parts, motors, HVAC, pumps"
+*,magnets,hdd_peripherals_342103,NdFeB magnets,"HDD (hdd_334112, hdd_peripherals)",
+*,magnets,aircraft_359201,NdFeB / SmCo magnets,defence / aerospace (magnets_defence; magnets_DyTb_SmCo),JP aircraft
+*,magnets,other_329909,NdFeB magnets,"consumer / other (other_335999, components)",
+*,magnets,electronics_c26,NdFeB magnets,"consumer / other (other_335999, components)",KR / NL C26 electronics
+*,magnets,*,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)","cars, hybrids, auto parts, rotating machines, HVAC / AC, C27-C30"
+*,magnets_defence,*,NdFeB / SmCo magnets,defence / aerospace (magnets_defence; magnets_DyTb_SmCo),
+*,magnets_DyTb_SmCo,aircraft_parts_336413,NdFeB / SmCo magnets,defence / aerospace (magnets_defence; magnets_DyTb_SmCo),"D435r: US aircraft parts, defence / aerospace user; kept on the defence row"
+*,magnets_DyTb_SmCo,missiles_336414,NdFeB / SmCo magnets,defence / aerospace (magnets_defence; magnets_DyTb_SmCo),D435r: US missiles; S4 / S0q magnets_defence missiles_336414 take this row
+*,magnets_DyTb_SmCo,weapons_311601,NdFeB / SmCo magnets,defence / aerospace (magnets_defence; magnets_DyTb_SmCo),"D435r: JP weapons, defence user; kept on the defence row"
+*,magnets_DyTb_SmCo,aircraft_359201,NdFeB / SmCo magnets,defence / aerospace (magnets_defence; magnets_DyTb_SmCo),D435r: JP aircraft; S4 / S0q magnets aircraft_359201 take this row
+*,magnets_DyTb_SmCo,hdd_334112,NdFeB magnets,"HDD (hdd_334112, hdd_peripherals)",D435r: US HDD; S4 / S0q magnets_civil hdd_334112 take the HDD row
+*,magnets_DyTb_SmCo,wind_333611,NdFeB magnets,wind (wind_333611),D435r: US wind; S4 / S0q magnets_civil wind_333611 take the wind row
+*,magnets_DyTb_SmCo,motors_335312,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)",D435r: US motors; S4 / S0q magnets_civil motors_335312 take the motors row (wildcard)
+*,magnets_DyTb_SmCo,hvac_dc_cooling_333415,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)",D435r: US HVAC; S4 / S0q magnets_civil dc_cooling_hvac_333415 (same NAICS 333415) take the motors row
+*,magnets_DyTb_SmCo,pumps_333914,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)",D435r: US pumps; S4 / S0q magnets_civil dc_pumps_333914 (same NAICS) take the motors row
+*,magnets_DyTb_SmCo,mv_electrical_336320,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)",D435r: US motor-vehicle electrical; S4 / S0q magnets_civil auto_parts_3363A0_336320 (contains 336320) take the motors row
+*,magnets_DyTb_SmCo,mv_steering_3363a0,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)",D435r: US motor-vehicle steering; S4 / S0q magnets_civil auto_parts_3363A0_336320 (contains 3363A0) take the motors row
+*,magnets_DyTb_SmCo,mv_powertrain_336350,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)","D435r: US motor-vehicle powertrain; auto parts, as S4 / S0q magnets_civil auto_parts_* (motors row)"
+*,magnets_DyTb_SmCo,industrial_mach_33329a,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)",D435r: S2-only key; industrial machinery uses magnets in motors / drives: the industrial-motors row (as S4 / S0q KR / NL machinery_c28)
+*,magnets_DyTb_SmCo,semi_equipment_333242,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)","D435r: S2-only key; semiconductor equipment uses magnets in linear motors, stages, robots and vacuum pumps: the industrial-motors row"
+*,magnets_DyTb_SmCo,medical_334510,NdFeB magnets,"consumer / other (other_335999, components)","D435r: S2-only key; electromedical devices (MRI, instruments) are neither motor drives, HDD nor wind: the consumer / other (components) row"
+*,magnets_DyTb_SmCo,aircon_332101,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)",D435r: JP air conditioners; S4 / S0q magnets room_ac_332101 (same JSIC code) take the motors row (wildcard)
+*,magnets_DyTb_SmCo,auto_parts_353102,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)",D435r: JP auto parts; S4 / S0q magnets auto_parts_353102 take the motors row (wildcard)
+*,magnets_DyTb_SmCo,computer_periph_342103,NdFeB magnets,"HDD (hdd_334112, hdd_peripherals)","D435r: S2-only key, same code as S4 / S0q magnets hdd_peripherals_342103 (HDD row): computer peripherals' magnet use is HDD / drives"
+*,magnets_DyTb_SmCo,pumps_comp_291201,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)",D435r: S2-only key; pumps and compressors: the industrial-motors row (as US pumps / S4 hvac_291401)
+*,magnets_DyTb_SmCo,robots_301903,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)",D435r: S2-only key; industrial robots use magnets in servo motors: the industrial-motors row
+*,magnets_DyTb_SmCo,rotating_elec_331101,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)","D435r: S2-only key, same code as S4 / S0q magnets rotating_machines_331101 (motors row)"
+*,magnets_DyTb_SmCo,semi_equipment_301701,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)","D435r: S2-only key; semiconductor equipment (linear motors, stages, robots, vacuum pumps): the industrial-motors row, as US semi_equipment_333242"
+*,magnets_DyTb_SmCo,medical_311401,NdFeB magnets,"consumer / other (other_335999, components)","D435r: S2-only key; medical devices: the consumer / other (components) row, as US medical_334510"
+*,magnets_DyTb_SmCo,electrical_c27,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)",D435r: KR / NL C27 electrical equipment; S4 / S0q magnets electrical_c27 take the motors row (wildcard)
+*,magnets_DyTb_SmCo,electronics_c26,NdFeB magnets,"consumer / other (other_335999, components)",D435r: KR / NL C26 electronics; S4 / S0q magnets electronics_c26 take the consumer / other row
+*,magnets_DyTb_SmCo,machinery_c28,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)",D435r: KR / NL C28 machinery; S4 / S0q magnets machinery_c28 take the motors row (wildcard)
+*,magnets_DyTb_SmCo,motor_vehicles_c29,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)",D435r: S2-only key; C29 motor vehicles = S4 / S0q magnets autos_c29 (motors row)
+*,magnets_DyTb_SmCo,other_transport_c30,NdFeB magnets,"EV / industrial motors (autos, auto parts, motors, HVAC, pumps)",D435r: S2-only key; C30 other transport = S4 / S0q NL magnets ships_c30 (motors row); C30's aerospace / defence share is not separable in the block
+*,yttrium,aero_engines_336412,Y,YSZ thermal-barrier coatings (aero_engines_336412),
+*,yttrium,aircraft_359201,Y,YSZ thermal-barrier coatings (aero_engines_336412),JP aircraft (engines)
+*,yttrium,lighting_phosphor_335120,Y,phosphors (lighting_phosphor_335120),
+*,yttrium,ceramics_*,Y,zirconia / ceramics (ceramics_327100),
+*,yttrium,*,Y,semi equipment chamber parts / sensors / other,"semi equipment, sensors, components, glass, inorganic, other"
+*,ann57_HoErTmEuYb,*,Ho / Er / Tm / Eu / Yb,all (ann57_HoErTmEuYb),
+*,diamond_powder_710510,*,superhard / diamond powder,wafer grinding / dicing / abrasives (diamond_powder_710510),

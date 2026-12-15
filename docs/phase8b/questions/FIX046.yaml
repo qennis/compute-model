@@ -1,0 +1,15 @@
+- title: "FIX-046: the guard on the pipeline's backlog (china.BACKLOG_CAP = 0.9)"
+  text: >-
+    Under import_backlog once the working fleet at t=0 is N_W0 less the backlog (ai_import_share x the t=0 import rate x the lag's
+    steps). At the ranges' joint corner (lag 8, litho.M0 30, litho.N_W0 330, an HBM group's M0_rel 2, every import lagged) the backlog
+    would be 1.45 x N_W0, a negative working fleet. The fix caps the backlog at 0.9 of N_W0 by scaling the pipeline's t=0 release rate
+    down (each tool still enters once). In 2,000 sampled draws it binds for no group under the default scope and for one HBM group in
+    one draw under import_qual_all. The value 0.9 is a guard, not evidence: keep it, choose another, or read such draws as inconsistent
+    (the acquired fleet cannot hold more than a lag's worth of imports) and constrain the sampler instead?
+  status: closed
+  answer: >-
+    Decided by the lead on logic (Quinn: "do whatever evidence and logic supports"): keep the guard at 0.9. A draw whose backlog would
+    exceed the acquired fleet sits at a joint corner of ranges that are each sourced marginally; constraining the sampler would change
+    every spec's draw stream (and the range rule's marginal reading) to remove a case that binds in no draw under the default scope and
+    in 1 of 2,000 under import_qual_all. The guard keeps each tool entering production once, so the identity the fix restores holds in
+    those draws too; the value 0.9 moves only that one draw's group, and is reported as a guard, not evidence.

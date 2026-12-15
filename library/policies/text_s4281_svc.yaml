@@ -1,0 +1,17 @@
+# phase 2-3 text: S. 4281, alignment means matching the US servicing policy
+id: text_s4281_svc
+kind: policy
+label: S. 4281, NL and JP adopt; alignment means matching the US servicing policy
+status: example
+sources:
+- D092
+- FT196-008
+field_sources:
+  hits.china: D092
+base: text_s4281
+hits:
+  china:
+    service:NL: 1.0
+    service:JP: 1.0
+note: 'Migrated from configs/toy.yaml phase2.allied[''S4281-svc''] (lane A1, D-RS-A1-01). phase 2-3 text: S. 4281, alignment means matching
+  the US servicing policy.'

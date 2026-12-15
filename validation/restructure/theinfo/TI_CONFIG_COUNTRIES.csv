@@ -1,0 +1,5 @@
+item,countries_named,finding,mismatch_with_ifr5
+"configs/toy.yaml lines 418-470 (rented_rule, rented_runoff, rented_wind_shape, ...)",(none),"no country list: the rule enters as one share, nonfab.rented.rule_reach (0.2|0.55|0.9), applied to the rented stream and leased pool; country scope lives only in the evidence its derivation reads",none (nothing to mismatch)
+"IFR-17 (A, the published rule)",ID;MY;SG;BR;TH,"(1) Indonesia, Malaysia, Singapore, Brazil, and Thailand.",-
+"QS-TI-013 (C, 11 Nov leak) -> QS-TI-013-l1 (D)",SG;MY;TH;BR;ID;NO;ZA,superseded by IFR-17: NO and ZA are not in the published rule,NO;ZA (leak only)
+nonfab.rented.rule_reach derivation (in force),,cites IFR-17: no; cites RT11-019: no (report only; main's call whether the five-country row should be cited),

@@ -1,0 +1,42 @@
+{
+ "commit": "82608b967e57b6bc0d1da99163a4c498aec07a5b",
+ "runner_sha256": "a449c5a841587412c1479afd35f43d0ab8625a10d5a53e67e49806ed0a408b0e",
+ "draws": 50,
+ "owned_offshore_share_rows": {
+  "west.optics_module.owned_offshore_share": "0.53|0.65|0.77",
+  "west.optics_module.owned_offshore_share.all": "0.45|0.52|0.62",
+  "west.ai_board.owned_offshore_share": "0.05|0.15|0.35",
+  "west.electronics.owned_offshore_share": "0|0.04|0.12",
+  "west.transformer.owned_offshore_share": "0|0.02|0.08"
+ },
+ "own_sha256": "a62b017dfcc1d521a43d3ac9a8dee0be894adf3529ebd4f2676eca78b69b9890",
+ "optics_all_speeds": false,
+ "wf6_china_share": [
+  "0.05",
+  "0.10",
+  "0.25"
+ ],
+ "wall_s": 27.4,
+ "check_vs_ensemble_max_abs": 0.0,
+ "hardware_inputs": [
+  "nd_magnet",
+  "dy_magnet",
+  "yttrium",
+  "gallium",
+  "germanium",
+  "optics_module",
+  "optics_parts",
+  "inp",
+  "ai_board",
+  "electronics",
+  "transformer",
+  "switchgear",
+  "hvcable",
+  "genset",
+  "gtpart",
+  "chiller",
+  "battery",
+  "hf",
+  "tungsten"
+ ]
+}

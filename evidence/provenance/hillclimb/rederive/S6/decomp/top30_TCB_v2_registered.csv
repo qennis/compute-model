@@ -1,0 +1,31 @@
+case,version,method,country,input,table,industry,industry_name,va_bn_mean,va_bn_median,depth,k,shortfall_share,use_share,ai_dc_industry,industry_go_bn,industry_va_bn,share_of_case
+TCB,v2,registered,US,re_gd,BEA2017_detail,325412,Pharmaceutical preparation manufacturing,9.98931,4.46592,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.148702,0.0591155,False,236.344,133.843,0.109418
+TCB,v2,registered,US,magnet,BEA2017_detail,336112,Light truck and utility vehicle manufacturing,8.19128,6.64018,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.247995,0.0606425,False,275.98,67.6119,0.0897231
+TCB,v2,registered,KR,magnet,ICIO2023,C26,,3.28296,1.36231,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0711034,0.393833,True,254.203,106.187,0.0359598
+TCB,v2,registered,US,magnet,BEA2017_detail,334220,Broadcast and wireless communications equipment,3.06078,2.48119,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.247995,0.0918509,False,38.5628,25.2641,0.0335262
+TCB,v2,registered,KR,re_lu,ICIO2023,C26,,2.75774,0,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0596701,0.0853036,True,254.203,106.187,0.0302068
+TCB,v2,registered,KR,re_sm,ICIO2023,C26,,2.25699,0,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0486026,0.0306129,True,254.203,106.187,0.0247219
+TCB,v2,registered,KR,yttrium,ICIO2023,C26,,2.06429,0,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0468689,0.050255,True,254.203,106.187,0.0226112
+TCB,v2,registered,US,magnet,BEA2017_detail,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",1.90599,1.54507,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.247995,0.106207,False,43.1191,15.7322,0.0208772
+TCB,v2,registered,US,magnet,BEA2017_detail,334111,Electronic computer manufacturing,1.89501,1.53601,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.247995,0.0918509,True,24.6812,15.6401,0.020757
+TCB,v2,registered,US,re_gd,BEA2017_detail,331110,Iron and steel mills and ferroalloy manufacturing,1.82543,0.829512,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.148702,0.25344,False,114.243,25.6753,0.0199948
+TCB,v2,registered,US,magnet,BEA2017_detail,336111,Automobile manufacturing,1.75622,1.42366,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.247995,0.0606425,False,51.8648,14.496,0.0192367
+TCB,v2,registered,US,magnet,BEA2017_detail,33329A,Other industrial machinery manufacturing,1.71389,1.38111,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.247995,0.0136811,False,40.7709,14.3808,0.0187731
+TCB,v2,registered,NL,magnet,ICIO2023,C28,,1.30997,1.03054,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.151389,0.194724,False,49.3237,17.7911,0.0143487
+TCB,v2,registered,JP,re_gd,JP2020_basic,207101,,1.24989,0.000231276,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0819229,0.0598316,False,72.2536,29.9693,0.0136906
+TCB,v2,registered,KR,magnet,ICIO2023,C28,,1.23316,0.503737,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0711034,0.195792,False,120.173,36.9268,0.0135074
+TCB,v2,registered,KR,legacy_chips,ICIO2023,C26,,1.22935,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.0156516,0.500592,True,254.203,106.187,0.0134656
+TCB,v2,registered,KR,magnet,ICIO2023,C29,,1.1613,0.474379,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0711034,0.269506,False,169.175,34.7747,0.0127202
+TCB,v2,registered,US,graphite_synthetic,BEA2017_detail,331110,Iron and steel mills and ferroalloy manufacturing,1.01865,0.115464,rc.depth.tcb.ann58=0.495; rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.0883069,0.500319,False,114.243,25.6753,0.0111578
+TCB,v2,registered,US,magnet,BEA2017_detail,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0.920324,0.741703,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.247995,0.0997684,False,35.5948,7.72299,0.0100808
+TCB,v2,registered,US,re_ho,BEA2017_detail,327200,Glass and glass product manufacturing,0.91414,0.469817,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.158535,0.5,False,34.1919,14.5142,0.010013
+TCB,v2,registered,US,magnet,BEA2017_detail,336320,Motor vehicle electrical and electronic equipment manufacturing,0.911336,0.746219,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.247995,0.058614,False,31.1526,7.69628,0.0099823
+TCB,v2,registered,US,re_er,BEA2017_detail,327200,Glass and glass product manufacturing,0.898182,0.434065,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.153641,0.373691,False,34.1919,14.5142,0.00983822
+TCB,v2,registered,US,re_lu,BEA2017_detail,327200,Glass and glass product manufacturing,0.850826,0.4125,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.146773,0.419656,False,34.1919,14.5142,0.00931951
+TCB,v2,registered,US,re_yb,BEA2017_detail,327200,Glass and glass product manufacturing,0.828558,0.346154,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.14959,0.5,False,34.1919,14.5142,0.0090756
+TCB,v2,registered,US,yttrium,BEA2017_detail,33441A,Other electronic component manufacturing,0.814122,0,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0674311,0.04942,True,38.9738,25.5382,0.00891746
+TCB,v2,registered,KR,yttrium,ICIO2023,C28,,0.79611,0,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0468689,0.0692693,False,120.173,36.9268,0.00872017
+TCB,v2,registered,US,magnet,BEA2017_detail,333611,Turbine and turbine generator set units manufacturing,0.791961,0.648472,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.247995,0.112765,False,16.8522,6.68815,0.00867473
+TCB,v2,registered,US,re_tm,BEA2017_detail,327200,Glass and glass product manufacturing,0.764664,0.27613,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.146727,0.5,False,34.1919,14.5142,0.00837573
+TCB,v2,registered,US,magnet,BEA2017_detail,334210,Telephone apparatus manufacturing,0.755094,0.612046,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.247995,0.0918509,False,10.2537,6.232,0.00827091
+TCB,v2,registered,KR,yttrium,ICIO2023,C29,,0.749713,0,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0468689,0.465684,False,169.175,34.7747,0.00821196

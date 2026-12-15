@@ -1,0 +1,1088 @@
+# Transcribed from research/Q3/model_handoff.md (phase 7, step A.1); schema in README.md. A handoff row that covers several
+# params rows is split into one proposal per row. Where a row cites a source by name or by description only, the evidence ids
+# matched for it are listed in `claims` and named in `notes`.
+block: Q3
+handoff: research/Q3/model_handoff.md
+handoff_date: "2026-10-15"
+author: "Q3 orchestrator (research/Q3/LOG.md: orchestrator outputs), revised after the independent check (research/Q3/work/CHECK.md)"
+proposals:
+
+  # ---------------------------------------------------------------- 1. Fleet split
+  - id: Q3-P01
+    section: "1. Fleet split (`model.fleet_split`)"
+    param: fleet.logic.ai_fab_share
+    kind: keep
+    current: [0.18, 0.33, 0.53]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of fleet
+    grade: {low: C, central: B, high: C}
+    method: ""
+    basis: >-
+      Documented floor SMIC Shanghai + CXMT = 73 of 343 = 0.21 (P10-P90 of the floor 0.16-0.26, CTS via B14); CTS full
+      allocation 0.36; 48% of scanners have no fab (`fleet_split.md` §2). Team I suggested raising the low end to 0.20; the
+      floor's own P10 (0.16) does not support that, so keep 0.18.
+    claims: [B14-002, B14-003, B14_fabs-020.1]
+    structure: ""
+    notes: >-
+      Proposed cell "keep 0.18 / 0.33 / 0.53"; widen-only column "same". Grade cell "B central, C range". The row cites no
+      evidence id; matched by name: "CTS via B14" (documented floor 0.16 / 0.21 / 0.26, SMIC Shanghai 25/31/36 + CXMT
+      29/42/53 of 343) -> B14-002; "CTS full allocation 0.36" -> B14-003; "48% of scanners have no fab" (164 of 343
+      unattributed, fleet_split.md §2) -> B14_fabs-020.1 (unallocated Chinese-owned immersion scanners 120 / 165 / 220).
+      Team I's suggestion in fleet_split.md §1 was 0.20 / 0.33 / 0.53; the handoff supersedes it. Now agrees with
+      params/china_fleet.csv (0.18 / 0.33 / 0.53).
+    status: adopted
+    reason: >-
+      kept, values unchanged: fleet.logic.ai_fab_share's judgement now cites the handoff's evidence (B14-002, B14-003,
+      B14_fabs-020.1) and its reason says the handoff keeps it (grade C).
+
+  - id: Q3-P02
+    section: "1. Fleet split (`model.fleet_split`)"
+    param: fleet.etch.ai_fab_share
+    kind: existing
+    current: [0.12, 0.25, 0.40]
+    proposed: [0.12, 0.30, 0.43]
+    alternative: [0.12, 0.30, 0.43]
+    alternative_note: widen-only column
+    distribution: range
+    unit: share of fleet
+    grade: C
+    method: judgement
+    basis: >-
+      Judgement, bounded above by the equipment-value proxy 0.26 / 0.33 / 0.43 (Q3-I-107; CXMT machinery A, five assumed
+      inputs: SN's share of SMIC machinery, Huawei-linked, YMTC, Huali and 'other' machinery). Low end kept at 0.12 because
+      SMIC's advanced lines are etch-short relative to scanners (B14/B20/CSIS), so etch count share can sit below value
+      share. No etch count exists for any AI fab.
+    claims: [Q3-I-107, B14-018, B14-024, B14-025, B20-004, B20_inflow-009.1]
+    structure: ""
+    notes: >-
+      Widen-only column reads "same", i.e. the proposal itself (it already contains today's 0.12-0.40); transcribed as the
+      alternative so the widen-only reading is explicit (the example in README.md shows 0.12 / 0.25 / 0.43 for this row; the
+      handoff says "same"). Cited by id: Q3-I-107. Matched by name: B14-018 (B14's etch AI share 0.12 / 0.25 / 0.40, the
+      current row's basis, whose low end the handoff keeps); "B14/B20/CSIS" (SMIC's advanced lines etch-short relative to
+      scanners) -> B14-024 and B14-025 (B14 etch headroom, from CSIS), B20-004 (B20: etch grew faster than scanners, litho
+      for 85k FinFET wpm on hand), B20_inflow-009.1 (CSIS, Dec 2024: about 20k 7nm wpm against litho for 85k). The values are
+      not derived from the proxy (CHECK.md #4): central 0.30 is below its 0.33 and the low end 0.12 below its 0.26. Team I's
+      suggestion in fleet_split.md §1 was 0.20 / 0.30 / 0.43. Now agrees with params/china_fleet.csv (0.12 / 0.25 / 0.4).
+    status: adopted
+    reason: >-
+      derivation adopt_claim on Q3-P02, 0.12 | 0.3 | 0.43; the handoff's widen-only column is the same.
+
+  - id: Q3-P03
+    section: "1. Fleet split (`model.fleet_split`)"
+    param: fleet.hbm.ai_fab_share
+    kind: keep
+    current: [0.15, 0.85, 1]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of fleet
+    grade: unsourced
+    method: ""
+    basis: >-
+      No HBM line appears in any CXMT filing to Sept 2026 (Q3-D-071, 074, 075, A); press only for HBM3E (Q3-D-023, C).
+    claims: [Q3-D-071, Q3-D-074, Q3-D-075, Q3-D-023]
+    structure: ""
+    notes: >-
+      Grade "unsourced": the value has no source; the evidence is about the absence of an HBM line at CXMT. fleet_split.md
+      §1 cites Q3-D-015..017 for the same fact; the handoff's ids are used. Now agrees with params/china_fleet.csv
+      (0.15 / 0.85 / 1).
+    status: adopted
+    reason: >-
+      kept, values unchanged: fleet.hbm.ai_fab_share's judgement now cites the handoff's evidence (Q3-D-071, Q3-D-074, Q3-D-075,
+      Q3-D-023) and its reason says the handoff keeps it (grade C).
+
+  - id: Q3-P04
+    section: "1. Fleet split (`model.fleet_split`)"
+    param: fleet.logic.ai_hbm_share
+    kind: existing
+    current: [0.30, 0.45, 0.65]
+    proposed: [0.33, 0.50, 0.65]
+    alternative: [0.30, 0.50, 0.65]
+    alternative_note: widen-only column
+    distribution: range
+    unit: share
+    grade: B/C
+    method: ""
+    basis: >-
+      CXMT 29/42/53 against SMIC Shanghai 25/31/36 + Guangdong 3/6/22 (CTS); central 42/79 = 0.53.
+    claims: [B14-002, B14-003]
+    structure: ""
+    notes: >-
+      The basis computes a central of 42/79 = 0.53 but the proposed central is 0.50; the handoff gives no reason
+      (fleet_split.md §1: "The documented counts put CXMT at about half"). 0.33 and 0.65 are cross-case bounds (CXMT low
+      against SMIC Shanghai + Guangdong high, and the reverse); same-case values are 0.51 / 0.53 / 0.48 (orchestrator note in
+      fleet_split.md; CHECK.md #8). Grade cell "B/C", not split by end. Matched by name ("CTS"): B14-002 (SMIC Shanghai
+      25/31/36 + CXMT 29/42/53) and B14-003 (CTS allocation; its notes carry Guangdong 3/6/22). The row is in
+      params/china_phase6.csv, not in the files the handoff names; Now agrees with it (0.3 / 0.45 / 0.65).
+    status: adopted
+    reason: >-
+      derivation adopt_claim on Q3-P04, 0.33 | 0.5 | 0.65; the widen-only alternative 0.30 | 0.50 | 0.65 is not taken (decision
+      10).
+
+  - id: Q3-P05
+    section: "1. Fleet split (`model.fleet_split`)"
+    param: fleet.logic.ai_use_share
+    kind: keep
+    current: [0.05, 0.10, 0.33]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: {low: C, central: B, high: C}
+    method: ""
+    basis: >-
+      SMIC reports no AI line (Q3-D-008). SemiAnalysis's "at most 20k" of 45k wspm (Q3-D-010, C) is up to 0.44 of SMIC's
+      advanced capacity at end-2025, above the 0.33 high end; but the row is a share of all AI-fab capacity, including CXMT
+      (AI 3-17%), so it does not by itself break the range. Team I's working-on-AI share of all scanners, 0.009 / 0.034 /
+      0.14, uses assumed shares for the Huawei-linked fabs; its central matching 0.33 × 0.10 is a coincidence of centrals.
+    claims: [Q3-D-008, Q3-D-010, B14-005, B14_fabs-002.5, B14_fabs-003.5]
+    structure: ""
+    notes: >-
+      Grade cell "B central (inherited from CTS 5/10/20% via B14), C range"; the B is inherited from B14, not from a Q3
+      claim (CHECK.md #17). Matched by name: "CTS 5/10/20% via B14" -> B14-005; "CXMT (AI 3-17%)" -> B14_fabs-002.5 and
+      B14_fabs-003.5 (CTS AI share of capacity at CXMT Hefei and Beijing, 0.03 / 0.09 / 0.17). Team I's 0.009 / 0.034 / 0.14
+      has no evidence row (work/scripts/VI_fleet_split.py). Now agrees with params/china_fleet.csv (0.05 / 0.1 / 0.33).
+    status: adopted
+    reason: >-
+      kept, values unchanged: fleet.logic.ai_use_share's derivation, its bounding on B14-005 (widened_range), stands; the handoff
+      proposes no change.
+
+  - id: Q3-P06
+    section: "1. Fleet split (`model.fleet_split`)"
+    param: fleet.logic.ai_inflow_share
+    kind: keep
+    current: [0.11, 0.22, 0.35]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: C
+    method: value check (2025)
+    basis: >-
+      2025 value check: SMIC Shanghai site group + CXMT CIP additions ≈ 0.21 of China's HS 8486 imports, an upper bound
+      (Q3-I-108). Consistent with B20's 30% → 22% → 11%; the claim's own range is 0.15-0.21, all CIP additions including
+      buildings against imports.
+    claims: [Q3-I-108, B20-011]
+    structure: ""
+    notes: >-
+      Matched by name: "B20's 30% → 22% → 11%" -> B20-011 (AI-subfleet immersion imports about 30%, 22% and 11% of
+      Chinese-owned imports in 2023-25). Now agrees with params/china_fleet.csv (0.11 / 0.22 / 0.35).
+    status: adopted
+    reason: >-
+      kept, values unchanged: fleet.logic.ai_inflow_share's judgement now cites the handoff's evidence (Q3-I-108, B20-011) and its
+      reason says the handoff keeps it (grade C).
+
+  - id: Q3-P07
+    section: "1. Fleet split (`model.fleet_split`)"
+    param: fleet.logic.ai_divert_q
+    kind: keep
+    current: [0, 0.6, 2.5]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: tools/quarter
+    grade: unsourced
+    method: ""
+    basis: >-
+      No scanner moved between operating Chinese fabs is documented. "Diversion in place" seen in filings uses newly bought
+      etch/deposition/clean tools (CXMT upgrades, Q3-D-020/073, A; Hua Hong Fab 6, Q3-D-094, C); CXMT scrapped the tools it
+      removed (Q3-D-076, A). Absence of a record is not evidence of absence (moves inside a campus would not be filed).
+    claims: [Q3-D-020, Q3-D-073, Q3-D-094, Q3-D-076]
+    structure: ""
+    notes: >-
+      Grade "unsourced": no count of scanners diverted exists. CXMT's 10-12 quarter upgrades (Q3-D-020/073) are plans
+      (CHECK.md #29). Now agrees with params/china_fleet.csv (0 / 0.6 / 2.5).
+    status: adopted
+    reason: >-
+      kept, values unchanged: fleet.logic.ai_divert_q's derivation, adopt_range on B20-012, stands; the handoff proposes no
+      change.
+
+  # ---------------------------------------------------------------- 2. Idle tools
+  - id: Q3-P08
+    section: "2. Idle tools (`model.idle_tools`)"
+    param: idle.logic.share
+    kind: keep
+    current: [0, 0.2, 0.55]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of fleet
+    grade: C
+    method: ""
+    basis: >-
+      Wafer-level slack does not support 0.2; scanner slack at SN does. Relabel the row as "scanner and track slack behind
+      the etch constraint" (it is read by the litho and track groups only; see §4.2).
+    claims: [Q3-I-038, Q3-I-040, Q3-I-036, Q3-D-016, Q3-D-072, Q3-I-041, Q3-I-028, Q3-I-035, B14-025, B20-006, B20_inflow-009.1]
+    structure: relabel the row as scanner and track slack behind the etch constraint
+    notes: >-
+      The row cites no evidence id. Matched by description from the section-2 evidence list: wafer-level slack (kind 3,
+      "0-7.5% at SMIC (quarterly 2Q25-2Q26), about 4-5% at CXMT, 0 at Hua Hong, 4% at CanSemi (A)", and CXMT's "no
+      significant temporarily idle fixed assets") -> Q3-I-038, Q3-I-040 (SMIC), Q3-I-036, Q3-D-016, Q3-D-072 (CXMT), Q3-I-041
+      (Hua Hong), Q3-I-028 (CanSemi), Q3-I-035 (CXMT note); scanner slack at SN (0.47 / 0.60 / 0.76, "CSIS 85k wpm litho at
+      Dec 2024 against 20k output then and 45k at end-2025", sourced in idle_tools.csv to "B14; B20 (CSIS)") -> B14-025,
+      B20-006, B20_inflow-009.1. reallocation.csv lists Q3-I-037, Q3-I-038..040, Q3-I-034, Q3-I-035, Q3-I-041, Q3-D-016,
+      Q3-D-072, Q3-D-053 (analogue Q3-D-082) for this row. The handoff's "0-7.5% at SMIC" does not match SMIC's quarterly
+      utilisation 92.5-95.8% (slack 4.2-7.5%; fleet_split.md §4 says 4-7.5%). The slack range mixes dates and 0.60 is a
+      midpoint (CHECK.md #7). §4.2: the litho and track groups read idle.logic.share, the etch group (also deposition)
+      idle.etch.share, the HBM groups idle.hbm.share; the idle rows act only with model.idle_tools on, which is false in
+      configs/toy.yaml and on in the idle_tools and mechanisms_all variants (transcriber's check). Now agrees with
+      params/china_fleet.csv (0 / 0.2 / 0.55).
+    status: adopted
+    reason: >-
+      kept, values unchanged: idle.logic.share's judgement now cites the handoff's evidence (Q3-I-038, Q3-I-040, Q3-I-036,
+      Q3-D-016, Q3-D-072, Q3-I-041, Q3-I-028, Q3-I-035, B14-025, B20-006, B20_inflow-009.1) and its reason says the handoff keeps
+      it (grade C). Relabelled in its note as scanner and track slack behind the etch constraint (kind 3 under model.idle_kinds).
+
+  - id: Q3-P09
+    section: "2. Idle tools (`model.idle_tools`)"
+    param: idle.etch.share
+    kind: existing
+    current: [0, 0.05, 0.25]
+    proposed: [0, 0.05, 0.15]
+    alternative: [0, 0.05, 0.25]
+    alternative_note: widen-only column
+    distribution: range
+    unit: share of fleet
+    grade: C
+    method: ""
+    basis: >-
+      Wafer-level slack is small at every producer that discloses; the one documented idle etch pool (CSIS, single source)
+      was absorbed in 2025Q1; the rest is a qualification pipeline. Caveat: none of this counts idle etch tools, and nothing
+      is known for SN, YMTC or the Huawei-linked fabs.
+    claims: [Q3-I-038, Q3-I-040, Q3-I-036, Q3-D-016, Q3-D-072, Q3-I-041, Q3-I-028, Q3-I-035, Q3-D-053, Q3-I-044, Q3-I-048, Q3-I-037, Q3-I-042, Q3-I-034, Q3-I-093, Q3-I-049, Q3-I-106]
+    structure: ""
+    notes: >-
+      Proposed cell "0 / 0.05 / 0.15; widen-only: keep 0 / 0.05 / 0.25". The row cites no evidence id. Matched by name:
+      "CSIS, single source" (stockpile at SiEn, Pensun and Huawei Dongguan sold to SMIC SN2, 2024Q4-2025Q1) -> Q3-D-053,
+      Q3-I-044, Q3-I-048. Matched by description from the section-2 evidence list: wafer-level slack (kind 3) -> the same ids
+      as idle.logic.share (Q3-I-038, Q3-I-040, Q3-I-036, Q3-D-016, Q3-D-072, Q3-I-041, Q3-I-028, Q3-I-035); qualification
+      pipeline (kind 2: CIP / (machinery + CIP) 0.12-0.24, dwell 2.5-28 months, about 1,550 domestic tools + 1,010 AMEC
+      chambers awaiting acceptance; ids as in fleet_split.md §4) -> Q3-I-037, Q3-I-042, Q3-I-034, Q3-I-093, Q3-I-049,
+      Q3-I-106. reallocation.csv lists Q3-I-017, Q3-I-049, Q3-I-079, Q3-I-106, Q3-D-053, Q3-D-076 for this row. Follows Team
+      I's suggestion (fleet_split.md §4). Handoff §4.5 names only the mix rows as narrower than today's, though this row
+      narrows too (it carries its own widen-only alternative). Now agrees with params/china_fleet.csv (0 / 0.05 / 0.25).
+    status: adopted
+    reason: >-
+      derivation adopt_claim on Q3-P09, 0 | 0.05 | 0.15; the widen-only alternative 0 | 0.05 | 0.25 is not taken (decision 10).
+
+  - id: Q3-P10
+    section: "2. Idle tools (`model.idle_tools`)"
+    param: etch.headroom
+    kind: keep
+    current: [0.45, 1.1, 1.6]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: ratio
+    grade: C
+    method: ""
+    basis: >-
+      Hua Hong Fab 7 (3.9 dry-etch tools per scanner, A) is a mature donor shape and must not be used for SMIC.
+    claims: [B14-024, Q3-I-001, Q3-I-003]
+    structure: ""
+    notes: >-
+      Proposed cell "keep (B14's 0.45 / 0.75 / 1.15 remains the best estimate for the AI subfleet)": the row keeps the
+      central 1.1 while calling B14's central 0.75 the best estimate (the phase-4 note in params/china_etch.csv applied B14
+      widen-only: low end lowered to 0.45, central kept). Matched by name: "B14's 0.45 / 0.75 / 1.15" -> B14-024; "Hua Hong
+      Fab 7 (3.9 dry-etch tools per scanner, A)" -> Q3-I-001 (17 scanners) and Q3-I-003 (66 dry-etch tools). Now agrees with
+      params/china_etch.csv (0.45 / 1.1 / 1.6).
+    status: adopted
+    reason: >-
+      kept, values unchanged: etch.headroom's judgement now cites the handoff's evidence (B14-024, Q3-I-001, Q3-I-003) and its
+      reason says the handoff keeps it (grade C).
+
+  - id: Q3-P11
+    section: "2. Idle tools (`model.idle_tools`)"
+    param: smic.litho.headroom
+    kind: keep
+    current: [1.3, 1.8, 2.3]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: ratio
+    grade: C
+    method: ""
+    basis: >-
+      Team I's scanner slack 0.47-0.76 implies 1.9-4.2, but it mixes Dec 2024 litho with Dec 2024 and end-2025 output and
+      comes after two years of etch-led growth; it is not a 2022Q4 number. No new 2022 evidence.
+    claims: [B14-025, B20-006, B20_inflow-009.1]
+    structure: ""
+    notes: >-
+      Kept in the table because the handoff weighs a new Q3 quantity against the row, though it ends "No new 2022 evidence";
+      phase 7 may drop it. Slack = 1 - output / litho capacity: 0.76 = 1 - 20k/85k (Dec 2024), 0.47 = 1 - 45k/85k (end-2025
+      output against Dec 2024 litho), 0.60 a midpoint (CHECK.md #7); headroom 1 / (1 - slack) gives 1.9-4.2, above the row's
+      high end 2.3. Matched by name (idle_tools.csv sources the slack to "B14; B20 (CSIS)"): B14-025 (CSIS: litho for 85k
+      FinFET wpm against 20k 7nm output, Dec 2024), B20-006 (45k at end-2025, SemiAnalysis), B20_inflow-009.1 (CSIS, Dec
+      2024). The row is in params_smic/smic.csv (the handoff says params/smic*.csv); Now agrees with it (1.3 / 1.8 / 2.3).
+    status: adopted
+    reason: >-
+      kept: no new 2022 evidence (the handoff). smic.litho.headroom's derivation is unchanged.
+
+  # ---------------------------------------------------------------- 3. Reallocation
+  - id: Q3-P12
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.mix.lag_q
+    kind: existing
+    current: [0, 1, 4]
+    proposed: [0, 0, 2]
+    alternative: [0, 0, 4]
+    alternative_note: widen-only column
+    distribution: range
+    unit: quarters
+    grade: C
+    method: judgement
+    basis: >-
+      Ascend-over-Kirin priority in force by Feb 2024, start undated (Q3-D-035); SMIC's 2020 shock refilled within 2
+      quarters of the trough (Q3-D-067/068, A data); 2 q when a new product needs qualification (910C ~2 q, Q3-D-037).
+    claims: [Q3-D-035, Q3-D-067, Q3-D-068, Q3-D-037]
+    structure: ""
+    notes: >-
+      Proposed cell "0 / 0 / 2 (judgement)". §4.5: the proposed mix lag and ramp are narrower than today's; use the
+      widen-only column if the grade-C range rule applies. Q3-D-068 is grade C in evidence.csv (derived dollars, pooled
+      14/28nm row, 3Q20 pull-in), though the basis says "A data" (Q3-D-067 is A). Now agrees with params/china_fleet.csv
+      (0 / 1 / 4).
+    status: adopted
+    reason: >-
+      derivation adopt_claim on Q3-P12, 0 | 0 | 2; the widen-only alternative 0 | 0 | 4 is not taken (decision 10).
+
+  - id: Q3-P13
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.mix.ramp_q
+    kind: existing
+    current: [0, 2, 6]
+    proposed: [1, 2, 4]
+    alternative: [0, 2, 6]
+    alternative_note: widen-only column
+    distribution: range
+    unit: quarters
+    grade: C
+    method: judgement
+    basis: >-
+      Application mix moves up to 7 pp a quarter, 15 pp in 8 quarters (A, revenue share, price-affected); UMC 2021 4-6 pp
+      of revenue in 1-3 quarters (C, analogue). Neither measures wafers moved.
+    claims: [Q3-D-004, Q3-D-080, Q3-D-082]
+    structure: ""
+    notes: >-
+      Proposed cell "1 / 2 / 4 (judgement)"; §4.5 as for realloc.mix.lag_q. The row cites no evidence id; matched by
+      description: "application mix moves up to 7 pp a quarter, 15 pp in 8 quarters" -> Q3-D-004 (SMIC smartphone share
+      -7.1 pp 2Q24-3Q24, -15.1 pp over 8 quarters); "UMC 2021 4-6 pp of revenue in 1-3 quarters" -> Q3-D-080 (+4 pp
+      3Q20-4Q20, +6 pp to 1Q21) and Q3-D-082 (UMC: no idle pool), cited together in reallocation.md §1. The UMC quarters in
+      Q3-D-080 are 3Q20-1Q21, not 2021. Now agrees with params/china_fleet.csv (0 / 2 / 6).
+    status: adopted
+    reason: >-
+      derivation adopt_claim on Q3-P13, 1 | 2 | 4; the widen-only alternative 0 | 2 | 6 is not taken (decision 10).
+
+  - id: Q3-P14
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.mix.reach
+    kind: keep
+    current: [0.3, 0.8, 1]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the donor pool
+    grade: unsourced
+    method: ""
+    basis: >-
+      Binding constraints are contracts, N+2 shared by ≥7 AI designers, and no idle wafers (Q3-D-008, 029, 004).
+    claims: [Q3-D-008, Q3-D-029, Q3-D-004]
+    structure: ""
+    notes: >-
+      Handoff row covers realloc.mix.reach and .ceiling (Now "0.3/0.8/1; 0/1/1"), split here. Now agrees with
+      params/china_fleet.csv (0.3 / 0.8 / 1.0).
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.mix.reach's judgement now cites the handoff's evidence (Q3-D-008, Q3-D-029, Q3-D-004) and
+      its reason says the handoff keeps it (grade C).
+
+  - id: Q3-P15
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.mix.ceiling
+    kind: keep
+    current: [0, 1, 1]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the gap
+    grade: unsourced
+    method: ""
+    basis: >-
+      Binding constraints are contracts, N+2 shared by ≥7 AI designers, and no idle wafers (Q3-D-008, 029, 004).
+    claims: [Q3-D-008, Q3-D-029, Q3-D-004]
+    structure: ""
+    notes: >-
+      Handoff row covers realloc.mix.reach and .ceiling (Now "0.3/0.8/1; 0/1/1"), split here. Now agrees with
+      params/china_fleet.csv (0 / 1 / 1).
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.mix.ceiling's judgement now cites the handoff's evidence (Q3-D-008, Q3-D-029, Q3-D-004) and
+      its reason says the handoff keeps it (grade C).
+
+  - id: Q3-P16
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.mix.lag_q.hbm
+    kind: new
+    current: null
+    proposed: [1, 2, 4]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: C
+    method: analogue (low end judgement)
+    basis: >-
+      Central lag 2 from yield learning ≥2 q per generation and customer qualification 2-3 q (Q3-D-077, 030); low end 1 is
+      judgement. Ramp from incumbents converting >20% of DRAM lines in ~5-6 q (Q3-D-027; a lower bound on lines, dated from
+      the demand inflection). These speeds are an upper bound for CXMT, which has no HBM line in filings. China-specific:
+      CXMT switched its own DDR4 starts to DDR5/LPDDR on the same lines in about 2 q from end-2024, with no large idle
+      equipment (Q3-I-036, Q3-D-015, A): commodity-to-commodity only. One DRAM wafer moved yields 1/3-1/4 of its commodity
+      bits (Q3-D-025, 013).
+    claims: [Q3-D-077, Q3-D-030, Q3-I-036, Q3-D-015, Q3-D-071, Q3-D-074, Q3-D-075]
+    structure: "new rows realloc.mix.lag_q.hbm, realloc.mix.ramp_q.hbm (today HBM groups fall back to the common rows)"
+    notes: >-
+      Row heading "HBM mix (new rows realloc.mix.lag_q.hbm, realloc.mix.ramp_q.hbm; today HBM groups fall back to the common
+      rows)"; Now "(common rows)", i.e. realloc.mix.lag_q 0 / 1 / 4 in params/china_fleet.csv. Proposed cell "lag 1 / 2 / 4,
+      ramp 2 / 5 / 8"; grade cell "C (analogue)". No widen-only column; against the common row it replaces for HBM groups,
+      the low end rises from 0 to 1 and the central from 1 to 2. One handoff row, split by quantity: lag -> Q3-D-077,
+      Q3-D-030, with the China datum Q3-I-036, Q3-D-015; the bits-per-wafer ids (Q3-D-025, Q3-D-013) are on
+      realloc.mix.yield.hbm. "No HBM line in filings" carries no id here; matched to Q3-D-071, Q3-D-074, Q3-D-075, which the
+      handoff cites for the same fact in §1. The low end 1 has no sourced duration (CHECK.md #11).
+    status: adopted
+    reason: >-
+      new row realloc.mix.lag_q.hbm (params/china_phase7_q3.csv), adopt_claim on Q3-P16, 1 | 2 | 4; the HBM groups read it in
+      place of the common realloc.mix.lag_q through the group, chain, common lookup (no flag; docs/phase7/deviations/q3.yaml,
+      P7-Q3-03).
+
+  - id: Q3-P17
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.mix.ramp_q.hbm
+    kind: new
+    current: null
+    proposed: [2, 5, 8]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: C
+    method: analogue
+    basis: >-
+      Central lag 2 from yield learning ≥2 q per generation and customer qualification 2-3 q (Q3-D-077, 030); low end 1 is
+      judgement. Ramp from incumbents converting >20% of DRAM lines in ~5-6 q (Q3-D-027; a lower bound on lines, dated from
+      the demand inflection). These speeds are an upper bound for CXMT, which has no HBM line in filings. China-specific:
+      CXMT switched its own DDR4 starts to DDR5/LPDDR on the same lines in about 2 q from end-2024, with no large idle
+      equipment (Q3-I-036, Q3-D-015, A): commodity-to-commodity only. One DRAM wafer moved yields 1/3-1/4 of its commodity
+      bits (Q3-D-025, 013).
+    claims: [Q3-D-027, Q3-I-036, Q3-D-015, Q3-D-071, Q3-D-074, Q3-D-075]
+    structure: "new rows realloc.mix.lag_q.hbm, realloc.mix.ramp_q.hbm (today HBM groups fall back to the common rows)"
+    notes: >-
+      Now "(common rows)", i.e. realloc.mix.ramp_q 0 / 2 / 6 in params/china_fleet.csv; against it the HBM ramp is 2 / 5 / 8
+      (every end higher). Grade cell "C (analogue)". No widen-only column. One handoff row, split by quantity: ramp ->
+      Q3-D-027, with the China datum Q3-I-036, Q3-D-015; "no HBM line in filings" matched to Q3-D-071, Q3-D-074, Q3-D-075 as
+      for realloc.mix.lag_q.hbm. Q3-D-027's 5-6 q is the researcher's dating from the demand inflection, and ">20%" is a
+      lower bound on lines (CHECK.md #11).
+    status: adopted
+    reason: >-
+      new row realloc.mix.ramp_q.hbm (params/china_phase7_q3.csv), adopt_claim on Q3-P17, 2 | 5 | 8; read as realloc.mix.lag_q.hbm
+      is (P7-Q3-03).
+
+  - id: Q3-P18
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.mix.yield.hbm
+    kind: new
+    current: null
+    proposed: [0.25, null, 0.333]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of a commodity wafer's bits
+    grade: C
+    method: analogue
+    basis: >-
+      One DRAM wafer moved yields 1/3-1/4 of its commodity bits (Q3-D-025, 013). [§4.4] HBM conversion efficiency. If the
+      HBM chain converts DRAM wafers, apply 1/3-1/4 bits per wafer moved (above).
+    claims: [Q3-D-025, Q3-D-013]
+    structure: If the HBM chain converts DRAM wafers, apply 1/3-1/4 bits per wafer moved
+    notes: >-
+      Stated in the HBM mix row of §3 and again as structural point §4.4 (SUMMARY.md: "count 1/3-1/4 of commodity bits per
+      wafer moved"); no model row exists. 1/4 to 1/3 (0.333 = 1/3 rounded), no central stated; grade as the handoff gives
+      for the HBM rows ("C (analogue)"). Q3-D-025: HBM3E needs 3x the wafer area per bit of DDR5, over 4x for HBM4E
+      (Micron); Q3-D-013: DRAM:HBM bits per wafer above 3, and CXMT HBM3 yield about 25% (SemiAnalysis via press). The
+      handoff does not say whether the 25% yield is inside the 1/3-1/4 (which matches the 3-4x area ratio alone) or applies
+      on top of it; and "over 4x for HBM4E" would put the low end below 1/4.
+    status: adopted
+    reason: >-
+      new row realloc.mix.yield.hbm (params/china_phase7_q3.csv), adopt_claim on Q3-P18 with the midpoint as its central (0.25 |
+      0.2915 | 0.333; the handoff states none, so the values differ from its 0.25 | - | 0.333 only by that central); read under
+      model.realloc_hbm_yield (default true; variant realloc_hbm_yield_off; P7-Q3-03).
+
+  - id: Q3-P19
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.parts.reach
+    kind: keep
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the donor pool
+    grade: unsourced
+    method: ""
+    basis: >-
+      No stripping of running tools documented in China (EN/ZH; Russia unreachable). Compatibility: NXT:1970Ci→1980Di field
+      upgrade; new stage, immersion hood and sensors from NXT:2050i on (Q3-D-039/040, A for the page). Inference, not stated
+      by ASML: 2050i/2100i receivers have few compatible donors. Spares are bought at scale (CXMT RMB 2.7/4.1/5.3bn in
+      2022-24, Q3-D-018, A); their price index rose to 148-157 in 2023-24 and fell back to 97 in 1H25, with no stated cause,
+      and deflated volume tracked capacity (Q3-D-019). Usable fraction: qualitative only, pointing low (Q3-D-049).
+    claims: [Q3-D-039, Q3-D-040, Q3-D-018, Q3-D-019, Q3-D-049]
+    structure: ""
+    notes: >-
+      Handoff row "`realloc.parts.*`, `.parts.yield`, `.parts.reach.etch`, `.parts.reach.hbm` | keep all", split into
+      Q3-P19..P25; `realloc.parts.*` read as the channel rows reach, lag_q, ramp_q, ceiling (the B21 per-group rows
+      realloc.parts.reach.b21.hbm_* in params/china_phase6.csv are not listed; reallocation.csv says they are unchanged).
+      Grade cell "unsourced (compatibility facts A)"; reallocation.csv grades the parts channel "C (unchanged); compatibility
+      facts A". The spare-part price index is in Q3-D-018 (100 / 148.3 / 156.5 / 97.3), the deflated volume in Q3-D-019. Now
+      column blank; params/china_fleet.csv has 0.3 / 0.7 / 1.
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.parts.reach's judgement now cites the handoff's evidence (Q3-D-039, Q3-D-040, Q3-D-018,
+      Q3-D-019, Q3-D-049) and its reason says the handoff keeps it (grade C).
+
+  - id: Q3-P20
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.parts.lag_q
+    kind: keep
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: unsourced
+    method: ""
+    basis: >-
+      No stripping of running tools documented in China (EN/ZH; Russia unreachable). Compatibility: NXT:1970Ci→1980Di field
+      upgrade; new stage, immersion hood and sensors from NXT:2050i on (Q3-D-039/040, A for the page). Inference, not stated
+      by ASML: 2050i/2100i receivers have few compatible donors. Spares are bought at scale (CXMT RMB 2.7/4.1/5.3bn in
+      2022-24, Q3-D-018, A); their price index rose to 148-157 in 2023-24 and fell back to 97 in 1H25, with no stated cause,
+      and deflated volume tracked capacity (Q3-D-019). Usable fraction: qualitative only, pointing low (Q3-D-049).
+    claims: [Q3-D-039, Q3-D-040, Q3-D-018, Q3-D-019, Q3-D-049]
+    structure: ""
+    notes: >-
+      Part of the handoff's parts row (see Q3-P19). Now column blank; params/china_fleet.csv has 0 / 1 / 2.
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.parts.lag_q's derivation, adopt_range on B15-011, stands; the handoff proposes no change.
+
+  - id: Q3-P21
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.parts.ramp_q
+    kind: keep
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: unsourced
+    method: ""
+    basis: >-
+      No stripping of running tools documented in China (EN/ZH; Russia unreachable). Compatibility: NXT:1970Ci→1980Di field
+      upgrade; new stage, immersion hood and sensors from NXT:2050i on (Q3-D-039/040, A for the page). Inference, not stated
+      by ASML: 2050i/2100i receivers have few compatible donors. Spares are bought at scale (CXMT RMB 2.7/4.1/5.3bn in
+      2022-24, Q3-D-018, A); their price index rose to 148-157 in 2023-24 and fell back to 97 in 1H25, with no stated cause,
+      and deflated volume tracked capacity (Q3-D-019). Usable fraction: qualitative only, pointing low (Q3-D-049).
+    claims: [Q3-D-039, Q3-D-040, Q3-D-018, Q3-D-019, Q3-D-049]
+    structure: ""
+    notes: >-
+      Part of the handoff's parts row (see Q3-P19). Now column blank; params/china_fleet.csv has 0 / 2 / 4.
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.parts.ramp_q's judgement now cites the handoff's evidence (Q3-D-039, Q3-D-040, Q3-D-018,
+      Q3-D-019, Q3-D-049) and its reason says the handoff keeps it (grade C).
+
+  - id: Q3-P22
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.parts.ceiling
+    kind: keep
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the gap
+    grade: unsourced
+    method: ""
+    basis: >-
+      No stripping of running tools documented in China (EN/ZH; Russia unreachable). Compatibility: NXT:1970Ci→1980Di field
+      upgrade; new stage, immersion hood and sensors from NXT:2050i on (Q3-D-039/040, A for the page). Inference, not stated
+      by ASML: 2050i/2100i receivers have few compatible donors. Spares are bought at scale (CXMT RMB 2.7/4.1/5.3bn in
+      2022-24, Q3-D-018, A); their price index rose to 148-157 in 2023-24 and fell back to 97 in 1H25, with no stated cause,
+      and deflated volume tracked capacity (Q3-D-019). Usable fraction: qualitative only, pointing low (Q3-D-049).
+    claims: [Q3-D-039, Q3-D-040, Q3-D-018, Q3-D-019, Q3-D-049]
+    structure: ""
+    notes: >-
+      Part of the handoff's parts row (see Q3-P19). Now column blank; params/china_fleet.csv has 0.3 / 1 / 1.
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.parts.ceiling's judgement now cites the handoff's evidence (Q3-D-039, Q3-D-040, Q3-D-018,
+      Q3-D-019, Q3-D-049) and its reason says the handoff keeps it (grade C).
+
+  - id: Q3-P23
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.parts.yield
+    kind: keep
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: unsourced
+    method: ""
+    basis: >-
+      No stripping of running tools documented in China (EN/ZH; Russia unreachable). Compatibility: NXT:1970Ci→1980Di field
+      upgrade; new stage, immersion hood and sensors from NXT:2050i on (Q3-D-039/040, A for the page). Inference, not stated
+      by ASML: 2050i/2100i receivers have few compatible donors. Spares are bought at scale (CXMT RMB 2.7/4.1/5.3bn in
+      2022-24, Q3-D-018, A); their price index rose to 148-157 in 2023-24 and fell back to 97 in 1H25, with no stated cause,
+      and deflated volume tracked capacity (Q3-D-019). Usable fraction: qualitative only, pointing low (Q3-D-049).
+    claims: [Q3-D-039, Q3-D-040, Q3-D-018, Q3-D-019, Q3-D-049]
+    structure: ""
+    notes: >-
+      Part of the handoff's parts row (see Q3-P19); the usable-fraction evidence (Q3-D-049) points low. Now column blank;
+      params/china_fleet.csv has 0.2 / 0.5 / 0.9.
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.parts.yield's derivation, adopt_range on B15-012, stands; the handoff proposes no change.
+
+  - id: Q3-P24
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.parts.reach.etch
+    kind: keep
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the donor pool
+    grade: unsourced
+    method: ""
+    basis: >-
+      No stripping of running tools documented in China (EN/ZH; Russia unreachable). Compatibility: NXT:1970Ci→1980Di field
+      upgrade; new stage, immersion hood and sensors from NXT:2050i on (Q3-D-039/040, A for the page). Inference, not stated
+      by ASML: 2050i/2100i receivers have few compatible donors. Spares are bought at scale (CXMT RMB 2.7/4.1/5.3bn in
+      2022-24, Q3-D-018, A); their price index rose to 148-157 in 2023-24 and fell back to 97 in 1H25, with no stated cause,
+      and deflated volume tracked capacity (Q3-D-019). Usable fraction: qualitative only, pointing low (Q3-D-049).
+    claims: [Q3-D-039, Q3-D-040, Q3-D-018, Q3-D-019, Q3-D-049]
+    structure: ""
+    notes: >-
+      Part of the handoff's parts row (see Q3-P19). Now column blank; params/china_fleet.csv has 0.05 / 0.3 / 0.7.
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.parts.reach.etch's derivation, adopt_range on B15-010, stands; the handoff proposes no
+      change.
+
+  - id: Q3-P25
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.parts.reach.hbm
+    kind: keep
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the donor pool
+    grade: unsourced
+    method: ""
+    basis: >-
+      No stripping of running tools documented in China (EN/ZH; Russia unreachable). Compatibility: NXT:1970Ci→1980Di field
+      upgrade; new stage, immersion hood and sensors from NXT:2050i on (Q3-D-039/040, A for the page). Inference, not stated
+      by ASML: 2050i/2100i receivers have few compatible donors. Spares are bought at scale (CXMT RMB 2.7/4.1/5.3bn in
+      2022-24, Q3-D-018, A); their price index rose to 148-157 in 2023-24 and fell back to 97 in 1H25, with no stated cause,
+      and deflated volume tracked capacity (Q3-D-019). Usable fraction: qualitative only, pointing low (Q3-D-049).
+    claims: [Q3-D-039, Q3-D-040, Q3-D-018, Q3-D-019, Q3-D-049]
+    structure: ""
+    notes: >-
+      Part of the handoff's parts row (see Q3-P19). Now column blank; params/china_fleet.csv has 0 / 0.1 / 0.4.
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.parts.reach.hbm's derivation, adopt_range on B15-035, stands; the handoff proposes no
+      change.
+
+  - id: Q3-P26
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.consumables.lag_q
+    kind: keep
+    current: [0, 0, 1]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: C
+    method: precedent
+    basis: >-
+      2022 Shanghai key-enterprise list named fabs and materials suppliers; it was set up about 8 days after the lockdown
+      began, and 91% of listed IC firms were working 23 days after that (Q3-D-085/086, B/A; China, non-AI precedent).
+    claims: [Q3-D-085, Q3-D-086]
+    structure: ""
+    notes: >-
+      Proposed cell "keep (now supported)"; handoff row covers .lag_q and .ramp_q (Now "0/0/1; 0/1/2"), split here. The 8
+      days is the time to set the list up, not for it to take effect (CHECK.md #16). Now agrees with params/china_fleet.csv
+      (0 / 0 / 1).
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.consumables.lag_q's derivation, adopt_range on B15-027 (the handoff: now supported), stands;
+      the handoff proposes no change.
+
+  - id: Q3-P27
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.consumables.ramp_q
+    kind: keep
+    current: [0, 1, 2]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: C
+    method: precedent
+    basis: >-
+      2022 Shanghai key-enterprise list named fabs and materials suppliers; it was set up about 8 days after the lockdown
+      began, and 91% of listed IC firms were working 23 days after that (Q3-D-085/086, B/A; China, non-AI precedent).
+    claims: [Q3-D-085, Q3-D-086]
+    structure: ""
+    notes: >-
+      Proposed cell "keep (now supported)"; split from the .lag_q/.ramp_q row (see Q3-P26). Now agrees with
+      params/china_fleet.csv (0 / 1 / 2).
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.consumables.ramp_q's judgement now cites the handoff's evidence (Q3-D-085, Q3-D-086) and its
+      reason says the handoff keeps it (grade C).
+
+  - id: Q3-P28
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.consumables.reach
+    kind: keep
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the donor pool
+    grade: unsourced
+    method: ""
+    basis: >-
+      ArF resist shelf life 3-6 months caps any stockpile at 1-2 q (Q3-D-032, C).
+    claims: [Q3-D-032]
+    structure: ""
+    notes: >-
+      Handoff row covers .reach and .ceiling, split here. Now column blank; params/china_fleet.csv has 0.3 / 0.8 / 1.0.
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.consumables.reach's derivation, adopt_range on B15-026, stands; the handoff proposes no
+      change.
+
+  - id: Q3-P29
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.consumables.ceiling
+    kind: keep
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the gap
+    grade: unsourced
+    method: ""
+    basis: >-
+      ArF resist shelf life 3-6 months caps any stockpile at 1-2 q (Q3-D-032, C).
+    claims: [Q3-D-032]
+    structure: ""
+    notes: >-
+      Handoff row covers .reach and .ceiling, split here. Now column blank; params/china_fleet.csv has 0 / 1 / 1.
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.consumables.ceiling's judgement now cites the handoff's evidence (Q3-D-032) and its reason
+      says the handoff keeps it (grade C).
+
+  - id: Q3-P30
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.tools.lag_q
+    kind: keep
+    current: [1, 3, 8]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: C
+    method: ""
+    basis: >-
+      vendor-stated install-to-acceptance 4-6 months for a known tool (Q3-I-065); non-OEM refurbished metrology 3-6 months
+      install-to-acceptance (Q3-D-087, A); fab-scale OEM-supported reuse 12-16 months (TI, Q3-D-092/093, C); in-place reuse
+      of a failed fab 14 months (Rongxin, B). No non-OEM scanner case.
+    claims: [Q3-I-065, Q3-D-087, Q3-D-092, Q3-D-093, Q3-D-091, Q3-I-095]
+    structure: ""
+    notes: >-
+      Row label "realloc.tools.lag_q (scanners)"; proposed cell "keep (now bracketed)". Matched by name: "Rongxin, B" ->
+      Q3-D-091 (B; 14 months from asset purchase to volume) and Q3-I-095 (A; Rongxin's permit), cited together in
+      SUMMARY.md. In quarters: 4-6 months is 1.3-2 q, 3-6 months 1-2 q, 12-16 months 4-5.3 q, 14 months 4.7 q. Q3-D-058 (a
+      contract deeming clause) was taken out of the bracket after the check (CHECK.md #1). Now agrees with
+      params/china_fleet.csv (1 / 3 / 8).
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.tools.lag_q's judgement now cites the handoff's evidence (Q3-I-065, Q3-D-087, Q3-D-092,
+      Q3-D-093, Q3-D-091, Q3-I-095) and its reason says the handoff keeps it (grade C).
+
+  - id: Q3-P31
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.tools.lag_q.etch
+    kind: existing
+    current: [1, 2, 4]
+    proposed: [1, 2, 8]
+    alternative: [1, 2, 8]
+    alternative_note: widen-only column
+    distribution: range
+    unit: quarters
+    grade: C
+    method: ""
+    basis: >-
+      The SN2 transfer dates a sale of idle stock (1-2 q, Q3-D-053) and does not measure requalification. High end from new
+      domestic tools at new customers or processes: 1-2 years for a first tool; ACM tools unaccepted >2 years (Q3-I-065,
+      056). Not relocations of Western tools; the only public bound. Piotech's deposition inventory turns about twice as
+      slowly as AMEC's etch (Q3-I-079), but AMEC counts chambers and Piotech tools, so this is indicative only.
+    claims: [Q3-D-053, Q3-I-065, Q3-I-056, Q3-I-079]
+    structure: ""
+    notes: >-
+      Widen-only column "1 / 2 / 8", identical to the proposal (only the high end moves, 4 -> 8). 1-2 years is 4-8 q; ACM's
+      ">2 years" (Q3-I-056, mostly wet clean and plating, some PECVD) lies above the proposed high end of 8 q. The high end
+      rests on new domestic tools at new customers, not relocated Western tools (CHECK.md #5). Now agrees with
+      params/china_fleet.csv (1 / 2 / 4).
+    status: adopted
+    reason: >-
+      derivation adopt_claim on Q3-P31, 1 | 2 | 8; the handoff's widen-only column is the same.
+
+  - id: Q3-P32
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.tools.reach
+    kind: keep
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the donor pool
+    grade: unsourced
+    method: ""
+    basis: >-
+      Low end of scanner reach (0) is supported by the absence of any case. No measurement of a moved tool's output exists
+      anywhere public.
+    claims: []
+    structure: ""
+    notes: >-
+      Handoff row covers realloc.tools.reach, .ramp_q, .ceiling, .derate, .reach.etch, .reach.hbm ("keep all", unsourced);
+      only .reach is transcribed, because only its low end is said to be supported; the others cite no new evidence (the
+      derate sentence records an absence). No evidence id: the support is the absence of any documented scanner move
+      between operating Chinese fabs. Now column blank; params/china_fleet.csv has 0 / 0.6 / 0.86.
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.tools.reach's derivation, adopt_range on B15-016, stands; the handoff cites no evidence row
+      (its low end, 0, rests on the absence of any documented scanner move).
+
+  - id: Q3-P33
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.service.lag_q
+    kind: keep
+    current: [0, 1, 3]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: B
+    method: precedent
+    basis: >-
+      The 2022 list prioritised ASML Shanghai and Applied Materials China, i.e. OEM service arms a cut removes (Q3-D-085).
+    claims: [Q3-D-085]
+    structure: ""
+    notes: >-
+      Proposed cell "keep (low end now supported)"; grade cell "B (precedent)". reallocation.csv grades the same row "C (lag
+      low end, precedent)", and CHECK.md #15 says these China precedents (flagged as analogues) should be capped at C; the
+      handoff keeps B. Now agrees with params/china_fleet.csv (0 / 1 / 3).
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.service.lag_q's derivation, adopt_range on B15-015 (the handoff: the low end now supported),
+      stands; the handoff proposes no change.
+
+  - id: Q3-P34
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.service.reach
+    kind: keep
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of the donor pool
+    grade: unsourced
+    method: ""
+    basis: >-
+      Domestic non-OEM service is small (one metrology refurbisher: 45-58 tools a year, Q3-D-088, B).
+    claims: [Q3-D-088]
+    structure: ""
+    notes: >-
+      Handoff row covers .reach and .ramp_q, split here. Now column blank; params/china_fleet.csv has 0 / 0.6 / 1.0.
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.service.reach's derivation, adopt_range on B15-014, stands; the handoff proposes no change.
+
+  - id: Q3-P35
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.service.ramp_q
+    kind: keep
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: unsourced
+    method: ""
+    basis: >-
+      Domestic non-OEM service is small (one metrology refurbisher: 45-58 tools a year, Q3-D-088, B).
+    claims: [Q3-D-088]
+    structure: ""
+    notes: >-
+      Handoff row covers .reach and .ramp_q, split here. Now column blank; params/china_fleet.csv has 0 / 2 / 4.
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.service.ramp_q's judgement now cites the handoff's evidence (Q3-D-088) and its reason says
+      the handoff keeps it (grade C).
+
+  - id: Q3-P36
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.rest_floor
+    kind: keep
+    current: [0.3, 0.6, 0.9]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share of baseline output
+    grade: unsourced
+    method: ""
+    basis: >-
+      SMIC protected and expanded mature output in 2021 (Q3-D-070); CXMT output contracted through 2027 (Q3-D-012); IC
+      ranked above autos in 2022 (Q3-D-086).
+    claims: [Q3-D-070, Q3-D-012, Q3-D-086]
+    structure: ""
+    notes: >-
+      Grade cell "unsourced (direction: high)": the evidence gives a direction (a high floor), not a value; reallocation.csv
+      says "unsourced (direction C)". Now agrees with params/china_fleet.csv (0.3 / 0.6 / 0.9).
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.rest_floor's derivation, adopt_range on B15-030 (the handoff's evidence gives a direction, a
+      high floor, not a value), stands; the handoff proposes no change.
+
+  - id: Q3-P37
+    section: "3. Reallocation (`realloc.*`; policies none / mix / floor / full / drawn)"
+    param: realloc.intensity
+    kind: keep
+    current: [0, 0.5, 1]
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: share
+    grade: unsourced
+    method: ""
+    basis: >-
+      Revealed priority partial (Ascend over Kirin; "relatively low percentage" of SMIC on Ascend); the state can name
+      priority firms within weeks (2022).
+    claims: [Q3-D-035, Q3-D-010, Q3-D-085, Q3-D-086]
+    structure: ""
+    notes: >-
+      The row cites no evidence id; matched by description: "Ascend over Kirin" -> Q3-D-035; "relatively low percentage" of
+      SMIC on Ascend -> Q3-D-010 (the SemiAnalysis quote); "the state can name priority firms within weeks (2022)" ->
+      Q3-D-085, Q3-D-086 (reallocation.md §9 cites Q3-D-035, 010 and Q3-D-085, 086 for the same sentences). Now agrees with
+      params/china_fleet.csv (0 / 0.5 / 1).
+    status: adopted
+    reason: >-
+      kept, values unchanged: realloc.intensity's derivation, its bounding on B15-028 (widened_range), stands; the handoff
+      proposes no change.
+
+  # ---------------------------------------------------------------- 4. Structural points
+  - id: Q3-P38
+    section: "4. Structural points for the modeller"
+    param: "(reallocation donor pools)"
+    kind: structural
+    current: null
+    proposed: null
+    alternative: null
+    alternative_note: ""
+    distribution: ""
+    unit: ""
+    grade: ""
+    method: ""
+    basis: >-
+      Parts and consumables draw donors from `1 − s`, which includes the AI fabs' own non-AI pool (`near`); mix draws only
+      on `near`; whole tools only on `far` (`allocate` in `model/china.py`). So under `mix` no parts move, and under `full`
+      the near pool gives both its wafers and its parts. Plausible (the AI fabs' phone and DRAM lines are the most
+      compatible donors), but confirm it is intended.
+    claims: []
+    structure: "confirm it is intended: parts and consumables draw donors from 1 − s (including the AI fabs' near pool), mix only from near, whole tools only from far"
+    notes: >-
+      Point 1 of §4; raised by Team D (reallocation.md, "Definitions") and repeated in SUMMARY.md ("Check one structural
+      point"). No value change proposed. The pools exist as described in model/china.py: fleet_shares returns s, near =
+      fab - s and far = 1 - fab, and allocate draws the mix channel on near and parts/consumables on 1 - s, the latter only
+      under the far policies (transcriber's check).
+    status: deferred
+    reason: >-
+      a structural question the handoff asks Quinn to confirm; no change proposed
+
+  - id: Q3-P39
+    section: "4. Structural points for the modeller"
+    param: fleet.import_qual_lag_q
+    kind: new
+    current: null
+    proposed: [2, null, 8]
+    alternative: null
+    alternative_note: ""
+    distribution: range
+    unit: quarters
+    grade: C
+    method: would match the record
+    basis: >-
+      Qualification pipeline on new tools. Imported tools sit 2.5-28 months between arrival and production (CIP dwell,
+      Q3-I-049/093, C; SMIC site-group dwell 9-69 months including buildings, Q3-I-087/088/089). If the model counts imports
+      as productive on arrival, a lag of about 2-8 quarters on `ai_inflow` would match the record. Not a reallocation row;
+      flagged because it interacts with `idle`.
+    claims: [Q3-I-049, Q3-I-093, Q3-I-087, Q3-I-088, Q3-I-089]
+    structure: imported Western tools enter production only after a qualification lag (a pipeline, not a pool)
+    notes: >-
+      Point 3 of §4; conditional ("If the model counts imports as productive on arrival"); no central stated. 2.5-28 months
+      is about 0.8-9.3 quarters, so the proposed 2-8 q is narrower than the dwell range it cites. The grade is the one the
+      handoff gives the CIP dwell (C); it states none for the lag itself. Q3-I-049 is equipment-only CIP dwell at Nexchip
+      2020-22 (2.5 / 3.8 / 8.2 months); Q3-I-093 is Nexchip's equipment awaiting installation, whose dwell lengthened to
+      23-28 months (fleet_split.md §4); the SMIC site-group dwells (Q3-I-087/088/089) include buildings. CHECK.md #19(b): this
+      point first cited "I2b" for the SMIC dwell. Under the default ai_inflow: own (configs/toy.yaml), fleet_shares in
+      model/china.py adds ai_inflow_share of new imports to the AI fabs' share with no lag term, so the condition appears to
+      hold (transcriber's reading).
+    status: adopted
+    reason: >-
+      new row fleet.import_qual_lag_q (params/china_phase7_q3.csv), adopt_claim on Q3-P39 with the midpoint as its central (2 | 5
+      | 8; the handoff states none, so the values differ from its 2 | - | 8 only by that central); read under model.import_qual
+      pipeline (default; variant import_qual_arrival; P7-Q3-01), on every group's Western imports (the handoff's lag 'on
+      ai_inflow').

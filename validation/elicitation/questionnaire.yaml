@@ -1,0 +1,784 @@
+# Structured expert elicitation under Cooke's classical model (docs/elicitation/protocol.md). NOT SENT: sending it is Quinn's decision.
+#
+# This file holds the answers to the seed questions and is never shown to experts. The experts' copy is generated from it without
+# the answers, evidence ids or parameter names: python -m pipeline.validation.elicitation_package (docs/elicitation/questionnaire_for_experts.md).
+# Scoring: python -m pipeline.validation.cooke --answers validation/elicitation/answers.csv
+#
+# Each question asks for the 5th, 50th and 95th percentiles. scale: log for quantities spanning orders of magnitude (the information
+# score and the decision maker are then computed on the log scale).
+#
+# Version 2 (phase 7, Quinn's decision 9: "don't send it; rebuild its targets after B"): the targets rebuilt on the decision-based value
+# of information (D.4). The seed questions and the scenario are unchanged.
+#
+# Version 3 (phase 8, Q96: "rebuild the gap list and the elicitation targets on this"): the targets rebuilt on the ranking with
+# china_soften's common factor held fixed (conditional EVPPI; deviation D186). The selection rule is version 2's, now applied by
+# pipeline.validation.elicitation_targets (validation/results/elicitation_targets.csv, a Snakemake rule) so that a new canonical run
+# re-selects the targets; its one judgement, whether an expert can answer a parameter as an observable quantity, is the list
+# selection.not_observable. The seed questions and the scenario are unchanged.
+# Re-selected on phase 8's canonical run p6-66109b1a0114 (22 October 2026): T18, T19, T21, T11, T22 and T12 stay; T26 to T29 are new;
+# T20, T23, T24 and T25 (selected on p6-2c20f5afd7eb) are retired, their ids not reused.
+#
+# Version 4 (phase 8b): re-selected by the same rule on phase 8b's canonical run p6-8b51de7f305a (22 October 2026). None of the first
+# twenty-two ranked parameters is skipped as not observable. T26, T11 and T22 stay; T30 to T36 are new; T18, T19, T21, T27, T28, T29
+# and T12 (version 3) are retired, their ids not reused. The seed questions and the scenario are unchanged. Two of the new targets,
+# T31 (west.inp.supply_ratio0) and T33 (west.germanium.design_out), did not change the West's compute in a read check (the batch
+# West block at the default settings, 500 draws of every ranged parameter, each moved from its low to its high under four
+# retaliation cuts: no draw moved; docs/evkit/readings/QV4.md): their rank is likely noise above the permutation floor. They are
+# kept because the rule selects them and both are observable; whether to keep them before sending is Quinn's question.
+#
+# Version 5 (FIX-047, deviation D201): the value of information rebuilt on the same canonical run p6-8b51de7f305a with a parameter
+# that no decision depends on (pipeline/validation/reads.py) scored zero and west_adjust's common factor held fixed (22 October 2026).
+# Re-selected by the same rule. Two of the first twenty-seven ranked parameters are skipped as not observable (reach.w.us.us_firm and
+# hbm_depo.depo_kit.k, below). T30, T26, T11, T34 and T35 stay; T37 to T41 are new; version 4's T22, T31, T32, T33 and T36 (rows
+# that move no decision under FIX-047; T31 and T33 had failed version 4's read check) are retired, their ids not reused. T39 asks the
+# parameter that version 3's T25 asked, with T25's text, under a new id. The seed questions and the scenario are unchanged.
+#
+# Version 5, two modules (hill-climb round 1, D-HC-03; docs/hillclimb/readings/WS.md): every question carries `module`. T34 and T35
+# (data-centre power, magnets) form the West module, put to grid / data-centre power and rare-earth magnet experts and scored only
+# on that module's own seeds (S13 to S20, new); the other eight targets and seeds S1 to S12 form the equipment module, as before.
+# pipeline.validation.elicitation_package builds one experts' copy per module (the West's with a `_west` suffix) and
+# pipeline.validation.cooke scores one module at a time (--module). Targets, their texts and the scenario are unchanged.
+#
+# Version 6 (hill-climb round 1, block QV6; docs/hillclimb/readings/QV6.md): re-selected by the same rule on the round-1 canonical
+# run p6-6fa8548e7d22 (23 October 2026). One of the first twenty-seven ranked parameters is newly skipped as not observable
+# (west.gallium.supply_ratio0, below; hbm_depo.depo_kit.k, rank 11, stays skipped). T26, T34, T30, T11, T35 and T40 stay; T42 to
+# T45 are new (T42 and T43 in the West module, T44 and T45 in the equipment module); version 5's T37, T38, T39 and T41 are retired,
+# their ids not reused. Kept questions keep their ids and text. The seed questions and the scenario are unchanged.
+#
+# Version 7 (hill-climb round 3, block QV7; docs/hillclimb/readings/QV7.md): re-selected by the same rule on the round-3 canonical
+# run p6-02e25a9d3a50 (23 October 2026), whose value of information holds every copula group's factor fixed (D-HC-14). Five of the
+# first thirty ranked parameters are newly skipped as not observable (hbm_thin.wheel_blade.cover_scale, west.nd_magnet.supply_ratio0,
+# hbm.headroom, realloc.consumables.ceiling and litho.light_src.cover_scale, below; hbm_depo.depo_kit.k and
+# west.gallium.supply_ratio0 stay skipped). T42, T26
+# and T45 stay; T46 to T52 are new, all in the equipment module (T49 asks version 5's T38's parameter with T38's text, T52 version
+# 2's T13's with T13's text, under new ids); version 6's T34, T30, T11, T35, T43, T44 and T40 are retired, their ids not reused.
+# The West module keeps one target (T42). Kept questions keep their ids and text. The seed questions and the scenario are unchanged.
+#
+# Version 8 (hill-climb round 4, block QV8; docs/hillclimb/readings/QV8.md): re-selected by the same rule on the round-4 canonical
+# run p6-172c9c6c33fe (23 October 2026). Block MG (D219) split west.nd_magnet.china_share into west.nd_magnet.exposure x
+# west.nd_magnet.origin_share (the origin on the US Census record), so the ranking now names the exposure factor (rank 1) and T42's
+# parameter scores zero. Three of the first twenty-six ranked parameters are newly skipped as not observable
+# (west.faraday.supply_ratio0, litho.gen_spares.cover_scale and west.src.gas.share, below; the earlier
+# nine stay on the list, four of them among the first twenty-six). T26, T45, T46, T47, T50 and T51 stay; T53 to T56 are new
+# (T53 in the West module, asking the exposure factor in T42's place; T54 asks version 2's T11's parameter with T11's text under a
+# new id); version 7's T42, T48, T49 and T52 are retired, their ids not reused. The West module keeps one target (T53). Kept questions keep their ids and text. The seed questions and the
+# scenario are unchanged.
+#
+# Version 9 (hill-climb round 7, block QV9; docs/hillclimb/readings/QV9.md): re-selected by the same rule on the round-7 canonical
+# run p6-430f212b9155 (23 October 2026), whose ranking scores a row tied to another (worth_learning.csv: tied_to) zero. Blocks CS
+# (D226) and SO (D224) replaced two products that were not observable by rows of their own: hbm_thin.wheel_blade.cover_months (in
+# place of stock.cover_months x hbm_thin.wheel_blade.cover_scale) and west.nd_magnet.supply_own (in place of west.supply_slack x
+# west.nd_magnet.supply_ratio0); the old rows are unread under the defaults and score zero, the new ones are asked (T57, T60). No
+# parameter is newly skipped as not observable (two of the first twenty-three ranked stay skipped: hbm.headroom and
+# litho.gen_spares.cover_scale). T53, T26 and T50 stay; T57 to T63 are new (T57, T58, T59 and T63 in the equipment module, T60, T61
+# and T62 in the West module); version 8's T45, T46, T47, T51, T54, T55 and T56 are retired, their ids not reused. Kept questions
+# keep their ids and text. The seed questions and the scenario are unchanged.
+#
+# Version 10 (hill-climb round 10, block QV10; docs/hillclimb/readings/QV10.md): re-selected by the same rule on the round-10
+# canonical run p6-10a81535e424 (23 October 2026). Block HB (D231) replaced hbm.headroom (not observable) by the chain's capacity at
+# its tightest back-end step, hbm.backend_headroom, now ranked first: T64, written ahead under pending_targets, moves to the targets
+# with its id and text (pending_targets, now empty, is removed); hbm.headroom is unread and scores zero. No parameter is newly
+# skipped as not observable (one of the first fourteen ranked stays skipped: litho.gen_spares.cover_scale). T53, T57, T26, T58, T59,
+# T60 and T50 stay; T65 (West module) and T66 (equipment module) are new; version 9's T61, T62 and T63 are retired, their ids not
+# reused. Kept questions keep their ids and text. The seed questions and the scenario are unchanged.
+#
+# Version 10, amended (hill-climb round 11, block RP; docs/hillclimb/readings/RP.md). Not a re-selection: the targets are unchanged.
+# (a) T65's question gains a context paragraph from campaign c14-westpower's records (D-HC-35 as amended at FX5's merge: c14's notes
+# go to T65, not to the row), so its text changes; its id and parameter stay. (b) D-HC-36 (idle tools, after debate 6): three
+# questions written under pending_targets, T67 to T69: the share of installed scanners and of etch tools idle on the non-AI lines of
+# China's AI fabs at t=0, and the quarters to run an AI flow on them, the quantities that decide between the live specifications
+# idle_tools (model.idle_pool net) and idle_tools_net_ai. The selection rule would not select them (pending_targets says why), so they
+# are not in the experts' copies or the keys.
+#
+# Version 11 (hill-climb round 12, block QV11; docs/hillclimb/readings/QV11.md): re-selected by the same rule on the round-11
+# canonical run p6-a158e9ac4d42 (23 October 2026). Its value of information is the round-10 run's to the byte
+# (validation/results/worth_learning.csv and docs/gap_list.csv unchanged: round 11's changes are to live specifications and
+# reporting, not to the default the ranking is computed under), so the selection is unchanged: the same ten targets, the same skip
+# (litho.gen_spares.cover_scale, rank 12), nothing retired, no new id. The ranked rule had no exception that could add T67 to T69
+# (each failed one of its clauses), so the lead decided a second leg (D-HC-38, after the idle result was seen; it adds questions
+# and moves no number): selection.spec_leg, beside the ten ranked targets and never displacing one. T67 to T69 enter under it
+# (spec_questions, citing D-HC-36 and D-HC-38); pending_targets, now empty, is removed. Review AR5: T67 and T68 are narrowed to the
+# AI logic fabs' non-AI lines (SMIC's advanced fabs and the Huawei-linked fabs), since their rows are read by the logic groups only;
+# CXMT's DRAM lines are no longer asked (idle.hbm.share would carry HBM-side idle tools). The equipment module goes from 19 to 22
+# questions. Kept questions keep their ids and text. The seed questions and the scenario are unchanged.
+#
+# Version 11, amended (hill-climb round 13, block FX8; docs/hillclimb/readings/FX8.md). Not a re-selection: the targets, ids and
+# parameters are unchanged; status stays draft, not sent. (a) T67 to T69 gain a context paragraph from campaign c16-idle's notes
+# (D-HC-39), with no value for their rows. (b) T68 and T69 no longer refer to "the previous question(s)": the experts' copy
+# shuffles the order (T68 came after T58, T69 after T26), so each now states its own scope. (c) The ranked targets that read parts
+# or cover rows (T57: hbm_thin.wheel_blade.cover_months; T58: hbm_thin.wheel_blade.dom_share_end; T59: etch.sic_ring.dom_share_end;
+# no target reads a svc.* row) gain a context paragraph from campaign c15-service's notes (D-HC-37), stated both ways.
+
+version: 11
+created: '2026-10-21'
+status: retired, never sent (D-HC-41, 2026-10-26; the open rows were re-derived from the corpus instead; the selection is still computed on each run)
+selection:
+  n_targets: 10
+  targets: >-
+    The ten learnable parameters with the largest value of information for the analysis plan's decisions (pipeline.validation.voi:
+    the mean, over the two compound decisions, the claim assertions and the policy choice of analysis_plan/analysis_plan.yaml, of the
+    share of the decision's EVPI that learning the parameter would remove, each counted above its permutation noise floor; for a
+    member of the copula group china_soften (from version 5 also west_adjust, from version 7 every group: D-HC-14), its value with the group's common factor held fixed; voi_score in
+    validation/results/worth_learning.csv) among those whose derivation is a judgement with grade C, D or none and that an expert can
+    answer as an observable quantity. The model's own constructs (scenario definitions, the sampler's factors and correlations, event
+    draws, model switches, coefficients of a functional form) are not candidates. Taken in rank order. On the canonical run
+    p6-2c20f5afd7eb, one of the first eleven was skipped (conv.gamma, below); on phase 8's canonical run p6-66109b1a0114 none of the
+    first nineteen is skipped for that reason, and on phase 8b's p6-8b51de7f305a none of the first twenty-two (version 4); with the
+    value of information rebuilt under FIX-047 (version 5), two of the first twenty-seven (reach.w.us.us_firm and
+    hbm_depo.depo_kit.k, below); on hill-climb round 1's p6-6fa8548e7d22 (version 6), two of the first twenty-seven
+    (hbm_depo.depo_kit.k and west.gallium.supply_ratio0, below); on hill-climb round 3's p6-02e25a9d3a50 (version 7), seven of the
+    first thirty (hbm_thin.wheel_blade.cover_scale, west.nd_magnet.supply_ratio0, hbm.headroom, hbm_depo.depo_kit.k,
+    realloc.consumables.ceiling, west.gallium.supply_ratio0 and litho.light_src.cover_scale, below); on hill-climb round 4's
+    p6-172c9c6c33fe (version 8), seven of the first twenty-six (hbm_thin.wheel_blade.cover_scale, hbm.headroom,
+    west.nd_magnet.supply_ratio0, west.faraday.supply_ratio0, litho.gen_spares.cover_scale, hbm_depo.depo_kit.k and
+    west.src.gas.share, below); on hill-climb round 7's p6-430f212b9155 (version 9), two of the first twenty-three (hbm.headroom and
+    litho.gen_spares.cover_scale, below; a row tied to another, as hbm_thin.wheel_blade.cover_scale and west.nd_magnet.supply_ratio0
+    now are to their own rows, scores zero and is never a target); on hill-climb round 10's p6-10a81535e424 (version 10), one of
+    the first fourteen (litho.gen_spares.cover_scale, below; hbm.headroom, replaced under the default by hbm.backend_headroom, is
+    unread and scores zero); on hill-climb round 11's p6-a158e9ac4d42 (version 11), whose ranking is round 10's unchanged, the
+    same one of the first fourteen and the same ten targets. Questions kept keep their ids and text: T26 (from version 3), T50 (from version 7), T53 (from version
+    8), T57 to T60 (from version 9) and T64 (written ahead by block HB, D231); the new ones are T65 and T66. Version 9's T61, T62 and
+    T63 are retired with the re-selection on p6-10a81535e424. Version 9 kept T26, T50 and T53 and added T57 to T63. Version 8's T45, T46, T47, T51, T54, T55 and T56 are
+    retired with the re-selection on p6-430f212b9155. Version 8 kept T26, T45, T46, T47, T50 and T51 and added T53 to T56 (T54 with
+    the text of version 2's T11). Version 7's T42, T48, T49 and T52 are retired with the re-selection on p6-172c9c6c33fe (T42's parameter, west.nd_magnet.china_share, is no longer drawn under block
+    MG's split; T53 asks its exposure factor). Version 6's T34, T30, T11, T35, T43, T44 and T40 are retired with the re-selection on p6-02e25a9d3a50; version 5's T37,
+    T38, T39 and T41 with the re-selection on p6-6fa8548e7d22; version 4's T22, T31, T32, T33 and T36 with the re-selection under
+    FIX-047; version 3's T18, T19, T21, T27, T28, T29 and T12, T20 and T23 to T25 (selected on p6-2c20f5afd7eb) and version 2's other
+    targets (T2, T3, T8, T13 to T17) were retired before. No retired id is reused: most of version 2's owed their rank to the common
+    factor (T2, T8 and T17 were noted as such in version 2).
+  spec_leg:
+    max_per_version: 3
+    rule: >-
+      Leg 2 (D-HC-38, from version 11), beside the ten ranked targets above and never displacing one: questions that decide between
+      live specifications binding a headline cell (D-HC-11's binding spec), each named in a DECISIONS entry
+      (docs/hillclimb/DECISIONS.md), at most three per version. The ranked leg is blind by construction to rows the default does
+      not read, which is where such a choice can sit. A leg-2 question may ask a row the default does not read, a row set by
+      transformation or bounding when one of its decisions names that row or the question, or a structural switch (no row) whose
+      answer maps to which specification holds. It may not ask a ranked target's row. Each lists its decisions and the live
+      specifications it decides between (validation/robustness/spec_classes.csv); pipeline.validation.elicitation_targets
+      (spec_leg) checks all of this and writes the questions to elicitation_targets.csv as leg 2. Answers inform which specification
+      holds; any change of default or range from them follows the usual rules (a deviation; the range rule). Version 11: T67 to T69
+      (D-HC-36, D-HC-38).
+  not_observable:
+    - param: conv.gamma
+      why: >-
+        a coefficient of the model's own functional form (the chip yield eta_Z = eta_Z0 x (1 - gamma x (1 - U_litho / N_litho))), not a
+        quantity an expert can observe
+    - param: reach.w.us.us_firm
+      why: >-
+        a relative weight with no scale of its own: model/reach.py normalises it within the set reach.w.us.* (five rows: us_firm,
+        a5_us, us_firm_nonus, third_party, remote), so only its ratio to the other four matters; the observable quantity (the share of
+        the servicing of US-produced tools at Chinese-owned fabs done by US-organised firms' US staff) depends on all five rows, and an
+        expert's share does not fix this row alone
+    - param: hbm_depo.depo_kit.k
+      why: >-
+        the shape coefficient of the Weibull law the model assumes for the part's time to failure (model/core.py, weibull_bins, with
+        mean life hbm_depo.depo_kit.mean_yr), a coefficient of the model's own functional form, as conv.gamma is; what an expert can
+        observe, the spread of the kit's service lives, depends on it and on the mean life together
+    - param: west.gallium.supply_ratio0
+      why: >-
+        a multiplier on a common factor, with no scale of its own: under the default west_mode sites, model/west.py sets the input's
+        supply capacity over baseline demand to west.supply_slack x west.gallium.supply_ratio0, and west.supply_slack (range 1 to 2) is
+        one factor shared by every site and hardware input; the observable quantity (gallium supply capacity over the baseline demand
+        of the hardware that needs it) is the product of the two rows, and an expert's ratio does not fix this row alone (as
+        reach.w.us.us_firm)
+    - param: hbm_thin.wheel_blade.cover_scale
+      why: >-
+        a multiplier on a common factor, with no scale of its own: model/china.py (_parts) sets the part's stock to stock.cover_months x
+        hbm_thin.wheel_blade.cover_scale months of use, and stock.cover_months (range 6 to 24) is one row shared by every part; the
+        observable quantity (the months of use of grinding wheels and dicing blades Chinese HBM makers hold in stock) is the product
+        of the two rows (the derivation reads B12-076's 12 months as 1 at the common cover's central), and an expert's months do not
+        fix this row alone (as west.gallium.supply_ratio0); since block CS (D226) the row is read only under the variant consumable_cover_scaled, and the
+        default reads the observable months themselves, hbm_thin.wheel_blade.cover_months (T57)
+    - param: litho.light_src.cover_scale
+      why: >-
+        a multiplier on a common factor, as hbm_thin.wheel_blade.cover_scale: the part's stock is stock.cover_months x
+        litho.light_src.cover_scale months of use (model/china.py, _parts; the row's note: "part-specific multiplier on
+        stock.cover_months"), so the observable quantity (the months of light-source parts Chinese fabs hold in stock) is the product
+        of the two rows, and an expert's months do not fix this row alone
+    - param: west.nd_magnet.supply_ratio0
+      why: >-
+        a multiplier on a common factor, as west.gallium.supply_ratio0: under the default west_mode sites, model/west.py sets the
+        input's supply capacity over baseline demand to west.supply_slack x west.nd_magnet.supply_ratio0 (the default west_supply
+        own_gate replaces the product only for an input with a west.<j>.supply_own row, and nd_magnet has none); the observable
+        quantity (NdFeB magnet supply capacity over data-centre cooling's baseline demand) is the product of the two rows, and an
+        expert's ratio does not fix this row alone; since block SO (D224) the row is read only under the variant nd_magnet_supply_common, and the
+        default reads the observable ratio itself, west.nd_magnet.supply_own (T60)
+    - param: hbm.headroom
+      why: >-
+        a common factor of five rows, with no step's scale of its own: model/china.py (_groups, headroom_scale) sets each HBM step's
+        capacity over logic output at t=0 to hbm.headroom x <step>.headroom (hbm_tsv, hbm_depo, hbm_bond, hbm_thin, hbm_metro: each 0.6
+        to 1.8, central 1), so the chain's capacity is hbm.headroom x the smallest of the five multipliers; the observable quantity
+        (China's HBM capacity over its AI-logic output, or any one step's) is that product, and an expert's ratio does not fix this
+        row alone (as west.gallium.supply_ratio0, with the factor and the multipliers' roles reversed); since block HB (D231) the
+        row is read only under the variant hbm_headroom_common, and the default reads the observable product itself, the chain's
+        capacity at its tightest step, hbm.backend_headroom (T64, a target from version 10), which replaces this entry
+    - param: realloc.consumables.ceiling
+      why: >-
+        a bound on a step of the model's own reallocation algorithm, not a quantity: model/china.py (allocate) caps the one combined
+        parts-and-consumables channel at min(realloc.parts.ceiling, realloc.consumables.ceiling) x the AI subfleet's need, after the
+        idle-tool and product-mix channels have taken theirs, so this row acts only where it is the smaller of the two and its effect
+        depends on the channels before it; its note calls it a placeholder ("1 is no ceiling"), and what an expert could observe (how
+        much of the AI fabs' shortfall diverting parts and consumables from China's other fabs could fill) does not fix it alone
+    - param: west.faraday.supply_ratio0
+      why: >-
+        a multiplier on a common factor, as west.gallium.supply_ratio0: under the default west_mode sites (with the default
+        west_hardware, which builds the optics layer that needs Faraday rotators and isolators), model/west.py sets the input's supply
+        capacity over baseline demand to west.supply_slack x west.faraday.supply_ratio0 (the default west_supply own_gate replaces the
+        product only for an input with a west.<j>.supply_own row, and faraday has none; the row's note: "now a multiplier on
+        west.supply_slack under west_mode: sites"); the observable quantity (Faraday rotator and isolator supply capacity over the AI
+        optics' baseline demand) is the product of the two rows, and an expert's ratio does not fix this row alone
+    - param: litho.gen_spares.cover_scale
+      why: >-
+        a multiplier on a common factor, as litho.light_src.cover_scale: the part's stock is stock.cover_months x
+        litho.gen_spares.cover_scale months of use (model/china.py, _parts: pool_per_slot = stock.cover_months x cover_scale / 12 x
+        ...), and stock.cover_months (range 6 to 24) is one row shared by every part; the observable quantity (the months of general
+        lithography spares Chinese fabs hold in stock) is the product of the two rows, and an expert's months do not fix this row alone
+    - param: west.src.gas.share
+      why: >-
+        a relative weight with no scale of its own, as reach.w.us.us_firm: model/west.py (_sites) normalises it within the set
+        west.src.*.share (three rows: grid, gas, solar_storage; gate0 = ... x share / sum of the shares; the row's unit is "weight" and
+        west.src.grid.share's note says "weights are normalised over sources"), so only its ratio to the other two matters; the
+        observable quantity (the share of new US data-centre power from on-site or dedicated gas) depends on all three rows, and an
+        expert's share does not fix this row alone
+  seeds: >-
+    Quantities from the experts' field whose values are recorded in grade-A evidence (company filings, customs data, government
+    statistics) and that experts are unlikely to know to two significant figures. They are not shown in the experts' copy.
+    The West module's seeds (S13 to S20) are quoted from official records and filings captured with evkit (their `captures`), not
+    from evidence rows.
+modules:
+  equipment:
+    experts: >-
+      6 to 10 people with direct knowledge of semiconductor equipment service and supply in China, at least one or two with HBM
+      back-end knowledge (docs/elicitation/protocol.md, Experts)
+    uses_scenario: true
+  west:
+    experts: >-
+      3 to 5 people who know data-centre power supply (grid interconnection, transformers, on-site generation) and rare-earth magnet
+      supply chains (docs/hillclimb/DECISIONS.md, D-HC-03)
+    uses_scenario: false
+
+seed_questions:
+  - id: S1
+    kind: seed
+    module: equipment
+    question: "What share of ASML's total net sales in 2025 came from customers in China (ASML's FY2025 annual report, sales by geographic region)?"
+    unit: percent of total net sales
+    answer: 29.14
+    evidence: [W2-001]
+  - id: S2
+    kind: seed
+    module: equipment
+    question: "How many employees did ASML have in mainland China in early 2025, as stated by ASML?"
+    unit: people
+    answer: 1900
+    scale: log
+    evidence: [W3-069, W3-013]
+  - id: S3
+    kind: seed
+    module: equipment
+    question: "What was the capacity utilisation of CanSemi (粤芯半导体, Guangzhou, 12-inch) over 2025, as reported in its prospectus (annual output over annual capacity)?"
+    unit: percent
+    answer: 96.38
+    evidence: [Q3-I-028]
+  - id: S4
+    kind: seed
+    module: equipment
+    question: "How many AI chips and accelerator cards (all product lines, including edge) did Cambricon sell in its fiscal year 2025 (annual report, units sold)?"
+    unit: units (chips and cards)
+    answer: 117436
+    scale: log
+    evidence: [Q4-1-009]
+  - id: S5
+    kind: seed
+    module: equipment
+    question: "What was Hygon Information Technology's total operating revenue in the first half of 2026 (interim report)?"
+    unit: million RMB
+    answer: 9099.02
+    scale: log
+    evidence: [Q4-1-021]
+  - id: S6
+    kind: seed
+    module: equipment
+    question: "What intelligent computing capacity (FP16) was in use in China at the end of June 2025, according to the Ministry of Industry and Information Technology?"
+    unit: EFLOPS (FP16)
+    answer: 788
+    scale: log
+    evidence: [Q4-2-032]
+  - id: S7
+    kind: seed
+    module: equipment
+    question: "What was the value of China's 2025 imports from Malaysia under HS 847150 (processing units: servers and similar), as reported by China's customs?"
+    unit: million USD
+    answer: 2411
+    scale: log
+    evidence: [Q6-3-016]
+  - id: S8
+    kind: seed
+    module: equipment
+    question: "How much unwrought gallium did China export in 2024, according to China's customs (GACC)?"
+    unit: kg
+    answer: 14364
+    scale: log
+    evidence: [B3_episodes-004.3]
+  - id: S9
+    kind: seed
+    module: equipment
+    question: "How many plasma dry-etch tools (China tariff line 8486.20.41) did China import in 2025, in customs units?"
+    unit: tools (customs units)
+    answer: 1627
+    scale: log
+    evidence: [Q7-A-015]
+  - id: S10
+    kind: seed
+    module: equipment
+    question: "How many CVD tools (China tariff line 8486.20.21) did China import in 2025, in customs units?"
+    unit: tools (customs units)
+    answer: 1782
+    scale: log
+    evidence: [Q7-A-016]
+  - id: S11
+    kind: seed
+    module: equipment
+    question: "What share of Camtek's total 2025 revenue came from sales to China (Camtek's 2025 annual report)?"
+    unit: percent of revenue
+    answer: 49
+    evidence: [Q7-B-066]
+  - id: S12
+    kind: seed
+    module: equipment
+    question: "What share of Nova's total 2025 sales went to customers located in China (Nova's 2025 annual report)?"
+    unit: percent of sales
+    answer: 33
+    evidence: [Q7-B-068]
+  # The West module's seeds (D-HC-03; docs/hillclimb/readings/WS.md). Realised, published quantities in data-centre power supply and
+  # rare-earth magnet supply, each answer quoted from a record captured with evkit (captures: ids in evidence/evkit/store; source: the
+  # record and the exact figures), or summed from the rows of one such record where the record gives months or lines (said in source).
+  # None is a derivation's evidence row for a model parameter. They carry no evidence ids: they are calibration seeds, not evidence.
+  - id: S13
+    kind: seed
+    module: west
+    question: >-
+      How many tonnes of rare-earth permanent magnets (China customs code 8505.1110, mostly sintered NdFeB) did China export to all
+      destinations in calendar year 2025, according to China's customs (GACC)?
+    unit: tonnes
+    answer: 57401.342
+    scale: log
+    captures: [C-4ed6cd2c4ac647ac]
+    source: >-
+      GACC interactive tables (stats.customs.gov.cn, exported 2026-10-08), as kept in trade_data/out/C1_gacc_china_magnet_exports_monthly.csv
+      (manual capture), column to_world_tonnes, the sum of its twelve 2025 rows: 6360.769, 3585.760, 5324.875, 2632.273, 1238.877,
+      3187.723, 5575.158, 6147.379, 5773.337, 5473.183, 6150.101, 5951.907.
+  - id: S14
+    kind: seed
+    module: west
+    question: >-
+      How many tonnes of sintered NdFeB permanent magnets (US tariff line HTS 8505.11.0070) did the United States import from all
+      countries in calendar year 2025 (US Census Bureau, general imports, net weight)?
+    unit: tonnes
+    answer: 6141.276
+    scale: log
+    captures: [C-07743c61dd284e35, C-9d465a9e8a95de40]
+    source: >-
+      US Census Bureau International Trade API, general imports by HTS10 and country (pulled 2026-10-08; trade_data/clean/census_us_imports.csv,
+      manual capture), rows hs_code 8505110070, partner WORLD, periods 202501 to 202512: qty2 (KG) sums to 6,141,276 kg. Restated in
+      trade_data/out/C1_census_ndfeb_tonnes_monthly.csv (all_origins_tonnes) and in trade_data/out/tables.md ("2025 | 5,548 | 6,141").
+  - id: S15
+    kind: seed
+    module: west
+    question: >-
+      What was the average price of neodymium-praseodymium (NdPr) oxide, 99% minimum, free on board, over calendar year 2025, as
+      reported in the US Geological Survey's Mineral Commodity Summaries 2026 (price series from Argus)?
+    unit: US dollars per kilogram
+    answer: 69
+    scale: log
+    captures: [C-95431c9bfa536488]
+    source: >-
+      USGS Mineral Commodity Summaries 2026, Rare Earths, Salient Statistics, "Neodymium-praseodymium (NdPr) oxide, 99% minimum: 92 124
+      75 55 69" (2021 to 2025e; footnote 6: "Free on board. Source: Argus Media group, Argus Non-Ferrous Markets").
+  - id: S16
+    kind: seed
+    module: west
+    question: >-
+      How many metric tons of NdPr oxide did MP Materials produce at Mountain Pass in 2025 (its "NdPr production volume", FY2025 Form
+      10-K)?
+    unit: metric tons of NdPr oxide
+    answer: 2599
+    scale: log
+    captures: [C-85d3ab082dea4bab]
+    source: >-
+      MP Materials Form 10-K for the year ended 31 December 2025 (SEC EDGAR), Materials segment KPIs: "NdPr Production Volume (MTs)
+      2,599 1,294 200" (2025, 2024, 2023).
+  - id: S17
+    kind: seed
+    module: west
+    question: >-
+      What was the value of US imports from all countries of liquid-dielectric transformers rated above 650 kVA and up to 10,000 kVA
+      (HTS 8504.22, the size class of most data-centre substation and pad-mounted transformers) in calendar year 2025 (US Census
+      Bureau, general imports, customs value)?
+    unit: million US dollars
+    answer: 2110.1
+    scale: log
+    captures: [C-07743c61dd284e35]
+    source: >-
+      US Census Bureau International Trade API (pulled 2026-10-08; trade_data/clean/census_us_imports.csv, manual capture), rows hs_code
+      8504220040 and 8504220080, partner WORLD, periods 202501 to 202512: value_usd sums to 811,401,243 and 1,298,696,684, together
+      2,110,097,927 US dollars.
+  - id: S18
+    kind: seed
+    module: west
+    question: >-
+      How much new utility-scale solar generating capacity was added to the US grid in calendar year 2025, according to the US Energy
+      Information Administration?
+    unit: GW
+    answer: 27.2
+    scale: log
+    captures: [C-fb92962eeed8494a]
+    source: >-
+      EIA, Today in Energy, 20 February 2026, "New U.S. electric generating capacity expected to reach a record high in 2026": "the
+      record utility-scale solar capacity added to the U.S. grid in 2024 (30.8 GW) and in 2025 (27.2 GW)".
+  - id: S19
+    kind: seed
+    module: west
+    question: >-
+      How much electricity was sold to commercial-sector customers (the sector that includes data centres) in the United States in
+      calendar year 2025, according to the EIA's Electric Power Monthly?
+    unit: TWh (billion kWh)
+    answer: 1493.486
+    captures: [C-952efcacac1e6c83]
+    source: >-
+      EIA Electric Power Monthly (data for July 2026, released 24 September 2026), Table 5.1, annual totals in thousand MWh: "2025
+      1,514,993 1,493,486 1,042,217 7,311 4,058,007" (residential, commercial, industrial, transportation, all sectors; 2025
+      preliminary).
+  - id: S20
+    kind: seed
+    module: west
+    question: >-
+      How much electrical load (mostly data centres) was in ERCOT's (Texas) queue of large-load interconnection requests on 26 March
+      2026, as reported to ERCOT's board in April 2026?
+    unit: GW
+    answer: 410
+    scale: log
+    captures: [C-aa9911d7edd840fb]
+    source: >-
+      ERCOT Board of Directors, 20-21 April 2026, Item 9, Interconnection and Grid Analysis Update, slide 3, "Large Load
+      Interconnection Requests (as of March 26, 2026)": "ERCOT is tracking approximately 410 GW of Large Loads seeking
+      interconnection, of which ~87% are data centers."
+
+# Every target question is conditional on the scenario below, which the experts' copy states first.
+scenario: >-
+  From mid-2027, the United States, the Netherlands and Japan deny Chinese chipmakers new tools, spare parts and servicing for
+  lithography, etch, deposition, metrology and advanced-packaging (HBM) equipment, as the MATCH Act (S. 4281) and allied follow-on
+  controls would. Imports of the covered items to China fall to near zero; foreign-owned fabs in China are exempt. Assume no change
+  in China's own export controls beyond what is announced today, and that Chinese firms respond as fast as they commercially can.
+
+target_questions:
+  # In order of value of information (validation/results/elicitation_targets.csv: rank_voi; worth_learning.csv: voi_score), on the
+  # round-10 canonical run p6-10a81535e424. current_range is the parameter's low, central and high in params/ at version 10.
+  #
+  # Rank 1, 16.5% (p6-10a81535e424). Moved from pending_targets (written ahead by block HB, D231), with its id and text.
+  # hbm.headroom ranked 3rd by value of information (0.108, p6-5968ca649b21) but was skipped as not observable (above). Under
+  # model.hbm_headroom binding (the default) the model reads this row, B, the chain's capacity at its tightest back-end step at t=0
+  # (model/core.py, headroom_scale: each step's capacity B x its multiplier / the smallest multiplier), which carries hbm.headroom's
+  # whole value (0.104 against 0.108, HH.md); on p6-10a81535e424 hbm.headroom is unread and scores zero. The row's 5/50/95% are
+  # 0.22 / 0.55 / 1.06; the canonical run's draws of the old product hbm.headroom x min step are 0.234 / 0.548 / 1.022. Unscored
+  # follow-up for the record: "Which stage limits (2): DRAM wafers allocated to HBM, front-end yield, or a back-end step (TSV etch,
+  # deposition, bonding, thinning, test)?" A front-end answer flags the model's limitation (it has no HBM front end, so a cut on
+  # back-end tools bites earlier in the model than in fact). Campaign c9's two packets (0.06 and 0.16, 2026 annual) are the kind of
+  # figure this question must not be answered with: dated 2026, Huawei's share, output held down by memory; the wording excludes each.
+  - id: T64
+    kind: target
+    module: equipment
+    parameter: hbm.backend_headroom
+    question: >-
+      China's AI accelerators (Huawei Ascend and others) need high-bandwidth memory (HBM) stacks, which Chinese makers (CXMT, XMC and
+      their packaging partners such as Tongfu) are building up: DRAM wafers are made, then through-silicon vias are etched, wafers are
+      thinned, dies are stacked and bonded, and stacks are tested. Consider the rate in the first quarter of 2027, just before the
+      controls in the scenario take effect. Take (1) the number of AI accelerators a quarter that SMIC's AI-chip lines could make if
+      their lithography scanners ran flat out, and (2) the number of those accelerators that Chinese-made HBM could supply a quarter,
+      if China's domestic HBM lines ran flat out at whichever stage limits them, counting each accelerator's full complement of
+      stacks (for example, eight stacks for a 910C). Leave out imported and stockpiled foreign HBM. What is (2) divided by (1)? 1 means
+      domestic HBM could supply exactly every accelerator the scanners allow, 0.5 half of them, 1.2 a fifth more than needed.
+    unit: domestic HBM capacity over AI-logic scanner capacity, both in accelerators a quarter (ratio)
+    scale: log
+    current_range: [0.12, 0.44, 1.6]
+  # Rank 2, 14.9%. Kept from version 8. Scored with the equal-weight decision maker until a cooling-equipment seed is written
+  # (D-HC-24).
+  - id: T53
+    kind: target
+    module: west
+    parameter: west.nd_magnet.exposure
+    question: >-
+      The cooling of AI data centres runs on electric motors: fans (many of them EC fans), pumps and chiller compressors. Some of these
+      motors use sintered neodymium-iron-boron (NdFeB) permanent magnets of the grades without dysprosium; others use induction
+      motors or ferrite magnets and need none. Of the cooling equipment going into new US AI data centres in 2027, measured by cooling
+      capacity, what share uses NdFeB magnets, wherever the magnets are made (in China or elsewhere), whether built in as magnets or
+      inside bought-in motors, fans and chillers? 0 means none, 1 means all.
+    unit: share of cooling capacity (0 to 1)
+    current_range: [0.05, 0.41, 0.95]
+  # Rank 3, 14.0%. Kept from version 9. Block CS (D226, model.consumable_cover own, the default) replaced the product
+  # stock.cover_months x hbm_thin.wheel_blade.cover_scale (not observable on either row: versions 7 and 8) by this row, the months of
+  # stock themselves: model/china.py (_parts) sets the part's pool to model.core.cover_months / 12 x the part's use per slot a year at
+  # full use (pool_per_slot), and the baseline refills the pool to that target, so the row is the stock China's HBM back end keeps
+  # before a cut, in months of its own use at full load. A quantity with its own scale. The scenario's cut begins in 2027Q3
+  # (scenario.cut_start_q, central), so the question asks the stock just before the controls. Its response lag and rate (T45, T46 in
+  # version 8) are retired. Context paragraph (block FX8; D-HC-37, campaign c15-service's notes): YMTC's utilisation 2023-26Q1 and
+  # its spares bought mostly through traders (SRC:S-a515dcec2b, YMTC's STAR prospectus), ASML's servicing of most Chinese customers
+  # (C-c2113f4c86b8cdab, Reuters, April 2024). About other parts and another fab; no months-of-stock figure, so as not to lead.
+  - id: T57
+    kind: target
+    module: equipment
+    parameter: hbm_thin.wheel_blade.cover_months
+    question: >-
+      Chinese HBM makers thin and dice their memory wafers on grinders and dicing saws made mostly by DISCO (Japan), which consume
+      grinding wheels and dicing blades, also mostly from DISCO. Just before the controls in the scenario take effect (mid-2027), how
+      many months of their own use of these wheels and blades would Chinese HBM makers hold in stock in China, counting their use
+      with the tools running at full load? For example, 12 means a year's use. For context, from public records about other parts
+      and another fab: after US toolmakers stopped servicing its tools in late 2022, YMTC (a Chinese memory maker) reported
+      utilisation of 94.4% in 2023, 95.4% in 2024, 97.9% in 2025 and 98.0% in the first quarter of 2026, and bought most of its
+      spare parts through trading companies; ASML said in April 2024 that it would keep servicing most Chinese customers,
+      withholding only US-made spare parts for a limited number of systems.
+    unit: months of use at full load
+    scale: log
+    current_range: [2.0, 9.8, 51]
+  # Rank 4, 12.0%. Kept from version 3.
+  - id: T26
+    kind: target
+    module: equipment
+    parameter: etch.headroom
+    question: >-
+      At the Chinese fab lines that make AI chips (SMIC's advanced-node logic lines) and HBM memory (CXMT), compare the installed
+      etch capacity with the installed lithography (scanner) capacity at mid-2027. If the scanners ran flat out, how much of the wafer
+      throughput they could expose could the same fabs' etch tools process? Give it as a ratio: 1 means exactly enough etch capacity,
+      0.75 means etch could keep up with only three quarters of the scanners' throughput, 1.5 means half again as much as needed.
+    unit: etch capacity over lithography capacity (ratio)
+    current_range: [0.45, 0.75, 1.6]
+  # Rank 6, 8.9%. Kept from version 9. The end level of the baseline ramp of China's own supply of the same part (model/china.py,
+  # _parts: dom_share = ramp(year, dom_start_yr, dom_end_yr, dom_share0, dom_share_end); in the baseline the Chinese makers supply
+  # dom_share of the wheels and blades the back end buys, a = dom_share x (use - repairs), and imports the rest; under a cut the extra
+  # supply is alpha and delta_q's, rows of their own). A share of a physical flow with its own scale, not a multiplier on a ranged row
+  # (dom_share0 is 0, fixed). The years the ramp starts and ends are separate rows, so the question does not ask when; it asks the
+  # level without new controls, as T56 (version 8) asked its ramp. The row's note: Chinese soft dicing blades in small-volume sales,
+  # hard blades in validation (secondary, 2026); no share figure. Context paragraph (block FX8; D-HC-37, campaign c15-service): the
+  # Hengyunchang records (C-bb2e94267f34d377, its SSE inquiry reply: qualification on new domestic tools in 71-236 days, packets
+  # c15-sv-001 to 003; and its repair revenue against Frost & Sullivan's market), stated both ways (fast on new tools, small on the
+  # installed fleet), about a different part, with no share for this row.
+  - id: T58
+    kind: target
+    module: equipment
+    parameter: hbm_thin.wheel_blade.dom_share_end
+    question: >-
+      Chinese HBM makers thin and dice their memory wafers on grinders and dicing saws made mostly by DISCO (Japan), which consume
+      grinding wheels and dicing blades, also mostly from DISCO; Chinese makers have begun to offer their own. Without any new
+      controls, once Chinese-made wheels and blades have been qualified and their share has stopped growing, what share of the wheels
+      and blades Chinese HBM makers use would be Chinese-made? (When that happens is a separate question.) 0 means none, 1 means all.
+      For context, from public records about a different part (the RF generators of etch and deposition tools):
+      after the 2022 US controls, a Chinese RF-generator maker's products were qualified on new Chinese-made tools in 71 to 236 days
+      from first sample, while its replacement of generators on installed imported tools stayed small (about 0.02% of China's market
+      for such generators in 2024).
+    unit: share of the wheels and blades used (0 to 1)
+    current_range: [0, 0, 1]
+  # Rank 7, 8.0%. New. Under the default model.west_hardware (configs/toy.yaml), chips, servers and optics are a hardware layer of
+  # the West's build with layers chips, optics and power_electronics (the last needs gallium: GaN power stages); model/west.py
+  # (_sites) runs the hardware as min over the layers u of (1 - essential_u) x ahead + essential_u x serving_u, where ahead is the
+  # layer furthest ahead. When the power-electronics layer alone is short, the compute lost is this row times the share of the layer
+  # missing: the share of compute lost per share of GaN power stages missing, a ratio with its own scale (no other ranged row
+  # multiplies it or normalises it; west.hw.chips.essential is fixed at 1 and the optics row is separate). Asked as that ratio, with
+  # a 10% shortfall as the example and every other input available, so the answer maps one to one to the row. The row's note:
+  # "Below 1, silicon parts substitute at lower density. No source." A West-side quantity (data-centre power conversion), in the
+  # power experts' field. Context paragraph (block RP; D-HC-35 as amended: c14's notes go here): campaign c14-westpower's captures
+  # C-493eb4e3a495cab8 (Infineon's 3 kW ORv3 reference design, 97.5%), C-b617230b15df38dd (AOS: silicon MOSFETs and 100 V GaN FETs
+  # share a footprint in the 54-to-12 V stage), C-44bcb209c62d9feb (EPC: silicon 48-to-12 V designs at lower density) and
+  # C-6338e7685922d7f7 (AOS on 650 V GaN for 800 VDC racks; Nvidia names no stage that needs GaN). Stated both ways (the low end for
+  # today's 54 V racks, the 800 VDC racks towards the high end), with no number for the row itself, so as not to lead the answer.
+  - id: T65
+    kind: target
+    module: west
+    parameter: west.hw.power_electronics.essential
+    question: >-
+      AI servers and racks in US data centres convert power with gallium-nitride (GaN) power stages (in power supplies and voltage
+      regulators) as well as silicon ones. Suppose that in 2028 the new AI servers being installed in US data centres could get only
+      90% of the GaN power stages they were designed for, while accelerators, optics, data-centre power and everything else were
+      available, and builders used silicon parts in place of the missing GaN ones wherever they could (at lower power density). What
+      share of the compute those new servers were to provide would be lost, as a share of the 10% of power stages missing? Give it as
+      a ratio: 1 means compute falls one for one with the missing power stages (10% of compute lost, no substitute), 0.5 means half as
+      much (5% lost), 0 means silicon parts make up for all of it. For context, from public records: a silicon and silicon-carbide
+      power supply meets the Open Compute ORv3 rack specification at 97.5% efficiency (a 3 kW reference design); silicon MOSFETs and
+      100 V GaN transistors are offered in the same package footprint for the 54-to-12 V conversion stage; silicon 48-to-12 V
+      converters exist at lower power density than GaN ones; and a supplier describes 650 V GaN as giving the density required by the
+      800 V DC racks expected from 2027, where no rack maker has said which stage needs GaN.
+    unit: share of compute lost over share of GaN power stages missing (ratio, 0 to 1)
+    current_range: [0.1, 0.35, 1.0]
+  # Rank 8, 7.1%. Kept from version 9. The same end level for the silicon-carbide focus and edge rings of the etch tools at the AI
+  # fabs (etch group; part etch.sic_ring, a flow consumable of 15-20 days' life, lever JP; model/china.py, _parts as for T58). Under
+  # the default model.japan_items the part covers the share etch.sic_ring.jp_share of the etch tools, those whose rings come from
+  # Japan; the Chinese share is applied alike to that slice, so the question asks the share of all the rings these tools use. The
+  # start level (dom_share0, 0 to 0.1: Zhenbao about 1% of the market in 2024) and the years are separate rows. Context paragraph
+  # (block FX8; D-HC-37): the same as T58's (C-bb2e94267f34d377), with no share for this row.
+  - id: T59
+    kind: target
+    module: equipment
+    parameter: etch.sic_ring.dom_share_end
+    question: >-
+      The plasma etch tools at the Chinese fab lines that make AI chips (SMIC's advanced-node logic lines) and HBM memory (CXMT)
+      consume silicon-carbide (SiC) focus rings and edge rings, which wear out in weeks and come mostly from plants in Japan and Korea;
+      Chinese makers have begun to sell their own. Without any new controls, once Chinese-made rings have been qualified and their
+      share has stopped growing, what share of the SiC rings these etch tools use would be Chinese-made? (When that happens is a
+      separate question.) 0 means none, 1 means all. For context, from public records about a different part (the RF generators of etch and deposition tools):
+      after the 2022 US controls, a Chinese RF-generator maker's products were qualified on new Chinese-made tools in 71 to 236 days
+      from first sample, while its replacement of generators on installed imported tools stayed small (about 0.02% of China's market
+      for such generators in 2024).
+    unit: share of the rings used (0 to 1)
+    current_range: [0, 0.25, 1]
+  # Rank 9, 6.8%. Kept from version 9. Block SO (D224, model.nd_magnet_supply own, the default) replaced the product
+  # west.supply_slack x west.nd_magnet.supply_ratio0 (not observable: versions 7 and 8) by this row: the whole supply capacity of
+  # sintered NdFeB magnets, all origins, China included, over demand at t=0 (model/west.py, _sites: ratio = west.nd_magnet.supply_own,
+  # capacity = ratio x baseline demand x (1 + supply_growth)^t; the default west_gate_spare own does no netting), the quantity every
+  # supply_own row is (west.battery.supply_own: world cell capacity over demand). The Chinese part of it is
+  # west.nd_magnet.china_share's, a separate row. Under west_floor unsourced the baseline's order is a floor, so a ratio below 1 means
+  # no spare (the question's 1). A ratio with its own scale; asked as the world market's capacity over demand. A West-side quantity
+  # (magnets).
+  - id: T60
+    kind: target
+    module: west
+    parameter: west.nd_magnet.supply_own
+    question: >-
+      Sintered neodymium-iron-boron (NdFeB) permanent magnets are made mostly in China, with smaller plants in Japan, Europe, Vietnam
+      and the United States. At the start of 2027, how large is the world's capacity to make sintered NdFeB magnets (all countries,
+      China included) compared with the world's demand for them, that is, with what buyers would take at the prices of the time? Give
+      it as a ratio: 1 means capacity just equals demand (no spare capacity), 1.5 means half again as much capacity as demand.
+    unit: world sintered NdFeB capacity over world demand (ratio)
+    current_range: [0.62, 1.5, 4.2]
+  # Rank 13, 5.0%. Kept from version 7.
+  - id: T50
+    kind: target
+    module: equipment
+    parameter: hbm_thin.tau_D_rel
+    question: >-
+      Chinese toolmakers are starting to supply wafer grinders and dicing saws for thinning and dicing HBM memory wafers, alongside the
+      imported tools made mostly by DISCO (Japan). In volume production at a Chinese HBM fab in 2027 to 2029, how much good output
+      (wafers thinned or diced per day) does one Chinese-made grinder or dicing saw deliver, as a share of what one imported tool of
+      the same kind delivers?
+    unit: output of a Chinese-made tool over that of an imported one (ratio; 1 = the same)
+    current_range: [0.2, 0.5, 1]
+  # Rank 14, 5.0%. New. The tools channel of China's reallocation (model/china.py, allocate): whole tools moved from the rest of
+  # China's fleet into the AI fabs' groups and requalified, under the policy draw that moves them (pol far, realloc.intensity > 0).
+  # The share of the channel's reach open k quarters into the cut is _reached(lag, ramp, k): nothing for realloc.tools.lag_q
+  # quarters, then a straight line over this row's quarters to the full reach (realloc.tools.reach, its own row). No group or chain
+  # row overrides the ramp (only the lag has an etch row), so this common row is the ramp of every group's tool moves. A duration with
+  # its own scale (the lag and the reach are separate rows), as T30 (version 4) asked etch.A_ramp_q; under the scenario and
+  # conditional on China choosing to move tools, so the question says both. The row's note calls it a placeholder; the one documented
+  # relocation (realloc.tools.lag_q.etch's note: SiEn, Pensun and Huawei Dongguan to SMIC SN2, negotiated 2024Q4, done 2025Q1) is
+  # about the lag and the first move, not the ramp.
+  - id: T66
+    kind: target
+    module: equipment
+    parameter: realloc.tools.ramp_q
+    question: >-
+      Suppose that after the controls in the scenario take effect, China decides to move whole tools (scanners, etch, deposition,
+      packaging and other tools) from its other fabs and packaging lines into the lines that make AI chips and HBM memory, and to
+      requalify them there. Counting from the quarter in which the first moved tools start producing on the AI lines, how many quarters
+      would it take until all the tools China would be willing and able to move in this way are producing there? (How long before the
+      first moves, and how many tools are moved, are separate questions.) For example, 4 means a year.
+    unit: quarters
+    current_range: [1, 4, 10]
+# Leg 2 of the selection (D-HC-38; selection.spec_leg): questions that decide between live specifications binding a headline cell,
+# each named in a DECISIONS entry, at most three per version, never displacing a ranked target. In the experts' copies and keys and
+# in elicitation_targets.csv (leg 2); checked by pipeline.validation.elicitation_targets (spec_leg).
+spec_questions:
+  # Version 11: T67 to T69, written by block RP for D-HC-36 (debate 6; FIX-060, D234; docs/hillclimb/readings/IT.md, RP.md) and
+  # admitted under D-HC-38 (docs/hillclimb/readings/QV11.md). The two live idle-tools specifications differ in one quantity:
+  # whether the AI logic fabs' non-AI lines (at SMIC's advanced fabs and the Huawei-linked fabs, the lines making phone processors and
+  # other logic; most of those fabs' tools at the centrals: fleet.logic.ai_fab_share x (1 - fleet.logic.ai_use_share)) hold idle
+  # scanners and etch tools at t=0 beyond the rest's spare capacity, free to move to AI lines. idle_tools (model.idle_pool net, the
+  # handoff's scope) frees them at once under any policy; idle_tools_net_ai frees only the AI lines' own and moves the other lines'
+  # through the mix channel. At 16 q (M, TC, 200 draws) net gives 5.47 months, P(> 3) 0.715, net_ai 9.93, 0.925, the default 10.75,
+  # 0.950 (D-HC-36; the canonical run p6-a158e9ac4d42: 5.6, 9.7 and 10.5). The obvious public data (SMIC's and CXMT's utilisation)
+  # have been seen by AR4 and IT, so a registered test is not clean; the elicitation is the evidence route D-HC-36 names.
+  #
+  # Why leg 2 and not the ranked leg: the value of information is computed under the default, model.idle_tools false, which reads
+  # no idle row, so idle.logic.share (judgement, grade C) and idle.etch.share (transformation) score zero (ranks 408 and 406), and
+  # T69 asks which switch holds (no row). D-HC-38 names T67 to T69.
+  #
+  # Scope (review AR5): idle.logic.share and idle.etch.share are read by the logic groups only (litho and track; etch), so T67 and
+  # T68 ask about the AI logic fabs' other lines alone. CXMT's commodity DRAM lines are not asked: idle tools on the HBM side would be
+  # carried by idle.hbm.share (0 | 0 | 0.1, a placeholder: "HBM binds, so close to none"), not by the logic rows.
+  #
+  # How an answer maps: under idle_pool net the share in T67 (T68) is read as idle.logic.share (idle.etch.share) on the other lines,
+  # netted there by the rest's headroom h / (1 + h) (fleet.rest.headroom 0.044 | 0.062 | 0.081); an answer at or below that
+  # headroom says the other lines hold no pool beyond it (net_ai's reading), one above it sizes net's. The rows' current ranges are
+  # given for the range rule; the rows are shares of the AI fabs' whole fleet, the questions ask the other lines' (the same share if
+  # the idle tools are spread evenly over the lines). T69 at 0 is net's assumption; a lag of several quarters brings net towards
+  # net_ai, whose other-line moves wait realloc.mix.lag_q (0 | 0 | 4) and ramp over realloc.mix.ramp_q (0 | 2 | 6).
+  #
+  # Context paragraphs (block FX8; D-HC-39, campaign c16-idle's notes), with no value for the rows: T67 and T68: SMIC's 4Q25 call,
+  # 12-inch "close to full" (SRC:S-6e7c4ea78a); SMIC 93.7% in 2Q26 with about 5% held for R&D (C-64eebfdc40e09e44, TrendForce
+  # relaying SCMP); SMIC's formally idle machinery at gross book value 0.12-0.24% of all machinery 2023-12 to 2026-06
+  # (C-dc93442bd79f7501 and packets c16-001 to 006, rejected as parameter values); Hua Hong (SRC:S-42f2c769f4) and CXMT
+  # (SRC:S-df0284ceea) no temporarily idle fixed assets (CXMT is named in the comment only: the questions' text names no memory maker
+  # and no DRAM, as AR5's scope test requires, so the CXMT records appear unnamed or not at all); the recorded absence of line-level utilisation for SMIC's SN fabs and the
+  # Huawei-linked fabs (C-468d898e771c7356). T69: Huali Fab 6 28 -> 7 nm, work from 2025 to planned first capacity end-2026, about
+  # 4-8 quarters with new tools (C-845f9f338d1903c4); CXMT DDR4 -> DDR5 on the same tools, about 2 quarters (SRC:S-801b6bd342);
+  # older NXT immersion scanners upgraded in place, no duration (SRC:S-d8c68be4a2). Questions T68 and T69 restate their scope
+  # rather than pointing to "the previous question", which the shuffled copy does not keep.
+  - id: T67
+    kind: target
+    module: equipment
+    parameter: idle.logic.share
+    decisions: [D-HC-36, D-HC-38]
+    specs: [idle_tools, idle_tools_net_ai]
+    question: >-
+      China's fabs that make AI chips (SMIC's advanced-node fabs and the Huawei-linked fabs) also run lines that make other chips, such
+      as phone processors and other logic. Think only of those other lines at these fabs (not memory fabs), at mid-2027 before any new
+      controls take effect. Of the lithography scanners installed on those other lines, what share stand idle or nearly idle
+      (installed but not exposing wafers, or exposing well below their capacity, counted as the share of their exposure capacity that
+      is unused)? 0 means every scanner on those lines is fully used, 0.2 means a fifth of their capacity is unused. For context, from public records (none of them measures
+      these lines): SMIC said in early 2026 that its 12-inch lines as a whole were running close to full, and reported 93.7%
+      utilisation for the second quarter of 2026, keeping about 5% of capacity as a reserve for research and development; SMIC's
+      machinery formally recorded as idle was about 0.1-0.2% of all its machinery by book value from 2023 to mid-2026; Hua Hong
+      reported no idle fixed assets in 2025-26; no utilisation by line or by fab is published for SMIC's advanced fabs or the
+      Huawei-linked fabs.
+    unit: unused share of the scanners' exposure capacity on the AI logic fabs' other lines (0 to 1)
+    current_range: [0, 0.2, 0.55]
+  - id: T68
+    kind: target
+    module: equipment
+    parameter: idle.etch.share
+    decisions: [D-HC-36, D-HC-38]
+    specs: [idle_tools, idle_tools_net_ai]
+    question: >-
+      China's fabs that make AI chips (SMIC's advanced-node fabs and the Huawei-linked fabs) also run lines that make other chips, such
+      as phone processors and other logic. Think only of those other lines at these fabs (not memory fabs), at mid-2027 before any new
+      controls take effect. Of the plasma etch and deposition tools installed on those lines, what share of their processing capacity
+      is unused (tools idle, or running well below capacity)? 0 means fully used, 0.1 means a tenth of their capacity is unused.
+      For context, from public records (none of them measures
+      these lines): SMIC said in early 2026 that its 12-inch lines as a whole were running close to full, and reported 93.7%
+      utilisation for the second quarter of 2026, keeping about 5% of capacity as a reserve for research and development; SMIC's
+      machinery formally recorded as idle was about 0.1-0.2% of all its machinery by book value from 2023 to mid-2026; Hua Hong
+      reported no idle fixed assets in 2025-26; no utilisation by line or by fab is published for SMIC's advanced fabs or the
+      Huawei-linked fabs.
+    unit: unused share of the etch and deposition tools' capacity on the AI logic fabs' other lines (0 to 1)
+    current_range: [0, 0.05, 0.25]
+  - id: T69
+    kind: target
+    module: equipment
+    parameter: null
+    decisions: [D-HC-36, D-HC-38]
+    specs: [idle_tools, idle_tools_net_ai]
+    structural: >-
+      No row: decides between idle_tools (model.idle_pool net: the other lines' idle tools serve the AI lines at once, a lag of 0) and
+      idle_tools_net_ai (they move through the mix channel, after realloc.mix.lag_q and over realloc.mix.ramp_q). An answer would
+      be the lag of a new row if the lead adopts one (a deviation).
+    question: >-
+      China's fabs that make AI chips (SMIC's advanced-node fabs and the Huawei-linked fabs) also run lines that make other chips, such
+      as phone processors and other logic. Suppose that after the controls in the scenario take effect, China wants to put any idle or
+      under-used scanners and etch tools on those other lines to work on AI chips. They are already installed in the same fabs;
+      moving them to an AI line may need requalification for the AI process, a change of the line's process flow, masks and recipes,
+      or a physical move within the fab. Counting from the quarter the controls take effect, how many quarters would pass before most
+      of those idle tools are producing AI chips? 0 means within the first quarter; 4 means a year. For context, from public records
+      of line conversions at Chinese fabs: work to bring 7 nm to Hua Hong's Fab 6 (Huali), a 22/28 nm line, began in 2025 with
+      domestic tools and new tools brought in, with first capacity of a few thousand wafers a month planned for the end of 2026
+      (about 4 to 8 quarters); a Chinese memory maker stopped making one generation of memory chips at the end of 2024 and
+      upgraded the same tools for the next (about 2 quarters); Chinese fabs have upgraded older installed immersion scanners for advanced nodes, with no duration reported.
+    unit: quarters
+    current_range: null

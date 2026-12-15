@@ -1,0 +1,13 @@
+key,state,date,unit,p05,p25,p50,p75,p95,n,share_runs_never,run_id
+litho_bind_q_nnc,nnc,2027Q1-2030Q4,quarter litho first binds (per run),2028Q3,not by 2030Q4,not by 2030Q4,not by 2030Q4,not by 2030Q4,10000,0.8708,"artfig2-a2a4a7 seeds 1-5 n 10000 (scripts c076997f, model bb59b233, R0, China only)"
+hbm_bind_share_2027_nnc,nnc,2027Q4,"share of model runs, not a probability",,,0.6694,,,10000,,"artfig2-a2a4a7 seeds 1-5 n 10000 (scripts c076997f, model bb59b233, R0, China only)"
+hbm_bind_share_2028_nnc,nnc,2028Q4,"share of model runs, not a probability",,,0.532,,,10000,,"artfig2-a2a4a7 seeds 1-5 n 10000 (scripts c076997f, model bb59b233, R0, China only)"
+hbm_bind_share_2030_nnc,nnc,2030Q4,"share of model runs, not a probability",,,0.3712,,,10000,,"artfig2-a2a4a7 seeds 1-5 n 10000 (scripts c076997f, model bb59b233, R0, China only)"
+hbm_cap_lift_chip_rate_2030Q4_nnc,nnc,2030Q4,"AI-chip output rate during 2030Q4, hbm_cap off / on - 1",0.0,0.0,0.0,0.053374365526048406,0.39168090910714765,10000,,"artfig2-a2a4a7 seeds 1-5 n 10000 (scripts c076997f, model bb59b233, R0, China only)"
+hbm_cap_lift_installed_2030_nnc,nnc,2030Q4,"installed compute end-2030Q4, hbm_cap off / on - 1",0.0,0.0,0.015231388664624479,0.0686456297134509,0.2644725136024237,10000,,"artfig2-a2a4a7 seeds 1-5 n 10000 (scripts c076997f, model bb59b233, R0, China only)"
+litho_bind_q_ndaa,ndaa,2027Q1-2030Q4,quarter litho first binds (per run),2027Q4,2028Q3,2029Q1,not by 2030Q4,not by 2030Q4,10000,0.2781,"artfig2-a2a4a7 seeds 1-5 n 10000 (scripts c076997f, model bb59b233, R0, China only)"
+hbm_bind_share_2027_ndaa,ndaa,2027Q4,"share of model runs, not a probability",,,0.657,,,10000,,"artfig2-a2a4a7 seeds 1-5 n 10000 (scripts c076997f, model bb59b233, R0, China only)"
+hbm_bind_share_2028_ndaa,ndaa,2028Q4,"share of model runs, not a probability",,,0.3478,,,10000,,"artfig2-a2a4a7 seeds 1-5 n 10000 (scripts c076997f, model bb59b233, R0, China only)"
+hbm_bind_share_2030_ndaa,ndaa,2030Q4,"share of model runs, not a probability",,,0.2905,,,10000,,"artfig2-a2a4a7 seeds 1-5 n 10000 (scripts c076997f, model bb59b233, R0, China only)"
+hbm_cap_lift_chip_rate_2030Q4_ndaa,ndaa,2030Q4,"AI-chip output rate during 2030Q4, hbm_cap off / on - 1",-0.0029527294523698654,0.0,0.0,0.01939075517501193,0.2495923685650992,10000,,"artfig2-a2a4a7 seeds 1-5 n 10000 (scripts c076997f, model bb59b233, R0, China only)"
+hbm_cap_lift_installed_2030_ndaa,ndaa,2030Q4,"installed compute end-2030Q4, hbm_cap off / on - 1",0.0,0.0,0.012940254470985901,0.0497897298321307,0.16416849775029993,10000,,"artfig2-a2a4a7 seeds 1-5 n 10000 (scripts c076997f, model bb59b233, R0, China only)"

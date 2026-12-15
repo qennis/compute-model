@@ -1,0 +1,1234 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B11-012","read by a derivation","B11","","node.JP.gallium.upstream_china","0.2|0.4|0.65","0.2","0.4","0.65","","2026-10-13","","","","B","","","T-eed23c66b4","JOGMEC 2016 via Indian Bureau of Mines yearbook; CSIS; a 2023 press figure (all extracts)","","","","","",""
+"B13-008","cited by a handoff proposal; read by a derivation","B13","","conv.use_share","0.3|0.55|1","0.3","0.55","1.0","share","2026-09-29","","","","B","","","T-672f6e8a05","CAICT via Securities Times/10jqka (opened): 36.8% of card-hours used in 2025; Inspur about 30% in 2026Q1; TMTPost via ChinaTalk (opened): 32% in H1 2024; Reuters via Yahoo (opened): 20-30% in mid-2025","","","","","",""
+"B13b_subsystems-019.2","read by a derivation","B13b","etch / chamber condition and chamber-to-chamber matching between wet cleans","china_recal","0.6|0.85|1.0","0.6","0.85","1.0","share","2026-10-13","","","","C","","","T-533444e6fc","SMIC 2025 maintenance incident: Q1 2025 announcement (HKEX, opened in B13) and call relay (SMM, opened in B13), about 5% of revenue for two quarters then recovered; patent text (snippet): seasoning 40 hours per 150-250 hours of process on one example; rates are own reasoning","","","","","",""
+"B13c-011","read by a derivation","B13c","","svc.etch.chamber.drift_q","0|0.02|0.06","0.0","0.02","0.06","share per quarter","2026-10-14","","","","C","","","T-a6cad58ae2","B13b (C). Context: wet clean every 100s of RF hours, dry clean 20-30 min per 10 RF h (Plasma-Therm/Corial blog, opened, vendor); MTBC 100->400 RF h (Altis), 200->550-600 RF h (Skyworks/SPTS) (snippets, C)","","","","","",""
+"B17-041","read by a derivation","B17","","logic.pre_cut.NL","0|0|0","0.0","0.0","0.0","share of fleet","2024-2026","","","","B","","","L-d5d31895c2","This note sections 1c, 4b; sourcing/B5.md","","sourcing/B5.md","","","",""
+"B2-001","read by a derivation","B2","","west.dy_magnet.china_share","0|0.1|0.6","0.0","0.1","0.6","share","2026-10-12","","","","C","","","T-c9c57c2759","No source for the essential factor; origin factor DOE 2022 and IEA 2025","","","","","",""
+"B21-029","read by a derivation","B21","","realloc.parts.reach.hbm_tsv","0.05|0.3|0.6","0.05","0.3","0.6","","2026","","","","C","","","","own reasoning (as above)","","","","","",""
+"B5-002","read by a derivation","B5","","litho.service_tau_q","1|11|20","1.0","11.0","20.0","quarters","2026-10","","","","C","","","T-47a309b4aa","Reuters 2024, ChinaTalk 2026, TechTimes 2026 (earlier memos); Russian airline analogy (snippets)","","","","","",""
+"B5-009","read by a derivation","B5","","litho.light_src.mean_yr","0.5|0.9|2.7","0.5","0.9","2.7","years","2017-06-28","","","","B","","","T-6c6eb285d4","Cymer release via EE Journal (opened): 30 Bp = service event every 7-8 months at high-volume fabs; 40 Bp with new chamber","","","","","",""
+"B6-001","read by a derivation","B6","","hbm.growth_q","0|0.15|0.25","0.0","0.15","0.25","per quarter","2026-09-04","","","","C","","","T-19dde84016","SemiAnalysis via Epoch AI (opened): CXMT HBM wafer starts 30k/55k/100k a month end-2026/27/28; Morgan Stanley 10k to 40k (not opened); ET News via Newsquawk (opened relay): 20% of DRAM output converting to HBM","","","","","",""
+"P4A-040","read by a derivation","pair4_us_minerals_components","MOFCOM Ann. 2026-26: whistleblower regime on strategic-mineral controls","policy","Effective 2026-07-01: rewards verified tip-offs on evasion of strategic-mineral dual-use controls, incl. third-country transshipment, aiding importers/end users, and dealing with control-listed entities; online portal and hotline","","","","date","2026-07-01","","","","A","","","S-e7ea3aad19","商务部公告2026年第26号 关于进一步完善战略矿产两用物项出口管制违法违规行为举报处理工作有关事项","https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_0bfdf4e0a0f843b8841f2053c3f0a60a.html","raw/sources/S-e7ea3aad19","","","",""
+"P4S-007","read by a derivation","pair4_us_minerals_components","NdFeB magnets - inventory","stock","Automakers/suppliers held ~2-3 months of magnet inventory; Korea govt public reserve ~6 months for Dy/Y-type metals; experts say >=1 yr needed","","","","months","2025-04-21","","","","C","","","S-5730f13423","China's rare earth curbs put EV industry on alert (TrendForce, relaying Korea Herald/FT)","https://www.trendforce.com/news/2025/04/21/news-chinas-rare-earth-curbs-puts-ev-industry-on-alert-as-magnet-supplies-could-be-depleted-within-months/","raw/sources/S-5730f13423","","","",""
+"Q3-D-094","cited by a handoff keep row","Q3","diversion_in_place / HLMC_F6 / all_tools","Reuters 16 Mar 2026 original text: Huali (Hua Hong) 7nm R&D at Fab 6 began in 2025; SiCarrier equipment tested at a Shenzhen facility in 2025; planned initial 7nm capacity 'a few thousand wafers per month' by end-2026; Fab 6 currently runs 22/28nm logic (so 7nm is an in-place node upgrade of an operating fab); Fab 5 is 40-55nm. Reuters 'could not determine ... which major equipment suppliers were involved'. No tool transfer from Fab 5 or Wuxi reported. Speed: R&D start 2025 to a few thousand wpm end-2026 = about 6-8 quarters, as a plan.","a few thousand","2000.0","","5000.0","wafers per month 7nm by end-2026 (plan; 'a few thousand' read as 2-5k, researcher's reading)","2026-03-16","Huali is planning initial 7 nm chip production capacity of a few thousand wafers per month by the end of the year, with a goal to ramp up more later","(English original)","sections 'Test production underway'","C","","Q3-D-065","S-22758bb071","Exclusive: China's No. 2 chipmaker readies 7 nm production as Beijing ramps up self-sufficiency drive (Reuters, via WHBL)","https://whbl.com/2026/03/15/exclusive-chinas-no-2-chipmaker-readies-7-nm-production-as-beijing-ramps-up-self-suffiency-drive/","raw/sources/S-22758bb071","build/source_text/S-22758bb071-9777cda076-v3.txt","exact","research agent's saved excerpt","as Beijing ramps up self-sufficiency drive | 1330 & 101.5 WHBL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Menu 
+ 
+ 
+ 
+ 
+ 
+ 
+ LISTEN LIVE 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NEWS 
+ 
+ 
+ WEATHER 
+ 
+ 
+ EVENTS 
+ 
+ 
+ OBITUARIES 
+ 
+ 
+ CLOSINGS 
+ 
+ 
+ MORE 
+ 
+ 
+ AGRICULTURE 
+ BLOGS 
+ LOCAL SPORTS 
+ ON AIR 
+ PODCASTS 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ × 
+ 
+ 
+ Sign In 
+   
+ 
+ Search 
+ 
+ NEWS 
+ 
+ WEATHER 
+ 
+ EVENTS 
+ 
+ OBITUARIES 
+ 
+ CLOSINGS 
+ 
+ MORE 
+ 
+ AGRICULTURE 
+ BLOGS 
+ LOCAL SPORTS 
+ ON AIR 
+ PODCASTS 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ Exclusive-China’s No. 2 chipmaker readies 7 nm production as Beijing ramps up self-sufficiency drive 
+ 
+ By Thomson Reuters 
+ Mar 15, 2026 | 10:47 PM 
+ 
+ 
+ 
+ 
+ 
+ SINGAPORE, March 16 (Reuters) – China’s Hua Hong Group has developed advanced chip manufacturing technologies that can be used to produce artificial intelligence chips, four people familiar with the matter said, a major milestone in Beijing’s efforts to boost tech self-sufficiency. The group’s contract chipmaking business, Huali Microelectronics, is readying a ​7-nanometre (nm) chipmaking process at its plant in Shanghai, the people said, which would make it the ‌second Chinese chipmaker with such advanced technologies. Hua Hong is China’s second-largest chipmaker. China’s largest contract chipmaker, SMIC, is at present the only domestic producer capable of making chips with 7 nm technologies. The development co"
+"Q4-3-005","cited by a handoff proposal","Q4","physical_failure / NVIDIA GPU (model not stated; 'high-end GPU') / mixed","Job crashes in one month of a 4,096-GPU job in a newly deployed cluster: 40 crashes; CUDA Error 12.5% (5) + ECC/NVLink Error 27.5% (11) = 16 GPU-local hardware-signature crashes. Crash events, not replacements.","0.0117","0.0117","0.0117","0.0293","crashes per GPU per quarter (low = CUDA+ECC/NVLink only; high = all 40 crashes)","2023-2024 (month not stated; newly deployed cluster)","This particular job, running in a newly deployed cluster, witnessed a total of 40 crashes within one month.","(English original)","Sec 2, Table I","B","All crashes: 40 / 4,096 GPUs / (1/3 quarter) = 0.0293 per GPU-quarter. GPU-local signatures: (12.5%+27.5%) x 40 = 16 crashes -> 16/4,096/(1/3) = 0.0117. Proportions x 40 are my reconstruction (they are exact multiples of 2.5%).","","S-e5d4672861","Enhancing Large-Scale AI Training Efficiency: The C4 Solution, Table I","https://arxiv.org/html/2406.04594","raw/sources/S-e5d4672861","build/source_text/S-e5d4672861-369c8eed7e-v3.txt","exact","archived source (live capture)","adation in GPUs or PCIe fabric, and network traffic collisions, can also adversely affect system throughput.
+The extended communication time is referred to as communication slowdown, while the prolonged computing or data loading time is referred to as non-communication slowdown.
+Any overhead in communication or non-communication indicates degradation in system throughput.
+We would discuss the causes and effects of job crashes and runtime slowdowns respectively. 
+ 
+ 
+ 
+ II-C   The Quantitative Analyses of Job Crashes. 
+ 
+ To investigate the underlying causes of job crashes and how the system utilization is impacted, we chose a representative job (one of jobs with largest scale) for analysis.
+This particular job, running in a newly deployed cluster, witnessed a total of 40 crashes within one month.
+We categories these crash causes and show their distribution in Tab.  I . 
+ 
+ 
+ The table reveals that it’s challenging to discern the underlying causes from the user’s perspective, as the majority of them simply show themselves as “NCCL Errors”.  This is largely due to the synchronous nature of distributed training tasks. For instance, a hardware issue in a GPU could lead to the crash of one of the worker processes, causing its peer workers to fail to receive an acknowledgment after sending a message to the crashed worker. Consequently, this triggers an error code of 12 in the communication library. This same error code could also be generated by other issues such as network disconnections"
+"Q4-3-007","cited by a handoff proposal","Q4","scarcity_keep / NVIDIA V100 (gn6v, gn6e), T4 (gn6i), A100 (gn7e/gn7), A10 (gn7i) / licensed","ECS GPU families listed on 2026-08-05 including gn6v/gn6e (V100), gn6i (T4), under a tier labelled '不推荐（如果以下规格售罄，建议使用前面的规格）' (not recommended; use only if the above are sold out). gn5 (P100) not on the page.","","","","","qualitative","2026-08-05","GPU计算型 不推荐（如果以下规格售罄，建议使用前面的规格） ... GPU计算型实例规格族gn7e GPU计算型实例规格族gn7i GPU计算型实例规格族gn7 GPU计算型实例规格族gn7r GPU计算型实例规格族gn6i GPU计算型实例规格族gn6e GPU计算型实例规格族gn6v","GPU compute type, 'not recommended (if the specs below are sold out, use the earlier specs)': gn7e, gn7i, gn7, gn7r, gn6i, gn6e, gn6v ...","family list header","A","","","S-0509249a5e","阿里云GPU云服务器（gn/vgn/sgn系列）, 云服务器 ECS 帮助中心","https://help.aliyun.com/zh/ecs/user-guide/gpu-accelerated-compute-optimized-and-vgpu-accelerated-instance-families-1","raw/sources/S-0509249a5e","build/source_text/S-0509249a5e-b727c14977-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+    阿里云GPU云服务器（gn/vgn/sgn系列）-云服务器 ECS(ECS)-阿里云帮助中心
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 大模型 产品 解决方案 权益 定价 AI 应用市场 伙伴 服务 了解阿里云 查看 """" 全部搜索结果 AI 助理 文档 备案 控制台 
+ 官方文档 
+ 
+ 
+ 
+ 用户指南 
+ 
+ 
+ 
+ 
+ 
+ 开发参考 
+ 
+ 
+ 
+ 
+ 
+ 产品计费 
+ 
+ 
+ 
+ 
+ 
+ 常见问题 
+ 
+ 
+ 
+ 
+ 
+ 动态与公告 
+ 
+ 
+ 
+ 首页 
+ 
+ 
+ 
+ 云服务器 ECS 
+ 
+ 
+ 
+ 用户指南 
+ 
+ 
+ 
+ 实例 
+ 
+ 
+ 
+ 实例概述与选型 
+ 
+ 
+ 
+ 选择实例规格 
+ 
+ 
+ 
+ GPU云服务器（gn/vgn/sgn系列） 
+ GPU云服务器（gn/vgn/sgn系列） 更新时间： 复制 MD 格式 产品详情 我的收藏 
+ GPU 云服务器提供 GPU 加速计算能力，实现 GPU 计算资源的即开即用和弹性伸缩。作为阿里云弹性计算家族的一员，GPU 云服务器结合了 GPU 计算力与 CPU 计算力，满足您在人工智能、高性能计算、专业图形图像处理等场景中的需求。 
+ 说明  
+ 
+ 
+ 查看实例可购买地域 ： 不同地域的实例规格可能有所不同，建议先了解各地域的可购买情况。 
+ 
+ 
+ 查看实例规格选型指导 ： 您可以先了解业务场景下实例规格族选择，再结合本文确定具体规格。 
+ 
+ 
+ 查看实例规格指标说明 ： 建议提前阅读以掌握相关实例规格指标的信息。 
+ 
+ 
+ 使用 ECS 价格计算器 ： 您可以通过价格计器预估实例费用。 
+ 
+ 
+ 
+ GPU 虚拟化型 GPU 计算型 不推荐（如果以下规格售罄，建议使用前面的规格） GPU 虚拟化型实例规格族 sgn8ia GPU 虚拟化型实例规格族 sgn7i-vws（共享 CPU） GPU 虚拟化型实例规格族 vgn7i-vws GPU 虚拟化型实例规格族 vgn6i-vws GPU 计算型实例规格族 gn9gc GPU 计算型实例规格族 gn8v/gn8v-tee GPU 计算型实例规格族 gn8is GPU 计算型实例规格族 gn7e GPU 计算型实例规格族 gn7i GPU 计算型实例规格族 gn7 GPU 计算型实例规格族 gn7r GPU 计算型实例规格族 gn6i GPU 计算型实例规格族 gn6e GPU 计算型实例规格族 gn6v GPU 计算型实例规格族 gn7s GPU 虚拟化型实例规格族 sgn8ia 规格族介绍： 依托第三代神龙架构，提供稳定可预期的超高性能。同时通过芯片快速路径加速手段，完成存储、网络性能以及计算稳定性的数量级提升，可以更快地存储数据和加载模型。 已包含 NVIDIA G"
+"Q4-4-026","cited by a handoff proposal","Q4","nvidia_spec / GB200 NVL72 (Blackwell) vs H100 (Hopper), MLPerf Training v5.0 / n/a","MLPerf Training v5.0 Llama 3.1 405B pretraining time-to-train at 512 GPUs: Hopper vs Blackwell","269.12 min vs 121.09 min = 2.22x per GPU","","","","minutes; ratio","MLPerf Training v5.0, published 2025-06-04","Llama 3.1 405B 512 269.12 min. 121.09 min. 2.2x ... Blackwell achieved 2.2x more performance per GPU compared to Hopper at the same submission scale of 512 GPUs","","Table 2","A","269.12/121.09 = 2.222. Peak dense FP8 ratio B200/H100 = 4.5/1.979 = 2.27; BF16 2.25/0.989 = 2.27 (Epoch basis 5.0/1.979 = 2.53)","","S-8ae6d9de13","NVIDIA Technical Blog: Blackwell Delivers up to 2.6x Higher Performance in MLPerf Training v5.0","https://developer.nvidia.com/blog/nvidia-blackwell-delivers-up-to-2-6x-higher-performance-in-mlperf-training-v5-0/","raw/sources/S-8ae6d9de13","build/source_text/S-8ae6d9de13-5a355f0562-v3.txt","exact","archived source (live capture)","t increase bandwidth between GPUs and significantly expand NVLink domain size, to enable model developers to train models more quickly.  
+ The breakthroughs include the new second-generation Transformer Engine, faster and wider  NVIDIA NVLink  interconnects, and higher-bandwidth and higher-capacity HBM3e memory. These architectural capabilities are activated by many innovations across the NVIDIA software stack and allowed GB200 NVL72 to train 2.2x faster compared to Hopper when 512 GPUs are used to run the Llama 3.1 405B benchmark. GB200 NVL72 achieves up to 1,960 TFLOPS of training throughput with Llama 3.1 405B Pretraining benchmark.   
+ Benchmark # GPUs Hopper Blackwell Blackwell Speedup Llama 3.1 405B 512 269.12 min. 121.09 min. 2.2x Table 2. Blackwell achieved 2.2x more performance per GPU compared to Hopper at the same submission scale of 512 GPUs 
+ MLPerf Training v5.0 Closed. Results retried on June 4, 2025, from  www.mlcommons.org , from the following entries: 5.0-0014  and 5.0-0076. Results verified by MLCommons Association. The MLPerf name and logo are registered and unregistered trademarks of MLCommons Association in the United States and other countries. All rights reserved. Unauthorized use strictly prohibited. See  www.mlcommons.org  for more information. 
+ The GB200 NVL72 system features 72 Blackwell GPUs connected on a single NVLink domain through NVLink connections on the GPU and NVLink Switch chips present in the GB200 NVL72 racks. NVIDIA and partner submissions on GB200 NVL72 used a model parallelism mapping optimized f"
+"Q4-4-032","cited by a handoff proposal","Q4","nvidia_spec / Tesla V100 SXM2 / PCIe / n/a","V100 datasheet: tensor-core FP16 TFLOPS, HBM2 bandwidth, NVLink, TDP (no BF16 / INT8 tensor support)","Tensor 125 TFLOPS (SXM2) / 112 (PCIe); 900 GB/s HBM2 (16/32 GB); NVLink 300 GB/s; 300 W SXM2 (250 W PCIe)","","","","TFLOPS FP16 tensor","launch 2017 (datasheet); volume 2018","Tensor Performance 112 TFLOPS 125 TFLOPS ... Memory Bandwidth 900GB/sec ... Interconnect Bandwidth 32GB/sec 300GB/sec","same","p1 specifications table","A","H100e: V100 has no 8-bit tensor path; Epoch rule (max 8-bit-or-higher) uses 125 FP16 => 125/1979 = 0.063.","","S-2c7bcc5370","NVIDIA Tesla V100 GPU Accelerator datasheet","https://images.nvidia.com/content/technologies/volta/pdf/tesla-volta-v100-datasheet-letter-fnl-web.pdf","raw/sources/S-2c7bcc5370","build/source_text/S-2c7bcc5370-c9545136cf-v3.txt","exact","research agent's saved excerpt","NVIDIA TESLA V100  
+GPU ACCELERATOR
+The Most Advanced Data Center GPU Ever Built.
+NVIDIA
+®
+ Tesla
+®
+ V100 is the world’s most advanced data center 
+GPU ever built to accelerate AI, HPC, and graphics. Powered by 
+NVIDIA Volta, the latest GPU architecture, Tesla V100 offers the 
+performance of up to 100 CPUs in a single GPU—enabling data 
+scientists, researchers, and engineers to tackle challenges that 
+were once thought impossible.
+SPECIFICATIONS
+Tesla V100
+PCle
+Tesla V100
+SXM2
+GPU Architecture NVIDIA Volta
+NVIDIA Tensor 
+Cores 640
+NVIDIA CUDA
+®
+ 
+Cores 5,120
+Double-Precision 
+Performance 7 TFLOPS 7.8 TFLOPS
+Single-Precision 
+Performance 14 TFLOPS 15.7 TFLOPS
+Tensor 
+Performance 112 TFLOPS 125 TFLOPS
+GPU Memory 32GB /16GB HBM2
+Memory 
+Bandwidth 900GB/sec
+ECC Yes
+Interconnect 
+Bandwidth 32GB/sec 300GB/sec
+System Interface PCIe Gen3 NVIDIA NVLink
+Form Factor PCIe Full
+Height/Length SXM2
+Max Power 
+Comsumption 250 W 300 W
+Thermal Solution Passive
+Compute APIs CUDA, DirectCompute,
+OpenCL™, OpenACC
+TESLA V100 | DATA ShEET | MAR18
+/C.ss01PU Server/colon.ss01 Dual Xeon /G.ss01old 6140/at.ss012/period.ss0130/G.ss01Hz, /G.ss01PU Servers/colon.ss01 same /C.ss01PU server w/ 4x V100  P/C"
+"Q5-R1-018","cited by a handoff proposal","Q5","trigger / E12","BIS Affiliates (50%) interim final rule, effective 29 Sep 2025, published 30 Sep 2025","2025-09-29","","","","date","2025-09-30","""title"":""Expansion of End-User Controls To Cover Affiliates of Certain Listed Entities"",""publication_date"":""2025-09-30"",""effective_on"":""2025-09-29"",""citation"":""90 FR 47201""","","","A","","","S-8533e168fe","Expansion of End-User Controls To Cover Affiliates of Certain Listed Entities, 90 FR 47201 (Federal Register API metadata)","https://www.federalregister.gov/api/v1/documents.json?conditions[term]=%22Affiliates+of+Certain+Listed+Entities%22&order=newest&per_page=10&fields[]=title&fields[]=publication_date&fields[]=effective_on&fields[]=citation&fields[]=abstract","raw/sources/S-8533e168fe","build/source_text/S-8533e168fe-ff77e85206-v3.txt","mismatch","archived source (live capture)","f"",""public_inspection_pdf_url"":""https://public-inspection.federalregister.gov/2026-21093.pdf?1791981919"",""publication_date"":""2026-10-15"",""agencies"":[{""raw_name"":""FARM CREDIT ADMINISTRATION"",""name"":""Farm Credit Administration"",""id"":154,""url"":""https://www.federalregister.gov/agencies/farm-credit-administration"",""json_url"":""https://www.federalregister.gov/api/v1/agencies/154"",""parent_id"":null,""slug"":""farm-credit-administration""}],""excerpts"":""Pursuant to the provisions of the Privacy Act of 1974, as amended (5 U.S.C. 552a), notice is hereby given that the Farm Credit Administration (FCA or Agency) is amending an existing system of records, FCA-4--Biographical Files--FCA. The Biographical...""},{""title"":""Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company"",""type"":""Notice"",""abstract"":null,""document_number"":""2026-21092"",""html_url"":""https://www.federalregister.gov/documents/2026/10/15/2026-21092/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company"",""pdf_url"":""https://www.govinfo.gov/content/pkg/FR-2026-10-15/pdf/2026-21092.pdf"",""public_inspection_pdf_url"":""https://public-inspection.federalregister.gov/2026-21092.pdf?1791981918"",""publication_date"":""2026-10-15"",""agencies"":[{""raw_name"":""FEDERAL RESERVE SYSTEM"",""name"":""Federal Reserve System"",""id"":188,""url"":""https://www.federalregister.gov/agencies/federal-reserve-system"",""json_url"":""https://www.federalregister.gov/api/v1/agencies/188"",""parent_id"":null,""slug"":""federal-reserve-system""}],""excerpts"":null},{""title"":""Privacy Act of 1974; Sys"
+"Q5-R1-020","cited by a handoff proposal","Q5","reversal / E12","Truce and Affiliates Rule suspension extended two months to 10 Jan 2027 (announced by Bessent 23/24 Sep 2026); BIS has not yet published a Federal Register notice as of 30 Sep / 1 Oct 2026; FR API shows none on 15 Oct 2026","2027-01-10","","","","date","2026-09-30","On September 24, 2026, Treasury Secretary Scott Bessent announced that the United States and China agreed to extend their trade truce through January 10, 2027, two months beyond the original timeline established last November. The extension correspondingly pushes back the effective date of the BIS Affiliates Rule, which had been scheduled to go back into effect on November 9, 2026.","","","C","","","S-ce7524c2a3","U.S.-China Trade Truce Extended Two Months: BIS Affiliates Rule Suspension Follows (Crowell & Moring)","https://www.cmtradelaw.com/2026/09/u-s-china-trade-truce-extended-two-months-bis-affiliates-rule-suspension-follows/","raw/sources/S-ce7524c2a3","build/source_text/S-ce7524c2a3-40fa9a36d1-v3.txt","normalised","archived source (live capture)","y and Security (BIS) ,  China ,  Department of Commerce 
+ 
+ 
+ 
+ 
+ 
+ Key takeaway #1:  The U.S.-China trade truce has been extended through January 10, 2027, and the Bureau of Industry and Security’s (BIS’s) suspension of the Affiliates Rule will be  extended  accordingly. 
+ Key takeaway #2:  The Affiliates Rule,  issued  as an Interim Final Rule on September 29, 2025, expanded U.S. export restrictions by subjecting any non-U.S. entity owned 50% or more, directly or indirectly, by one or more parties on the Entity List, Military End-User (MEU) List, or certain Specially Designated Nationals and Blocked Persons (SDN List) to the same license requirements as the listed parent. 
+ Key takeaway #3:  While the suspension delays immediate compliance obligations, the rule has not been repealed. Companies that have not yet used the past year to build out Affiliates Rule-ready compliance programs should consider doing so before the suspension potentially expires. 
+ 
+ What Happened?  
+ On September 24, 2026, Treasury Secretary Scott Bessent announced that the United States and China agreed to extend their trade truce through January 10, 2027, two months beyond the original timeline established last November. The extension correspondingly pushes back the effective date of the BIS Affiliates Rule, which had been  scheduled  to go back into effect on November 9, 2026. As of the date of this writing, BIS has not yet published a Federal Register notice formally extending the suspension by two months. 
+ The original truce was reached at the Asia-Pacific Economic Cooperation (APEC) summit in Busan, South Korea on October 30, 2025, with BIS formally publishing a one-year suspension of the Affiliates Rule on November 10, 2025. Under the deal, the U.S. suspended the Affiliate"
+"Q5-R1-022","cited by a handoff proposal","Q5","instrument / E14","Dates of each non-enforcement EO: 14166 (20 Jan 2025), 14258 (4 Apr 2025), 14310 (19 Jun 2025), 14350 (16 Sep 2025), 14352 (25 Sep 2025, qualified-divestiture determination + 120 days non-enforcement)","5 EOs","","","","count","2026-10-15","""title"":""Extending the TikTok Enforcement Delay"",""signing_date"":""2025-04-04"",""publication_date"":""2025-04-09"",""executive_order_number"":""14258"",""citation"":""90 FR 15209""","","","A","","","S-8533e168fe","Federal Register API: Presidential Documents matching TikTok","https://www.federalregister.gov/api/v1/documents.json?conditions[term]=TikTok&conditions[type][]=PRESDOCU&order=oldest&per_page=30&fields[]=title&fields[]=signing_date&fields[]=publication_date&fields[]=executive_order_number&fields[]=citation","raw/sources/S-8533e168fe","build/source_text/S-8533e168fe-ff77e85206-v3.txt","mismatch","archived source (live capture)","respondent in this investigation--Nanomics Biotechnology Co., Ltd. (\""Nanomics\"") of Hangzhou, Zhejiang, China--in default based on Nanomics's filing of a notice of intent to default. The Commission requests written submissions from the parties, interested government agencies, and other interested persons on the issues of remedy, the public interest, and bonding, under the schedule set forth below."",""document_number"":""2026-21100"",""html_url"":""https://www.federalregister.gov/documents/2026/10/15/2026-21100/certain-systems-devices-software-compositions-chemicals-and-laboratory-supplies-for-studying"",""pdf_url"":""https://www.govinfo.gov/content/pkg/FR-2026-10-15/pdf/2026-21100.pdf"",""public_inspection_pdf_url"":""https://public-inspection.federalregister.gov/2026-21100.pdf?1791981920"",""publication_date"":""2026-10-15"",""agencies"":[{""raw_name"":""INTERNATIONAL TRADE COMMISSION"",""name"":""International Trade Commission"",""id"":262,""url"":""https://www.federalregister.gov/agencies/international-trade-commission"",""json_url"":""https://www.federalregister.gov/api/v1/agencies/262"",""parent_id"":null,""slug"":""international-trade-commission""}],""excerpts"":""Notice is hereby given that the U.S. International Trade Commission has determined not to review an initial determination (\""ID\"") (Order No. 7) of the presiding administrative law judge (\""ALJ\"") finding the sole respondent in this investigation--Nanomics...""},{""title"":""Center for Scientific Review; Amended Notice of Meeting"",""type"":""Notice"",""abstract"":null,""document_number"":""2026-21099"",""html_url"":""https://www.federal"
+"Q5-R1-025","cited by a handoff keep row; cited by a handoff proposal","Q5","trigger / E06","US semiconductor/advanced computing rule of 7 Oct 2022 (87 FR 62186, pub 13 Oct 2022, eff 7 Oct 2022)","2022-10-07","","","","date","2026-10-15","""title"":""Implementation of Additional Export Controls: Certain Advanced Computing and Semiconductor Manufacturing Items; Supercomputer and Semiconductor End Use; Entity List Modification"",""publication_date"":""2022-10-13"",""effective_on"":""2022-10-07"",""citation"":""87 FR 62186""","","","A","","","S-8533e168fe","Federal Register API: BIS ""Implementation of Additional Export Controls"" documents","https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=industry-and-security-bureau&conditions[term]=%22Implementation+of+Additional+Export+Controls%22&order=oldest&per_page=20&fields[]=title&fields[]=publication_date&fields[]=effective_on&fields[]=citation","raw/sources/S-8533e168fe","build/source_text/S-8533e168fe-ff77e85206-v3.txt","mismatch","archived source (live capture)",".gov/api/v1/documents?format=json&page=2&search_after_cursor=WzE3OTIwMjI0MDAwMDAsIjIwMjYtMjEwODciXQ"",""results"":[{""title"":""Airworthiness Directives; Airbus Helicopters Deutschland GmbH (AHD) Helicopters"",""type"":""Proposed Rule"",""abstract"":""The FAA proposes to adopt a new airworthiness directive (AD) for all Airbus Helicopters Deutschland GmbH (AHD) Model MBB-BK 117 D-2 helicopters. This proposed AD was prompted by certification test results of a certain common cargo hook beam (CCHB) on the affected helicopters, which revealed that the installed CCHB could result in fuel leakage following a survivable accident. This proposed AD would require modification of the CCHB and fuel system and installation of structural reinforcement. This proposed AD would also prohibit installing a certain CCHB on any helicopter. The FAA is proposing this AD to address the unsafe condition on these products."",""document_number"":""2026-21123"",""html_url"":""https://www.federalregister.gov/documents/2026/10/15/2026-21123/airworthiness-directives-airbus-helicopters-deutschland-gmbh-ahd-helicopters"",""pdf_url"":""https://www.govinfo.gov/content/pkg/FR-2026-10-15/pdf/2026-21123.pdf"",""public_inspection_pdf_url"":""https://public-inspection.federalregister.gov/2026-21123.pdf?1791981920"",""publication_date"":""2026-10-15"",""agencies"":[{""raw_name"":""DEPARTMENT OF TRANSPORTATION"",""name"":""Transportation Department"",""id"":492,""url"":""https://www.federalregister.gov/agencies/transportation-department"",""json_url"":""https://www.federalregister.gov/api/v1/agencies/492"",""parent_id"":null,""slug"":""transportation-department""},{""raw_name"":""Federal Aviation Administration"",""name"":""Federal Aviation Administra"
+"Q5-R1-039","cited by a handoff proposal","Q5","non-fold / E23","Federal Register search ""Entity List"" (BIS) from 1 Sep 2025 to 15 Oct 2026: last ""Additions to the Entity List"" 9 Oct 2025 (90 FR 48193); later items are revisions (12 Nov 2025; 24 Aug 2026) and one removal (24 Aug 2026), no new additions document","2025-10-09","","","","date of last additions notice","2026-10-15","{""title"":""Additions to the Entity List"",""publication_date"":""2025-10-09"",""citation"":""90 FR 48193""}","","","A","","","S-8533e168fe","Federal Register API: BIS documents matching ""Entity List"" since 2025-09-01","https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=industry-and-security-bureau&conditions[term]=%22Entity+List%22&conditions[publication_date][gte]=2025-09-01&order=oldest&per_page=40&fields[]=title&fields[]=publication_date&fields[]=citation","raw/sources/S-8533e168fe","build/source_text/S-8533e168fe-ff77e85206-v3.txt","mismatch","archived source (live capture)","221,""slug"":""national-institutes-of-health""}],""excerpts"":null},{""title"":""Agency Information Collection Activities; Comment Request on Guidance Under Section 529A: Qualified ABLE Programs."",""type"":""Notice"",""abstract"":""In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice."",""document_number"":""2026-21097"",""html_url"":""https://www.federalregister.gov/documents/2026/10/15/2026-21097/agency-information-collection-activities-comment-request-on-guidance-under-section-529a-qualified"",""pdf_url"":""https://www.govinfo.gov/content/pkg/FR-2026-10-15/pdf/2026-21097.pdf"",""public_inspection_pdf_url"":""https://public-inspection.federalregister.gov/2026-21097.pdf?1791981919"",""publication_date"":""2026-10-15"",""agencies"":[{""raw_name"":""DEPARTMENT OF THE TREASURY"",""name"":""Treasury Department"",""id"":497,""url"":""https://www.federalregister.gov/agencies/treasury-department"",""json_url"":""https://www.federalregister.gov/api/v1/agencies/497"",""parent_id"":null,""slug"":""treasury-department""},{""raw_name"":""Internal Revenue Service"",""name"":""Internal Revenue Service"",""id"":254,""url"":""https://www.federalregister.gov/agencies/internal-revenue-service"",""json_url"":""https://www.federalregister.gov/api/v1/agencies/254"",""parent_id"":497,""slug"":""internal-revenue-service""}],""excerpts"":""In accordance with the Paperwork Reduction Act of 1995, the IRS is inviting comments on the information collection request outlined in this notice.""},{""ti"
+"Q5-R1-043","cited by a handoff proposal","Q5","fold event / E31","US tells GE Aerospace it can restart jet-engine shipments (LEAP-1C, CF34) to COMAC; licence suspensions lifted (Thursday 3 Jul 2025); suspensions had been issued ""several weeks ago"" as countermeasures to China's April rare-earth controls","2025-07-03","","","","date","2025-07-03","The restrictions were among the many countermeasures imposed by U.S. President Donald Trump's administration in response to China's export restrictions on rare earths and related magnets in April.","","","C","","","S-f60625ffea","US lets GE restart jet engine shipments to China's COMAC, source says (Reuters, K. Freifeld, via Yahoo; updated 3 Jul 2025)","https://www.yahoo.com/news/exclusive-us-lifts-license-suspensions-211349357.html","raw/sources/S-f60625ffea","build/source_text/S-f60625ffea-4618adad27-v3.txt","exact","archived source (live capture)","equest for comment, nor did the Commerce Department, which notified GE it could restart shipments. Licenses for GE Aerospace affect engines sold to China's state-owned aerospace manufacturer COMAC, which wants to compete internationally against dominant plane makers Airbus and Boeing. A spokesperson for China's Ministry of Commerce said in a statement that ""Dialogue and cooperation are the right path forward, while threats and coercion lead nowhere,"" adding that the U.S. should ""continue to meet China halfway."" Advertisement Advertisement COMAC did not respond to a request for comment. A spokesperson for the Chinese embassy in Washington did not immediately respond to a request for comment. The restrictions were among the many countermeasures imposed by U.S. President Donald Trump's administration in response to China's export restrictions on rare earths and related magnets in April. Beijing's move on rare earths, part of retaliation against Trump's earlier tariffs this year, has upended supply chains central to automakers, aerospace manufacturers, semiconductor companies and military contractors. The issue threatened to scupper a bilateral trade deal. Advertisement Advertisement The license suspensions lifted for GE affect LEAP-1C engines made for COMAC's C919 single-aisle aircraft, and GE's CF34 engine used on COMAC's C909 regional jet, according to the person familiar, who declined to be identified because they were not authorized to speak publicly. The LEAP 1-C engines are the product of a joint venture between GE Aerospace and France's Safran. The C919 is made in C"
+"Q5-R1-044","cited by a handoff keep row","Q5","fold event / E26","Dutch Economy Ministry suspends Goods Availability Act order on Nexperia after ""constructive discussions with China""; China had blocked Nexperia exports 4 Oct 2025 and eased; Enterprise Chamber measures stay","2025-11-19","","","","date","2025-11-21","The suspension of the Goods Availability Act follows what were described as constructive discussions with China.","","","C","","","S-80f561d41b","Dutch government lifts emergency controls on Nexperia (GlobalData/Just Auto via Yahoo Finance, 21 Nov 2025)","https://finance.yahoo.com/news/dutch-government-lifts-emergency-controls-102941206.html","raw/sources/S-80f561d41b","build/source_text/S-80f561d41b-a154f505de-v3.txt","exact","archived source (live capture)","use of the Goods Availability Act at Nexperia, a measure it activated last month to safeguard the continuity of production.           The law had barred the company from moving parts of its business, dismissing executives or taking significant strategic decisions without prior government approval for a period of one year.     The emergency step followed a provisional ruling by the Dutch Enterprise Chamber after a hearing on 7 October, which raised questions about the conduct of Nexperia's leadership under then CEO Zhang Xuezheng.     Zhang was suspended and remains out of his role.     On 4 October, China blocked exports of Nexperia's finished products, a restriction  it has now eased .     The suspension of the Goods Availability Act follows what were described as constructive discussions with China.     Nexperia stated that the latest moves mark a step forward, but added that restoring the full supply chain will require further cooperation from its Chinese units.     Despite the Dutch government stepping back from direct control, the Enterprise Chamber's measures stay in place.     Voting rights attached to the shares in Nexperia, which are indirectly owned by parent company Wingtech Technology, remain under the control of an independent administrator appointed by the court and cannot be exercised by Wingtech.           The company's leadership structure set up during the dispute continues unchanged.     Chief financial officer Stefan Tilger remains interim CEO, while Achim Kempe conti"
+"Q5-R2-051","cited by a handoff proposal","Q5","legal: waiver / ECRA","Standing statutory power to create exceptions to licensing requirements","n/a","","","","","2018-08-13 (as amended through 2025-08-19)","create, as warranted, exceptions to licensing requirements in order to further the objectives of this subchapter;","","50 U.S.C. 4813(a)(14)","A","","","S-51b749975f","Export Control Reform Act of 2018, 50 U.S.C. 4813(a)(14)","https://www.law.cornell.edu/uscode/text/50/4813","raw/sources/S-51b749975f","build/source_text/S-51b749975f-a47d034ea6-v3.txt","exact","archived source (live capture)","rcement of such controls; 
+ 
+ (10) 
+  inspect, search, detain, or seize, or impose temporary denial orders with respect to  items , in any form, that are subject to controls under this subchapter, or conveyances on which it is believed that there are  items  that have been, are being, or are about to be exported, reexported, or in-country transferred in violation of this subchapter; 
+ 
+ (11) 
+  monitor shipments and other means of transfer; 
+ 
+ (12) 
+  keep the public appropriately apprised of changes in policy, regulations, and procedures established under this subchapter; 
+ 
+ (13) 
+  appoint technical advisory committees in accordance with the  Federal Advisory Committee Act ; 
+ 
+ (14) 
+  create, as warranted, exceptions to licensing requirements in order to further the objectives of this subchapter; 
+ 
+ (15) 
+  establish and maintain processes to inform  persons , either individually by specific notice or through amendment to any regulation or order issued under this subchapter, that a license from the  Bureau of Industry and Security  of the  Department of Commerce  is required to  export;  and 
+ 
+ (16) 
+  undertake any other action as is necessary to carry out this subchapter that is not otherwise prohibited by law. 
+ 
+ 
+ (b)  Relationship to IEEPA 
+ 
+ The authority under this subchapter may not be used to regulate or prohibit under this subchapter the  export ,  reexport , or  in-country transfer  of any  item  that may not be regulated or prohibited under section 203(b) of the  Int"
+"Q5-R2-053","cited by a handoff proposal","Q5","legal: other / ECRA","Residual authority limited by ""not otherwise prohibited by law""","n/a","","","","","2018-08-13 (as amended through 2025-08-19)","undertake any other action as is necessary to carry out this subchapter that is not otherwise prohibited by law.","","50 U.S.C. 4813(a)(16)","A","","","S-51b749975f","Export Control Reform Act of 2018, 50 U.S.C. 4813(a)(16)","https://www.law.cornell.edu/uscode/text/50/4813","raw/sources/S-51b749975f","build/source_text/S-51b749975f-a47d034ea6-v3.txt","exact","archived source (live capture)","ans of transfer; 
+ 
+ (12) 
+  keep the public appropriately apprised of changes in policy, regulations, and procedures established under this subchapter; 
+ 
+ (13) 
+  appoint technical advisory committees in accordance with the  Federal Advisory Committee Act ; 
+ 
+ (14) 
+  create, as warranted, exceptions to licensing requirements in order to further the objectives of this subchapter; 
+ 
+ (15) 
+  establish and maintain processes to inform  persons , either individually by specific notice or through amendment to any regulation or order issued under this subchapter, that a license from the  Bureau of Industry and Security  of the  Department of Commerce  is required to  export;  and 
+ 
+ (16) 
+  undertake any other action as is necessary to carry out this subchapter that is not otherwise prohibited by law. 
+ 
+ 
+ (b)  Relationship to IEEPA 
+ 
+ The authority under this subchapter may not be used to regulate or prohibit under this subchapter the  export ,  reexport , or  in-country transfer  of any  item  that may not be regulated or prohibited under section 203(b) of the  International Emergency Economic Powers Act  ( 50 U.S.C. 1702(b) ), except to the extent the President has made a determination necessary to impose controls under subparagraph (A), (B), or (C) of paragraph (2) of such section. 
+ 
+ 
+ (c)  Countries supporting international terrorism 
+ (1)  Commerce license requirement 
+ (A)  In general A license shall be required for the  export ,  reexport , or  in-country transfer  of  items,"
+"Q5-R3-013","cited by a handoff proposal","Q5","market / metaculus-44880-ai-agreement-export-concessions","Metaculus: P(any 2026 US-China AI agreement includes semiconductor or compute export-control concessions)","0.099","","0.099","","probability","2026-10-15","Will any 2026 US-China AI agreement include semiconductor or compute export-control concessions?","","header ""9.9% CHANCE"", 12 forecasters","A","","","S-400b1cc163","Will a 2026 US-China AI agreement include export-control concessions? (Metaculus Q44880)","https://www.metaculus.com/questions/44880/will-a-2026-us-china-ai-agreement-include-export-control-concessions/","raw/sources/S-400b1cc163","","not checkable","none",""
+"Q6-1-012","cited by a handoff proposal","Q6","rented_contract / rented","~500 Blackwell computing systems, ~36,000 B200 chips planned in Malaysia, hardware cost likely >$2.5bn (WSJ); Aolani leasing H100 servers to ByteDance in Malaysia since Feb 2025; separate WSJ report of talks on >7,000 B200 at an Indonesian data centre","36000","","36000.0","","B200 chips (planned, WSJ Mar 2026)","2026-03-13 (report)","Aolani said it ""adheres fully to all applicable export control regulations"" and that its customers do not own the chips or have claims over them.","","paras 2-3","C","36,000 x 2.527 = 91k H100e (B9b: 91k).","","S-7931f2aefa","Bytedance secures access to Nvidia Blackwell cluster in Malaysia (The Decoder, relaying WSJ)","https://the-decoder.com/bytedance-secures-access-to-nvidia-blackwell-cluster-in-malaysia-circumventing-us-export-ban-on-china/","raw/sources/S-7931f2aefa","build/source_text/S-7931f2aefa-827231b444-v3.txt","exact","archived source (live capture)"," as well as to meet rising AI demand from its global customers, according to the report. The company already generates about a quarter of its revenue outside China and maintains sizable AI teams in Singapore, San Jose, and Seattle. 
+ Aolani Cloud was set up in late 2023 by a group of investors, including Singapore-based venture-capital firm K3 Ventures, with a holding company in the Cayman Islands. The company is a tier-1 cloud partner of Nvidia and has been leasing servers with Nvidia's H100 chips to Bytedance in Malaysia since February 2025. An Nvidia spokesman told the WSJ that ""by design, the export rules allow clouds to be built and operated outside controlled countries"" such as China. Aolani said it ""adheres fully to all applicable export control regulations"" and that its customers do not own the chips or have claims over them. 
+ Malaysia: from smuggling hub to legal training ground 
+ Malaysia has been a flashpoint in the chip conflict between the US and China for months. The country has become one of the fastest-growing data center markets globally. As early as March 2025, the US demanded  close monitoring of every shipment of high-end Nvidia chips  to Malaysia, suspecting that chips were being smuggled through the country to China. Nine people were arrested in Singapore in connection with the scheme. In July 2025, Malaysia introduced a  permit requirement for US high-performance chips  to prevent their physical transfer onward. 
+ Those concerns proved justified in late 2025, when The Information reported that  D"
+"Q6-1-035","cited by a handoff proposal","Q6","rule_us / rented","Nvidia's own reading of RASA (10-Q for quarter ended 26 Jul 2026): RASA 'could prohibit the provision of cloud services to any company with an ultimate parent headquartered in China'; 'could have a material impact'","","","","","qualitative","2026-07-26 (period end)","Congress is also considering legislation such as the Remote Access Security Act, or RASA, which could prohibit the provision of cloud services to any company with an ultimate parent headquartered in China. If enacted, RASA could impose new restrictions on cloud service providers and OEMs, and could have a material impact on our business, operating results, and financial condition.","","Risk Factors, p.37","A","","","S-81e32d74b6","NVIDIA Corporation Form 10-Q for the quarter ended July 26, 2026, Risk Factors","https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm","raw/sources/S-81e32d74b6","","exact","research agent's saved excerpt",""
+"Q6-2-003","cited by a handoff keep row; cited by a handoff proposal","Q6","licensed_volume / licensed","H200 processors received by ByteDance and Tencent 'in recent weeks' before 19 Aug 2026 (each ~10,000); other groups expected to secure similar volumes shortly. Delivered, not installed.","20000","20000.0","20000.0","20000.0","chips (H200)","2026-08 (to ~mid-Aug)","ByteDance and Tencent have each received about 10,000 of the processors in recent weeks, according to the Financial Times, with other Chinese groups expected to secure similar volumes shortly.","","paras 1-2","C","2 x ~10,000 = ~20,000 H200 = ~0.02M H100e (Epoch H200 = 1.0)","","S-0a74b7421e","Nvidia's H200 finally reaches Chinese buyers, though maybe not mainland China (TNW, relaying Financial Times)","https://thenextweb.com/news/nvidia-h200-china-shipments-bytedance-tencent-hong-kong","raw/sources/S-0a74b7421e","build/source_text/S-0a74b7421e-0d38b3f86d-v3.txt","exact","archived source (live capture)","re of work 
+ 
+ 
+ More 
+ 
+ 
+ 
+ Startups and technology 
+ 
+ 
+ 
+ 
+ Investors and funding 
+ 
+ 
+ 
+ 
+ Government and policy 
+ 
+ 
+ 
+ 
+ Corporates and innovation 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ This article was published on  August 19, 2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ Nvidia 
+ 
+ 
+ Nvidia’s H200 finally reaches Chinese buyers, though maybe not mainland China 
+ ByteDance and Tencent have each taken roughly 10,000 chips. Beijing wants the hardware parked in Hong Kong. 
+ 
+ August 19, 2026 - 7:48 am 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Credit: NVIDIA 
+ 
+ 
+ 
+ 
+ 
+ 
+ After eight months of export licences that moved almost nothing, Nvidia’s H200 accelerators have started arriving at Chinese technology companies. 
+ ByteDance and Tencent have each received about 10,000 of the processors in recent weeks, according to the Financial Times, with other Chinese groups expected to secure similar volumes shortly. 
+ Even taken at face value, the volumes are small against what was once on the table. When the Commerce Department  cleared around ten Chinese firms to buy H200s  in May, each licence carried a 75,000-unit cap and not a single chip had shipped; Chinese buyers had reportedly placed orders for roughly two million units back in January. 
+ One figure in the FT report does not reconcile with the record. The paper puts the US ceiling at 100,000 chips per company, whereas the cap  reported by Bloomberg in March  and echoed in coverage of the May approvals was 75,000. No source has documented a revision, so the higher number belongs to the FT alone until Commerce says otherwise. 
+ Getting to this p"
+"Q6-2-004","cited by a handoff proposal","Q6","licence_decision / licensed","Per-company US licence cap on H200 and number of firms cleared, May 2026; none shipped at time of clearance. FT says 100,000/company; Bloomberg (Mar) and May coverage say 75,000/company.","75000","75000.0","75000.0","100000.0","chips per licensed company (cap)","2026-05 (cap); 2026-08 (FT figure)","When the Commerce Department cleared around ten Chinese firms to buy H200s in May, each licence carried a 75,000-unit cap and not a single chip had shipped; Chinese buyers had reportedly placed orders for roughly two million units back in January.","","para 3-4","C","10 firms x 75,000 = 750,000 chips; 10 x 100,000 = 1.0M. Compare BIS Jan 2026 aggregate ceiling ~850,000 (CNAS, B9b).","","S-0a74b7421e","Nvidia's H200 finally reaches Chinese buyers, though maybe not mainland China (TNW)","https://thenextweb.com/news/nvidia-h200-china-shipments-bytedance-tencent-hong-kong","raw/sources/S-0a74b7421e","build/source_text/S-0a74b7421e-0d38b3f86d-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ Nvidia’s H200 finally reaches Chinese buyers, though maybe not mainland China 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to content 
+ 
+ 
+ 
+ 
+ 
+ Toggle Navigation 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ News 
+ 
+ 
+ Events 
+ 
+ 
+ 
+ TNW Conference 
+ 
+ 
+ 
+ 
+ All Events 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Newsletters 
+ 
+ 
+ 
+ 
+ Advertise with us 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Jobs 
+ Contact 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ News 
+ 
+ News 
+ News 
+ News 
+ 
+ 
+ 
+ 
+ 
+ Latest 
+ 
+ 
+ Deep tech 
+ 
+ 
+ Sustainability 
+ 
+ 
+ Ecosystems 
+ 
+ 
+ Data and security 
+ 
+ 
+ Fintech and ecommerce 
+ 
+ 
+ Future of work 
+ 
+ 
+ More 
+ 
+ 
+ 
+ Startups and technology 
+ 
+ 
+ 
+ 
+ Investors and funding 
+ 
+ 
+ 
+ 
+ Government and policy 
+ 
+ 
+ 
+ 
+ Corporates and innovation 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ This article was published on  August 19, 2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ Nvidia 
+ 
+ 
+ Nvidia’s H200 finally reaches Chinese buyers, though maybe not mainland China 
+ ByteDance and Tencent have each taken roughly 10,"
+"Q6-2-010","cited by a handoff keep row; cited by a handoff proposal","Q6","beijing_policy / licensed","Nvidia's statement of who restricted H20 and H200 sales: PRC government; $0.4bn H200 charge in H1 FY2027; shipments 'a fraction' of allowed, <1% of Data Center revenue","0.4","","0.4","","USD billion (H200 charge, H1 FY2027)","quarter ended 2026-07-26","Beginning in February 2026, the USG granted licenses that would allow us to ship small amounts of H200 products to specific China-based customers, but such sales were restricted by the PRC government, and we have been unable to sell all the products for which we have licenses. During the first half of fiscal year 2027, we incurred a $0.4 billion charge associated with H200 for excess inventory and purchase obligations, as the demand for H200 products diminished. After incurring that charge, we have made a fraction of the allowed shipments under the USG’s H200 licensing program.","","Note on export controls / Risk factors","A","","","S-81e32d74b6","NVIDIA Form 10-Q for the quarter ended July 26, 2026","https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm","raw/sources/S-81e32d74b6","","exact","research agent's saved excerpt",""
+"Q6-2-012","cited by a handoff proposal","Q6","beijing_policy / licensed","Nvidia's own risk-factor judgement (Q2 FY27 10-Q): it cannot create a competitive China data-center product with approval from BOTH governments; 'effectively foreclosed' from China data-center compute","","","","","n/a","2026-07-26","Under the current rules and geopolitical landscape, we are unable to create and deliver a competitive product for wide distribution in China’s data center market with the approval from both the USG and the Chinese government.","","Risk factors","A","","","S-81e32d74b6","NVIDIA Form 10-Q for the quarter ended July 26, 2026","https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm","raw/sources/S-81e32d74b6","","exact","research agent's saved excerpt",""
+"Q7-A-032","cited by a handoff keep row; cited by a handoff proposal","Q7","vendor_mix / CN_ALL / Hanmi TC bonder delivered to an unnamed Chinese chip company (reported as 'multiple' units, 2024)","'Multiple' (복수, at least 2) TC bonders delivered in 2024 to one unnamed Chinese semiconductor company; as of June 2025 the customer was still testing them and had placed no further order in 2025 (per the relayed report); delivered/ordered, not stated installed in HBM production","","2.0","","","units (lower bound; delivered 2024)","2025-06-23","23일 한 언론매체는 업계 관계자를 인용해 ""한미반도체가 지난해 중국 반도체 기업에 복수의 TC본더를 납품했다""고 단독 보도했다. 해당 업체는 아직 장비 테스트를 진행 중인 것으로 알려졌으며, 올해 추가 발주는 없는 것으로 파악됐다.","On the 23rd a news outlet, citing industry sources, exclusively reported that Hanmi Semiconductor delivered multiple TC bonders to a Chinese semiconductor company last year. The company is reportedly still testing the equipment and no additional orders have been identified this year.","web page","C","","","S-19b456a435","[현장] 한미반도체, 中 기업에 TC본더 납품…SK하이닉스 벤더 다변화 맞대응 (알파경제)","https://www.alphabiz.co.kr/news/articleView.html?idxno=129439","raw/sources/S-19b456a435","build/source_text/S-19b456a435-be29bc3e27-v3.txt","normalised","archived source (live capture)","
+ 
+ 
+ 
+ 
+ 
+ 
+ 주요서비스 바로가기 
+ 본문 바로가기 
+ 매체정보 바로가기 
+ 로그인 바로가기 
+ 기사검색 바로가기 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2026-10-16 13:04 (금)  
+ 
+ 
+ 
+ 로그인 
+ 회원가입 
+ 
+ 모바일웹 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+   
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 인사이드 
+ 
+ 
+ 글로벌비즈 
+ 
+ 
+ 아메리카 
+ 
+ 
+ 일본 
+ 
+ 
+ 중국 
+ 
+ 
+ 유럽 
+ 
+ 
+ 중동·동남아 
+ 
+ 
+ 
+ 
+ 인더스트리 
+ 
+ 
+ 파이낸스 
+ 
+ 
+ 폴리이코노 
+ 
+ 
+ SPORTAINMENT 
+ 
+ 
+ 스포츠 
+ 
+ 
+ 연예 
+ 
+ 
+ 생활문화 
+ 
+ 
+ 
+ 
+ 피플 
+ 
+ 
+ 단독보도 
+ 
+ 
+ 연중기획 
+ 
+ 
+ 흔들리는 내부통제 
+ 
+ 
+ 이제는 전력반도체 
+ 
+ 
+ 청년자산 알파 프로 
+ 
+ 
+ 
+ 
+ COMPANY 
+ 
+ 
+ TV 
+ 
+ 
+ 경제만담 
+ 
+ 
+ 기업평판 
+ 
+ 
+ 흔들리는 내부통제 
+ 
+ 
+ 쇼츠뉴스 
+ 
+ 
+ 복테크 [고품격 부동산 정책 브리핑] 
+ 
+ 
+ 경제용어나들이 
+ 
+ 
+ 이김의 변호 
+ 
+ 
+ 기타 
+ 
+ 
+ 
+ 
+ 알파메디 
+ 
+ 
+ 의료정책 
+ 
+ 
+ 의료 
+ 
+ 
+ 제약·바이오 
+ 
+ 
+ 헬스케어 
+ 
+ 
+ 건강 
+ 
+ 
+ 웰빙 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 기사검색 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 이전 기사보기 
+ 다음 기사보기 
+ 
+ 
+ 
+ 
+ [현장] 한미반도체, 中 기업에 TC본더 납품…SK하이닉스 벤더 다변화 맞대응 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 글자크기 설정 
+ 
+ 
+ 
+ 
+ 가 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 가 
+ 
+ 기사의 본문 내용은 이 글자크기로 변경됩니다. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 스크롤 이동 상태바 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 인사이드 
+ 
+ 
+ [현장] 한미반도체, 中 기업에 TC본더 납품…SK하이닉스 벤더 다변화 맞대응 
+ “기술 유출 및 미 제재와의 불협화음 우려 제기” 
+ 
+ 
+ 
+ 
+ 
+					이준현 기자				 
+ 입력 2025.06.23 15:09 
+ 댓글 0   
+ 
+ 
+ 
+ 구글 선호 매체로 추가 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 글자크기 설정 
+ 
+ 
+ 
+ 
+ 가 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 가 
+ 
+ 기사의 본문 내용은 이 글자크기로 변경됩니다. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 이 기사를 공유합니다 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+     (사진=연합뉴스) 
+ [알파경제=이준현 기자] 한미반도체가 자사의 핵심 장비인 TC본더를 중국 반도체 기업에 납품한 사실이 확인되면서 업계의 이목이 쏠리고 있다. 
+ 이는 SK하이닉스가 고대역폭메모리(HBM) 제조에 필수적인 TC본더 공급처 다변화에 나선 것"
+"Q7-A-104","cited by a handoff keep row; cited by a handoff proposal","Q7","process_flow / TONGFU / 高精度自动热压键合机 (x5) used as flux-dip placement/tack heads ahead of reflow (Tongfu Nantong HBM-chiplet line)","Tongfu Nantong HBM-chiplet EIA: step 20 (贴片) text: head picks die, dips bumps in flux, aligns to interposer uPad, applies downforce; die held by flux tack, then joined 'by reflow' (通过回流焊的方式). Table: 5 高精度自动热压键合机, 1 全自动回流机, 1 晶圆级回流焊炉. Raw-material list (table 2.3-7) has flux (rosin, 0.02 t/yr), underfill glue (0.207 t/yr), mold compound (2.69 t/yr) and NO non-conductive film (NCF). Verifier reading: the line is NOT a TC-NCF line; the 5 TCB-named tools act as placement/tack (possibly flux-TC) heads ahead of reflow, with underfill and wafer-level mold (an MR/CUF-type flow). Whether the heads apply heat for a TC-with-flux bond cannot be read from the text.","5","","5.0","","bonders (as built); 1 reflow machine","2024-11","将 Bump 面蘸取助焊剂后移至中介层指定的 uPad 位置进行识别和对位精确后，通过接合头对芯片施加一定的下压力，在助焊剂的粘性作用下，芯片临时固定在焊接的位置，再通过回流焊的方式与 uPad 直接键合","The head dips the bump face in flux, moves the die to the designated uPad on the interposer, aligns it, applies a downforce; by the flux tack the die is temporarily fixed, and then it is bonded directly to the uPad by reflow soldering.","PDF p.24 (step 20 贴片, step 21 九层叠加); table 2.3-5 pp.12-13","A","","Q7-A-002;Q7-A-085","S-eef0eee405","南通通富微电子有限公司高带宽存储芯粒先进封装技术研发和产线建设项目 一般变动环境影响分析 (tfme.com)","https://www.tfme.com/viewfilebizce/1986001806221942784/%E5%8D%97%E9%80%9A%E9%80%9A%E5%AF%8C%E5%BE%AE%E7%94%B5%E5%AD%90%E4%B8%80%E8%88%AC%E5%8F%98%E5%8A%A8%E7%8E%AF%E5%A2%83%E5%BD%B1%E5%93%8D%E5%88%86%E6%9E%90%E6%8A%A5%E5%91%8A.pdf","raw/sources/S-eef0eee405","build/source_text/S-eef0eee405-45393c9449-v3.txt","exact","research agent's saved excerpt",""
+"Q7-C-055","cited by a handoff proposal","Q7","qualification / CN_ALL / film-thickness, OCD, e-beam, bright-field inspection; wafer appearance inspection for bumping/WLCSP/chiplet","Company states its front-end metrology/inspection tools 'have all been introduced into' advanced-packaging lines (2.5D/3D); its wafer appearance inspection tool for bumping/WLCSP/chiplet has done 'small-batch shipment' and a 3D metrology tool is in validation with a leading domestic customer","","","","","","2026-07-23","公司现有前道量检测设备（主要包括膜厚系列产品、OCD 设备、电子束设备、明场光学缺陷检测设备等核心产品，具体详见前道量检测设备相关产品情况）已全部导入先进封装产线","the company's existing front-end metrology/inspection equipment (mainly film thickness, OCD, e-beam, bright-field optical defect inspection...) has all been introduced into advanced-packaging production lines","p.4, Q5","A","","","S-adc4d3a3de","武汉精测电子集团股份有限公司 投资者关系活动记录表 2026-006","https://pdf.dfcfw.com/pdf/H2_AN202607231827292157_1.pdf","raw/sources/S-adc4d3a3de","build/source_text/S-adc4d3a3de-ae6107858b-v3.txt","exact","research agent's saved excerpt","精测电子投资者关系活动记录表（2026 年度）
+证券代码：300567 证券简称：精测电子 编号：2026-006
+武汉精测电子集团股份有限公司投资者关系活动记录表
+投资者关系活动
+类别
+特定对象调研 □分析师会议
+□媒体采访 业绩说明会
+□新闻发布会 路演活动
+□现场参观
+其他
+参与单位名称及
+人员姓名
+长江证券王泽罡、倪蕤；民生证券周晓萌；国泰基金邓时锋、孙
+朝晖、郑有为、仇新宇；中信建投刘纯、朱伟、汪洁、曹添雨；
+润晖投资潘峮；龙石资本陆杨；壹拾资产罗鹏巍；混沌天成资管
+周高鼎；嘉实新加坡陈颖灵、孙悦；彼得明奇资管林蔚先；利幄
+私募基金孟舒豪等 36 余人（排名不分先后）
+时间 2026 年 7 月 21 日、2026 年 7 月 23 日
+地点 武汉市东湖新技术开发区佛祖岭四路 2 号公司会议室
+上市公司接待人
+员姓名
+董事、副总经理、董事会秘书：刘炳华先生
+投资者关系活动
+主要内容介绍
+Q1：当前半导体行业情况以及公司半导体业务概况？
+A：公司所处半导体量检测赛道当前整体国产化水平仍处于
+低位，国产替代空间广阔，先进制程相关设备国产化渗透率更是
+存在明显短板。未来数年内，国内设备厂商的核心发展主线，将
+持续围绕突破海外龙头垄断、抢占存量市场份额展开。
+公司是国内半导体量检测设备领域领军企业，逐步形成在半
+导体检测前道制程、先进封装和后道检测及核心器件的全领域量
+检测技术产品布局，主营产品包括膜厚量测系统、光学关键尺寸
+量测系统、电子束缺陷检测系统、半导体硅片应力测量设备、明
+场光学缺陷检测设备和自动检测设备（ATE）等，用于晶圆加工、
+制造、封测环节的物理参数测量与电性性能检测，是先进制程良
+精测电子投资者关系活动记录表（2026 年度）
+率管控核心装备。
+当前，半导体产业正逐步进入由 AI 算力基础设施、先进逻
+辑芯片、先进封装技术与高端存储器件共同驱动的新一轮上行周
+期。半导体产业上行周期的发展态势，直接带动了半导体量检测
+设备销售的增长。公司在先进逻辑和先进存储产线中多种关键量
+检测设备实现规模化交付。同时，在手订单相较于去年同期有明
+显的增长，部分主要订"
+"Q7-P08","a handoff proposal","Q7","proposed values for the model parameter hbm.thin.share_jp (Q7 handoff, 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03))","hbm.thin.share_jp","0.85","0.7","0.85","0.95","share of group","2026-10-16","","","2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","C","84861020 grinding imports: 72% JP by value in 2025 (Q7-A-012). That line's tariff text is for boule/wafer manufacture, so its mapping to HBM thinners is C (Q7-A-021). Tongfu names DISCO/TSK as foreign grinder makers (Q7-A-088). Hwatsing holds ≤4.0-7.4% of the China thinning market by value, as an upper bound (Q7-C-102).","Q7-A-012;Q7-A-021;Q7-A-088;Q7-C-102;B21-010","T-a0bd1f2807","research/Q7/model_handoff.md, section 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","","","","","",""
+"Q7-P09","a handoff proposal","Q7","proposed values for the model parameter hbm.bond.share_kr (Q7 handoff, 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03))","hbm.bond.share_kr","0.4","0.1","0.4","0.85","share of group","2026-10-16","","","2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","D","KR 0.1 | 0.4 | 0.85. There is no China HBM-line observation. The two extremes sit side by side. KR high: global Hanmi share of HBM TCBs 71-90% (secondary, ASSUMPTIONS.md; not a Q7 claim; not China). KR low: China-observed Korean share of the mixed assembly line 84864029 is 13% of value, or 18% excluding China re-imports (Q7-A-019). Tongfu's planned Korean brands are 4.1% of value (Q7-A-089), and its bonder examples are K&S, ASM and Shinkawa, with no Hanmi (Q7-A-088). Central 0.4: no derivation; it is set below the midpoint because the only China data are low. Hanmi's 2024 China delivery was ≥2 tools to one firm (Q7-A-032), and its CXMT link is disputed (Q7-A-090). If Chinese lines use flux/reflow or TC-CUF (Tongfu, Q7-A-104), the generic flip-chip vendors gain share.","Q7-A-019;Q7-A-089;Q7-A-088;Q7-A-032;Q7-A-090;Q7-A-104;B21-015","T-a0bd1f2807","research/Q7/model_handoff.md, section 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","","","","","",""
+"Q7-P11","a handoff proposal","Q7","proposed values for the model parameter hbm.bond.share_sgnl (Q7 handoff, 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03))","hbm.bond.share_sgnl","0.25","0.05","0.25","0.5","share of group","2026-10-16","","","2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","D","SG/NL (ASMPT, Besi; lever follows exporting site) 0.05 | 0.25 | 0.5. There is no China HBM-line observation. The two extremes sit side by side. KR high: global Hanmi share of HBM TCBs 71-90% (secondary, ASSUMPTIONS.md; not a Q7 claim; not China). KR low: China-observed Korean share of the mixed assembly line 84864029 is 13% of value, or 18% excluding China re-imports (Q7-A-019). Tongfu's planned Korean brands are 4.1% of value (Q7-A-089), and its bonder examples are K&S, ASM and Shinkawa, with no Hanmi (Q7-A-088). Central 0.4: no derivation; it is set below the midpoint because the only China data are low. Hanmi's 2024 China delivery was ≥2 tools to one firm (Q7-A-032), and its CXMT link is disputed (Q7-A-090). If Chinese lines use flux/reflow or TC-CUF (Tongfu, Q7-A-104), the generic flip-chip vendors gain share. (Section 2 table, SG 11.6%: Besi, ASM. Tongfu files Besi under Singapore; Besi is NL-HQ with Asian and Austrian sites; Q7-A-086/087.)","Q7-A-019;Q7-A-089;Q7-A-088;Q7-A-032;Q7-A-090;Q7-A-104;Q7-A-086;Q7-A-087","T-a0bd1f2807","research/Q7/model_handoff.md, section 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","","","","","",""
+"Q7-P12","a handoff proposal","Q7","proposed values for the model parameter hbm.bond.share_us (Q7 handoff, 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03))","hbm.bond.share_us","0.1","0","0.1","0.3","share of group","2026-10-16","","","2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","D","US (K&S) 0 | 0.1 | 0.3. There is no China HBM-line observation. The two extremes sit side by side. KR high: global Hanmi share of HBM TCBs 71-90% (secondary, ASSUMPTIONS.md; not a Q7 claim; not China). KR low: China-observed Korean share of the mixed assembly line 84864029 is 13% of value, or 18% excluding China re-imports (Q7-A-019). Tongfu's planned Korean brands are 4.1% of value (Q7-A-089), and its bonder examples are K&S, ASM and Shinkawa, with no Hanmi (Q7-A-088). Central 0.4: no derivation; it is set below the midpoint because the only China data are low. Hanmi's 2024 China delivery was ≥2 tools to one firm (Q7-A-032), and its CXMT link is disputed (Q7-A-090). If Chinese lines use flux/reflow or TC-CUF (Tongfu, Q7-A-104), the generic flip-chip vendors gain share.","Q7-A-019;Q7-A-089;Q7-A-088;Q7-A-032;Q7-A-090;Q7-A-104;B21-019","T-a0bd1f2807","research/Q7/model_handoff.md, section 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","","","","","",""
+"Q7-P13","a handoff proposal","Q7","proposed values for the model parameter hbm.bond.share_dom (Q7 handoff, 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03))","hbm.bond.share_dom","0.02","0","0.02","0.1","share of group","2026-10-16","","","2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","D","domestic 0 | 0.02 | 0.1; remainder unassigned. There is no China HBM-line observation. The two extremes sit side by side. KR high: global Hanmi share of HBM TCBs 71-90% (secondary, ASSUMPTIONS.md; not a Q7 claim; not China). KR low: China-observed Korean share of the mixed assembly line 84864029 is 13% of value, or 18% excluding China re-imports (Q7-A-019). Tongfu's planned Korean brands are 4.1% of value (Q7-A-089), and its bonder examples are K&S, ASM and Shinkawa, with no Hanmi (Q7-A-088). Central 0.4: no derivation; it is set below the midpoint because the only China data are low. Hanmi's 2024 China delivery was ≥2 tools to one firm (Q7-A-032), and its CXMT link is disputed (Q7-A-090). If Chinese lines use flux/reflow or TC-CUF (Tongfu, Q7-A-104), the generic flip-chip vendors gain share.","Q7-A-019;Q7-A-089;Q7-A-088;Q7-A-032;Q7-A-090;Q7-A-104","T-a0bd1f2807","research/Q7/model_handoff.md, section 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","","","","","",""
+"Q7-P14","a handoff proposal","Q7","proposed values for the model parameter hbm.tsv.share_us (Q7 handoff, 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03))","hbm.tsv.share_us","0.5","0.3","0.5","0.8","share of group","2026-10-16","","","2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","D","US 0.3 | 0.5 | 0.8; JP 0.05 | 0.1 | 0.2; remainder domestic. No vendor is observed at any Chinese TSV line. Domestic deep-Si etch is in production elsewhere (Q7-C-033, Q7-C-011). CXMT's front-end domestic share is 40-50% (Q7-C-077, C). Customs data give the country of shipment (Q7-A-015), not the brand.","Q7-C-033;Q7-C-011;Q7-C-077;Q7-A-015;B21-001","T-a0bd1f2807","research/Q7/model_handoff.md, section 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","","","","","",""
+"Q7-P15","a handoff proposal","Q7","proposed values for the model parameter hbm.tsv.share_jp (Q7 handoff, 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03))","hbm.tsv.share_jp","0.1","0.05","0.1","0.2","share of group","2026-10-16","","","2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","D","US 0.3 | 0.5 | 0.8; JP 0.05 | 0.1 | 0.2; remainder domestic. No vendor is observed at any Chinese TSV line. Domestic deep-Si etch is in production elsewhere (Q7-C-033, Q7-C-011). CXMT's front-end domestic share is 40-50% (Q7-C-077, C). Customs data give the country of shipment (Q7-A-015), not the brand.","Q7-C-033;Q7-C-011;Q7-C-077;Q7-A-015;B21-002","T-a0bd1f2807","research/Q7/model_handoff.md, section 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","","","","","",""
+"Q7-P19","a handoff proposal","Q7","proposed values for the model parameter hbm.metro.share_us (Q7 handoff, 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03))","hbm.metro.share_us","0.45","0.3","0.45","0.6","share of group","2026-10-16","","","2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","C","US 0.3 | 0.45 | 0.6; JP 0.05 | 0.1 | 0.2; IL 0.1 | 0.2 | 0.3 (on no lever). Tongfu's AOI examples are Camtek and KLA (Q7-A-088). Camtek takes 49% of its revenue from China (Q7-B-066).","Q7-A-088;Q7-B-066;B21-022","T-a0bd1f2807","research/Q7/model_handoff.md, section 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","","","","","",""
+"Q7-P20","a handoff proposal","Q7","proposed values for the model parameter hbm.metro.share_jp (Q7 handoff, 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03))","hbm.metro.share_jp","0.1","0.05","0.1","0.2","share of group","2026-10-16","","","2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","C","US 0.3 | 0.45 | 0.6; JP 0.05 | 0.1 | 0.2; IL 0.1 | 0.2 | 0.3 (on no lever). Tongfu's AOI examples are Camtek and KLA (Q7-A-088). Camtek takes 49% of its revenue from China (Q7-B-066).","Q7-A-088;Q7-B-066;B21-024","T-a0bd1f2807","research/Q7/model_handoff.md, section 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","","","","","",""
+"Q7-P21","a handoff proposal","Q7","proposed values for the model parameter hbm.metro.share_il (Q7 handoff, 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03))","hbm.metro.share_il","0.2","0.1","0.2","0.3","share of group","2026-10-16","","","2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","C","US 0.3 | 0.45 | 0.6; JP 0.05 | 0.1 | 0.2; IL 0.1 | 0.2 | 0.3 (on no lever). Tongfu's AOI examples are Camtek and KLA (Q7-A-088). Camtek takes 49% of its revenue from China (Q7-B-066).","Q7-A-088;Q7-B-066","T-a0bd1f2807","research/Q7/model_handoff.md, section 2. Vendor / lever shares (Quinn decision 7, from B21: TSV etch US 0.5 / JP 0.1; deposition US 0.5 / JP 0.12; metrology US 0.45 / JP 0.1; thinning JP 0.85; bonders JP 0.15 / US 0.03)","","","","","",""

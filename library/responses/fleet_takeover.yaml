@@ -1,0 +1,23 @@
+# D-RS-A3-07, D-RS-A3-09: fleet takeover, wired to E2's flags (D-RS-E2-2).
+# Trigger, inside the engine per draw (model/bchina._takeover): the litho group's service cut, with certainty, from its first cut step;
+# or a text marked takeover_ban (a full immersion sales ban) where takeover.u < takeover.p_ban. Response: takeover.local_cover added
+# to the Chinese service cover after takeover.local_lag_q; reallocation unlocked (a combo at realloc_none takes model.takeover_realloc,
+# here drawn = realloc.intensity, in the draws where the takeover fired; a combo already reallocating keeps its realloc_* policy);
+# reverse-engineered spares, then stage and optics parts, replace a rising share of the parts cut. Domestic scanners untouched.
+# Needs: the parameter table params/ + params_resp/ (the takeover.* rows; configs' params_dir is params/ alone), the batch engine
+# (china.simulate refuses the flag). Today's name: the variant fleet_takeover (E2's pipeline.validation.e2_fade_takeover `takeover`).
+# takeover_realloc is part of this entry's definition (drawn, E2's default); E2's sensitivities (takeover_realloc none / mix / full)
+# are variants, not entries.
+# D-RS-INT-TAKEOVER (the takeover debate, DEBATE_TAKEOVER_FABLE.csv a6faef69 / DEBATE_TAKEOVER_OPUS.csv ac004e48): RETIRED as a grid
+# entry. model.fleet_takeover stays off by default and is never drawn into a cell (no mixture). Its unlock leg is the existing
+# reallocation axis (a label on the realloc_none row of service-cut scenarios), and its cover + reverse-engineered-parts legs ship as
+# the named spec takeover_no_unlock. This file stays as the diagnostic definition (validation only: takeover_unlock_only / _mix /
+# _full / _floor).
+id: fleet_takeover
+kind: response
+label: "Fleet takeover: a service cut unlocks local service, reallocation and reverse-engineered parts (lane E2)"
+status: retired
+sources: [D-RS-E2-2, XLG-004-q1, XLG-005-q1, XLG-006-q1, XLG-007-q1, takeover.local_cover, takeover.local_lag_q, takeover.p_ban,
+          takeover.re_spares_max, takeover.re_optics_max]
+hits: {}
+model_flags: {fleet_takeover: true, takeover_realloc: drawn}

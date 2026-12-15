@@ -1,0 +1,32 @@
+{
+ "queries": 38,
+ "unplanned_queries": 2,
+ "results": 381,
+ "seen": 337,
+ "captured": 34,
+ "packets": 8,
+ "packets_passed": 7,
+ "by_direction": {
+  "shifts": 2,
+  "confirms": 3,
+  "widens": 2,
+  "unclear": 1
+ },
+ "queries_per_packet": 4.75,
+ "direction_seen": {
+  "unclear": 5,
+  "shifts": 1,
+  "none": 7,
+  "widens": 2,
+  "confirms": 5
+ },
+ "widen_filed_vs_seen": 1.0,
+ "preregistered": "yes",
+ "zero_hit_queries_by_param": {
+  "svc.etch.chamber.drift_q": 2,
+  "track.A_rel_start": 2,
+  "etch.esc.delta_q": 2,
+  "etch.esc.mean_yr": 1
+ },
+ "notes": 13
+}

@@ -1,0 +1,18 @@
+pair,q,side,old_p05,old_p50,old_p95,old_mean,new_p05,new_p50,new_p95,new_mean,paired_diff_p50,paired_diff_p05,paired_diff_p95,region,unit,paired_unit,changed,seed,draws,git
+M x TC,8,china,0.19046,0.903817,4.0011,1.32358,0.168158,0.810439,3.5836,1.19884,-0.0623397,-0.42484,-0.00895196,,,,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,16,china,2.46649,7.79403,15.015,8.08142,2.22599,7.16361,14.192,7.51822,-0.40009,-1.65513,-0.0228679,,,,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,28,china,7.1861,18.5114,31.9446,18.9863,6.24706,17.325,30.5331,17.7506,-0.787983,-4.06064,0.116823,,,,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,8,west,0,0,1.06518,0.177622,0,0,1.06518,0.177622,0,0,0,,,,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,16,west,0,0,1.52083,0.231773,0,0,1.52083,0.231773,0,0,0,,,,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,28,west,0,0,1.30815,0.222075,0,0,1.30815,0.222075,0,0,0,,,,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,8,relative,-0.311823,0.81401,3.91161,1.14595,-0.345156,0.728143,3.46775,1.02122,-0.0623397,-0.42484,-0.00895196,,,,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,16,relative,2.13525,7.57916,14.9055,7.84965,1.92989,6.95674,14.0238,7.28644,-0.40009,-1.65513,-0.0228679,,,,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,28,relative,6.85111,18.2411,31.7667,18.7642,5.80831,17.1035,30.4987,17.5285,-0.787983,-4.06064,0.116823,,,,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,installed_2027Q4,level,51.9684,74.0879,101.797,75.2381,51.9684,74.0879,101.797,75.2381,0,0,0,us,M H100e,relative,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,powered_2027Q4,level,47.2859,70.0225,97.1921,71.0324,47.2859,70.0225,97.1921,71.0324,0,0,0,us,M H100e,relative,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,installed_end2026,level,21.6647,30.4786,40.8304,30.7031,21.6647,30.4786,40.8304,30.7031,0,0,0,us,M H100e,relative,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,installed_end2026,level,8.57486,12.0634,16.1607,12.1523,8.57486,12.0634,16.1607,12.1523,0,0,0,us,M B300e,relative,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,installed_2027Q4,level,60.6689,86.0139,116.359,87.0974,60.6689,86.0139,116.359,87.0974,0,0,0,west,M H100e,relative,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,powered_2027Q4,level,54.7881,80.2802,110.398,81.7513,54.7881,80.2802,110.398,81.7513,0,0,0,west,M H100e,relative,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,installed_end2026,level,24.7391,34.5156,45.8269,34.7781,24.7391,34.5156,45.8269,34.7781,0,0,0,west,M H100e,relative,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086
+M x TC,installed_end2026,level,9.79174,13.6613,18.1383,13.7651,9.79174,13.6613,18.1383,13.7651,0,0,0,west,M B300e,relative,model.rented_us_migration: none -> share; model.rented_us_migr_m: quarter -> half,1,1000,5fde9086

@@ -1,0 +1,10 @@
+# D-RS-A3-03: buying ahead of the bill (model.surge: orders surge between passage and the cut; model.pullforward: part of
+# today's import pace is buying ahead and runs off anyway). The config default since D-HC-49 (D253), so a combo without a buying-ahead entry already buys ahead; this entry states it explicitly.
+# The surge's window, scope and parts multiple stay the config's (surge_window us_rule, surge_scope cut, surge_parts own).
+id: buy_ahead
+kind: response
+label: "Buying ahead: the order surge and the pull-forward (default)"
+status: example
+sources: [D253, D-HC-49, surge.multiple, surge.parts.multiple, surge.window_q, surge.delivery_cap]
+hits: {}
+model_flags: {surge: true, pullforward: true}

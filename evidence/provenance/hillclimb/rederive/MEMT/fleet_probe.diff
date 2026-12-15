@@ -1,0 +1,49 @@
+--- old/model/bchina.py	2026-10-29 16:21:22
++++ bchina_probe.py	2026-11-01 23:30:44
+@@ -1685,7 +1685,24 @@
+             short = np.maximum(0.0, logic - hmin)
+             mem["drawn"] = np.minimum(short, mem["stock"] / mem["dt"] + mem["flow"][:, t])
+             mem["fitted"] = np.minimum(short - mem["drawn"], mem["alt"][:, t] * logic)
+-            extra = mem["drawn"] + mem["alt_value"][:, t] * mem["fitted"]
++            if "pre" in mem:        # MEMT probe: the value in inference by the capacity tier's share f of the quarter's chips
++                tot = np.minimum(hmin, logic) + mem["drawn"] + mem["fitted"]
++                with np.errstate(divide="ignore", invalid="ignore"):
++                    if "S" in mem:      # the installed fleet: alt chips' share of the stock (retired at conv.rho), this step's adds in
++                        A = mem["A"] * mem["keep"] + mem["fitted"] * mem["dt"]
++                        S = mem["S"] * mem["keep"] + tot * mem["dt"]
++                        mem["A_next"], mem["S_next"] = A, S
++                        f = np.where(S > 0, A / S, 0.0)
++                    else:
++                        f = np.where(tot > 0, mem["fitted"] / tot, 0.0)
++                    q = np.where(f > mem["pre"], mem["pre"] / f, 1.0)
++                vin = q + (1 - q) * mem["dec"]
++                vin = vin + mem["better"][:, t] * np.maximum(0.0, mem["bv"] - vin)
++                av = mem["inf"][:, t] * vin + (1 - mem["inf"][:, t]) * mem["tv"]
++                mem["f"] = f
++                extra = mem["drawn"] + av * mem["fitted"]
++            else:
++                extra = mem["drawn"] + mem["alt_value"][:, t] * mem["fitted"]
+         out_ = bottleneck(chips, extra)
+         with np.errstate(divide="ignore", invalid="ignore"):
+             util = np.where(chips > 0, np.minimum(1.0, out_ / chips), 1.0)
+@@ -1759,6 +1776,11 @@
+                 o_mem = np.minimum(o_mem, chips0[i])
+         mem = dict(stock=n1(p["mem.import_stock_q"]) * o_mem, flow=_nt(p["mem.import_flow"] * o_mem[:, None] * (1 - chips_cut), N, T), dt=dt,
+                    alt=_nt(p["mem.alt_share_max"] * np.ones(T), N, T), alt_value=_nt(inference * in_inference + (1 - inference) * p["mem.alt_training_value"], N, T))
++        if m.get("mem_value", "constant") == "share":
++            mem.update(pre=n1(p["mem.alt_prefill_share"]), dec=n1(p["mem.alt_decode_value"]), inf=_nt(inference, N, T), better=_nt(better, N, T),
++                       bv=n1(p["mem.alt_b_inference_value"]), tv=n1(p["mem.alt_training_value"]))
++            if m.get("mem_share_basis", "flow") == "fleet":
++                mem.update(A=np.zeros(N), S=n1(n_z).copy(), keep=n1((1 - p["conv.rho"]) ** dt))
+     chip_gain = _nt(_grown(p, cfg, grid, p["conv.chip_growth_q"], np.arange(T) * dt) if m.get("baseline_growth") in (True, "chip") else np.ones(T), N, T)
+     slip_mode = m.get("chip_growth_cut", "none") if not policy and m.get("baseline_growth") in (True, "chip") else "none"
+     slip_cut = _nt(cut(p[f"{lg}.tool_lever"], f"tool:{lg}") * new(groups[lg]["chain"], p[f"{lg}.tool_lever"], "tool") * np.ones(T), N, T) if slip_mode == "tools" else None
+@@ -2175,6 +2197,8 @@
+         if mem is not None:
+             mem["stock"] = np.maximum(0.0, mem["stock"] + (mem["flow"][:, t] - mem["drawn"]) * dt)
+             o["mem_drawn"][t], o["mem_fitted"][t] = mem["drawn"], mem["fitted"]
++            if "A_next" in mem:
++                mem["A"], mem["S"] = mem["A_next"], mem["S_next"]
+         wl = cap[logic_i[0]]
+         for i in logic_i[1:]:
+             wl = np.minimum(wl, cap[i])

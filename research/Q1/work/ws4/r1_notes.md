@@ -1,0 +1,77 @@
+# R1 notes: WS4, refurbishers and third-party servicers of ASML tools and Cymer/Gigaphoton sources
+
+Researcher R1, 2026-10-14. 30 candidate rows in `r1_candidates.jsonl` (W4R1-001 to -030). Read first, not repeated: `B13b.md`, `B13.md`, `B5.md` (their Chinese-service leads; the FT/CTS "Chinese vendors install bought-in stages, lenses and sensors" claim is not re-opened here).
+
+## Headline
+
+1. **There is almost no independent third-party service industry for ASML tools to measure.** The one firm that was the established independent PAS 5500 rebuilder and servicer, EO Technical Solutions (EOTS, Vancouver WA), says on its own site that ASML acquired it in July 2023 and moved PAS 5500 service and sales into ASML's "Mature Products Services" line (W4R1-003, -024). In October 2024 NIST, which in 2021 had invited all sources to service its PAS 5500/275D, posted a notice of intent to sole-source the same service to ASML US LLC (W4R1-011, -029). I found no independent firm servicing NXT or XT immersion tools anywhere outside China, and no firm anywhere that rebuilds Cymer or Gigaphoton chambers. Grade C overall: vendor self-descriptions plus one government notice, not an industry survey.
+2. **The secondary market in ASML tools runs through ASML.** ASML says it has "refurbished and resold well over 500 PAS 5500 systems", that only its own refurbishment can "guarantee the original specifications and provide a full warranty", and that its XT and NXT refurbishments restore tools to "an agreed performance baseline" (W4R1-001, -018). Brokers and relocators (SurplusGLOBAL, NSRC, Moov listings) trade tools as-is and move them; their sites claim no calibration, lens, stage or laser repair and no overlay or uptime results (W4R1-026, -027).
+3. **Software and licence mechanics, from ASML's own PAS 5500 refurb quote (SEC exhibit, grade A):** use of a used tool needs an ASML "Operating License"; options are enabled by per-stepper "Software Configuration Key[s]" ordered from ASML; warranty is lost on "attempts by other than ASML personnel to install, modify, repair or maintain the Equipment without ASML's specific prior written authorization"; ASML collects tool data remotely "for so long as it owns or operates the Equipment" (W4R1-005, -006, -008, -009). None of this says a licence expires or that the tool stops without ASML contact. All of it is PAS 5500 (software release 8.9.0, 2018), not NXT. I could not find the equivalent for XT or NXT.
+4. **What an independent servicer is expected to bring (buyer's specification, grade A):** NIST's notice requires engineers "fully trained through ASML", "access to any special tooling", and software updates and patches (W4R1-011, -029). EOTS says its edge was an in-house PAS 5500 stepper on which to test rebuilt parts (W4R1-023). So the independent model on old tools rests on ASML-trained ex-employees, a test tool, OEM-pattern parts, and customer access to ASML software.
+5. **Chinese entrant:** BNE (新毅东, Beijing, founded 2014, 1,000-2,000 staff on Liepin) advertises for people with Cymer or Gigaphoton excimer-source experience to troubleshoot and repair lasers, and for lithography "remanufacturing, refurbish-and-upgrade and customised retrofit" with "teardown inspection, hardware repair, module replacement and precision restoration" and calibration (W4R1-015, -016). That is intent and a hiring signal. The postings do not say ASML, NXT or immersion, and give no result. Grade C.
+6. **Performance numbers.** No refurbisher or third party states uptime, overlay or yield against OEM spec. The only OEM per-month figure found is an ASML spec line for the PAS 5500 IQC option, "Machine Focus: ± 0.1 µm per month" (W4R1-007), which cannot be turned into an NXT drift rate and does not say whether it holds with or without recalibration. ASML's refurb package includes monthly and quarterly periodic maintenance (W4R1-010); a US university lab states ASML does quarterly PM on its PAS 5500/300 (W4R1-017).
+7. **No long-run unserviced-tool data found.** No university or MEMS-fab page I could open gives uptime or overlay degradation for an ASML tool run without OEM contract. One user statement says CMU's PAS 5500/80 was serviced by EOTS "for a number of years" (W4R1-002). UCSB publishes CD and particle SPC for its OEM-serviced PAS 5500/300, but the data sit behind Google links I could not open (lead).
+
+## Firm table (verified on opened pages unless marked)
+
+| Firm | Country | Tools | Can do (as stated) | Cannot / not stated | Needs ASML software or parts? | Stated performance | Warranty | Customers |
+|---|---|---|---|---|---|---|---|---|
+| ASML refurbishment / Mature Products and Services | NL, Taiwan (factories); US, etc. | PAS 5500 (8 models listed), early TWINSCAN XT and NXT | Full tear-down, module repair, reassembly, relocation, upgrades, "tune my ride" overlay/throughput | Not stated: NXT warranty length, licence terms for XT/NXT | It is ASML | "meet original specifications" (PAS); XT/NXT to "agreed performance baseline", same acceptance criteria | PAS: "new warranty" (2018 quote: 6 months + 180 days, optics 1 year, non-transferable); XT/NXT not stated | MEMS, sensors, photonics, power, RF, thin-film heads |
+| EO Technical Solutions (now ASML) | US (Vancouver WA) | PAS 5500/5000/2500 | Parts repair/exchange/sale, 3-4 week repairs, PM, install/deinstall, training; 4 senior engineers; 8,000 parts stocked | Modules listed: robots, power, PCBs, TCUs, shutters, REMAs. Not listed: lens, stages, excimer source. PAS 2500/5000 "best effort ... no guarantees of response time or uptimes" | Parts are OEM-pattern; ASML access implied (customer logins); not stated | None stated | Not stated | US university nanofabs (CMU user), fabs |
+| Neways Electronics | NL | ASML steppers/scanners (control units) | Component-level repair, test, upgrade, requalify electrical control cabinets, "as-new" | It is ASML's partner, not independent | Works to ASML specs | Lead time "up to 50%" shorter than new | Not stated | ASML |
+| Cymer (ASML) | US (San Diego), Korea refurb site | ArF, KrF sources | Chamber refurbishment (Korea, 6,550 sq ft cleanroom), parts, OnPulse contracts | Not stated | It is the OEM | OnPulse: "continuous real-time light source monitoring" | Parts warranty by type | ASML, Nikon, Canon, chipmakers |
+| Gigaphoton (Komatsu) | Japan | ArF, KrF | PM, training, parts via internet-linked inventory | Chamber refurbishment not stated | It is the OEM | "maximize the availability and uptime" (no number) | Not stated | Chipmakers |
+| BNE 新毅东 | China | "光刻机" (generic), Cymer/Gigaphoton lasers (hiring) | Intent: laser repair, remanufacture, retrofit, calibration | No evidence of capability or output; brand and model not stated | Not stated | None | None | Not stated |
+| SurplusGLOBAL | Korea | Broker, all tool types | De/installation, relocation, reconfiguration, refurbishment, export compliance | Sub-pages unreadable; no scanner-specific claims | Not stated | None | Not stated | "6,000+ customers" |
+| NSRC | Korea | Nikon NSR i-line/KrF on site front page; inventory 56 steppers, 7 laser parts, 0 lens | Relocation/refurbishment, parts overhaul/repair (pages text-less) | No ASML immersion; unknown scope | Not stated | None | Not stated | Not stated |
+| Moov (marketplace) | US/global | Listings for PAS 5500 (the one listing I opened, a PAS 5500/300C, showed as sold) | Marketplace only | n/a | n/a | n/a | n/a | n/a |
+| Semitorr Associates | US | None | Precision cleaning, particle monitoring distributor | Not a litho servicer | n/a | n/a | n/a | n/a |
+
+Not verifiable (no website or page reachable, search budget gone): ClassOne (plating/spin-process tools, I believe not litho), Kokusai, ASYS, NovaSemi, PlasmaLogic, TEL Used Equipment, Global Lithography Services, Lithoservice, XTR, LithoPro, Litho Tech Japan, Ultrasemi, Electro Optical Industries, "Laser Diagnostics", Lasertechnik, Coherent, Tushuang, Guowang. Treat as unchecked, not as non-existent.
+
+## Search and fetch log
+
+Web search budget: the shared 200-call budget ran out after my fourth search; later searches returned "not performed". All later work was direct page fetches by known URL in Chrome (get_page_text gives verbatim text; WebFetch returns summaries and curl is blocked by the proxy). I did not use any search engine in the browser.
+
+- Search: "refurbished ASML PAS 5500 stepper refurbishment service company": hit (asml.com refurbished systems; moov.co; Akoustis exhibit).
+- Search: "ASML PAS 5500 university nanofab maintenance service contract in-house": hit (MIT labnetwork 2023 thread; Stanford SNF; SAM notices; UK contracts; ualberta 404).
+- Search: "ASML acquires EO Technical Solutions 2023 ...": returned ASML filings and pages; no independent confirmation of the acquisition found (only EOTS's own site).
+- Search: "third-party service ASML stepper ... refurbish": hit (Neways, Akoustis exhibit, ASML stories).
+- Searches 5-7 (MPS programme; NXT immersion resellers incl. China; excimer chamber rebuilders): blocked, not performed. These are the main gaps.
+- Opened (verbatim): asml.com refurbished-systems; asml.com customer-support; asml.com DUV systems page; ASML story "Three decades of PAS 5500"; eotechnical.com home, service, parts, equipment; MIT labnetwork posts 005922 and 005923; SEC Exhibit 10.39 (Akoustis, first 50,000 of 62,970 characters; pricing, configuration, specifications, warranty and licence read; terms from section 17 onward not read); Neways case page; SAMDaily 2021 notice and sam.gov 2024 notice; Sweetspot summary; Stanford SNF PAS 5500/60 page; UCSB wiki Stepper 3 page; Liepin BNE postings (two); Cymer 10-K FY2011 (first 50,000 of 348,517 characters; risk factors not read); Gigaphoton home and service pages; NSRC pages; SurplusGLOBAL home; Semitorr home.
+- Opened but empty or dead: ASML "revitalization through refurbishment" story (404); ASML job pages for DUV IBE and repair technician (expired); ualberta nanoFAB page (404); Moov listing (sold); UCSB wiki Stepper 1 guess (no page); SurplusGLOBAL sub-pages (text-less); NSRC business sub-pages (text-less); PAS 5500/1150C spec-sheet PDF (renders as images; I saw the description page and could not scroll to the spec table).
+- Local read: CTS text lines 1375-1380 (a "thriving secondary market" for NXT:1965i and older; China "reported to be a major participant"; cites Potkin and an Investing.com note on ASML possibly restarting production) and note 118 (CTS assumes scanner availability "dips from the typical ~97% to ~90%" in one scenario; an assumption, not data).
+
+### Leads not opened (snippets or unreachable)
+
+- MIT labnetwork: other threads on ASML support; archive too broad to scan without search.
+- UCSB Nanofab Stepper 3 "Data Table for CD Uniformity and Particulate Contamination" and "Plots of CD Repeatability" (Google-hosted; long-run CD SPC under ASML quarterly PM).
+- Responses to the 2021 and 2024 NIST notices; award notice for NIST-SS25-01 (none shown on the notice).
+- ASML PAS 5500 spec sheets (PDF, eight models) at media.asml.com .../refurbished-products/pas-5500-*.pdf (image-only in the viewer; spec tables may hold overlay and focus figures).
+- Boom, "DUV Products and Business Opportunity" (ASML presentation cited by CTS note 217; likely installed-base availability data); URL not found.
+- ASML 20-F 2025: installed base management, refurbishment, third-party service statements; too large to scan with the tools left.
+
+## Interview leads (publicly listed on pages I opened)
+
+- **Ted Shafer, ASML, Manager of Mature Product Sales.** Named in ASML's 2021 PAS 5500 story. Why: how ASML refurbishes and relicenses used tools, what it guarantees, whether XT/NXT refurbs carry the same licence regime. Route: ASML's refurbished-systems page lists public business-development contacts (global: Joe Wang; surplus systems: Dustin Wu; US: Mike McBurney; China: Jacky Bao; Asia: Clark Chang), emails on the page.
+- **Former EOTS engineers** (four senior engineers, "80 years of combined ASML experience", now within ASML MPS). Why: what an independent PAS rebuilder could and could not do, test-stepper dependence, parts sourcing. Route: Media@eotechnical.com, 360-828-7630 (public on the site). No individual named.
+- **Matthew Moneck, Executive Director, Claire & John Bertucci Nanotechnology Laboratory, Carnegie Mellon.** Why: his lab's PAS 5500/80 was serviced by EOTS "for a number of years"; first-hand view of uptime and what a third-party servicer could fix. Route: his post to the public MIT labnetwork list gives mmoneck at andrew.cmu.edu.
+- **Demis D. John, Process Group Manager, UCSB Nanofab (supervisor of the PAS 5500/300).** Why: his lab holds long-run CD and wafer-stage particle SPC under ASML quarterly PM; he asked in January 2023 who could service end-of-life ASML tools. Route: demis@ucsb.edu and the phone number printed on the wiki tool page.
+- **Staff of Stanford SNF running the PAS 5500/60 (Gary Sosa, primary maintenance; Mario Vilanova, backup; Cliff Knollenberg, trainer).** Why: an in-house-maintained ASML stepper; what they fix themselves versus what needs ASML. Route: SNF staff contacts via the snfguide page.
+- **NIST CNST NanoFab staff and contracting officers Jenna Bortner and Forest Crumpler.** Why: who responded to the 2021 and 2024 notices, whether any non-ASML firm services the 275D now. Route: emails in the notice (jenna.bortner@nist.gov, forest.crumpler@nist.gov).
+- **Theo Kok, Global Sales Director, Neways Electronics.** Why: the ASML supplier-side refurbishment loop for electrical cabinets (what share of ASML's reuse is done by partners, and requalification needs). Route: theo.kok@newayselectronics.com on the case page.
+- **Gigaphoton service organisation (Oyama).** Why: service and refurbishment practice on ArF sources used in China. Route: Contact page at gigaphoton.com.
+
+## What I could not find
+
+- Any firm outside ASML/Cymer that services NXT or XT immersion scanners, or rebuilds XLR/GT chambers, line-narrowing modules or projection lenses. Most of the brief's candidate list could not be reached or confirmed.
+- Any stated uptime, overlay, or yield achieved by a third party versus OEM spec.
+- Whether XT/NXT tools need ASML licence keys or periodic contact. The only licence text is the 2018 PAS 5500 quote.
+- Any university, MEMS or LED fab publishing long-run uptime or overlay degradation for an ASML tool without an OEM contract.
+- SEMI/SEAJ secondary-market reports.
+- Independent confirmation that ASML bought EOTS (single source: EOTS's site).
+- Cymer 10-K risk-factor text and the last part of the ASML exhibit.
+
+## Process note (coordinator action needed)
+
+The scratchpad directory is shared between researchers. My first Akoustis batch (six rows) was written by mistake into `ws1/r2_candidates.jsonl` lines 1-6 (cand_ids W1R2-001 to -006, source Akoustis exhibit) by another researcher's script that I called, and I overwrote `scratchpad/tools/add.py`, which may have belonged to WS1 (its bytecode showed a script writing to `ws1/r2_candidates.jsonl`). I re-entered those six rows here as W4R1-005 to -010. Lines 1-6 of `ws1/r2_candidates.jsonl` are my content and should be removed by the WS1 owner or coordinator; the auto-mode classifier did not let me edit that file or restore `add.py`. I now write only through `/mnt/user-data/outputs/Q1/work/ws4/_r1add.py`; `_batch.json` in that folder is a scratch file.

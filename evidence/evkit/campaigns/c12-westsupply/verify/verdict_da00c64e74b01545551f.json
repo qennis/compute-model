@@ -1,0 +1,17 @@
+{
+ "packet_id": "da00c64e74b01545551f",
+ "status": "rejected",
+ "grade": "A",
+ "primary": false,
+ "independence_key": "USGS World minerals outlook to 2029 data release (Alonso et al. 2025, doi 10.5066/P1HTTCWN)",
+ "mapping_expr": "x",
+ "mapped_low": 0.006,
+ "mapped_high": 0.006,
+ "source_title": "USGS data release: World minerals outlook to 2029 (Figure 4 data)",
+ "source_date": "2025-03-01",
+ "kind": "attainable",
+ "notes": "Read the CSV rows (the elided text): World primary gallium capacity, Figure 4: 859.5 t in 2022, 2023 and 2024 (estimated), 909.5 t 2025, 959.5 t 2026, 2027, 2028 and 2029 (outlook). Arithmetic (959.5-859.5)/859.5/20 = 0.0058, so the filed number is correctly computed, and the record is USGS's own (grade A for what it states; flagged as an outlook, not a measurement). But it is the wrong period for the card: the parameter is per-quarter capacity growth FROM t=0 (2027Q1), and the 2024-2029 average is made of additions in 2025 and 2026, before t=0. The same record gives zero growth from 2027 (959.5 t flat 2027-2029). The packet says a formula cannot file that; it can: (x2-x1)/x1/(4*(x4-x3)) with 959.5, 959.5, 2027, 2029 = 0. Rejected rather than repaired: the researcher should re-file the 2027-2029 rows (value 0, an outlook; probably kind 'point' as USGS's projection, with the caveats that it predates later announced restarts, world capacity is primary low-purity Ga, and the flat 859.5 for 2022-2024 suggests a stylised series). Population fit (world capacity, all origins) is acceptable for the card's 'all origins' capacity.",
+ "packet_sha": "da00c64e74b01545551f",
+ "better_original": "",
+ "matched_independent_copy": false
+}

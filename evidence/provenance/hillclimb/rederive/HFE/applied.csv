@@ -1,0 +1,6 @@
+param_id,before,after,status,why
+realloc.mix.yield.hbm,0.25|0.2915|0.333,0.14|0.2915|0.333,applied,widen
+hbm.backend_headroom,0.12|0.44|1.6,0.12|0.44|1.6,applied,keep
+hbm.growth_q,0|0.16|0.22,0|0.16|0.22,applied,keep
+hbm.pre_cut.US,0|0.7|1,0|0.7|1,applied,re-base
+fleet.logic.ai_hbm_share,0.3|0.5|0.65,0.3|0.5|0.65,applied,keep

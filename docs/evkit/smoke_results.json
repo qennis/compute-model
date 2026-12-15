@@ -1,0 +1,160 @@
+{
+ "started": "2026-10-22T18:22:14Z",
+ "user_agent_set": true,
+ "refused_hosts": [
+  "www.asml.com"
+ ],
+ "results": [
+  {
+   "target": "sec",
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926013549/aph-20251231x10k.htm",
+   "http_status": 200,
+   "bytes": 5318257,
+   "capture_id": "C-f540acb0ffff5579",
+   "complete": true,
+   "warnings": []
+  },
+  {
+   "target": "sec",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796622000013/asml-20211231.htm",
+   "http_status": 200,
+   "bytes": 6624990,
+   "capture_id": "C-5da32458c429c840",
+   "complete": true,
+   "warnings": []
+  },
+  {
+   "target": "sec",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+   "http_status": 200,
+   "bytes": 2222096,
+   "capture_id": "C-1c39d39a7076c4c6",
+   "complete": true,
+   "warnings": []
+  },
+  {
+   "target": "sec",
+   "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm",
+   "http_status": 200,
+   "bytes": 3138683,
+   "capture_id": "C-0ec95a97b7336a33",
+   "complete": true,
+   "warnings": []
+  },
+  {
+   "target": "sec",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm",
+   "http_status": 200,
+   "bytes": 2677210,
+   "capture_id": "C-48543902d3d11cb8",
+   "complete": true,
+   "warnings": []
+  },
+  {
+   "target": "sec",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796619000007/a2018integratedreportbased.htm",
+   "http_status": 200,
+   "bytes": 6535176,
+   "capture_id": "C-db122106c73c07c4",
+   "complete": true,
+   "warnings": []
+  },
+  {
+   "target": "sec",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm",
+   "http_status": 200,
+   "bytes": 22973,
+   "capture_id": "C-585b1e6c8463374c",
+   "complete": true,
+   "warnings": []
+  },
+  {
+   "target": "federal register search",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "http_status": 200,
+   "note": "3 hits: 2026-01-15 2026-00789; 2025-09-16 2025-17893; 2025-04-16 2025-06591"
+  },
+  {
+   "target": "federal register document",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/01/15/2026-00789.txt",
+   "http_status": 200,
+   "bytes": 32709,
+   "capture_id": "C-5f570af6f9bf05fb",
+   "complete": true,
+   "warnings": []
+  },
+  {
+   "target": "ecfr versions",
+   "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-15.json",
+   "http_status": 200,
+   "note": "13 versions, 2017-01-03 to 2025-01-16"
+  },
+  {
+   "target": "ecfr 744.6 at 2023-01-18",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2023-01-18/title-15.xml?part=744&section=744.6",
+   "http_status": 406,
+   "bytes": 171,
+   "capture_id": "C-da34c23c6db9ffa0",
+   "complete": false,
+   "warnings": [
+    "tiny payload (<1 KB): likely a redirect stub, block page or empty response",
+    "very little visible text: may be a JS shell (try the browser tier) or a block page"
+   ]
+  },
+  {
+   "target": "ecfr 744.6 at 2025-01-16",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2025-01-16/title-15.xml?part=744&section=744.6",
+   "http_status": 406,
+   "bytes": 171,
+   "capture_id": "C-02d2cb83a9961ea5",
+   "complete": false,
+   "warnings": [
+    "tiny payload (<1 KB): likely a redirect stub, block page or empty response",
+    "very little visible text: may be a JS shell (try the browser tier) or a block page"
+   ]
+  },
+  {
+   "target": "e-gov search",
+   "url": "https://laws.e-gov.go.jp/api/2/laws",
+   "http_status": 200,
+   "note": "1 match(es) for 324AC0000000228"
+  },
+  {
+   "target": "e-gov FEFTA",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000228_20260812_508AC0000000064?law_full_text_format=xml",
+   "http_status": 200,
+   "bytes": 564338,
+   "capture_id": "C-739d9d07f45307b5",
+   "complete": true,
+   "warnings": [],
+   "locate_居住者": "too thin"
+  },
+  {
+   "target": "wayback cdx",
+   "url": "https://web.archive.org/cdx/search/cdx",
+   "http_status": 200,
+   "note": "0 snapshots: "
+  },
+  {
+   "target": "browser (federal register)",
+   "url": "https://www.federalregister.gov/documents/2025/09/16/2025-17893/additions-and-revisions-to-the-entity-list",
+   "http_status": 200,
+   "bytes": 13339,
+   "capture_id": "C-baea6e7af4659f5f",
+   "robots": "allowed",
+   "bot_challenge": true,
+   "note": "a bot challenge in the page"
+  },
+  {
+   "target": "warcprox (asml investors)",
+   "url": "https://www.asml.com/en/investors",
+   "http_status": 403,
+   "bytes": 295,
+   "capture_id": "C-74c76e887cef40dc",
+   "robots": "allowed",
+   "bot_challenge": true,
+   "note": "a bot challenge in the page refused: no further request to this host in this run",
+   "warc_response_records": 2
+  }
+ ]
+}

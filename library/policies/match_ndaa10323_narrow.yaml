@@ -1,0 +1,13 @@
+# FY27 NDAA Sec. 10323, named scope state "narrow" (D-RS-P1NDAA-04, debate iii): tracks, wafer thinning and HBM metrology are not
+# key chokepoint SME (named in neither (a)(2)(A)(ii) nor (a)(3), p. 3871-3872). Pre-registered odds ndaa10323.narrow_prob.
+id: match_ndaa10323_narrow
+kind: policy
+label: "FY27 NDAA Sec. 10323, narrow scope: tracks, thinning and HBM metrology not listed"
+status: example
+sources: [D-RS-P1NDAA-04]
+base: match_ndaa10323
+hits:
+  china:
+    off:tool:track: true
+    off:tool:hbm_thin: true
+    off:tool:hbm_metro: true

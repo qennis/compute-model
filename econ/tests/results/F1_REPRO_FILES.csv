@@ -1,0 +1,661 @@
+table,seed,state,file,kind,passed,note
+z7_main,1,S0q_squeezed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,1,S0q_squeezed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,1,S0q_squeezed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_main,1,S0q_squeezed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,21199e158e50
+z7_main,1,S0q_squeezed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,5f1ab9190eb1
+z7_main,1,S0q_squeezed,V2_CHECKS_LINESUB-sub.csv,bytes,True,5f1ab9190eb1
+z7_main,1,S0q_squeezed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,cc4037283c71
+z7_main,1,S0q_squeezed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,127a2f95d97c
+z7_main,1,S0q_squeezed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,4a47befd83dd
+z7_main,1,S0q_squeezed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,4a47befd83dd
+z7_main,1,S0q_squeezed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,49e5bb5b94b8
+z7_main,1,S0q_squeezed,V2_FIRMS_LINESUB-sub.csv,bytes,True,49e5bb5b94b8
+z7_main,1,S0q_squeezed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,1,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,1,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,1,S0q_squeezed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,d70b6e731a53
+z7_main,1,S0q_squeezed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,08b9ec5b2bde
+z7_main,1,S0q_squeezed,V2_LOSSES_LINESUB-sub.csv,bytes,True,08b9ec5b2bde
+z7_main,1,S0q_squeezed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_main,1,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,39f1f672e88a
+z7_main,1,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,39f1f672e88a
+z7_main,1,S0q_squeezed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,1,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,1,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,1,S0q_squeezed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,d07147616b6d
+z7_main,1,S0q_squeezed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_main,1,S0q_squeezed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,2121cadfaf0f
+z7_main,1,S0q_squeezed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,2121cadfaf0f
+z7_main,1,S0q_squeezed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,c83fa0dbfc3b
+z7_main,1,S0q_squeezed,V2_SECTORS_LINESUB-sub.csv,bytes,True,c83fa0dbfc3b
+z7_main,1,S0q_squeezed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,2092ab861868
+z7_main,1,S0q_squeezed,V2_STEPS_LINESUB-nosub.csv,bytes,True,f5c77fe29750
+z7_main,1,S0q_squeezed,V2_STEPS_LINESUB-sub.csv,bytes,True,f5c77fe29750
+z7_main,1,S4_policed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,1,S4_policed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,1,S4_policed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_main,1,S4_policed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,c55b40925892
+z7_main,1,S4_policed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,3d0d1378e9b0
+z7_main,1,S4_policed,V2_CHECKS_LINESUB-sub.csv,bytes,True,3d0d1378e9b0
+z7_main,1,S4_policed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,ee5bc82aec79
+z7_main,1,S4_policed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,127a2f95d97c
+z7_main,1,S4_policed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,4a47befd83dd
+z7_main,1,S4_policed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,4a47befd83dd
+z7_main,1,S4_policed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,293e84b51c3b
+z7_main,1,S4_policed,V2_FIRMS_LINESUB-sub.csv,bytes,True,293e84b51c3b
+z7_main,1,S4_policed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,1,S4_policed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,1,S4_policed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,1,S4_policed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,2797aa07f90e
+z7_main,1,S4_policed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,560be5882b96
+z7_main,1,S4_policed,V2_LOSSES_LINESUB-sub.csv,bytes,True,560be5882b96
+z7_main,1,S4_policed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_main,1,S4_policed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,413898c7c3d4
+z7_main,1,S4_policed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,413898c7c3d4
+z7_main,1,S4_policed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,1,S4_policed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,1,S4_policed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,1,S4_policed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,28a9dde09b91
+z7_main,1,S4_policed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_main,1,S4_policed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,a55322b958a8
+z7_main,1,S4_policed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,a55322b958a8
+z7_main,1,S4_policed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,b415ce037b01
+z7_main,1,S4_policed,V2_SECTORS_LINESUB-sub.csv,bytes,True,b415ce037b01
+z7_main,1,S4_policed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,b02183cdea92
+z7_main,1,S4_policed,V2_STEPS_LINESUB-nosub.csv,bytes,True,1cc29f08eb09
+z7_main,1,S4_policed,V2_STEPS_LINESUB-sub.csv,bytes,True,1cc29f08eb09
+z7_main,2,S0q_squeezed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,2,S0q_squeezed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,2,S0q_squeezed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_main,2,S0q_squeezed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,88d7b0c0f42b
+z7_main,2,S0q_squeezed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,dea89cc5c18f
+z7_main,2,S0q_squeezed,V2_CHECKS_LINESUB-sub.csv,bytes,True,dea89cc5c18f
+z7_main,2,S0q_squeezed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,b43e5bbd8d8b
+z7_main,2,S0q_squeezed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,1a697457a09e
+z7_main,2,S0q_squeezed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,0941bc831ed8
+z7_main,2,S0q_squeezed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,0941bc831ed8
+z7_main,2,S0q_squeezed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,b9a449dc0bb8
+z7_main,2,S0q_squeezed,V2_FIRMS_LINESUB-sub.csv,bytes,True,b9a449dc0bb8
+z7_main,2,S0q_squeezed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,2,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,2,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,2,S0q_squeezed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,d70b6e731a53
+z7_main,2,S0q_squeezed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,a32bebdbaace
+z7_main,2,S0q_squeezed,V2_LOSSES_LINESUB-sub.csv,bytes,True,a32bebdbaace
+z7_main,2,S0q_squeezed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_main,2,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,98c5a570073d
+z7_main,2,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,98c5a570073d
+z7_main,2,S0q_squeezed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,2,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,2,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,2,S0q_squeezed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,d07147616b6d
+z7_main,2,S0q_squeezed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_main,2,S0q_squeezed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,457b1a126e91
+z7_main,2,S0q_squeezed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,457b1a126e91
+z7_main,2,S0q_squeezed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,018dfaadc2f0
+z7_main,2,S0q_squeezed,V2_SECTORS_LINESUB-sub.csv,bytes,True,018dfaadc2f0
+z7_main,2,S0q_squeezed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,2092ab861868
+z7_main,2,S0q_squeezed,V2_STEPS_LINESUB-nosub.csv,bytes,True,edfe19dedfff
+z7_main,2,S0q_squeezed,V2_STEPS_LINESUB-sub.csv,bytes,True,edfe19dedfff
+z7_main,2,S4_policed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,2,S4_policed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,2,S4_policed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_main,2,S4_policed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,10d1047e5065
+z7_main,2,S4_policed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,f07cf400cd9b
+z7_main,2,S4_policed,V2_CHECKS_LINESUB-sub.csv,bytes,True,f07cf400cd9b
+z7_main,2,S4_policed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,d70b0bd2e879
+z7_main,2,S4_policed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,1a697457a09e
+z7_main,2,S4_policed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,0941bc831ed8
+z7_main,2,S4_policed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,0941bc831ed8
+z7_main,2,S4_policed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,8a6a92e14c02
+z7_main,2,S4_policed,V2_FIRMS_LINESUB-sub.csv,bytes,True,8a6a92e14c02
+z7_main,2,S4_policed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,2,S4_policed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,2,S4_policed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,2,S4_policed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,2797aa07f90e
+z7_main,2,S4_policed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,71bdcf9fb633
+z7_main,2,S4_policed,V2_LOSSES_LINESUB-sub.csv,bytes,True,71bdcf9fb633
+z7_main,2,S4_policed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_main,2,S4_policed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,5936da5527e2
+z7_main,2,S4_policed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,5936da5527e2
+z7_main,2,S4_policed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,2,S4_policed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,2,S4_policed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,2,S4_policed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,28a9dde09b91
+z7_main,2,S4_policed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_main,2,S4_policed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,c5a8b4f8a490
+z7_main,2,S4_policed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,c5a8b4f8a490
+z7_main,2,S4_policed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,ca23d55e73a3
+z7_main,2,S4_policed,V2_SECTORS_LINESUB-sub.csv,bytes,True,ca23d55e73a3
+z7_main,2,S4_policed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,b02183cdea92
+z7_main,2,S4_policed,V2_STEPS_LINESUB-nosub.csv,bytes,True,d0314c13ddda
+z7_main,2,S4_policed,V2_STEPS_LINESUB-sub.csv,bytes,True,d0314c13ddda
+z7_main,3,S0q_squeezed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,3,S0q_squeezed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,3,S0q_squeezed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_main,3,S0q_squeezed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,4a297f5b7839
+z7_main,3,S0q_squeezed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,25612d86a09f
+z7_main,3,S0q_squeezed,V2_CHECKS_LINESUB-sub.csv,bytes,True,25612d86a09f
+z7_main,3,S0q_squeezed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,b11fbf44f6bf
+z7_main,3,S0q_squeezed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,9f517f27d04c
+z7_main,3,S0q_squeezed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,7c851d14b2c5
+z7_main,3,S0q_squeezed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,7c851d14b2c5
+z7_main,3,S0q_squeezed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,3f0d6461eb4e
+z7_main,3,S0q_squeezed,V2_FIRMS_LINESUB-sub.csv,bytes,True,3f0d6461eb4e
+z7_main,3,S0q_squeezed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,3,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,3,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,3,S0q_squeezed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,d70b6e731a53
+z7_main,3,S0q_squeezed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,62779816e39c
+z7_main,3,S0q_squeezed,V2_LOSSES_LINESUB-sub.csv,bytes,True,62779816e39c
+z7_main,3,S0q_squeezed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_main,3,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,29c5076db7f6
+z7_main,3,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,29c5076db7f6
+z7_main,3,S0q_squeezed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,3,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,3,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,3,S0q_squeezed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,d07147616b6d
+z7_main,3,S0q_squeezed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_main,3,S0q_squeezed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,7f51d7e720c9
+z7_main,3,S0q_squeezed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,7f51d7e720c9
+z7_main,3,S0q_squeezed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,bb32f2fec3e8
+z7_main,3,S0q_squeezed,V2_SECTORS_LINESUB-sub.csv,bytes,True,bb32f2fec3e8
+z7_main,3,S0q_squeezed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,2092ab861868
+z7_main,3,S0q_squeezed,V2_STEPS_LINESUB-nosub.csv,bytes,True,8ddaf8b21ee6
+z7_main,3,S0q_squeezed,V2_STEPS_LINESUB-sub.csv,bytes,True,8ddaf8b21ee6
+z7_main,3,S4_policed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,3,S4_policed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,3,S4_policed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_main,3,S4_policed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,334d82957ae2
+z7_main,3,S4_policed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,b566ffc849fa
+z7_main,3,S4_policed,V2_CHECKS_LINESUB-sub.csv,bytes,True,b566ffc849fa
+z7_main,3,S4_policed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,d57b57bb5279
+z7_main,3,S4_policed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,9f517f27d04c
+z7_main,3,S4_policed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,7c851d14b2c5
+z7_main,3,S4_policed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,7c851d14b2c5
+z7_main,3,S4_policed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,e1d0cc0b4aad
+z7_main,3,S4_policed,V2_FIRMS_LINESUB-sub.csv,bytes,True,e1d0cc0b4aad
+z7_main,3,S4_policed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,3,S4_policed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,3,S4_policed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,3,S4_policed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,2797aa07f90e
+z7_main,3,S4_policed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,90940d48e0da
+z7_main,3,S4_policed,V2_LOSSES_LINESUB-sub.csv,bytes,True,90940d48e0da
+z7_main,3,S4_policed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_main,3,S4_policed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,8f8b04979490
+z7_main,3,S4_policed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,8f8b04979490
+z7_main,3,S4_policed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,3,S4_policed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,3,S4_policed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,3,S4_policed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,28a9dde09b91
+z7_main,3,S4_policed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_main,3,S4_policed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,61550a5a8cd6
+z7_main,3,S4_policed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,61550a5a8cd6
+z7_main,3,S4_policed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,5b47d3c6a259
+z7_main,3,S4_policed,V2_SECTORS_LINESUB-sub.csv,bytes,True,5b47d3c6a259
+z7_main,3,S4_policed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,b02183cdea92
+z7_main,3,S4_policed,V2_STEPS_LINESUB-nosub.csv,bytes,True,b3de4a47fa4f
+z7_main,3,S4_policed,V2_STEPS_LINESUB-sub.csv,bytes,True,b3de4a47fa4f
+z7_main,4,S0q_squeezed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,4,S0q_squeezed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,4,S0q_squeezed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_main,4,S0q_squeezed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,add304625e42
+z7_main,4,S0q_squeezed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,095a91d74d29
+z7_main,4,S0q_squeezed,V2_CHECKS_LINESUB-sub.csv,bytes,True,095a91d74d29
+z7_main,4,S0q_squeezed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,5c489734d006
+z7_main,4,S0q_squeezed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,449d85f50034
+z7_main,4,S0q_squeezed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,9604ec4ccc42
+z7_main,4,S0q_squeezed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,9604ec4ccc42
+z7_main,4,S0q_squeezed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,1185b485b6f4
+z7_main,4,S0q_squeezed,V2_FIRMS_LINESUB-sub.csv,bytes,True,1185b485b6f4
+z7_main,4,S0q_squeezed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,4,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,4,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,4,S0q_squeezed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,d70b6e731a53
+z7_main,4,S0q_squeezed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,d6e137aab851
+z7_main,4,S0q_squeezed,V2_LOSSES_LINESUB-sub.csv,bytes,True,d6e137aab851
+z7_main,4,S0q_squeezed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_main,4,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,20c5f3566cde
+z7_main,4,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,20c5f3566cde
+z7_main,4,S0q_squeezed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,4,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,4,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,4,S0q_squeezed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,d07147616b6d
+z7_main,4,S0q_squeezed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_main,4,S0q_squeezed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,d6efc5b6b1f2
+z7_main,4,S0q_squeezed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,d6efc5b6b1f2
+z7_main,4,S0q_squeezed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,1bb16727a7f3
+z7_main,4,S0q_squeezed,V2_SECTORS_LINESUB-sub.csv,bytes,True,1bb16727a7f3
+z7_main,4,S0q_squeezed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,2092ab861868
+z7_main,4,S0q_squeezed,V2_STEPS_LINESUB-nosub.csv,bytes,True,393e488b64db
+z7_main,4,S0q_squeezed,V2_STEPS_LINESUB-sub.csv,bytes,True,393e488b64db
+z7_main,4,S4_policed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,4,S4_policed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,4,S4_policed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_main,4,S4_policed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,4f86cae18bfd
+z7_main,4,S4_policed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,6667aacde165
+z7_main,4,S4_policed,V2_CHECKS_LINESUB-sub.csv,bytes,True,6667aacde165
+z7_main,4,S4_policed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,b002a435d244
+z7_main,4,S4_policed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,449d85f50034
+z7_main,4,S4_policed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,9604ec4ccc42
+z7_main,4,S4_policed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,9604ec4ccc42
+z7_main,4,S4_policed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,6c1b3a77980f
+z7_main,4,S4_policed,V2_FIRMS_LINESUB-sub.csv,bytes,True,6c1b3a77980f
+z7_main,4,S4_policed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,4,S4_policed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,4,S4_policed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,4,S4_policed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,2797aa07f90e
+z7_main,4,S4_policed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,678d37fe1d9f
+z7_main,4,S4_policed,V2_LOSSES_LINESUB-sub.csv,bytes,True,678d37fe1d9f
+z7_main,4,S4_policed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_main,4,S4_policed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,93b9aa5943bc
+z7_main,4,S4_policed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,93b9aa5943bc
+z7_main,4,S4_policed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,4,S4_policed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,4,S4_policed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,4,S4_policed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,28a9dde09b91
+z7_main,4,S4_policed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_main,4,S4_policed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,cd6370d49552
+z7_main,4,S4_policed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,cd6370d49552
+z7_main,4,S4_policed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,22a5b71dfaeb
+z7_main,4,S4_policed,V2_SECTORS_LINESUB-sub.csv,bytes,True,22a5b71dfaeb
+z7_main,4,S4_policed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,b02183cdea92
+z7_main,4,S4_policed,V2_STEPS_LINESUB-nosub.csv,bytes,True,f880d8b1f115
+z7_main,4,S4_policed,V2_STEPS_LINESUB-sub.csv,bytes,True,f880d8b1f115
+z7_main,5,S0q_squeezed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,5,S0q_squeezed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,5,S0q_squeezed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_main,5,S0q_squeezed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,40a1e44de006
+z7_main,5,S0q_squeezed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,4752ba1e590d
+z7_main,5,S0q_squeezed,V2_CHECKS_LINESUB-sub.csv,bytes,True,4752ba1e590d
+z7_main,5,S0q_squeezed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,c6e6c94c1baa
+z7_main,5,S0q_squeezed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,81c567cd2a48
+z7_main,5,S0q_squeezed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,74af8f64f115
+z7_main,5,S0q_squeezed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,74af8f64f115
+z7_main,5,S0q_squeezed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,be0aa574a5d0
+z7_main,5,S0q_squeezed,V2_FIRMS_LINESUB-sub.csv,bytes,True,be0aa574a5d0
+z7_main,5,S0q_squeezed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,5,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,5,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,5,S0q_squeezed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,d70b6e731a53
+z7_main,5,S0q_squeezed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,5852b385a6b5
+z7_main,5,S0q_squeezed,V2_LOSSES_LINESUB-sub.csv,bytes,True,5852b385a6b5
+z7_main,5,S0q_squeezed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_main,5,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,fa8f033b7df2
+z7_main,5,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,fa8f033b7df2
+z7_main,5,S0q_squeezed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,5,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,5,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,5,S0q_squeezed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,d07147616b6d
+z7_main,5,S0q_squeezed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_main,5,S0q_squeezed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,1c5da89bf845
+z7_main,5,S0q_squeezed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,1c5da89bf845
+z7_main,5,S0q_squeezed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,d9af9c5a5e4b
+z7_main,5,S0q_squeezed,V2_SECTORS_LINESUB-sub.csv,bytes,True,d9af9c5a5e4b
+z7_main,5,S0q_squeezed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,2092ab861868
+z7_main,5,S0q_squeezed,V2_STEPS_LINESUB-nosub.csv,bytes,True,f181fc4ade4a
+z7_main,5,S0q_squeezed,V2_STEPS_LINESUB-sub.csv,bytes,True,f181fc4ade4a
+z7_main,5,S4_policed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,5,S4_policed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_main,5,S4_policed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_main,5,S4_policed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,8e0b496afe98
+z7_main,5,S4_policed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,a51b0e9ed224
+z7_main,5,S4_policed,V2_CHECKS_LINESUB-sub.csv,bytes,True,a51b0e9ed224
+z7_main,5,S4_policed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,865731ee8fcb
+z7_main,5,S4_policed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,81c567cd2a48
+z7_main,5,S4_policed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,74af8f64f115
+z7_main,5,S4_policed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,74af8f64f115
+z7_main,5,S4_policed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,e881cb9f0d51
+z7_main,5,S4_policed,V2_FIRMS_LINESUB-sub.csv,bytes,True,e881cb9f0d51
+z7_main,5,S4_policed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,5,S4_policed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,5,S4_policed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_main,5,S4_policed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,2797aa07f90e
+z7_main,5,S4_policed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,9f09fb60c765
+z7_main,5,S4_policed,V2_LOSSES_LINESUB-sub.csv,bytes,True,9f09fb60c765
+z7_main,5,S4_policed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_main,5,S4_policed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,ab25a713d075
+z7_main,5,S4_policed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,ab25a713d075
+z7_main,5,S4_policed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,5,S4_policed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,5,S4_policed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_main,5,S4_policed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,28a9dde09b91
+z7_main,5,S4_policed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_main,5,S4_policed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,86c18be017eb
+z7_main,5,S4_policed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,86c18be017eb
+z7_main,5,S4_policed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,3008e49daeb9
+z7_main,5,S4_policed,V2_SECTORS_LINESUB-sub.csv,bytes,True,3008e49daeb9
+z7_main,5,S4_policed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,b02183cdea92
+z7_main,5,S4_policed,V2_STEPS_LINESUB-nosub.csv,bytes,True,fe13d7b98c5e
+z7_main,5,S4_policed,V2_STEPS_LINESUB-sub.csv,bytes,True,fe13d7b98c5e
+z7_notesla,1,S0q_squeezed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,1,S0q_squeezed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,1,S0q_squeezed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,1,S0q_squeezed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,bc72547da321
+z7_notesla,1,S0q_squeezed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,bb7f7e252f75
+z7_notesla,1,S0q_squeezed,V2_CHECKS_LINESUB-sub.csv,bytes,True,bb7f7e252f75
+z7_notesla,1,S0q_squeezed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,5d6b73fdf386
+z7_notesla,1,S0q_squeezed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,1a5fe50dd47d
+z7_notesla,1,S0q_squeezed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,ee2263cd8b0a
+z7_notesla,1,S0q_squeezed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,ee2263cd8b0a
+z7_notesla,1,S0q_squeezed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,57fb9fd379d5
+z7_notesla,1,S0q_squeezed,V2_FIRMS_LINESUB-sub.csv,bytes,True,57fb9fd379d5
+z7_notesla,1,S0q_squeezed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,1,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,1,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,1,S0q_squeezed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,d70b6e731a53
+z7_notesla,1,S0q_squeezed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,f3585ee0a850
+z7_notesla,1,S0q_squeezed,V2_LOSSES_LINESUB-sub.csv,bytes,True,f3585ee0a850
+z7_notesla,1,S0q_squeezed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_notesla,1,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,39f1f672e88a
+z7_notesla,1,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,39f1f672e88a
+z7_notesla,1,S0q_squeezed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,1,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,1,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,1,S0q_squeezed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,d07147616b6d
+z7_notesla,1,S0q_squeezed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_notesla,1,S0q_squeezed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,c3ce4b01d3b4
+z7_notesla,1,S0q_squeezed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,c3ce4b01d3b4
+z7_notesla,1,S0q_squeezed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,0f73d3793d60
+z7_notesla,1,S0q_squeezed,V2_SECTORS_LINESUB-sub.csv,bytes,True,0f73d3793d60
+z7_notesla,1,S0q_squeezed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,2092ab861868
+z7_notesla,1,S0q_squeezed,V2_STEPS_LINESUB-nosub.csv,bytes,True,a88a131d8b52
+z7_notesla,1,S0q_squeezed,V2_STEPS_LINESUB-sub.csv,bytes,True,a88a131d8b52
+z7_notesla,1,S4_policed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,1,S4_policed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,1,S4_policed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,1,S4_policed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,7cee47ea6f3d
+z7_notesla,1,S4_policed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,4984a7312983
+z7_notesla,1,S4_policed,V2_CHECKS_LINESUB-sub.csv,bytes,True,4984a7312983
+z7_notesla,1,S4_policed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,dd0b0671afc2
+z7_notesla,1,S4_policed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,1a5fe50dd47d
+z7_notesla,1,S4_policed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,ee2263cd8b0a
+z7_notesla,1,S4_policed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,ee2263cd8b0a
+z7_notesla,1,S4_policed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,cdfd14b3f6cd
+z7_notesla,1,S4_policed,V2_FIRMS_LINESUB-sub.csv,bytes,True,cdfd14b3f6cd
+z7_notesla,1,S4_policed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,1,S4_policed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,1,S4_policed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,1,S4_policed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,2797aa07f90e
+z7_notesla,1,S4_policed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,74b4e2c66010
+z7_notesla,1,S4_policed,V2_LOSSES_LINESUB-sub.csv,bytes,True,74b4e2c66010
+z7_notesla,1,S4_policed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_notesla,1,S4_policed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,413898c7c3d4
+z7_notesla,1,S4_policed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,413898c7c3d4
+z7_notesla,1,S4_policed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,1,S4_policed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,1,S4_policed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,1,S4_policed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,28a9dde09b91
+z7_notesla,1,S4_policed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_notesla,1,S4_policed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,53e73e902a99
+z7_notesla,1,S4_policed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,53e73e902a99
+z7_notesla,1,S4_policed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,4d20c6a73ff0
+z7_notesla,1,S4_policed,V2_SECTORS_LINESUB-sub.csv,bytes,True,4d20c6a73ff0
+z7_notesla,1,S4_policed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,b02183cdea92
+z7_notesla,1,S4_policed,V2_STEPS_LINESUB-nosub.csv,bytes,True,da6558b544d0
+z7_notesla,1,S4_policed,V2_STEPS_LINESUB-sub.csv,bytes,True,da6558b544d0
+z7_notesla,2,S0q_squeezed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,2,S0q_squeezed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,2,S0q_squeezed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,2,S0q_squeezed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,e89031245d23
+z7_notesla,2,S0q_squeezed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,34370a0fcfd0
+z7_notesla,2,S0q_squeezed,V2_CHECKS_LINESUB-sub.csv,bytes,True,34370a0fcfd0
+z7_notesla,2,S0q_squeezed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,47d2c0cb5f61
+z7_notesla,2,S0q_squeezed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,361cd939ae81
+z7_notesla,2,S0q_squeezed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,14a54cb7a377
+z7_notesla,2,S0q_squeezed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,14a54cb7a377
+z7_notesla,2,S0q_squeezed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,ca9fdba3a5bb
+z7_notesla,2,S0q_squeezed,V2_FIRMS_LINESUB-sub.csv,bytes,True,ca9fdba3a5bb
+z7_notesla,2,S0q_squeezed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,2,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,2,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,2,S0q_squeezed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,d70b6e731a53
+z7_notesla,2,S0q_squeezed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,7e062d3e81b1
+z7_notesla,2,S0q_squeezed,V2_LOSSES_LINESUB-sub.csv,bytes,True,7e062d3e81b1
+z7_notesla,2,S0q_squeezed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_notesla,2,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,98c5a570073d
+z7_notesla,2,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,98c5a570073d
+z7_notesla,2,S0q_squeezed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,2,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,2,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,2,S0q_squeezed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,d07147616b6d
+z7_notesla,2,S0q_squeezed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_notesla,2,S0q_squeezed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,77a2bd7c825d
+z7_notesla,2,S0q_squeezed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,77a2bd7c825d
+z7_notesla,2,S0q_squeezed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,118c743e08df
+z7_notesla,2,S0q_squeezed,V2_SECTORS_LINESUB-sub.csv,bytes,True,118c743e08df
+z7_notesla,2,S0q_squeezed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,2092ab861868
+z7_notesla,2,S0q_squeezed,V2_STEPS_LINESUB-nosub.csv,bytes,True,a911bda58cdb
+z7_notesla,2,S0q_squeezed,V2_STEPS_LINESUB-sub.csv,bytes,True,a911bda58cdb
+z7_notesla,2,S4_policed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,2,S4_policed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,2,S4_policed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,2,S4_policed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,d2b9641876b4
+z7_notesla,2,S4_policed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,7a72e826fb81
+z7_notesla,2,S4_policed,V2_CHECKS_LINESUB-sub.csv,bytes,True,7a72e826fb81
+z7_notesla,2,S4_policed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,66c984e3b72e
+z7_notesla,2,S4_policed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,361cd939ae81
+z7_notesla,2,S4_policed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,14a54cb7a377
+z7_notesla,2,S4_policed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,14a54cb7a377
+z7_notesla,2,S4_policed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,7c2b2f998ab1
+z7_notesla,2,S4_policed,V2_FIRMS_LINESUB-sub.csv,bytes,True,7c2b2f998ab1
+z7_notesla,2,S4_policed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,2,S4_policed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,2,S4_policed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,2,S4_policed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,2797aa07f90e
+z7_notesla,2,S4_policed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,a7d02c2516cf
+z7_notesla,2,S4_policed,V2_LOSSES_LINESUB-sub.csv,bytes,True,a7d02c2516cf
+z7_notesla,2,S4_policed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_notesla,2,S4_policed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,5936da5527e2
+z7_notesla,2,S4_policed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,5936da5527e2
+z7_notesla,2,S4_policed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,2,S4_policed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,2,S4_policed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,2,S4_policed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,28a9dde09b91
+z7_notesla,2,S4_policed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_notesla,2,S4_policed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,5dc27cb79261
+z7_notesla,2,S4_policed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,5dc27cb79261
+z7_notesla,2,S4_policed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,b320b9221e63
+z7_notesla,2,S4_policed,V2_SECTORS_LINESUB-sub.csv,bytes,True,b320b9221e63
+z7_notesla,2,S4_policed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,b02183cdea92
+z7_notesla,2,S4_policed,V2_STEPS_LINESUB-nosub.csv,bytes,True,00113164ee33
+z7_notesla,2,S4_policed,V2_STEPS_LINESUB-sub.csv,bytes,True,00113164ee33
+z7_notesla,3,S0q_squeezed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,3,S0q_squeezed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,3,S0q_squeezed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,3,S0q_squeezed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,c6fff923cc62
+z7_notesla,3,S0q_squeezed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,74646b80855d
+z7_notesla,3,S0q_squeezed,V2_CHECKS_LINESUB-sub.csv,bytes,True,74646b80855d
+z7_notesla,3,S0q_squeezed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,dc65d3a6dbb4
+z7_notesla,3,S0q_squeezed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,aac968b19278
+z7_notesla,3,S0q_squeezed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,19c5115827c2
+z7_notesla,3,S0q_squeezed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,19c5115827c2
+z7_notesla,3,S0q_squeezed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,3d4499eb56e8
+z7_notesla,3,S0q_squeezed,V2_FIRMS_LINESUB-sub.csv,bytes,True,3d4499eb56e8
+z7_notesla,3,S0q_squeezed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,3,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,3,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,3,S0q_squeezed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,d70b6e731a53
+z7_notesla,3,S0q_squeezed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,ff0f96dca651
+z7_notesla,3,S0q_squeezed,V2_LOSSES_LINESUB-sub.csv,bytes,True,ff0f96dca651
+z7_notesla,3,S0q_squeezed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_notesla,3,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,29c5076db7f6
+z7_notesla,3,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,29c5076db7f6
+z7_notesla,3,S0q_squeezed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,3,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,3,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,3,S0q_squeezed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,d07147616b6d
+z7_notesla,3,S0q_squeezed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_notesla,3,S0q_squeezed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,ca0df26d02d4
+z7_notesla,3,S0q_squeezed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,ca0df26d02d4
+z7_notesla,3,S0q_squeezed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,6383c09f1748
+z7_notesla,3,S0q_squeezed,V2_SECTORS_LINESUB-sub.csv,bytes,True,6383c09f1748
+z7_notesla,3,S0q_squeezed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,2092ab861868
+z7_notesla,3,S0q_squeezed,V2_STEPS_LINESUB-nosub.csv,bytes,True,413fba251081
+z7_notesla,3,S0q_squeezed,V2_STEPS_LINESUB-sub.csv,bytes,True,413fba251081
+z7_notesla,3,S4_policed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,3,S4_policed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,3,S4_policed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,3,S4_policed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,5b4517648153
+z7_notesla,3,S4_policed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,c86d6902ac2c
+z7_notesla,3,S4_policed,V2_CHECKS_LINESUB-sub.csv,bytes,True,c86d6902ac2c
+z7_notesla,3,S4_policed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,1bc272a278ee
+z7_notesla,3,S4_policed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,aac968b19278
+z7_notesla,3,S4_policed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,19c5115827c2
+z7_notesla,3,S4_policed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,19c5115827c2
+z7_notesla,3,S4_policed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,fd681fec292f
+z7_notesla,3,S4_policed,V2_FIRMS_LINESUB-sub.csv,bytes,True,fd681fec292f
+z7_notesla,3,S4_policed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,3,S4_policed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,3,S4_policed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,3,S4_policed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,2797aa07f90e
+z7_notesla,3,S4_policed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,3b0a21c55fc3
+z7_notesla,3,S4_policed,V2_LOSSES_LINESUB-sub.csv,bytes,True,3b0a21c55fc3
+z7_notesla,3,S4_policed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_notesla,3,S4_policed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,8f8b04979490
+z7_notesla,3,S4_policed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,8f8b04979490
+z7_notesla,3,S4_policed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,3,S4_policed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,3,S4_policed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,3,S4_policed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,28a9dde09b91
+z7_notesla,3,S4_policed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_notesla,3,S4_policed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,90a34660ca11
+z7_notesla,3,S4_policed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,90a34660ca11
+z7_notesla,3,S4_policed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,93d8c190c93c
+z7_notesla,3,S4_policed,V2_SECTORS_LINESUB-sub.csv,bytes,True,93d8c190c93c
+z7_notesla,3,S4_policed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,b02183cdea92
+z7_notesla,3,S4_policed,V2_STEPS_LINESUB-nosub.csv,bytes,True,3389b255369e
+z7_notesla,3,S4_policed,V2_STEPS_LINESUB-sub.csv,bytes,True,3389b255369e
+z7_notesla,4,S0q_squeezed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,4,S0q_squeezed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,4,S0q_squeezed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,4,S0q_squeezed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,798e8fc3a904
+z7_notesla,4,S0q_squeezed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,2cf87c166426
+z7_notesla,4,S0q_squeezed,V2_CHECKS_LINESUB-sub.csv,bytes,True,2cf87c166426
+z7_notesla,4,S0q_squeezed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,b8db689abde8
+z7_notesla,4,S0q_squeezed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,b2ded9e44620
+z7_notesla,4,S0q_squeezed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,4dc3d7c9d4d9
+z7_notesla,4,S0q_squeezed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,4dc3d7c9d4d9
+z7_notesla,4,S0q_squeezed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,830368abc6bc
+z7_notesla,4,S0q_squeezed,V2_FIRMS_LINESUB-sub.csv,bytes,True,830368abc6bc
+z7_notesla,4,S0q_squeezed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,4,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,4,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,4,S0q_squeezed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,d70b6e731a53
+z7_notesla,4,S0q_squeezed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,867ee1056c03
+z7_notesla,4,S0q_squeezed,V2_LOSSES_LINESUB-sub.csv,bytes,True,867ee1056c03
+z7_notesla,4,S0q_squeezed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_notesla,4,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,20c5f3566cde
+z7_notesla,4,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,20c5f3566cde
+z7_notesla,4,S0q_squeezed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,4,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,4,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,4,S0q_squeezed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,d07147616b6d
+z7_notesla,4,S0q_squeezed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_notesla,4,S0q_squeezed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,e56c65b5f721
+z7_notesla,4,S0q_squeezed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,e56c65b5f721
+z7_notesla,4,S0q_squeezed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,033e20062f34
+z7_notesla,4,S0q_squeezed,V2_SECTORS_LINESUB-sub.csv,bytes,True,033e20062f34
+z7_notesla,4,S0q_squeezed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,2092ab861868
+z7_notesla,4,S0q_squeezed,V2_STEPS_LINESUB-nosub.csv,bytes,True,f2e270c2bf0d
+z7_notesla,4,S0q_squeezed,V2_STEPS_LINESUB-sub.csv,bytes,True,f2e270c2bf0d
+z7_notesla,4,S4_policed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,4,S4_policed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,4,S4_policed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,4,S4_policed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,53b65c87bd8d
+z7_notesla,4,S4_policed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,030ee476e559
+z7_notesla,4,S4_policed,V2_CHECKS_LINESUB-sub.csv,bytes,True,030ee476e559
+z7_notesla,4,S4_policed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,ea2c16afdd42
+z7_notesla,4,S4_policed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,b2ded9e44620
+z7_notesla,4,S4_policed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,4dc3d7c9d4d9
+z7_notesla,4,S4_policed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,4dc3d7c9d4d9
+z7_notesla,4,S4_policed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,4fefaea3d732
+z7_notesla,4,S4_policed,V2_FIRMS_LINESUB-sub.csv,bytes,True,4fefaea3d732
+z7_notesla,4,S4_policed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,4,S4_policed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,4,S4_policed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,4,S4_policed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,2797aa07f90e
+z7_notesla,4,S4_policed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,8e4a53edcb38
+z7_notesla,4,S4_policed,V2_LOSSES_LINESUB-sub.csv,bytes,True,8e4a53edcb38
+z7_notesla,4,S4_policed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_notesla,4,S4_policed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,93b9aa5943bc
+z7_notesla,4,S4_policed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,93b9aa5943bc
+z7_notesla,4,S4_policed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,4,S4_policed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,4,S4_policed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,4,S4_policed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,28a9dde09b91
+z7_notesla,4,S4_policed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_notesla,4,S4_policed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,4ee13d8eb378
+z7_notesla,4,S4_policed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,4ee13d8eb378
+z7_notesla,4,S4_policed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,fa452e927d86
+z7_notesla,4,S4_policed,V2_SECTORS_LINESUB-sub.csv,bytes,True,fa452e927d86
+z7_notesla,4,S4_policed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,b02183cdea92
+z7_notesla,4,S4_policed,V2_STEPS_LINESUB-nosub.csv,bytes,True,d9fb575def07
+z7_notesla,4,S4_policed,V2_STEPS_LINESUB-sub.csv,bytes,True,d9fb575def07
+z7_notesla,5,S0q_squeezed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,5,S0q_squeezed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,5,S0q_squeezed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,5,S0q_squeezed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,83e0a7596637
+z7_notesla,5,S0q_squeezed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,80882a39fdc8
+z7_notesla,5,S0q_squeezed,V2_CHECKS_LINESUB-sub.csv,bytes,True,80882a39fdc8
+z7_notesla,5,S0q_squeezed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,5ed37eb09829
+z7_notesla,5,S0q_squeezed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,e26eb9804e9e
+z7_notesla,5,S0q_squeezed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,fd40ebf8b19c
+z7_notesla,5,S0q_squeezed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,fd40ebf8b19c
+z7_notesla,5,S0q_squeezed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,71454090f4ec
+z7_notesla,5,S0q_squeezed,V2_FIRMS_LINESUB-sub.csv,bytes,True,71454090f4ec
+z7_notesla,5,S0q_squeezed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,5,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,5,S0q_squeezed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,5,S0q_squeezed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,d70b6e731a53
+z7_notesla,5,S0q_squeezed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,70fde9053ad0
+z7_notesla,5,S0q_squeezed,V2_LOSSES_LINESUB-sub.csv,bytes,True,70fde9053ad0
+z7_notesla,5,S0q_squeezed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_notesla,5,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,fa8f033b7df2
+z7_notesla,5,S0q_squeezed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,fa8f033b7df2
+z7_notesla,5,S0q_squeezed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,5,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,5,S0q_squeezed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,5,S0q_squeezed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,d07147616b6d
+z7_notesla,5,S0q_squeezed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_notesla,5,S0q_squeezed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,276144e58b47
+z7_notesla,5,S0q_squeezed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,276144e58b47
+z7_notesla,5,S0q_squeezed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,719fed792a68
+z7_notesla,5,S0q_squeezed,V2_SECTORS_LINESUB-sub.csv,bytes,True,719fed792a68
+z7_notesla,5,S0q_squeezed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,2092ab861868
+z7_notesla,5,S0q_squeezed,V2_STEPS_LINESUB-nosub.csv,bytes,True,369e369c5cbe
+z7_notesla,5,S0q_squeezed,V2_STEPS_LINESUB-sub.csv,bytes,True,369e369c5cbe
+z7_notesla,5,S4_policed,MANIFEST_DUMMY_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,5,S4_policed,MANIFEST_LINESUB-nosub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,5,S4_policed,MANIFEST_LINESUB-sub.json,manifest net of volatile keys,True,differing: []
+z7_notesla,5,S4_policed,V2_CHECKS_DUMMY_LINESUB-nosub.csv,bytes,True,4e94852e594f
+z7_notesla,5,S4_policed,V2_CHECKS_LINESUB-nosub.csv,bytes,True,cc3ca93d85ff
+z7_notesla,5,S4_policed,V2_CHECKS_LINESUB-sub.csv,bytes,True,cc3ca93d85ff
+z7_notesla,5,S4_policed,V2_FIRMS_DUMMY_LINESUB-nosub.csv,bytes,True,aca09c9e424e
+z7_notesla,5,S4_policed,V2_FIRMS_FIT_DUMMY_LINESUB-nosub.csv,bytes,True,e26eb9804e9e
+z7_notesla,5,S4_policed,V2_FIRMS_FIT_LINESUB-nosub.csv,bytes,True,fd40ebf8b19c
+z7_notesla,5,S4_policed,V2_FIRMS_FIT_LINESUB-sub.csv,bytes,True,fd40ebf8b19c
+z7_notesla,5,S4_policed,V2_FIRMS_LINESUB-nosub.csv,bytes,True,109aac1cfd6b
+z7_notesla,5,S4_policed,V2_FIRMS_LINESUB-sub.csv,bytes,True,109aac1cfd6b
+z7_notesla,5,S4_policed,V2_FIRM_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,5,S4_policed,V2_FIRM_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,5,S4_policed,V2_FIRM_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,36 arrays
+z7_notesla,5,S4_policed,V2_LOSSES_DUMMY_LINESUB-nosub.csv,bytes,True,2797aa07f90e
+z7_notesla,5,S4_policed,V2_LOSSES_LINESUB-nosub.csv,bytes,True,e87559dd3a55
+z7_notesla,5,S4_policed,V2_LOSSES_LINESUB-sub.csv,bytes,True,e87559dd3a55
+z7_notesla,5,S4_policed,V2_PRICE_BRANCH_DUMMY_LINESUB-nosub.csv,bytes,True,6bf0038a9d57
+z7_notesla,5,S4_policed,V2_PRICE_BRANCH_LINESUB-nosub.csv,bytes,True,ab25a713d075
+z7_notesla,5,S4_policed,V2_PRICE_BRANCH_LINESUB-sub.csv,bytes,True,ab25a713d075
+z7_notesla,5,S4_policed,V2_SECTORS_DRAWS_DUMMY_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,5,S4_policed,V2_SECTORS_DRAWS_LINESUB-nosub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,5,S4_policed,V2_SECTORS_DRAWS_LINESUB-sub.npz,npz arrays bit for bit,True,52 arrays
+z7_notesla,5,S4_policed,V2_SECTORS_DUMMY_LINESUB-nosub.csv,bytes,True,28a9dde09b91
+z7_notesla,5,S4_policed,V2_SECTORS_GATE_DUMMY_LINESUB-nosub.csv,bytes,True,91ebea5bcb8b
+z7_notesla,5,S4_policed,V2_SECTORS_GATE_LINESUB-nosub.csv,bytes,True,95797abc9e17
+z7_notesla,5,S4_policed,V2_SECTORS_GATE_LINESUB-sub.csv,bytes,True,95797abc9e17
+z7_notesla,5,S4_policed,V2_SECTORS_LINESUB-nosub.csv,bytes,True,58992bf231a2
+z7_notesla,5,S4_policed,V2_SECTORS_LINESUB-sub.csv,bytes,True,58992bf231a2
+z7_notesla,5,S4_policed,V2_STEPS_DUMMY_LINESUB-nosub.csv,bytes,True,b02183cdea92
+z7_notesla,5,S4_policed,V2_STEPS_LINESUB-nosub.csv,bytes,True,9d45634b91af
+z7_notesla,5,S4_policed,V2_STEPS_LINESUB-sub.csv,bytes,True,9d45634b91af

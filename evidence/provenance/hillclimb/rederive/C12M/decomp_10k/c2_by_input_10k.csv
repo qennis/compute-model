@@ -1,0 +1,276 @@
+input,kind,quarter,median,p25,p75,mean,share_gt0,n
+C2 (all),C2,end-2028 (2028Q4),1.6276,0.9489,2.4350,1.7800,0.9817,10000
+nd_magnet,alone,end-2028 (2028Q4),0.1182,0.0000,1.1344,0.7459,0.5445,10000
+nd_magnet,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.1213,0.3426,0.3020,10000
+dy_magnet,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0438,0.0787,10000
+dy_magnet,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0075,0.0179,10000
+yttrium,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0002,0.0024,10000
+yttrium,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0000,0.0006,10000
+gallium,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0022,0.0079,10000
+gallium,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0003,0.0022,10000
+germanium,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0001,0.0006,10000
+germanium,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+optics_module,alone,end-2028 (2028Q4),0.4502,0.0000,1.0266,0.6547,0.7233,10000
+optics_module,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0050,0.1621,0.2536,10000
+optics_parts,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0041,0.0251,10000
+optics_parts,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0000,0.0003,10000
+inp,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0390,0.0916,10000
+inp,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0020,0.0057,10000
+ai_board,alone,end-2028 (2028Q4),0.0069,0.0000,0.6838,0.4532,0.5076,10000
+ai_board,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0564,0.1293,10000
+electronics,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0712,0.1477,10000
+electronics,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0121,0.0331,10000
+transformer,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0234,0.2226,10000
+transformer,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0017,0.0306,10000
+switchgear,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0021,0.0471,10000
+switchgear,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0001,0.0041,10000
+hvcable,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0003,0.0085,10000
+hvcable,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0000,0.0010,10000
+genset,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0000,0.0001,10000
+genset,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+gtpart,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0001,0.0112,10000
+gtpart,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0000,0.0010,10000
+chiller,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+chiller,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+battery,alone,end-2028 (2028Q4),0.0000,0.0000,0.0586,0.0921,0.3594,10000
+battery,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0146,0.0616,10000
+hf,alone,end-2028 (2028Q4),0.0000,0.0000,0.3613,0.3413,0.3633,10000
+hf,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0432,0.0854,10000
+tungsten,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0001,0.0002,10000
+tungsten,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+backend,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0006,0.0052,10000
+backend,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+legacy_chips,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0004,0.0038,10000
+legacy_chips,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+memory,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0004,0.0030,10000
+memory,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+neon,alone,end-2028 (2028Q4),0.0255,0.0000,0.9410,0.5918,0.5169,10000
+neon,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.1124,0.1793,10000
+wf6,alone,end-2028 (2028Q4),0.0314,0.0000,0.9478,0.5933,0.5177,10000
+wf6,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.1142,0.1796,10000
+fabtool,alone,end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0041,0.0395,10000
+fabtool,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0000,0.0006,10000
+cascade,C2 minus leave-one-out (marginal),end-2028 (2028Q4),0.0000,0.0000,0.0000,0.0050,0.0419,10000
+nd_magnet,largest single-input delay (share of draws),end-2028 (2028Q4),0.2421,,,,,10000
+dy_magnet,largest single-input delay (share of draws),end-2028 (2028Q4),0.0132,,,,,10000
+yttrium,largest single-input delay (share of draws),end-2028 (2028Q4),0.0003,,,,,10000
+gallium,largest single-input delay (share of draws),end-2028 (2028Q4),0.0002,,,,,10000
+optics_module,largest single-input delay (share of draws),end-2028 (2028Q4),0.2090,,,,,10000
+inp,largest single-input delay (share of draws),end-2028 (2028Q4),0.0049,,,,,10000
+ai_board,largest single-input delay (share of draws),end-2028 (2028Q4),0.0932,,,,,10000
+electronics,largest single-input delay (share of draws),end-2028 (2028Q4),0.0160,,,,,10000
+transformer,largest single-input delay (share of draws),end-2028 (2028Q4),0.0102,,,,,10000
+switchgear,largest single-input delay (share of draws),end-2028 (2028Q4),0.0011,,,,,10000
+hvcable,largest single-input delay (share of draws),end-2028 (2028Q4),0.0002,,,,,10000
+battery,largest single-input delay (share of draws),end-2028 (2028Q4),0.0294,,,,,10000
+hf,largest single-input delay (share of draws),end-2028 (2028Q4),0.0668,,,,,10000
+neon,largest single-input delay (share of draws),end-2028 (2028Q4),0.1461,,,,,10000
+wf6,largest single-input delay (share of draws),end-2028 (2028Q4),0.1483,,,,,10000
+fabtool,largest single-input delay (share of draws),end-2028 (2028Q4),0.0001,,,,,10000
+(no single input delays),largest single-input delay (share of draws),end-2028 (2028Q4),0.0189,,,,,10000
+sum of single-input medians / C2 median,additivity,end-2028 (2028Q4),1.9033,,,,,10000
+C2 (all),C2,end-2030 (2030Q4),4.9611,3.3058,6.8691,5.2546,0.9958,10000
+nd_magnet,alone,end-2030 (2030Q4),1.8733,0.4491,3.7708,2.4804,0.8275,10000
+nd_magnet,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0683,0.4430,0.2680,10000
+dy_magnet,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.2750,0.2265,10000
+dy_magnet,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0061,0.0125,10000
+yttrium,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0037,0.0232,10000
+yttrium,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0000,0.0007,10000
+gallium,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0211,0.0324,10000
+gallium,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0008,0.0028,10000
+germanium,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0020,0.0054,10000
+germanium,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+optics_module,alone,end-2030 (2030Q4),1.2010,0.3304,2.3574,1.5743,0.8178,10000
+optics_module,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0921,0.1042,10000
+optics_parts,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0178,0.0429,10000
+optics_parts,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,-0.0000,0.0000,10000
+inp,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.1645,0.2065,10000
+inp,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0015,0.0028,10000
+ai_board,alone,end-2030 (2030Q4),0.3418,0.0000,1.9086,1.2438,0.5831,10000
+ai_board,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0729,0.0691,10000
+electronics,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.1165,0.1060,10000
+electronics,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0040,0.0059,10000
+transformer,alone,end-2030 (2030Q4),0.0000,0.0000,0.1246,0.0867,0.4215,10000
+transformer,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0004,0.0068,10000
+switchgear,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0114,0.1384,10000
+switchgear,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0001,0.0018,10000
+hvcable,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0018,0.0295,10000
+hvcable,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0000,0.0004,10000
+genset,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0001,0.0014,10000
+genset,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+gtpart,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0007,0.0575,10000
+gtpart,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0000,0.0005,10000
+chiller,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0001,0.0009,10000
+chiller,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+battery,alone,end-2030 (2030Q4),0.2245,0.0000,0.5767,0.3582,0.6314,10000
+battery,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0035,0.0177,10000
+hf,alone,end-2030 (2030Q4),0.0000,0.0000,1.5879,1.1382,0.4709,10000
+hf,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.1051,0.0669,10000
+tungsten,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0070,0.0079,10000
+tungsten,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0000,0.0001,10000
+backend,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0346,0.1170,10000
+backend,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+legacy_chips,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0335,0.1113,10000
+legacy_chips,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+memory,alone,end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0272,0.0972,10000
+memory,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+neon,alone,end-2030 (2030Q4),2.6819,1.0038,4.7018,3.1537,0.8805,10000
+neon,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.2697,0.5266,0.2939,10000
+wf6,alone,end-2030 (2030Q4),2.7146,1.0441,4.7758,3.1816,0.8762,10000
+wf6,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.3433,0.5538,0.3061,10000
+fabtool,alone,end-2030 (2030Q4),0.0298,0.0000,0.3663,0.2875,0.5736,10000
+fabtool,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0301,0.0780,10000
+cascade,C2 minus leave-one-out (marginal),end-2030 (2030Q4),0.0000,0.0000,0.0000,0.0356,0.1000,10000
+nd_magnet,largest single-input delay (share of draws),end-2030 (2030Q4),0.2129,,,,,10000
+dy_magnet,largest single-input delay (share of draws),end-2030 (2030Q4),0.0078,,,,,10000
+gallium,largest single-input delay (share of draws),end-2030 (2030Q4),0.0001,,,,,10000
+optics_module,largest single-input delay (share of draws),end-2030 (2030Q4),0.0547,,,,,10000
+inp,largest single-input delay (share of draws),end-2030 (2030Q4),0.0010,,,,,10000
+ai_board,largest single-input delay (share of draws),end-2030 (2030Q4),0.0574,,,,,10000
+electronics,largest single-input delay (share of draws),end-2030 (2030Q4),0.0026,,,,,10000
+transformer,largest single-input delay (share of draws),end-2030 (2030Q4),0.0019,,,,,10000
+switchgear,largest single-input delay (share of draws),end-2030 (2030Q4),0.0002,,,,,10000
+battery,largest single-input delay (share of draws),end-2030 (2030Q4),0.0073,,,,,10000
+hf,largest single-input delay (share of draws),end-2030 (2030Q4),0.0547,,,,,10000
+neon,largest single-input delay (share of draws),end-2030 (2030Q4),0.2868,,,,,10000
+wf6,largest single-input delay (share of draws),end-2030 (2030Q4),0.3014,,,,,10000
+fabtool,largest single-input delay (share of draws),end-2030 (2030Q4),0.0069,,,,,10000
+(no single input delays),largest single-input delay (share of draws),end-2030 (2030Q4),0.0043,,,,,10000
+sum of single-input medians / C2 median,additivity,end-2030 (2030Q4),2.6836,,,,,10000
+C2 (all),C2,end-2032 (2032Q4),6.3717,4.0377,9.4488,7.2008,0.9959,10000
+nd_magnet,alone,end-2032 (2032Q4),1.8154,0.4210,3.7334,2.4735,0.8260,10000
+nd_magnet,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.2791,0.1812,10000
+dy_magnet,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.2727,0.2194,10000
+dy_magnet,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0032,0.0082,10000
+yttrium,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0023,0.0183,10000
+yttrium,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0000,0.0004,10000
+gallium,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0354,0.0397,10000
+gallium,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0015,0.0040,10000
+germanium,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0038,0.0069,10000
+germanium,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+optics_module,alone,end-2032 (2032Q4),0.6472,0.0000,2.3970,1.5695,0.6591,10000
+optics_module,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.1022,0.0743,10000
+optics_parts,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0419,0.0632,10000
+optics_parts,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0000,0.0003,10000
+inp,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.1755,0.1810,10000
+inp,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0015,0.0031,10000
+ai_board,alone,end-2032 (2032Q4),0.0000,0.0000,0.7887,1.1178,0.3096,10000
+ai_board,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.1036,0.0606,10000
+electronics,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0657,0.0480,10000
+electronics,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0025,0.0040,10000
+transformer,alone,end-2032 (2032Q4),0.0000,0.0000,0.1150,0.0869,0.3897,10000
+transformer,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0006,0.0071,10000
+switchgear,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0150,0.1549,10000
+switchgear,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0002,0.0042,10000
+hvcable,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0028,0.0370,10000
+hvcable,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0000,0.0008,10000
+genset,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0004,0.0039,10000
+genset,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0000,0.0002,10000
+gtpart,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0005,0.0650,10000
+gtpart,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0000,0.0014,10000
+chiller,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0005,0.0039,10000
+chiller,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0000,0.0000,10000
+battery,alone,end-2032 (2032Q4),0.1516,0.0000,0.6666,0.4050,0.5732,10000
+battery,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0054,0.0155,10000
+hf,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.9615,0.2287,10000
+hf,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.1740,0.0604,10000
+tungsten,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0256,0.0193,10000
+tungsten,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0003,0.0006,10000
+backend,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0990,0.2026,10000
+backend,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0003,0.0010,10000
+legacy_chips,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0943,0.1955,10000
+legacy_chips,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0004,0.0009,10000
+memory,alone,end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0790,0.1760,10000
+memory,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0004,0.0012,10000
+neon,alone,end-2032 (2032Q4),3.6899,1.3310,6.6319,4.5516,0.8653,10000
+neon,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.9632,0.9913,0.3521,10000
+wf6,alone,end-2032 (2032Q4),3.7443,1.3884,6.7033,4.5987,0.8687,10000
+wf6,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,1.0475,1.0350,0.3661,10000
+fabtool,alone,end-2032 (2032Q4),0.0548,0.0000,0.6932,0.5234,0.5580,10000
+fabtool,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0817,0.1196,10000
+cascade,C2 minus leave-one-out (marginal),end-2032 (2032Q4),0.0000,0.0000,0.0000,0.0614,0.0880,10000
+nd_magnet,largest single-input delay (share of draws),end-2032 (2032Q4),0.1282,,,,,10000
+dy_magnet,largest single-input delay (share of draws),end-2032 (2032Q4),0.0045,,,,,10000
+gallium,largest single-input delay (share of draws),end-2032 (2032Q4),0.0001,,,,,10000
+optics_module,largest single-input delay (share of draws),end-2032 (2032Q4),0.0456,,,,,10000
+optics_parts,largest single-input delay (share of draws),end-2032 (2032Q4),0.0002,,,,,10000
+inp,largest single-input delay (share of draws),end-2032 (2032Q4),0.0011,,,,,10000
+ai_board,largest single-input delay (share of draws),end-2032 (2032Q4),0.0435,,,,,10000
+electronics,largest single-input delay (share of draws),end-2032 (2032Q4),0.0012,,,,,10000
+transformer,largest single-input delay (share of draws),end-2032 (2032Q4),0.0009,,,,,10000
+switchgear,largest single-input delay (share of draws),end-2032 (2032Q4),0.0002,,,,,10000
+battery,largest single-input delay (share of draws),end-2032 (2032Q4),0.0095,,,,,10000
+hf,largest single-input delay (share of draws),end-2032 (2032Q4),0.0402,,,,,10000
+tungsten,largest single-input delay (share of draws),end-2032 (2032Q4),0.0005,,,,,10000
+legacy_chips,largest single-input delay (share of draws),end-2032 (2032Q4),0.0002,,,,,10000
+memory,largest single-input delay (share of draws),end-2032 (2032Q4),0.0002,,,,,10000
+neon,largest single-input delay (share of draws),end-2032 (2032Q4),0.3442,,,,,10000
+wf6,largest single-input delay (share of draws),end-2032 (2032Q4),0.3598,,,,,10000
+fabtool,largest single-input delay (share of draws),end-2032 (2032Q4),0.0153,,,,,10000
+(no single input delays),largest single-input delay (share of draws),end-2032 (2032Q4),0.0046,,,,,10000
+sum of single-input medians / C2 median,additivity,end-2032 (2032Q4),2.3192,,,,,10000
+optics_module,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.6499,,,,,10000
+nd_magnet,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.1548,,,,,10000
+neon,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0528,,,,,10000
+wf6,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0513,,,,,10000
+ai_board,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0211,,,,,10000
+inp,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0178,,,,,10000
+hf,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0164,,,,,10000
+gallium,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0094,,,,,10000
+battery,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0093,,,,,10000
+electronics,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0059,,,,,10000
+dy_magnet,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0048,,,,,10000
+transformer,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0027,,,,,10000
+gate,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0014,,,,,10000
+switchgear,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0008,,,,,10000
+optics_parts,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0006,,,,,10000
+yttrium,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0004,,,,,10000
+gtpart,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0003,,,,,10000
+germanium,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0002,,,,,10000
+hvcable,binding constraint in the West block (share of draws),end-2028 (2028Q4),0.0001,,,,,10000
+optics_module,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.5318,,,,,10000
+nd_magnet,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.1385,,,,,10000
+wf6,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.1234,,,,,10000
+neon,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.1172,,,,,10000
+inp,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0218,,,,,10000
+gallium,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0172,,,,,10000
+ai_board,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0139,,,,,10000
+hf,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0129,,,,,10000
+battery,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0101,,,,,10000
+dy_magnet,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0037,,,,,10000
+transformer,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0021,,,,,10000
+gate,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0017,,,,,10000
+electronics,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0016,,,,,10000
+optics_parts,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0016,,,,,10000
+switchgear,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0009,,,,,10000
+germanium,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0004,,,,,10000
+gtpart,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0004,,,,,10000
+hvcable,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0002,,,,,10000
+legacy_chips,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0002,,,,,10000
+memory,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0002,,,,,10000
+yttrium,binding constraint in the West block (share of draws),end-2030 (2030Q4),0.0002,,,,,10000
+optics_module,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.4362,,,,,10000
+wf6,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.1598,,,,,10000
+neon,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.1492,,,,,10000
+nd_magnet,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0953,,,,,10000
+inp,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0410,,,,,10000
+gallium,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0308,,,,,10000
+battery,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0177,,,,,10000
+hf,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0143,,,,,10000
+optics_parts,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0130,,,,,10000
+ai_board,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0122,,,,,10000
+gate,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0099,,,,,10000
+dy_magnet,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0040,,,,,10000
+transformer,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0036,,,,,10000
+switchgear,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0030,,,,,10000
+legacy_chips,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0023,,,,,10000
+backend,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0017,,,,,10000
+memory,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0015,,,,,10000
+gtpart,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0012,,,,,10000
+electronics,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0010,,,,,10000
+germanium,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0007,,,,,10000
+hvcable,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0007,,,,,10000
+tungsten,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0004,,,,,10000
+faraday,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0003,,,,,10000
+genset,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0001,,,,,10000
+yttrium,binding constraint in the West block (share of draws),end-2032 (2032Q4),0.0001,,,,,10000

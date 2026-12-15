@@ -1,0 +1,19 @@
+# Test fixture: truce collapse, sustained (configs/toy.yaml phase4 TC).
+id: retal_tc
+kind: retaliation
+label: "Truce collapse, sustained (hold)"
+status: example
+sources: [D-HC-50]
+field_sources:
+  hits.west.cascade: D-HC-50
+hits:
+  west:
+    dy_magnet: retal.TC.depth
+    nd_magnet: retal.TC.depth
+    gallium: retal.TC.depth
+    germanium: retal.TC.depth
+    tungsten: retal.TC.depth
+    inp: retal.TC.depth
+    faraday: retal.TC.depth
+    battery: retal.TC.depth
+    cascade: 1.0

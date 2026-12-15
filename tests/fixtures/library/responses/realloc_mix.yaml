@@ -1,0 +1,8 @@
+# Test fixture: the AI fabs' other products make way (china.realloc_policy mix).
+id: realloc_mix
+kind: response
+label: "Reallocation: the AI fabs' other products"
+status: stub
+sources: [D-HC-50]
+hits: {}
+model_flags: {realloc: mix}

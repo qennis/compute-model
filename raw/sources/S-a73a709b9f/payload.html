@@ -1,0 +1,649 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head id="Head1"><meta http-equiv="Content-Type" content="text/javascript; charset=utf-8" /><script type="text/javascript">window.NREUM||(NREUM={});NREUM.info = {"beacon":"gov-bam.nr-data.net","errorBeacon":"gov-bam.nr-data.net","licenseKey":"9993044f26","applicationID":"91215909","transactionName":"Z1xRYBQHCxYFAEQNCl4Wcmc2SQYECAZeAARCFlFNAxAACxBNURcVSA==","queueTime":0,"applicationTime":128,"agent":"","atts":""}</script><script type="text/javascript">(window.NREUM||(NREUM={})).init={ajax:{deny_list:["gov-bam.nr-data.net"]}};(window.NREUM||(NREUM={})).loader_config={licenseKey:"9993044f26",applicationID:"91215909",browserID:"91215921"};;/*! For license information please see nr-loader-rum-1.324.0.min.js.LICENSE.txt */
+(()=>{var e={8122(e,t,r){"use strict";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.R)(3);if(!t||"object"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),a=0===Object.keys(r).length?e:r;for(let s in a)if(void 0!==e[s])try{if(null===e[s]){r[s]=null;continue}Array.isArray(e[s])&&Array.isArray(t[s])?r[s]=Array.from(new Set([...e[s],...t[s]])):e[s]instanceof Map||e[s]instanceof Set||e[s]instanceof Date||e[s]instanceof RegExp?r[s]=e[s]:"object"==typeof e[s]&&null!==t[s]&&"object"==typeof t[s]?r[s]=i(e[s],t[s]):r[s]=e[s]}catch(e){r[s]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},2555(e,t,r){"use strict";r.d(t,{f:()=>s});var n=r(384),i=r(8122);const a={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function s(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}r.d(t,["D",0,e=>(0,i.a)(e,a)])},7699(e,t,r){"use strict";var n=r(860);const i=1e6,a={[n.K7.logging]:!0,[n.K7.genericEvents]:!0,[n.K7.jserrors]:!0,[n.K7.ajax]:!0};r.d(t,["It",0,i,"KC",0,a,"qh",0,"SESSION_ERROR","zd",0,5e5])},9324(e,t,r){"use strict";r.d(t,["xv",0,"1.324.0"])},981(e,t,r){"use strict";r.d(t,["R",0,{AJAX:"AjaxRequest",PA:"PageAction",UA:"UserAction",BP:"BrowserPerformance",WS:"WebSocket",SPV:"SecurityPolicyViolation",JSE:"JavaScriptError",LOG:"Log",PVE:"PageView",PVT:"PageViewTiming",SR:"SessionReplay",ST:"SessionTrace",BI:"BrowserInteraction"}])},6154(e,t,r){"use strict";var n=r(1863);const i="undefined"!=typeof window&&!!window.document,a="undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis.navigator instanceof WorkerNavigator),s=i?window:"undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis),o=Boolean("hidden"===s?.document?.visibilityState),c=""+s?.location,u=/iPad|iPhone|iPod/.test(s.navigator?.userAgent),d=u&&"undefined"==typeof SharedWorker,l=((()=>{const e=s.navigator?.userAgent?.match(/Firefox[/\s](\d+\.\d+)/);Array.isArray(e)&&e.length>=2&&e[1]})(),Date.now()-(0,n.t)());r.d(t,["OF",0,u,"RI",0,i,"WN",0,l,"bv",0,a,"gm",0,s,"m",0,c,"mw",0,o,"sb",0,d,"zk",0,()=>{const e=s?.performance?.getEntriesByType?.("navigation")?.[0];if(e&&e.responseStart>0&&e.responseStart<s.performance.now())return e}])},3241(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(6154);function i(e={}){try{n.gm.dispatchEvent(new CustomEvent("newrelic",{detail:e}))}catch(e){}}},1687(e,t,r){"use strict";r.d(t,{Ak:()=>o,Ze:()=>u,x3:()=>c});var n=r(3241),i=r(3606),a=r(860),s=r(2646);function o(e,t){if(!e)return;const r={staged:!1,priority:a.P3[t]||0};e.runtime.drainRegistry.get(t)||e.runtime.drainRegistry.set(t,r)}function c(e,t){if(!e)return;const r=e.runtime.drainRegistry;r&&(r.get(t)&&r.delete(t),l(e,t,!1),r.size&&d(e))}function u(e,t="feature",r=!1){if(e){if(!e.runtime.drainRegistry.get(t)||r)return l(e,t);e.runtime.drainRegistry.get(t).staged=!0,d(e)}}function d(e){if(!e)return;const t=Array.from(e.runtime.drainRegistry);t.every(([e,t])=>t.staged)&&(t.sort((e,t)=>e[1].priority-t[1].priority),t.forEach(([t])=>{e.runtime.drainRegistry.delete(t),l(e,t)}))}function l(e,t,r=!0){if(!e)return;const a=e.ee,o=i.i.handlers;if(a&&!a.aborted&&a.backlog&&o){if((0,n.W)({type:"lifecycle",name:"drain",feature:t}),r){const e=a.backlog[t],r=o[t];if(r){for(let t=0;e&&t<e.length;++t)f(e[t],r);Object.entries(r).forEach(([e,t])=>{Object.values(t||{}).forEach(t=>{t[0]?.on&&t[0].context()instanceof s.y&&!t[0].listeners(e).includes(t[1])&&t[0].on(e,t[1])})})}}a.isolatedBacklog||delete o[t],a.backlog[t]=null,a.emit("drain-"+t,[])}}function f(e,t){var r=e[1];Object.values(t[r]||{}).forEach(t=>{var r=e[0];if(t[0]===r){var n=t[1],i=e[3],a=e[2];n.apply(i,a)}})}},7836(e,t,r){"use strict";var n=r(384),i=r(8990),a=r(2646),s=r(5607);const o="nr@context:".concat(s.W),c=function e(t,r){var n={},s={},d={},l=!1;try{l=16===r.length&&u.initializedAgents?.[r]?.runtime.isolatedBacklog}catch(e){}var f={on:p,addEventListener:p,removeEventListener:function(e,t){var r=n[e];if(!r)return;for(var i=0;i<r.length;i++)r[i]===t&&r.splice(i,1)},emit:function(e,r,n,i,a){!1!==a&&(a=!0);if(c.aborted&&!i)return;t&&a&&t.emit(e,r,n);var o=g(n);m(e).forEach(e=>{e.apply(o,r)});var u=v()[s[e]];u&&u.push([f,e,r,o]);return o},get:h,listeners:m,context:g,buffer:function(e,t){const r=v();if(t=t||"feature",f.aborted)return;Object.entries(e||{}).forEach(([e,n])=>{s[n]=t,t in r||(r[t]=[])})},abort:function(){f._aborted=!0,Object.keys(f.backlog).forEach(e=>{delete f.backlog[e]})},isBuffering:function(e){return!!v()[s[e]]},debugId:r,backlog:l?{}:t&&"object"==typeof t.backlog?t.backlog:{},isolatedBacklog:l};return Object.defineProperty(f,"aborted",{get:()=>{let e=f._aborted||!1;return e||(t&&(e=t.aborted),e)}}),f;function g(e){return e&&e instanceof a.y?e:e?(0,i.I)(e,o,()=>new a.y(o)):new a.y(o)}function p(e,t){n[e]=m(e).concat(t)}function m(e){return n[e]||[]}function h(t){return d[t]=d[t]||e(f,t)}function v(){return f.backlog}}(void 0,"globalEE"),u=(0,n.Zm)();u.ee||(u.ee=c),r.d(t,["P",0,o,"ee",0,c])},2646(e,t,r){"use strict";r.d(t,{y:()=>n});class n{constructor(e){this.contextId=e}}},9908(e,t,r){"use strict";r.d(t,{d:()=>n,p:()=>i});var n=r(7836).ee.get("handle");function i(e,t,r,i,a){a?(a.buffer([e],i),a.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},3606(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(9908);a.on=s;var i=a.handlers={};function a(e,t,r,a){s(a||n.d,i,e,t,r)}function s(e,t,r,i,a){a||(a="feature"),e||(e=n.d);var s=t[a]=t[a]||{};(s[r]=s[r]||[]).push([e,i])}},3878(e,t,r){"use strict";function n(e,t){return{capture:e,passive:!1,signal:t}}function i(e,t,r=!1,i){window.addEventListener(e,t,n(r,i))}function a(e,t,r=!1,i){document.addEventListener(e,t,n(r,i))}r.d(t,{DD:()=>a,jT:()=>n,sp:()=>i})},5607(e,t,r){"use strict";const n=(0,r(9566).bz)();r.d(t,["W",0,n])},9566(e,t,r){"use strict";r.d(t,{LA:()=>s,bz:()=>a});var n=r(6154);function i(e,t){return e?15&e[t]:16*Math.random()|0}function a(){const e=n.gm?.crypto||n.gm?.msCrypto;let t,r=0;return e&&e.getRandomValues&&(t=e.getRandomValues(new Uint8Array(30))),"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".split("").map(e=>"x"===e?i(t,r++).toString(16):"y"===e?(3&i()|8).toString(16):e).join("")}function s(e){const t=n.gm?.crypto||n.gm?.msCrypto;let r,a=0;t&&t.getRandomValues&&(r=t.getRandomValues(new Uint8Array(e)));const s=[];for(var o=0;o<e;o++)s.push(i(r,a++).toString(16));return s.join("")}},2614(e,t,r){"use strict";r.d(t,["BB",0,18e5,"Wt",0,"NRBA_SESSION::","iL",0,{SAME_TAB:"same-tab",CROSS_TAB:"cross-tab"},"tS",0,{STARTED:"session-started",PAUSE:"session-pause",RESET:"session-reset",RESUME:"session-resume",UPDATE:"session-update"},"wk",0,144e5])},1863(e,t,r){"use strict";function n(){return Math.floor(performance.now())}r.d(t,{t:()=>n})},944(e,t,r){"use strict";r.d(t,{R:()=>i});var n=r(3241);function i(e,t){"function"==typeof console.debug&&(console.debug("New Relic Warning: https://github.com/newrelic/newrelic-browser-agent/blob/main/docs/warning-codes.md#".concat(e),t),(0,n.W)({drained:null,type:"data",name:"warn",feature:"warn",data:{code:e,secondary:t}}))}},8990(e,t,r){"use strict";r.d(t,{I:()=>i});var n=Object.prototype.hasOwnProperty;function i(e,t,r){if(n.call(e,t))return e[t];var i=r();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,t,{value:i,writable:!0,enumerable:!1}),i}catch(e){}return e[t]=i,i}},6389(e,t,r){"use strict";function n(e,t=500,r={}){const n=r?.leading||!1;let i;return(...r)=>{n&&void 0===i&&(e.apply(this,r),i=setTimeout(()=>{i=clearTimeout(i)},t)),n||(clearTimeout(i),i=setTimeout(()=>{e.apply(this,r)},t))}}function i(e){let t=!1;return(...r)=>{t||(t=!0,e.apply(this,r))}}r.d(t,{J:()=>i,s:()=>n})},1910(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(944);const i=new Map;function a(...e){return e.every(e=>{if(i.has(e))return i.get(e);const t="function"==typeof e?e.toString():"",r=t.includes("[native code]"),a=t.includes("nrWrapper");return r||a||(0,n.R)(64,e?.name||t),i.set(e,r),r})}},5289(e,t,r){"use strict";r.d(t,{GG:()=>s,Qr:()=>c,sB:()=>o});var n=r(3878),i=r(6389);function a(){return"undefined"==typeof document||"complete"===document.readyState}function s(e,t){if(a())return e();const r=(0,i.J)(e),s=setInterval(()=>{a()&&(clearInterval(s),r())},500);(0,n.sp)("load",r,t)}function o(e){if(a())return e();(0,n.DD)("DOMContentLoaded",e)}function c(e){if(a())return e();(0,n.sp)("popstate",e)}},384(e,t,r){"use strict";r.d(t,{Zm:()=>c,bQ:()=>d,dV:()=>u,pV:()=>l});var n=r(6154),i=r(1863),a=r(944),s=r(1910);const o={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net"};function c(){return n.gm.NREUM||(n.gm.NREUM={}),void 0===n.gm.newrelic&&(n.gm.newrelic=n.gm.NREUM),n.gm.NREUM}function u(){let e=c();return e.o||(e.o={ST:n.gm.setTimeout,SI:n.gm.setImmediate||n.gm.setInterval,CT:n.gm.clearTimeout,XHR:n.gm.XMLHttpRequest,REQ:n.gm.Request,EV:n.gm.Event,PR:n.gm.Promise,MO:n.gm.MutationObserver,FETCH:n.gm.fetch,WS:n.gm.WebSocket},(0,s.i)(...Object.values(e.o))),e}function d(e,t){let r=c();r.initializedAgents??={},t.initializedAt={ms:(0,i.t)(),date:new Date},r.initializedAgents[e]=t,2===Object.keys(r.initializedAgents).length&&(0,a.R)(69)}function l(){return function(){let e=c();const t=e.info||{};e.info={beacon:o.beacon,errorBeacon:o.errorBeacon,...t}}(),function(){let e=c();const t=e.init||{};e.init={...t}}(),u(),function(){let e=c();const t=e.loader_config||{};e.loader_config={...t}}(),c()}r.d(t,["NT",0,o])},2843(e,t,r){"use strict";r.d(t,{G:()=>a,u:()=>i});var n=r(3878);function i(e,t=!1,r,i){(0,n.DD)("visibilitychange",function(){if(t)return void("hidden"===document.visibilityState&&e());e(document.visibilityState)},r,i)}function a(e,t,r){(0,n.sp)("pagehide",e,t,r)}},9300(e,t,r){"use strict";r(860).K7.ajax;r.d(t,["mo",0,{NONE:"none",FAILURES:"failures",ALL:"all"}])},3969(e,t,r){"use strict";const n=r(860).K7.metrics;r.d(t,["TZ",0,n,"XG",0,"storeEventMetrics","xV",0,"storeSupportabilityMetrics"])},6630(e,t,r){"use strict";const n=r(860).K7.pageViewEvent;r.d(t,["T",0,n])},782(e,t,r){"use strict";const n=r(860).K7.pageViewTiming;r.d(t,["T",0,n])},4234(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(1687);class i{constructor(e,t){this.agentRef=e,this.ee=e?.ee,this.featureName=t,this.blocked=!1}deregisterDrain(){(0,n.x3)(this.agentRef,this.featureName)}}},7767(e,t,r){"use strict";var n=r(6154);r.d(t,["V",0,e=>n.RI&&!0===e?.privacy.cookies_enabled])},8362(e,t,r){"use strict";r.d(t,{d:()=>a});var n=r(9566),i=r(1741);class a extends i.W{agentIdentifier=(0,n.LA)(16)}},1741(e,t,r){"use strict";r.d(t,{W:()=>a});var n=r(944),i=r(4261);class a{#e(e,...t){if(this[e]!==a.prototype[e])return this[e](...t);(0,n.R)(35,e)}addPageAction(e,t){return this.#e(i.hG,e,t)}register(e){return this.#e(i.eY,e)}recordCustomEvent(e,t){return this.#e(i.fF,e,t)}setPageViewName(e,t){return this.#e(i.Fw,e,t)}setCustomAttribute(e,t,r){return this.#e(i.cD,e,t,r)}noticeError(e,t){return this.#e(i.o5,e,t)}setUserId(e,t=!1){return this.#e(i.Dl,e,t)}setApplicationVersion(e){return this.#e(i.nb,e)}setErrorHandler(e){return this.#e(i.bt,e)}addRelease(e,t){return this.#e(i.k6,e,t)}log(e,t){return this.#e("log",e,t)}start(){return this.#e("start")}finished(e){return this.#e(i.BL,e)}recordReplay(){return this.#e(i.CH)}pauseReplay(){return this.#e(i.Tb)}addToTrace(e){return this.#e(i.U2,e)}setCurrentRouteName(e){return this.#e(i.PA,e)}interaction(e){return this.#e(i.dT,e)}wrapLogger(e,t,r){return this.#e(i.Wb,e,t,r)}measure(e,t){return this.#e(i.V1,e,t)}consent(e){return this.#e(i.Pv,e)}}},4261(e,t,r){"use strict";r.d(t,["BL",0,"finished","CH",0,"recordReplay","Dl",0,"setUserId","Fw",0,"setPageViewName","PA",0,"setCurrentRouteName","Pv",0,"consent","Tb",0,"pauseReplay","U2",0,"addToTrace","V1",0,"measure","Wb",0,"wrapLogger","bt",0,"setErrorHandler","cD",0,"setCustomAttribute","dT",0,"interaction","eY",0,"register","fF",0,"recordCustomEvent","hG",0,"addPageAction","k6",0,"addRelease","nb",0,"setApplicationVersion","o5",0,"noticeError"])},1738(e,t,r){"use strict";r.d(t,{U:()=>l,Y:()=>d});var n=r(3241),i=r(9908),a=r(1863),s=r(944),o=r(3969),c=r(8362),u=r(860);function d(e,t,r,a){const d=a||r;!d||d[e]&&d[e]!==c.d.prototype[e]||(d[e]=function(){(0,i.p)(o.xV,["API/"+e+"/called"],void 0,u.K7.metrics,r.ee),(0,n.W)({drained:!!r.runtime?.activatedFeatures,type:"data",name:"api",feature:"api-"+e,data:{}});try{return t.apply(this,arguments)}catch(e){(0,s.R)(23,e)}})}function l(e,t,r,n,s){const o=e.info;null===r?delete o.jsAttributes[t]:o.jsAttributes[t]=r,(s||null===r)&&(0,i.p)("api-"+n,[(0,a.t)(),t,r],void 0,"session",e.ee)}},8374(e,t,r){r.nc=(()=>{try{return document?.currentScript?.nonce}catch(e){}return""})()},860(e,t,r){"use strict";const n="events",i="jserrors",a="browser/blobs",s="browser/logs",o={ajax:"ajax",genericEvents:"generic_events",jserrors:i,logging:"logging",metrics:"metrics",pageAction:"page_action",pageViewEvent:"page_view_event",pageViewTiming:"page_view_timing",sessionReplay:"session_replay",sessionTrace:"session_trace",softNav:"soft_navigations"},c={[o.pageViewEvent]:1,[o.pageViewTiming]:2,[o.metrics]:3,[o.jserrors]:4,[o.softNav]:5,[o.ajax]:6,[o.sessionTrace]:7,[o.sessionReplay]:8,[o.logging]:9,[o.genericEvents]:10},u={[o.pageViewEvent]:"rum",[o.pageViewTiming]:n,[o.ajax]:n,[o.softNav]:n,[o.metrics]:i,[o.jserrors]:i,[o.sessionTrace]:a,[o.sessionReplay]:a,[o.logging]:s,[o.genericEvents]:"ins"};r.d(t,["$J",0,u,"K7",0,o,"P3",0,c,"XX",0,i,"Yy",0,s,"df",0,a,"hg",0,"connect"])}};const t={};function r(n){const i=t[n];if(void 0!==i)return i.exports;const a=t[n]={exports:{}};return e[n](a,a.exports,r),a.exports}r.m=e,r.d=(e,t)=>{if(Array.isArray(t))for(var n=0;n<t.length;){var i=t[n++],a=t[n++];r.o(e,i)?0===a&&n++:0===a?Object.defineProperty(e,i,{enumerable:!0,value:t[n++]}):Object.defineProperty(e,i,{enumerable:!0,get:a})}else for(var i in t)r.o(t,i)&&!r.o(e,i)&&Object.defineProperty(e,i,{enumerable:!0,get:t[i]})},r.f={},r.e=e=>Promise.all(Object.keys(r.f).reduce((t,n)=>(r.f[n](e,t),t),[])),r.u=e=>"nr-rum-1.324.0.min.js",r.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),(()=>{const e={},t="NRBA-1.324.0.PROD:";r.l=(n,i,a,s)=>{if(e[n])return void e[n].push(i);let o,c;if(void 0!==a){const e=document.getElementsByTagName("script");for(var u=0;u<e.length;u++){const r=e[u];if(r.getAttribute("src")==n||r.getAttribute("data-webpack")==t+a){o=r;break}}}if(!o){c=!0;var d={296:"sha512-Pjy0Jxmo6oAG6oGKLKrf8x8xyaSM1NuL7vLGv9xRLEw0hrpERDruLI5RxlCHNy0NpMyEPWhlC34zujXIR3qJPQ=="};o=document.createElement("script"),o.charset="utf-8",r.nc&&o.setAttribute("nonce",r.nc),o.setAttribute("data-webpack",t+a),o.src=n,0!==o.src.indexOf(window.location.origin+"/")&&(o.crossOrigin="anonymous"),d[s]&&(o.integrity=d[s])}e[n]=[i];const l=(t,r)=>{o.onerror=o.onload=null,clearTimeout(f);const i=e[n];if(delete e[n],o.parentNode?.removeChild(o),i?.forEach(e=>e(r)),t)return t(r)},f=setTimeout(l.bind(null,void 0,{type:"timeout",target:o}),12e4);o.onerror=l.bind(null,o.onerror),o.onload=l.bind(null,o.onload),c&&document.head.appendChild(o)}})(),r.r=e=>{Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},r.p="https://js-agent.newrelic.com/",(()=>{const e={374:0,840:0};r.f.j=(t,n)=>{let i=r.o(e,t)?e[t]:void 0;if(0!==i)if(i)n.push(i[2]);else{const a=new Promise((r,n)=>i=e[t]=[r,n]);n.push(i[2]=a);const s=r.p+r.u(t),o=new Error,c=n=>{if(r.o(e,t)&&(i=e[t],0!==i&&(e[t]=void 0),i)){const e=n&&("load"===n.type?"missing":n.type),r=n&&n.target&&n.target.src;o.message="Loading chunk "+t+" failed: ("+e+": "+r+")",o.name="ChunkLoadError",o.type=e,o.request=r,i[1](o)}};r.l(s,c,"chunk-"+t,t)}};const t=(t,n)=>{let[i,a,s]=n;var o,c,u=0;if(i.some(t=>0!==e[t])){for(o in a)r.o(a,o)&&(r.m[o]=a[o]);if(s)s(r)}for(t&&t(n);u<i.length;u++)c=i[u],r.o(e,c)&&e[c]&&e[c][0](),e[c]=0},n=self["webpackChunk:NRBA-1.324.0.PROD"]=self["webpackChunk:NRBA-1.324.0.PROD"]||[];n.forEach(t.bind(null,0)),n.push=t.bind(null,n.push.bind(n))})(),(()=>{"use strict";r(8374);var e=r(8362),t=r(860);const n=Object.values(t.K7);var i=r(384),a=r(1741);var s=r(2555),o=r(981);t.K7.genericEvents,o.R.PA,o.R.UA,o.R.BP;const c={RESOURCES:"experimental.resources",REGISTER:"register"};var u=r(9300);const d=e=>{if(!e||"string"!=typeof e)return!1;try{document.createDocumentFragment().querySelector(e)}catch{return!1}return!0};var l=r(2614),f=r(944),g=r(8122);const p="[data-nr-mask]",m=e=>(0,g.a)(e,(()=>{const e={feature_flags:[],experimental:{register:!1,resources:!1,iframe_bridge:!1,iframe_domains:[]},mask_selector:"*",block_selector:"[data-nr-block]",mask_input_options:{color:!1,date:!1,"datetime-local":!1,email:!1,month:!1,number:!1,range:!1,search:!1,tel:!1,text:!1,time:!1,url:!1,week:!1,textarea:!1,select:!1,password:!0}};return{ajax:{deny_list:void 0,block_internal:!0,enabled:!0,autoStart:!0,capture_payloads:u.mo.NONE},api:{register:{get enabled(){return e.feature_flags.includes(c.REGISTER)||e.experimental.register},set enabled(t){e.experimental.register=t},duplicate_data_to_container:!1,get allow_iframe_bridge(){return e.feature_flags.includes(c.IFRAME_BRIDGE)||e.experimental.iframe_bridge},set allow_iframe_bridge(t){e.experimental.iframe_bridge=t},get iframe_domains(){return e.experimental.iframe_domains},set iframe_domains(t){Array.isArray(t)?e.experimental.iframe_domains=t:(0,f.R)(1,t)}}},browser_consent_mode:{enabled:!1},distributed_tracing:{enabled:void 0,exclude_newrelic_header:void 0,cors_use_newrelic_header:void 0,cors_use_tracecontext_headers:void 0,allowed_origins:void 0},get feature_flags(){return e.feature_flags},set feature_flags(t){e.feature_flags=t},generic_events:{enabled:!0,autoStart:!0},harvest:{interval:30},jserrors:{enabled:!0,autoStart:!0},logging:{enabled:!0,autoStart:!0},metrics:{enabled:!0,autoStart:!0},obfuscate:void 0,page_action:{enabled:!0},page_view_event:{enabled:!0,autoStart:!0},page_view_timing:{enabled:!0,autoStart:!0},performance:{capture_marks:!1,capture_measures:!1,capture_detail:!0,resources:{get enabled(){return e.feature_flags.includes(c.RESOURCES)||e.experimental.resources},set enabled(t){e.experimental.resources=t},asset_types:[],first_party_domains:[],ignore_newrelic:!0}},privacy:{cookies_enabled:!0},proxy:{assets:void 0,beacon:void 0},session:{expiresMs:l.wk,inactiveMs:l.BB},session_replay:{autoStart:!0,enabled:!1,preload:!1,sampling_rate:10,error_sampling_rate:100,collect_fonts:!1,inline_images:!1,fix_stylesheets:!0,mask_all_inputs:!0,get mask_text_selector(){return e.mask_selector},set mask_text_selector(t){d(t)?e.mask_selector="".concat(t,",").concat(p):""===t||null===t?e.mask_selector=p:(0,f.R)(5,t)},get block_class(){return"nr-block"},get ignore_class(){return"nr-ignore"},get mask_text_class(){return"nr-mask"},get block_selector(){return e.block_selector},set block_selector(t){d(t)?e.block_selector+=",".concat(t):""!==t&&(0,f.R)(6,t)},get mask_input_options(){return e.mask_input_options},set mask_input_options(t){t&&"object"==typeof t?e.mask_input_options={...t,password:!0}:(0,f.R)(7,t)}},session_trace:{enabled:!0,autoStart:!0},soft_navigations:{enabled:!0,autoStart:!0},ssl:void 0,user_actions:{enabled:!0,elementAttributes:["id","className","tagName","type"]},web_sockets:{enabled:!1}}})());var h=r(6154),v=r(9324);let b=0;const y={buildEnv:"PROD",distMethod:"CDN",version:v.xv,originTime:h.WN},_={consented:!1},w={activatedFeatures:void 0,appMetadata:{},configured:!1,get consented(){return this.session?.state?.consent||_.consented},set consented(e){_.consented=e},customTransaction:void 0,denyList:[],disabled:!1,drainRegistry:new Map,connector:void 0,harvester:void 0,v2Target:void 0,isolatedBacklog:!1,isRecording:!1,loaderType:void 0,maxBytes:3e4,obfuscator:void 0,onerror:void 0,ptid:void 0,releaseIds:{},session:void 0,timeKeeper:void 0,registeredEntities:[],jsAttributesMetadata:{bytes:0},get harvestCount(){return++b},listeningForIframeMessages:!1},R="BA";var A=r(7836),x=r(3241);const E={accountID:void 0,trustKey:void 0,agentID:void 0,licenseKey:void 0,applicationID:void 0,xpid:void 0};var S=r(9908);const k="newrelic-iframe-";function T(e,t={},n,o){let{init:c,info:u,loader_config:d,runtime:l={},exposed:f=!0}=t;if(!u){const e=(0,i.pV)();c=e.init,u=e.info,d=e.loader_config}var p;e.init=m(c||{}),e.loader_config=(p=d||{},(0,g.a)(p,E)),u.jsAttributes??={},h.bv&&(u.jsAttributes.isWorker=!0),e.info=(0,s.D)(u);const v=e.init;e.runtime??=(e=>{const t=(0,g.a)(e,w),r=Object.keys(y).reduce((e,t)=>(e[t]={value:y[t],writable:!1,configurable:!0,enumerable:!0},e),{});return Object.defineProperties(t,r)})(l),e.runtime.v2Target??={type:R,instance:e.agentIdentifier,get id(){return e.runtime.appMetadata?.agents?.[0]?.entityGuid},get attributes(){return{"entity.guid":this.id,appId:e.info.applicationID}}},v.proxy.assets&&(e=>{const t=e.startsWith("http");e+="/",r.p=t?e:"https://"+e})(v.proxy.assets),e.runtime.configured||(Object.defineProperty(e,"beacons",{get:()=>[e.info.beacon,e.info.errorBeacon,e.init.proxy.assets,e.init.proxy.beacon].filter(Boolean)}),Object.defineProperty(e.runtime,"denyList",{get:()=>[...e.init.ajax.deny_list||[],...e.init.ajax.block_internal?e.beacons:[]]}),e.runtime.ptid=e.agentIdentifier,function(e){const t=(0,i.pV)();Object.getOwnPropertyNames(a.W.prototype).forEach(r=>{const n=a.W.prototype[r];if("function"!=typeof n||"constructor"===n)return;let i=t[r];e[r]&&!1!==e.exposed&&"micro-agent"!==e.runtime?.loaderType&&(t[r]=(...t)=>{const n=e[r](...t);return i?i(...t):n})})}(e),e.runtime.loaderType=n,e.ee=A.ee.get(e.agentIdentifier),e.exposed=f,(0,x.W)({drained:!!e.runtime.activatedFeatures,type:"lifecycle",name:"initialize",feature:void 0,data:e.config}),e.init.api.register.allow_iframe_bridge&&h.gm.addEventListener("message",t=>{"string"==typeof t.data?.type&&t.data.type.startsWith(k)&&(0,S.p)("iframe-message",[t],void 0,"IFRAME",e.ee)}),e.runtime.configured=!0)}var j=r(1863),P=r(4261),N=r(1738);var O=r(1687),M=r(4234),I=r(5289),D=r(7767);function V(e){return!!(0,i.dV)().o.MO&&(0,D.V)(e)&&!0===e?.session_trace.enabled}var W=r(6389),B=r(7699);const C=new WeakSet,K=new WeakMap;class U extends M.W{constructor(e,t){super(e,t),this.abortHandler=void 0,this.featAggregate=void 0,this.loadedSuccessfully=void 0,this.onAggregateImported=new Promise(e=>{this.loadedSuccessfully=e}),this.deferred=Promise.resolve(),!1===e.init[this.featureName].autoStart?this.deferred=new Promise((t,r)=>{this.ee.on("manual-start-all",(0,W.J)(()=>{(0,O.Ak)(e,this.featureName),t()}))}):(0,O.Ak)(e,t)}importAggregator(e,t,n={}){if(this.featAggregate)return;const i=async()=>{if(await this.deferred,this.#t(e),!(0,s.f)(e.info))return(0,f.R)(43),e.ee.abort(),void this.loadedSuccessfully(!1);try{await async function(e,t,n){if(K.has(e))return K.get(e);const i=(async()=>{if((0,D.V)(e.init))try{const{setupAgentSession:t}=await r.e(296).then(r.bind(r,1768));t(e)}catch(e){(0,f.R)(20,e),t.emit("internal-error",[e]),(0,S.p)(B.qh,[e],void 0,n,t)}if(e.init.api.register.allow_iframe_bridge)try{const{setupIframeMFEMessageListener:t}=await Promise.resolve().then(function(){const e=new Error("Cannot find module '../../loaders/configure/iframe-message-handler'");throw e.code="MODULE_NOT_FOUND",e});t(e)}catch(e){(0,f.R)(23,e)}const[{Connector:i},{Harvester:a}]=await Promise.all([r.e(296).then(r.bind(r,6589)),r.e(296).then(r.bind(r,5237))]);e.runtime.connector=new i(e),e.runtime.harvester=new a(e);const s=Object.values(e.features).filter(t=>e.runtime.drainRegistry.has(t.featureName));Promise.all(s.map(e=>e.onAggregateImported)).then(()=>e.runtime.harvester.startTimer())})();K.set(e,i),await i}(e,this.ee,this.featureName)}catch(e){return(0,f.R)(79,e),this.ee.abort(),void this.loadedSuccessfully(!1)}try{if(!this.#r(this.featureName,e.runtime.session,e.init))return this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName),void this.loadedSuccessfully(!1);const{Aggregate:r}=await t();this.featAggregate=new r(e,n),e.runtime.harvester.initializedAggregates.push(this.featAggregate),this.loadedSuccessfully(!0)}catch(e){(0,f.R)(34,e),this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName,!0),this.loadedSuccessfully(!1)}};h.RI?(0,I.GG)(()=>i(),!0):i()}#r(e,r,n){if(this.blocked)return!1;switch(e){case t.K7.sessionReplay:return V(n)&&!!r;case t.K7.sessionTrace:return!!r;default:return!0}}#t(e){if(!C.has(e)&&(C.add(e),!(0,s.f)(e.info))){const t=(0,i.pV)();let r={...t.info?.jsAttributes};try{r={...r,...e.info?.jsAttributes}}catch(e){}T(e,{...t,info:{...t.info,jsAttributes:r},runtime:e.runtime},e.runtime.loaderType)}}}var L=r(6630);class F extends U{static featureName=L.T;constructor(e){var t;super(e,L.T),this.setupInspectionEvents(),t=e,(0,N.Y)(P.Fw,function(e,r){"string"==typeof e&&("/"!==e.charAt(0)&&(e="/"+e),t.runtime.customTransaction=(r||"http://custom.transaction")+e,(0,S.p)("api-"+P.Fw,[(0,j.t)()],void 0,void 0,t.ee))},t),this.importAggregator(e,()=>e.init.feature_flags.includes("rum_v2")?r.e(296).then(r.bind(r,908)):r.e(296).then(r.bind(r,7927)))}setupInspectionEvents(){const e=(e,t)=>{e&&(0,x.W)({timeStamp:e.timeStamp,loaded:"complete"===e.target.readyState,type:"window",name:t,data:e.target.location+""})};(0,I.sB)(t=>{e(t,"DOMContentLoaded")}),(0,I.GG)(t=>{e(t,"load")}),(0,I.Qr)(t=>{e(t,"navigate")}),this.ee.on(l.tS.UPDATE,(e,t)=>{(0,x.W)({type:"lifecycle",name:"session",data:t})})}}class G extends e.d{constructor(e){var t;(super(),h.gm)?(this.features={},(0,i.bQ)(this.agentIdentifier,this),this.desiredFeatures=new Set(e.features||[]),this.desiredFeatures.add(F),T(this,e,e.loaderType||"agent"),t=this,(0,N.Y)(P.cD,function(e,r,n=!1){if("string"==typeof e){if(["string","number","boolean"].includes(typeof r)||null===r)return(0,N.U)(t,e,r,P.cD,n);(0,f.R)(40,typeof r)}else(0,f.R)(39,typeof e)},t),function(e){(0,N.Y)(P.Dl,function(t,r=!1){if("string"!=typeof t&&null!==t)return void(0,f.R)(41,typeof t);const n=e.info.jsAttributes["enduser.id"];r&&null!=n&&n!==t?(0,S.p)("api-setUserIdAndResetSession",[t],void 0,"session",e.ee):(0,N.U)(e,"enduser.id",t,P.Dl,!0)},e)}(this),function(e){(0,N.Y)(P.nb,function(t){if("string"==typeof t||null===t)return(0,N.U)(e,"application.version",t,P.nb,!1);(0,f.R)(42,typeof t)},e)}(this),function(e){(0,N.Y)("start",function(){e.ee.emit("manual-start-all")},e)}(this),function(e){(0,N.Y)(P.Pv,function(t=!0){if("boolean"==typeof t){if((0,S.p)("api-"+P.Pv,[t],void 0,"session",e.ee),e.runtime.consented=t,t){const t=e.features.page_view_event;t.onAggregateImported.then(e=>{const r=t.featAggregate;e&&!r.sentRum&&r.sendRum?.()})}}else(0,f.R)(65,typeof t)},e)}(this),this.run()):(0,f.R)(21)}get config(){return{info:this.info,init:this.init,loader_config:this.loader_config,runtime:this.runtime}}get api(){return this}run(){try{const e=function(e){const t={};return n.forEach(r=>{t[r]=!!e[r]?.enabled}),t}(this.init),r=[...this.desiredFeatures],i=this.init.feature_flags.includes("rum_v2");r.sort((e,r)=>t.P3[e.featureName]-t.P3[r.featureName]),r.forEach(r=>{if(!e[r.featureName]&&(i||r.featureName!==t.K7.pageViewEvent))return;const n=function(e){switch(e){case t.K7.ajax:return[t.K7.jserrors];case t.K7.sessionTrace:return[t.K7.ajax,t.K7.pageViewEvent];case t.K7.sessionReplay:return[t.K7.sessionTrace];case t.K7.pageViewTiming:return[t.K7.pageViewEvent];default:return[]}}(r.featureName).filter(e=>!(e in this.features));n.length>0&&(0,f.R)(36,{targetFeature:r.featureName,missingDependencies:n}),this.features[r.featureName]=new r(this)})}catch(e){(0,f.R)(22,e);for(const e in this.features)this.features[e].abortHandler?.();const t=(0,i.Zm)();delete t.initializedAgents[this.agentIdentifier]?.features,delete this.sharedAggregator;return t.ee.get(this.agentIdentifier).abort(),!1}}}var H=r(2843),z=r(782);class Y extends U{static featureName=z.T;constructor(e){super(e,z.T),h.RI&&((0,H.u)(()=>(0,S.p)("docHidden",[(0,j.t)()],void 0,z.T,this.ee),!0),(0,H.G)(()=>(0,S.p)("winPagehide",[(0,j.t)()],void 0,z.T,this.ee)),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9981))))}}var Z=r(3969);class q extends U{static featureName=Z.TZ;constructor(e){super(e,Z.TZ),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9623)))}}new G({features:[F,Y,q],loaderType:"lite"})})()})();</script><meta name="keywords" /><meta name="description" /><meta name="robots" content="index, follow" /><meta name="rating" content="GENERAL" /><meta name="resource-type" content="document" /><meta name="distribution" content="GLOBAL" /><meta name="classification" content="Legislative Federal Government" /><meta name="author" content="Office of the Clerk, U.S. House of Representatives" /><meta name="govType" content="federal" /><meta name="revisit-after" content="15 Days" /><meta name="resource-type" content="document" /><meta name="doc-class" content="Completed" /><title>
+	Various Measures | Committee Repository | U.S. House of Representatives
+</title><link href="../Resources/Styles/bootstrap.min.css" rel="stylesheet" type="text/css" /><link href="../Resources/Styles/Default.css" rel="stylesheet" type="text/css" /><link href="../Resources/Styles/Print.css" rel="Stylesheet" type="text/css" media="print" />
+    <script src="../Resources/Scripts/jquery-1.10.1.min.js" type="text/javascript"></script>
+    <script src="../Resources/Scripts/bootstrap.min.js" type="text/javascript"></script>
+    
+</head>
+<body>
+    <form method="post" action="./ByEvent.aspx?EventID=119191" id="Form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['Form1'];
+if (!theForm) {
+    theForm = document.Form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/Committee/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZA2gTqMTViq8eSd_CBHYWufoBIe4cVkliO-mO5LmpAtGN4jhMf57qMHrt1A3oENKHQ2&amp;t=639190689332169432" type="text/javascript"></script>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="E70C8E28" />
+	<input type="hidden" name="__SCROLLPOSITIONX" id="__SCROLLPOSITIONX" value="0" />
+	<input type="hidden" name="__SCROLLPOSITIONY" id="__SCROLLPOSITIONY" value="0" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__PREVIOUSPAGE" id="__PREVIOUSPAGE" value="DWK8aM3xp8rRFO0xkNo7P4Z5wVSy1uv3OI-lb23niPctQS7zGdFloF3y5ESBTPSw6jkBDTx_48w9p8IKhct8OCoIkBUVe8VWzM3IND5ocNrvaE3P8rkkQL0u3I7e_2O90" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="NmogEi3oLjnDK9wil7Tw/v8boUOxhdsS3wNuvXOVUo5MpFM8qFxFy50FWd6f/D6I0BIrXS+S30on9F6vTgPvHmteoJObNNg66Or+suTfSwWypJdSjkW3nU/IdeVSCDGZtAI75VU8/FDGhfHgElR53jao7+9CaSlyDyNrd72ckahEwau7KF8L38uvdaaD7gs4bCO7n4deY+9TYiOxb/SDXClG4AyELllhLDUh289z4D4=" />
+</div>
+    <div id='container-outer' class='bg'>
+    <div id="container-inner">
+        <div id="header">
+            <div class="header-top">
+                <div class="header-text">
+                    <ul class="navigation-h">
+                        <li><a href="http://docs.house.gov/floor/" title="Bills this Week" target="_blank"
+                            accesskey="3">Bills this Week</a></li>
+                        <li><a href="http://clerk.house.gov/" title="Office of the Clerk" target="_blank"
+                            accesskey="2">Office of the Clerk</a></li>
+                        <li><a href="http://majorityleader.gov/" title="Majority Leader" target="_blank"
+                            accesskey="4">Majority Leader</a></li>
+                        <li><a href="http://rules.house.gov/" title="Committee on Rules" target="_blank"
+                            accesskey="5">Committee on Rules</a></li>
+                        <li><a href="http://house.gov/" title="U.S. House of Representatives" target="_blank"
+                            accesskey="1">U.S. House of Representatives</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="header-primary">
+                <a id="LinkButtonLogo" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$LinkButtonLogo&quot;, &quot;&quot;, false, &quot;&quot;, &quot;../Default.aspx&quot;, false, true))"><img id="ImageLogo" title="Committee Repository Logo" src="../Resources/Images/Layout/logo.png" alt="Committee Repository Logo" /></a>
+            </div>
+        </div>
+        <div id="navigation">
+            <ul class="navigation">
+                <li>
+                    <a id="LinkButtonHome" accesskey="h" title="Home" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$LinkButtonHome&quot;, &quot;&quot;, false, &quot;&quot;, &quot;../Default.aspx&quot;, false, true))">Calendar</a></li>
+                <li>
+                    <a id="LinkButtonCommittees" accesskey="c" title="Committees" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$LinkButtonCommittees&quot;, &quot;&quot;, false, &quot;&quot;, &quot;../Committees.aspx&quot;, false, true))">Committees</a></li>
+                <li>
+                    <a id="LinkButtonSearch" accesskey="s" title="Search" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$LinkButtonSearch&quot;, &quot;&quot;, false, &quot;&quot;, &quot;../Search/Home.aspx&quot;, false, true))">Document Search</a></li>
+            </ul>
+        </div>
+        <div id="body">
+            
+            <h2>
+                
+            </h2>
+            <noscript>
+                <div class="alert alert-block">
+                    <b>JavaScript not detected</b>: JavaScript is required to run this site. Please
+                    enable JavaScript in your browser's settings.
+                </div>
+            </noscript>
+            
+    <div id="DivMeetingContent">
+        <style xmlns:dt="http://xsltsl.org/date-time">
+      /* preview styles */
+      div#previewPanel
+      {
+      margin: 10px;
+      font-family: Arial, "Helvetica Neue" , Helvetica, sans-serif;
+      color: #000;
+      font-size: 14px;
+      width: 800px;
+      }
+
+      div#previewPanel h1
+      {
+      font-size: 1.75em;
+      line-height: normal !important;
+      font-weight: bold;
+      border: none;
+      margin: 0px;
+      font-family: Arial, "Helvetica Neue" , Helvetica, sans-serif;
+      color: #000;
+      }
+
+      div#previewPanel h1 blockquote
+      {
+      margin: 5px 0px;
+      padding-left: 15px;
+      border-left: 5px solid #CCC;
+      }
+
+      div#previewPanel h1 blockquote p
+      {
+      margin: 0px;
+      }
+
+      div#previewPanel h2
+      {
+      clear: both;
+      margin: 0 0 5px 0;
+      font-family: Arial, "Helvetica Neue" , Helvetica, sans-serif;
+      color: #000;
+      font-weight: bold;
+      }
+
+      div#previewPanel p
+      {
+      margin: 0px;
+      padding: 0px;
+      }
+
+      div#previewPanel div.witnessPanel
+      {
+      margin-bottom: 15px;
+      }
+
+      div#previewPanel ul
+      {
+      list-style: none;
+      margin: 5px 0px 0px 25px !important;
+      padding: 0px;
+      }
+
+      div#previewPanel a
+      {
+      color: #3457BF;
+      text-decoration: none;
+      }
+
+      div#previewPanel a:hover
+      {
+      text-decoration: underline;
+      }
+
+      div#previewPanel div.divider
+      {
+      border-top: 1px dashed #CCC;
+      padding-top: 15px;
+      margin-top: 15px;
+      clear: both;
+      }
+
+      div#previewPanel .text-small
+      {
+      font-size: 0.85em;
+      }
+
+      div#previewPanel .text-tiny
+      {
+      font-size: 0.75em;
+      }
+
+      div#previewPanel li
+      {
+      margin: 0px 0 3px 0;
+      }
+
+      div#previewPanel p.lastUpdated
+      {
+      font-size: 0.75em;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed #CCC;
+      }
+
+      div#previewPanel div.meeting-date
+      {
+      padding: 5px 15px 5px 0;
+      width: 450px;
+      float: left;
+      border-right: 1px solid #CCC;
+      margin-right: 15px;
+      clear: left;
+      }
+
+      div#previewPanel div.meeting-date p.meetingTime
+      {
+      margin: 0px 0px 3px 0px;
+      }
+
+      div#previewPanel strong.status-alert
+      {
+      padding-top: 5px;
+      display: block;
+      font-style: italic;
+      font-weight: normal;
+      color: #BF3434;
+      }
+
+      div#previewPanel blockquote.location
+      {
+      width: 314px;
+      float: left;
+      clear: right;
+      margin: 0px;
+      padding: 5px 0 5px 0;
+      }
+
+      div#previewPanel strong.notes
+      {
+      clear: both;
+      float: left;
+      width: 100%;
+      display: block;
+      font-weight: normal;
+      margin: 0 0 15px 0;
+      }
+      div#previewPanel strong.newFlags, div#previewPanel strong.updateFlags
+      {
+      padding: 1px 3px;
+      margin:  0;
+      display: block;
+      width: 50%;
+      }
+      div#previewPanel strong.newFlags
+      {
+      color: #4A9152;
+      background-color: #F0F5F0;
+      font-weight: bold;
+      }
+      div#previewPanel strong.updateFlags
+      {
+      color: #D18C0A;
+      font-weight: bold;
+      background-color: #FAEBCF;
+      }
+      h3.witPanelHeader
+      {
+      font-size: 0.85em;
+      font-weight: bold;
+      font-family: Arial;
+      color: #426294;
+      font-style: italic;
+      display: block;
+      background-color: #F0F5F0;
+      width: 25%;
+      }
+    </style>
+<div id="previewPanel" xmlns:dt="http://xsltsl.org/date-time">
+  <div class="well">
+    <h1>
+                Markup of
+               Various Measures<small class="text-tiny"><blockquote>
+          <p>Committee on Foreign Affairs<br></p>
+        </blockquote></small></h1>
+  </div>
+  <div class="divider"></div>
+  <div class="meeting-date">
+    <p class="meetingTime">
+    Wednesday, April 22, 2026 (10:00 AM - 4:00 PM)</p>
+  </div>
+  <blockquote class="location"><strong>2172 RHOB</strong><br> Washington, D.C. </blockquote>
+  <div style="clear: both; width: 100%;"></div>
+  <div class="divider"></div>
+  <div style="clear: both; width: 100%;"></div>
+  <h2>Text of Legislation</h2>
+  <ul class="unstyled">
+    <li>H.R. 5853, To amend the Export Control Reform Act of 2018 to increase the civil penalties that may be imposed under such Act.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1195853ih.pdf">PDF</a>]
+    </li>
+    <li>H.R. 8202, To amend the Export Control Reform Act of 2018 to provide for a ten-year statute of limitations for export control violations.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198202ih.pdf">PDF</a>]
+    </li>
+    <li>H.R. 8170, To provide for export restrictions on certain semiconductor manufacturing equipment and components therefor, and for other purposes.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ih.pdf">PDF</a>]
+    </li>
+    <li>H.R. 7962, To amend the Export Control Reform Act of 2018 relating to the review of the interagency dispute resolution process.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1197962ih.pdf">PDF</a>]
+    </li>
+    <li>H.R. 6058, To provide for multilateral semiconductor technology supply chain coordination, and for other purposes.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1196058ih.pdf">PDF</a>]
+    </li>
+    <li>H.R. 7003, To authorize the Under Secretary of Commerce for Industry and Security to appoint certain personnel in order to attract highly qualified experts, and for other purposes.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1197003ih.pdf">PDF</a>]
+    </li>
+    <li>H.R. 6322, To amend the Export Control Reform Act of 2018 to establish a whistleblower incentive program and provide protections to whistleblowers.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1196322ih.pdf">PDF</a>]
+    </li>
+    <li>H.R. 8169, To amend the Export Control Reform Act of 2018 to provide for expedited consideration of proposals for additions to, removals from, or other modifications with respect to entities on the Entity List, and for other purposes.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198169ih.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/16/2026 at 05:09 PM</strong></li>
+    <li>H.R. 6624, To restrict the export to foreign entities of concern of United States intellectual property and sensitive information related to synthetic biology, and for other purposes.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1196624ih.pdf">PDF</a>]
+    </li>
+    <li>H.R. 6996, To facilitate the export of United States artificial intelligence systems, computing hardware, and standards globally.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1196996ih.pdf">PDF</a>]
+    </li>
+    <li>H.R. 8284, To enhance the administration of export control licenses under the Export Control Reform Act of 2018, and other purposes.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198284ih-U1.pdf">PDF</a>]
+    </li>
+    <li>H.R. 8036, To amend the Export Control Reform Act of 2018 to permit the Secretary of State, Defense, or Energy to submit proposed rules to the Export Administration Review Board, to require the Secretary of State to evaluate the military civil fusion strategy of the People’s Republic of China, and for other purposes.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198036ih.pdf">PDF</a>]
+    </li>
+    <li>H.R. 6331, To modify certain definitions under the Export Control Reform Act of 2018.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1196331ih.pdf">PDF</a>]
+    </li>
+    <li>H.R. 8289, To amend the Export Control Reform Act of 2018 to ensure expeditious processing of license applications, and for other purposes.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198289ih-U1.pdf">PDF</a>]
+    </li>
+    <li>H.R. 4920, To require modernization of information technology systems and applications of the Bureau of Industry and Security of the Department of Commerce.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1194920ih.pdf">PDF</a>]
+    </li>
+    <li>H.R. 8288, To amend the Export Control Reform Act of 2018 to provide assistance for compliance with that Act.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198288ih-U1.pdf">PDF</a>]
+    </li>
+    <li>H.R. 4505, To strengthen enforcement of United States export controls by increasing the number of export control officers of the Bureau of Industry and Security of the Department of Commerce who are stationed in foreign regions.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1194505ih.pdf">PDF</a>]
+    </li>
+    <li>H.R. 8287, To require the Assistant Secretary of State for Intelligence and Research to submit a comprehensive report on the impact and effectiveness of United States semiconductor export controls on the People’s Republic of China, and for other purposes.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198287ih-U1.pdf">PDF</a>]
+    </li>
+    <li>H.R. 8285, To amend the Export Control Reform Act of 2018 to require a competitive market review of applications for a license to export, reexport, or transfer in-country certain technology, and for other purposes.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198285ih-U2.pdf">PDF</a>]
+    </li>
+    <li>Baird Amendment in the Nature of a Substitute  to H.R. 8036
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198036ANSih.pdf">PDF</a>]
+    </li>
+    <li>Davidson Amendment in the Nature of a Substitute #124 to H.R. 6624
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1196624ANSih.pdf">PDF</a>]
+    </li>
+    <li>Mast Amendment in the Nature of a Substitute  to H.R. 8169
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198169ANSih-U1.pdf">PDF</a>]
+    </li>
+    <li>Fine Amendment in the Nature of a Substitute #111 to H.R. 6996
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1196996ANSih.pdf">PDF</a>]
+    </li>
+    <li>Kamlager-Dove Amendment in the Nature of a Substitute to H.R. 4505
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1194505ANSih.pdf">PDF</a>]
+    </li>
+    <li>Meeks Amendment in the Nature of a Substitute #123 to H.R. 4920
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1194920ANSih.pdf">PDF</a>]
+    </li>
+    <li>Miller Amendment in the Nature of a Substitute #73 to H.R. 6331
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1196331ANSih.pdf">PDF</a>]
+    </li>
+    <li>Baumgartner Amendment in the Nature of a Substitute to H.R. 8170
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf">PDF</a>]
+    </li>
+    <li>H.R. 8283, To prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, American-owned artificial intelligence models, and for other purposes.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198283ih-U1.pdf">PDF</a>]
+    </li>
+    <li>H.R. 8320, To require additional duties of the Ambassador at Large for Cyberspace and Digital Policy with respect to United States diplomatic efforts ahead of certain international conferences, and for other purposes.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198320ih-U1.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/16/2026 at 05:09 PM</strong></li>
+    <li>H.R. 5543, To require the Secretary of State, in coordination with the Secretary of Defense, to submit a report on emerging threats posed to the Republics of Estonia, Latvia, and Lithuania, and for other purposes.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1195543ih.pdf">PDF</a>]
+    </li>
+    <li>H.R. 8321, To promote peaceful space exploration, expand participation in the Artemis Accords, establish norms for safe and sustainable space activities, and advance national security and economic competitiveness through leadership in space.
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198321ih-U1.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/16/2026 at 05:09 PM</strong></li>
+  </ul>
+  <h2>Amendments</h2>
+  <ul class="unstyled">
+    <li>Stanton Amendment #74 to H.R. 8287
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8287-S001211-Amdt-74.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/20/2026 at 11:36 AM</strong></li>
+    <li>Stanton Amendment #75 to H.R. 8287
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8287-S001211-Amdt-75.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/20/2026 at 11:36 AM</strong></li>
+    <li>McCaul Amendment #43 to H.R. 8284
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8284-M001157-Amdt-43.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/20/2026 at 04:07 PM</strong></li>
+    <li>Kean Amendment #56 to H.R. 6322
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-6322-K000398-Amdt-56.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/20/2026 at 04:07 PM</strong></li>
+    <li>Huizenga Amendment #88 to H.R. 8283
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8283-H001058-Amdt-88-U2.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/21/2026 at 11:30 AM</strong></li>
+    <li>Huizenga Amendment in the Nature of a Substitute #86 to H.R. 6058
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-6058-H001058-Amdt-86.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/21/2026 at 11:54 AM</strong></li>
+    <li>Moskowitz Amendment in the Nature of a Substitute #145 to H.R. 8321
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8321-M001217-Amdt-145.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/21/2026 at 02:52 PM</strong></li>
+    <li>Davidson Amendment to the Amendment in the Nature of a Substitute #125 to H.R. 6624
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-6624-D000626-Amdt-125.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/21/2026 at 11:47 PM</strong></li>
+    <li>Baumgartner Amendment to the Amendment in the Nature of a Substitute #1 to H.R. 8170
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8170-B001322-Amdt-1.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/21/2026 at 11:47 PM</strong></li>
+    <li>Perry Amendment to H.R. 8170
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-119-8170-P000605-Amdt--.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 04:47 PM</strong></li>
+  </ul>
+  <h2>Support Documents</h2>
+  <ul class="unstyled">
+    <li>Markup Notice
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/HMKP-119-FA00-20260422-SD001-U1.pdf">PDF</a>]
+    </li>
+    <li>Markup Summary
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/HMKP-119-FA00-20260422-SD002.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 08:59 PM</strong></li>
+  </ul>
+  <h2>Votes</h2>
+  <ul class="unstyled">
+    <li>To report H.R. 8202
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote001-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 7962
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote002-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 8169, as amended
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote003-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 4505, as amended
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote004-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 7003
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote005-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 5853
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote006-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 8288
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote007-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 6331, as amended
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote008-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 8285
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote009-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 4920, as amended
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote010-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 6624, as amended
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote011-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 6996, as amended
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote012-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 5543
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote013-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 6058, as amended
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote014-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 8320
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote015-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 6322, as amended
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote016-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 8283, as amended
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote017-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 8284, as amended
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote018-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>Stanton Amendment #75 to H.R. 8287
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote019-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 8287, as amended
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote020-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 8036, as amended
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote021-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 8170, as amended
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote022-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+    <li>To report H.R. 8289
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote023-20260422.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/22/2026 at 06:56 PM</strong></li>
+  </ul>
+  <h2>Hearing Record</h2>
+  <ul class="unstyled">
+    <li>Member Attendance
+      [<a target="_blank" href="http://docs.house.gov/meetings/FA/FA00/20260422/119191/HMKP-119-FA00-20260422-MbrRoster.pdf">PDF</a>]
+    <strong class="newFlags">
+        Added
+        04/23/2026 at 01:14 PM</strong></li>
+  </ul>
+  <p class="lastUpdated">
+            First Published:
+            April 15, 2026 at 05:36 PM<br>
+            Last Updated:
+            April 23, 2026 at 01:14 PM</p>
+</div>
+    </div>
+    
+    <br />
+    <div class="button-row">
+        <a id="MainContent_LinkButtonDownloadMtgXML" class="btn" href="javascript:__doPostBack(&#39;ctl00$MainContent$LinkButtonDownloadMtgXML&#39;,&#39;&#39;)">Download Meeting XML (.xml)</a>&nbsp;&nbsp;<a id="MainContent_LinkButtonDownloadMtgPackage" class="btn" href="javascript:__doPostBack(&#39;ctl00$MainContent$LinkButtonDownloadMtgPackage&#39;,&#39;&#39;)">Download Meeting Package (.zip)</a>&nbsp;&nbsp;
+        <a id="MainContent_HyperLinKCommittee" class="btn" href="http://foreignaffairs.house.gov/" target="_blank">Visit Committee Site</a>
+    </div>
+    <div class="clearfix">
+    </div>
+
+            <br />
+        </div>
+    </div>
+    <div id="footer">
+        <div class="footer-text">
+            <div class="left text-small">
+                <a href="http://clerk.house.gov/" title="Office of the Clerk">Office of the Clerk</a><br />
+                U.S. House of Representatives<br />
+                U.S. Capitol, Room H-154<br />
+                Washington D.C., 20515-6601<br />
+                202-225-7000
+            </div>
+            <div class="right">
+                
+                <a href="https://www.house.gov/accessibility" target="_blank">
+                    Accessibility</a> | <a href="/committee/Help.aspx">Help</a>
+                <br />
+                
+            </div>
+            <div class="clearfix">
+            </div>
+        </div>
+    </div>
+    <div class="footer-end">
+    </div>
+    </div>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+
+theForm.oldSubmit = theForm.submit;
+theForm.submit = WebForm_SaveScrollPositionSubmit;
+
+theForm.oldOnSubmit = theForm.onsubmit;
+theForm.onsubmit = WebForm_SaveScrollPositionOnSubmit;
+//]]>
+</script>
+</form>
+	
+	<script>
+	    (function (i, s, o, g, r, a, m) {
+	        i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+	            (i[r].q = i[r].q || []).push(arguments)
+	        }, i[r].l = 1 * new Date(); a = s.createElement(o),
+	  m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+	    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+	    ga('create', 'UA-9875785-20', 'auto');
+	    ga('send', 'pageview');
+
+	</script>
+</body>
+</html>

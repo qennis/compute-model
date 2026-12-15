@@ -1,0 +1,13 @@
+param_id,before,after,status,why
+nonfab.rented.rule_prob,0.03|0.1|0.25,0.03|0.1|0.35,applied,widen
+nonfab.rented.rule_reach,0.2|0.5|0.85,0.2|0.5|0.9,applied,widen
+nonfab.rented.cut_lag_q,2|4|8,2|4|8,applied,keep
+nonfab.rented.rule_enact_q.RASA,0|0|1,0|0|1,applied,new
+nonfab.rented.cut_lag_q.RASA,2|4|8,2|4|8,applied,new
+nonfab.rented.rasa_lag_q,0.33|2.33|6.33,0.33|2.33|6.33,applied,new
+nonfab.rented.share,0.17|0.55|1.1,0.17|0.55|1.5,applied,widen
+conv.rent_stock0,0|0.2|0.5,0|0.2|0.5,applied,re-base
+nonfab.rented.reach,0|0.05|0.2,0|0.05|0.2,applied,keep
+flag:rented_rule.pool_vs_flow,,,not applied: no such parameter,
+flag:rasa.enforcement,,,not applied: no such parameter,
+flag:rasa.arm,,,not applied: no such parameter,

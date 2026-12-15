@@ -1,0 +1,22 @@
+{
+ "source_id": "S-633d2ecd32",
+ "url": "https://www.huxiu.com/article/4893855.html",
+ "url_normalized": "https://www.huxiu.com/article/4893855.html",
+ "retrieved_at": "2026-10-16T04:16:36Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.huxiu.com/article/4893855.html",
+ "redirects": [],
+ "content_type": "text/html;charset=utf-8",
+ "bytes": 95052,
+ "sha256": "b8d7d8b9e90b8ae304dd686ce523a3039bc0f4d1cbc34886be61367da6add210",
+ "payload": "raw/sources/S-633d2ecd32/payload.html",
+ "warc": "raw/sources/S-633d2ecd32/capture.warc.gz",
+ "access_status": "incomplete (connection dropped mid-transfer)",
+ "error": "stream-error: ProtocolError",
+ "wayback_url": "",
+ "wayback_timestamp": "",
+ "wayback_status": "",
+ "wayback_lookup": "failed: JSONDecodeError",
+ "cdx_lookup": "ok, no capture with status 200"
+}

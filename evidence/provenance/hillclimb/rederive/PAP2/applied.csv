@@ -1,0 +1,12 @@
+param_id,before,after,status,why
+svc.scanner_q1.coupling.U,0.13|0.5|1,0.13|0.5|1,applied,keep
+svc.scanner_q1.setup.yield_loss,0|0.2|0.8,0|0.2|0.8,applied,keep
+svc.scanner_q1.lens_heating.drift_q,0|0.002|0.02,0|0.002|0.02,applied,keep
+svc.scanner_q1.lens_ageing.drift_q,0|0.01|0.04,0|0.01|0.04,applied,keep
+svc.scanner_q1.matching.drift_q,0|0.0075|0.03,0|0.0075|0.03,applied,keep
+svc.scanner_q1.grid.drift_q,0|0.01|0.04,0|0.01|0.04,applied,keep
+svc.scanner_q1.reticle.drift_q,0|0.005|0.02,0|0.005|0.02,applied,keep
+svc.scanner_q1.alignment.drift_q,0|0.01|0.04,0|0.01|0.04,applied,keep
+svc.scanner_q1.coupling.r,0|0.02|0.05,0|0.02|0.05,applied,keep
+svc.scanner.stages.recal,0.28|0.72|1,0.28|0.72|1,applied,keep
+stock.cover_months,3|12|24,3|12|24,applied,keep

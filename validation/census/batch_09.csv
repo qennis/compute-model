@@ -1,0 +1,846 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B11-024","read by a derivation","B11","","node.EU.gallium.upstream_china","0.05|0.3|0.85","0.05","0.3","0.85","","2026-10-13","","","","A","","","T-a2d74d4706","~/Projects/gallium/docs/eu_member_ga_patterns.md and network_analysis_findings.md (measured there)","","","","","",""
+"B11-025","read by a derivation","B11","","node.EU.magnet.upstream_china.hre","0.6|0.9|1.0","0.6","0.9","1.0","","2026-10-13","","","","C","","","T-e91b9f8332","reasoning; VAC press releases (extracts) show only a non-binding Torngat MOU","","","","","",""
+"B12-028","read by a derivation","B12","","etch.us_vendor_share","0.56|0.66|0.76","0.56","0.66","0.76","share of fleet","2025","","","","B","","","T-68e395cdbb","China customs via UN Comtrade tariff-line (trade_data/clean/comtrade_tl.csv; B12 pull 2026-10-13) and GACC Jan-Aug 2026 (trade_data/clean/gacc.csv)","","","","","",""
+"B13-002","read by a derivation","B13","","litho.service_tau_q","1|11|20","1.0","11.0","20.0","quarters","2026-02","","","","C","","","T-58221ffb1f","Reuters explainer via AOL (opened): Triolo, 'decline over weeks or months'; Russian and Iranian airline fleets (rows below)","","","","","",""
+"B13b_subsystems-010.2","read by a derivation","B13b","scanner / sensors: level sensor (focus)","china_recal","0.4|0.7|0.9","0.4","0.7","0.9","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. CTS 2026 note 98 (local): immersion depth of focus 'on the order of 100nm'","","","","","",""
+"B17-038","read by a derivation","B17","","ally.cert_lag_q.JP","2|3.2|3.2","2.0","3.2","3.2","","2022-2025","","","","B","","","L-cb2c4a1c19","sourcing/B12.md; 89 FR 96790 footnote","","sourcing/B12.md","","","",""
+"B19-003","read by a derivation","B19","","allyfold.NL.follow_lag_q","0.1|0.5|3","0.1","0.5","3.0","quarters","2025-11-19","","","","C","","","T-8fed381f77","Nexperia dates (B17 sec. 7; B19_episodes.csv); B17 sec. 4e adoption lags","","","","","",""
+"B19-008","read by a derivation","B19","","allyfold.JP.follow_relief_service","0.2|0.6|1.0","0.2","0.6","1.0","share","2023-2026","","","","C","","","T-7ac0e3da3b","B17 sec. 4c (Japan has no servicing rule); CTS p. 51-52","","","","","",""
+"B5-016","read by a derivation","B5","","logic.pre_cut.US","0.1|0.6|1","0.1","0.6","1.0","share of fleet","2026-04","","","","C","","","T-19a03a0d2d","TrendForce relaying Bloomberg 2025-02-18 (opened); c114 relaying Reuters April 2026 on Hua Hong (snippet only)","","","","","",""
+"B9-003","read by a derivation","B9","","conv.growth_late_share","0|0.33|1","0.0","0.33","1.0","share","2026-10","","","","C","","","T-ff0616a155","chip_growth.md components","","","","","",""
+"B9b-009","cited by a handoff keep row; cited by a handoff proposal; read by a derivation","B9b","","concession.licensed_boost_add","0|0.05|0.7","0.0","0.05","0.7","","2026-08","","","","B","","","T-c84736cd84","Nvidia 10-Qs and 10-K (opened): after H20 licences of Aug 2025, $50M then $60M of H20 revenue against $4.6bn a quarter before; after H200 licences of Feb 2026, zero revenue to 26 Apr 2026 and under 1% of Data Center revenue in the July 2026 quarter; FT via TNW (opened): about 20,000 H200 in three quarters; CNAS (opened): cap about 850,000","","","","","",""
+"P1S-060","read by a derivation","pair1_china_tool_parts","Domestic CVD-SiC parts (志橙)","substitution","志橙: #8 global CVD-SiC parts maker (3.57%), 14.51% of China market (2022, QY Research); products are Si/SiC epitaxy and MOCVD chamber parts, not etch focus rings; domestic rivals 德智新材, 六方科技, 成都超纯, 苏州铠欣; AMEC holds 4.81%","","","","% share","2024-03 (2022 data)","","","","C","","","S-aaebc34428","雪球 commentary on 志橙 IPO prospectus","https://www.xueqiu.com/1025569112/284154572","raw/sources/S-aaebc34428","","","",""
+"P2A-052","read by a derivation","pair2_china_litho_materials","ASML NXT immersion laser qualification (both vendors)","share","Gigaphoton GT63A received ASML acceptance for immersion scanners (shipments Jan 2013); Gigaphoton GT66A certified by ASML for NXT:2050i (Dec 2020); Cymer XLR 960ix introduced for NXT:2050i (Jul 2020)","","","","qualitative","2020-12-15","","","","B","","","S-f3f5915225","Silicon Semiconductor 2013-02-14; Gigaphoton/BusinessWire 2020-12-15; Electronics360 2020-07-10","https://www.businesswire.com/news/home/20201215005500/en","raw/sources/S-f3f5915225","","","",""
+"P3S-028","read by a derivation","pair3_us_grid_power","GOES domestic substitution","substitution","DLA $400M-ceiling IDIQ to Cleveland-Cliffs for DR-GOES through Sep 2030, ~53k net tons over 5 yrs","","","","short tons","Jul 2026","","","","C","","","S-7470cf92fd","Hoodline (Jul 2026) citing DLA notices","https://hoodline.com/2026/07/cleveland-cliffs-snags-400-million-defense-steel-deal-to-keep-transformers-on/","raw/sources/S-7470cf92fd","","","",""
+"P3S-064","read by a derivation","pair3_us_grid_power","FEOC-compliant BESS supply (WoodMac/ACP)","substitution","Near-term growth 'limited by safe-harbored capacity and scarce FEOC-compliant BESS systems'; FEOC affects sourcing and inventory 'over the next two to four years'; some developers 'rely on OEMs from China'; Q1 2026 installs 8.4 GWh (utility 6.8 GWh); 655 GWh cumulative by 2031","","","","GWh","Jun 2026","","","","B","","","S-e2f8b9082d","Wood Mackenzie/ACP US Energy Storage Monitor Q2 2026 via pv magazine USA and Battery Technology","https://pv-magazine-usa.com/2026/06/23/u-s-energy-storage-obliterates-q1-installation-records-as-developers-race-ahead-of-regulatory-shifts/","raw/sources/S-e2f8b9082d","","","",""
+"P4S-013","read by a derivation","pair4_us_minerals_components","Heavy REE to US (Jul 2026)","flow","July 2026: Dy exports 11 t globally, all to South Korea, none to US; yttrium oxide to US 29 t (vs pre-control often >50, sometimes >100 t/mo); controlled REE compounds/metals to US 8 t in June","","","","t/month","2026-08","","","","B","","","S-f84bdd0f22","Silverado August 2026 update","https://silverado.org/media/china-s-global-exports-of-rare-earths-august-2026-update/","raw/sources/S-f84bdd0f22","","","",""
+"P4S-028","read by a derivation","pair4_us_minerals_components","AI server PCBs - offshoring timeline","substitution","Victory Giant Vietnam HDI and Thailand high-multilayer projects: target 'ready for intended use' by 2028-12-31; H1 2026 revenue RMB 11.63B (+28.8%)","","","","date","2026-08-27","","","","B","","","S-27a40edc43","2500亿PCB龙头半年报出炉 (10jqka, H1 2026 interim report)","https://stock.10jqka.com.cn/20260827/c679363773.shtml","raw/sources/S-27a40edc43","","","",""
+"Q3-D-015","cited by a handoff proposal","Q3","product_mix / CXMT_HF","CXMT revenue share by product series, 2022 / 2023 / 2024 / 1H25: DDR series 18.24% / 20.16% / 13.26% / 27.82%; LPDDR series 79.37% / 74.54% / 82.74% / 69.74%; other 2.39% / 5.30% / 4.00% / 2.44%. Generation cadence: LPDDR5 volume production 2023, DDR5 end-2024 ('2024年底'), LPDDR5X 1H25; own DDR4 production stopped from end-2024. Total main-business revenue 8.08bn / 9.06bn / 23.93bn / 15.22bn yuan","DDR share +14.6pp (13.26% FY2024 -> 27.82% 1H25); own DDR4 production stopped from end-2024, the same time DDR5 entered volume production (not ~1 year after)","","","","share of main-business revenue","2022 to 2025-06-30","2024 年底，公司 DDR5 产品量产，并于 2025 年开始迅速放量，带动 DDR 系列产品的收入占比提升。","At end-2024 the company's DDR5 reached volume production and began ramping rapidly in 2025, pushing up the DDR series' revenue share.","PDF p.210 (1-1-209) revenue by series; p.114 (1-1-113) DDR4 stopped","A","13.26% (2024) to 27.82% (1H25) = +14.56pp","","S-fc6bce458e","CXMT IPO prospectus (draft, 申报稿) filed 2025-12-30","https://static.sse.com.cn/stock/disclosure/announcement/c/202512/002170_20251230_B8QS.pdf","raw/sources/S-fc6bce458e","","exact","research agent's saved excerpt",""
+"Q3-D-016","cited by a handoff keep row; cited by a handoff proposal","Q3","product_mix / CXMT_HF","CXMT capacity utilisation (all 12-inch lines, company-wide): 85.45% (2022), 87.06% (2023), 92.46% (2024), 94.63% (1H25); sales-to-production ratio by capacity 98.29%, 99.45%, 97.94%, 89.30%","94.63% at 2025-06-30","","","","share of capacity","2022 to 2025-06-30","产能方面，报告期内，公司产能均来自 12 英寸晶圆制造生产线，整体产能和产量快速增长，产能利用率稳步提升，各期产能利用率分别为 85.45%、87.06%、92.46%和94.63%。","Capacity all comes from 12-inch lines; utilisation rose steadily to 85.45%, 87.06%, 92.46% and 94.63% in the four periods.","PDF p.147 (1-1-146) section 四(一)","A","","","S-fc6bce458e","CXMT IPO prospectus (draft) filed 2025-12-30","https://static.sse.com.cn/stock/disclosure/announcement/c/202512/002170_20251230_B8QS.pdf","raw/sources/S-fc6bce458e","","not checkable","none",""
+"Q3-D-018","cited by a handoff keep row","Q3","parts / CXMT_HF / all_tools","CXMT spare-part (备件) purchases by year, and the company's own spare-part purchase price index (2022=100): spares were 43.7%/48.8%/46.9%/34.9% of all raw-material purchases in 2022/2023/2024/2025H1","2.72 bn / 4.11 bn / 5.34 bn / 1.96 bn RMB (2022/2023/2024/2025H1); price index 100 / 148.3 / 156.5 / 97.3","","","","RMB 10,000 (spares); index","2022-2025H1","备件 金额（万元） 195,941.46 533,710.98 410,977.47 271,948.26 占原材料采购总额的比例 34.87% 46.91% 48.77% 43.70% ... 备件 97.29 156.53 148.26 100.00","Spare parts: RMB 195.9m(x10^4 units: 195,941.46 wan) in 2025H1, 533,711 wan in 2024, 410,977 wan in 2023, 271,948 wan in 2022; 34.9%/46.9%/48.8%/43.7% of raw-material purchases. Spare-part price index (2022=100): 97.29 (2025H1), 156.53 (2024), 148.26 (2023).","PDF pp.148-150, section 五、发行人采购情况和主要供应商","A","","W4-076","S-fc6bce458e","长鑫科技集团股份有限公司 首次公开发行股票并在科创板上市招股说明书（申报稿）","https://static.sse.com.cn/stock/disclosure/announcement/c/202512/002170_20251230_B8QS.pdf","raw/sources/S-fc6bce458e","","mismatch","research agent's saved excerpt",""
+"Q3-D-019","cited by a handoff keep row","Q3","parts / CXMT_HF / all_tools","Implied real volume of CXMT spare-part purchases (value deflated by the prospectus' own spare-part price index), 2022=100","100 / 102 / 125 / 148 (annualised H1) for 2022 / 2023 / 2024 / 2025H1","","","","index (volume)","2022-2025H1","备件 金额（万元） 195,941.46 533,710.98 410,977.47 271,948.26 ... 备件 97.29 156.53 148.26 100.00","see D2-007","PDF pp.148-150","C","volume_t = value_t / (price_index_t/100). 2022: 271,948/1.000 = 271,948. 2023: 410,977/1.4826 = 277,200 (index 101.9). 2024: 533,711/1.5653 = 340,970 (index 125.4). 2025H1: 195,941/0.9729 = 201,400; x2 annualised = 402,800 (index 148.1). Caveat: index is the company's own, basket mix unknown; H1 annualisation ignores seasonality.","","S-fc6bce458e","Derived from CXMT prospectus (D2-007)","https://static.sse.com.cn/stock/disclosure/announcement/c/202512/002170_20251230_B8QS.pdf","raw/sources/S-fc6bce458e","","not checkable","none",""
+"Q3-D-029","cited by a handoff keep row","Q3","priority_policy / SMIC_SN","Competition for SMIC N+2 capacity in practice: Cambricon (target ~500k accelerators in 2026, up to 300k Siyuan 590/690), Huawei HiSilicon, Biren, Moore Threads, MetaX, T-Head, Kunlunxin all on N+2; N+3/N+4 yields ~20%; SMIC capacity growth limited by equipment/parts import limits and domestic tool transition; Siyuan 590 in volume production 3Q24 on N+2","qualitative; N+3/N+4 yield ~20%","","","","","2025-12-15","N+2—offering the most cost-effective path for volume production—has become the go-to node for many Chinese AI chip designers, including Cambricon, Biren Technology, Moore Threads, MetaX, Alibaba's T-Head, Baidu's Kunlunxin, and Huawei HiSilicon, all of whom rely on it to mass-produce their high-end products.","same","section 'SMIC Capacity Crunch'","C","","","S-8f1b3f0f15","Cambricon Remains China's Top AI Chip Startup; Rumored 2026 Triple Output Faces SMIC Limits","https://www.trendforce.com/news/2025/12/15/insights-cambricon-remains-chinas-top-ai-chip-startup-rumored-2026-triple-output-faces-smic-limits/","raw/sources/S-8f1b3f0f15","build/source_text/S-8f1b3f0f15-30970b6a5f-v3.txt","normalised","archived source (live capture)","uawei intensifies. 
+ TrendForce cautions, however, that intense competition for SMIC’s N+2 process capacity could sharply limit Cambricon’s ability to carry out such an ambitious production ramp. Still, consistent shipments of the Siyuan series continue to cement its position as China’s top AI chip startup. The following provides TrendForce’s in-depth analysis of Cambricon’s current product roadmap and the broader AI chip market landscape. 
+ Cambricon Solidifies Lead as China’s Top AI Chip Startup 
+ Cambricon’s accelerator portfolio centers on the Siyuan series, including the Siyuan 290 launched in 2021. According to TrendForce, the chip, fabricated on TSMC’s 7nm node, adopts the OAM (Open Accelerator Module) form factor and integrates 32GB of HBM2 memory. Leveraging its in-house MLU-Link interconnect technology for chip-to-chip connectivity, the Siyuan 290 reportedly serves as a cornerstone product for building single-node AI computing systems. 
+ Currently, its most advanced AI chip is the Siyuan 590, an upgraded iteration of the Siyuan 290. Bloomberg sources further indicate that the Beijing-based company aims to ship roughly 500K AI accelerators in 2026, including as many as 300K units of its flagship Siyuan 590 and the next-gen Siyuan 690. 
+ Notably, the Siyuan 590 is estimated to be manufactured using SMIC’s N+2 process and is reported to have entered volume production in the third quarter of 2024. As the underlying process has not seen a major node-level upgrade, TrendForce highlights that performance gains for the Siyuan 590—driven by the adoption of more advanced HBM and the integration of additional compute units—are estimated at around 15–20% over the Siyuan 290. 
+ Meanw"
+"Q3-D-087","cited by a handoff keep row","Q3","line_qualification / NEW_ALL_CN / metrology","Non-OEM time from contract to customer acceptance for refurbished front-end metrology/inspection tools sold by a Chinese third-party remanufacturer (Zhuohai, 3-12 inch lines up to 28nm; customers incl. Silan, Hua Hong, CR Micro Wuxi): average contract-to-delivery 148/132/176/99 days and install-commission-to-customer-acceptance 175/190/169/97 days (2022/2023/2024/1H25); total sales cycle 323/302/324/190 days. Company states the contractual norm: delivery 90-120 days after contract, install and acceptance about 150 days.","150","97.0","150.0","190.0","days from shipment to customer acceptance (install, commission, trial run); contract-to-acceptance 190-324 days","2022-2025H1","通常情况下，公司与客户约定在合同签订后90天至120天左右送达（不同客户差异较大，且一般根据客户实际通知发货），并在约150天左右完成安装调试及客户验收。因此，理论上，公司平均销售周期约为240天至270天。","Normally the company agrees with customers delivery about 90-120 days after signing and completes installation, commissioning and customer acceptance in about 150 days; so the theoretical average sales cycle is 240-270 days.","PDF pp.234-235 (question 4(4), table of average cycles, notes 1-3)","A","Table values are the company's own: avg ship cycle = mean(signing-to-receipt), avg install-and-acceptance cycle = mean(acceptance - shipment). 14 tools in the period were revenue-recognised on receipt with no install step, so the three means do not sum exactly (note 1). Install work content as stated: connect cables, level and position, initialise, transfer test, calibrate, stability test.","Q3-D-058","S-2fb20588e5","Zhuohai (无锡卓海科技) reply to BSE inquiry letter, listing application (2025-08)","https://www.bse.cn/disclosure/2025/2025-09-08/1757328614_161028.pdf","raw/sources/S-2fb20588e5","build/source_text/S-2fb20588e5-d95ee3e74a-v3.txt","exact","research agent's saved excerpt"," 
+1 
+ 
+关于 
+《关于无锡卓海科技股份有限公司 
+公开发行股票并在北交所上市申请文件 
+的审核问询函》的回复 
+ 
+ 
+ 
+ 
+ 
+ 
+保荐机构（主承销商） 
+（中国（上海）自由贸易试验区商城路 618 号） 
+二〇二五年八月 
+ 
+2 
+北京证券交易所： 
+贵所于 2025 年 4 月 17 日出具的 《关于无锡卓海科技股份有限公司公开发行
+股票并在北交所上市申请文件的审核问询函》 （以下简称“审核问询函”）已收
+悉。 
+根据贵所的要求， 无锡卓海科技股份有限公司 （以下简称 “发行人” “公司”
+或“卓海科技”）与国泰海通证券股份有限公司（以下简称“国泰海通”或“保
+荐机构”）、国浩律师（南京）事务所（以下简称“律师”或“国浩律师”）、
+公证天业会计师事务所 （特殊普通合伙） （以下简称 “会计师” 或 “公证天业” ）
+对问询函中所涉及的问题进行了认真核查并发表意见， 在此基础上对发行人向不
+特定合格投资者公开发行股票并在北京证券交易所上市申请相关文件进行了补
+充和修订。现将问询函的落实和修改情况逐条书面回复如下，请予以审核。 
+如无特别说明， 本问询函回复中的简称或名词释义与 《无锡卓海科技股份有
+限公司招股说明书（申报稿）》中的相同。 
+本问询函回复中的字体代表以下含义： 
+黑体（加粗） 审核问询函所列问题 
+宋体（不加粗） 对审核问询函所列问题的回复、说明及核查意见 
+楷体（加粗） 对审核问询函所列问题的回复涉及招股说明书等申请文件本次补充披露或修订的内容 
+ 
+ 
+3 
+目  录 
+一、业务与技术 ........................................................................................................... 5 
+问题 1.进一步披露创新特征 ............................................................................... 5 
+问题 1.1 修复工作创新特征的具体体现 ...................................................... 7 
+问题 1.2 自研业务创新特征的具体体现 .................................................... 41 
+问题 1.3 修复业务、自研业务创新特征的具体体现，是否具有市场竞争
+优势，是否具有持续创新与发展能力 ........................................................ 63 
+问题 2.持续经营能力 ......................................................................................... 72 
+二、公司治理与独立性 ........................................................................................... 117 
+问题 3.生产经营合规性 .............................................................."
+"Q3-D-088","cited by a handoff keep row","Q3","servicers / NEW_ALL_CN / metrology","Scale of a domestic third-party refurbisher/servicer of front-end metrology tools: main-business revenue RMB 313.6m / 373.0m / 464.2m (2022-24); refurbished-tool units sold 58 / 45 / 47 per year (secondary report of the same filing), average price RMB 5.15m / 7.78m / 9.11m; externally bought parts sold RMB 8.4m / 13.6m / 15.8m; 'O&M service covers many mainstream domestic fabs' under long-term service agreements with a spares depot and routine inspection. No headcount of field engineers found.","47","45.0","47.0","58.0","refurbished tools sold per year (2022-24)","2022-2024","发行人销售的零部件均为对外采购而来，各期销售金额分别为839.52万元、1,361.10万元和1,575.05万元","The parts the issuer sells are all bought externally; sales were RMB 8.3952m, 13.6110m and 15.7505m in the three periods.","PDF p.143 (question 4: revenue, unit prices, parts sales); p.341 (service model); units per year: https://www.sohu.com/a/878699545_120159035","B","Revenue and parts figures read from the inquiry letter text (the regulator's own restatement of the prospectus). Units/year (58/45/47) are not in the pages I opened: they come from Sohu/Xueqiu reports of the prospectus (secondary), so grade B (primary for money values, secondary for units).","","S-2fb20588e5","Zhuohai reply to BSE inquiry letter (2025-08); units per year from Sohu/Xueqiu reports of the March 2025 prospectus","https://www.bse.cn/disclosure/2025/2025-09-08/1757328614_161028.pdf","raw/sources/S-2fb20588e5","build/source_text/S-2fb20588e5-d95ee3e74a-v3.txt","exact","research agent's saved excerpt"," 
+1 
+ 
+关于 
+《关于无锡卓海科技股份有限公司 
+公开发行股票并在北交所上市申请文件 
+的审核问询函》的回复 
+ 
+ 
+ 
+ 
+ 
+ 
+保荐机构（主承销商） 
+（中国（上海）自由贸易试验区商城路 618 号） 
+二〇二五年八月 
+ 
+2 
+北京证券交易所： 
+贵所于 2025 年 4 月 17 日出具的 《关于无锡卓海科技股份有限公司公开发行
+股票并在北交所上市申请文件的审核问询函》 （以下简称“审核问询函”）已收
+悉。 
+根据贵所的要求， 无锡卓海科技股份有限公司 （以下简称 “发行人” “公司”
+或“卓海科技”）与国泰海通证券股份有限公司（以下简称“国泰海通”或“保
+荐机构”）、国浩律师（南京）事务所（以下简称“律师”或“国浩律师”）、
+公证天业会计师事务所 （特殊普通合伙） （以下简称 “会计师” 或 “公证天业” ）
+对问询函中所涉及的问题进行了认真核查并发表意见， 在此基础上对发行人向不
+特定合格投资者公开发行股票并在北京证券交易所上市申请相关文件进行了补
+充和修订。现将问询函的落实和修改情况逐条书面回复如下，请予以审核。 
+如无特别说明， 本问询函回复中的简称或名词释义与 《无锡卓海科技股份有
+限公司招股说明书（申报稿）》中的相同。 
+本问询函回复中的字体代表以下含义： 
+黑体（加粗） 审核问询函所列问题 
+宋体（不加粗） 对审核问询函所列问题的回复、说明及核查意见 
+楷体（加粗） 对审核问询函所列问题的回复涉及招股说明书等申请文件本次补充披露或修订的内容 
+ 
+ 
+3 
+目  录 
+一、业务与技术 ........................................................................................................... 5 
+问题 1.进一步披露创新特征 ............................................................................... 5 
+问题 1.1 修复工作创新特征的具体体现 .............................................."
+"Q4-2-023","cited by a handoff proposal","Q4","owner_capex / Hopper family: ~10k H800 + ~10k H100 + H20 (remainder ~30k implied) / mixed","GPUs 'access to' (fleet, distributed over multiple locations, shared with High-Flyer trading) as estimated by SemiAnalysis, early 2025; server capex ~$1.6bn","50000","","50000.0","","Hopper GPUs (analyst estimate)","2025-01 (publication 2025-01-31)","We believe they have access to around 50,000 Hopper GPUs, which is not the same as 50,000 H100, as some have claimed.","same","section 'The GPU Situation'","C","V3 run 2,048 H800 (R2-001) / 50,000 = 4.1% of the fleet in one run; GPUs 'geographically distributed to an extent' and used for trading, inference, training, research. 10k H800 + 10k H100 named; H20 remainder ~30k is my subtraction, not stated.","","S-5576ff41df","DeepSeek Debates: Chinese Leadership On Cost, True Training Cost, Closed Model Margin Impacts (SemiAnalysis)","https://newsletter.semianalysis.com/p/deepseek-debates","raw/sources/S-5576ff41df","build/source_text/S-5576ff41df-d91fa13d0a-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ DeepSeek Debates: Chinese Leadership On Cost, True Training Cost, Closed Model Margin Impacts 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Subscribe Sign in Translate DeepSeek Debates: Chinese Leadership On Cost, True Training Cost, Closed Model Margin Impacts H100 Pricing Soaring, Subsidized Inference Pricing, Export Controls, MLA Dylan Patel ,  AJ ,  Doug ,  and   Reyk Knuhtsen Jan 31, 2025 ∙  Paid 11 1 Share The DeepSeek Narrative Takes the World by Storm DeepSeek took the world by storm. For the last week, DeepSeek has been the only topic that anyone in the world wants to talk about. As it currently stands, DeepSeek daily traffic is now much higher than Claude, Perplexity, and even Gemini. But to close watchers of the space, this is not exactly “new” news.  We   have   been   talking   about  DeepSeek for months (each link is an example). The company is not new, but the obsessive hype is. SemiAnalysis has long maintained th"
+"Q4-4-019","cited by a handoff proposal","Q4","nvidia_spec / HGX B200 / B300 / Rubin (8-GPU baseboards) / n/a","8-GPU baseboard totals; printed sparse for B200/B300, footnote says dense = half","B200/B300 FP8 72 PFLOPS sparse per 8 GPUs => 4.5 PFLOPS dense per GPU; BF16 36 sparse => 2.25 dense; B300 FP4 108 dense => 13.5 per GPU; Rubin (8 GPU) FP8 130 dense => 16.25 per GPU, BF16 32 dense => 4.0 per GPU","","","","PFLOPS per 8 GPUs","B200 volume 2025Q1; B300 2025H2; Rubin H2 2026","2. Specification in Sparse. Dense is ½ sparse spec shown.","","HGX B300/B200 and Rubin spec tables","A","B200 FP8 dense = 72/2/8 = 4.5 PFLOPS per GPU; H100e = 4.5/1.979 = 2.27. Epoch uses 5.0 (H100e 2.527): 11% higher. Rubin FP8 dense 130/8 = 16.25 => H100e 8.2 (Epoch 8.84 using 17.5).","","S-cccdbe564a","NVIDIA HGX Platform page","https://www.nvidia.com/en-us/data-center/hgx/","raw/sources/S-cccdbe564a","build/source_text/S-cccdbe564a-278c6b5fd2-v3.txt","exact","archived source (live capture)","    1.8 TB/s
+                     
+ 
+                      1.8 TB/s
+                     
+ 
+ 
+ 
+                      Total NVLink Bandwidth
+                     
+ 
+                      14.4 TB/s
+                     
+ 
+                      14.4 TB/s
+                     
+ 
+ 
+ 
+                      Networking Bandwidth
+                     
+ 
+                      1.6 TB/s
+                     
+ 
+                      0.8 TB/s
+                     
+ 
+ 
+ 
+                      Attention Performance<sup>3</sup>
+                     
+ 
+                      2x
+                     
+ 
+                      1x
+                     
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 1. Specification in Sparse | Dense
+  
+ 2. Specification in Sparse. Dense is ½ sparse spec shown.
+  
+ 3. vs. NVIDIA Blackwell.
+  
+ 4. HGX B300 and HGX B200 shipping now. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                    HGX B300
+                   
+ 
+                    HGX B200
+                   
+ 
+ 
+ 
+ 
+ 
+                      Form Factor
+                     
+ 
+                      8x NVIDIA Blackwell Ultra SXM
+                     
+ 
+                      8x NVIDIA Blackwell SXM
+                     
+ 
+ 
+ 
+                      FP4 Tensor Core<sup>1</sup>
+                     
+ 
+                      144 PFLOPS | 108 PFLOPS
+                     
+ 
+                      144 PFLOPS | 72 PFLOPS
+                     
+ 
+ 
+ 
+                      FP8/FP6 Tensor Core<sup"
+"Q4-P13","a handoff proposal","Q4","proposed values for the model parameter conv.rho_phys (Q4 handoff, 3. Retirement: split `conv.rho` into two mechanisms)","conv.rho_phys","0.001","0.0005","0.001","0.003","per quarter","2026-10-15","","","3. Retirement: split `conv.rho` into two mechanisms","C","`conv.rho_phys`: unrepaired physical loss, per quarter, all ages; 0.0005 / 0.001 / 0.003; grade B (central) / C. Replacement 0.0008-0.0009 a quarter (Delta A100; Blue Waters 2.9% in 35 q; SOURCING_LEADS, primary). Fault events are 1.6-25 times higher (Fire-Flyer 0.0014-0.0084, Q4-3-025; Acme in China 0.0109, Q4-3-002; C4 0.012-0.029, Q4-3-005; Llama 3 0.0227, Q4-3-001); the 0.88 repair share is Delta's, applied to the others as an assumption. The low (0.0005) is an assumption. No Ascend rate exists.","Q4-3-025;Q4-3-002;Q4-3-005;Q4-3-001;Q4-3-036","T-37dcf9d06e","research/Q4/model_handoff.md, section 3. Retirement: split `conv.rho` into two mechanisms","","","","","",""
+"Q4-P14","a handoff proposal","Q4","proposed values for the model parameter conv.life_econ_q (Q4 handoff, 3. Retirement: split `conv.rho` into two mechanisms)","conv.life_econ_q","28","20","28","40","quarters","2026-10-15","","","3. Retirement: split `conv.rho` into two mechanisms","C","`conv.life_econ_q`: economic life, quarters (hazard 1/L); 20 / 28 / 40 (h_e 0.05 / 0.036 / 0.025); grade C. A Chinese GPU lessor's own impairment forecast turns operating profit negative in year 5 (Q4-3-032); reading that as fleet age ~24-28 q at retirement assumes the servers were ~2 years old and that operating break-even triggers retirement. P4/P40/V100 instances still on sale in Chinese clouds 9-10 years after launch (Q4-3-006/007/026, A; censored). Alibaba stopped selling an A100 SKU at ~19-22 q (Q4-3-035; stop-sale, not scrapping). Azure 26-37 q (record). Accounting lives 3-8 years are lower bounds, and Chinese filers are lengthening them (3->7, 4->5, 3-4->3-5; Q4-3-039/042/010).","Q4-3-032;Q4-3-031;Q4-3-006;Q4-3-007;Q4-3-026;Q4-3-035;Q4-3-039;Q4-3-042;Q4-3-010","T-37dcf9d06e","research/Q4/model_handoff.md, section 3. Retirement: split `conv.rho` into two mechanisms","","","","","",""
+"Q5-R1-009","cited by a handoff proposal","Q5","fold depth / E03","Ross 19 Aug 2019: no specific licences granted for anything; US had suspended consideration of specific licences in prior two weeks","0","","0.0","","licences granted (qualitative)","2019-08-19","Although President Trump indicated that licenses would be considered expeditiously on a case-by-case basis, in the last two weeks, the U.S. government suspended consideration of specific licenses, and today, Commerce Secretary Ross reiterated that “there were no ‘specific licenses being granted for anything.’”","","","C","","","S-9b68908d07","Trump Administration Further Extends Huawei Temporary General License (Wiley)","https://wiley.law/alert-Trump-Administration-Further-Extends-Huawei-Temporary-General-License","raw/sources/S-9b68908d07","build/source_text/S-9b68908d07-7d92f67306-v3.txt","fuzzy","archived source (live capture)"," recordkeeping requirements and that the individual signing the certification has sufficient authority to legally bind Huawei. Notably, to use the network and equipment authorization described above, companies also are required to obtain documentation from Huawei showing that there is a legally binding contract/ agreement executed between Huawei and a third party on or before May 16, 2019. Both Huawei and the company involved must maintain copies of certifications/supporting documentation, and, if one certification covers multiple transactions, the company must maintain a log linking the certification with each transaction.   If the TGL does not apply, companies can apply for a license from BIS to engage in covered transactions with Huawei. At least right now, however, obtaining a license from BIS to engage in transactions with Huawei will be challenging, as the agency’s official licensing review policy is a presumption of denial. Although President Trump indicated that licenses would be considered expeditiously on a case-by-case basis, in the last two weeks, the U.S. government  suspended  consideration of specific licenses, and  today , Commerce Secretary Ross reiterated that “there were no ‘specific licenses being granted for anything.’” Whether specific licenses will be reviewed and approved going forward may well depend, at least in part, on the outcome of U.S.-China trade negotiations.    In parallel with the TGL extension/clarification, BIS is  adding 46 non-U.S. affiliates of Huawei to the Entity List  because they “pose a significant risk of involvement in activities contrary to the national security or foreign policy interests of the United States.” Nineteen of these affil"
+"Q5-R1-010","cited by a handoff proposal","Q5","instrument / E03","TGL extensions: 19 Aug 2019 (to 18 Nov), 18 Nov 2019 (to 16 Feb 2020), later to 15 May 2020 and 13 Aug 2020; scope narrowed not widened","2019-08-19; 2019-11-18","","","","date","2019-11-18","The TGL, which was set to expire today, will be effective through February 16, 2020. The extension does not make any changes to the scope of authorized activities under the TGL","","","C","","","S-9b68908d07","Trump Administration Further Extends Huawei Temporary General License (Wiley)","https://wiley.law/alert-Trump-Administration-Further-Extends-Huawei-Temporary-General-License","raw/sources/S-9b68908d07","build/source_text/S-9b68908d07-7d92f67306-v3.txt","exact","archived source (live capture)","ment Trade Analytics Group Trade Analytics Group Wiley Trade Analytics Group (TAG) Case Studies / Success Team Resource Centers Resource Centers Artificial Intelligence (AI) Federal Infrastructure Sanctions and Export Controls SCOTUS Resource Center Trump Administration Resource Center 
+ Subscribe 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Alert 
+ November 18, 2019 
+ 
+ Trump Administration Further Extends Huawei Temporary General License 
+ November 18, 2019 The U.S. Commerce Department’s Bureau of Industry and Security (BIS)  announced  today that it will extend the  Temporary General License  (TGL) authorizing specific, limited engagements with Huawei and 114 of its designated affiliates for an additional 90 days. The TGL, which was set to expire today, will be effective through February 16, 2020. The extension does not make any changes to the scope of authorized activities under the TGL, which remains limited to transactions necessary to maintain existing networks and equipment; service and support existing personal consumer electronic devices and customer premises equipment; and ensure the integrity of existing networks and equipment via cybersecurity vulnerability disclosures.   *Note: This is an update to an alert that was originally published on August 19, 2019, which appears below.     Trump Administration Extends Huawei Temporary General License and Adds New Huawei Affiliates to the Entity List   August 19, 2019   On August 19 , 2019, the U.S. Commerce Department’s Bureau of Industry and Security (BIS) took significant actions related to Huawei Technologies Co., Ltd."
+"Q5-R1-011","cited by a handoff proposal","Q5","non-fold / E04","BIS expands foreign direct product rule against Huawei (tightening); TGL then extended through 13 Aug 2020","2020-05-15","","","","date","2020-08-04","On May 15, 2020, the U.S. Department of Commerce’s Bureau of Industry and Security (“BIS”) announced an amendment to the General Prohibition Three, also known as the foreign-produced direct product rule, by exercising existing authority under the Export Control Reform Act of 2018.","","","C","","","S-037a0aeed5","BIS's Expansion of Foreign Direct Product Rule Targeting Huawei (Haynes Boone)","https://www.haynesboone.com/news/publications/bis-expansion-of-foreign-direct-product-rule-targeting-huawei","raw/sources/S-037a0aeed5","build/source_text/S-037a0aeed5-08b6f53751-v3.txt","fuzzy","archived source (live capture)","                           Alumni
+                                                 
+ 
+ 
+ 
+                                                    Locations
+                                                 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Menu 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                            About Us
+                         
+ 
+ 
+ 
+                            People
+                         
+ 
+ 
+ 
+                            Practices
+                         
+ 
+ 
+ 
+                            Firm Culture
+                         
+ 
+ 
+ 
+                            News & Insights
+                         
+ 
+ 
+ 
+                            Careers
+                         
+ 
+ 
+ 
+                            Alumni
+                         
+ 
+ 
+ 
+                            Locations
+                         
+ 
+ 
+ 
+ 
+ About Us 
+ 
+                            About Us
+                         
+ We start with the business challenge and focus on results every step of the way. 
+ 
+ 
+ 
+                                            HB Building Leaders
+                                         
+ 
+ 
+ 
+                                            Contact Us
+                                         
+ 
+ 
+ 
+ 
+ People 
+ 
+                            People
+                         
+ 
+ 
+ Practices 
+ 
+                            Practices
+                         
+ 
+ 
+ Firm Culture 
+ 
+                            Firm Culture
+                         
+ 
+ 
+ 
+                                            Inclusion and Engagement
+                                         
+ 
+ 
+ 
+                                            Wellness
+                                         
+ 
+ 
+ 
+                        "
+"Q5-R1-029","cited by a handoff proposal","Q5","legal: waiver / E17","FY2019 NDAA Sec. 889(a)(1)(B) (contractor ban on Huawei/ZTE/Hikvision/Hytera/Dahua), effective Aug 2020: DNI Ratcliffe waived DoD requirement in August 2020 (national security cited), extended 29 Sep 2020 to 30 Sep 2022; FAR interim rule 14 Jul 2020","2020-08","8.0","","2020.0","date (month)","2020-10-23","Director Ratcliffe’s August memorandum delayed its policy effects. Today, Director Ratcliffe issued another memorandum signed September 29, 2020, that extends the DOD’s waiver through September 30, 2022.","","","C","","","S-3d4aac77d3","DOD Extends Section 889 Waiver to September 30, 2022 (PilieroMazza, 23 Oct 2020)","https://www.pilieromazza.com/dod-extends-section-889-waiver-to-september-30-2022/","raw/sources/S-3d4aac77d3","build/source_text/S-3d4aac77d3-24e0e91a1a-v3.txt","normalised","archived source (live capture)"," Us! 
+ Foundation 
+ Contact Us 
+ PM Staff 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ × 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+              DOD Extends Section 889 Waiver to September 30, 2022             
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  LinkedIn 
+  Twitter 
+  Facebook 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ Resource Center 
+ Weekly Update 
+ Events 
+ Webinar Replays 
+ The PM Legal Minute Blog 
+ Podcasts 
+ News 
+ Businesses New to GovCon 
+   
+   
+ 
+ 
+ 
+ 
+ 
+ Government Contracts ,  Client Alerts   
+    10.23.20     
+ By:
+         
+ Isaias “Cy” Alba, IV   
+ 
+ 
+ In August,  we wrote  about a  memorandum  issued by Director of National Intelligence John Ratcliffe that waived the Department of Defense’s (DOD) requirements under Section 889 of the National Defense Authorization Act for Fiscal Year 2019. The Federal Register published an  interim rule  on July 14, 2020, that implemented Section 889, which prohibits agencies from procuring telecommunications equipment and services from Huawei Technologies Company, Hangzhou Hikvision Digital Technology Company, Hytera Communications Company, Dahua Technology Company, and ZTE Corporation. The DOD originally released a  memorandum  on July 23, 2020, to begin implementing Section 889, but Director Ratcliffe’s August memorandum delayed its policy effects.  Today, Director Ratcliffe issued another  memorandum  signed September 29, 2020, that extends the DOD’s waiver through September 30, 2022.  Contractors should check their contracts to ensure they meet the requirements for this waiver.  
+ Like the previous memo"
+"Q5-R2-003","cited by a handoff proposal","Q5","legal: certification / S4281","Allied-extension regulations: mandatory but undated; issue only for allies certified under (2)(B)","shall issue regulations; no deadline","","","","","2026-04-13","For each allied supplier country for which the covered agency heads submitted a certification described in paragraph (2)(B), the Secretary of Commerce, in consultation with the Secretary of State, shall issue regulations that-- (A) establish jurisdiction over and apply countrywide controls","","sec. 3(c)(3)","A","","","S-dfaa0fbb63","S. 4281, MATCH Act, as introduced (13 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119s4281is/html/BILLS-119s4281is.htm","raw/sources/S-dfaa0fbb63","build/source_text/S-dfaa0fbb63-a44b0937c6-v3.txt","normalised","archived source (live capture)","dopted the 
+                        controls described in paragraph (1)(B); and
+                            (iii) measures that the United States has 
+                        taken to implement the controls described in 
+                        subparagraphs (A) and (B) of paragraph (1).
+    (c) Application of Controls and Exhaustion of Diplomatic 
+Recourse.--
+            (1) Application of controls.--Not later than 150 days after 
+        the date of the enactment of this Act, and annually thereafter, 
+        the Secretary of Commerce, in consultation with the Secretary 
+        of State, shall issue regulations that--
+                    (A) apply countrywide controls to covered 
+                semiconductor manufacturing equipment produced in the 
+                United States; and
+                    (B) apply comprehensive end-user or end-use 
+                restrictions to all covered facilities located in 
+                countries of concern.
+            (2) Exhaustion of diplomatic recourse.--Except as provided 
+        in paragraph (4), for each allied supplier country, the covered 
+        agency heads shall jointly certify, not later than 150 days 
+        after the date of the enactment of this Act, to the appropriate 
+        congressional committees that either--
+                    (A) the country has implemented--
+                            (i) countrywide controls, or policies that 
+                        have the same practical effect, on all 
+                        semiconductor manufacturing equipment that is 
+                        subject to the jurisdiction of the allied 
+                        supplier country; and
+              "
+"Q5-R2-004","cited by a handoff proposal","Q5","legal: waiver / S4281","One-time national-security waiver of the 150-day certification deadline","max 90 days; concurrence of Defense and Energy; report + two certifications","","","","","2026-04-13","The covered agency heads may jointly grant a one-time waiver to extend the 150-day deadline for certification under paragraph (2) by not more than 90 days, if the covered agency heads, with concurrence from the Secretary of Defense and the Secretary of Energy, jointly-- (A) submit a report to the appropriate congressional committees describing-- (i) justification for why the deadline could not be met; and (ii) the interim steps the covered agency heads have taken to prevent stockpiling; and (B) determine and certify to the appropriate congressional committees that-- (i) the extension is in the national security interest of the United States","","sec. 3(c)(4)","A","","","S-dfaa0fbb63","S. 4281, MATCH Act, as introduced (13 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119s4281is/html/BILLS-119s4281is.htm","raw/sources/S-dfaa0fbb63","build/source_text/S-dfaa0fbb63-a44b0937c6-v3.txt","normalised","archived source (live capture)","xhaustion of diplomatic recourse.--Except as provided 
+        in paragraph (4), for each allied supplier country, the covered 
+        agency heads shall jointly certify, not later than 150 days 
+        after the date of the enactment of this Act, to the appropriate 
+        congressional committees that either--
+                    (A) the country has implemented--
+                            (i) countrywide controls, or policies that 
+                        have the same practical effect, on all 
+                        semiconductor manufacturing equipment that is 
+                        subject to the jurisdiction of the allied 
+                        supplier country; and
+                            (ii) licensing requirements, with a policy 
+                        of denying the license, for the export of all 
+                        applicable items to any covered facility, or 
+                        other policies with the same practical effect; 
+                        or
+                    (B)(i) the country has not adopted the controls 
+                described in subparagraph (A) or (B) of subsection 
+                (b)(1);
+                    (ii) the covered agency heads have prioritized and 
+                exhausted available diplomatic channels;
+                    (iii) such channels have failed to secure export 
+                controls from the allied supplier country that have the 
+                same practical effect as those described in 
+                subparagraphs (A) and (B) of subsection (b)(1); and
+                    (iv) continued delay would materially undermine the 
+                national security of the United States.
+            (3) Extension of controls.--For each allied supplier 
+        country for which the covered agency heads submitted a 
+        certification described in paragraph (2)(B), the Secretary of 
+        Commerce, in consultation with the Secretary of State, shall 
+        issue regulations that--
+                    (A) establish jurisdiction ove"
+"Q5-R2-006","cited by a handoff proposal","Q5","legal: licensing policy / S4281","Definition of countrywide controls: licence requirement WITH policy of denial, incl. servicing; pre-existing foreign-owned fab carve-out applies to exports","policy of denying any such license","","","","","2026-04-13","The term ""countrywide controls"" means licensing requirements, with a policy of denying any such license, for the export, reexport, in-country transfer, or servicing of specified items to any destination within a country of concern, excluding exports where the destination is a fabrication facility that existed as of the date of the enactment of this Act and remains owned and operated by a company headquartered, and the ultimate parent company of which is headquartered, outside of any country of concern.","","sec. 3(g)(7)","A","","","S-dfaa0fbb63","S. 4281, MATCH Act, as introduced (13 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119s4281is/html/BILLS-119s4281is.htm","raw/sources/S-dfaa0fbb63","build/source_text/S-dfaa0fbb63-a44b0937c6-v3.txt","fuzzy","archived source (live capture)","ch item located in a country of concern, 
+        requires a license issued by the United States or an allied 
+        supplier country, with a policy of denying such license.
+    (e) Termination and Reimposition of Controls Upon Allied Action.--
+            (1) Termination or modification.--The Secretary of 
+        Commerce, in consultation with the Secretary of State, may 
+        terminate or modify any control imposed under subsection (c)(3) 
+        for items exported from an allied supplier country, if the 
+        country has established controls, including licensing policies, 
+        that have the same practical effect as those described in 
+        subsection (b)(1).
+            (2) Reimposition.--If, after terminating or modifying a 
+        control under paragraph (1), the covered agency heads determine 
+        that the allied supplier country has materially weakened, 
+        suspended, or revoked the control that justified the 
+        termination or modification under paragraph (1), the Secretary 
+        of Commerce shall, in consultation with the Secretary of State 
+        and not later than 60 days after making such determination--
+                    (A) notify the appropriate congressional committees 
+                of such determination; and
+                    (B) reimpose the control under subsection (c)(3) 
+                that was terminated or modified under paragraph (1).
+    (f) Rule of Construction.--Nothing in this Act may be construed as 
+diminishing or superseding the authority of the Secretary of Commerce 
+to control the export, reexport, or in-country transfer of items under 
+the Export Control Reform Act of 2018 (50 U.S.C. 4801 et seq.).
+    (g) Definitions.--In this section:
+            (1) Advanced-node integrated circuits.--The term 
+        ``advanced-node integrated circuits'' has the meaning given 
+        that term in section 772"
+"Q5-R2-007","cited by a handoff proposal","Q5","legal: licensing policy / S4281","Servicing of allied-jurisdiction items at covered facilities: licence plus policy of denial","policy of denying the license","","","","","2026-04-13","require a license for the servicing of any applicable item that is also subject to the jurisdiction of the allied supplier country in any covered facility located in a country of concern and implement a policy of denying the license for such servicing;","","sec. 3(c)(3)(B)","A","","","S-dfaa0fbb63","S. 4281, MATCH Act, as introduced (13 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119s4281is/html/BILLS-119s4281is.htm","raw/sources/S-dfaa0fbb63","build/source_text/S-dfaa0fbb63-a44b0937c6-v3.txt","normalised","archived source (live capture)","   the Secretary of Commerce, in consultation with the Secretary 
+        of State, shall issue regulations that--
+                    (A) apply countrywide controls to covered 
+                semiconductor manufacturing equipment produced in the 
+                United States; and
+                    (B) apply comprehensive end-user or end-use 
+                restrictions to all covered facilities located in 
+                countries of concern.
+            (2) Exhaustion of diplomatic recourse.--Except as provided 
+        in paragraph (4), for each allied supplier country, the covered 
+        agency heads shall jointly certify, not later than 150 days 
+        after the date of the enactment of this Act, to the appropriate 
+        congressional committees that either--
+                    (A) the country has implemented--
+                            (i) countrywide controls, or policies that 
+                        have the same practical effect, on all 
+                        semiconductor manufacturing equipment that is 
+                        subject to the jurisdiction of the allied 
+                        supplier country; and
+                            (ii) licensing requirements, with a policy 
+                        of denying the license, for the export of all 
+                        applicable items to any covered facility, or 
+                        other policies with the same practical effect; 
+                        or
+                    (B)(i) the country has not adopted the controls 
+                described in subparagraph (A) or (B) of subsection 
+                (b)(1);
+                 "
+"Q5-R2-008","cited by a handoff proposal","Q5","legal: enforcement / S4281","Agency determination of which equipment is ""covered"": China-cannot-produce test, as of enactment","agency determines; 75 percent of current demand","","","","","2026-04-13","the covered agency heads determine no country of concern produces in sufficient volumes and with capabilities comparable to those of the product sold by the global market leader, as of the date of the enactment of this Act;","","sec. 3(g)(10)(A)(ii); 3(g)(12)","A","","","S-dfaa0fbb63","S. 4281, MATCH Act, as introduced (13 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119s4281is/html/BILLS-119s4281is.htm","raw/sources/S-dfaa0fbb63","build/source_text/S-dfaa0fbb63-a44b0937c6-v3.txt","normalised","archived source (live capture)","any country that--
+                    (A) is not a country of concern; and
+                    (B) is engaged in the production of covered 
+                semiconductor manufacturing equipment.
+            (3) Applicable item.--The term ``applicable item'' means 
+        any item that is or can be made subject to the Export 
+        Administration Regulations, including--
+                    (A) a United States-origin item;
+                    (B) a foreign-produced item that is the direct 
+                product of, or produced by plants or major components 
+                that are the direct product of, United States-origin 
+                software or technology subject to the Export 
+                Administration Regulations;
+                    (C) a foreign-produced item with more than zero 
+                percent de minimis United States-origin content; and
+                    (D) a foreign-produced item that contain United 
+                States-origin or foreign-produced integrated circuits 
+                that are presumptively designed or produced, directly 
+                or indirectly, with technology, software, or equipment 
+                that is subject to the Export Administration 
+                Regulations.
+            (4) Appropriate congressional committees.--The term 
+        ``appropriate congressional committees'' means--
+                    (A) the Committee on Banking, Housing, and Urban 
+                Affairs and the Committee on Foreign Relations of the 
+                Senate; and
+                    (B) the Committee on Foreign Affairs of the House 
+    "
+"Q5-R2-009","cited by a handoff proposal","Q5","legal: enforcement / S4281","US-origin layer: shall issue regulations within 150 days and annually; no waiver clearly reaches it","150 days, annually","","","","","2026-04-13","Not later than 150 days after the date of the enactment of this Act, and annually thereafter, the Secretary of Commerce, in consultation with the Secretary of State, shall issue regulations that-- (A) apply countrywide controls to covered semiconductor manufacturing equipment produced in the United States; and (B) apply comprehensive end-user or end-use restrictions to all covered facilities located in countries of concern.","","sec. 3(c)(1)","A","","","S-dfaa0fbb63","S. 4281, MATCH Act, as introduced (13 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119s4281is/html/BILLS-119s4281is.htm","raw/sources/S-dfaa0fbb63","build/source_text/S-dfaa0fbb63-a44b0937c6-v3.txt","normalised","archived source (live capture)","         (1) In general.--The covered agency heads shall prioritize 
+        and, upon the date of the enactment of this Act, immediately 
+        engage in diplomatic efforts to encourage the governments of 
+        allied supplier countries to adopt--
+                    (A) countrywide controls, or other policies that 
+                have the same practical effect as countrywide controls, 
+                on covered semiconductor manufacturing equipment that 
+                are subject to the jurisdiction of such allied supplier 
+                country; and
+                    (B) license requirements for the export of all 
+                applicable items to any covered facility and the 
+                servicing of all applicable items at any covered 
+                facility, with a policy of denying such license.
+            (2) Briefing on diplomatic efforts.--Not later than 90 days 
+        after the date of the enactment of this Act, the covered agency 
+        heads shall provide a briefing to members of the appropriate 
+        congressional committees that--
+                    (A) describes the status of diplomatic efforts to 
+                secure the adoption by allied supplier countries of the 
+                controls described in paragraph (1);
+                    (B) outlines and assesses positive incentives to 
+                encourage adoption of these controls; and
+                    (C) identifies--
+                            (i) countries that have not adopted the 
+                        controls described in paragraph (1)(A);
+                            (ii) countries that have not adopted the 
+                        controls described in paragraph (1)(B); and
+                            (iii) measures that the United States has 
+                        taken to"
+"Q5-R2-011","cited by a handoff proposal","Q5","legal: other / S4281","Rule of construction preserves ECRA control authority only","nothing diminishes Commerce control authority under ECRA","","","","","2026-04-13","Nothing in this Act may be construed as diminishing or superseding the authority of the Secretary of Commerce to control the export, reexport, or in-country transfer of items under the Export Control Reform Act of 2018 (50 U.S.C. 4801 et seq.).","","sec. 3(f)","A","","","S-dfaa0fbb63","S. 4281, MATCH Act, as introduced (13 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119s4281is/html/BILLS-119s4281is.htm","raw/sources/S-dfaa0fbb63","build/source_text/S-dfaa0fbb63-a44b0937c6-v3.txt","normalised","archived source (live capture)","           congressional committees describing--
+                            (i) justification for why the deadline 
+                        could not be met; and
+                            (ii) the interim steps the covered agency 
+                        heads have taken to prevent stockpiling; and
+                    (B) determine and certify to the appropriate 
+                congressional committees that--
+                            (i) the extension is in the national 
+                        security interest of the United States, despite 
+                        the risk that countries of concern may take 
+                        advantage of the delay to further stockpile 
+                        covered semiconductor manufacturing equipment; 
+                        and
+                            (ii) the government of the allied supplier 
+                        country is taking concrete, verifiable steps, 
+                        pursuant to their domestic laws and regulations 
+                        and as expeditiously as possible, to adopt and 
+                        implement controls that have the same practical 
+                        effect as, or are more stringent than, the 
+                        controls that would otherwise be imposed under 
+                        paragraph (3).
+    (d) Report.--Not later than 180 days after the date of the 
+enactment of this Act, and annually thereafter, the covered agency 
+heads shall provide to the appropriate congressional committees a 
+report that includes--
+            (1) a list of all covered semiconductor manufacturing 
+        equipment;
+  "
+"Q5-R2-012","cited by a handoff proposal","Q5","legal: congressional / S4281","Reporting: annual report must certify licences are required ""with a policy of denying such license""","180 days, annually","","","","","2026-04-13","a certification that the export of any covered semiconductor manufacturing equipment to a country of concern and the export of any applicable items to any covered facility, or servicing of any such item located in a country of concern, requires a license issued by the United States or an allied supplier country, with a policy of denying such license.","","sec. 3(d)(5)","A","","","S-dfaa0fbb63","S. 4281, MATCH Act, as introduced (13 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119s4281is/html/BILLS-119s4281is.htm","raw/sources/S-dfaa0fbb63","build/source_text/S-dfaa0fbb63-a44b0937c6-v3.txt","normalised","archived source (live capture)","                  (A) establish jurisdiction over and apply 
+                countrywide controls, by directly controlling the 
+                equipment, indirectly restricting the end-use of 
+                essential components of such equipment, or both, to 
+                covered semiconductor manufacturing equipment exported 
+                from the allied supplier country;
+                    (B) require a license for the servicing of any 
+                applicable item that is also subject to the 
+                jurisdiction of the allied supplier country in any 
+                covered facility located in a country of concern and 
+                implement a policy of denying the license for such 
+                servicing; and
+                    (C) establish jurisdiction over applicable items 
+                from the allied supplier country and apply end-user or 
+                end-use controls prohibiting the export of such items 
+                to any covered facility.
+            (4) National security waiver.--The covered agency heads may 
+        jointly grant a one-time waiver to extend the 150-day deadline 
+        for certification under paragraph (2) by not more than 90 days, 
+        if the covered agency heads, with concurrence from the 
+        Secretary of Defense and the Secretary of Energy, jointly--
+                    (A) submit a report to the appropriate 
+                congressional committees describing--
+                            (i) justification for why the deadline 
+                        could not be met; and
+                            (ii) the interim steps the covered agency 
+                        heads have taken to prevent stockpiling; and
+                    (B) deter"
+"Q5-R2-013","cited by a handoff proposal","Q5","legal: enforcement / S4281","Floor list: named categories cannot be excluded by the agency; 3B993 items can","at a minimum","","","","","2026-04-13","(B) includes, at a minimum-- (i) all semiconductor manufacturing equipment, materials, and software that, as of the date of the enactment of this Act, require a license for the export, reexport, or in-country transfer to any destination in a country of concern; (ii) all deep ultraviolet immersion photolithography machines, through silicon via deposition and etch tools, cryogenic etch equipment, and cobalt deposition equipment; and (iii) all semiconductor manufacturing equipment or components specified in Export Control Classification Number 3B993 (as in effect on the date of the enactment of this Act) except any item the covered agency heads determine do not meet the requirements of subparagraph (A).","","sec. 3(g)(10)(B)","A","","","S-dfaa0fbb63","S. 4281, MATCH Act, as introduced (13 Apr 2026)","https://www.govinfo.gov/content/pkg/BILLS-119s4281is/html/BILLS-119s4281is.htm","raw/sources/S-dfaa0fbb63","build/source_text/S-dfaa0fbb63-a44b0937c6-v3.txt","fuzzy","archived source (live capture)","-The term ``applicable item'' means 
+        any item that is or can be made subject to the Export 
+        Administration Regulations, including--
+                    (A) a United States-origin item;
+                    (B) a foreign-produced item that is the direct 
+                product of, or produced by plants or major components 
+                that are the direct product of, United States-origin 
+                software or technology subject to the Export 
+                Administration Regulations;
+                    (C) a foreign-produced item with more than zero 
+                percent de minimis United States-origin content; and
+                    (D) a foreign-produced item that contain United 
+                States-origin or foreign-produced integrated circuits 
+                that are presumptively designed or produced, directly 
+                or indirectly, with technology, software, or equipment 
+                that is subject to the Export Administration 
+                Regulations.
+            (4) Appropriate congressional committees.--The term 
+        ``appropriate congressional committees'' means--
+                    (A) the Committee on Banking, Housing, and Urban 
+                Affairs and the Committee on Foreign Relations of the 
+                Senate; and
+                    (B) the Committee on Foreign Affairs of the House 
+                of Representatives.
+            (5) Capabilities comparable to those of the product sold by 
+        the global market leader.--The term ``capabilities comparable 
+        to those of the product sold by the global market leader'' 
+        means, considering cost, throughput, reliability, precision, 
+        and any other relevant factors, advanced-node integrated 
+        circuit makers headquartered outside of countries of concern, 
+        when selecting a tool for use in high-volume manufacturing, 
+        would be indifferent about using, or would prefer to use, the 
+        tool produced by the country of concern, rather than a tool 
+        sold by the company with the greatest share of "
+"Q5-V-001","cited by a handoff keep row","Q5","legal: other / S4281","S. 4281 sec. 3(e)(2): mandatory reimposition of allied-item controls within 60 days of an executive determination that the ally materially weakened the control that justified termination","60","","60.0","","days","2026-04-13","If, after terminating or modifying a control under paragraph (1), the covered agency heads determine that the allied supplier country has materially weakened, suspended, or revoked the control that justified the termination or modification under paragraph (1), the Secretary of Commerce shall, in consultation with the Secretary of State and not later than 60 days after making such determination-- (A) notify the appropriate congressional committees of such determination; and (B) reimpose the control under subsection (c)(3) that was terminated or modified under paragraph (1).","","sec. 3(e)(2)","A","","","S-dfaa0fbb63","S. 4281 (IS), govinfo","https://www.govinfo.gov/content/pkg/BILLS-119s4281is/html/BILLS-119s4281is.htm","raw/sources/S-dfaa0fbb63","build/source_text/S-dfaa0fbb63-a44b0937c6-v3.txt","normalised","archived source (live capture)"," items 
+                from the allied supplier country and apply end-user or 
+                end-use controls prohibiting the export of such items 
+                to any covered facility.
+            (4) National security waiver.--The covered agency heads may 
+        jointly grant a one-time waiver to extend the 150-day deadline 
+        for certification under paragraph (2) by not more than 90 days, 
+        if the covered agency heads, with concurrence from the 
+        Secretary of Defense and the Secretary of Energy, jointly--
+                    (A) submit a report to the appropriate 
+                congressional committees describing--
+                            (i) justification for why the deadline 
+                        could not be met; and
+                            (ii) the interim steps the covered agency 
+                        heads have taken to prevent stockpiling; and
+                    (B) determine and certify to the appropriate 
+                congressional committees that--
+                            (i) the extension is in the national 
+                        security interest of the United States, despite 
+                        the risk that countries of concern may take 
+                        advantage of the delay to further stockpile 
+                        covered semiconductor manufacturing equipment; 
+                        and
+                            (ii) the government of the allied supplier 
+                        country is taking concrete, verifiable steps, 
+                        pursuant to their domestic laws and regulations 
+                        and as expeditiously as possible, to adopt and 
+                        implement controls that have the same practical 
+                        effect as, or are more stringent than, the 
+                        controls that would otherwise be imposed under 
+                        paragraph (3).
+    (d) Report.--Not later than 180 da"
+"Q6-1-034","cited by a handoff proposal","Q6","rule_us / rented","Cloud Security Act introduced 26 Jun 2026 by Reps Gottheimer and Moolenaar (House Select Committee on China chair): amend law to let cloud providers VOLUNTARILY report suspected misuse by customers tied to US adversaries to Commerce; existing law bars disclosure of customer records; Moolenaar quote says it will 'require' providers to verify user identity (internal inconsistency in the report)","","","","","qualitative (bill introduced; bill number not found)","2026-06-26","The legislation seeks to address that gap by amending existing law to allow cloud computing providers to voluntarily report to the Department of Commerce suspected misuse of their services by customers associated with U.S. adversaries.","","paras 3-8","C","","","S-895dcaa979","US Lawmakers Target China AI Loophole with Cloud Security Act (IANS via NewKerala)","https://www.newkerala.com/news/a/cloud-bill-targets-china-ai-loophole-427.htm","raw/sources/S-895dcaa979","build/source_text/S-895dcaa979-0f6657bfba-v3.txt","exact","archived source (live capture)","estricted semiconductor hardware. ""We can't let our adversaries - especially China - dodge our export controls by simply renting what they can't buy,"" Gottheimer said. ""This bill gives American companies the legal clarity they need to do the right thing and report when bad actors are trying to use our own cloud infrastructure to threaten our national security,"" he added. According to the lawmakers, U.S. export controls currently restrict the sale of advanced AI chips used to train cutting-edge artificial intelligence models to countries and entities of concern. However, customers can still rent access to those chips through cloud computing platforms without taking ownership of the hardware. The legislation seeks to address that gap by amending existing law to allow cloud computing providers to voluntarily report to the Department of Commerce suspected misuse of their services by customers associated with U.S. adversaries. The existing law prevents companies from disclosing customer content or records to the government, creating legal uncertainty for firms that believe foreign adversaries may be exploiting their platforms, the lawmakers noted. Moolenaar said China was actively seeking alternative routes to obtain advanced computing capabilities. ""In the AI race, China will buy what it can and steal the rest, which is why it is actively trying to get backdoor access to U.S. data centres and train its AI models via cloud computing,"" he said. ""U.S. cloud platforms have a role to play in stopping China's AI buildup, which fuels its military and surveillance ambitions. This bipartisan commonsense legislation will "
+"Q6-3-023","cited by a handoff proposal","Q6","seizure / smuggled","opt-in, customer-installed location-verification software (latency-based); demonstrated privately, not released as of Dec 2025","","","","","n/a (status)","2025-12-10","The feature, which Nvidia has demonstrated privately in recent months but has not yet released, would be an optional software update that customers could install.","","","C","none","","S-1651dc84aa","Nvidia builds location verification tech that could help fight chip smuggling (Reuters via The Standard HK)","https://www.thestandard.com.hk/world/article/318957/Nvidia-builds-location-verification-tech-that-could-help-fight-chip-smuggling","raw/sources/S-1651dc84aa","build/source_text/S-1651dc84aa-94e565f3a5-v3.txt","exact","archived source (live capture)","nment Gossip Screen & Music Sport Sports Updates Football Basketball Tennis Opinion Editorial Insights Games Crossword INTERNATIONAL WORLD Nvidia builds location verification tech that could help fight chip smuggling WORLD 10-12-2025 17:54 HKT FILE PHOTO: A NVIDIA logo appears in this illustration taken August 25, 2025. REUTERS/Dado Ruvic/Illustration/File Photo Nvidia has built location verification technology that could indicate which country its chips are operating in, according to sources familiar with the matter, a move that could help prevent its artificial intelligence chips from being smuggled into countries where their export is banned. ADVERTISEMENT SCROLL TO CONTINUE WITH CONTENT The feature, which Nvidia has demonstrated privately in recent months but has not yet released, would be an optional software update that customers could install. It would tap into what are known as the confidential computing capabilities of its graphics processing units (GPUs), the sources said. The software was built to allow customers to track a chip's overall computing performance – a common practice among companies that buy fleets of processors for large data centers - and would use the time delay in communicating with servers run by Nvidia to give a sense of the chip's location on par with what other internet-based services can provide, according to an Nvidia official. ""We're in the process of implementing a new software service that empowers data center operators to monitor the health and inventory of their entire AI GPU fleet,"" Nvidia said in"
+"Q7-B-118","cited by a handoff keep row","Q7","servicing / CN_ALL / Cu ECP / wet processing (ACM Ultra ECP 3d) - US-incorporated toolmaker with Entity-Listed Shanghai manufacturing arm","Statement in ACM Research FY2025 10-K on Entity Listing of ACM Shanghai/ACM Korea, US-person limits, and location of support and services","listed 2 Dec 2024; 'substantial majority' of support and services in mainland China","","","","qualitative","2025-12-31","Among the 140 companies added to the BIS Entity List were two subsidiaries of ACM Research, ACM Shanghai, located in the People’s Republic of China, and ACM Korea, a direct subsidiary of ACM Shanghai, which is located in the Republic of Korea, and other related entities. In general terms, the new BIS Entity List designations prohibit any party worldwide from furnishing hardware, software, or technologies that are subject to U.S. export controls jurisdiction directly or indirectly to ACM Shanghai or ACM Korea without obtaining authorization.","","10-K Item 1 (Regulation) and Item 1A Regulatory Risks","A","","Q7-C-036","S-d67b020b73","ACM Research, Inc. Form 10-K for fiscal year ended Dec 31, 2025 (Item 1 Business, Item 1A Regulatory Risks)","https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm","raw/sources/S-d67b020b73","build/source_text/S-d67b020b73-e797e63629-v3.txt","exact","archived source (Wayback copy)","tions of accounting firms operating in mainland China” of this report for more information. Under current regulations, if ACM Research were to be included on Conclusive List for two consecutive years due to our independent auditor being located in a jurisdiction that does not allow for PCAOB inspections, the SEC would prohibit trading in our securities and this ultimately could cause our securities to be delisted in the U.S., and their value may significantly decline or become worthless. Effective on December 2, 2024, the U.S. Department of Commerce’s Bureau of Industry and Security (“BIS”) promulgated a final rule naming a number of companies to the BIS Entity List (the ""BIS Entity List""). Among the 140 companies added to the BIS Entity List were two subsidiaries of ACM Research, ACM Shanghai, located in the People’s Republic of China, and ACM Korea, a direct subsidiary of ACM Shanghai, which is located in the Republic of Korea, and other related entities. In general terms, the new BIS Entity List designations prohibit any party worldwide from furnishing hardware, software, or technologies that are subject to U.S. export controls jurisdiction directly or indirectly to ACM Shanghai or ACM Korea without obtaining authorization.  See “Item 1A. Risk Factors—Regulatory Risks—Our operations in mainland China and Korea, including the import of components, technology, and activities of U.S. personnel therein, may be further impacted by the addition of ACM Shanghai, ACM Korea and related entities to the BIS Entity List” of this report for more information.   On November 15, 2024, the U.S. Department of the Treasury published a final rule implementing a framework for the regulation of outbound foreign investment from the United States. The new program, known as the Outbound Investment Security Program (“OISP”) was codified in the United States Code of Federal Regulations at 31 C.F.R. Part 850, effective as of January 2, 2"
+"Q7-C-120","cited by a handoff keep row; cited by a handoff proposal","Q7","domestic_product / CN_ALL / Ultra ECP 3d TSV Cu electrofill; SAPS/TEBO clean (ACM Shanghai/ACM Korea tools)","Legal status of the main Chinese-made TSV Cu-fill/clean toolmaker's US parent filing: ACM Shanghai and ACM Korea named as added to the BIS Entity List on 2 Dec 2024 (among 140 entities)","","","","","","2026-03-02","Among the 140 companies added to the BIS Entity List were two subsidiaries of ACM Research, ACM Shanghai, located in the People’s Republic of China, and ACM Korea, a direct subsidiary of ACM Shanghai, which is located in the Republic of Korea, and other related entities.","","Item 1 (Regulatory) and Item 1A Risk Factors, Regulatory Risks","A","","Q7-C-034;Q7-C-036;Q7-C-067","S-d67b020b73","ACM Research, Inc. Form 10-K for FY2025","https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm","raw/sources/S-d67b020b73","build/source_text/S-d67b020b73-e797e63629-v3.txt","exact","archived source (Wayback copy)","tions of accounting firms operating in mainland China” of this report for more information. Under current regulations, if ACM Research were to be included on Conclusive List for two consecutive years due to our independent auditor being located in a jurisdiction that does not allow for PCAOB inspections, the SEC would prohibit trading in our securities and this ultimately could cause our securities to be delisted in the U.S., and their value may significantly decline or become worthless. Effective on December 2, 2024, the U.S. Department of Commerce’s Bureau of Industry and Security (“BIS”) promulgated a final rule naming a number of companies to the BIS Entity List (the ""BIS Entity List""). Among the 140 companies added to the BIS Entity List were two subsidiaries of ACM Research, ACM Shanghai, located in the People’s Republic of China, and ACM Korea, a direct subsidiary of ACM Shanghai, which is located in the Republic of Korea, and other related entities. In general terms, the new BIS Entity List designations prohibit any party worldwide from furnishing hardware, software, or technologies that are subject to U.S. export controls jurisdiction directly or indirectly to ACM Shanghai or ACM Korea without obtaining authorization.  See “Item 1A. Risk Factors—Regulatory Risks—Our operations in mainland China and Korea, including the import of components, technology, and activities of U.S. personnel therein, may be further impacted by the addition of ACM Shanghai, ACM Korea and related entities to the BIS Entity List” of this report for more information.   On November 15, 2024, the U.S. Department of the Treasury published a final rule implementing "

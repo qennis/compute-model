@@ -1,0 +1,24 @@
+claim_id,verdict,notes
+RRST-001,accept,"Quote found in the Nata 2025 AR (C-8bf955593b416a87, business review); 两千万元 = RMB 20m, lower bound; share arithmetic in notes checked (20/3500 = 0.57%, 20/2501 = 0.8%)."
+RRST-002,amend,"Quote found (industry section 4、光刻胶行业). Grade changed A -> B: the sentence is a statement about the product class ('high-end photoresist') in an advocacy paragraph (a trade conflict would stop chip makers 'within a short time'), not Nata's own product data or a measurement of the Japanese ArFi grades the model's slot holds; the agent graded the parallel RRST-003 and RRST-019 B on the same logic. It bounds, loosely, what any fab can hold."
+RRST-003,accept,Quote found; the preceding sentence cites QY Research for the top-five 86% (2023); the >80% Japanese share has no named source in the paragraph. B is right.
+RRST-004,accept,"Quote found; CEMIA's 2022 base (RMB 3.358bn) with a 2025 forecast of 3.764bn, KrF+ArF 2.501bn. Forecast, B."
+RRST-005,accept,Quote found in the Nata 2026 half-year report (C-c1247792655864e5). The same sentence adds a 70 t/yr KrF line under construction.
+RRST-006,amend,"Quote found in the Red Avenue 2025 AR (C-ea552c471946afd5). Corrected: the Frost & Sullivan sentence does not name the geography; the figures are in RMB and sit in a paragraph that opens with WSTS global sales, and the agent read them as China's. Plausible (TECHCET's global ArF market for 2025 is USD 1.07bn, about RMB 7.7bn, so RMB 3.5bn would be about 45% of it) but not stated: item and notes now say so. Every share computed against it carries this and the 2x CEMIA gap."
+RRST-007,accept,"Quote found; the same paragraph says ArF, KrF, BARC and EBR series have passed qualification at several domestic customers and begun to ramp."
+RRST-008,accept,Quote found (technology section). Fine.
+RRST-009,amend,"Quote corrected to include the subject the agent had dropped ('ArF 及BARC 产品...') so the quote matches its quote_en (the sentence end 供应 breaks across a page footer in the payload, so the quote stops at 供 as the agent had it). Growth is ArF and BARC together; 3 immersion resists in stable volume supply."
+RRST-010,accept,"Quote found; also in the passage: resist and reagents (all, display included) RMB 520m; KrF domestic share over 10%, G/I-line over 35% (company's own figures); stable supply to most domestic 12-inch lines."
+RRST-011,accept,Quote found three times in the Hengkun prospectus (C-aa0917bc439b006b); the 12-inch basis and F&S attribution are in the passage. B.
+RRST-012,accept,Quote found; 44.02 万元 (2024) and 49.58 万元 (H1 2025) as stated.
+RRST-013,accept,Quote found (several places); 'passed qualification and small-scale sales'. Fine.
+RRST-014,accept,"Quote found in the Sinyang IR record of 2026-05-12 (corpus c8401fd83d53f51a, Q25). Fine."
+RRST-015,accept,"Quote found (corpus 0e8854c73b630955, passage 15). A maker's market statement in an inquiry reply, 2020. B."
+RRST-016,accept,Quote found (passage 14); the four firms are named in the same sentence. B.
+RRST-017,accept,"Quote found in the Nexchip reply (corpus 2e7b5d173dda4ac2, supplier concentration); 28+21+13+10 = 72 checked; source named as 中国产业信息网, 2019, all resist. B."
+RRST-018,accept,"Quote found (TOK Q&A A16, C-ec082bb38f396a83). Context the claim should carry: TOK attributes the rush to 'fake news' and expects it to settle in 2026 Q2 (A17: China's share of TOK sales flat). A stockpiling episode, bounded and expected to be short."
+RRST-019,accept,Quote found (A17). Interested party; B is right.
+RRST-020,accept,"Quote found in the TOK FY2025 tanshin (C-cf488653d6768bb9); the row is the current year (total 237,029; prior year 200,966). 48,611/237,029 = 20.5% checked. The table is sales by customer location, all products."
+RRST-021,accept,"Quote found (passage 44 area of the Sinyang reply): Nata's 2018 plan, 25 t/yr ArF dry and immersion. B (a peer's description)."
+RRST-022,accept,"Quote found (Hengkun industry section, F&S): DRAM below 18nm, KrF over 50% of litho layers, ArF and ArFi about 25% each. B."
+RRST-023,accept,Quote found (raised-funds table); the H1 2026 report repeats the sentence verbatim (checked in C-c1247792655864e5).

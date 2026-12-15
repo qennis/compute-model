@@ -1,0 +1,7 @@
+param_id,before,after,status,why
+surge.multiple,1|1.4|2.4,1|1.1|2.4,applied,move central
+surge.delivery_cap,1|1.6|2.6,1|1.3|2.6,applied,move central
+surge.window_q,0.5|2|4,0.5|2|4,applied,keep
+surge.parts.multiple,1|1.1|1.3,1|1.02|1.3,applied,new
+import.pullforward_share,0|0.15|0.4,0|0.1|0.4,applied,move central
+import.pullforward_decay_q,4|8|16,4|8|16,applied,re-base

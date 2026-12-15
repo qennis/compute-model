@@ -1,0 +1,11 @@
+# S2_policed, contract variant Tc0 (the allocation stage-1 period; D-RS-A2-03).
+id: rv2_S2_policed_Tc0
+kind: retaliation
+label: "October 2025 package returns (S2), strictly enforced (policed); market allocation from stock-out (Tc0)"
+status: example
+base: rv2_S2_policed
+sources: [D-RS-A2-03]
+hits:
+  west_econ:
+    rows:
+      contract: we.contract.Tc0

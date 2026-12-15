@@ -1,0 +1,28 @@
+{
+ "file": "validation/forecasts.yaml",
+ "sha256": "0e1f53ae7bb5ab503fb3a5890e9eb96855006cb866ad7f41c2af907eb42db049",
+ "created": "2026-10-16",
+ "model_commit": "dc73c32",
+ "note": "the resolutions block is excluded; it is filled in as forecasts resolve",
+ "reproduced_with": {
+  "commit": "e82782e",
+  "model_inputs_sha256": "e5942da77d361205e7d1e66dcbe06e229c909d24311221826ceea2388e530511",
+  "note": "the last commit at which python -m pipeline.validation.forecasts --check reproduced every forecast exactly (phase 7 began changing the model after it)"
+ },
+ "registrations": {
+  "R2": {
+   "sha256": "a45a799443f043ecde6e1cf26c7fff5c80d28f2cb122466ac9fefaa641a5284d",
+   "created": "2026-10-23",
+   "run": "p6-02e25a9d3a50",
+   "ensemble": "validation/forecast_ensembles_r2.csv",
+   "note": "its entry under registrations and its forecasts; the resolutions are excluded"
+  },
+  "R3": {
+   "sha256": "24aebda947f26110e2d2c68216051833d214b845f0a87c691ae63fa921244339",
+   "created": "2026-10-29",
+   "run": "p6-ff0103e32391",
+   "ensemble": "validation/forecast_ensembles_r3.csv",
+   "note": "its entry under registrations and its forecasts; the resolutions are excluded"
+  }
+ }
+}

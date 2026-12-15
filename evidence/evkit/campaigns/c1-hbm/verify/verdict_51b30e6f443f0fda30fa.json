@@ -1,0 +1,16 @@
+{
+ "packet_id": "51b30e6f443f0fda30fa",
+ "status": "rejected",
+ "grade": "C",
+ "primary": false,
+ "independence_key": "unnamed industry-chain sources (产业链人士) reported by HK01 (article citing Global Economic)",
+ "source_title": "韩国半导体设备商在华营收跌逾40% 中企设备自给率升破五成 (HK01)",
+ "source_date": "2026-08-21",
+ "notes": "Quote exact in HK01 (published 2026-08-21, updated 08-25). Context: domestic equipment is 40-50% of CXMT's existing lines (stock share, all process steps), with metrology/inspection and track noted as less localised and CXMT's 4th-gen platform once under 20%. Definition fit fails: hbm_tsv.alpha_tool is the share of lost Western TSV-tool imports replaced by extra domestic tools after delta_tool_q (model/china.py:337-339, deliveries = a0 + alpha_tool x lagged lost imports). An installed-base share across all DRAM front-end tools is neither a replacement share of lost imports nor specific to TSV etch/HBM back end; mapping would be a judgement. Grade C: single anonymous source relayed by a news site (which elsewhere relays Global Economic), no method.",
+ "packet_sha": "51b30e6f443f0fda30fa",
+ "mapping_expr": "",
+ "mapped_low": null,
+ "mapped_high": null,
+ "matched_independent_copy": false,
+ "better_original": ""
+}

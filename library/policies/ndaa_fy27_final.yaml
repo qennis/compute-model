@@ -1,0 +1,45 @@
+# FY27 NDAA (final House text, H.R. 11244, Rules print 8 Dec 2026 5:30 pm): every provision together, each at its central state
+# (D-RS-FINAL237-01). The package the figures use. One base (the library has no composition helper):
+# Sec. 10323 by inheritance, the Sec. 10321 and Secs. 10301-10306 levers written below exactly as their own entries write them
+# (tests/test_ndaa_fy27_final.py pins c_A = the union of the parts' c_A). Secs. 10322 and 10311-10316 are out_of_scope: no keys.
+id: ndaa_fy27_final
+kind: policy
+label: "FY27 NDAA (final text)"
+status: example
+sources: [D-RS-FINAL237-01, D-RS-P1NDAA-01, D-RS-P2NDAA-01, D-RS-P2NDAA-01a, D-RS-P2NDAA-01b, D-RS-P3NDAA-01, D-RS-P3NDAA-02a,
+          D-RS-P3NDAA-03, D-RS-FIX237-02, D-RS-FIX237-03, D-RS-FIX237-05]
+base: match_ndaa10323
+field_sources:
+  hits.china: [D105, D-HC-49, D-RS-P2NDAA-01, D-RS-P3NDAA-01, D-RS-FINAL237-01, D-RS-FIX237-05]
+hits:
+  china:
+    # Sec. 10321, ECRA 1758A(a)-(d) (overwatch_ndaa10321): the licensed stream, the bill's increment over BIS's January 2026 rule
+    CHIPS_licensed: 1
+    reach:CHIPS_licensed: nonfab.licensed.reach.NDAA10321
+    lag:CHIPS_licensed: 0
+    # Sec. 10321, ECRA 1758A(e) (remote_ndaa10321e): the rented stream, tied to the 19 Nov 2026 IFR in the baseline (no double count)
+    CHIPS_rented: 1
+    reach:CHIPS_rented: nonfab.rented.reach.NDAA10321e
+    lag:CHIPS_rented: 0
+    # Secs. 10301-10306, Chip Security Act (csa_ndaa10301): the smuggled stream, the only smuggled keys (no model.measures CSA);
+    # in the package the reach row is the package row (CSA + the Sec. 10322(a) penalty, 0 | 0.25 | 0.5, D-RS-FIX237-05), in place of
+    # csa10301's own (one smuggling key, not a second)
+    CHIPS_smuggled: 1
+    reach:CHIPS_smuggled: nonfab.smuggled.reach.ndaa_fy27_pkg
+    lag:CHIPS_smuggled: nonfab.smuggled.csa10301_lag_q
+    # one sunset key governs every lever: false. Sec. 10323's five-year sunset (22 Dec 2031 at the central) falls after the 2030
+    # reporting horizon, so the key is inert through 2030Q4 (D-RS-ADD237-10, -10a; false is (j)(2)'s reading for cells past the
+    # sunset); ECRA 1758A and Secs. 10301-10306 have no termination clause.
+    sunset: false
+model_flags:
+  # 1758A(b)(4)(D) (overwatch_ndaa10321): the 50% cap is statute, so an executive licensing concession cannot raise it
+  licensed_cap_rise: none
+note: >-
+  Components (central states): match_ndaa10323 (Sec. 10323 MATCH: countrywide controls, servicing licensed case by case
+  (ndaa10323.service_denial, D-RS-FIX237-02), allies not matched under US jurisdiction at the one-time waiver, every component
+  to the Chinese toolmakers cut as (k)(8)(C) covered facilities (D-RS-ADD237-15, -16), every tool group in; cut at enactment + 150 days, 2027Q3);
+  overwatch_ndaa10321 and remote_ndaa10321e (Sec. 10321, ECRA 1758A and 1758A(e)); csa_ndaa10301 (Secs. 10301-10306; its reach row replaced here by the package row
+  nonfab.smuggled.reach.ndaa_fy27_pkg, CSA + the Sec. 10322(a) penalty, D-RS-FIX237-05);
+  enf_ndaa10322 (Sec. 10322) and blade_ndaa10311 (Secs. 10311-10316) are out of scope (no channel) and add nothing. No old
+  RASA / CSA / OVERWATCH measure (the old entries stay as history). Every lever starts at the cut start (scenario.cut_start_q)
+  plus its lag.

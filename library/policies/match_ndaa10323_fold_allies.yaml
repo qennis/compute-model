@@ -1,0 +1,24 @@
+# FY27 NDAA Sec. 10323's fold state (match_ndaa10323_fold) with the allies following (D-RS-FILL238-01; the US fold with the allies following:
+# an executive fold implies the allies fold too): NL and JP ease their own cut after the US fold, with the follow lag / probability / relief rows
+# match_fold_allies reads for the match family (D114, phase 5 A4), and only in runs where the US fold is drawn (ease_after_us). No
+# H200 release (one thing at a time). The grid pairs it with retal_tcf (concession_u).
+id: match_ndaa10323_fold_allies
+kind: policy
+label: "FY27 NDAA Sec. 10323 fold, US fold and the allies following"
+status: example
+sources: [D-RS-FILL238-01, D-RS-P1NDAA-03, D-RS-FIX237-04, D114]
+base: match_ndaa10323_fold
+hits:
+  china:
+    ease_q:NL: fold.q+allyfold.NL.follow_lag_q
+    ease_u:NL: allyfold.NL.follow_u
+    ease_prob:NL: allyfold.NL.follow_prob
+    ease_goods:NL: allyfold.NL.follow_relief_goods
+    ease_service:NL: allyfold.NL.follow_relief_service
+    ease_after_us:NL: true
+    ease_q:JP: fold.q+allyfold.JP.follow_lag_q
+    ease_u:JP: allyfold.JP.follow_u
+    ease_prob:JP: allyfold.JP.follow_prob
+    ease_goods:JP: allyfold.JP.follow_relief_goods
+    ease_service:JP: allyfold.JP.follow_relief_service
+    ease_after_us:JP: true

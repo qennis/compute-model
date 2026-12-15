@@ -1,0 +1,16 @@
+{
+ "part": "rental",
+ "build": "cc616859",
+ "git_head": "76f66e6c",
+ "run_id": "artfig2-fill-rental seeds 1-5 n 10000 (scripts 76f66e6c, model cc616859, R0, China only)",
+ "n": 10000,
+ "decision": "D-RS-ARTFIG2-07",
+ "checks": {
+  "ndaa_fy27_final+retal_tc s1": 0.0,
+  "ndaa_fy27_final+retal_tc s2": 0.0,
+  "ndaa_fy27_final+retal_tc s3": 0.0,
+  "ndaa_fy27_final+retal_tc s4": 0.0,
+  "ndaa_fy27_final+retal_tc s5": 0.0
+ },
+ "seconds": 11
+}

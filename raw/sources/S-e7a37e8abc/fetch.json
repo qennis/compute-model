@@ -1,0 +1,23 @@
+{
+ "source_id": "S-e7a37e8abc",
+ "url": "https://www.ecfr.gov/current/title-15/section-734.14",
+ "url_normalized": "https://www.ecfr.gov/current/title-15/section-734.14",
+ "retrieved_at": "2026-10-22T15:51:04Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-734/section-734.14",
+ "redirects": [
+  "https://www.ecfr.gov/current/title-15/section-734.14"
+ ],
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 80719,
+ "sha256": "7f2aed8d327628a057d55828b7c879bd68f0b51e58fa8ba0d1a9f789ef194067",
+ "payload": "raw/sources/S-e7a37e8abc/payload.html",
+ "warc": "raw/sources/S-e7a37e8abc/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "",
+ "wayback_timestamp": "",
+ "wayback_status": "",
+ "wayback_lookup": "failed: JSONDecodeError"
+}

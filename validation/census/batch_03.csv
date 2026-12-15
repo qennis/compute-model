@@ -1,0 +1,1040 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B13-010","cited by a handoff proposal","B13","","china.card_hour_use_share","0.3|0.34|0.37","0.3","0.34","0.37","","2026-09-29","","","","B","","","T-81995d1224","TMTPost via ChinaTalk (32%, H1 2024); CAICT via Securities Times (36.8%, 2025); Inspur via Securities Times (about 30%, 2026Q1)","","","","","",""
+"B13b_subsystems-007.1","read by a derivation","B13b","scanner / wafer stage: position measurement (encoder heads, grid plates) and grid calibration","drift_q","0|0.01|0.04","0.0","0.01","0.04","1/quarter","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. ASML patent US9310698B2 (opened): 'over time, system performance parameters will drift'; sources include 'positioning drift in mirrors (XT) or grid plates and encoders (NXT)'; the stability module 'automatically resets the system to a pre-defined baseline each day' from a monitor wafer read on a scatterometer","","","","","",""
+"B13b_subsystems-007.2","read by a derivation","B13b","scanner / wafer stage: position measurement (encoder heads, grid plates) and grid calibration","china_recal","0.4|0.7|0.9","0.4","0.7","0.9","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. ASML patent US9310698B2 (opened): 'over time, system performance parameters will drift'; sources include 'positioning drift in mirrors (XT) or grid plates and encoders (NXT)'; the stability module 'automatically resets the system to a pre-defined baseline each day' from a monitor wafer read on a scatterometer","","","","","",""
+"B13b_subsystems-022.2","read by a derivation","B13b","tsv_etch / deep silicon etch chamber: profile and depth uniformity","china_recal","0.5|0.8|1.0","0.5","0.8","1.0","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found, by analogy with the etch rows","","","","","",""
+"B18-013","read by a derivation","B18","","import.pullforward_share.vs_2026","0|0.15|0.4","0.0","0.15","0.4","","2026-09","","","","C","","","T-2e4687175b","CTS 2026 pp. 117-118 (opened): 69 systems in 2026 in all scenarios; then 'Diminished' 55 a year, 'Robust' and '2024-2025 pace' 90, 'Acceleration' 120","","","","","",""
+"B18-023","read by a derivation","B18","","fold.lag_q","0.25|0.5|2","0.25","0.5","2.0","","2025-11-10","","","","B","","","T-a8939a8106","Affiliates Rule: Chinese response 9 Oct 2025, suspension announced 30 Oct, formal 10 Nov (21 and 32 days); magnets 4 Apr 2025 to Geneva 12 May and London 9-10 Jun (38 and 67 days); Nexperia 4 Oct to 19 Nov 2025 (46 days)","","","","","",""
+"B19-016","read by a derivation","B19","","allyfold.JP.solo_relief_service","0|0.4|1.0","0.0","0.4","1.0","share","2026","","","","C","","","T-5578109c81","B17 sec. 4c; my reasoning","","","","","",""
+"B21-039","read by a derivation","B21","","hbm_tsv.A_rel_start","0.1|0.35|1.0","0.1","0.35","1.0","multiple of baseline tool imports","2025","","","","C","","","T-f1e7b47525","AMEC H1 2025 (A, capability and repeat orders); ChinaTalk Dec 2025 (B, opinion: self-sufficient TSV formation); 2024 broker (almost all imported)","","","","","",""
+"B4-016","read by a derivation","B4","","west.tungsten.china_share","0.1|0.4|0.8","0.1","0.4","0.8","share","2026-08","","","","C","","","T-6ff67cd9a0","USGS MCS 2026; SMM (WF6 exports rising, WF6 not on the control list)","","","","","",""
+"B5-005","read by a derivation","B5","","default.group.service_recover","0|0.5|1","0.0","0.5","1.0","share","2025-12","","","","C","","","T-485659a753","CXMT prospectus; SMIC 2025; YMTC","","","","","",""
+"B5-011","read by a derivation","B5","","litho.stage_optics.r_keep","0.05|0.5|0.95","0.05","0.5","0.95","share","2026-09","","","","C","","","T-06f7952b41","FT Dec 2025 (earlier memo); CTS (Zeiss optics rumoured circulating)","","","","","",""
+"B9-008","read by a derivation","B9","","west.gate_ceiling","3.8|6.4|10.3","3.8","6.4","10.3","multiple of P_W0","2026-10","","","","C","","","T-e536900550","west_gate.md; Goldman capex +12% in 2028 (snippet); Citi 55 GW new by 2030 (snippet)","","","","","",""
+"P1S-053","read by a derivation","pair1_china_tool_parts","CoorsTek ceramics production in Japan","other","CoorsTek expanded semiconductor ceramics capacity at Oguni (Yamagata) and Kawatana (Nagasaki), ex-Toshiba Ceramics/Covalent sites; start-up 2024; ~300 new staff","","","","qualitative","2022-07 (announcement)","","","","B","","","S-2f556e2655","CoorsTek press release","https://www.coorstek.com/en/news-events/news/coorstek-announces-capacity-investments-in-japan/","raw/sources/S-2f556e2655","","","",""
+"P2A-033","read by a derivation","pair2_china_litho_materials","Cymer ArFi power spec (benchmark for domestic laser)","substitution","XLR 700ix/900ix/1000ix 60-90 W; XLR 800ix 60-120 W; 1000ix 6.75 kHz, bandwidth <±1 fm (DynaPulse 3) vs 700ix 300±5 fm","","","","W / kHz / fm","2024-10","","","","A","","","S-c7de786ba1","Cymer ArFi product pages","https://www.cymer.com/arfi/","raw/sources/S-c7de786ba1","","","",""
+"P3A-055","read by a derivation","pair3_us_grid_power","FEOC-compliant ESS cell supply","substitution","US 'likely to have around a 10% FEOC-compliant capacity surplus in 2026' (assumes 100% utilization; Korean EV plants historically 70-80%); Korean suppliers >80% of FEOC-compliant ESS cell capacity; 2025 storage installed ~49 GWh (WoodMac/ACP)","","","","% surplus","Jan 2026","","","","C","","","S-1f48b3d729","Solar Power World (5 Jan 2026) quoting Intertek CEA","https://www.solarpowerworldonline.com/2026/01/almost-overnight-the-us-became-an-oversupply-market-for-ess-battery-cells/","raw/sources/S-1f48b3d729","","","",""
+"Q1-P01","a handoff proposal","Q1","proposed values for the model parameter svc.scanner_q1.loop_stop.overlay_mult (Q1 handoff, SUMMARY.md, 5. How the model's subsystem table should change (for the user to apply))","svc.scanner_q1.loop_stop.overlay_mult","1.1|2.1","1.1","","2.1","multiple of the loop-on overlay","2026-10-14","","","SUMMARY.md, 5. How the model's subsystem table should change (for the user to apply)","D","SUMMARY.md: ""Split brick into two regimes. Add regime (iii-a), where the loop software stops: a step of 1.1–2.1× in overlay, C/D."" bracket.md, 4. Three regimes, row ""(iii-a) ASML loop software (BaseLiner/GridMapper) stops, embedded control runs"": ""Loop-removed drift returns over weeks (W1-120, W1-169, W1-158; reasoning, D). Size proxy: PM-only vs loop control on serviced 2010–11 XT tools, +0.5–2.9 nm, 1.1–2.1× loop-on (W1-182, W1-189; C)""; rate form ""step, then uncorrected drift""; AI subfleet ""1.1–2.1× a 2.5 nm matched spec (W1-144, W1-145) is 2.75–5.1 nm; whether that exceeds critical multipatterning budgets is not shown (D)""; mature fleet ""Small against ~10 nm (W1-188), then slow fade"".","W1-120;W1-169;W1-158;W1-182;W1-189;W1-144;W1-145;W1-188","T-2c31a80bd6","research/Q1/SUMMARY.md, section SUMMARY.md, 5. How the model's subsystem table should change (for the user to apply)","","","","","",""
+"Q3-D-086","cited by a handoff keep row","Q3","priority_policy / NEW_ALL_CN / all_tools","Outcome of the MIIT 'white list' (non-AI precedent): as of 2022-04-28 (23 days after mechanism set on 04-05; ~12 days after public announcement), 86.8% of Shanghai's first 666 listed firms had resumed work; IC design/manufacturing/packaging firms 91%; autos 77%. MIIT built four lists totalling 1,624 firms and had 17 provinces build local lists. Measure is firm resumption rate, not input volumes.","91","77.0","91.0","91.0","% of listed firms resumed (IC 91; all 86.8; autos 77), as of 2022-04-28","2022-04-28","截至4月28日，上海市首批666家“白名单”企业复工率86.8%，其中汽车制造行业整车及零部件配套企业复工率达77%，集成电路设计、制造、封测等相关企业复工率91%。","As of 28 April, the resumption rate of Shanghai's first 666 'white list' firms was 86.8%; autos (OEMs and parts suppliers) 77%; IC design, manufacturing and packaging firms 91%.","answer to Q2 ('疏堵点卡点')","A","Lag from mechanism (2022-04-05) to 86.8%/91% resumption = 23 days. From Shanghai SHEITC guidance 04-16 = 12 days. The resumption rate is a share of firms, not of output; the rate for IC includes design houses and packagers.","","S-7b5e07608b","保“链”稳产助企业，全力以赴稳住工业增长——访工业和信息化部副部长辛国斌 (新华社 via 中新网)","https://www.chinanews.com.cn/gn/2022/05-01/9744588.shtml","raw/sources/S-7b5e07608b","build/source_text/S-7b5e07608b-9031a4ea9b-v3.txt","exact","archived source (live capture)","产，部分物流运输不畅，影响产业链供应链稳定运行。 　　工信部立即建立重点产业链供应链企业“白名单”制度，会同相关部门及时推动出台一系列政策，打出保畅稳链纾困“组合拳”。4月中旬以来，工业经济逐步显现出企稳向好的迹象。4月第二周起，工业用电量连续两周降幅收窄，手机信令监测的工业集聚区用工指数也出现趋稳回升的势头。总体看，困难是短期的、暂时的，工业经济长期向好的基本面不会改变，平稳发展的总体态势不会改变。 　　稳住工业增长，要把畅通产业链供应链作为首要任务，全力以赴保通保畅，稳定产业链大循环。这是当务之急，也是重中之重。落实落细重点产业链供应链企业“白名单”制度，保障重点企业稳定生产，着力打通一些地方还存在的堵点卡点。 　　与此同时，还要全力以赴助企纾困、扩大内需、稳定预期。推动已出台政策更好地落地见效，针对企业生产经营面临的实际困难，针对可能出现的新情况新挑战，制定完善应对预案，及时采取有力措施。 　　 疏堵点卡点：三方面发力保重点产业链运转顺畅 　　问：近一段时间，一些地方反映产业链供应链出现了堵点卡点，有的比较突出，目前情况怎样？将采取哪些措施保产业链供应链稳定畅通？ 　　答：针对前一段时间物流不畅的问题，工信部迅速采取行动，向重点地区派出前方工作组，聚焦防疫医疗物资、居民生活必需物资、农业生产重要物资、战略性新兴产业关键物资等四个领域建立重点企业“白名单”制度。先后分四批确定1624家重点企业，并指导17个省份建立了地方层面的重点企业“白名单”。搭建了汽车、集成电路、医疗物资等重点产业链供应链协调平台，确保重点产业链运转顺畅。 　　目前，重点地区、重点行业复工复产步伐加快。截至4月28日，上海市首批666家“白名单”企业复工率86.8%，其中汽车制造行业整车及零部件配套企业复工率达77%，集成电路设计、制造、封测等相关企业复工率91%。吉林省重点监测的50家骨干企业，复工率达98%。 　　下一步，工信部将从三个方面发力。一是确保重点企业稳定生产，推进各地保通保畅重点企业“白名单”区域互认，协调细化实化服务保障工作。二是确保重点行业稳定运行，集中资源优先保障汽车、装备制造、集成电路和医药等重点行业复工复产。三是确保重点区域产业畅通循环，聚焦长三角、珠三角等重点产业集聚区，采取点对点、一对一、短平快的方式，促进区域协同复工复产。 　　 抓重点产业：保生产促消费 稳住汽车产业基本盘 　　问：上海、吉林等地是主要的汽车生产地。近期，疫情导致部分企业生产停滞，对汽车产业造成哪些影响？全年汽车工业能否稳定增长？ 　　答：汽车是国民经济重要支柱产业，对于稳定经济发展全局具有重要意义。今年一季度，我国汽车产业发展势头良好。但3月以来，受疫情影响，部分整车和零部件生产企业生产停滞，市场终端消费下降，汽车产业受到较大冲击。 　　针对企业面临的现实困难，工信部建立“汽车产业链供应链畅通协调平台”，每日监测调度15家重点汽车企业集团(总产量约占全行业九成)生产情况，建立省、市、县工信部门协同工作机制和保障上海汽车产业复工复产专项协调机制，加大重点整车企业员工返岗、零部件供应商复产和物流运输协调保障。 　　4月22日到28日，全国15家重点汽车企业集团日均产量达到4.5万辆，较前一统计周期(4月15日至22日)提高70%，生产情况正逐步改善。我国汽车工业韧性强、市场空间大、梯度深，随着疫情防控成效显现，二季度的产销损失有望在下半年得到弥补，全年有望实现稳定增长。 　　下一步，工信部将继续加强协同联动，完善政策措施。一是尽快稳产达产，用"
+"Q3-I-108","cited by a handoff keep row","Q3","reconciliation / NEW_ALL_CN / all_tools","2025 flow check: CIP-type additions at the four listed producers (SMIC US$8.10bn, CXMT RMB 32.89bn, Hua Hong US$1.46bn, Nexchip equipment RMB 7.79bn) total about US$15.2bn = 0.30 of China's 2025 imports under HS 8486 (US$50.3bn) and 0.44 of front-end 84862x imports (US$34.7bn); AI-located additions (SMIC Shanghai site group incl. Lingang + CXMT) about US$10.3bn = 0.21 of 8486 imports.","0.21","0.15","0.21","0.3","share of 2025 equipment imports (value) entering AI-located sites","2025","(derivation)","","work/scripts/VI_fleet_split.py section E","C","Additions include buildings and domestic tools; imports include foreign fabs, parts and back-end tools. Upper bound 0.30 if the whole Shanghai group plus CXMT were AI; low 0.15 removes Lingang (assume half of Shanghai additions).","Q3-I-034;Q3-I-037;Q3-I-042;Q3-I-087;Q3-I-093","T-cf98d8a23f","Derived (VI_fleet_split.py section E)","see depends_on","","","not checkable","none",""
+"Q4-4-016","cited by a handoff proposal","Q4","nvidia_spec / A100 80GB SXM / n/a","dense BF16/FP16 TFLOPS; dense INT8 TOPS; HBM2e bandwidth; TDP","312 BF16 dense; 624 INT8 dense; 2,039 GB/s; 400 W","","","","TFLOPS/TOPS","A100 launched 2020-05 (80GB 2020-11)","BFLOAT16 Tensor Core 312 TFLOPS | 624 TFLOPS* ; INT8 Tensor Core 624 TOPS | 1248 TOPS* ; GPU Memory Bandwidth 1,935 GB/s | 2,039 GB/s ; Max TDP 300W | 400W","","Specifications","A","asterisk = with sparsity; dense BF16 = 312 (page's first number)","","S-8e443a8b66","NVIDIA A100 Tensor Core GPU (product page)","https://www.nvidia.com/en-us/data-center/a100/","raw/sources/S-8e443a8b66","build/source_text/S-8e443a8b66-f4de5b5fdd-v3.txt","mismatch","archived source (live capture)","ke BERT, A100 accelerates inference throughput up to 249X over CPUs. 
+ On the most complex models that are batch-size constrained like RNN-T for automatic speech recognition, A100 80GB’s increased memory capacity doubles the size of each MIG and delivers up to 1.25X higher throughput over A100 40GB. 
+ NVIDIA’s market-leading performance was demonstrated in  MLPerf Inference . A100 brings 20X more performance to further extend that leadership. 
+ 
+ 
+ 
+ 
+ Learn More About A100 for Inference 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Up to 249X Higher AI Inference Performance   Over CPUs 
+ BERT-LARGE Inference 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BERT-Large Inference | CPU only: Xeon Gold 6240 @ 2.60 GHz, precision = FP32, batch size = 128 | V100: NVIDIA TensorRT ™  (TRT) 7.2, precision = INT8, batch size = 256 | A100 40GB and 80GB, batch size = 256, precision = INT8 with sparsity.​ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Up to 1.25X Higher AI Inference Performance   Over A100 40GB 
+ RNN-T Inference: Single Stream 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ MLPerf 0.7 RNN-T measured with (1/7) MIG slices. Framework: TensorRT 7.2, dataset = LibriSpeech, precision = FP16. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ High-Performance Computing 
+ To unlock next-generation discoveries, scientists look to simulations to better understand the world around us. 
+ NVIDIA A100 introduces double precision Tensor Cores  to deliver the biggest leap in HPC performance since the introduction of GP"
+"Q6-1-025","cited by a handoff proposal","Q6","rule_us / rented","BIS guidance 31 May 2026: licence required for advanced computing items (3A090.a/b, 4A090.a/b) to entities headquartered in (or with ultimate parent in) D:5 or Macau wherever located (requirement dates from 17 Nov 2023, para 744.23(a)(3), 742.6(a)(6)(iii)(A)); bona fide data-centre operators need not cease ongoing use, storage, disposal or servicing 'until further notice from BIS'","","","","","qualitative","2026-05-31","Bona fide operators of data centers who are otherwise engaged in activities consistent with the EAR are not required to cease the ongoing use, storage, disposal, or servicing of advanced computing items because of this guidance, until further notice from BIS.","","p.1 (single page)","A","","","S-08f25d3b9a","Guidance Regarding Enforcement of License Requirements for Advanced Computing Items for Entities Headquartered in Country Group D:5 and Macau (BIS)","https://www.bis.gov/media/documents/bis-guidance-may-31-2026.pdf","raw/sources/S-08f25d3b9a","build/source_text/S-08f25d3b9a-383d96411b-v3.txt","exact","research agent's saved excerpt"," [May 31, 2026] 
+ 
+The Department of Commerce, Bureau of Industry and Security (BIS) is issuing this guidance to 
+clarify that a license is required to export advanced computing items to entities headquartered in 
+Country Group D:5 (see supplement no. 1 to part 740 of the Export Administration Regulations 
+(EAR) (15 CFR parts 730-774)) or Macau or with an ultimate parent company headquartered in 
+Country Group D:5 or Macau – even if the entities themselves are located outside Country 
+Group D:5 or Macau.  
+This license requirement was first introduced on November 17, 2023.  It was implemented via an 
+end-user control in § 744.23(a)(3) of the EAR and applied to all advanced computing items (e.g., 
+those specified in Export Control Classification Numbers (ECCNs) 3A090.a and .b, 4A090.a and 
+.b, and related .z paragraph items).  In January 2025, the AI Diffusion Rule transferred the 
+requirement for these “.a” items from § 744.23(a) into § 742.6 as part of a new worldwide 
+license requirement.  In May 2025, BIS announced that it would not be enforcing the AI 
+Diffusion Rule’s new compliance requirements.   
+Recently, BIS has received questions as to whether the preexisting license requirement 
+established in November 2023 is still being enforced for “.a” advanced computing items to 
+Country Group D:5 and Macau-headquartered entities located outside of destinations that were 
+subject to a license requirement prior to the AI Diffusion Rule.  The answer is yes.  Specifically, 
+a license requirement continues to apply under § 742.6(a)(6)(iii)(A) of the EAR to all 
+destinations outside the United States for these advanced computing items w"
+"Q6-1-028","cited by a handoff proposal","Q6","revocability / rented","ChinaTalk: remote-access (offshore) compute median ~1,026,000 H100e (600k-1.8M) at ~2026Q1; claim that 'due to latency requirements, Chinese actors likely cannot utilize this compute pool for large-scale training purposes'","1026000","600000.0","1026000.0","1800000.0","H100e","2026-04-07","However, the plain number does not properly explicate the compute's usefulness; due to latency requirements, Chinese actors likely cannot utilize this compute pool for large-scale training purposes.","","section 'Remote Access Compute'","C","","","S-b6518bc504","How Much Compute Does China Have? (ChinaTalk, Aqib Zakaria)","https://www.chinatalk.media/p/how-many-chips-does-china-have","raw/sources/S-b6518bc504","build/source_text/S-b6518bc504-8413f05d4f-v3.txt","exact","research agent's saved excerpt","this question remains unanswered. Today and tomorrow,  ChinaTalk  will attempt to answer the question using two very different methods. Today’s article attempts to estimate China’s compute via a bottom-up (supply-side) approach. This piece will try to brute-force count every chip procured through every possible means. Tomorrow’s article by Nick Corvino attempts a demand-side approach. That piece tries to deduce the amount of compute China has based on the needs of training and serving the country’s models. The two articles, hopefully, provide a solid range of estimates that inform policymakers, but also future researchers attempting to understand China’s compute supply. The work for the two articles was conducted independently, and only after completion did we compare notes.  Surprisingly, despite large uncertainties on both sides, we arrived at nearly the same number!  Both estimates were roughly 2.8 million H100e, and the convergence of estimates suggests we may be on the right track.  A disappointing disclaimer:  the answer is unknowable for any tight ranges.  Although both pieces get to  a  number —  one that we are confident is correct within an order of magnitude —  we would be shocked if it were accurate far beyond that.  The biggest reasons for high variability on the supply-side are twofold:  lack of understanding how much compute China accesses remotely, and the inherent opaqueness of chip smuggling operations. Ultimately, this analysis should not have required this much guesswork.  Without a concrete answer, the success of our export control regime and national"
+"Q6-3-005","cited by a handoff proposal","Q6","case / smuggled","servers purchased by Company-1 from the US manufacturer, 2024-2025; of which >= $510M diverted late Apr to mid-May 2025","2500","2500.0","2500.0","","USD million (approx, purchases at the defendants' direction)","2024 to 2025","between 2024 and 2025, Company-1 purchased approximately $2.5 billion worth of servers from the U.S. Manufacturer, many of which were assembled in the United States. ... Between late April 2025 and mid-May 2025 alone, at least approximately $510 million worth of the U.S. Manufacturer's servers, assembled in the United States, were diverted to China","","","A","none. B9b has $2.5bn and ~$0.5bn/3 weeks from snippets; this is the DOJ text. Note the $2.5bn is purchases by Company-1, and the indictment says 'many' assembled in US, and diversion 'many' of them: not stated all were diverted. $510M in ~3 weeks = ~$8.5M/day, i.e. an annualised pace of ~$3bn/yr at the peak.","","S-e73247bdcc","Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. AI Technology to China (DOJ OPA / SDNY indictment)","https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence","raw/sources/S-e73247bdcc","build/source_text/S-e73247bdcc-2b3dd6eb1d-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  Office of Public Affairs |  Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. Artificial Intelligence Technology to China | United States Department of Justice 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+        Skip to main content
+       
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ An official website of the United States government 
+ Here's how you know 
+ 
+ 
+ Here's how you know 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Official websites use .gov 
+ 
+              A  .gov  website belongs to an official government organization in the United States.
+             
+ 
+ 
+ 
+ 
+ 
+ 
+ Secure .gov websites use HTTPS 
+ 
+              A  lock  (    
+ 
+ Lock 
+ Locked padlock 
+ 
+ 
+ 
+ ) or  https://  means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites.
+             
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DOJ Menu 
+ 
+ 
+ 
+ 
+ U.S. Department
+                            of Justice
+                         
+ 
+ 
+ 
+ 
+ About 
+ 
+ 
+ 
+ 
+ The Attorney General 
+ 
+ 
+ 
+ 
+ Organizational Chart 
+ 
+ 
+ 
+ 
+ Budget & Performance 
+ 
+ 
+ 
+ 
+ History & Museum 
+ 
+ 
+ 
+ 
+ Privacy Program 
+ 
+ 
+ 
+ 
+ 
+ 
+ Our Work 
+ 
+ 
+ 
+ 
+ News 
+ 
+ 
+ 
+ 
+ Press Releases 
+ 
+ 
+ 
+ 
+ Speeches 
+ 
+ 
+ 
+ 
+ Videos 
+ 
+ 
+ 
+ 
+ Photo Galleries 
+ 
+ 
+ 
+ 
+ Blogs 
+ 
+ 
+ 
+ 
+ Podcasts 
+ 
+ 
+ 
+ 
+ 
+ 
+ Resources 
+ 
+ 
+ 
+ 
+ Guidance Documents 
+ 
+ 
+ 
+ 
+ Forms 
+ 
+ 
+ 
+ 
+ Publications 
+ 
+ 
+ 
+ 
+ Information for Victims in Large Cases 
+ 
+ 
+ 
+ 
+ Justice Manual 
+ 
+ 
+ 
+ 
+ Business and Contracts 
+ 
+ 
+ 
+ 
+ 
+ 
+ Grants 
+ 
+ 
+ 
+ 
+ Employment 
+"
+"Q6-3-015","cited by a handoff proposal","Q6","route / smuggled","China-recorded imports of Malaysian-origin servers, monthly average by period; window Apr 2024-Jun 2025 $3.75bn at $106k per machine","250","50.0","250.0","250.0","USD million per month (window $250M; after Sep 2025-Jun 2026 $50M)","2022-01 to 2026-06","Window (Apr 2024-Jun 2025) $250M $105,700 | Transition (Jul-Aug 2025) $126M $77,000 | After (Sep 2025-Jun 2026) $50M $11,600","","","B","Decline: $250M -> $50M a month = -80%; after the transition, per-machine price fell from $105.7k to $11.6k, i.e. the AI-server signature is gone (ordinary servers). Wind-down took ~2 months; ramp took ~4 months after Oct 2023 control. 150k H100e = $3.75bn / H100 price (Epoch).","","S-d21528aab7","Trade data is consistent with more than $3 billion of chips smuggled into China via Malaysia (Epoch AI data insight)","https://epoch.ai/data-insights/malaysia-china-chip-smuggling","raw/sources/S-d21528aab7","build/source_text/S-d21528aab7-c6ef4e4a20-v3.txt","fuzzy","archived source (live capture)","he elevated prices during this period are more consistent with AI servers, which are substantially more expensive. This period falls between two important policy events: the  October 2023 export controls  on Nvidia’s A800/H800 chips to China, which until then were the highest-performing GPUs still legal to sell there, and the  July 2025 Directive No. 1/2025  by Malaysia’s Ministry of Investment, Trade and Industry (MITI), which required a 30-day advance notice and a permit for the export, transshipment, and transit of high-performance, US-origin AI chips. Outside this window, the imports of Malaysian-origin servers into China look completely different: 
+ 
+ Period Average monthly value Average price per machine Before (Jan 2022–Mar 2024) $42M $760 Window (Apr 2024–Jun 2025) $250M $105,700 Transition (Jul–Aug 2025) $126M $77,000 After (Sep 2025–Jun 2026) $50M $11,600 
+ Our monthly data shows that it takes around four months for the elevated flow to start after the US export controls are announced and about two months for the flow to wind down. The Jul–Aug 2025 transition period shows the directive taking effect, consistent with goods already cleared, the 30-day notice period, and shipping times. We exclude these two months from the headline figure to keep the corridor and its wind-down separate; including them would increase the total to $4.0 billion and the compute estimate to roughly 160,000 H100e. 
+ Since trade data is reported twice, once by the exporter and once by the importer, we can also check"
+"Q6-3-030","cited by a handoff proposal","Q6","seizure / smuggled","74 servers delivered to Chinese buyers (50 via Indonesia; 8 via Japan then Hong Kong); 56 servers seized in Taiwan; ordered 130 + 64; proceeds >$21.2M","56","56.0","56.0","130.0","servers seized in Taiwan (56 of 130 ordered = 43% seized by count of those attempted; 74 delivered = 57%)","2025-02 to 2025-H2 (export plan 'in July'; B300 shipments); indictment 2026-08-24","The remaining 56 were seized by the authorities in Taiwan.","","","B","Seizure share of attempted units: 56 / (74+56) = 43% (my arithmetic). Delivered 74 servers x 8 = 592 GPUs. Proceeds $21.2M / 74 = $287k per server (profit or sale proceeds not specified).","","S-47e0f13e30","8 indicted over illegal Nvidia server exports to China (CNA / Focus Taiwan, from Keelung prosecutors' statement)","https://focustaiwan.tw/society/202608240023","raw/sources/S-47e0f13e30","build/source_text/S-47e0f13e30-dbadc4a863-v3.txt","exact","archived source (live capture)","rom Wang at Supermicro's Taiwan branch and contacted Lu to provide information on another Chinese buyer, prosecutors said. Supermicro's Wang allegedly indicated to Lin that he knew about the illegal sale and agreed to share the proceeds with him. The two Chens then allegedly provided a false statement to Supermicro's Taiwan branch to obtain delivery of the 64 servers. The servers from the second transaction, along with the two servers from the first transaction, were delivered to Chinese buyers in three batches. Of those, 50 were shipped to China via Indonesia. In a third transaction involving another 64 servers, eight were shipped to Japan and then Hong Kong for delivery to Chinese buyers. The remaining 56 were seized by the authorities in Taiwan. Prosecutors said that Chen, the person in charge of Flying Tiger Technology Co., who is still at large, received illicit proceeds of more than US$21.2 million from the completed resale of 74 servers. In a related case, a man surnamed Ho (何), head of Quintai Electronics Co., Ltd. and a friend of Lin, allegedly issued four false invoices to Lu to conceal the flow of illicit proceeds, resulting in the diversion of about NT$39.16 million in Albatron assets, prosecutors said. Ho, Lin and Lu were separately charged with aggravated breach of trust under the Securities and Exchange Act. Washington has restricted exports of certain advanced Nvidia chips to China since 2022, but such chips continue t"
+"Q6-P01","a handoff proposal","Q6","proposed values for the model parameter nonfab.rented.share (Q6 handoff, 1. Proposed values)","nonfab.rented.share","0.55","0.25","0.55","1.1","x fab output per quarter at 2027Q1","2026-10-15","","","1. Proposed values","C","Rented additions 0.3 / 0.65 / 1.3M H100e/yr. Kept side by side: Epoch-tracked Johor/Batam sites +0.735M in Jan-Oct 2026 = 1.06M/yr annualised (Q6-D-001); SemiAnalysis +0.67 GW/yr converted = 0.33-0.80M/yr (Q6-D-002); B9b 0.5M.","Q6-D-001;Q6-D-002;B9b-007;Q6-1-002;Q6-1-009;Q6-1-010;Q6-V-001;Q6-V-002","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P03","a handoff proposal","Q6","proposed values for the model parameter nonfab.rented.growth_q_near (Q6 handoff, 1. Proposed values)","nonfab.rented.growth_q_near","0.03","-0.05","0.03","0.1","per quarter","2026-10-15","","","1. Proposed values","D","Leased GW doubling 2026-29 (Q6-1-023) and per-watt gains vs a front-loaded 2026 Johor ramp, host limits, renters' stated shift home (Q6-V-003). If one row must stay: -0.08 / 0.02 / 0.10.","Q6-1-023;Q6-V-003;Q6-D-001;Q6-1-021;Q6-1-019;B9-005;B9-010","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P04","a handoff proposal","Q6","proposed values for the model parameter nonfab.rented.growth_q_late (Q6 handoff, 1. Proposed values)","nonfab.rented.growth_q_late","0","-0.1","0","0.08","per quarter","2026-10-15","","","1. Proposed values","D","Leased GW doubling 2026-29 (Q6-1-023) and per-watt gains vs a front-loaded 2026 Johor ramp, host limits, renters' stated shift home (Q6-V-003). If one row must stay: -0.08 / 0.02 / 0.10.","Q6-1-023;Q6-V-003;Q6-1-036;Q6-1-021;Q6-2-027","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P05","a handoff proposal","Q6","proposed values for the model parameter nonfab.rented.reach (Q6 handoff, 1. Proposed values)","nonfab.rented.reach","0.05","0","0.05","0.2","share","2026-10-15","","","1. Proposed values","D","BIS 31 May 2026 guidance reaches new chips at Chinese-owned sites only, installed kept 'until further notice' (Q6-1-025). Bills need a Secretary determination (Q6-1-014/015).","Q6-1-025;Q6-1-014;Q6-1-015;Q6-1-029;Q6-1-018","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P06","a handoff proposal","Q6","proposed values for the model parameter nonfab.rented.rule_reach (Q6 handoff, 1. Proposed values)","nonfab.rented.rule_reach","0.5","0.2","0.5","0.85","share","2026-10-15","","","1. Proposed values","D","BIS 31 May 2026 guidance reaches new chips at Chinese-owned sites only, installed kept 'until further notice' (Q6-1-025). Bills need a Secretary determination (Q6-1-014/015).","Q6-1-025;Q6-1-014;Q6-1-015;Q6-1-035;Q6-1-021;Q6-1-034","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P07","a handoff proposal","Q6","proposed values for the model parameter nonfab.rented.rule_prob (Q6 handoff, 1. Proposed values)","nonfab.rented.rule_prob","0.1","0.03","0.1","0.25","probability","2026-10-15","","","1. Proposed values","D","Senate Banking no action since Jan 2026; Commerce draft not followed up by 15 Oct; Busan truce (Q6-1-020).","Q6-1-020;Q6-1-014;Q6-1-015;Q6-1-004;Q6-1-006;Q6-1-013","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P08","a handoff proposal","Q6","proposed values for the model parameter nonfab.rented.cut_lag_q (Q6 handoff, 1. Proposed values)","nonfab.rented.cut_lag_q","4","2","4","8","quarters","2026-10-15","","","1. Proposed values","D","Determination then rulemaking; Chip Security Act's 180-day clause is the nearest analogue (Q6-3-022). Existing 5-year leases may be grandfathered.","Q6-3-022;Q6-1-014;Q6-1-015","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P09","a handoff proposal","Q6","proposed values for the model parameter nonfab.licensed.share (Q6 handoff, 1. Proposed values)","nonfab.licensed.share","0.03","0.005","0.03","0.07","x fab output per quarter at 2027Q1","2026-10-15","","","1. Proposed values","C","Q6-2-038 (corrected).","Q6-2-038;Q6-2-001;Q6-2-002;Q6-2-003;Q6-2-007;Q6-2-008","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P10","a handoff proposal","Q6","proposed values for the model parameter nonfab.licensed.fill_prob (Q6 handoff, 1. Proposed values)","nonfab.licensed.fill_prob","0.12","0.03","0.12","0.3","probability","2026-10-15","","","1. Proposed values","D","P(US licences hold) x P(Beijing lifts the per-order gate by 2027) = 0.75 x 0.2 (Q6-2-040, corrected). No data point supports 0.7.","Q6-2-040;Q6-2-001;Q6-2-010;Q6-2-012;Q6-2-013;Q6-2-003;Q6-2-023;Q6-2-036-c1","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P11","a handoff proposal","Q6","proposed values for the model parameter nonfab.licensed.share_ration (Q6 handoff, 1. Proposed values)","nonfab.licensed.share_ration","0.03","0.005","0.03","0.07","x fab output per quarter at 2027Q1","2026-10-15","","","1. Proposed values","C","H200 0 in Feb-Jun 2026, ~20k in one quarter, guided 0 for Aug-Oct; MI308 0.01-0.04 (Q6-2-001/003/007/008).","Q6-2-001;Q6-2-003;Q6-2-007;Q6-2-008;Q6-2-038;Q6-2-002","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P12","a handoff proposal","Q6","proposed values for the model parameter nonfab.licensed.share_fill (Q6 handoff, 1. Proposed values)","nonfab.licensed.share_fill","0.4","0.1","0.4","0.83","x fab output per quarter at 2027Q1","2026-10-15","","","1. Proposed values","C","Cap reached in 12 / 6 / 3.4 quarters (Q6-2-039).","Q6-2-039;Q6-2-035;Q6-2-004;Q6-2-037;Q6-2-016","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P13","a handoff proposal","Q6","proposed values for the model parameter nonfab.licensed.cap (Q6 handoff, 1. Proposed values)","nonfab.licensed.cap","0.85","0.4","0.85","1","M H100e cumulative","2026-10-15","","","1. Proposed values","C","CNAS via B9b; per-firm 75-100k x ~10 (Q6-2-004, Q6-2-035). Rises only with US sales.","Q6-2-004;Q6-2-035;B9b-001;B9b-009","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P15","a handoff proposal","Q6","proposed values for the model parameter nonfab.licensed.growth_q_ration (Q6 handoff, 1. Proposed values)","nonfab.licensed.growth_q_ration","0","-0.15","0","0.05","per quarter","2026-10-15","","","1. Proposed values","D","Every move since 2022 was a step.","Q6-2-033;Q6-2-024;Q6-2-023;Q6-2-013","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P17","a handoff proposal","Q6","proposed values for the model parameter nonfab.smuggled.share (Q6 handoff, 1. Proposed values)","nonfab.smuggled.share","0.3","0.1","0.3","0.8","x fab output per quarter at 2027Q1","2026-10-15","","","1. Proposed values","C","2025: Epoch 0.40, ChinaTalk 0.26, Epoch Q4 allocation 0.32 (Q6-D-003). No 2026 estimate; 2026 signals mostly down (Q6-3-007, -015, -005, -030).","Q6-D-003;Q6-3-007;Q6-3-015;Q6-3-005;Q6-3-030;Q6-3-010;Q6-3-011;Q6-1-019","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P19","a handoff proposal","Q6","proposed values for the model parameter nonfab.smuggled.growth_q_near (Q6 handoff, 1. Proposed values)","nonfab.smuggled.growth_q_near","-0.02","-0.1","-0.02","0.06","per quarter","2026-10-15","","","1. Proposed values","D","Enforcement tightened on three layers in 2026; per-chip gains push up.","Q6-3-007;Q6-3-015;Q6-3-005;Q6-3-030;Q6-3-020;Q6-3-032","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P20","a handoff proposal","Q6","proposed values for the model parameter nonfab.smuggled.growth_q_late (Q6 handoff, 1. Proposed values)","nonfab.smuggled.growth_q_late","-0.02","-0.12","-0.02","0.08","per quarter","2026-10-15","","","1. Proposed values","D","Enforcement tightened on three layers in 2026; per-chip gains push up.","Q6-3-022;Q6-3-032;Q6-3-023","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P21","a handoff proposal","Q6","proposed values for the model parameter nonfab.smuggled.reach (Q6 handoff, 1. Proposed values)","nonfab.smuggled.reach","0.3","0.15","0.3","0.55","share","2026-10-15","","","1. Proposed values","C","Detection prior 25% (assumption); one route -80%; 43% seized in one detected case.","Q6-3-012;Q6-3-015;Q6-3-030;Q6-1-019;B9b-021","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P22","a handoff proposal","Q6","proposed values for the model parameter concession.licensed_add_ration (Q6 handoff, 1. Proposed values)","concession.licensed_add_ration","0.02","0","0.02","0.07","x fab output per quarter at 2027Q1","2026-10-15","","","1. Proposed values","C","H20 concession ~0; H200 concession 0.022 averaged, 0.067 at peak.","Q6-2-025;Q6-2-033;Q6-2-003;Q6-2-001;Q6-2-002;Q6-2-009;Q6-2-032;Q6-2-013;B9b-009","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q6-P23","a handoff proposal","Q6","proposed values for the model parameter concession.licensed_add (Q6 handoff, 1. Proposed values)","concession.licensed_add","0.02","0","0.02","0.07","x fab output per quarter at 2027Q1","2026-10-15","","","1. Proposed values","C","As above [the concession.licensed_add_ration row: H20 concession ~0; H200 concession 0.022 averaged, 0.067 at peak].","Q6-2-025;Q6-2-033;Q6-2-003;Q6-2-001;Q6-2-002;Q6-2-009;Q6-2-032;Q6-2-013;B9b-009","T-731316e541","research/Q4/Q6/model_handoff.md, section 1. Proposed values","","","","","",""
+"Q7-A-056","cited by a handoff proposal","Q7","throughput / GLOBAL / wafer grinder-polisher with in-line wet polish (Accretech PG3000RMII, 300mm/200mm)","OEM-stated throughput of PG3000RMII grind + wet polish: 20 wafers per hour at 25 um final thickness (300mm); not HBM-labelled but the 25 um class matches HBM core-die thickness","20","","20.0","","WPH (at 25 um final thickness)","2026-10-15","Enables high throughput (20 WPH @ 25 um)","","","A","","","S-6738297f59","PG3000RMII | Polish Grinder (ACCRETECH product page)","https://www.accretech.com/en/product/semicon/semi/polish/pg3000rmx.html","raw/sources/S-6738297f59","build/source_text/S-6738297f59-d23d2d4bcb-v3.txt","exact","archived source (live capture)","ing Equipment 
+ Polish Grinders 
+ PG3000RMII 
+ 
+ 
+ 
+ 
+ 
+ Semiconductor Manufacturing Equipment 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Products 
+ Event 
+ Support 
+ FAQ 
+ Contact 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Φ300mm 
+ Φ200mm 
+ 
+ 
+ 
+ 
+ High accuracy grinding/polish equipment covers device miniaturization and thinning process in recent years Significantly renewed RM mechanism (DC tape attachment and BG tape demounting) 
+ PG3000RMII 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ FAQ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Support 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Contact Us 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Catalog download 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Feature 
+ 
+ 
+ 
+ 
+ 
+ 
+ Realizes damage-free processing through high accuracy grinding and wet polishing 
+ 
+ 
+ 
+ 
+ 
+ Enables high throughput (20 WPH @ 25 um) 
+ 
+ 
+ 
+ 
+ 
+ Supports gettering function for memory device 
+ 
+ 
+ 
+ 
+ 
+ RM (DC tape attachment and BG tape demounting) system suitable for thin items process 
+ 
+ 
+ 
+ 
+ 
+ User-friendly operability and equipped with operation analysis system 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ TOP 
+ Solution / Products 
+ Semiconductor Manufacturing Equipment 
+ Semiconductor Manufacturing Equipment 
+ Polish Grinders 
+ PG3000RMII 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ About ACCRETECH 
+ 
+ 
+ Message from the Management 
+ 
+ 
+ Tokyo Seimitsu’s Aspiration 
+ 
+ 
+ Management Policy 
+ 
+ 
+ Company Profile 
+ 
+ 
+ Business introduction 
+ 
+ 
+ History 
+ 
+ 
+ About Directors 
+ 
+ 
+ Document Library 
+ 
+ 
+ Code of Conduct 
+ 
+ 
+ Location "
+"Q7-A-098","cited by a handoff keep row","Q7","site_identity / CXMT_HBM_BE / CXMT Shanghai HBM packaging facility (status)","Qualitative: Reuters (29 Jun 2026, three anonymous sources) refers to an 'existing Shanghai facility focused on high-bandwidth memory (HBM) packaging' of CXMT, separate from a new Shanghai DRAM fab under construction. No capacity, tool count or start date given.","","","","","","2026-06-29","In addition to its existing Shanghai facility focused on high-bandwidth memory (HBM) packaging, CXMT has begun building a new DRAM plant in the city, two of those sources said.","(same)","section 'DOUBLING CAPACITY'","C","","Q7-A-010;Q7-A-011","S-f0f0e22607","Reuters via Investing.com, Exclusive: China's CXMT wins $3 billion memory supply deal with Tencent, sources say","https://www.investing.com/news/stock-market-news/exclusivechinas-cxmt-wins-3-billion-memory-supply-deal-with-tencent-sources-say-4764321","raw/sources/S-f0f0e22607","","exact","research agent's saved excerpt",""
+"Q7-C-134","cited by a handoff keep row; cited by a handoff proposal","Q7","localisation_share / NEW_YMTC / all fab tools incl. 3D NAND stacking tools (front end; not HBM back end)","YMTC domestic-tool share: fleet-wide 'adoption rate' (base unstated) and Phase 3 fab (equipment sourced from Chinese suppliers, base unstated: tools/value), April 2026; plus the national fab-average range quoted in the same article","45","15.0","45.0","50.0","% (YMTC overall ~45; Phase 3 'more than 50%'; Chinese fabs overall 15-30%)","2026-04-14","More than 50% of Phase 3's equipment has been sourced from Chinese suppliers, including tools for vertical stacking of 3D NAND layers. ... Currently, YMTC's domestic tool adoption rate sits at around 45%, already the highest of any Chinese fab. Phase 3 is the first YMTC fab where domestic tooling crosses the halfway mark. Phase 1 and Phase 2, both already running in Wuhan, were built largely on Western equipment before the 2022 Entity List designation ... Domestically manufactured equipment accounts for just 15% to 30% of the total tools deployed in Chinese fabs","(original English)","article body paras 3-5","B","Ramp episode: YMTC Entity-Listed Dec 2022 (stated in article); fleet-wide domestic share about 45% by Apr 2026, i.e. about 3.3 years, from a fleet 'built largely on Western equipment'; the new fab started later and exceeds 50%. Base of the 45% (count vs value, which fabs) is not stated.","Q7-C-075;Q7-C-076;Q7-C-080","S-5f86d40510","China's premiere memory-maker YMTC plans two additional Wuhan fabs using homegrown chipmaking tools (Tom's Hardware, relaying a Reuters exclusive of 2026-04-14)","https://www.tomshardware.com/tech-industry/semiconductors/ymtc-planms-two-additional-wuhan-fabs","raw/sources/S-5f86d40510","build/source_text/S-5f86d40510-bf24f69f0e-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ China's premiere memory-maker YMTC plans two additional Wuhan fabs using homegrown chipmaking tools — Phase 3 crosses 50% domestic tooling threshold | Tom's Hardware 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to main content 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Join Tom’s Hardware today 
+ 
+ 
+ 
+ Upgrade to Tom’s Hardware Premium 
+ 
+ 
+ 
+ 
+ 
+Explore
+ 
+ 
+GO PREMIUM
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Choose how you want to join Tom’s Hardware
+ 
+ 
+ 
+ 
+ MEMBER 
+ Get started with free access to reviews, badges and discussions. 
+ 
+ 
+Become a member
+ 
+ 
+ 
+ Premium member 
+ Unlock exclusive tools and insights for enthusiasts who want more. 
+ 
+ 
+ 
+ 
+ 
+ 
+Bench Database
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Exclusive Features
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Roadmaps
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Deep Analysis
+ 
+ 
+ 
+ 
+Become a premium member
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Go beyond the headlines with Tom’s Hardware Premium 
+ Access Bench, Roadmaps, deep analysis and other exclusive tools. 
+ 
+ 
+Explore PREMIUM
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Bench Performance Database 
+ Dive into our proprietary testing data and compare hardware with detailed benchmarks. 
+ 
+ 
+ 
+ 
+ 
+ Deep-Dive Analysis 
+ Go beyond the headlines with expert reporting on the hardware industry. 
+ 
+ 
+ 
+ 
+ 
+ Hardware Roadmaps 
+ Track upcoming CPUs, GPUs and tech releases before they arrive. 
+ 
+ 
+ 
+ 
+ 
+ Exclusive Long-Form Features 
+ In-depth features, interviews and insider stories from the world of hardware. 
+ 
+ 
+ 
+ 
+ 
+ Uptime Premium Newsletter 
+ Expert insights and analysis delivered to your inbox. 
+ 
+ 
+  of
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Bench Performance Database 
+ Dive into our proprietary testing data and compare hardware with detailed benchmarks. 
+ 
+ 
+ 1 
+of
+ 5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Deep-Dive Analysis 
+ Go beyond the headlines with expert reporting on the hardware industry. 
+ 
+ 
+ 2 
+of
+ 5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Hardware Roadmaps 
+ Track upcoming CPUs, GPUs and tech releases before they arrive. 
+ 
+ 
+ 3 
+"

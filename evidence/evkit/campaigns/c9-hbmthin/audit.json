@@ -1,0 +1,28 @@
+{
+ "queries": 35,
+ "unplanned_queries": 1,
+ "results": 305,
+ "seen": 249,
+ "captured": 55,
+ "packets": 2,
+ "packets_passed": 2,
+ "by_direction": {
+  "widens": 1,
+  "shifts": 1
+ },
+ "queries_per_packet": 17.5,
+ "direction_seen": {
+  "widens": 8,
+  "unclear": 6,
+  "shifts": 1,
+  "none": 7
+ },
+ "widen_filed_vs_seen": 0.12,
+ "preregistered": "yes",
+ "zero_hit_queries_by_param": {
+  "hbm.headroom": 2,
+  "hbm_thin.wheel_blade.delta_q": 2,
+  "hbm_thin.wheel_blade.alpha": 2
+ },
+ "notes": 11
+}

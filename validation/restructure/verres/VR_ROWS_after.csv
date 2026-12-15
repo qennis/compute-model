@@ -1,0 +1,801 @@
+evidence_id,classes,own_status,status_in_force,derived,reading,fails
+W1-012,en dash,verified,verified,True,,False
+W1-024,shared scale,verified,verified,True,declared unit scale: '5' x1; '10' x1,False
+W1-104,number words,corrected,corrected,True,,False
+W2-114,number words,verified,verified,False,declared unit scale: 'one' (words) x1,False
+W2-170,number words,corrected,corrected,False,declared unit scale: '3.3' x1,False
+W3-088,number words,verified,verified,False,declared unit scale: 'twelve' (words) x1,False
+W4-034,en dash,corrected,corrected,False,declared unit scale: '1' x1,False
+W4-044,en dash,verified,verified,False,declared unit scale: '20' x1,False
+W4-067,number words,verified,verified,False,declared unit scale: '3.9' x1,False
+Q2-1-006,number words,verified,verified,False,declared unit scale: '5' x1,False
+Q2-1-012,number words,corrected,corrected,False,declared unit scale: '2.4' x1; '9.6' x1,False
+Q2-1-019,number words,verified,verified,False,declared unit scale: '7' x1,False
+Q2-1-023,number words,verified,verified,False,declared unit scale: '8' x1; '9' x1,False
+Q2-1-038,number words,corrected,corrected,False,declared unit scale: '4.5' x1; '9.0' x1,False
+Q2-1-042,number words,verified,verified,False,declared unit scale: '20' x1; '80' x1,False
+Q2-2-009,number words,corrected,corrected,True,declared unit scale: '228' x1,False
+Q2-2-015,number words,verified,verified,False,declared unit scale: '11.95' x1,False
+Q2-2-023,number words,verified,verified,True,declared unit scale: '13' x1; '5' x1; '23' x1,False
+Q2-2-031,number words,verified,verified,True,declared unit scale: '3' x1; '5' x1,False
+Q2-2-032,en dash;number words,verified,verified,True,declared unit scale: '7' x1; '10' x1,False
+Q2-2-033,number words,verified,verified,True,,False
+Q2-2-042,number words,corrected,corrected,True,,False
+Q2-3-013,number words,verified,verified,False,declared unit scale: '30' x1; '50' x1,False
+Q2-3-019,number words,verified,verified,False,declared unit scale: '99.3' x1; '100' x1,False
+Q2-3-021,number words,verified,verified,True,,False
+Q2-V-001,en dash,verified,verified,False,declared unit scale: '30' x1,False
+Q2-C-011,number words,verified,verified,False,declared unit scale: '650' x1,False
+Q3-D-025,number words,corrected,corrected,False,declared unit scale: 'three' (words) x1; '4' x1,False
+Q3-D-043,number words,verified,verified,True,declared unit scale: '400' x1,False
+Q3-D-054,en dash,corrected,corrected,True,declared unit scale: '300' x1,False
+Q3-D-063,number words,verified,verified,True,declared unit scale: '67%' as a fraction,False
+Q3-D-088,shared scale,verified,verified,True,,False
+Q6-1-002,number words,verified,verified,True,"declared unit scale: '100,000' x1",False
+Q6-1-011,number words,verified,verified,False,declared unit scale: '68.4' x1,False
+Q6-1-021,en dash,verified,verified,True,declared unit scale: '1' x1000; '4.5' x1000,False
+Q6-2-004,number words,verified,verified,True,,False
+Q6-2-015,number words,verified,verified,False,declared unit scale: '90%' as a fraction,False
+Q6-3-002,number words,verified,verified,True,declared unit scale: '400' x1,False
+Q6-3-008,number words,verified,verified,True,,False
+Q6-3-009,number words,verified,verified,True,"declared unit scale: '190,000' x1",False
+Q6-3-010,shared scale,verified,verified,True,,False
+Q6-3-018,number words,rejected,rejected,True,,False
+Q6-3-020,shared scale,verified,verified,True,,False
+Q6-3-024,number words,verified,verified,True,,False
+Q6-3-026,number words,verified,verified,True,,False
+Q4-1-007,en dash,verified,verified,True,,False
+Q4-1-008,en dash,verified,verified,True,,False
+Q4-1-011,shared scale,verified,verified,True,declared unit scale: '88.66%' as a fraction,False
+Q4-1-013,shared scale,corrected,corrected,True,,False
+Q4-1-014,shared scale,verified,verified,True,,False
+Q4-1-024,number words,verified,verified,True,declared unit scale: '1.6' x1e+06,False
+Q4-1-031,en dash,verified,verified,True,"declared unit scale: '200,000' x1",False
+Q4-2-003,en dash,verified,verified,True,,False
+Q4-2-027,number words,verified,verified,True,declared unit scale: '512' x1,False
+Q4-3-005,number words,verified,verified,True,,False
+Q4-3-027,number words,verified,verified,True,,False
+Q4-4-031,number words,verified,verified,True,,False
+Q5-R3-015,en dash,verified,verified,False,,True
+Q5-R3-032,number words,verified,verified,False,declared unit scale: '400' x1,False
+Q7-A-027,shared scale,verified,verified,False,declared unit scale: '84.96' x10000,False
+Q7-A-059,number words,verified,verified,False,declared unit scale: '40' x1,False
+Q7-A-065,shared scale,verified,verified,False,declared unit scale: '1' x1e+06; '2' x1e+06,False
+Q7-A-113,en dash,verified,verified,False,"declared unit scale: '1,000' x1; '3,000' x1",False
+Q7-B-013,en dash,verified,verified,True,declared unit scale: '75' x1,False
+Q7-B-037,number words,verified,verified,True,,False
+Q7-B-102,number words,verified,verified,True,,False
+Q7-B-111,en dash,corrected,corrected,True,,False
+Q7-B-121,shared scale,verified,verified,True,"declared unit scale: '8,000' x1",False
+Q7-B-125,number words,verified,verified,False,declared unit scale: 'four' (words) x1,False
+Q7-C-108,shared scale,verified,verified,False,,True
+W4-035-c1,en dash;number words,corrected,corrected,False,declared unit scale: 'six' (words) x1,False
+Q4-2-011-c1,number words,corrected,corrected,False,"declared unit scale: '9,600' x1",False
+Q3-D-093-c1,number words,corrected,corrected,True,,False
+Q8-R1-019,number words,verified,verified,False,declared unit scale: '90' x1,False
+Q8-R1-056,number words,verified,verified,False,declared unit scale: '90' x1,False
+Q8-R1-070,number words,verified,verified,False,declared unit scale: '60' x1,False
+Q8-R1-082,number words,verified,verified,False,declared unit scale: '30' x1,False
+Q8-R1-083,number words,verified,verified,False,declared unit scale: '90' x1,False
+Q8-R2-044,number words,verified,verified,False,declared unit scale: '90' x1,False
+EVK33-001,en dash,corrected,corrected,False,declared unit scale: '0.70' x1; '0.94' x1,False
+EVK33-002,en dash,corrected,corrected,False,declared unit scale: '100' x1; '130' x1,False
+EVK32-W1-020,en dash,corrected,corrected,False,declared unit scale: '0.5' x1; '4.5' x1,False
+EVK32-W1-148,number words,corrected,corrected,False,declared unit scale: '1' x1; '3' x1,False
+EVK32-W1-169,number words,corrected,corrected,True,declared unit scale: 'one' (words) x1; 'two' (words) x1,False
+EVK32-W1-172,number words,corrected,corrected,True,,False
+EVK32-W1-173,number words,corrected,corrected,True,,False
+EVK32-W1-183,number words,corrected,corrected,True,,False
+EVK32-W2-124,number words,corrected,corrected,True,declared unit scale: 'five' (words) x1,False
+EVK32-W4-061,number words,corrected,corrected,False,declared unit scale: '16' x1,False
+EVK32-W4-068,number words,corrected,corrected,True,declared unit scale: 'six million' (words) x1e-06,False
+EVK32-Q2-1-016,number words,corrected,corrected,True,,False
+EVK32-Q2-1-018,number words,corrected,corrected,True,declared unit scale: 'one-third' (words) x1,False
+EVK32-Q2-2-010,number words,corrected,corrected,False,declared unit scale: '24' x1; '19' x1; '38' x1,False
+EVK32-Q2-2-018,number words,corrected,corrected,True,declared unit scale: 'six' (words) x1; 'eight' (words) x1,False
+EVK32-Q2-2-024,number words,rejected,rejected,True,declared unit scale: 'a quarter' (words) x1,False
+EVK32-Q2-2-027,en dash,corrected,corrected,False,declared unit scale: '2' x1; '4' x1,False
+EVK32-Q2-2-041,number words,corrected,corrected,True,declared unit scale: 'three' (words) x1; 'four' (words) x1,False
+EVK32-Q3-D-032,en dash;number words,corrected,corrected,True,declared unit scale: 'three' (words) x1; 'six' (words) x1,False
+EVK32-Q3-D-044,en dash,corrected,corrected,False,declared unit scale: '4.5' x1,False
+EVK32-Q3-D-058,number words,corrected,corrected,False,declared unit scale: '30' x1; '90' x1,False
+EVK32-Q3-D-096,number words,corrected,corrected,True,,False
+EVK32-Q3-I-025,shared scale,corrected,corrected,True,,False
+EVK32-Q6-1-019,number words,corrected,corrected,True,,False
+EVK32-Q6-2-014,number words,corrected,corrected,False,"declared unit scale: '500,000' x1; '700,000' x1",False
+EVK32-Q6-2-031,number words,corrected,corrected,False,declared unit scale: '4' x1; '1' x1; '16' x1,False
+EVK32-Q6-2-037,number words,corrected,corrected,True,"declared unit scale: '2' x1e+06; '400,000' x1",False
+EVK32-Q7-A-047,number words,corrected,corrected,True,,False
+EVK32-Q7-A-081,number words,corrected,corrected,False,declared unit scale: '20' x1; '50' x1,False
+EVK32-Q7-A-099,en dash;number words,corrected,corrected,True,,False
+EVK32-Q8-R3-049,number words,corrected,corrected,True,,False
+EVK32-Q5-R1-009,number words,corrected,corrected,True,,False
+EVK32-Q5-R3-033,number words,corrected,corrected,True,,False
+Q4-3-011-c1,en dash,verified,verified,True,,False
+Q6-2-007-c1,number words,verified,verified,True,declared unit scale: '390' x1,False
+Q6-2-008-c1,number words,verified,verified,True,declared unit scale: '100' x1,False
+Q7-B-138-c1,number words,verified,verified,True,,False
+Q4-3-009-c1,en dash,verified,verified,True,,False
+W2-068-c1,number words,verified,verified,False,"declared unit scale: '2,000' x1",False
+W2-007-c1,en dash,verified,verified,False,"declared unit scale: '10,000' x1",False
+W2-009-c1,en dash,verified,verified,False,declared unit scale: '95' x1,False
+W2-061-c1,en dash,verified,verified,True,declared unit scale: '33' x1,False
+Q4-2-037-c1,shared scale;number words,verified,verified,True,"declared unit scale: '67,678' x1",False
+W2-026-c1,en dash,verified,verified,False,declared unit scale: '95' x1,False
+Q6-2-010-c1,number words,verified,verified,False,declared unit scale: '0.4' x1,False
+Q6-2-002-c1,number words,verified,verified,True,,False
+c2-002,en dash,verified,verified,False,declared unit scale: '10%' as a fraction; '12%' as a fraction,False
+RWP-001,number words,verified,verified,True,,False
+RWP-006,number words,verified,verified,True,,False
+RWP-011,number words,verified,verified,True,,False
+RWP-015,en dash,corrected,corrected,True,,False
+RWP-016,number words,corrected,corrected,True,,False
+RWP-017,number words,corrected,corrected,True,,False
+RWP-018,number words,corrected,corrected,True,,False
+RWM-007,en dash,unverified,failed verification,False,,True
+RWM-018,en dash,unverified,verified,False,"declared unit scale: '2,400' x1",False
+RFL-019,number words,verified,verified,True,declared unit scale: 'five' (words) x1; 'six' (words) x1,False
+RMK-017,en dash,corrected,corrected,True,,False
+RMK-018,number words,verified,verified,False,declared unit scale: 'half' (words) x1,False
+RMK-022,number words,corrected,corrected,False,declared unit scale: 'five' (words) x1,False
+RQA-001,number words,verified,verified,False,,True
+B9b-020-q1,number words,verified,verified,True,,False
+B9b-013-q1,number words,verified,verified,True,,False
+B3-020-c1-q1,en dash,verified,verified,True,,False
+RSTK-015,en dash,verified,verified,False,declared unit scale: '30%' as a fraction; '45%' as a fraction,False
+RSTK-022,shared scale,corrected,corrected,True,,False
+RSTK-024,shared scale,corrected,corrected,True,,False
+RPAP-007,number words,verified,verified,False,declared unit scale: 'one' (words) x1,False
+RPAP-023,number words,verified,verified,False,declared unit scale: '3' x1,False
+RPAP-027,number words,verified,verified,False,declared unit scale: '5' x1,False
+RPAP-031,number words,corrected,corrected,False,,True
+RHBM2-013,number words,unverified,verified,False,"declared unit scale: '240,000' x1",False
+RHBM2-014,number words,unverified,verified,False,declared unit scale: 'four' (words) x1,False
+RHBM2-019,number words,unverified,verified,True,,False
+RHBM2-023,number words,unverified,verified,False,"declared unit scale: '250,000' x1",False
+RHBM2-029,number words,unverified,verified,False,"declared unit scale: '750,000' x1",False
+RHBM2-031,number words,unverified,verified,False,declared unit scale: '30%' as a fraction,False
+RHBM2-032,number words,unverified,verified,False,declared unit scale: '11.7' x1e+06,False
+RASC-007,number words,verified,verified,False,declared unit scale: '2026' x1,False
+RASC-008,number words,verified,verified,False,,True
+RASC-009,number words,verified,verified,False,,True
+RASC-010,number words,verified,verified,False,,True
+RASC-013,number words,corrected,corrected,False,declared unit scale: '2027' x1,False
+RASC-035,number words,verified,verified,False,declared unit scale: '11.7' x1,False
+RENF-002,number words,verified,verified,False,declared unit scale: '90' x1,False
+RVOL-005,number words,verified,verified,True,,False
+RVOL-009,number words,verified,verified,False,declared unit scale: '1.5' x1e+06,False
+RVOL-010,number words,verified,verified,False,declared unit scale: '400' x1; '665' x1,False
+RVOL-014,en dash;number words,verified,verified,False,"declared unit scale: '20,000' x1; '100,000' x1",False
+RVOL-018,number words,verified,verified,False,"declared unit scale: '700,000' x1",False
+RVOL-019,number words,verified,verified,False,"declared unit scale: '150,000' x1",False
+RVOL-020,number words,verified,verified,False,"declared unit scale: '750,000' x1",False
+RVOL-022,number words,verified,verified,False,declared unit scale: 'eight' (words) x1,False
+RVOL-023,number words,verified,verified,False,declared unit scale: '1.2' x1e+06,False
+RVOL-024,number words,corrected,corrected,False,declared unit scale: '140' x1,False
+RRASA-030,shared scale,verified,verified,True,,False
+RMISS-004,number words,verified,verified,True,"declared unit scale: '653,000' x1",False
+RMISS-007,number words,corrected,corrected,False,"declared unit scale: '812,000' x1",False
+RMISS-010,number words,verified,verified,False,declared unit scale: '30' x1,False
+RBILLS-024,number words,verified,verified,True,,False
+RBILLS-028,number words,verified,verified,False,declared unit scale: 'four' (words) x1,False
+RWEBRE-001,number words,verified,verified,True,,False
+RWEBRE-006,number words,verified,verified,True,declared unit scale: 'two' (words) x1; 'three' (words) x1,False
+RWEBRE-007,number words,verified,verified,True,declared unit scale: 'three' (words) x1; 'four' (words) x1,False
+RWEBRE-009,shared scale,verified,verified,True,"declared unit scale: '500,000' x1; '179,000' x1; '1.18' x1e+06",False
+RWEBRE-016,number words,verified,verified,True,"declared unit scale: '500,000' x1",False
+RWEBRE-017,shared scale,verified,verified,True,"declared unit scale: '341,000' x1; '87,000' x1; '1.3' x1e+06",False
+RWEBRE-018,shared scale,verified,verified,True,"declared unit scale: '568,000' x1; '87,000' x1; '3.7' x1e+06",False
+RWEBRE-022,en dash,verified,verified,False,declared unit scale: '300' x1,False
+RTT-014,number words,verified,verified,True,,False
+RCC-008,number words,verified,verified,True,declared unit scale: '6' x1e+06,False
+RCC-010,number words,verified,verified,True,declared unit scale: '5%' as a fraction; '10%' as a fraction,False
+RCC-022,number words,verified,verified,True,"declared unit scale: '2,375' x1",False
+RCC-023,number words,verified,verified,True,declared unit scale: '0.29' x1; '0.15' x1; '0.30' x1,False
+RCC-028,en dash,verified,verified,True,"declared unit scale: '1,398' x1",False
+RPAT-003,shared scale,corrected,corrected,True,,False
+RDR-001,number words,verified,verified,True,declared unit scale: '4.6' x1000,False
+RDR-004,number words,verified,verified,True,declared unit scale: '50' x1,False
+RDR-021,number words,verified,verified,True,"declared unit scale: '300,000' x1",False
+RDR-033,number words,verified,verified,True,declared unit scale: 'two million' (words) x1,False
+RDR-038,number words,verified,verified,True,"declared unit scale: '200,000' x1",False
+RTIDY-001,number words,verified,verified,True,,False
+RRTL-005,en dash,verified,verified,True,declared unit scale: '36%' as a fraction,False
+RRTL-013,number words,verified,verified,True,,False
+RNDM-007,en dash,verified,verified,True,,False
+RNDM-010,number words,corrected,corrected,True,declared unit scale: midpoint of the quoted range '2-4'; '2' x1; '4' x1,False
+RHDM-004,shared scale,verified,verified,True,"declared unit scale: '205,329.82' x0.01",False
+RHDM-007,shared scale,verified,verified,True,"declared unit scale: '131,777.32' x0.01",False
+RFUZ-F07,shared scale,verified,verified,True,,False
+RFUZ-F08,number words,verified,verified,True,declared unit scale: 'a fifth' (words) x1,False
+RFUZ-L02,number words,verified,verified,True,,False
+RFUZ-S03,shared scale,verified,verified,True,,False
+RAIU-G07,en dash;number words,verified,verified,False,"declared unit scale: '100,000' x1; '20,000' x1",False
+RAIU-G16,number words,verified,verified,False,,True
+RAIU-G19,en dash,verified,verified,False,declared unit scale: '23%' as a fraction; '75%' as a fraction,False
+RAIU-E03,number words,corrected,corrected,True,"declared unit scale: '20,000' x1",False
+RAIU-E04,en dash,verified,verified,True,declared unit scale: '30' x1; '60' x1,False
+RERF-009,number words,corrected,corrected,False,declared unit scale: 'four' (words) x1,False
+RHAR-003,shared scale,verified,verified,True,"declared unit scale: '94,101.77' x0.01",False
+RWSR-102,number words,verified,verified,True,declared unit scale: '36%' as a fraction,False
+RWSR-105,en dash,verified,verified,True,declared unit scale: '4.9' x1,False
+RWSR-107,en dash,verified,verified,True,declared unit scale: '2' x1,False
+RMGR-002,number words,verified,verified,True,,False
+RMGR-005,number words,verified,verified,True,declared unit scale: '500' x1,False
+RMGR-016,number words,verified,verified,False,declared unit scale: 'a fifth' (words) x1,False
+RETR-101,number words,verified,verified,True,,False
+RETR-107,number words,verified,verified,True,,False
+RETR-108,number words,verified,verified,True,declared unit scale: '1.17' x1e+06,False
+RETR-109,number words,verified,verified,True,,False
+ROUT-001,shared scale,verified,verified,False,"declared unit scale: '986,000' x1; '662,000' x1; '1.4' x1e+06",False
+ROUT-002,shared scale,verified,verified,False,"declared unit scale: '1.3' x1e+06; '839,000' x1; '2.1' x1e+06",False
+ROUT-004,number words,verified,verified,True,,False
+RWIN-012,en dash,verified,verified,False,declared unit scale: '18' x1; '24' x1,False
+V3G-FAB-F24,number words,unverified,verified,False,declared unit scale: '17' x1; '333' x1,False
+PW-TRF-015,number words,verified,verified,False,declared unit scale: midpoint of the quoted range '25% to 30%'; '25%' as a fraction; '30%' as a fraction,False
+PW-TRF-020,number words,verified,verified,True,,False
+PW-TRF-021,number words,verified,verified,True,declared unit scale: '128' x1,False
+PW-TRF-022,number words,verified,verified,True,declared unit scale: '160' x1,False
+PW-TRF-028,number words,verified,verified,True,,False
+PW-TRF-034,number words,verified,verified,False,declared unit scale: 'three-fourths' (words) x1,False
+PW-TRF-035,en dash,verified,verified,True,declared unit scale: '250' x1; '130' x1,False
+PW-TRF-036,number words,verified,verified,False,declared unit scale: '2028' x1,False
+PW-TRF-040,number words,corrected,corrected,False,declared unit scale: '2027' x1,False
+PW-GOES-023,en dash,corrected,corrected,False,"declared unit scale: '37,000' x1",False
+PW-GOES-032,shared scale,verified,verified,False,declared unit scale: '524' x1,False
+PW-GOES-036,number words,verified,verified,False,declared unit scale: midpoint of the quoted range 'between half and three-quarters'; 'half' (words) x1; 'three-quarters' (words) x1,False
+PW-BAT-041,en dash,corrected,corrected,False,declared unit scale: '7.4' x1,False
+PW-BAT-042,en dash,corrected,corrected,False,declared unit scale: '71' x1,False
+PW-BAT-052,number words,verified,verified,False,declared unit scale: 'four' (words) x1,False
+PW-PV-003,number words,verified,verified,False,declared unit scale: '40%' as a fraction; '53%' as a fraction,False
+PW-PV-005,en dash;number words,verified,verified,False,,True
+PW-PV-006,en dash;number words,verified,verified,False,,True
+PW-PV-008,number words,verified,verified,False,declared unit scale: '70%' as a fraction,False
+PW-PV-011,shared scale,verified,verified,False,declared unit scale: '1.7' x1,False
+PW-PV-012,number words,verified,verified,False,,True
+PW-PV-015,number words,corrected,corrected,True,declared unit scale: '23' x1,False
+PW-PV-024,number words,verified,verified,False,,True
+PW-PV-028,number words,verified,verified,False,declared unit scale: '15.7' x1,False
+PW-PV-043,en dash,verified,verified,False,declared unit scale: '45.6%' as a fraction,False
+PW-YTT-008,number words,verified,verified,False,,True
+PW-YTT-012,number words,verified,verified,True,,False
+PW-YTT-025,number words,verified,verified,True,,False
+PW-YTT-026,number words,verified,verified,True,,False
+PW-YTT-031,number words,verified,verified,False,declared unit scale: 'two-thirds' (words) x1,False
+PW-YTT-034,number words,verified,verified,False,"declared unit scale: '1,150' x1",False
+PW-YTT-036,en dash,verified,verified,False,declared unit scale: '7.76' x1; '7.63' x1; '7.90' x1,False
+PW-YTT-041,number words,verified,verified,False,"declared unit scale: '5,000' x1",False
+PW-YTT-044,number words,verified,verified,False,,True
+PW-YTT-046,number words,verified,verified,False,"declared unit scale: '1,400' x1",False
+PW-YTT-052,number words,verified,verified,False,,True
+PW-YTT-055,number words,verified,verified,True,,False
+PW-YTT-056,number words,verified,verified,False,,True
+PW-YTT-057,number words,verified,verified,False,declared unit scale: '36%' as a fraction,False
+PW-GATE-003,number words,verified,verified,True,declared unit scale: '2.2' x1,False
+PW-GATE-004,number words,verified,verified,True,declared unit scale: '11.5' x1,False
+PW-GATE-007,number words,verified,verified,True,,False
+PW-GATE-008,number words,verified,verified,False,"declared unit scale: '7,481.1' x1",False
+PW-GATE-013,number words,verified,verified,False,declared unit scale: 'one-third' (words) x1,False
+PW-GATE-014,en dash,verified,verified,True,,False
+PW-GATE-015,number words,verified,verified,True,declared unit scale: '10' x1,False
+PW-GATE-019,number words,verified,verified,True,,False
+PW-GATE-027,number words,verified,verified,True,,False
+PW-GATE-029,number words,verified,verified,True,,False
+PW-GATE-030,number words,verified,verified,False,declared unit scale: '170' x1,False
+PW-GATE-035,en dash;number words,corrected,corrected,False,,True
+PW-GATE-031,number words,verified,verified,True,,False
+PW-NEWA-014,number words,verified,verified,False,declared unit scale: '125' x1; '77' x1,False
+PW-NEWA-017,number words,verified,verified,True,,False
+PW-NEWA-031,number words,verified,verified,False,,True
+PW-NEWA-042,number words,verified,verified,False,declared unit scale: '2028' x1,False
+PW-NEWB-009,number words,verified,verified,False,declared unit scale: '49.66%' as a fraction,False
+PW-NEWB-010,number words,verified,verified,False,declared unit scale: '2.6' x1,False
+PW-NEWB-015,number words,corrected,corrected,True,,False
+F2-001,number words,verified,verified,False,"declared unit scale: '600,000' x1",False
+F2-002,number words,verified,verified,False,"declared unit scale: '10,000' x1",False
+F2-004,number words,verified,verified,False,declared unit scale: '6' x1e+06,False
+F2-005,number words,verified,verified,False,,True
+F2-008,number words,verified,verified,False,declared unit scale: 'two' (words) x1,False
+F2-011,number words,verified,verified,False,,True
+F2-026,en dash,verified,verified,False,declared unit scale: '58' x1,False
+P1c-N05,number words,verified,verified,False,declared unit scale: '8' x1,False
+P1c-N06,number words,verified,verified,False,,True
+P1c-R03,number words,verified,verified,False,,True
+P1c-R06,number words,verified,verified,False,"declared unit scale: '110,000' x1",False
+R2-009,number words,verified,verified,False,,True
+R2-010,number words,verified,verified,False,declared unit scale: '225' x1,False
+R2-012,number words,verified,verified,False,declared unit scale: 'nine' (words) x1,False
+R2-022,number words,verified,verified,False,,True
+R2-023,number words,verified,verified,False,declared unit scale: '27' x1,False
+R2-024,number words,verified,verified,False,declared unit scale: '4.5' x1,False
+D1-016,number words,corrected,corrected,False,"declared unit scale: '2,061' x1",False
+D1-017,number words,verified,verified,False,declared unit scale: '20' x1,False
+D1-028,number words,corrected,corrected,False,,True
+D1-035,en dash,verified,verified,True,,False
+P1a-002,number words,verified,verified,False,declared unit scale: 'five' (words) x1; '40' x1,False
+P1a-015,en dash;number words,verified,verified,False,declared unit scale: '50%' as a fraction; '60%' as a fraction,False
+CM1-027,number words,verified,verified,False,,True
+P2b-B01,number words,verified,verified,False,declared unit scale: '13.8%' as a fraction,False
+P2b-B23,number words,verified,verified,False,declared unit scale: 'three' (words) x1,False
+P2b-B27,number words,verified,verified,False,declared unit scale: 'four' (words) x1,False
+P2b-O04,number words,verified,verified,False,,True
+P2b-O07,number words,verified,verified,False,,True
+MAG-052,number words,verified,verified,False,declared unit scale: '10%' as a fraction,False
+PWX-002,number words,verified,verified,False,declared unit scale: '36' x1; '18' x1,False
+PWX-003,number words,verified,verified,False,declared unit scale: '7' x1; '1' x1,False
+PWX-013,number words,verified,verified,False,declared unit scale: '26.2' x1,False
+PWX-014,number words,verified,verified,False,declared unit scale: '46%' as a fraction,False
+HW-035,number words,verified,verified,False,declared unit scale: '73.4' x1,False
+IFR-03,number words,unverified,unverified,False,"declared unit scale: '12,000,000' x1",False
+RT3-555,en dash,corrected,corrected,True,declared unit scale: '12%' as a fraction,False
+RT3b-115,en dash,verified,verified,True,declared unit scale: '41%' as a fraction,False
+RT3b-118,en dash,verified,verified,True,declared unit scale: '18%' as a fraction,False
+RT4-002,number words,verified,verified,True,"declared unit scale: '14,000' x1",False
+RT4-004,en dash,verified,verified,True,"declared unit scale: '5,000' x1",False
+RT4-006,en dash,verified,verified,True,declared unit scale: '700' x1,False
+RT4-007,en dash,verified,verified,True,"declared unit scale: '2,041' x1",False
+RT4-020,number words,corrected,corrected,True,,False
+RT4-022,number words,verified,verified,True,declared unit scale: 'two-thirds' (words) x1,False
+RT4-024,number words,verified,verified,True,,False
+RT4-039,number words,corrected,corrected,True,declared unit scale: '204' x1,False
+RT4-040,number words,verified,verified,True,,False
+RT4-102,number words,verified,verified,True,declared unit scale: 'three' (words) x1,False
+RT5-011,number words,verified,verified,True,declared unit scale: 'three' (words) x1; 'six' (words) x1,False
+RT5-019,number words,corrected,corrected,False,declared unit scale: '13.8%' as a fraction,False
+RT5-021,shared scale,corrected,corrected,False,"declared unit scale: '1,500' x1",False
+RT5b-013,number words,verified,verified,True,"declared unit scale: '98,283' x1",False
+RT5b-014,number words,verified,verified,True,"declared unit scale: '14,192' x1",False
+RT5b-019,en dash,verified,verified,True,"declared unit scale: '1,857' x1",False
+RT5b-023,shared scale,verified,verified,True,"declared unit scale: '1,747' x0.01",False
+RT5b-025,shared scale,verified,verified,True,,False
+RT6-019,en dash,verified,verified,True,,False
+RT6b-001,en dash,verified,verified,True,declared unit scale: midpoint of the quoted range '30–35%'; '30%' as a fraction; '35%' as a fraction,False
+RT6b-002,en dash,corrected,corrected,True,declared unit scale: midpoint of the quoted range '35–40%'; '35%' as a fraction; '40%' as a fraction,False
+RT6b-003,en dash,corrected,corrected,True,declared unit scale: midpoint of the quoted range '40–45%'; '40%' as a fraction; '45%' as a fraction,False
+RT6b-004,en dash,corrected,corrected,True,declared unit scale: midpoint of the quoted range '30–35%'; '30%' as a fraction; '35%' as a fraction,False
+RT6b-005,en dash,verified,verified,True,declared unit scale: midpoint of the quoted range '35–40%'; '35%' as a fraction; '40%' as a fraction,False
+RT6b-042,number words,verified,verified,True,declared unit scale: '9.5%' as a fraction; '7.6%' as a fraction,False
+RT6c-039,number words,corrected,corrected,True,declared unit scale: '29.3%' as a fraction,False
+RT7-021,number words,verified,verified,False,declared unit scale: '20' x1,False
+RT7-030,number words,verified,verified,True,declared unit scale: '200' x1,False
+RT7-031,number words,verified,verified,True,declared unit scale: '2.2' x1,False
+RT7-039,number words,verified,verified,True,declared unit scale: '300' x1,False
+RT8-036,shared scale,verified,verified,True,"declared unit scale: '8,541' x1",False
+RT8-041,number words,corrected,corrected,True,,False
+RT8-043,number words,verified,verified,True,declared unit scale: '50%' as a fraction,False
+RT9-010,number words,verified,verified,True,,False
+RT9-011,number words,verified,verified,False,,True
+RT9-031,number words,verified,verified,True,,False
+RT9-082,number words,corrected,corrected,False,,True
+RT10-135,number words,verified,verified,True,declared unit scale: '0.940000' x1,False
+RT10-136,number words,verified,verified,True,declared unit scale: '1.000000' x1,False
+RT10-137,number words,verified,verified,True,declared unit scale: '0.930000' x1,False
+RT10-138,number words,verified,verified,True,declared unit scale: '0.914000' x1,False
+RT10-139,number words,verified,verified,True,declared unit scale: '0.914000' x1,False
+RT10-140,number words,verified,verified,True,declared unit scale: '0.940000' x1,False
+RT10-141,number words,verified,verified,True,declared unit scale: '1.000000' x1,False
+RT10-142,number words,verified,verified,True,declared unit scale: '0.930000' x1,False
+RT10-143,number words,verified,verified,True,declared unit scale: '0.914000' x1,False
+RT10-144,number words,verified,verified,True,declared unit scale: '0.914000' x1,False
+RT10b-101,number words,verified,verified,True,declared unit scale: '0.940000' x1,False
+RT10b-102,number words,verified,verified,True,declared unit scale: '1.000000' x1,False
+RT10b-103,number words,verified,verified,True,declared unit scale: '0.930000' x1,False
+RT10b-104,number words,verified,verified,True,declared unit scale: '0.914000' x1,False
+RT10b-105,number words,verified,verified,True,declared unit scale: '0.914000' x1,False
+RT10b-106,number words,verified,verified,True,declared unit scale: '0.940000' x1,False
+RT10b-107,number words,verified,verified,True,declared unit scale: '1.000000' x1,False
+RT10b-108,number words,verified,verified,True,declared unit scale: '0.930000' x1,False
+RT10b-109,number words,verified,verified,True,declared unit scale: '0.914000' x1,False
+RT10b-110,number words,verified,verified,True,declared unit scale: '0.914000' x1,False
+RT10b-111,number words,verified,verified,True,declared unit scale: '0.870000' x1,False
+RT10b-112,number words,verified,verified,True,declared unit scale: '1.000000' x1,False
+RT10b-113,number words,verified,verified,True,declared unit scale: '0.870000' x1,False
+RT10b-114,number words,verified,verified,True,declared unit scale: '0.870000' x1,False
+RT10b-115,number words,verified,verified,True,declared unit scale: '0.870000' x1,False
+RT10b-116,number words,verified,verified,True,declared unit scale: '0.900000' x1,False
+RT10b-117,number words,verified,verified,True,declared unit scale: '1.000000' x1,False
+RT10b-118,number words,verified,verified,True,declared unit scale: '0.900000' x1,False
+RT10b-119,number words,verified,verified,True,declared unit scale: '0.900000' x1,False
+RT10b-120,number words,verified,verified,True,declared unit scale: '0.900000' x1,False
+RT10b-205,number words,verified,verified,True,declared unit scale: '1.000000' x1,False
+RT10b-206,number words,verified,verified,True,declared unit scale: '1.000000' x1,False
+RT10b-207,number words,verified,verified,True,declared unit scale: '1.000000' x1,False
+RT10b-208,number words,verified,verified,True,declared unit scale: '1.000000' x1,False
+RT10b-209,number words,verified,verified,True,declared unit scale: '1.000000' x1,False
+RT11-042,number words,verified,verified,False,"declared unit scale: '100,000' x1; '350,000' x1",False
+RT11-048,number words,verified,verified,False,declared unit scale: '1' x1,False
+RT11-051,number words,verified,verified,False,declared unit scale: 'three million' (words) x1e-06,False
+RT11-052,number words,verified,verified,False,declared unit scale: 'three million' (words) x1e-06,False
+RT16-006,number words,unverified,verified,False,"declared unit scale: '12,000,000' x1",False
+RT15-005,shared scale,unverified,unverified,False,"declared unit scale: '5,699' x1",False
+RT15-006,shared scale,unverified,unverified,False,"declared unit scale: '6,747' x1",False
+RT15-007,shared scale,unverified,unverified,False,"declared unit scale: '621,000' x1",False
+RT15-011,shared scale,unverified,unverified,False,"declared unit scale: '7,098' x1",False
+RT15-012,shared scale,unverified,unverified,False,"declared unit scale: '714,000' x1",False
+RT15-014,shared scale,unverified,unverified,False,"declared unit scale: '5,867' x1",False
+RT15-015,shared scale,unverified,unverified,False,"declared unit scale: '805,500' x1",False
+RT15-017,shared scale,unverified,unverified,False,"declared unit scale: '8,021' x1",False
+RT15-018,shared scale,unverified,unverified,False,"declared unit scale: '947,625' x1",False
+RT15-026,number words,unverified,unverified,True,"declared unit scale: '200,000' x1",False
+RT15-028,en dash,unverified,unverified,False,"declared unit scale: '130,000' x1",False
+RT14-029,number words,unverified,verified,False,declared unit scale: '27%' as a fraction,False
+RT14-039,number words,unverified,verified,False,declared unit scale: 'three dozen' (words) x1,False
+RT17-005,en dash;shared scale,unverified,unverified,True,declared unit scale: midpoint of the quoted range '800 – 850 thousand'; '800' x1000; '850' x1000,False
+RT17-006,en dash;shared scale,unverified,unverified,True,declared unit scale: midpoint of the quoted range '300 – 350 thousand'; '300' x1000; '350' x1000,False
+RT17-013,en dash,unverified,unverified,True,declared unit scale: midpoint of the quoted range '9-11%'; '9%' as a fraction; '11%' as a fraction,False
+RT18-006,number words,unverified,unverified,False,declared unit scale: 'two' (words) x1,False
+RT18-008,number words,unverified,unverified,False,declared unit scale: '1.4' x1000,False
+RT18-027,en dash;number words,unverified,unverified,False,declared unit scale: '700' x1; '800' x1,False
+RT18-043,number words,unverified,unverified,False,declared unit scale: '3.67' x1,False
+RT20a-003,number words,unverified,unverified,True,declared unit scale: 'four' (words) x1,False
+RT20a-006,en dash;shared scale,unverified,unverified,True,declared unit scale: midpoint of the quoted range '1–2 million'; '1' x1e+06; '2' x1e+06,False
+RT20a-010,number words,unverified,unverified,False,declared unit scale: 'eight' (words) x1; 'six' (words) x1,False
+RT20a-012,number words,unverified,unverified,False,"declared unit scale: '4,000' x1",False
+RT20b-014,number words,unverified,unverified,False,"declared unit scale: '750,000' x1",False
+RT20b-015,number words,unverified,unverified,True,declared unit scale: 'eight' (words) x1,False
+RT20c-001,number words,unverified,unverified,True,declared unit scale: '20%' as a fraction,False
+RT20c-002,en dash,unverified,unverified,True,,False
+RT20c-004,number words,unverified,unverified,False,declared unit scale: '20%' as a fraction,False
+RT20c-011,number words,unverified,unverified,True,declared unit scale: '0.14' x1,False
+RT20c-017,number words,unverified,unverified,True,,False
+RT20c-020,en dash,unverified,unverified,True,declared unit scale: midpoint of the quoted range '50–65%'; '50%' as a fraction; '65%' as a fraction,False
+D336R-014,shared scale,unverified,unverified,False,"declared unit scale: '2,326' x1",False
+C2R-016,number words,unverified,unverified,True,declared unit scale: '87.9' x1,False
+C2R-026,number words,unverified,verified,False,declared unit scale: '10' x1,False
+C2R-028,number words,unverified,unverified,False,declared unit scale: 'eight' (words) x1,False
+NFG-005,number words,unverified,verified,False,declared unit scale: '45' x1,False
+NFG-007,number words,unverified,unverified,True,declared unit scale: 'two' (words) x1,False
+NFG-017,en dash,unverified,verified,False,"declared unit scale: midpoint of the quoted range '9,000–10,000'; '9,000' x1; '10,000' x1",False
+NFG-021,number words,unverified,verified,False,declared unit scale: 'one third' (words) x1,False
+NFG-024,number words,unverified,verified,False,declared unit scale: midpoint of the quoted range 'in three to five years'; 'three' (words) x1; 'five' (words) x1,False
+NFG-027,shared scale,unverified,verified,True,,False
+ELX-033,number words,unverified,unverified,True,,False
+ELX-035,en dash,unverified,unverified,False,declared unit scale: '214' x1,False
+ELX-040,number words,unverified,unverified,False,declared unit scale: '400' x1,False
+OWN-004,number words,unverified,verified,True,declared unit scale: '60%' as a fraction,False
+AREF-007,shared scale,unverified,unverified,False,,True
+RRENTF-014,en dash,unverified,verified,False,declared unit scale: '281' x1,False
+W2R09-005,number words,unverified,unverified,False,declared unit scale: '120' x1,False
+W2R09-006,en dash,unverified,unverified,False,declared unit scale: '7' x1; '10' x1,False
+W2R09-012,number words,unverified,unverified,False,,True
+W2R09-018,number words,unverified,unverified,False,declared unit scale: '400' x1,False
+W2R09-019,number words,unverified,unverified,False,declared unit scale: '1' x1,False
+W2R10-008,number words,unverified,unverified,True,"declared unit scale: '3,834' x1",False
+W2R10-021,en dash,unverified,unverified,True,declared unit scale: '2' x1,False
+USC1-CTS-001,en dash,unverified,verified,False,"declared unit scale: '16,000,000' x1; '11,000,000' x1; '21,000,000' x1",False
+USC1-CTS-003,en dash,unverified,unverified,False,"declared unit scale: '21,000,000' x1; '15,000,000' x1; '27,000,000' x1",False
+USC1-CTS-004,en dash,unverified,verified,False,"declared unit scale: '18,000,000' x1; '13,000,000' x1; '23,000,000' x1",False
+USC1-CTS-009,en dash,unverified,unverified,False,declared unit scale: '17' x1e+06; '12' x1e+06; '-22' x1e+06,False
+USC1-CTS-010,en dash,unverified,unverified,False,declared unit scale: '42' x1e+06; '35' x1e+06; '50' x1e+06,False
+USC1-CTS-025,en dash,unverified,unverified,False,"declared unit scale: '18,000' x1; '10,000' x1; '21,600' x1",False
+USC1-CAPEX-006,number words,unverified,unverified,False,declared unit scale: '45.2' x1,False
+USC1-CAPEX-007,number words,unverified,unverified,False,declared unit scale: 'three quarters' (words) x1,False
+USC1-CAPEX-008,number words,unverified,unverified,False,declared unit scale: '7.4' x1,False
+USC1-CAPEX-010,number words,unverified,unverified,False,declared unit scale: 'two thirds' (words) x1,False
+USC1-CAPEX-020,shared scale,unverified,unverified,False,declared unit scale: midpoint of the quoted range '$175 to $185 billion'; '175' x1; '185' x1,False
+USC1-CAPEX-021,shared scale,unverified,unverified,False,declared unit scale: midpoint of the quoted range '$195-$205 billion'; '195' x1; '205' x1,False
+USC1-CAPEX-034,number words,unverified,unverified,False,declared unit scale: '72.22' x1,False
+USC1-CAPEX-037,shared scale,unverified,unverified,False,declared unit scale: midpoint of the quoted range '$115-135 billion'; '115' x1; '135' x1,False
+USC1-CAPEX-038,shared scale,unverified,unverified,False,declared unit scale: midpoint of the quoted range '$135-145 billion'; '135' x1; '145' x1,False
+USC1-CAPEX-052,number words,unverified,unverified,False,declared unit scale: midpoint of the quoted range 'between $803 billion and $828 billion'; '803' x1; '828' x1,False
+USC1-POWER-011,en dash,unverified,verified,False,declared unit scale: '17.4' x1,False
+USC1-POWER-022,number words,unverified,unverified,False,declared unit scale: '39' x1,False
+USC1-POWER-025,number words,unverified,unverified,False,declared unit scale: '25' x1,False
+USC1-POWER-026,number words,unverified,unverified,False,declared unit scale: '200' x1,False
+USC1-POWER-041,number words,unverified,unverified,False,declared unit scale: '12.1' x1,False
+USC1-ACCEL-006,number words,unverified,unverified,False,declared unit scale: '11.0' x1,False
+USC1-ACCEL-010,number words,unverified,unverified,False,declared unit scale: '89.0' x1,False
+USC1-ACCEL-011,number words,unverified,unverified,False,declared unit scale: '107.6' x1,False
+USC1-ACCEL-012,number words,unverified,unverified,False,declared unit scale: '2.4' x1,False
+USC1-ACCEL-020,number words,unverified,unverified,False,declared unit scale: '3.6' x1,False
+USC1-ACCEL-024,number words,unverified,unverified,False,declared unit scale: '16.7' x1,False
+USC1-ACCEL-029,number words,unverified,unverified,False,declared unit scale: 'one million' (words) x1e-06,False
+USC1-ACCEL-030,number words,unverified,unverified,False,declared unit scale: '80' x1,False
+USC1-ACCEL-036,number words,unverified,unverified,False,declared unit scale: '60' x1,False
+USC1-ACCEL-037,shared scale,unverified,verified,False,declared unit scale: '6.3' x1,False
+USC1-SUPPLY-009,number words,unverified,failed verification,False,,True
+USC1-SUPPLY-023,number words,unverified,unverified,False,declared unit scale: '33' x1,False
+USC1-SUPPLY-024,number words,unverified,unverified,False,declared unit scale: '28' x1,False
+USC1-SUPPLY-025,number words,unverified,unverified,False,declared unit scale: '28' x1,False
+USC1-SUPPLY-026,number words,unverified,unverified,False,declared unit scale: '35' x1,False
+USC1-SUPPLY-037,number words,unverified,unverified,False,declared unit scale: '40' x1,False
+USC1-SUPPLY-020-c1,number words,corrected,corrected,False,declared unit scale: '68' x1,False
+USC1-SUPPLY-021-c1,number words,corrected,corrected,False,declared unit scale: '66' x1,False
+USC1-SUPPLY-001-c1,en dash,corrected,corrected,False,"declared unit scale: '70,000' x1",False
+USC1-SUPPLY-002-c1,en dash,corrected,corrected,False,"declared unit scale: midpoint of the quoted range '130,000–140,000'; '130,000' x1; '140,000' x1",False
+USC1-SUPPLY-010-c1,en dash,corrected,corrected,False,"declared unit scale: '35,000' x1",False
+USC1-SUPPLY-012-c1,en dash,corrected,corrected,False,"declared unit scale: '75,000' x1",False
+USC1-CTS-035-c1,shared scale,corrected,corrected,True,declared unit scale: '17.2' x1,False
+USC1-CTS-036-c1,shared scale,corrected,corrected,True,declared unit scale: '47.1' x1,False
+USC1-ACCEL-049,number words,unverified,unverified,False,declared unit scale: '6' x1,False
+USC1-ACCEL-050,en dash;number words,unverified,unverified,False,declared unit scale: '20' x1,False
+RC-002,en dash,unverified,unverified,False,,True
+RC-008,number words,unverified,unverified,False,,True
+XLG-008-q1,en dash,verified,verified,False,declared unit scale: '5' x1,False
+XLG-009-q1,en dash,verified,verified,False,,True
+B3-E-010,en dash,unverified,unverified,False,"declared unit scale: '1,156.9' x1",False
+B3-E-017,shared scale,unverified,verified,False,"declared unit scale: '38,797' x1",False
+B3-E-018,shared scale,unverified,unverified,False,"declared unit scale: '35,938' x1",False
+B3-E-038,shared scale,unverified,verified,False,declared unit scale: '12.57' x1,False
+B3-E-039,shared scale,unverified,unverified,False,declared unit scale: '7.86' x1,False
+B3-W-001,number words,unverified,unverified,False,,True
+B3-W-003,shared scale,unverified,unverified,False,declared unit scale: '1.5' x1000; '2' x1000,False
+B3-W-008,number words,unverified,unverified,False,declared unit scale: '400' x1,False
+B3-W-009,number words,unverified,failed verification,False,,True
+B3-W-010,number words,unverified,unverified,False,declared unit scale: '110' x1,False
+B3-W-025,number words,unverified,verified,False,declared unit scale: '50%' as a fraction,False
+D1E-CTS-009,en dash,unverified,verified,False,"declared unit scale: '770,000' x1; '550,000' x1; '1,060,000' x1",False
+D1E-CTS-011,en dash,unverified,verified,False,"declared unit scale: '57,300' x1; '48,100' x1; '84,800' x1",False
+D1E-CTS-012,en dash,unverified,verified,False,"declared unit scale: '62,000' x1; '36,400' x1; '78,400' x1",False
+D1E-CTS-013,en dash,unverified,verified,False,"declared unit scale: '49,000' x1; '34,000' x1; '86,000' x1",False
+D1E-CTS-015,en dash,unverified,verified,False,"declared unit scale: '126,200' x1; '70,000' x1; '220,000' x1",False
+D1E-IFP-002,shared scale,unverified,unverified,False,,True
+D1E-IFP-003,shared scale,unverified,unverified,False,"declared unit scale: '846,000' x1; '674,000' x1; '1.02' x1e+06",False
+D1E-IFP-008,shared scale,unverified,unverified,False,"declared unit scale: '341,000' x1; '87,000' x1; '1.3' x1e+06",False
+D1E-IFP-009,shared scale,unverified,unverified,False,declared unit scale: '4.6' x1e+06,False
+D1E-EPO-001,shared scale,unverified,verified,False,"declared unit scale: '660,000' x1; '290,000' x1; '1.6' x1e+06",False
+D1E-IFP-007,shared scale,unverified,verified,True,,False
+D1E-P-004,number words,unverified,verified,False,declared unit scale: '2.4' x1,False
+D1E-P-008,number words,unverified,unverified,False,declared unit scale: '390' x1,False
+D1E-CTS-024,en dash,unverified,verified,False,"declared unit scale: '330,400' x1",False
+D1E-CTS-027,en dash,unverified,verified,False,"declared unit scale: '165,900' x1",False
+D1E-CTS-025,en dash,unverified,verified,False,declared unit scale: '1.35' x1; '1.15' x1; '1.7' x1,False
+D1E-CTS-026,number words,unverified,failed verification,False,,True
+D1E-IFP-010,en dash,unverified,verified,False,"declared unit scale: '500,000' x1; '250,000' x1; '750,000' x1",False
+D1E-IFP-011,en dash,unverified,verified,False,declared unit scale: '30%' as a fraction; '15%' as a fraction; '60%' as a fraction,False
+PT-P-011,number words,unverified,failed verification,False,,True
+PT-CTS-021,en dash,unverified,verified,False,declared unit scale: '85%' as a fraction; '55%' as a fraction; '90%' as a fraction,False
+PT-CTS-022,en dash,unverified,verified,False,declared unit scale: '82%' as a fraction; '70%' as a fraction; '87%' as a fraction,False
+PT-CTS-030,number words,unverified,verified,False,declared unit scale: '24' x1,False
+B17-050-n1-g1,en dash,verified,verified,False,,True
+RMGR-101-g1,en dash,verified,verified,False,declared unit scale: midpoint of the quoted range '4–7%'; '4%' as a fraction; '7%' as a fraction,False
+RMGR-102-g1,en dash;number words,verified,verified,False,declared unit scale: midpoint of the quoted range '9–17%'; '9%' as a fraction; '17%' as a fraction,False
+RS1-005-g1,number words,verified,verified,True,,False
+USC1-CTS-002-g1,en dash,unverified,verified,False,declared unit scale: '75%' as a fraction; '67%' as a fraction; '80%' as a fraction,False
+USC1-CTS-018-g1,number words,unverified,unverified,False,declared unit scale: '2.5' x1,False
+USC1-CTS-024-g1,en dash,unverified,verified,False,declared unit scale: '12.9' x1; '7.3' x1; '17.7' x1,False
+USC1-CTS-026-g1,en dash,unverified,verified,False,declared unit scale: '85%' as a fraction; '55%' as a fraction; '90%' as a fraction,False
+USC1-CTS-027-g1,en dash,unverified,verified,False,declared unit scale: '7.0' x1; '4.2' x1; '9.5' x1,False
+USC1-CTS-028-g1,en dash,unverified,verified,False,declared unit scale: '3.6' x1; '1.4' x1; '6.0' x1,False
+USC1-CTS-029-g1,en dash,unverified,verified,False,declared unit scale: '1.12' x1; '0.48' x1; '2.10' x1,False
+USC1-CTS-030-g1,en dash,unverified,verified,False,declared unit scale: '82%' as a fraction; '70%' as a fraction; '87%' as a fraction,False
+PX3-NF-011,number words,unverified,verified,False,declared unit scale: 'two' (words) x1,False
+PX2-F-002,number words,unverified,verified,False,"declared unit scale: '20,000' x1",False
+PX1-P-005,number words,unverified,verified,False,declared unit scale: '75.2' x1,False
+PX1-P-006,number words,unverified,verified,False,declared unit scale: '89.0' x1,False
+PX1-P-007,number words,unverified,verified,False,declared unit scale: '107.6' x1,False
+PX1-P-008,number words,unverified,verified,False,declared unit scale: '115.8' x1,False
+PX1-P-009,number words,unverified,verified,False,"declared unit scale: '130.0' x1; declared band '130.0 billion, plus or minus 3%' (low = round(x(1-p/100), 1)); declared band '130.0 billion, plus or minus 3%' (high = round(x(1+p/100), 1))",False
+PX1-P-040,number words,unverified,verified,True,,False
+PX1-P-101,number words,unverified,verified,False,declared unit scale: 'two' (words) x1,False
+PX1-P-103,number words,unverified,verified,False,declared unit scale: 'two' (words) x1,False
+PX1-P-108,number words,unverified,verified,False,declared unit scale: '16.7' x1,False
+PX1-P-206,en dash,unverified,failed verification,False,,True
+PX1-P-202-g1,number words,unverified,verified,False,"declared unit scale: '6,000,000' x1",False
+PX1-P-203-g1,number words,unverified,failed verification,False,,True
+PX1-P-234,number words,unverified,verified,True,,False
+PX1B-P-005,number words,unverified,unverified,False,declared unit scale: '22%' as a fraction,False
+PX1B-P-007,number words,unverified,unverified,False,declared unit scale: '38%' as a fraction,False
+PX1B-P-008,number words,unverified,unverified,False,declared unit scale: '1%' as a fraction,False
+PX1B-P-009,number words,unverified,unverified,False,declared unit scale: '2.4' x1,False
+PX1B-P-051-g1,en dash,unverified,unverified,False,declared unit scale: midpoint of the quoted range '70–80%'; '70%' as a fraction; '80%' as a fraction,False
+FADE-204-05,number words,unverified,verified,False,declared unit scale: '209.38' x1,False
+FADE-209-01-f1,number words,unverified,failed verification,False,,True
+CONVOUT-EMETH-001,en dash,unverified,unverified,False,"declared unit scale: '200,000' x1",False
+CONVOUT-RTR-001,number words,unverified,unverified,False,"declared unit scale: '750,000' x1",False
+CONVOUT-BRK-001,en dash,unverified,unverified,False,declared unit scale: midpoint of the quoted range '130万—140万'; '130' x10000; '-140' x10000,False
+CONVOUT-BRK-003,en dash;shared scale,unverified,unverified,False,declared unit scale: midpoint of the quoted range '115–120 万'; '115' x10000; '120' x10000,False
+ROUT-005-c1,number words,corrected,corrected,True,,False
+CONVOUT-CTS-HBM-001,en dash;number words,unverified,verified,False,declared unit scale: '15' x1e+06; '7' x1e+06; '26' x1e+06,False
+CONVOUT-CTS-HBM-005,en dash,unverified,verified,False,declared unit scale: '25%' as a fraction; '18%' as a fraction; '38%' as a fraction,False
+CONVOUT-CTS-MIC-001,en dash,unverified,verified,False,declared unit scale: '1.13' x1e+06; '780' x1000; '-1.50' x1e+06,False
+CONVOUT-CTS-HBM-004-c1,en dash;number words,corrected,corrected,False,declared unit scale: '81%' as a fraction,False
+FADE-213-20-c1,number words,unverified,unverified,False,,True
+TX-AS-02-u1,number words,verified,verified,False,declared unit scale: '3.3' x1000,False
+QS-CTS-003,number words,unverified,unverified,False,declared unit scale: '52' x1; '42' x1; '67' x1,False
+QS-CTS-005,number words,unverified,unverified,False,declared unit scale: '270' x1; '249' x1; '294' x1,False
+QS-GACC-001,en dash,unverified,unverified,False,"declared unit scale: '1,192,266,376' x1",False
+QS-GACC-002,en dash,unverified,unverified,False,"declared unit scale: '987,537,562' x1",False
+QS-GACC-003,en dash,unverified,unverified,False,"declared unit scale: '533,917,372' x1",False
+QS-GACC-004,en dash,unverified,unverified,False,"declared unit scale: '450,135,232' x1",False
+QS-GACC-005,en dash,unverified,unverified,False,"declared unit scale: '237,723,916' x1",False
+QS-GACC-006,en dash,unverified,unverified,False,"declared unit scale: '214,127,289' x1",False
+QS-GACC-007,en dash,unverified,unverified,False,"declared unit scale: '168,911,262' x1",False
+QS-GACC-008,en dash,unverified,unverified,False,"declared unit scale: '118,336,407' x1",False
+QS-GACC-009,en dash,unverified,unverified,False,"declared unit scale: '106,661,153' x1",False
+QS-GACC-010,en dash,unverified,unverified,False,"declared unit scale: '61,662,434' x1",False
+QS-GACC-011,en dash,unverified,unverified,False,"declared unit scale: '25,711,182' x1",False
+QS-GACC-012,en dash,unverified,unverified,False,"declared unit scale: '24,248,380' x1",False
+QS-GACC-013,en dash,unverified,unverified,False,"declared unit scale: '23,137,595' x1",False
+QS-GACC-014,en dash,unverified,unverified,False,"declared unit scale: '20,753,076' x1",False
+QS-GACC-015,en dash,unverified,unverified,False,"declared unit scale: '15,859,713' x1",False
+QS-GACC-016,en dash,unverified,unverified,False,"declared unit scale: '9,379,912' x1",False
+QS-GACC-017,en dash,unverified,unverified,False,"declared unit scale: '3,798,141' x1",False
+QS-GACC-018,en dash,unverified,unverified,False,"declared unit scale: '2,952,955' x1",False
+QS-GACC-019,en dash,unverified,unverified,False,"declared unit scale: '2,452,735' x1",False
+QS-GACC-020,en dash,unverified,unverified,False,"declared unit scale: '2,259,530' x1",False
+QS-GACC-021,en dash,unverified,unverified,False,"declared unit scale: '2,067,527' x1",False
+QS-GACC-022,en dash,unverified,unverified,False,"declared unit scale: '1,802,442' x1",False
+QS-GACC-023,en dash,unverified,unverified,False,"declared unit scale: '1,451,615' x1",False
+QS-GACC-024,en dash,unverified,unverified,False,"declared unit scale: '1,433,216' x1",False
+QS-GACC-025,en dash,unverified,unverified,False,"declared unit scale: '1,114,652' x1",False
+QS-GACC-026,en dash,unverified,unverified,False,"declared unit scale: '917,685' x1",False
+QS-GACC-027,en dash,unverified,unverified,False,"declared unit scale: '883,031' x1",False
+QS-GACC-028,en dash,unverified,unverified,False,"declared unit scale: '490,996' x1",False
+QS-GACC-029,en dash,unverified,unverified,False,"declared unit scale: '165,845' x1",False
+QS-GACC-030,en dash,unverified,unverified,False,"declared unit scale: '161,268' x1",False
+QS-GACC-031,en dash,unverified,unverified,False,"declared unit scale: '153,534' x1",False
+QS-GACC-032,en dash,unverified,unverified,False,"declared unit scale: '145,852' x1",False
+QS-GACC-033,en dash,unverified,unverified,False,"declared unit scale: '145,083' x1",False
+QS-GACC-034,en dash,unverified,unverified,False,"declared unit scale: '134,481' x1",False
+QS-GACC-035,en dash,unverified,unverified,False,"declared unit scale: '57,408' x1",False
+QS-GACC-036,en dash,unverified,unverified,False,"declared unit scale: '40,063' x1",False
+QS-GACC-037,en dash,unverified,unverified,False,"declared unit scale: '37,318' x1",False
+QS-GACC-038,en dash,unverified,unverified,False,"declared unit scale: '33,892' x1",False
+QS-GACC-039,en dash,unverified,unverified,False,"declared unit scale: '31,951' x1",False
+QS-GACC-040,en dash,unverified,unverified,False,"declared unit scale: '26,534' x1",False
+QS-GACC-041,en dash,unverified,unverified,False,"declared unit scale: '22,346' x1",False
+QS-GACC-042,en dash,unverified,unverified,False,"declared unit scale: '7,277' x1",False
+QS-GACC-043,en dash,unverified,unverified,False,"declared unit scale: '4,522' x1",False
+QS-GACC-044,en dash,unverified,unverified,False,"declared unit scale: '4,284' x1",False
+QS-GACC-045,en dash,unverified,unverified,False,"declared unit scale: '2,250' x1",False
+QS-GACC-046,en dash,unverified,unverified,False,"declared unit scale: '1,745' x1",False
+QS-GACC-047,en dash,unverified,unverified,False,"declared unit scale: '1,623' x1",False
+QS-GACC-048,en dash,unverified,unverified,False,declared unit scale: '575' x1,False
+QS-GACC-049,en dash,unverified,unverified,False,declared unit scale: '293' x1,False
+QS-GACC-050,en dash,unverified,unverified,False,declared unit scale: '182' x1,False
+QS-GACC-051,en dash,unverified,unverified,False,declared unit scale: '64' x1,False
+QS-GACC-052,en dash,unverified,unverified,False,"declared unit scale: '932,343,906' x1",False
+QS-GACC-053,en dash,unverified,unverified,False,"declared unit scale: '785,984,375' x1",False
+QS-GACC-054,en dash,unverified,unverified,False,"declared unit scale: '427,581,482' x1",False
+QS-GACC-055,en dash,unverified,unverified,False,"declared unit scale: '378,340,285' x1",False
+QS-GACC-056,en dash,unverified,unverified,False,"declared unit scale: '213,535,769' x1",False
+QS-GACC-057,en dash,unverified,unverified,False,"declared unit scale: '148,306,086' x1",False
+QS-GACC-058,en dash,unverified,unverified,False,"declared unit scale: '144,880,326' x1",False
+QS-GACC-059,en dash,unverified,unverified,False,"declared unit scale: '97,031,257' x1",False
+QS-GACC-060,en dash,unverified,unverified,False,"declared unit scale: '68,176,791' x1",False
+QS-GACC-061,en dash,unverified,unverified,False,"declared unit scale: '44,665,908' x1",False
+QS-GACC-062,en dash,unverified,unverified,False,"declared unit scale: '23,043,009' x1",False
+QS-GACC-063,en dash,unverified,unverified,False,"declared unit scale: '18,306,999' x1",False
+QS-GACC-064,en dash,unverified,unverified,False,"declared unit scale: '17,856,322' x1",False
+QS-GACC-065,en dash,unverified,unverified,False,"declared unit scale: '16,143,024' x1",False
+QS-GACC-066,en dash,unverified,unverified,False,"declared unit scale: '11,625,257' x1",False
+QS-GACC-067,en dash,unverified,unverified,False,"declared unit scale: '7,917,976' x1",False
+QS-GACC-068,en dash,unverified,unverified,False,"declared unit scale: '2,951,632' x1",False
+QS-GACC-069,en dash,unverified,unverified,False,"declared unit scale: '1,973,215' x1",False
+QS-GACC-070,en dash,unverified,unverified,False,"declared unit scale: '1,878,177' x1",False
+QS-GACC-071,en dash,unverified,unverified,False,"declared unit scale: '1,688,178' x1",False
+QS-GACC-072,en dash,unverified,unverified,False,"declared unit scale: '1,418,836' x1",False
+QS-GACC-073,en dash,unverified,unverified,False,"declared unit scale: '1,374,814' x1",False
+QS-GACC-074,en dash,unverified,unverified,False,"declared unit scale: '1,321,139' x1",False
+QS-GACC-075,en dash,unverified,unverified,False,"declared unit scale: '1,309,359' x1",False
+QS-GACC-076,en dash,unverified,unverified,False,"declared unit scale: '847,365' x1",False
+QS-GACC-077,en dash,unverified,unverified,False,"declared unit scale: '799,659' x1",False
+QS-GACC-078,en dash,unverified,unverified,False,"declared unit scale: '490,996' x1",False
+QS-GACC-079,en dash,unverified,unverified,False,"declared unit scale: '357,266' x1",False
+QS-GACC-080,en dash,unverified,unverified,False,"declared unit scale: '165,845' x1",False
+QS-GACC-081,en dash,unverified,unverified,False,"declared unit scale: '147,377' x1",False
+QS-GACC-082,en dash,unverified,unverified,False,"declared unit scale: '120,316' x1",False
+QS-GACC-083,en dash,unverified,unverified,False,"declared unit scale: '115,747' x1",False
+QS-GACC-084,en dash,unverified,unverified,False,"declared unit scale: '60,853' x1",False
+QS-GACC-085,en dash,unverified,unverified,False,"declared unit scale: '55,674' x1",False
+QS-GACC-086,en dash,unverified,unverified,False,"declared unit scale: '28,472' x1",False
+QS-GACC-087,en dash,unverified,unverified,False,"declared unit scale: '25,232' x1",False
+QS-GACC-088,en dash,unverified,unverified,False,"declared unit scale: '24,698' x1",False
+QS-GACC-089,en dash,unverified,unverified,False,"declared unit scale: '21,600' x1",False
+QS-GACC-090,en dash,unverified,unverified,False,"declared unit scale: '21,216' x1",False
+QS-GACC-091,en dash,unverified,unverified,False,"declared unit scale: '15,764' x1",False
+QS-GACC-092,en dash,unverified,unverified,False,"declared unit scale: '7,277' x1",False
+QS-GACC-093,en dash,unverified,unverified,False,"declared unit scale: '4,284' x1",False
+QS-GACC-094,en dash,unverified,unverified,False,"declared unit scale: '2,250' x1",False
+QS-GACC-095,en dash,unverified,unverified,False,"declared unit scale: '1,900' x1",False
+QS-GACC-096,en dash,unverified,unverified,False,"declared unit scale: '1,745' x1",False
+QS-GACC-097,en dash,unverified,unverified,False,"declared unit scale: '1,623' x1",False
+QS-GACC-098,en dash,unverified,unverified,False,declared unit scale: '575' x1,False
+QS-GACC-099,en dash,unverified,unverified,False,declared unit scale: '182' x1,False
+QS-GACC-100,en dash,unverified,unverified,False,declared unit scale: '64' x1,False
+QS-GACC-101,en dash,unverified,unverified,False,"declared unit scale: '1,200,378,410' x1",False
+QS-GACC-102,en dash,unverified,unverified,False,"declared unit scale: '1,172,643,394' x1",False
+QS-GACC-103,en dash,unverified,unverified,False,"declared unit scale: '504,442,707' x1",False
+QS-GACC-104,en dash,unverified,unverified,False,"declared unit scale: '449,130,071' x1",False
+QS-GACC-105,en dash,unverified,unverified,False,"declared unit scale: '243,931,673' x1",False
+QS-GACC-106,en dash,unverified,unverified,False,"declared unit scale: '230,001,802' x1",False
+QS-GACC-107,en dash,unverified,unverified,False,"declared unit scale: '144,149,861' x1",False
+QS-GACC-108,en dash,unverified,unverified,False,"declared unit scale: '132,275,895' x1",False
+QS-GACC-109,en dash,unverified,unverified,False,"declared unit scale: '102,750,477' x1",False
+QS-GACC-110,en dash,unverified,unverified,False,"declared unit scale: '87,618,930' x1",False
+QS-GACC-111,en dash,unverified,unverified,False,"declared unit scale: '61,473,626' x1",False
+QS-GACC-112,en dash,unverified,unverified,False,"declared unit scale: '31,673,918' x1",False
+QS-GACC-113,en dash,unverified,unverified,False,"declared unit scale: '31,016,032' x1",False
+QS-GACC-114,en dash,unverified,unverified,False,"declared unit scale: '18,442,439' x1",False
+QS-GACC-115,en dash,unverified,unverified,False,"declared unit scale: '17,823,886' x1",False
+QS-GACC-116,en dash,unverified,unverified,False,"declared unit scale: '5,828,321' x1",False
+QS-GACC-117,en dash,unverified,unverified,False,"declared unit scale: '5,149,247' x1",False
+QS-GACC-118,en dash,unverified,unverified,False,"declared unit scale: '4,980,898' x1",False
+QS-GACC-119,en dash,unverified,unverified,False,"declared unit scale: '3,381,424' x1",False
+QS-GACC-120,en dash,unverified,unverified,False,"declared unit scale: '3,106,173' x1",False
+QS-GACC-121,en dash,unverified,unverified,False,"declared unit scale: '2,132,122' x1",False
+QS-GACC-122,en dash,unverified,unverified,False,"declared unit scale: '1,853,439' x1",False
+QS-GACC-123,en dash,unverified,unverified,False,"declared unit scale: '1,694,083' x1",False
+QS-GACC-124,en dash,unverified,unverified,False,"declared unit scale: '1,648,602' x1",False
+QS-GACC-125,en dash,unverified,unverified,False,"declared unit scale: '1,433,942' x1",False
+QS-GACC-126,en dash,unverified,unverified,False,"declared unit scale: '755,269' x1",False
+QS-GACC-127,en dash,unverified,unverified,False,"declared unit scale: '533,159' x1",False
+QS-GACC-128,en dash,unverified,unverified,False,"declared unit scale: '314,093' x1",False
+QS-GACC-129,en dash,unverified,unverified,False,"declared unit scale: '229,095' x1",False
+QS-GACC-130,en dash,unverified,unverified,False,"declared unit scale: '214,802' x1",False
+QS-GACC-131,en dash,unverified,unverified,False,"declared unit scale: '184,628' x1",False
+QS-GACC-132,en dash,unverified,unverified,False,"declared unit scale: '167,654' x1",False
+QS-GACC-133,en dash,unverified,unverified,False,"declared unit scale: '83,795' x1",False
+QS-GACC-134,en dash,unverified,unverified,False,"declared unit scale: '75,155' x1",False
+QS-GACC-135,en dash,unverified,unverified,False,"declared unit scale: '71,636' x1",False
+QS-GACC-136,en dash,unverified,unverified,False,"declared unit scale: '69,400' x1",False
+QS-GACC-137,en dash,unverified,unverified,False,"declared unit scale: '54,032' x1",False
+QS-GACC-138,en dash,unverified,unverified,False,"declared unit scale: '51,133' x1",False
+QS-GACC-139,en dash,unverified,unverified,False,"declared unit scale: '38,968' x1",False
+QS-GACC-140,en dash,unverified,unverified,False,"declared unit scale: '11,542' x1",False
+QS-GACC-141,en dash,unverified,unverified,False,"declared unit scale: '10,792' x1",False
+QS-GACC-142,en dash,unverified,unverified,False,"declared unit scale: '9,413' x1",False
+QS-GACC-143,en dash,unverified,unverified,False,"declared unit scale: '8,406' x1",False
+QS-GACC-144,en dash,unverified,unverified,False,"declared unit scale: '6,685' x1",False
+QS-GACC-145,en dash,unverified,unverified,False,"declared unit scale: '2,299' x1",False
+QS-GACC-146,en dash,unverified,unverified,False,"declared unit scale: '2,145' x1",False
+QS-GACC-147,en dash,unverified,unverified,False,"declared unit scale: '1,728' x1",False
+QS-GACC-148,en dash,unverified,unverified,False,"declared unit scale: '1,725' x1",False
+QS-GACC-149,en dash,unverified,unverified,False,"declared unit scale: '1,549' x1",False
+QS-GACC-150,en dash,unverified,unverified,False,declared unit scale: '797' x1,False
+QS-GACC-151,en dash,unverified,unverified,False,declared unit scale: '736' x1,False
+QS-GACC-152,en dash,unverified,unverified,False,declared unit scale: '675' x1,False
+QS-GACC-153,en dash,unverified,unverified,False,declared unit scale: '328' x1,False
+QS-GACC-154,en dash,unverified,unverified,False,declared unit scale: '198' x1,False
+QS-GACC-155,en dash,unverified,unverified,False,declared unit scale: '22' x1,False
+QS-PM-001,number words,unverified,unverified,False,declared unit scale: '9.13' x1,False
+QS-PM-002,number words,unverified,unverified,False,declared unit scale: '25.72' x1,False
+QS-PM-003,number words,unverified,unverified,False,declared unit scale: '143.72' x1,False
+QS-PM-014,number words,unverified,unverified,False,,True
+QS-POL-013,en dash,unverified,unverified,False,declared unit scale: '150' x1,False
+QS-POL-014,number words,unverified,unverified,False,declared unit scale: '240' x1,False
+QS-RT-014,en dash,unverified,unverified,False,declared unit scale: '40' x1; '50' x1,False
+QS-RT-015,en dash;number words,unverified,unverified,False,declared unit scale: 'six' (words) x1,False
+QS-RT-019,en dash;number words,unverified,unverified,False,declared unit scale: '2' x1; '2.5' x1,False
+QS-RT-031,number words,unverified,unverified,False,declared unit scale: 'six' (words) x1; 'twelve' (words) x1,False
+QS-SEMI-012,number words,unverified,unverified,True,,False
+QS-SEMI-040,en dash,unverified,unverified,True,,False
+QS-SEMI-041,en dash,unverified,unverified,True,,False
+QS-SEMI-046,number words,unverified,unverified,False,declared unit scale: '1.2' x1e+06,False
+QS-SP-035,number words,unverified,unverified,False,declared unit scale: 'three' (words) x1,False
+QS-SEMI-042,number words,unverified,unverified,True,,False
+QS-SEMI-023,number words,unverified,unverified,True,declared unit scale: '500' x1e+06,False
+QS-SEMI-047,number words,unverified,unverified,True,declared unit scale: '2.9' x1e+06,False
+QS-USS-002,en dash,unverified,unverified,False,declared unit scale: '13%' as a fraction; '5%' as a fraction; '30%' as a fraction,False
+QS-USS-005,number words,unverified,unverified,False,declared unit scale: 'a fifth' (words) x1,False
+QS-USS-011,number words,unverified,unverified,False,declared unit scale: '42' x1,False
+QS-USS-032,number words,unverified,unverified,False,declared unit scale: 'half' (words) x1,False
+QS-USS-001-l1,en dash,unverified,unverified,False,declared unit scale: '80' x1000; '20' x1000; '-180' x1000,False
+QS-USS-003-l1,en dash,unverified,unverified,False,declared unit scale: '640' x1000; '320' x1000; '-1.02' x1e+06,False
+QS-DR-038-l1,number words,unverified,unverified,False,declared unit scale: 'one' (words) x1; 'two' (words) x1,False
+QS-FR-024-l1,number words,unverified,unverified,False,"declared unit scale: '72,000' x1e-06",False
+RHBM2-020-l2,en dash,unverified,verified,True,,False
+PT-CTS-101-l2,number words,unverified,verified,False,declared unit scale: '343' x1; '312' x1; '383' x1,False
+FADE-208-02-f1-l2,number words,unverified,verified,False,declared unit scale: 'one' (words) x1,False
+RHBM2-020-l3b,en dash,unverified,verified,True,declared unit scale: '7' x1e+06,False
+QS-TI-006,number words,unverified,unverified,False,declared unit scale: 'seven' (words) x1,False
+QS-TI-013-l1,number words,unverified,unverified,True,,False
+QS-TI-017,number words,unverified,unverified,True,"declared unit scale: '4,000' x1",False
+QS-TI-021b,number words,unverified,unverified,False,declared unit scale: 'half' (words) x1,False
+QS-TI-023-l1,number words,unverified,unverified,True,declared unit scale: '560' x1,False
+QS-PAP2-014,number words,unverified,unverified,False,declared unit scale: 'four' (words) x1,False
+QS-PAP2-015,number words,unverified,unverified,False,,True
+QS-PAP2-033,number words,unverified,unverified,False,declared unit scale: 'one' (words) x1,False
+PX1-P-034-v1,number words,unverified,verified,True,,False
+PX1-P-218-g1-v1,number words,unverified,verified,True,,False
+PX1-P-235-v1,number words,unverified,verified,True,,False
+RC-003-l1,en dash,unverified,verified,False,declared unit scale: '2.29' x1; '2.27' x1; '2.46' x1,False
+RC-003-n1,en dash,unverified,verified,False,declared unit scale: '3.50' x1; '3.00' x1; '4.19' x1,False
+QS-PAP2-004-l2,en dash;number words,unverified: no capture,unverified: no capture,False,declared unit scale: 'one' (words) x1,False
+QS-SP-010-l5,shared scale,unverified,verified,False,"declared unit scale: '8,193.0' x1",False
+QS-SP-011-l5,shared scale,unverified,verified,False,declared unit scale: '25.1' x1,False
+RC-020-l3,shared scale,unverified,verified,False,declared unit scale: '7.5' x10000; '18' x10000,False
+FADE-204-06-c1,number words,unverified,unverified,False,declared unit scale: '113' x1,False
+FDD-001-c1,number words,unverified,unverified,True,,False
+HYG-P-001,number words,unverified,unverified,False,declared unit scale: '1' x1,False

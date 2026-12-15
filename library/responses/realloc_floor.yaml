@@ -1,0 +1,9 @@
+# D-RS-A3-01: reallocation response "floor": everything, until the rest's output would fall below realloc.rest_floor of its
+# baseline (china.realloc_policy; the row is drawn per draw). Today's names: phase6 M-floor, M-floor-fold, ...
+id: realloc_floor
+kind: response
+label: "Reallocation: full priority down to a floor on the rest's output"
+status: example
+sources: [D107, D-HC-50, realloc.rest_floor]
+hits: {}
+model_flags: {realloc: floor}

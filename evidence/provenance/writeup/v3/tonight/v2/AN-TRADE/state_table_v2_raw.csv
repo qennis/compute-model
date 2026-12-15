@@ -1,0 +1,237 @@
+column,clock,state,y,median,p25,p75,p10,p90,mean,below0
+MATCH only,bill,S1 China does not retaliate,1,0.026,0.002,0.153,-0.015,0.608,0.181,0.225
+MATCH only,bill,S1 China does not retaliate,2,0.645,0.172,1.866,0.044,3.323,1.251,0.024
+MATCH only,bill,S1 China does not retaliate,4,3.934,1.398,8.019,0.436,11.465,5.183,0.002
+MATCH only,bill,S1 China does not retaliate,6,11.529,5.205,18.167,1.913,23.918,12.367,0.001
+MATCH only,bill,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",1,0.026,0.002,0.153,-0.015,0.608,0.181,0.225
+MATCH only,bill,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",2,0.645,0.172,1.866,0.044,3.323,1.251,0.024
+MATCH only,bill,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",4,3.934,1.398,8.019,0.436,11.465,5.183,0.002
+MATCH only,bill,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",6,11.529,5.205,18.167,1.913,23.918,12.367,0.001
+MATCH only,bill,"S3 Allies fold, US holds",1,0.005,0.0,0.017,-0.005,0.031,0.011,0.236
+MATCH only,bill,"S3 Allies fold, US holds",2,0.049,0.013,0.117,0.0,0.199,0.089,0.063
+MATCH only,bill,"S3 Allies fold, US holds",4,0.272,0.087,0.589,0.014,1.063,0.447,0.023
+MATCH only,bill,"S3 Allies fold, US holds",6,0.665,0.208,1.441,0.031,2.652,1.121,0.015
+MATCH only,bill,S4 Washington folds back to no rule,1,0.005,-0.002,0.02,-0.012,0.055,0.031,0.318
+MATCH only,bill,S4 Washington folds back to no rule,2,0.016,0.002,0.044,-0.006,0.087,0.036,0.178
+MATCH only,bill,S4 Washington folds back to no rule,4,0.027,0.006,0.068,-0.001,0.128,0.048,0.124
+MATCH only,bill,S4 Washington folds back to no rule,6,0.029,0.007,0.076,-0.0,0.154,0.055,0.1
+MATCH only,bill,S5 Fold past baseline: licences reopened + H200 released,1,-0.281,-0.534,-0.118,-0.83,-0.013,-0.353,0.924
+MATCH only,bill,S5 Fold past baseline: licences reopened + H200 released,2,-1.327,-2.093,-0.669,-2.788,-0.186,-1.442,0.956
+MATCH only,bill,S5 Fold past baseline: licences reopened + H200 released,4,-0.821,-1.461,-0.353,-2.125,-0.063,-1.007,0.941
+MATCH only,bill,S5 Fold past baseline: licences reopened + H200 released,6,-0.365,-0.847,-0.117,-1.371,0.012,-0.583,0.878
+MATCH only,bill,"S5' Fold, licences reopened, Beijing keeps rationing",1,-0.015,-0.036,0.003,-0.08,0.034,-0.008,0.714
+MATCH only,bill,"S5' Fold, licences reopened, Beijing keeps rationing",2,-0.065,-0.142,-0.015,-0.291,0.023,-0.105,0.815
+MATCH only,bill,"S5' Fold, licences reopened, Beijing keeps rationing",4,-0.079,-0.195,-0.013,-0.326,0.044,-0.118,0.792
+MATCH only,bill,"S5' Fold, licences reopened, Beijing keeps rationing",6,-0.058,-0.173,0.004,-0.367,0.062,-0.113,0.731
+MATCH only,bill,S1 if China's fabs change nothing,1,1.143,0.435,1.887,0.107,2.543,1.241,0.008
+MATCH only,bill,S1 if China's fabs change nothing,2,5.199,3.974,6.62,2.958,7.958,5.345,0.0
+MATCH only,bill,S1 if China's fabs change nothing,4,14.924,12.444,17.757,10.18,20.384,15.134,0.0
+MATCH only,bill,S1 if China's fabs change nothing,6,26.32,21.954,30.615,18.336,35.256,26.551,0.0
+CSA + OVERWATCH,bill,S1 China does not retaliate,1,0.047,0.014,0.098,0.003,0.159,0.067,0.0
+CSA + OVERWATCH,bill,S1 China does not retaliate,2,0.168,0.078,0.298,0.032,0.451,0.215,0.0
+CSA + OVERWATCH,bill,S1 China does not retaliate,4,0.214,0.08,0.412,0.034,0.701,0.311,0.0
+CSA + OVERWATCH,bill,S1 China does not retaliate,6,0.19,0.061,0.414,0.025,0.9,0.361,0.0
+CSA + OVERWATCH,bill,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",1,0.047,0.014,0.098,0.003,0.159,0.067,0.0
+CSA + OVERWATCH,bill,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",2,0.168,0.078,0.298,0.032,0.451,0.215,0.0
+CSA + OVERWATCH,bill,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",4,0.214,0.08,0.412,0.034,0.701,0.311,0.0
+CSA + OVERWATCH,bill,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",6,0.19,0.061,0.414,0.025,0.9,0.361,0.0
+CSA + OVERWATCH,bill,"S3 Allies fold, US holds (no allied layer: = S1)",1,0.047,0.014,0.098,0.003,0.159,0.067,0.0
+CSA + OVERWATCH,bill,"S3 Allies fold, US holds (no allied layer: = S1)",2,0.168,0.078,0.298,0.032,0.451,0.215,0.0
+CSA + OVERWATCH,bill,"S3 Allies fold, US holds (no allied layer: = S1)",4,0.214,0.08,0.412,0.034,0.701,0.311,0.0
+CSA + OVERWATCH,bill,"S3 Allies fold, US holds (no allied layer: = S1)",6,0.19,0.061,0.414,0.025,0.9,0.361,0.0
+CSA + OVERWATCH,bill,S4 Washington folds back to no rule,1,0.002,0.001,0.006,0.0,0.025,0.01,0.0
+CSA + OVERWATCH,bill,S4 Washington folds back to no rule,2,0.001,0.0,0.004,0.0,0.02,0.008,0.0
+CSA + OVERWATCH,bill,S4 Washington folds back to no rule,4,0.001,0.0,0.002,0.0,0.011,0.005,0.0
+CSA + OVERWATCH,bill,S4 Washington folds back to no rule,6,0.0,0.0,0.001,0.0,0.006,0.003,0.0
+CSA + OVERWATCH,bill,S5 Fold past baseline: licences reopened + H200 released,1,-0.286,-0.535,-0.128,-0.83,-0.035,-0.374,0.934
+CSA + OVERWATCH,bill,S5 Fold past baseline: licences reopened + H200 released,2,-1.346,-2.12,-0.694,-2.807,-0.218,-1.47,0.96
+CSA + OVERWATCH,bill,S5 Fold past baseline: licences reopened + H200 released,4,-0.861,-1.518,-0.385,-2.164,-0.111,-1.051,0.96
+CSA + OVERWATCH,bill,S5 Fold past baseline: licences reopened + H200 released,6,-0.422,-0.905,-0.147,-1.412,-0.032,-0.635,0.95
+CSA + OVERWATCH,bill,"S5' Fold, licences reopened, Beijing keeps rationing",1,-0.014,-0.031,-0.004,-0.069,0.004,-0.028,0.854
+CSA + OVERWATCH,bill,"S5' Fold, licences reopened, Beijing keeps rationing",2,-0.084,-0.152,-0.042,-0.294,-0.015,-0.133,0.943
+CSA + OVERWATCH,bill,"S5' Fold, licences reopened, Beijing keeps rationing",4,-0.117,-0.225,-0.051,-0.349,-0.02,-0.162,0.955
+CSA + OVERWATCH,bill,"S5' Fold, licences reopened, Beijing keeps rationing",6,-0.097,-0.212,-0.038,-0.415,-0.013,-0.165,0.956
+Commerce's rule (IFR),from 16 Nov 2026,S1 China does not retaliate,1,4.031,3.087,5.528,2.396,7.349,4.552,0.0
+Commerce's rule (IFR),from 16 Nov 2026,S1 China does not retaliate,2,5.579,4.399,6.932,3.434,8.296,5.795,0.0
+Commerce's rule (IFR),from 16 Nov 2026,S1 China does not retaliate,4,5.033,3.452,7.122,2.39,9.341,5.583,0.0
+Commerce's rule (IFR),from 16 Nov 2026,S1 China does not retaliate,6,3.793,2.112,6.527,1.201,9.415,4.786,0.0
+Commerce's rule (IFR),from 16 Nov 2026,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",1,4.031,3.087,5.528,2.396,7.349,4.552,0.0
+Commerce's rule (IFR),from 16 Nov 2026,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",2,5.579,4.399,6.932,3.434,8.296,5.795,0.0
+Commerce's rule (IFR),from 16 Nov 2026,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",4,5.033,3.452,7.122,2.39,9.341,5.583,0.0
+Commerce's rule (IFR),from 16 Nov 2026,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",6,3.793,2.112,6.527,1.201,9.415,4.786,0.0
+Commerce's rule (IFR),from 16 Nov 2026,"S3 Allies fold, US holds (no allied layer: = S1)",1,4.031,3.087,5.528,2.396,7.349,4.552,0.0
+Commerce's rule (IFR),from 16 Nov 2026,"S3 Allies fold, US holds (no allied layer: = S1)",2,5.579,4.399,6.932,3.434,8.296,5.795,0.0
+Commerce's rule (IFR),from 16 Nov 2026,"S3 Allies fold, US holds (no allied layer: = S1)",4,5.033,3.452,7.122,2.39,9.341,5.583,0.0
+Commerce's rule (IFR),from 16 Nov 2026,"S3 Allies fold, US holds (no allied layer: = S1)",6,3.793,2.112,6.527,1.201,9.415,4.786,0.0
+Commerce's rule (IFR),from 16 Nov 2026,S4 Washington folds back to no rule,1,-0.002,-0.007,-0.001,-0.016,-0.0,0.005,0.994
+Commerce's rule (IFR),from 16 Nov 2026,S4 Washington folds back to no rule,2,-0.002,-0.004,-0.001,-0.01,-0.0,-0.004,1.0
+Commerce's rule (IFR),from 16 Nov 2026,S4 Washington folds back to no rule,4,-0.001,-0.001,-0.0,-0.003,-0.0,-0.001,1.0
+Commerce's rule (IFR),from 16 Nov 2026,S4 Washington folds back to no rule,6,-0.0,-0.0,-0.0,-0.001,-0.0,-0.0,1.0
+Commerce's rule (IFR),from 16 Nov 2026,S5 Fold past baseline: licences reopened + H200 released,1,-0.297,-0.553,-0.137,-0.838,-0.054,-0.379,0.994
+Commerce's rule (IFR),from 16 Nov 2026,S5 Fold past baseline: licences reopened + H200 released,2,-1.354,-2.127,-0.712,-2.816,-0.231,-1.482,1.0
+Commerce's rule (IFR),from 16 Nov 2026,S5 Fold past baseline: licences reopened + H200 released,4,-0.867,-1.531,-0.395,-2.167,-0.117,-1.057,1.0
+Commerce's rule (IFR),from 16 Nov 2026,S5 Fold past baseline: licences reopened + H200 released,6,-0.426,-0.906,-0.151,-1.421,-0.033,-0.638,0.992
+Commerce's rule (IFR),from 16 Nov 2026,"S5' Fold, licences reopened, Beijing keeps rationing",1,-0.025,-0.046,-0.013,-0.095,-0.006,-0.034,0.994
+Commerce's rule (IFR),from 16 Nov 2026,"S5' Fold, licences reopened, Beijing keeps rationing",2,-0.093,-0.166,-0.05,-0.31,-0.025,-0.146,1.0
+Commerce's rule (IFR),from 16 Nov 2026,"S5' Fold, licences reopened, Beijing keeps rationing",4,-0.121,-0.233,-0.054,-0.363,-0.022,-0.168,1.0
+Commerce's rule (IFR),from 16 Nov 2026,"S5' Fold, licences reopened, Beijing keeps rationing",6,-0.098,-0.213,-0.039,-0.42,-0.014,-0.168,0.998
+Both (MATCH + IFR),from 16 Nov 2026,S1 China does not retaliate,1,4.076,3.09,5.537,2.42,7.355,4.57,0.0
+Both (MATCH + IFR),from 16 Nov 2026,S1 China does not retaliate,2,6.008,4.841,7.47,3.698,9.016,6.257,0.0
+Both (MATCH + IFR),from 16 Nov 2026,S1 China does not retaliate,4,8.8,6.112,12.008,4.391,15.494,9.413,0.0
+Both (MATCH + IFR),from 16 Nov 2026,S1 China does not retaliate,6,13.523,8.614,19.755,4.872,25.942,14.72,0.0
+Both (MATCH + IFR),from 16 Nov 2026,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",1,4.076,3.09,5.537,2.42,7.355,4.57,0.0
+Both (MATCH + IFR),from 16 Nov 2026,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",2,6.008,4.841,7.47,3.698,9.016,6.257,0.0
+Both (MATCH + IFR),from 16 Nov 2026,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",4,8.8,6.112,12.008,4.391,15.494,9.413,0.0
+Both (MATCH + IFR),from 16 Nov 2026,"S2 China cuts inputs, the West holds (each rule's own months; West delay in its own row)",6,13.523,8.614,19.755,4.872,25.942,14.72,0.0
+Both (MATCH + IFR),from 16 Nov 2026,"S3 Allies fold, US holds",1,4.03,3.082,5.521,2.396,7.348,4.552,0.0
+Both (MATCH + IFR),from 16 Nov 2026,"S3 Allies fold, US holds",2,5.601,4.436,6.973,3.47,8.311,5.827,0.0
+Both (MATCH + IFR),from 16 Nov 2026,"S3 Allies fold, US holds",4,5.379,3.783,7.529,2.659,9.588,5.899,0.0
+Both (MATCH + IFR),from 16 Nov 2026,"S3 Allies fold, US holds",6,4.641,2.875,7.7,1.707,10.43,5.63,0.0
+Both (MATCH + IFR),from 16 Nov 2026,S4 Washington folds back to no rule,1,-0.004,-0.011,-0.0,-0.024,0.009,0.01,0.812
+Both (MATCH + IFR),from 16 Nov 2026,S4 Washington folds back to no rule,2,0.003,-0.006,0.023,-0.019,0.063,0.026,0.42
+Both (MATCH + IFR),from 16 Nov 2026,S4 Washington folds back to no rule,4,0.023,0.005,0.061,-0.004,0.117,0.044,0.167
+Both (MATCH + IFR),from 16 Nov 2026,S4 Washington folds back to no rule,6,0.027,0.006,0.072,-0.001,0.14,0.052,0.121
+Both (MATCH + IFR),from 16 Nov 2026,S5 Fold past baseline: licences reopened + H200 released,1,-0.298,-0.552,-0.134,-0.836,-0.041,-0.375,0.981
+Both (MATCH + IFR),from 16 Nov 2026,S5 Fold past baseline: licences reopened + H200 released,2,-1.344,-2.1,-0.687,-2.788,-0.187,-1.452,0.972
+Both (MATCH + IFR),from 16 Nov 2026,S5 Fold past baseline: licences reopened + H200 released,4,-0.827,-1.464,-0.358,-2.128,-0.065,-1.012,0.942
+Both (MATCH + IFR),from 16 Nov 2026,S5 Fold past baseline: licences reopened + H200 released,6,-0.367,-0.848,-0.117,-1.375,0.01,-0.586,0.882
+Both (MATCH + IFR),from 16 Nov 2026,"S5' Fold, licences reopened, Beijing keeps rationing",1,-0.026,-0.05,-0.012,-0.094,-0.003,-0.029,0.938
+Both (MATCH + IFR),from 16 Nov 2026,"S5' Fold, licences reopened, Beijing keeps rationing",2,-0.081,-0.155,-0.031,-0.295,0.003,-0.115,0.893
+Both (MATCH + IFR),from 16 Nov 2026,"S5' Fold, licences reopened, Beijing keeps rationing",4,-0.084,-0.197,-0.015,-0.327,0.035,-0.122,0.806
+Both (MATCH + IFR),from 16 Nov 2026,"S5' Fold, licences reopened, Beijing keeps rationing",6,-0.06,-0.174,0.0,-0.371,0.058,-0.116,0.749
+Both (MATCH + IFR),from 16 Nov 2026,S1 if China's fabs change nothing,1,4.224,3.2,5.817,2.536,7.531,4.739,0.0
+Both (MATCH + IFR),from 16 Nov 2026,S1 if China's fabs change nothing,2,8.029,6.383,9.931,5.04,11.696,8.236,0.0
+Both (MATCH + IFR),from 16 Nov 2026,S1 if China's fabs change nothing,4,18.193,15.876,21.148,13.231,23.897,18.486,0.0
+Both (MATCH + IFR),from 16 Nov 2026,S1 if China's fabs change nothing,6,28.938,24.579,33.358,20.681,37.33,29.039,0.0
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,truce collapse (TC + fab),1,0.0,0.0,0.0,0.0,0.0,0.024,0.0
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,truce collapse (TC + fab),2,0.18,0.18,0.18,0.18,0.54,0.313,0.0
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,truce collapse (TC + fab),4,0.35,0.35,0.36,0.35,1.2,0.614,0.0
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,truce collapse (TC + fab),6,0.525,0.525,0.525,0.525,1.393,0.807,0.0
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,lasting broad cut (R4),1,0.114,0.0,0.61,0.0,1.252,0.4,0.0
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,lasting broad cut (R4),2,1.439,0.653,2.531,0.155,3.782,1.741,0.0
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,lasting broad cut (R4),4,2.117,1.02,3.705,0.325,5.854,2.686,0.001
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,lasting broad cut (R4),6,2.115,0.904,3.976,0.244,6.722,2.98,0.001
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,"R4, buyers named + fab (upper)",1,0.34,0.014,0.862,0.0,1.508,0.565,0.0
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,"R4, buyers named + fab (upper)",2,2.736,1.808,3.907,1.144,5.299,2.995,0.0
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,"R4, buyers named + fab (upper)",4,4.574,3.041,6.603,2.149,9.167,5.229,0.0
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,"R4, buyers named + fab (upper)",6,5.639,3.731,8.574,2.441,12.037,6.814,0.0
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,deal (R4d),1,0.0,0.0,0.062,0.0,0.437,0.122,0.007
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,deal (R4d),2,0.0,0.0,0.0,0.0,0.119,0.052,0.014
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,deal (R4d),4,0.0,0.0,0.0,0.0,0.0,0.01,0.008
+"West delay from retaliation, whichever rule set it off",from the retaliation's start,deal (R4d),6,0.0,0.0,0.0,0.0,0.0,0.003,0.012
+Deal sweetener (months lost; rule-independent),from the deal,"licences reopened, Beijing keeps rationing",1,-0.018,-0.036,-0.008,-0.084,-0.003,-0.039,0.956
+Deal sweetener (months lost; rule-independent),from the deal,"licences reopened, Beijing keeps rationing",2,-0.089,-0.161,-0.047,-0.307,-0.02,-0.141,0.96
+Deal sweetener (months lost; rule-independent),from the deal,"licences reopened, Beijing keeps rationing",4,-0.12,-0.232,-0.053,-0.36,-0.022,-0.167,0.96
+Deal sweetener (months lost; rule-independent),from the deal,"licences reopened, Beijing keeps rationing",6,-0.098,-0.213,-0.039,-0.42,-0.014,-0.168,0.959
+Deal sweetener (months lost; rule-independent),from the deal,"+ H200 stock released, US licence cap binds",1,-0.292,-0.55,-0.133,-0.835,-0.051,-0.385,0.956
+Deal sweetener (months lost; rule-independent),from the deal,"+ H200 stock released, US licence cap binds",2,-1.351,-2.126,-0.708,-2.816,-0.228,-1.478,0.961
+Deal sweetener (months lost; rule-independent),from the deal,"+ H200 stock released, US licence cap binds",4,-0.864,-1.531,-0.395,-2.165,-0.116,-1.056,0.961
+Deal sweetener (months lost; rule-independent),from the deal,"+ H200 stock released, US licence cap binds",6,-0.426,-0.905,-0.151,-1.421,-0.033,-0.638,0.952
+Deal sweetener (months lost; rule-independent),from the deal,"+ H200 stock released, cap lifted",1,-0.341,-0.623,-0.163,-0.955,-0.074,-0.453,0.995
+Deal sweetener (months lost; rule-independent),from the deal,"+ H200 stock released, cap lifted",2,-1.735,-2.648,-1.093,-3.64,-0.659,-1.989,1.0
+Deal sweetener (months lost; rule-independent),from the deal,"+ H200 stock released, cap lifted",4,-2.643,-4.402,-1.485,-6.836,-0.844,-3.39,1.0
+Deal sweetener (months lost; rule-independent),from the deal,"+ H200 stock released, cap lifted",6,-2.61,-5.286,-1.344,-9.023,-0.709,-4.057,1.0
+Deal sweetener (months lost; rule-independent),from the deal,"+ H200 stock released, cap lifted, lands in one quarter",1,-0.924,-1.479,-0.523,-2.06,-0.252,-1.068,0.995
+Deal sweetener (months lost; rule-independent),from the deal,"+ H200 stock released, cap lifted, lands in one quarter",2,-2.279,-3.394,-1.438,-4.534,-0.881,-2.559,1.0
+Deal sweetener (months lost; rule-independent),from the deal,"+ H200 stock released, cap lifted, lands in one quarter",4,-2.941,-4.918,-1.626,-7.5,-0.942,-3.725,1.0
+Deal sweetener (months lost; rule-independent),from the deal,"+ H200 stock released, cap lifted, lands in one quarter",6,-2.765,-5.551,-1.427,-9.691,-0.753,-4.271,1.0
+reference,from 16 Nov 2026,MATCH only on the 16 Nov 2026 clock,1,0.0,-0.007,0.0,-0.02,0.03,0.015,0.415
+reference,from 16 Nov 2026,MATCH only on the 16 Nov 2026 clock,2,0.078,0.005,0.461,-0.011,1.474,0.409,0.192
+reference,from 16 Nov 2026,MATCH only on the 16 Nov 2026 clock,4,2.425,0.753,5.075,0.196,8.245,3.365,0.006
+reference,from 16 Nov 2026,MATCH only on the 16 Nov 2026 clock,6,7.956,3.512,13.674,1.214,19.009,9.188,0.002
+reference,from 16 Nov 2026,MATCH given the IFR on the 16 Nov 2026 clock (both minus IFR),1,0.0,-0.007,0.0,-0.021,0.034,0.017,0.413
+reference,from 16 Nov 2026,MATCH given the IFR on the 16 Nov 2026 clock (both minus IFR),2,0.088,0.006,0.53,-0.013,1.606,0.462,0.196
+reference,from 16 Nov 2026,MATCH given the IFR on the 16 Nov 2026 clock (both minus IFR),4,2.722,0.867,5.813,0.215,9.488,3.83,0.013
+reference,from 16 Nov 2026,MATCH given the IFR on the 16 Nov 2026 clock (both minus IFR),6,8.582,3.817,14.983,1.3,20.435,9.935,0.003
+reference,from 2027Q1,"IFR, previous table (calendar from 2027Q1, wind not delayed to day 90)",1,4.331,3.295,5.687,2.62,7.495,4.753,0.0
+reference,from 2027Q1,"IFR, previous table (calendar from 2027Q1, wind not delayed to day 90)",2,5.669,4.448,7.099,3.46,8.484,5.893,0.0
+reference,from 2027Q1,"IFR, previous table (calendar from 2027Q1, wind not delayed to day 90)",4,4.94,3.333,7.098,2.314,9.348,5.523,0.0
+reference,from 2027Q1,"IFR, previous table (calendar from 2027Q1, wind not delayed to day 90)",6,3.718,2.059,6.467,1.165,9.506,4.749,0.0
+reference,from 16 Nov 2026,check: IFR bill-clock run (v_rental_bill) read at quarters since its start - 0.5,1,4.719,3.398,6.331,2.497,8.081,5.07,0.0
+reference,from 16 Nov 2026,check: IFR bill-clock run (v_rental_bill) read at quarters since its start - 0.5,2,5.527,4.18,7.031,3.088,8.742,5.786,0.0
+reference,from 16 Nov 2026,check: IFR bill-clock run (v_rental_bill) read at quarters since its start - 0.5,4,4.602,2.88,6.923,2.004,9.295,5.261,0.0
+reference,from 16 Nov 2026,check: IFR bill-clock run (v_rental_bill) read at quarters since its start - 0.5,6,3.428,1.804,6.369,1.015,9.531,4.608,0.0
+reference,bill,old generic rental rule rows,1,3.245,1.759,5.227,0.833,7.356,3.736,0.0
+reference,bill,old generic rental rule rows,2,4.621,3.288,6.688,2.206,8.714,5.215,0.0
+reference,bill,old generic rental rule rows,4,4.026,2.456,6.525,1.618,9.127,4.883,0.0
+reference,bill,old generic rental rule rows,6,3.168,1.55,5.913,0.858,9.236,4.345,0.0
+reference,bill,"first call on every tool (M-full), MATCH only",1,-0.0,-0.012,0.016,-0.028,0.097,0.045,0.514
+reference,bill,"first call on every tool (M-full), MATCH only",2,0.019,-0.003,0.235,-0.015,0.869,0.273,0.328
+reference,bill,"first call on every tool (M-full), MATCH only",4,0.289,0.0,1.305,-0.006,2.563,0.944,0.228
+reference,bill,"first call on every tool (M-full), MATCH only",6,1.125,0.012,3.589,-0.002,7.002,2.64,0.164
+MATCH staircase (AI work first),bill,rung 1: tool imports only,1,0.003,-0.013,0.02,-0.037,0.07,0.037,0.426
+MATCH staircase (AI work first),bill,rung 1: tool imports only,2,0.106,0.034,0.255,0.003,0.647,0.292,0.077
+MATCH staircase (AI work first),bill,rung 1: tool imports only,4,0.723,0.265,1.516,0.088,2.598,1.166,0.013
+MATCH staircase (AI work first),bill,rung 1: tool imports only,6,2.031,0.815,3.936,0.287,6.284,2.883,0.004
+MATCH staircase (AI work first),bill,rung 2: + spare parts,1,0.008,-0.008,0.043,-0.033,0.308,0.088,0.363
+MATCH staircase (AI work first),bill,rung 2: + spare parts,2,0.227,0.066,0.737,0.013,1.636,0.566,0.05
+MATCH staircase (AI work first),bill,rung 2: + spare parts,4,1.08,0.412,2.186,0.129,3.751,1.664,0.012
+MATCH staircase (AI work first),bill,rung 2: + spare parts,6,2.589,1.197,4.865,0.441,7.903,3.68,0.004
+MATCH staircase (AI work first),bill,rung 3: + servicing (facility),1,0.025,0.002,0.153,-0.015,0.608,0.181,0.227
+MATCH staircase (AI work first),bill,rung 3: + servicing (facility),2,0.624,0.169,1.857,0.041,3.322,1.245,0.024
+MATCH staircase (AI work first),bill,rung 3: + servicing (facility),4,3.853,1.359,7.842,0.422,11.176,5.079,0.003
+MATCH staircase (AI work first),bill,rung 3: + servicing (facility),6,10.985,4.928,17.767,1.812,23.44,12.025,0.001
+MATCH staircase (AI work first),bill,as written (full servicing),1,0.026,0.002,0.153,-0.015,0.608,0.181,0.225
+MATCH staircase (AI work first),bill,as written (full servicing),2,0.645,0.172,1.866,0.044,3.323,1.251,0.024
+MATCH staircase (AI work first),bill,as written (full servicing),4,3.934,1.398,8.019,0.436,11.465,5.183,0.002
+MATCH staircase (AI work first),bill,as written (full servicing),6,11.529,5.205,18.167,1.913,23.918,12.367,0.001
+MATCH staircase (AI work first),bill,"as written, allied servicing partly complied with",1,0.018,-0.0,0.084,-0.017,0.42,0.133,0.255
+MATCH staircase (AI work first),bill,"as written, allied servicing partly complied with",2,0.35,0.105,1.181,0.027,2.385,0.855,0.034
+MATCH staircase (AI work first),bill,"as written, allied servicing partly complied with",4,1.9,0.803,4.322,0.235,7.487,3.133,0.005
+MATCH staircase (AI work first),bill,"as written, allied servicing partly complied with",6,5.651,2.301,11.25,0.765,17.218,7.661,0.002
+MATCH staircase (fabs change nothing),bill,rung 1: tool imports only,1,0.084,0.038,0.499,-0.002,1.224,0.366,0.103
+MATCH staircase (fabs change nothing),bill,rung 1: tool imports only,2,1.929,0.725,3.453,0.436,4.775,2.306,0.0
+MATCH staircase (fabs change nothing),bill,rung 1: tool imports only,4,5.708,3.486,8.414,2.304,11.234,6.309,0.0
+MATCH staircase (fabs change nothing),bill,rung 1: tool imports only,6,10.484,7.25,14.298,5.213,18.181,11.261,0.0
+MATCH staircase (fabs change nothing),bill,rung 2: + spare parts,1,0.116,0.048,0.599,0.008,1.333,0.43,0.084
+MATCH staircase (fabs change nothing),bill,rung 2: + spare parts,2,2.098,0.95,3.577,0.504,4.899,2.471,0.0
+MATCH staircase (fabs change nothing),bill,rung 2: + spare parts,4,6.253,4.004,9.161,2.684,12.089,6.914,0.0
+MATCH staircase (fabs change nothing),bill,rung 2: + spare parts,6,11.922,8.201,15.93,5.964,20.241,12.633,0.0
+MATCH staircase (fabs change nothing),bill,rung 3: + servicing (facility),1,1.142,0.43,1.887,0.105,2.541,1.238,0.008
+MATCH staircase (fabs change nothing),bill,rung 3: + servicing (facility),2,5.195,3.959,6.604,2.95,7.94,5.34,0.0
+MATCH staircase (fabs change nothing),bill,rung 3: + servicing (facility),4,14.839,12.335,17.636,10.145,20.276,15.055,0.0
+MATCH staircase (fabs change nothing),bill,rung 3: + servicing (facility),6,26.1,21.8,30.498,18.141,34.742,26.28,0.0
+MATCH staircase (fabs change nothing),bill,as written (full servicing),1,1.143,0.435,1.887,0.107,2.543,1.241,0.008
+MATCH staircase (fabs change nothing),bill,as written (full servicing),2,5.199,3.974,6.62,2.958,7.958,5.345,0.0
+MATCH staircase (fabs change nothing),bill,as written (full servicing),4,14.924,12.444,17.757,10.18,20.384,15.134,0.0
+MATCH staircase (fabs change nothing),bill,as written (full servicing),6,26.32,21.954,30.615,18.336,35.256,26.551,0.0
+IFR reach line,from 16 Nov 2026,reach 0.1,1,0.698,0.535,0.925,0.418,1.229,0.773,0.0
+IFR reach line,from 16 Nov 2026,reach 0.1,2,0.96,0.765,1.181,0.613,1.403,0.991,0.0
+IFR reach line,from 16 Nov 2026,reach 0.1,4,0.878,0.614,1.222,0.427,1.569,0.956,0.0
+IFR reach line,from 16 Nov 2026,reach 0.1,6,0.668,0.373,1.12,0.217,1.656,0.836,0.0
+IFR reach line,from 16 Nov 2026,reach 0.2,1,1.419,1.085,1.9,0.846,2.533,1.576,0.0
+IFR reach line,from 16 Nov 2026,reach 0.2,2,1.955,1.548,2.419,1.241,2.868,2.018,0.0
+IFR reach line,from 16 Nov 2026,reach 0.2,4,1.783,1.245,2.485,0.864,3.196,1.94,0.0
+IFR reach line,from 16 Nov 2026,reach 0.2,6,1.345,0.751,2.264,0.437,3.362,1.689,0.0
+IFR reach line,from 16 Nov 2026,reach 0.3,1,2.163,1.653,2.909,1.284,3.827,2.405,0.0
+IFR reach line,from 16 Nov 2026,reach 0.3,2,2.986,2.355,3.669,1.885,4.313,3.068,0.0
+IFR reach line,from 16 Nov 2026,reach 0.3,4,2.716,1.888,3.796,1.309,4.84,2.944,0.0
+IFR reach line,from 16 Nov 2026,reach 0.3,6,2.039,1.135,3.423,0.659,5.066,2.554,0.0
+IFR reach line,from 16 Nov 2026,reach 0.4,1,2.929,2.241,3.904,1.726,5.151,3.249,0.0
+IFR reach line,from 16 Nov 2026,reach 0.4,2,3.995,3.187,4.939,2.551,5.855,4.137,0.0
+IFR reach line,from 16 Nov 2026,reach 0.4,4,3.648,2.548,5.107,1.762,6.538,3.972,0.0
+IFR reach line,from 16 Nov 2026,reach 0.4,6,2.749,1.525,4.606,0.883,6.796,3.43,0.0
+IFR reach line,from 16 Nov 2026,reach 0.5,1,3.664,2.84,4.932,2.176,6.548,4.108,0.0
+IFR reach line,from 16 Nov 2026,reach 0.5,2,5.05,4.008,6.271,3.223,7.362,5.228,0.0
+IFR reach line,from 16 Nov 2026,reach 0.5,4,4.618,3.214,6.457,2.223,8.23,5.026,0.0
+IFR reach line,from 16 Nov 2026,reach 0.5,6,3.461,1.917,5.812,1.109,8.539,4.319,0.0
+IFR reach line,from 16 Nov 2026,reach 0.6,1,4.415,3.427,6.005,2.638,7.993,4.987,0.0
+IFR reach line,from 16 Nov 2026,reach 0.6,2,6.159,4.86,7.589,3.89,8.977,6.344,0.0
+IFR reach line,from 16 Nov 2026,reach 0.6,4,5.617,3.886,7.818,2.688,9.978,6.106,0.0
+IFR reach line,from 16 Nov 2026,reach 0.6,6,4.182,2.314,7.06,1.337,10.33,5.221,0.0
+IFR reach line,from 16 Nov 2026,reach 0.7,1,5.201,4.006,7.053,3.101,9.472,5.894,0.0
+IFR reach line,from 16 Nov 2026,reach 0.7,2,7.242,5.753,8.974,4.558,10.591,7.483,0.0
+IFR reach line,from 16 Nov 2026,reach 0.7,4,6.638,4.588,9.263,3.163,11.774,7.214,0.0
+IFR reach line,from 16 Nov 2026,reach 0.7,6,4.923,2.722,8.302,1.568,12.137,6.137,0.0
+IFR reach line,from 16 Nov 2026,reach 0.8,1,6.007,4.603,8.165,3.563,11.213,6.838,0.0
+IFR reach line,from 16 Nov 2026,reach 0.8,2,8.374,6.641,10.343,5.252,12.352,8.651,0.0
+IFR reach line,from 16 Nov 2026,reach 0.8,4,7.702,5.31,10.787,3.659,13.658,8.351,0.0
+IFR reach line,from 16 Nov 2026,reach 0.8,6,5.676,3.134,9.629,1.8,13.937,7.068,0.0
+IFR reach line,from 16 Nov 2026,reach 0.9,1,6.805,5.232,9.292,4.019,13.04,7.831,0.0
+IFR reach line,from 16 Nov 2026,reach 0.9,2,9.518,7.547,11.766,5.968,14.101,9.85,0.0
+IFR reach line,from 16 Nov 2026,reach 0.9,4,8.8,6.036,12.329,4.151,15.581,9.521,0.0
+IFR reach line,from 16 Nov 2026,reach 0.9,6,6.425,3.541,10.969,2.033,15.794,8.015,0.0
+IFR reach line,from 16 Nov 2026,reach 1.0,1,7.602,5.841,10.498,4.477,15.165,8.884,0.0
+IFR reach line,from 16 Nov 2026,reach 1.0,2,10.718,8.477,13.206,6.671,15.925,11.075,0.0
+IFR reach line,from 16 Nov 2026,reach 1.0,4,9.892,6.772,13.878,4.648,17.57,10.716,0.0
+IFR reach line,from 16 Nov 2026,reach 1.0,6,7.209,3.961,12.28,2.266,17.755,8.974,0.0

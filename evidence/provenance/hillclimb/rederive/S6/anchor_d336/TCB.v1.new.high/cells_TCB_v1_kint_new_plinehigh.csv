@@ -1,0 +1,847 @@
+case,version,method,country,input,table,industry,industry_name,va_bn_mean,va_bn_median,depth,k,shortfall_share,use_share,ai_dc_industry,industry_go_bn,industry_va_bn,share_of_case
+TCB,v1,kint,KR,legacy_chips,ICIO2023,C26,,2.99041,0.40808,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.0365873,0.500592,True,254.203,106.187,0.108529
+TCB,v1,kint,US,magnet,BEA2017_detail,336112,Light truck and utility vehicle manufacturing,2.67585,2.2326,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.232403,0.0606425,False,275.98,67.6119,0.0971128
+TCB,v1,kint,US,graphite_synthetic,BEA2017_detail,331110,Iron and steel mills and ferroalloy manufacturing,1.75723,1.42332,rc.depth.tcb.ann58=0.495; rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.197835,0.500319,False,114.243,25.6753,0.063774
+TCB,v1,kint,US,yttrium,BEA2017_detail,336412,Aircraft engine and engine parts manufacturing,1.58386,1.12559,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.146028,0.053215,False,60.5081,22.2785,0.0574821
+TCB,v1,kint,US,magnet,BEA2017_detail,334220,Broadcast and wireless communications equipment,1.42838,1.19177,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.232403,0.0918509,False,38.5628,25.2641,0.0518393
+TCB,v1,kint,JP,magnet,JP2020_basic,353102,,1.18359,0.695085,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0732398,0.151401,False,128.673,32.6022,0.0429551
+TCB,v1,kint,KR,legacy_chips,ICIO2023,C29,,0.997173,0.136202,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.0365873,0.0752877,False,169.175,34.7747,0.0361897
+TCB,v1,kint,KR,magnet,ICIO2023,C26,,0.98522,0.593883,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.105782,0.393833,True,254.203,106.187,0.0357559
+TCB,v1,kint,KR,magnet,ICIO2023,C29,,0.896203,0.539713,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.105782,0.269506,False,169.175,34.7747,0.0325253
+TCB,v1,kint,US,magnet,BEA2017_detail,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0.889472,0.742132,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.232403,0.106207,False,43.1191,15.7322,0.032281
+TCB,v1,kint,US,magnet,BEA2017_detail,334111,Electronic computer manufacturing,0.88429,0.737783,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.232403,0.0918509,True,24.6812,15.6401,0.0320929
+TCB,v1,kint,US,magnet,BEA2017_detail,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0.855577,0.70932,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.232403,0.0997684,False,35.5948,7.72299,0.0310508
+TCB,v1,kint,KR,magnet,ICIO2023,C27,,0.615912,0.374622,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.105782,0.0500901,False,85.7683,24.1011,0.0223528
+TCB,v1,kint,US,magnet,BEA2017_detail,336111,Automobile manufacturing,0.573705,0.478672,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.232403,0.0606425,False,51.8648,14.496,0.0208211
+TCB,v1,kint,US,magnet,BEA2017_detail,334112,Computer storage device manufacturing,0.510583,0.426005,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.232403,0.0540264,False,6.86949,4.51538,0.0185302
+TCB,v1,kint,KR,legacy_chips,ICIO2023,C28,,0.506725,0.0685224,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.0365873,0.0839053,False,120.173,36.9268,0.0183902
+TCB,v1,kint,US,magnet,BEA2017_detail,336320,Motor vehicle electrical and electronic equipment manufacturing,0.43275,0.361554,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.232403,0.058614,False,31.1526,7.69628,0.0157055
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,33291A,Valve and fittings other than plumbing,0.406189,0.214027,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.000733048,False,33.8029,14.2558,0.0147415
+TCB,v1,kint,KR,magnet,ICIO2023,C28,,0.389105,0.236599,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.105782,0.195792,False,120.173,36.9268,0.0141215
+TCB,v1,kint,NL,magnet,ICIO2023,C28,,0.368957,0.308194,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.2067,0.194724,False,49.3237,17.7911,0.0133903
+TCB,v1,kint,KR,legacy_chips,ICIO2023,C27,,0.347405,0.0471551,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.0365873,0.0566555,False,85.7683,24.1011,0.0126081
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,331510,Ferrous metal foundries,0.243002,0.128041,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.0712212,False,22.1579,8.52852,0.0088191
+TCB,v1,kint,US,graphite_synthetic,BEA2017_detail,335911,Storage battery manufacturing,0.240439,0.195667,rc.depth.tcb.ann58=0.495; rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.197835,0.499681,False,9.72724,3.21366,0.00872607
+TCB,v1,kint,US,yttrium,BEA2017_detail,333611,Turbine and turbine generator set units manufacturing,0.235669,0.168092,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.146028,0.0696916,False,16.8522,6.68815,0.00855295
+TCB,v1,kint,NL,magnet,ICIO2023,C27,,0.220853,0.18497,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.2067,0.0494852,False,11.4744,4.39578,0.00801525
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0.201036,0.10491,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.0508084,False,35.5948,7.72299,0.00729604
+TCB,v1,kint,NL,magnet,ICIO2023,C29,,0.184432,0.154076,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.2067,0.268075,False,21.6287,3.58578,0.00669344
+TCB,v1,kint,US,yttrium,BEA2017_detail,33441A,Other electronic component manufacturing,0.18148,0.129028,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.146028,0.04942,True,38.9738,25.5382,0.00658634
+TCB,v1,kint,KR,re_sm,ICIO2023,C26,,0.167104,0.0745176,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.108023,0.0306129,True,254.203,106.187,0.0060646
+TCB,v1,kint,US,magnet,BEA2017_detail,33329A,Other industrial machinery manufacturing,0.162414,0.135471,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.232403,0.0136811,False,40.7709,14.3808,0.00589437
+TCB,v1,kint,JP,magnet,JP2020_basic,351102,,0.140839,0.0827031,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0732398,0.0569846,False,77.2803,11.0832,0.00511137
+TCB,v1,kint,US,magnet,BEA2017_detail,334300,Audio and video equipment manufacturing,0.138625,0.115658,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.232403,0.0660684,False,4.03378,2.4518,0.005031
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,327100,Clay product and refractory manufacturing,0.138406,0.0729635,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.512226,False,10.5506,4.85992,0.00502305
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,331110,Iron and steel mills and ferroalloy manufacturing,0.138236,0.0722249,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.0402621,False,114.243,25.6753,0.00501691
+TCB,v1,kint,US,germanium,BEA2017_detail,334413,Semiconductor and related device manufacturing,0.132713,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.00810609,0.0604261,True,83.221,58.8189,0.00481646
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,335912,Primary battery manufacturing,0.123661,0.0651681,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.0405125,False,3.14171,2.17034,0.00448794
+TCB,v1,kint,JP,magnet,JP2020_basic,331101,,0.120303,0.0706516,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0732398,0.131974,False,8.88613,3.31384,0.00436606
+TCB,v1,kint,JP,magnet,JP2020_basic,332101,,0.117191,0.0688931,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0732398,0.0523876,False,8.93673,3.23136,0.00425312
+TCB,v1,kint,NL,magnet,ICIO2023,C26,,0.11637,0.0972764,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.2067,0.398028,True,31.7035,6.28992,0.00422335
+TCB,v1,kint,US,re_lu,BEA2017_detail,334517,Irradiation apparatus manufacturing,0.110053,0.0958593,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.28431,0.0792573,False,12.3516,7.71812,0.00399408
+TCB,v1,kint,US,germanium,BEA2017_detail,334511,"Search, detection, and navigation instruments manufacturing",0.107925,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.00810609,0.0593892,False,69.8372,47.8167,0.00391685
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,3259A0,All other chemical product and preparation manufacturing,0.104961,0.0553328,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.0512595,False,55.5809,18.4279,0.00380926
+TCB,v1,kint,US,re_gd,BEA2017_detail,331110,Iron and steel mills and ferroalloy manufacturing,0.102673,0.0833854,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.283814,0.25344,False,114.243,25.6753,0.00372623
+TCB,v1,kint,JP,magnet,JP2020_basic,291401,,0.0961538,0.0564718,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0732398,0.0523876,False,11.4563,5.2975,0.00348964
+TCB,v1,kint,KR,graphite_synthetic,ICIO2023,C24,,0.0916413,0.0109269,rc.depth.tcb.ann58=0.495; rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.0679696,0.503563,False,121.962,23.0792,0.00332587
+TCB,v1,kint,JP,magnet,JP2020_basic,301903,,0.0906376,0.053224,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0732398,0.0132246,False,6.317,2.49642,0.00328945
+TCB,v1,kint,KR,legacy_chips,ICIO2023,C25,,0.0871706,0.0116465,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.0365873,0.0274564,False,85.7019,29.5258,0.00316362
+TCB,v1,kint,US,re_sm,BEA2017_detail,332999,Other fabricated metal manufacturing,0.0864872,0.0723177,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.254841,0.96901,False,17.9906,6.81917,0.00313882
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,335911,Storage battery manufacturing,0.0860964,0.0450093,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.0405125,False,9.72724,3.21366,0.00312464
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,327200,Glass and glass product manufacturing,0.0814487,0.0428575,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.00293219,False,34.1919,14.5142,0.00295596
+TCB,v1,kint,US,magnet,BEA2017_detail,333611,Turbine and turbine generator set units manufacturing,0.0734735,0.0619084,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.232403,0.112765,False,16.8522,6.68815,0.00266652
+TCB,v1,kint,US,re_gd,BEA2017_detail,325412,Pharmaceutical preparation manufacturing,0.0716316,0.0582338,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.283814,0.0591155,False,236.344,133.843,0.00259967
+TCB,v1,kint,US,magnet,BEA2017_detail,334210,Telephone apparatus manufacturing,0.0704715,0.058796,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.232403,0.0918509,False,10.2537,6.232,0.00255757
+TCB,v1,kint,US,re_sc,BEA2017_detail,335999,All other miscellaneous electrical equipment and component manufacturing,0.0688006,0.0588139,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.252471,0.651971,False,14.0489,5.5781,0.00249693
+TCB,v1,kint,US,re_eu,BEA2017_detail,335110,Electric lamp bulb and part manufacturing,0.0654007,0.0526496,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.257117,0.96,False,1.94493,1.04817,0.00237354
+TCB,v1,kint,JP,magnet,JP2020_basic,351101,,0.0638911,0.037518,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0732398,0.0569846,False,31.1954,5.02783,0.00231875
+TCB,v1,kint,US,re_er,BEA2017_detail,327200,Glass and glass product manufacturing,0.0631238,0.0535057,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.287877,0.373691,False,34.1919,14.5142,0.00229091
+TCB,v1,kint,US,re_ho,BEA2017_detail,327200,Glass and glass product manufacturing,0.0614889,0.0511836,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.289166,0.5,False,34.1919,14.5142,0.00223157
+TCB,v1,kint,US,re_lu,BEA2017_detail,327200,Glass and glass product manufacturing,0.0611066,0.0532189,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.28431,0.419656,False,34.1919,14.5142,0.0022177
+TCB,v1,kint,US,re_yb,BEA2017_detail,327200,Glass and glass product manufacturing,0.0605305,0.0517174,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.284335,0.5,False,34.1919,14.5142,0.00219679
+TCB,v1,kint,JP,magnet,JP2020_basic,342101,,0.0591383,0.034727,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0732398,0.092427,False,5.10542,1.62883,0.00214626
+TCB,v1,kint,US,re_tm,BEA2017_detail,327200,Glass and glass product manufacturing,0.0581911,0.0474698,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.283992,0.5,False,34.1919,14.5142,0.00211189
+TCB,v1,kint,US,yttrium,BEA2017_detail,336320,Motor vehicle electrical and electronic equipment manufacturing,0.052228,0.037406,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.146028,0.462896,False,31.1526,7.69628,0.00189548
+TCB,v1,kint,US,magnet,BEA2017_detail,336991,"Motorcycle, bicycle, and parts manufacturing",0.0508953,0.0424631,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.232403,0.0410113,False,9.82708,4.50082,0.00184711
+TCB,v1,kint,JP,graphite_synthetic,JP2020_basic,339903,,0.0459627,0,rc.depth.tcb.ann58=0.495; rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.0421375,0.499944,False,6.78167,2.846,0.00166809
+TCB,v1,kint,KR,re_sc,ICIO2023,C25,,0.0457303,0.0169857,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.105691,0.145126,False,85.7019,29.5258,0.00165966
+TCB,v1,kint,KR,yttrium,ICIO2023,C26,,0.0444624,0.0199722,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.104083,0.050255,True,254.203,106.187,0.00161364
+TCB,v1,kint,US,magnet,BEA2017_detail,336500,Railroad rolling stock manufacturing,0.0430073,0.035882,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.232403,0.00417354,False,16.5967,3.80326,0.00156083
+TCB,v1,kint,NL,re_sc,ICIO2023,C25,,0.039679,0.0321576,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.253016,0.146899,False,30.0424,10.6113,0.00144004
+TCB,v1,kint,JP,magnet,JP2020_basic,342103,,0.0394575,0.0231965,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0732398,0.0526395,False,7.50581,2.17602,0.001432
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,336413,Other aircraft parts and auxiliary equipment manufacturing,0.0363254,0.0191407,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.000733048,False,48.1552,21.2485,0.00131833
+TCB,v1,kint,KR,graphite_synthetic,ICIO2023,C27,,0.0359717,0.00416485,rc.depth.tcb.ann58=0.495; rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.0679696,0.496437,False,85.7683,24.1011,0.00130549
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,331520,Nonferrous metal foundries,0.0358523,0.0188911,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.0712212,False,16.5552,6.29145,0.00130116
+TCB,v1,kint,JP,re_lu,JP2020_basic,311401,,0.0350404,0.0222475,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.164321,0.0793172,False,11.0158,4.23965,0.0012717
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,339940,Office supplies (except paper) manufacturing,0.0331146,0.0174486,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.0417135,False,3.69666,1.16221,0.0012018
+TCB,v1,kint,US,re_sc,BEA2017_detail,33131B,Aluminum product manufacturing from purchased aluminum,0.029237,0.0249927,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.252471,0.143029,False,34.9232,7.9013,0.00106108
+TCB,v1,kint,KR,legacy_chips,ICIO2023,C31T33,,0.0291322,0.0039429,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.0365873,0.0169466,False,28.995,10.1153,0.00105727
+TCB,v1,kint,JP,magnet,JP2020_basic,341201,,0.0263328,0.0154631,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0732398,0.092427,False,1.89283,0.72528,0.000955678
+TCB,v1,kint,US,antimony,BEA2017_detail,33299A,"Ammunition, arms, ordnance, and accessories manufacturing",0.0261717,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.013036,0.133333,False,16.9118,7.5956,0.000949829
+TCB,v1,kint,KR,legacy_chips,ICIO2023,C20,,0.0248955,0.00327077,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.0365873,0.0148812,False,134.969,32.065,0.000903514
+TCB,v1,kint,JP,re_eu,JP2020_basic,339901,,0.0248461,0.0141416,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.137158,0.96,False,1.32999,0.735161,0.000901721
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,33329A,Other industrial machinery manufacturing,0.0243791,0.0128486,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.000733048,False,40.7709,14.3808,0.000884773
+TCB,v1,kint,NL,re_sm,ICIO2023,C26,,0.0235017,0.019834,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.249816,0.031284,True,31.7035,6.28992,0.000852929
+TCB,v1,kint,US,antimony,BEA2017_detail,3252A0,Synthetic rubber and artificial and synthetic fibers and filaments manufacturing,0.0214441,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.013036,0.01375,False,19.623,6.22351,0.000778256
+TCB,v1,kint,US,re_er,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,0.0206728,0.0175489,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.287877,0.373691,False,14.7957,4.74104,0.000750263
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,332410,Power boiler and heat exchanger manufacturing,0.0204633,0.0107824,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.000733048,False,9.26305,3.59096,0.000742659
+TCB,v1,kint,KR,legacy_chips,ICIO2023,C24,,0.020378,0.00271102,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.0365873,0.0213288,False,121.962,23.0792,0.000739565
+TCB,v1,kint,US,re_ho,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,0.0201385,0.0168585,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.289166,0.5,False,14.7957,4.74104,0.000730871
+TCB,v1,kint,US,re_lu,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,0.0200215,0.0175228,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.28431,0.419656,False,14.7957,4.74104,0.000726625
+TCB,v1,kint,US,re_yb,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,0.0198258,0.0169391,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.284335,0.5,False,14.7957,4.74104,0.000719523
+TCB,v1,kint,US,re_tm,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,0.0190673,0.015547,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.283992,0.5,False,14.7957,4.74104,0.000691996
+TCB,v1,kint,JP,graphite_synthetic,JP2020_basic,261104,,0.0185975,0,rc.depth.tcb.ann58=0.495; rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.0421375,0.500056,False,9.0332,3.07081,0.000674945
+TCB,v1,kint,KR,re_gd,ICIO2023,C24,,0.0176479,0.00899481,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.130558,0.248108,False,121.962,23.0792,0.000640481
+TCB,v1,kint,NL,yttrium,ICIO2023,C27,,0.0165769,0.0133473,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.243472,0.47991,False,11.4744,4.39578,0.000601614
+TCB,v1,kint,US,re_tb,BEA2017_detail,335110,Electric lamp bulb and part manufacturing,0.0146936,0.0125653,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.290711,0.479716,False,1.94493,1.04817,0.000533263
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,327992,Ground or treated mineral and earth manufacturing,0.0138888,0.0073182,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.000733048,False,5.65456,2.43724,0.000504055
+TCB,v1,kint,US,antimony,BEA2017_detail,3259A0,All other chemical product and preparation manufacturing,0.012647,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.013036,0.245,False,55.5809,18.4279,0.000458988
+TCB,v1,kint,KR,legacy_chips,ICIO2023,C22,,0.0126341,0.00146621,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.0365873,0.0146869,False,69.6775,22.5657,0.00045852
+TCB,v1,kint,JP,magnet,JP2020_basic,359901,,0.0117493,0.00689939,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0732398,0.0390858,False,1.79722,0.647218,0.000426409
+TCB,v1,kint,US,germanium,BEA2017_detail,33441A,Other electronic component manufacturing,0.0114449,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.00810609,0.0604261,True,38.9738,25.5382,0.000415363
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,333242,Semiconductor machinery manufacturing,0.0108114,0.00569684,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.000733048,False,11.4453,6.3242,0.000392371
+TCB,v1,kint,US,germanium,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,0.0105395,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.00810609,0.245376,False,14.7957,4.74104,0.000382504
+TCB,v1,kint,US,antimony,BEA2017_detail,335911,Storage battery manufacturing,0.0102505,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.013036,0.133333,False,9.72724,3.21366,0.000372012
+TCB,v1,kint,US,re_sm,BEA2017_detail,333314,Optical instrument and lens manufacturing,0.0102454,0.00856905,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.254841,0.0309902,False,6.369,2.69321,0.000371827
+TCB,v1,kint,KR,legacy_chips,ICIO2023,C13T15,,0.00994546,0.00127218,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.0365873,0.0513448,False,61.9996,13.7413,0.000360944
+TCB,v1,kint,US,antimony,BEA2017_detail,327200,Glass and glass product manufacturing,0.00981572,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.013036,0.055,False,34.1919,14.5142,0.000356235
+TCB,v1,kint,JP,re_gd,JP2020_basic,207101,,0.00929018,0.00555579,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.164502,0.0598316,False,72.2536,29.9693,0.000337162
+TCB,v1,kint,NL,yttrium,ICIO2023,C23,,0.00771416,0.0061573,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.243472,0.44009,False,9.21745,3.16838,0.000279964
+TCB,v1,kint,JP,magnet,JP2020_basic,341202,,0.00756556,0.00444263,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0732398,0.0649092,False,1.42043,0.416754,0.000274572
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,332420,Metal tank (heavy gauge) manufacturing,0.00753685,0.00397129,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.000733048,False,10.8812,4.40862,0.000273529
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,333994,Industrial process furnace and oven manufacturing,0.00727968,0.00383577,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.000733048,False,3.43993,1.27746,0.000264196
+TCB,v1,kint,KR,legacy_chips,ICIO2023,C23,,0.00722291,0.000914819,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.0365873,0.00699411,False,35.0739,10.6618,0.000262136
+TCB,v1,kint,KR,yttrium,ICIO2023,C30,,0.00703065,0.00318624,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.104083,0.0521046,False,41.4424,9.80825,0.000255158
+TCB,v1,kint,KR,yttrium,ICIO2023,C29,,0.00674733,0.0030311,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.104083,0.465684,False,169.175,34.7747,0.000244876
+TCB,v1,kint,KR,legacy_chips,ICIO2023,C21,,0.00640352,0.000849607,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.0365873,0.0118032,False,20.7668,8.02108,0.000232398
+TCB,v1,kint,KR,yttrium,ICIO2023,C28,,0.00636281,0.00289044,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.104083,0.0692693,False,120.173,36.9268,0.000230921
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,332991,Ball and roller bearing manufacturing,0.00634846,0.00334511,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.000733048,False,8.03645,3.71348,0.0002304
+TCB,v1,kint,JP,re_sm,JP2020_basic,339909,,0.00626577,0.0036815,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.136968,0.969648,False,2.89043,0.930901,0.000227399
+TCB,v1,kint,US,gallium,BEA2017_detail,334413,Semiconductor and related device manufacturing,0.00623468,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.000937918,0.99,True,83.221,58.8189,0.000226271
+TCB,v1,kint,KR,magnet,ICIO2023,C30,,0.00618079,0.00380616,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.105782,0.0439314,False,41.4424,9.80825,0.000224315
+TCB,v1,kint,US,germanium,BEA2017_detail,334516,Analytical laboratory instrument manufacturing,0.00611161,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.00810609,0.0593892,False,20.6033,13.5389,0.000221804
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,329909,,0.00546365,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0787541,False,43.938,14.7248,0.000198288
+TCB,v1,kint,KR,re_lu,ICIO2023,C26,,0.00543802,0.00296944,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.132024,0.0853036,True,254.203,106.187,0.000197358
+TCB,v1,kint,US,graphite_natural,BEA2017_detail,33641A,Propulsion units and parts for space vehicles and guided missiles,0.00514555,0.00271127,rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.113781,0.000733048,False,12.3257,3.00985,0.000186744
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,311301,,0.00503779,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0115759,False,12.0679,6.78854,0.000182833
+TCB,v1,kint,JP,magnet,JP2020_basic,359101,,0.00494385,0.00290311,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0732398,0.00389385,False,6.43343,1.36167,0.000179424
+TCB,v1,kint,NL,re_gd,ICIO2023,C24,,0.00491707,0.00412668,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.286005,0.255817,False,13.0683,2.94186,0.000178452
+TCB,v1,kint,KR,re_er,ICIO2023,C27,,0.00478381,0.00268324,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.132132,0.250683,False,85.7683,24.1011,0.000173615
+TCB,v1,kint,KR,re_lu,ICIO2023,C27,,0.0047192,0.00258365,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.132024,0.0804567,False,85.7683,24.1011,0.000171271
+TCB,v1,kint,KR,re_er,ICIO2023,C23,,0.00441357,0.00247445,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.132132,0.749317,False,35.0739,10.6618,0.000160179
+TCB,v1,kint,KR,re_lu,ICIO2023,C23,,0.00437878,0.00235366,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.132024,0.83424,False,35.0739,10.6618,0.000158916
+TCB,v1,kint,KR,re_yb,ICIO2023,C23,,0.00436065,0.00247185,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.13532,1,False,35.0739,10.6618,0.000158258
+TCB,v1,kint,KR,re_ho,ICIO2023,C23,,0.00435394,0.00255532,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.133594,1,False,35.0739,10.6618,0.000158014
+TCB,v1,kint,US,re_er,BEA2017_detail,335110,Electric lamp bulb and part manufacturing,0.00433813,0.00369712,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.287877,0.252617,False,1.94493,1.04817,0.000157441
+TCB,v1,kint,JP,re_er,JP2020_basic,251109,,0.0043308,0.00288635,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.164499,0.373859,False,3.54164,1.74219,0.000157175
+TCB,v1,kint,JP,re_ho,JP2020_basic,251109,,0.00429059,0.00260073,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.16672,0.5,False,3.54164,1.74219,0.000155715
+TCB,v1,kint,JP,re_lu,JP2020_basic,251109,,0.00427939,0.00271538,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.164321,0.418837,False,3.54164,1.74219,0.000155309
+TCB,v1,kint,JP,re_yb,JP2020_basic,251109,,0.00426127,0.00253795,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.162546,0.5,False,3.54164,1.74219,0.000154651
+TCB,v1,kint,US,re_lu,BEA2017_detail,335110,Electric lamp bulb and part manufacturing,0.00421605,0.00370404,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.28431,0.0814303,False,1.94493,1.04817,0.00015301
+TCB,v1,kint,JP,magnet,JP2020_basic,341102,,0.00420146,0.00246717,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0732398,0.092427,False,0.774777,0.11572,0.00015248
+TCB,v1,kint,KR,re_tm,ICIO2023,C23,,0.00418199,0.00212166,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.128438,1,False,35.0739,10.6618,0.000151774
+TCB,v1,kint,US,re_gd,BEA2017_detail,335110,Electric lamp bulb and part manufacturing,0.00415829,0.00334356,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.283814,0.210473,False,1.94493,1.04817,0.000150914
+TCB,v1,kint,JP,re_tm,JP2020_basic,251109,,0.0040362,0.00258166,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.162791,0.5,False,3.54164,1.74219,0.000146483
+TCB,v1,kint,US,antimony,BEA2017_detail,331490,"Nonferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying",0.00377549,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.013036,0.245,False,18.2175,5.47862,0.000137021
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336411,Aircraft manufacturing,0.00371174,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0144721,False,193.934,90.287,0.000134708
+TCB,v1,kint,US,germanium,BEA2017_detail,325211,Plastics material and resin manufacturing,0.00370015,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.00810609,0.296215,False,114.94,27.3228,0.000134287
+TCB,v1,kint,US,antimony,BEA2017_detail,327100,Clay product and refractory manufacturing,0.00327905,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.013036,0.0275,False,10.5506,4.85992,0.000119004
+TCB,v1,kint,NL,legacy_chips,ICIO2023,C28,,0.00313886,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000481449,0.181059,False,49.3237,17.7911,0.000113916
+TCB,v1,kint,KR,re_sc,ICIO2023,C27,,0.00308674,0.00112307,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.105691,0.649874,False,85.7683,24.1011,0.000112025
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,329902,,0.00301633,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.022987,True,12.5486,4.06458,0.00010947
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,332102,,0.00297424,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0283684,False,11.5209,4.00786,0.000107942
+TCB,v1,kint,NL,re_er,ICIO2023,C23,,0.00285096,0.00234749,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.28434,0.75117,False,9.21745,3.16838,0.000103468
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,333201,,0.0028287,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.00844218,False,9.3895,3.81174,0.00010266
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,341103,,0.00282752,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.033558,False,10.696,3.81015,0.000102617
+TCB,v1,kint,NL,re_ho,ICIO2023,C23,,0.00278915,0.00237255,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.288078,1,False,9.21745,3.16838,0.000101225
+TCB,v1,kint,NL,re_lu,ICIO2023,C23,,0.00278878,0.002394,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.284029,0.83374,False,9.21745,3.16838,0.000101211
+TCB,v1,kint,NL,re_yb,ICIO2023,C23,,0.00277586,0.00238286,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.286062,1,False,9.21745,3.16838,0.000100742
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336112,Light truck and utility vehicle manufacturing,0.00268744,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0306483,False,275.98,67.6119,9.75332e-05
+TCB,v1,kint,NL,re_tm,ICIO2023,C23,,0.00267655,0.00219766,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.281808,1,False,9.21745,3.16838,9.71382e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,331105,,0.00260733,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0164197,False,23.277,7.02689,9.46261e-05
+TCB,v1,kint,NL,magnet,ICIO2023,C30,,0.00252938,0.00211284,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.2067,0.0428404,False,11.5533,2.06321,9.1797e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,353102,,0.00243399,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0314887,False,128.673,32.6022,8.83349e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,331103,,0.00233564,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0168655,False,16.4675,6.29465,8.47656e-05
+TCB,v1,kint,JP,re_tb,JP2020_basic,339901,,0.00228653,0,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.0649764,0.48029,False,1.32999,0.735161,8.29832e-05
+TCB,v1,kint,NL,legacy_chips,ICIO2023,C26,,0.00228077,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000481449,0.430226,True,31.7035,6.28992,8.27742e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,332101,,0.00226059,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0160631,False,8.93673,3.23136,8.20419e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,339902,,0.00210124,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0143423,False,7.87202,2.83148,7.6259e-05
+TCB,v1,kint,JP,re_sm,JP2020_basic,311501,,0.00208005,0.00122306,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.136968,0.0303522,False,2.65908,1.02737,7.54899e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,334511,"Search, detection, and navigation instruments manufacturing",0.00196577,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.010657,False,69.8372,47.8167,7.13422e-05
+TCB,v1,kint,KR,re_sm,ICIO2023,C25,,0.00193536,0.000862516,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.108023,0.969387,False,85.7019,29.5258,7.02388e-05
+TCB,v1,kint,NL,re_er,ICIO2023,C27,,0.0019103,0.00158202,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.28434,0.24883,False,11.4744,4.39578,6.93291e-05
+TCB,v1,kint,NL,re_lu,ICIO2023,C27,,0.00186092,0.00160312,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.284029,0.0833955,False,11.4744,4.39578,6.75369e-05
+TCB,v1,kint,KR,re_tb,ICIO2023,C27,,0.00185583,0.00107854,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.134958,0.476392,False,85.7683,24.1011,6.73523e-05
+TCB,v1,kint,JP,re_sc,JP2020_basic,339909,,0.00182194,0.00103283,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.134798,0.649743,False,2.89043,0.930901,6.61223e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,311201,,0.00175416,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0121054,False,7.90723,2.36378,6.36626e-05
+TCB,v1,kint,JP,re_er,JP2020_basic,339901,,0.00175269,0.00116732,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.164499,0.252282,False,1.32999,0.735161,6.36089e-05
+TCB,v1,kint,JP,re_lu,JP2020_basic,339901,,0.00174335,0.00111572,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.164321,0.0830098,False,1.32999,0.735161,6.32703e-05
+TCB,v1,kint,JP,re_gd,JP2020_basic,339901,,0.00172053,0.00102699,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.164502,0.211524,False,1.32999,0.735161,6.24419e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,333101,,0.00166834,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0106601,False,7.28014,2.24813,6.05479e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,331109,,0.00166,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0306566,False,6.42266,2.23688,6.0245e-05
+TCB,v1,kint,JP,re_sc,JP2020_basic,272902,,0.00165061,0.000940385,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.134798,0.145257,False,6.26299,0.835289,5.99042e-05
+TCB,v1,kint,NL,re_gd,ICIO2023,C21,,0.0016208,0.00136024,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.286005,0.059352,False,8.90317,4.16435,5.88224e-05
+TCB,v1,kint,NL,re_sm,ICIO2023,C25,,0.00161046,0.00135455,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.249816,0.968716,False,30.0424,10.6113,5.84472e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,342103,,0.00156953,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.00731025,False,7.50581,2.17602,5.69617e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,311401,,0.00156057,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.00718598,False,11.0158,4.23965,5.66365e-05
+TCB,v1,kint,KR,re_eu,ICIO2023,C27,,0.00155557,0.000624776,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.110967,0.96,False,85.7683,24.1011,5.64553e-05
+TCB,v1,kint,JP,re_gd,JP2020_basic,261102,,0.00153741,0.000919415,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.164502,0.248444,False,1.66339,0.628209,5.5796e-05
+TCB,v1,kint,KR,legacy_chips,ICIO2023,C10T12,,0.00150037,0.000193211,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.0365873,0.0331901,False,106.954,19.8201,5.44518e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,321103,,0.0014597,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.288539,False,7.68786,1.96698,5.29757e-05
+TCB,v1,kint,KR,re_gd,ICIO2023,C21,,0.00143592,0.000733199,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.130558,0.0585655,False,20.7668,8.02108,5.21127e-05
+TCB,v1,kint,US,germanium,BEA2017_detail,334513,Industrial process variable instruments manufacturing,0.00142522,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.00810609,0.0593892,False,14.8735,10.5242,5.17245e-05
+TCB,v1,kint,US,antimony,BEA2017_detail,332999,Other fabricated metal manufacturing,0.00139798,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.013036,0.01375,False,17.9906,6.81917,5.07358e-05
+TCB,v1,kint,NL,re_sc,ICIO2023,C27,,0.00136927,0.00112113,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.253016,0.648101,False,11.4744,4.39578,4.96941e-05
+TCB,v1,kint,NL,legacy_chips,ICIO2023,C29,,0.00132308,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000481449,0.0206518,False,21.6287,3.58578,4.80177e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,341109,,0.00128353,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0134778,False,3.50413,1.72958,4.65821e-05
+TCB,v1,kint,US,germanium,BEA2017_detail,333314,Optical instrument and lens manufacturing,0.00121253,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.00810609,0.0593892,False,6.369,2.69321,4.40054e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,334413,Semiconductor and related device manufacturing,0.00120614,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.127807,True,83.221,58.8189,4.37734e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,334510,Electromedical and electrotherapeutic apparatus manufacturing,0.00106685,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0142941,False,43.3395,25.9507,3.87183e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,334220,Broadcast and wireless communications equipment,0.000989121,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00918178,False,38.5628,25.2641,3.58975e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,341101,,0.000894254,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.00701309,False,4.39822,1.20503,3.24545e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336412,Aircraft engine and engine parts manufacturing,0.00087403,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00567185,False,60.5081,22.2785,3.17206e-05
+TCB,v1,kint,JP,re_er,JP2020_basic,272102,,0.000848093,0.00056523,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.164499,0.373859,False,1.14219,0.341169,3.07792e-05
+TCB,v1,kint,JP,re_ho,JP2020_basic,272102,,0.000840219,0.000509297,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.16672,0.5,False,1.14219,0.341169,3.04935e-05
+TCB,v1,kint,JP,re_lu,JP2020_basic,272102,,0.000838026,0.000531748,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.164321,0.418837,False,1.14219,0.341169,3.04139e-05
+TCB,v1,kint,JP,re_yb,JP2020_basic,272102,,0.000834477,0.000497002,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.162546,0.5,False,1.14219,0.341169,3.02851e-05
+TCB,v1,kint,NL,legacy_chips,ICIO2023,C27,,0.000814814,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000481449,0.0125007,False,11.4744,4.39578,2.95715e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,291401,,0.000805932,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.000823957,False,11.4563,5.2975,2.92491e-05
+TCB,v1,kint,JP,re_tm,JP2020_basic,272102,,0.000790401,0.000505562,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.162791,0.5,False,1.14219,0.341169,2.86855e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,311101,,0.000777802,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0106979,False,3.14319,1.04811,2.82282e-05
+TCB,v1,kint,NL,re_tb,ICIO2023,C27,,0.000732903,0.000635311,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.286209,0.48299,False,11.4744,4.39578,2.65987e-05
+TCB,v1,kint,NL,re_lu,ICIO2023,C26,,0.000709283,0.000605234,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.284029,0.0828642,True,31.7035,6.28992,2.57415e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,334418,Printed circuit assembly (electronic assembly) manufacturing,0.000692046,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0229163,True,25.948,16.8338,2.51159e-05
+TCB,v1,kint,NL,re_eu,ICIO2023,C27,,0.000654644,0.000540573,rc.depth.tcb.ann57=0.495; rc.depth.tcb.entity=0,0.5,0.258684,0.96,False,11.4744,4.39578,2.37585e-05
+TCB,v1,kint,NL,graphite_synthetic,ICIO2023,C27,,0.000623673,0,rc.depth.tcb.ann58=0.495; rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.00692133,0.500227,False,11.4744,4.39578,2.26345e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333120,Construction machinery manufacturing,0.000618683,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00292494,False,42.122,15.0493,2.24534e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0.000615938,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0025943,False,43.1191,15.7322,2.23538e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336111,Automobile manufacturing,0.000576189,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00261973,False,51.8648,14.496,2.09112e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,334516,Analytical laboratory instrument manufacturing,0.00055659,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00129715,False,20.6033,13.5389,2.01999e-05
+TCB,v1,kint,KR,re_gd,ICIO2023,C27,,0.000535551,0.000271967,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.130558,0.213234,False,85.7683,24.1011,1.94364e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,33441A,Other electronic component manufacturing,0.000522605,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00389145,True,38.9738,25.5382,1.89665e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336414,Guided missile and space vehicle manufacturing,0.000502626,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00350993,False,25.677,12.2262,1.82415e-05
+TCB,v1,kint,NL,legacy_chips,ICIO2023,C31T33,,0.000479058,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000481449,0.0492838,False,28.5028,12.8498,1.73861e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,335220,Major household appliance manufacturing,0.000459685,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00180583,False,24.6928,11.1817,1.6683e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,33451A,"Watch, clock, and other measuring and controlling device manufacturing",0.000439237,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00361167,False,17.1154,10.6843,1.59409e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336413,Other aircraft parts and auxiliary equipment manufacturing,0.000436351,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00139889,False,48.1552,21.2485,1.58362e-05
+TCB,v1,kint,US,antimony,BEA2017_detail,335912,Primary battery manufacturing,0.000429402,0,rc.depth.tcb.ann46.us=0.95; rc.depth.tcb.entity=0,0.5,0.013036,0.133333,False,3.14171,2.17034,1.5584e-05
+TCB,v1,kint,NL,legacy_chips,ICIO2023,C25,,0.000405763,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000481449,0.0221244,False,30.0424,10.6113,1.47261e-05
+TCB,v1,kint,JP,yttrium,JP2020_basic,329909,,0.000399968,0,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.000108524,0.0503816,False,43.938,14.7248,1.45158e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333318,Other commercial and service industry machinery manufacturing,0.000398689,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00579902,False,25.7379,9.69799,1.44693e-05
+TCB,v1,kint,NL,legacy_chips,ICIO2023,C30,,0.00038799,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000481449,0.0074506,False,11.5533,2.06321,1.40811e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,311501,,0.000380656,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0028771,False,2.65908,1.02737,1.38149e-05
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,339909,,0.000342952,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.265503,False,2.89043,0.930901,1.24465e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336350,Motor vehicle transmission and power train parts manufacturing,0.000311535,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00546837,False,54.4153,15.156,1.13063e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336611,Ship building and repairing,0.000304827,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00315385,False,33.0923,14.8297,1.10629e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336320,Motor vehicle electrical and electronic equipment manufacturing,0.000299998,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0426279,False,31.1526,7.69628,1.08876e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333920,Material handling equipment manufacturing,0.000286749,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00750312,False,39.3498,13.9501,1.04068e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,334118,Computer terminals and other computer peripheral equipment manufacturing,0.000284579,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00353537,False,11.3467,6.92229,1.0328e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,335120,Lighting fixture manufacturing,0.000280988,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00134802,False,15.4959,6.83494,1.01977e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336120,Heavy duty truck manufacturing,0.000278893,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0017804,False,33.9611,6.78398,1.01217e-05
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333242,Semiconductor machinery manufacturing,0.000259744,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00124628,False,11.4453,6.3242,9.4267e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333111,Farm machinery and equipment manufacturing,0.00024271,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00213648,False,32.5024,11.8077,8.80849e-06
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,331101,,0.00023165,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.00781273,False,8.88613,3.31384,8.40709e-06
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,663210,,0.000224322,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.0164845,False,50.9195,14.4851,8.14114e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336310,Motor vehicle gasoline engine and engine parts manufacturing,0.000219569,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00821528,False,51.7209,10.6819,7.96866e-06
+TCB,v1,kint,NL,re_gd,ICIO2023,C27,,0.000214214,0.000180107,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.286005,0.20997,False,11.4744,4.39578,7.7743e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333914,"Measuring, dispensing, and other pumping equipment manufacturing",0.000176602,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00480708,False,22.7077,8.59159,6.4093e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,334112,Computer storage device manufacturing,0.000167509,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00251799,False,6.86949,4.51538,6.07928e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,325412,Pharmaceutical preparation manufacturing,0.000164947,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0161508,False,236.344,133.843,5.9863e-06
+TCB,v1,kint,NL,legacy_chips,ICIO2023,C20,,0.000161673,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000481449,0.0152467,False,68.3583,16.2662,5.86748e-06
+TCB,v1,kint,JP,yttrium,JP2020_basic,353102,,0.000160789,0,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.000108524,0.467776,False,128.673,32.6022,5.83541e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333130,Mining and oil and gas field machinery manufacturing,0.000153561,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00727421,False,22.8024,7.47064,5.57308e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333618,Other engine equipment manufacturing,0.000152065,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00495969,False,33.2635,7.39786,5.51878e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336214,Travel trailer and camper manufacturing,0.000151217,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00295038,False,22.9554,7.35659,5.488e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,339950,Sign manufacturing,0.00014805,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00831701,False,17.7987,7.20253,5.37306e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0.000140975,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00941069,False,35.5948,7.72299,5.11631e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,339112,Surgical and medical instrument manufacturing,0.000136968,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00295038,False,55.6872,33.317,4.97088e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,335313,Switchgear and switchboard apparatus manufacturing,0.000135881,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.000635857,False,15.68,6.61051,4.93142e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333611,Turbine and turbine generator set units manufacturing,0.000133109,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.000737594,False,16.8522,6.68815,4.83082e-06
+TCB,v1,kint,JP,yttrium,JP2020_basic,359201,,0.000131963,0,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.000108524,0.0527067,False,10.7028,4.85822,4.78925e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,335999,All other miscellaneous electrical equipment and component manufacturing,0.000113422,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00872396,False,14.0489,5.5781,4.11636e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336390,Other motor vehicle parts manufacturing,8.93636e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00297581,False,85.1581,21.7374,3.24321e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333912,Air and gas compressor manufacturing,7.89748e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00155149,False,11.877,3.84207,2.86618e-06
+TCB,v1,kint,NL,graphite_synthetic,ICIO2023,C24,,7.18155e-05,0,rc.depth.tcb.ann58=0.495; rc.depth.tcb.graphite_review=0.79; rc.depth.tcb.entity=0,0.5,0.00692133,0.499773,False,13.0683,2.94186,2.60635e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336612,Boat building,6.81274e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00254343,False,13.5717,3.31436,2.4725e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,339990,All other miscellaneous manufacturing,6.41475e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00467991,False,34.8298,15.6037,2.32806e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,335911,Storage battery manufacturing,6.13883e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.000966503,False,9.72724,3.21366,2.22792e-06
+TCB,v1,kint,JP,yttrium,JP2020_basic,291102,,6.07966e-05,0,rc.depth.tcb.ann18=0.495; rc.depth.tcb.entity=0,0.5,0.000108524,0.0693579,False,4.27122,2.23822,2.20645e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,323110,Printing,5.78976e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00930895,False,104.607,46.9444,2.10123e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,33291A,Valve and fittings other than plumbing,5.76591e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00816441,False,33.8029,14.2558,2.09258e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333314,Optical instrument and lens manufacturing,5.51742e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00279777,False,6.369,2.69321,2.0024e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,325190,Other basic organic chemical manufacturing,4.61567e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00508686,False,150.762,37.4247,1.67513e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336360,Motor vehicle seating and interior trim manufacturing,4.04176e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00333189,False,41.226,9.83145,1.46685e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,335930,Wiring device manufacturing,3.91209e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00498512,False,18.5585,9.51602,1.41979e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333316,Photographic and photocopying equipment manufacturing,3.85523e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00228909,False,2.13294,0.937773,1.39915e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,33721A,Office furniture and custom architectural woodwork and millwork manufacturing,3.54551e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00373884,False,24.6617,8.62434,1.28675e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,325620,Toilet preparation manufacturing,3.42005e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00470534,False,55.7573,27.7304,1.24121e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,325211,Plastics material and resin manufacturing,3.36978e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00511229,False,114.94,27.3228,1.22297e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,325414,Biological product (except diagnostic) manufacturing,3.26489e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00569728,False,46.3749,26.4724,1.1849e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,33299A,"Ammunition, arms, ordnance, and accessories manufacturing",3.10121e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00223822,False,16.9118,7.5956,1.1255e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,331110,Iron and steel mills and ferroalloy manufacturing,2.99873e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00289951,False,114.243,25.6753,1.08831e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,325610,Soap and cleaning compound manufacturing,2.99049e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00752855,False,51.2748,24.2474,1.08532e-06
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,332710,Machine shops,2.9076e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0051886,False,49.1951,23.5753,1.05523e-06
+TCB,v1,kint,NL,legacy_chips,ICIO2023,C23,,2.7115e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000481449,0.00376188,False,9.21745,3.16838,9.84065e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,332320,Ornamental and architectural metal products manufacturing,2.67329e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0167612,False,56.3757,21.6755,9.70197e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,339920,Sporting and athletic goods manufacturing,2.38546e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00137345,False,13.337,5.80254,8.65737e-07
+TCB,v1,kint,NL,legacy_chips,ICIO2023,C10T12,,2.26635e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000481449,0.0440616,False,103.556,23.5286,8.22509e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,3259A0,All other chemical product and preparation manufacturing,2.26237e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00729964,False,55.5809,18.4279,8.21066e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,33399B,Fluid power process machinery,2.14507e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00511229,False,15.1069,5.2178,7.78494e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,337121,Upholstered household furniture manufacturing,2.09769e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00160236,False,15.9536,5.10255,7.61298e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336211,Motor vehicle body manufacturing,2.05429e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00231452,False,19.3093,4.997,7.4555e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,312110,Soft drink and ice manufacturing,1.98907e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0442811,False,58.1703,16.1277,7.21878e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,335312,Motor and generator manufacturing,1.96851e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00272147,False,13.3422,4.78834,7.14418e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,332800,"Coating, engraving, heat treating and allied activities",1.86593e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00966503,False,33.6214,15.1293,6.77189e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,33351B,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",1.80493e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00124628,False,11.6475,4.39043,6.55049e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,312120,Breweries,1.80025e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00289951,False,38.3229,14.5968,6.53351e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,332720,"Turned product and screw, nut, and bolt manufacturing",1.78678e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00557011,False,38.3398,14.4876,6.48464e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,327200,Glass and glass product manufacturing,1.75795e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00109367,False,34.1919,14.5142,6.37999e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,326110,Plastics packaging materials and unlaminated film and sheet manufacturing,1.71706e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00791006,False,50.8223,13.9222,6.23159e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,327320,Ready-mix concrete manufacturing,1.71332e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00394232,False,41.0614,13.8919,6.21801e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,336370,Motor vehicle metal stamping,1.67262e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00389145,False,49.1536,13.5619,6.07031e-07
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,331102,,1.65363e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.000210717,False,2.72016,1.06779,6.0014e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,337900,Other furniture related product manufacturing,1.63835e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00122085,False,13.2113,3.98524,5.94595e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,325510,Paint and coating manufacturing,1.57701e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00378971,False,36.0694,12.7867,5.72333e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,332500,Hardware manufacturing,1.48873e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00358623,False,11.2158,3.62129,5.40294e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,332410,Power boiler and heat exchanger manufacturing,1.47152e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00244169,False,9.26305,3.59096,5.3405e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,335311,"Power, distribution, and specialty transformer manufacturing",1.46479e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.000610423,False,6.93043,3.56305,5.31606e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,321100,Sawmills and wood preservation,1.3849e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00483252,False,42.747,11.229,5.02611e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,321910,Millwork,1.38176e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00317929,False,33.2116,11.2035,5.0147e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333112,Lawn and garden equipment manufacturing,1.3805e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00167866,False,10.3055,3.35803,5.01016e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,321200,"Veneer, plywood, and engineered wood product manufacturing",1.30979e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00546837,False,31.8281,10.62,4.75352e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,3219A0,All other wood product manufacturing,1.2453e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0043747,False,32.6826,10.0971,4.51948e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,339114,Dental equipment and supplies manufacturing,1.24335e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00289951,False,6.17191,3.02441,4.5124e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,331200,Steel product manufacturing from purchased steel,1.01383e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00195844,False,29.7458,8.22036,3.67944e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,337110,Wood kitchen cabinet and countertop manufacturing,1.00695e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00338276,False,19.5271,8.16456,3.65446e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,326210,Tire manufacturing,1.00486e-05,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00231452,False,25.5901,8.14759,3.64686e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,326120,"Plastics pipe, pipe fitting, and unlaminated profile shape manufacturing",9.87354e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00241626,False,24.3726,8.00565,3.58333e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,33131B,Aluminum product manufacturing from purchased aluminum,9.7132e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00513773,False,34.9232,7.9013,3.52514e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,332430,"Metal can, box, and other metal container (light gauge) manufacturing",9.22717e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0025943,False,23.2808,7.48156,3.34875e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,326290,Other rubber product manufacturing,9.21221e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00353537,False,23.6724,7.46944,3.34332e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,325520,Adhesive manufacturing,9.1329e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00511229,False,19.4986,7.40513,3.31454e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,332999,Other fabricated metal manufacturing,8.31184e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0017041,False,17.9906,6.81917,3.01656e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333514,"Special tool, die, jig, and fixture manufacturing",7.38981e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00371341,False,12.2725,5.99179,2.68193e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,332119,"Metal crown, closure, and other metal stamping (except automotive)",6.89008e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00147519,False,14.5623,5.5866,2.50057e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,33211A,"All other forging, stamping, and sintering",6.77186e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00162779,False,16.8042,5.49076,2.45766e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,332200,Cutlery and handtool manufacturing,6.58036e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00167866,False,12.2544,5.33548,2.38816e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,314900,Other textile product mills,6.30805e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00144975,False,11.7526,5.11468,2.28933e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,324122,Asphalt shingle and coating materials manufacturing,5.89508e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00256886,False,14.0463,4.77984,2.13946e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,331420,"Copper rolling, drawing, extruding and alloying",5.86964e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00142432,False,28.4258,4.75921,2.13023e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,5.76844e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00053412,False,14.7957,4.74104,2.0935e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,332420,Metal tank (heavy gauge) manufacturing,5.432e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00139889,False,10.8812,4.40862,1.9714e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,331410,Nonferrous metal (except aluminum) smelting and refining,4.58441e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.0034845,False,13.2929,3.71713,1.66379e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,332991,Ball and roller bearing manufacturing,4.5755e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00127171,False,8.03645,3.71348,1.66055e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,337215,"Showcase, partition, shelving, and locker manufacturing",4.52007e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00206018,False,9.45625,3.66496,1.64044e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,333511,Industrial mold manufacturing,4.52006e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00129715,False,8.55121,3.66495,1.64043e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,326140,Polystyrene foam product manufacturing,4.05924e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00200931,False,12.7912,3.29131,1.47319e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,325130,Synthetic dye and pigment manufacturing,3.79889e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00155149,False,9.03744,3.08021,1.3787e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,327992,Ground or treated mineral and earth manufacturing,2.99624e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00147519,False,5.65456,2.43724,1.0874e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,337127,Institutional furniture manufacturing,2.87124e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00175497,False,6.3664,2.32805,1.04204e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,332114,Custom roll forming,2.8069e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00165323,False,8.80405,2.27589,1.01869e-07
+TCB,v1,kint,US,legacy_chips,BEA2017_detail,33712N,Other household nonupholstered furniture,1.45881e-06,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,4.92807e-05,0.00198387,False,4.37869,1.18283,5.29436e-08
+TCB,v1,kint,US,chips,BEA2017_detail,326110,Plastics packaging materials and unlaminated film and sheet manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00791006,False,50.8223,13.9222,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,333611,Turbine and turbine generator set units manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000806946,False,16.8522,6.68815,0
+TCB,v1,kint,US,chips,BEA2017_detail,321200,"Veneer, plywood, and engineered wood product manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00546837,False,31.8281,10.62,0
+TCB,v1,kint,US,optics_module,BEA2017_detail,517A00,"Satellite, telecommunications resellers, and all other telecommunications",0,0,rc.depth.tcb.entity=0,0.5,0,0.0285062,False,57.2536,25.116,0
+TCB,v1,kint,US,optics,BEA2017_detail,333611,Turbine and turbine generator set units manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,16.8522,6.68815,0
+TCB,v1,kint,US,chips,BEA2017_detail,332720,"Turned product and screw, nut, and bolt manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00557011,False,38.3398,14.4876,0
+TCB,v1,kint,US,chips,BEA2017_detail,325414,Biological product (except diagnostic) manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00569728,False,46.3749,26.4724,0
+TCB,v1,kint,US,optics_module,BEA2017_detail,517210,Wireless telecommunications carriers (except satellite),0,0,rc.depth.tcb.entity=0,0.5,0,0.160815,False,322.993,157.61,0
+TCB,v1,kint,US,pcb,BEA2017_detail,333611,Turbine and turbine generator set units manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000806946,False,16.8522,6.68815,0
+TCB,v1,kint,US,optics_module,BEA2017_detail,517110,Wired telecommunications carriers,0,0,rc.depth.tcb.entity=0,0.5,0,0.213434,False,428.676,209.311,0
+TCB,v1,kint,US,optics,BEA2017_detail,518200,"Data processing, hosting, and related services",0,0,rc.depth.tcb.entity=0,0.5,0,0,True,227.23,115.729,0
+TCB,v1,kint,US,chips,BEA2017_detail,33291A,Valve and fittings other than plumbing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00816441,False,33.8029,14.2558,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,333611,Turbine and turbine generator set units manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00054168,False,16.8522,6.68815,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,333611,Turbine and turbine generator set units manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.210511,False,16.8522,6.68815,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,335311,"Power, distribution, and specialty transformer manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0,False,6.93043,3.56305,0
+TCB,v1,kint,US,chips,BEA2017_detail,339950,Sign manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00831701,False,17.7987,7.20253,0
+TCB,v1,kint,US,ccl,BEA2017_detail,335312,Motor and generator manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000581001,False,13.3422,4.78834,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,335311,"Power, distribution, and specialty transformer manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.0109531,False,6.93043,3.56305,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,3.22778e-05,False,14.7957,4.74104,0
+TCB,v1,kint,US,optics,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,14.7957,4.74104,0
+TCB,v1,kint,US,pcb,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,3.22778e-05,False,14.7957,4.74104,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,3.52653e-05,False,14.7957,4.74104,0
+TCB,v1,kint,US,pcb,BEA2017_detail,335311,"Power, distribution, and specialty transformer manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.000387334,False,6.93043,3.56305,0
+TCB,v1,kint,US,optics,BEA2017_detail,335311,"Power, distribution, and specialty transformer manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0,False,6.93043,3.56305,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,3.22778e-05,False,14.7957,4.74104,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,335311,"Power, distribution, and specialty transformer manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.000387334,False,6.93043,3.56305,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,14.7957,4.74104,0
+TCB,v1,kint,US,ccl,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,3.22778e-05,False,14.7957,4.74104,0
+TCB,v1,kint,US,chips,BEA2017_detail,336112,Light truck and utility vehicle manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0306483,False,275.98,67.6119,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,335311,"Power, distribution, and specialty transformer manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.000387334,False,6.93043,3.56305,0
+TCB,v1,kint,US,chips,BEA2017_detail,335311,"Power, distribution, and specialty transformer manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.000610423,False,6.93043,3.56305,0
+TCB,v1,kint,US,ccl,BEA2017_detail,335311,"Power, distribution, and specialty transformer manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.000387334,False,6.93043,3.56305,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,335312,Motor and generator manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,13.3422,4.78834,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,335312,Motor and generator manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00175193,False,13.3422,4.78834,0
+TCB,v1,kint,US,chips,BEA2017_detail,332320,Ornamental and architectural metal products manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0167612,False,56.3757,21.6755,0
+TCB,v1,kint,US,chips,BEA2017_detail,335920,Communication and energy wire and cable manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00053412,False,14.7957,4.74104,0
+TCB,v1,kint,US,chips,BEA2017_detail,325412,Pharmaceutical preparation manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0161508,False,236.344,133.843,0
+TCB,v1,kint,US,pcb,BEA2017_detail,335312,Motor and generator manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000581001,False,13.3422,4.78834,0
+TCB,v1,kint,US,optics,BEA2017_detail,335312,Motor and generator manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,13.3422,4.78834,0
+TCB,v1,kint,US,chips,BEA2017_detail,332710,Machine shops,0,0,rc.depth.tcb.entity=0,0.5,0,0.0051886,False,49.1951,23.5753,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,335312,Motor and generator manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000581001,False,13.3422,4.78834,0
+TCB,v1,kint,US,chips,BEA2017_detail,332800,"Coating, engraving, heat treating and allied activities",0,0,rc.depth.tcb.entity=0,0.5,0,0.00966503,False,33.6214,15.1293,0
+TCB,v1,kint,US,chips,BEA2017_detail,323110,Printing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00930895,False,104.607,46.9444,0
+TCB,v1,kint,US,chips,BEA2017_detail,335312,Motor and generator manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00272147,False,13.3422,4.78834,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,335312,Motor and generator manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000581001,False,13.3422,4.78834,0
+TCB,v1,kint,US,chips,BEA2017_detail,332114,Custom roll forming,0,0,rc.depth.tcb.entity=0,0.5,0,0.00165323,False,8.80405,2.27589,0
+TCB,v1,kint,US,chips,BEA2017_detail,33131B,Aluminum product manufacturing from purchased aluminum,0,0,rc.depth.tcb.entity=0,0.5,0,0.00513773,False,34.9232,7.9013,0
+TCB,v1,kint,US,hf,BEA2017_detail,331313,Alumina refining and primary aluminum production,0,0,rc.depth.tcb.entity=0,0.5,0,0.229397,False,3.62535,0.820096,0
+TCB,v1,kint,US,chips,BEA2017_detail,337900,Other furniture related product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00122085,False,13.2113,3.98524,0
+TCB,v1,kint,US,chips,BEA2017_detail,332991,Ball and roller bearing manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00127171,False,8.03645,3.71348,0
+TCB,v1,kint,US,tungsten,BEA2017_detail,333511,Industrial mold manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.1,False,8.55121,3.66495,0
+TCB,v1,kint,US,chips,BEA2017_detail,333511,Industrial mold manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00129715,False,8.55121,3.66495,0
+TCB,v1,kint,US,chips,BEA2017_detail,335120,Lighting fixture manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00134802,False,15.4959,6.83494,0
+TCB,v1,kint,US,chips,BEA2017_detail,339920,Sporting and athletic goods manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00137345,False,13.337,5.80254,0
+TCB,v1,kint,US,chips,BEA2017_detail,332420,Metal tank (heavy gauge) manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00139889,False,10.8812,4.40862,0
+TCB,v1,kint,US,chips,BEA2017_detail,331420,"Copper rolling, drawing, extruding and alloying",0,0,rc.depth.tcb.entity=0,0.5,0,0.00142432,False,28.4258,4.75921,0
+TCB,v1,kint,US,chips,BEA2017_detail,314900,Other textile product mills,0,0,rc.depth.tcb.entity=0,0.5,0,0.00144975,False,11.7526,5.11468,0
+TCB,v1,kint,US,chips,BEA2017_detail,327992,Ground or treated mineral and earth manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00147519,False,5.65456,2.43724,0
+TCB,v1,kint,US,chips,BEA2017_detail,332119,"Metal crown, closure, and other metal stamping (except automotive)",0,0,rc.depth.tcb.entity=0,0.5,0,0.00147519,False,14.5623,5.5866,0
+TCB,v1,kint,US,chips,BEA2017_detail,325130,Synthetic dye and pigment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00155149,False,9.03744,3.08021,0
+TCB,v1,kint,US,chips,BEA2017_detail,337121,Upholstered household furniture manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00160236,False,15.9536,5.10255,0
+TCB,v1,kint,US,chips,BEA2017_detail,33211A,"All other forging, stamping, and sintering",0,0,rc.depth.tcb.entity=0,0.5,0,0.00162779,False,16.8042,5.49076,0
+TCB,v1,kint,US,tungsten,BEA2017_detail,332200,Cutlery and handtool manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.1,False,12.2544,5.33548,0
+TCB,v1,kint,US,chips,BEA2017_detail,332200,Cutlery and handtool manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00167866,False,12.2544,5.33548,0
+TCB,v1,kint,US,chips,BEA2017_detail,333112,Lawn and garden equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00167866,False,10.3055,3.35803,0
+TCB,v1,kint,US,fluorspar,BEA2017_detail,331313,Alumina refining and primary aluminum production,0,0,rc.depth.tcb.entity=0,0.5,0,0.154397,False,3.62535,0.820096,0
+TCB,v1,kint,US,fluorspar,BEA2017_detail,325180,Other basic inorganic chemical manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0580458,False,40.8241,17.4355,0
+TCB,v1,kint,US,chips,BEA2017_detail,336120,Heavy duty truck manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0017804,False,33.9611,6.78398,0
+TCB,v1,kint,US,hf,BEA2017_detail,325180,Other basic inorganic chemical manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0915264,False,40.8241,17.4355,0
+TCB,v1,kint,US,memory,BEA2017_detail,334111,Electronic computer manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.606475,True,24.6812,15.6401,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,334111,Electronic computer manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0139635,True,24.6812,15.6401,0
+TCB,v1,kint,US,neon,BEA2017_detail,335110,Electric lamp bulb and part manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.53,False,1.94493,1.04817,0
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,251102,,0,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0,0,False,1.35136,0.575746,0
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,272101,,0,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0,0,False,7.15407,1.66123,0
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,291102,,0,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0,0,False,4.27122,2.23822,0
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,321101,,0,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0,0,True,5.57221,1.90168,0
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,321102,,0,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0,0,True,26.406,12.2451,0
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,593101,,0,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0,0,True,204.785,130.429,0
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,301701,,0,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0.000938841,0.000494374,False,25.3803,13.8916,0
+TCB,v1,kint,US,optics,BEA2017_detail,339115,Ophthalmic goods manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0278006,False,8.38524,4.85507,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,333993,Packaging machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00105907,False,9.08412,3.41262,0
+TCB,v1,kint,JP,legacy_chips,JP2020_basic,339903,,0,0,rc.depth.tcb.entity=0; rc.depth.tcb.nexperia=0.7,0.82,0,0,False,6.78167,2.846,0
+TCB,v1,kint,US,chips,BEA2017_detail,333611,Turbine and turbine generator set units manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000737594,False,16.8522,6.68815,0
+TCB,v1,kint,US,hf,BEA2017_detail,324110,Petroleum refineries,0,0,rc.depth.tcb.entity=0,0.5,0,0.0464906,False,640.895,117.462,0
+TCB,v1,kint,US,fluorspar,BEA2017_detail,324110,Petroleum refineries,0,0,rc.depth.tcb.entity=0,0.5,0,0.0284633,False,640.895,117.462,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,325180,Other basic inorganic chemical manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00142607,False,40.8241,17.4355,0
+TCB,v1,kint,US,chips,BEA2017_detail,337127,Institutional furniture manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00175497,False,6.3664,2.32805,0
+TCB,v1,kint,US,hf,BEA2017_detail,335220,Major household appliance manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.135623,False,24.6928,11.1817,0
+TCB,v1,kint,US,chips,BEA2017_detail,33399B,Fluid power process machinery,0,0,rc.depth.tcb.entity=0,0.5,0,0.00511229,False,15.1069,5.2178,0
+TCB,v1,kint,US,chips,BEA2017_detail,336611,Ship building and repairing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00315385,False,33.0923,14.8297,0
+TCB,v1,kint,US,chips,BEA2017_detail,336360,Motor vehicle seating and interior trim manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00333189,False,41.226,9.83145,0
+TCB,v1,kint,US,chips,BEA2017_detail,337110,Wood kitchen cabinet and countertop manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00338276,False,19.5271,8.16456,0
+TCB,v1,kint,US,chips,BEA2017_detail,331410,Nonferrous metal (except aluminum) smelting and refining,0,0,rc.depth.tcb.entity=0,0.5,0,0.0034845,False,13.2929,3.71713,0
+TCB,v1,kint,US,chips,BEA2017_detail,336414,Guided missile and space vehicle manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00350993,False,25.677,12.2262,0
+TCB,v1,kint,US,chips,BEA2017_detail,326290,Other rubber product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00353537,False,23.6724,7.46944,0
+TCB,v1,kint,US,chips,BEA2017_detail,332500,Hardware manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00358623,False,11.2158,3.62129,0
+TCB,v1,kint,US,tungsten,BEA2017_detail,333514,"Special tool, die, jig, and fixture manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.1,False,12.2725,5.99179,0
+TCB,v1,kint,US,chips,BEA2017_detail,333514,"Special tool, die, jig, and fixture manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00371341,False,12.2725,5.99179,0
+TCB,v1,kint,US,chips,BEA2017_detail,33721A,Office furniture and custom architectural woodwork and millwork manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00373884,False,24.6617,8.62434,0
+TCB,v1,kint,US,chips,BEA2017_detail,325510,Paint and coating manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00378971,False,36.0694,12.7867,0
+TCB,v1,kint,US,chips,BEA2017_detail,336370,Motor vehicle metal stamping,0,0,rc.depth.tcb.entity=0,0.5,0,0.00389145,False,49.1536,13.5619,0
+TCB,v1,kint,US,chips,BEA2017_detail,327320,Ready-mix concrete manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00394232,False,41.0614,13.8919,0
+TCB,v1,kint,US,chips,BEA2017_detail,3219A0,All other wood product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0043747,False,32.6826,10.0971,0
+TCB,v1,kint,US,chips,BEA2017_detail,339990,All other miscellaneous manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00467991,False,34.8298,15.6037,0
+TCB,v1,kint,US,chips,BEA2017_detail,325620,Toilet preparation manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00470534,False,55.7573,27.7304,0
+TCB,v1,kint,US,chips,BEA2017_detail,321100,Sawmills and wood preservation,0,0,rc.depth.tcb.entity=0,0.5,0,0.00483252,False,42.747,11.229,0
+TCB,v1,kint,US,chips,BEA2017_detail,325520,Adhesive manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00511229,False,19.4986,7.40513,0
+TCB,v1,kint,US,chips,BEA2017_detail,321910,Millwork,0,0,rc.depth.tcb.entity=0,0.5,0,0.00317929,False,33.2116,11.2035,0
+TCB,v1,kint,US,chips,BEA2017_detail,336214,Travel trailer and camper manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00295038,False,22.9554,7.35659,0
+TCB,v1,kint,US,fluorspar,BEA2017_detail,335220,Major household appliance manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0895842,False,24.6928,11.1817,0
+TCB,v1,kint,US,chips,BEA2017_detail,339114,Dental equipment and supplies manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00289951,False,6.17191,3.02441,0
+TCB,v1,kint,US,chips,BEA2017_detail,335220,Major household appliance manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00180583,False,24.6928,11.1817,0
+TCB,v1,kint,US,chips,BEA2017_detail,331200,Steel product manufacturing from purchased steel,0,0,rc.depth.tcb.entity=0,0.5,0,0.00195844,False,29.7458,8.22036,0
+TCB,v1,kint,US,chips,BEA2017_detail,33712N,Other household nonupholstered furniture,0,0,rc.depth.tcb.entity=0,0.5,0,0.00198387,False,4.37869,1.18283,0
+TCB,v1,kint,US,chips,BEA2017_detail,326140,Polystyrene foam product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00200931,False,12.7912,3.29131,0
+TCB,v1,kint,US,chips,BEA2017_detail,337215,"Showcase, partition, shelving, and locker manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00206018,False,9.45625,3.66496,0
+TCB,v1,kint,US,optics,BEA2017_detail,333316,Photographic and photocopying equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0502515,False,2.13294,0.937773,0
+TCB,v1,kint,US,chips,BEA2017_detail,333316,Photographic and photocopying equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00228909,False,2.13294,0.937773,0
+TCB,v1,kint,US,chips,BEA2017_detail,336211,Motor vehicle body manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00231452,False,19.3093,4.997,0
+TCB,v1,kint,US,chips,BEA2017_detail,326210,Tire manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00231452,False,25.5901,8.14759,0
+TCB,v1,kint,US,chips,BEA2017_detail,326120,"Plastics pipe, pipe fitting, and unlaminated profile shape manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00241626,False,24.3726,8.00565,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,221100,"Electric power generation, transmission, and distribution",0,0,rc.depth.tcb.entity=0,0.5,0,0.224346,False,474.367,284.943,0
+TCB,v1,kint,US,chips,BEA2017_detail,332410,Power boiler and heat exchanger manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00244169,False,9.26305,3.59096,0
+TCB,v1,kint,US,chips,BEA2017_detail,336612,Boat building,0,0,rc.depth.tcb.entity=0,0.5,0,0.00254343,False,13.5717,3.31436,0
+TCB,v1,kint,US,chips,BEA2017_detail,324122,Asphalt shingle and coating materials manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00256886,False,14.0463,4.77984,0
+TCB,v1,kint,US,chips,BEA2017_detail,332430,"Metal can, box, and other metal container (light gauge) manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.0025943,False,23.2808,7.48156,0
+TCB,v1,kint,US,chips,BEA2017_detail,336111,Automobile manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00261973,False,51.8648,14.496,0
+TCB,v1,kint,US,chips,BEA2017_detail,312120,Breweries,0,0,rc.depth.tcb.entity=0,0.5,0,0.00289951,False,38.3229,14.5968,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,333611,Turbine and turbine generator set units manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000806946,False,16.8522,6.68815,0
+TCB,v1,kint,US,ccl,BEA2017_detail,331110,Iron and steel mills and ferroalloy manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00119428,False,114.243,25.6753,0
+TCB,v1,kint,US,ccl,BEA2017_detail,333611,Turbine and turbine generator set units manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000806946,False,16.8522,6.68815,0
+TCB,v1,kint,US,ccl,BEA2017_detail,333318,Other commercial and service industry machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0074239,False,25.7379,9.69799,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.0081663,False,35.5948,7.72299,0
+TCB,v1,kint,US,pcb,BEA2017_detail,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.0081663,False,35.5948,7.72299,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00219481,False,35.5948,7.72299,0
+TCB,v1,kint,US,ccl,BEA2017_detail,333920,Material handling equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00797263,False,39.3498,13.9501,0
+TCB,v1,kint,US,chips,BEA2017_detail,333920,Material handling equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00750312,False,39.3498,13.9501,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,333920,Material handling equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00797263,False,39.3498,13.9501,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,333920,Material handling equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00797263,False,39.3498,13.9501,0
+TCB,v1,kint,US,pcb,BEA2017_detail,333920,Material handling equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00797263,False,39.3498,13.9501,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,333920,Material handling equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00684474,False,39.3498,13.9501,0
+TCB,v1,kint,US,chips,BEA2017_detail,333318,Other commercial and service industry machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00579902,False,25.7379,9.69799,0
+TCB,v1,kint,US,chips,BEA2017_detail,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00941069,False,35.5948,7.72299,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,333318,Other commercial and service industry machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0074239,False,25.7379,9.69799,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,333318,Other commercial and service industry machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0074239,False,25.7379,9.69799,0
+TCB,v1,kint,US,pcb,BEA2017_detail,333318,Other commercial and service industry machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0074239,False,25.7379,9.69799,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,333318,Other commercial and service industry machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0551429,False,25.7379,9.69799,0
+TCB,v1,kint,US,ccl,BEA2017_detail,333242,Semiconductor machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00661696,False,11.4453,6.3242,0
+TCB,v1,kint,US,chips,BEA2017_detail,333242,Semiconductor machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00124628,False,11.4453,6.3242,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,333242,Semiconductor machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00661696,False,11.4453,6.3242,0
+TCB,v1,kint,US,lasers,BEA2017_detail,333242,Semiconductor machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,1,False,11.4453,6.3242,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,333242,Semiconductor machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00661696,False,11.4453,6.3242,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.0081663,False,35.5948,7.72299,0
+TCB,v1,kint,US,ccl,BEA2017_detail,3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.0081663,False,35.5948,7.72299,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,333314,Optical instrument and lens manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,6.369,2.69321,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334220,Broadcast and wireless communications equipment,0,0,rc.depth.tcb.entity=0,0.5,0,0.0187857,False,38.5628,25.2641,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334510,Electromedical and electrotherapeutic apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0244343,False,43.3395,25.9507,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334510,Electromedical and electrotherapeutic apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0244343,False,43.3395,25.9507,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,334510,Electromedical and electrotherapeutic apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0281527,False,43.3395,25.9507,0
+TCB,v1,kint,US,ccl,BEA2017_detail,336390,Other motor vehicle parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0221426,False,85.1581,21.7374,0
+TCB,v1,kint,US,chips,BEA2017_detail,336390,Other motor vehicle parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00297581,False,85.1581,21.7374,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,336390,Other motor vehicle parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0221426,False,85.1581,21.7374,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,336390,Other motor vehicle parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0221426,False,85.1581,21.7374,0
+TCB,v1,kint,US,pcb,BEA2017_detail,336390,Other motor vehicle parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0221426,False,85.1581,21.7374,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,336390,Other motor vehicle parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00723461,False,85.1581,21.7374,0
+TCB,v1,kint,US,chips,BEA2017_detail,334220,Broadcast and wireless communications equipment,0,0,rc.depth.tcb.entity=0,0.5,0,0.00918178,False,38.5628,25.2641,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,334517,Irradiation apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00373299,False,12.3516,7.71812,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334220,Broadcast and wireless communications equipment,0,0,rc.depth.tcb.entity=0,0.5,0,0.0187857,False,38.5628,25.2641,0
+TCB,v1,kint,US,memory,BEA2017_detail,334220,Broadcast and wireless communications equipment,0,0,rc.depth.tcb.entity=0,0.5,0,0.393525,False,38.5628,25.2641,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334220,Broadcast and wireless communications equipment,0,0,rc.depth.tcb.entity=0,0.5,0,0.0187857,False,38.5628,25.2641,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334220,Broadcast and wireless communications equipment,0,0,rc.depth.tcb.entity=0,0.5,0,0.0187857,False,38.5628,25.2641,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,334220,Broadcast and wireless communications equipment,0,0,rc.depth.tcb.entity=0,0.5,0,0.00454724,False,38.5628,25.2641,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334517,Irradiation apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0158484,False,12.3516,7.71812,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334517,Irradiation apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0158484,False,12.3516,7.71812,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334517,Irradiation apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0158484,False,12.3516,7.71812,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334517,Irradiation apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0158484,False,12.3516,7.71812,0
+TCB,v1,kint,US,optics,BEA2017_detail,333242,Semiconductor machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,11.4453,6.3242,0
+TCB,v1,kint,US,pcb,BEA2017_detail,333242,Semiconductor machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00661696,False,11.4453,6.3242,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,333242,Semiconductor machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00179015,False,11.4453,6.3242,0
+TCB,v1,kint,US,chips,BEA2017_detail,333120,Construction machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00292494,False,42.122,15.0493,0
+TCB,v1,kint,US,pcb,BEA2017_detail,312110,Soft drink and ice manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00497079,False,58.1703,16.1277,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,312110,Soft drink and ice manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00295632,False,58.1703,16.1277,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334112,Computer storage device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00438979,False,6.86949,4.51538,0
+TCB,v1,kint,US,chips,BEA2017_detail,334112,Computer storage device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00251799,False,6.86949,4.51538,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334112,Computer storage device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00438979,False,6.86949,4.51538,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334112,Computer storage device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00438979,False,6.86949,4.51538,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334112,Computer storage device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00438979,False,6.86949,4.51538,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,334112,Computer storage device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00307177,False,6.86949,4.51538,0
+TCB,v1,kint,US,ccl,BEA2017_detail,333120,Construction machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00432523,False,42.122,15.0493,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,333120,Construction machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00432523,False,42.122,15.0493,0
+TCB,v1,kint,US,tool_parts,BEA2017_detail,333242,Semiconductor machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,1,False,11.4453,6.3242,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,333120,Construction machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00432523,False,42.122,15.0493,0
+TCB,v1,kint,US,pcb,BEA2017_detail,333120,Construction machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00432523,False,42.122,15.0493,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,333120,Construction machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00184049,False,42.122,15.0493,0
+TCB,v1,kint,US,ccl,BEA2017_detail,326190,Other plastics product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00413156,False,129.158,39.475,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,326190,Other plastics product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00413156,False,129.158,39.475,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,326190,Other plastics product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00413156,False,129.158,39.475,0
+TCB,v1,kint,US,pcb,BEA2017_detail,326190,Other plastics product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00413156,False,129.158,39.475,0
+TCB,v1,kint,US,ccl,BEA2017_detail,339112,Surgical and medical instrument manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00403473,False,55.6872,33.317,0
+TCB,v1,kint,US,chips,BEA2017_detail,339112,Surgical and medical instrument manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00295038,False,55.6872,33.317,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,312110,Soft drink and ice manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00497079,False,58.1703,16.1277,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,312110,Soft drink and ice manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00497079,False,58.1703,16.1277,0
+TCB,v1,kint,US,chips,BEA2017_detail,312110,Soft drink and ice manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0442811,False,58.1703,16.1277,0
+TCB,v1,kint,US,ccl,BEA2017_detail,312110,Soft drink and ice manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00497079,False,58.1703,16.1277,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,333242,Semiconductor machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,11.4453,6.3242,0
+TCB,v1,kint,US,vacuum_pumps,BEA2017_detail,333242,Semiconductor machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,1,False,11.4453,6.3242,0
+TCB,v1,kint,US,ccl,BEA2017_detail,333111,Farm machinery and equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00645557,False,32.5024,11.8077,0
+TCB,v1,kint,US,chips,BEA2017_detail,333111,Farm machinery and equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00213648,False,32.5024,11.8077,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,333111,Farm machinery and equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00645557,False,32.5024,11.8077,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,333111,Farm machinery and equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00645557,False,32.5024,11.8077,0
+TCB,v1,kint,US,pcb,BEA2017_detail,333111,Farm machinery and equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00645557,False,32.5024,11.8077,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,333111,Farm machinery and equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00161383,False,32.5024,11.8077,0
+TCB,v1,kint,US,ccl,BEA2017_detail,33329A,Other industrial machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00613279,False,40.7709,14.3808,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,33329A,Other industrial machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00613279,False,40.7709,14.3808,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,33329A,Other industrial machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00613279,False,40.7709,14.3808,0
+TCB,v1,kint,US,pcb,BEA2017_detail,33329A,Other industrial machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00613279,False,40.7709,14.3808,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,33329A,Other industrial machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00449862,False,40.7709,14.3808,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334516,Analytical laboratory instrument manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00506762,False,20.6033,13.5389,0
+TCB,v1,kint,US,chips,BEA2017_detail,334516,Analytical laboratory instrument manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00129715,False,20.6033,13.5389,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334516,Analytical laboratory instrument manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00506762,False,20.6033,13.5389,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334516,Analytical laboratory instrument manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00506762,False,20.6033,13.5389,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334516,Analytical laboratory instrument manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00506762,False,20.6033,13.5389,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,334516,Analytical laboratory instrument manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00187798,False,20.6033,13.5389,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334510,Electromedical and electrotherapeutic apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0244343,False,43.3395,25.9507,0
+TCB,v1,kint,US,chips,BEA2017_detail,334510,Electromedical and electrotherapeutic apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0142941,False,43.3395,25.9507,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334510,Electromedical and electrotherapeutic apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0244343,False,43.3395,25.9507,0
+TCB,v1,kint,US,fused_quartz,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,1,True,83.221,58.8189,0
+TCB,v1,kint,US,pcb,BEA2017_detail,327200,Glass and glass product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,9.68335e-05,False,34.1919,14.5142,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,327200,Glass and glass product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,4.65019e-05,False,34.1919,14.5142,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,327200,Glass and glass product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,34.1919,14.5142,0
+TCB,v1,kint,US,chips,BEA2017_detail,332999,Other fabricated metal manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0017041,False,17.9906,6.81917,0
+TCB,v1,kint,US,backend,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,1,True,83.221,58.8189,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00748846,True,83.221,58.8189,0
+TCB,v1,kint,US,ceria,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,1,True,83.221,58.8189,0
+TCB,v1,kint,US,chips,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.127807,True,83.221,58.8189,0
+TCB,v1,kint,US,compound_wafers,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,1,True,83.221,58.8189,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00748846,True,83.221,58.8189,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,True,83.221,58.8189,0
+TCB,v1,kint,US,hf,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0195948,True,83.221,58.8189,0
+TCB,v1,kint,US,indium,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.134312,True,83.221,58.8189,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00748846,True,83.221,58.8189,0
+TCB,v1,kint,US,neon,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.32,True,83.221,58.8189,0
+TCB,v1,kint,US,optics,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,True,83.221,58.8189,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00748846,True,83.221,58.8189,0
+TCB,v1,kint,US,phosphoric_acid,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,1,True,83.221,58.8189,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00531902,True,83.221,58.8189,0
+TCB,v1,kint,US,si_wafer,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,1,True,83.221,58.8189,0
+TCB,v1,kint,US,optics,BEA2017_detail,327200,Glass and glass product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,34.1919,14.5142,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,327200,Glass and glass product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,9.68335e-05,False,34.1919,14.5142,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,327200,Glass and glass product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,9.68335e-05,False,34.1919,14.5142,0
+TCB,v1,kint,US,chips,BEA2017_detail,327200,Glass and glass product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00109367,False,34.1919,14.5142,0
+TCB,v1,kint,US,chips,BEA2017_detail,3259A0,All other chemical product and preparation manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00729964,False,55.5809,18.4279,0
+TCB,v1,kint,US,fluorspar,BEA2017_detail,3259A0,All other chemical product and preparation manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.115162,False,55.5809,18.4279,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,3259A0,All other chemical product and preparation manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00106517,False,55.5809,18.4279,0
+TCB,v1,kint,US,hf,BEA2017_detail,3259A0,All other chemical product and preparation manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.151219,False,55.5809,18.4279,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,3259A0,All other chemical product and preparation manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00106517,False,55.5809,18.4279,0
+TCB,v1,kint,US,optics,BEA2017_detail,3259A0,All other chemical product and preparation manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0190215,False,55.5809,18.4279,0
+TCB,v1,kint,US,pcb,BEA2017_detail,3259A0,All other chemical product and preparation manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00106517,False,55.5809,18.4279,0
+TCB,v1,kint,US,indium,BEA2017_detail,331490,"Nonferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying",0,0,rc.depth.tcb.entity=0,0.5,0,0.163372,False,18.2175,5.47862,0
+TCB,v1,kint,US,ccl,BEA2017_detail,335911,Storage battery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,9.68335e-05,False,9.72724,3.21366,0
+TCB,v1,kint,US,chips,BEA2017_detail,335911,Storage battery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000966503,False,9.72724,3.21366,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,335911,Storage battery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,9.68335e-05,False,9.72724,3.21366,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,335911,Storage battery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,9.68335e-05,False,9.72724,3.21366,0
+TCB,v1,kint,US,optics,BEA2017_detail,335911,Storage battery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,9.72724,3.21366,0
+TCB,v1,kint,US,pcb,BEA2017_detail,335911,Storage battery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,9.68335e-05,False,9.72724,3.21366,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,335911,Storage battery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000149278,False,9.72724,3.21366,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,335911,Storage battery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,9.72724,3.21366,0
+TCB,v1,kint,US,indium,BEA2017_detail,335912,Primary battery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0675926,False,3.14171,2.17034,0
+TCB,v1,kint,US,chips,BEA2017_detail,33299A,"Ammunition, arms, ordnance, and accessories manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00223822,False,16.9118,7.5956,0
+TCB,v1,kint,US,ccl,BEA2017_detail,327200,Glass and glass product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,9.68335e-05,False,34.1919,14.5142,0
+TCB,v1,kint,US,tantalum,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,1,True,83.221,58.8189,0
+TCB,v1,kint,US,wf6,BEA2017_detail,334413,Semiconductor and related device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,1,True,83.221,58.8189,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,334418,Printed circuit assembly (electronic assembly) manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,True,25.948,16.8338,0
+TCB,v1,kint,US,optics,BEA2017_detail,335999,All other miscellaneous electrical equipment and component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.143027,False,14.0489,5.5781,0
+TCB,v1,kint,US,chips,BEA2017_detail,336350,Motor vehicle transmission and power train parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00546837,False,54.4153,15.156,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,336350,Motor vehicle transmission and power train parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0512572,False,54.4153,15.156,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,336350,Motor vehicle transmission and power train parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0512572,False,54.4153,15.156,0
+TCB,v1,kint,US,pcb,BEA2017_detail,336350,Motor vehicle transmission and power train parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0512572,False,54.4153,15.156,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,336350,Motor vehicle transmission and power train parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0130082,False,54.4153,15.156,0
+TCB,v1,kint,US,ccl,BEA2017_detail,335999,All other miscellaneous electrical equipment and component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0302121,False,14.0489,5.5781,0
+TCB,v1,kint,US,chips,BEA2017_detail,335999,All other miscellaneous electrical equipment and component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00872396,False,14.0489,5.5781,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,335999,All other miscellaneous electrical equipment and component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0302121,False,14.0489,5.5781,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,335999,All other miscellaneous electrical equipment and component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0302121,False,14.0489,5.5781,0
+TCB,v1,kint,US,pcb,BEA2017_detail,335999,All other miscellaneous electrical equipment and component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0302121,False,14.0489,5.5781,0
+TCB,v1,kint,US,ccl,BEA2017_detail,336320,Motor vehicle electrical and electronic equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0643298,False,31.1526,7.69628,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,335999,All other miscellaneous electrical equipment and component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0244211,False,14.0489,5.5781,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,335999,All other miscellaneous electrical equipment and component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,14.0489,5.5781,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334418,Printed circuit assembly (electronic assembly) manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0269843,True,25.948,16.8338,0
+TCB,v1,kint,US,chips,BEA2017_detail,334418,Printed circuit assembly (electronic assembly) manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0229163,True,25.948,16.8338,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334418,Printed circuit assembly (electronic assembly) manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0269843,True,25.948,16.8338,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334418,Printed circuit assembly (electronic assembly) manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0269843,True,25.948,16.8338,0
+TCB,v1,kint,US,optics,BEA2017_detail,334418,Printed circuit assembly (electronic assembly) manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000365798,True,25.948,16.8338,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334418,Printed circuit assembly (electronic assembly) manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0269843,True,25.948,16.8338,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,334418,Printed circuit assembly (electronic assembly) manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00660223,True,25.948,16.8338,0
+TCB,v1,kint,US,ccl,BEA2017_detail,336350,Motor vehicle transmission and power train parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0512572,False,54.4153,15.156,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,334511,"Search, detection, and navigation instruments manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.0247699,False,69.8372,47.8167,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334511,"Search, detection, and navigation instruments manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.0513218,False,69.8372,47.8167,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334511,"Search, detection, and navigation instruments manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.0513218,False,69.8372,47.8167,0
+TCB,v1,kint,US,chips,BEA2017_detail,336320,Motor vehicle electrical and electronic equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0426279,False,31.1526,7.69628,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,336320,Motor vehicle electrical and electronic equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0643298,False,31.1526,7.69628,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,336320,Motor vehicle electrical and electronic equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0643298,False,31.1526,7.69628,0
+TCB,v1,kint,US,pcb,BEA2017_detail,336320,Motor vehicle electrical and electronic equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0643298,False,31.1526,7.69628,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,336320,Motor vehicle electrical and electronic equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.016253,False,31.1526,7.69628,0
+TCB,v1,kint,US,ccl,BEA2017_detail,33441A,Other electronic component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0551951,True,38.9738,25.5382,0
+TCB,v1,kint,US,chips,BEA2017_detail,33441A,Other electronic component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00389145,True,38.9738,25.5382,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,33441A,Other electronic component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0551951,True,38.9738,25.5382,0
+TCB,v1,kint,US,hf,BEA2017_detail,33441A,Other electronic component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0195948,True,38.9738,25.5382,0
+TCB,v1,kint,US,indium,BEA2017_detail,33441A,Other electronic component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.634723,True,38.9738,25.5382,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,33441A,Other electronic component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0551951,True,38.9738,25.5382,0
+TCB,v1,kint,US,neon,BEA2017_detail,33441A,Other electronic component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.12,True,38.9738,25.5382,0
+TCB,v1,kint,US,optics,BEA2017_detail,33441A,Other electronic component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00402378,True,38.9738,25.5382,0
+TCB,v1,kint,US,pcb,BEA2017_detail,33441A,Other electronic component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0551951,True,38.9738,25.5382,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,33441A,Other electronic component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.013248,True,38.9738,25.5382,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,33441A,Other electronic component manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,True,38.9738,25.5382,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334511,"Search, detection, and navigation instruments manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.0513218,False,69.8372,47.8167,0
+TCB,v1,kint,US,chips,BEA2017_detail,334511,"Search, detection, and navigation instruments manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.010657,False,69.8372,47.8167,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334511,"Search, detection, and navigation instruments manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.0513218,False,69.8372,47.8167,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,339112,Surgical and medical instrument manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00403473,False,55.6872,33.317,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,339112,Surgical and medical instrument manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00403473,False,55.6872,33.317,0
+TCB,v1,kint,US,pcb,BEA2017_detail,339112,Surgical and medical instrument manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00403473,False,55.6872,33.317,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,333130,Mining and oil and gas field machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00142023,False,22.8024,7.47064,0
+TCB,v1,kint,US,chips,BEA2017_detail,325211,Plastics material and resin manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00511229,False,114.94,27.3228,0
+TCB,v1,kint,US,fluorspar,BEA2017_detail,325211,Plastics material and resin manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.123706,False,114.94,27.3228,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,325211,Plastics material and resin manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00142023,False,114.94,27.3228,0
+TCB,v1,kint,US,hf,BEA2017_detail,325211,Plastics material and resin manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.170931,False,114.94,27.3228,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,325211,Plastics material and resin manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00142023,False,114.94,27.3228,0
+TCB,v1,kint,US,pcb,BEA2017_detail,325211,Plastics material and resin manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00142023,False,114.94,27.3228,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,325211,Plastics material and resin manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00137379,False,114.94,27.3228,0
+TCB,v1,kint,US,ccl,BEA2017_detail,333130,Mining and oil and gas field machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00142023,False,22.8024,7.47064,0
+TCB,v1,kint,US,chips,BEA2017_detail,333130,Mining and oil and gas field machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00727421,False,22.8024,7.47064,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,333130,Mining and oil and gas field machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00142023,False,22.8024,7.47064,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,333517,Machine tool manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00757163,False,10.2316,4.13324,0
+TCB,v1,kint,US,pcb,BEA2017_detail,333130,Mining and oil and gas field machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00142023,False,22.8024,7.47064,0
+TCB,v1,kint,US,tungsten,BEA2017_detail,333130,Mining and oil and gas field machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.2,False,22.8024,7.47064,0
+TCB,v1,kint,US,ccl,BEA2017_detail,333413,Industrial and commercial fan and blower and air purification equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00125884,False,7.81603,3.07051,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,333413,Industrial and commercial fan and blower and air purification equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00125884,False,7.81603,3.07051,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,333413,Industrial and commercial fan and blower and air purification equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00125884,False,7.81603,3.07051,0
+TCB,v1,kint,US,pcb,BEA2017_detail,333413,Industrial and commercial fan and blower and air purification equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00125884,False,7.81603,3.07051,0
+TCB,v1,kint,US,ccl,BEA2017_detail,333517,Machine tool manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00125884,False,10.2316,4.13324,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,333517,Machine tool manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00125884,False,10.2316,4.13324,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,333517,Machine tool manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00125884,False,10.2316,4.13324,0
+TCB,v1,kint,US,ccl,BEA2017_detail,325211,Plastics material and resin manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00142023,False,114.94,27.3228,0
+TCB,v1,kint,US,tungsten,BEA2017_detail,33351B,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.1,False,11.6475,4.39043,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,33351B,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00559804,False,11.6475,4.39043,0
+TCB,v1,kint,US,pcb,BEA2017_detail,33351B,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00151706,False,11.6475,4.39043,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,339113,Surgical appliance and supplies manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00190439,False,45.488,24.9207,0
+TCB,v1,kint,US,optics,BEA2017_detail,339113,Surgical appliance and supplies manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.170828,False,45.488,24.9207,0
+TCB,v1,kint,US,pcb,BEA2017_detail,339113,Surgical appliance and supplies manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00190439,False,45.488,24.9207,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334300,Audio and video equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.001743,False,4.03378,2.4518,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334300,Audio and video equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.001743,False,4.03378,2.4518,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334300,Audio and video equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.001743,False,4.03378,2.4518,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334300,Audio and video equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.001743,False,4.03378,2.4518,0
+TCB,v1,kint,US,ccl,BEA2017_detail,335313,Switchgear and switchboard apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00164617,False,15.68,6.61051,0
+TCB,v1,kint,US,chips,BEA2017_detail,335313,Switchgear and switchboard apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000635857,False,15.68,6.61051,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,335313,Switchgear and switchboard apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00164617,False,15.68,6.61051,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,335313,Switchgear and switchboard apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00164617,False,15.68,6.61051,0
+TCB,v1,kint,US,optics,BEA2017_detail,335313,Switchgear and switchboard apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,15.68,6.61051,0
+TCB,v1,kint,US,pcb,BEA2017_detail,335313,Switchgear and switchboard apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00164617,False,15.68,6.61051,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,335313,Switchgear and switchboard apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00262864,False,15.68,6.61051,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,335313,Switchgear and switchboard apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0,False,15.68,6.61051,0
+TCB,v1,kint,US,ccl,BEA2017_detail,33351B,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00151706,False,11.6475,4.39043,0
+TCB,v1,kint,US,chips,BEA2017_detail,33351B,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00124628,False,11.6475,4.39043,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,33351B,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00151706,False,11.6475,4.39043,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,33351B,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00151706,False,11.6475,4.39043,0
+TCB,v1,kint,US,pcb,BEA2017_detail,333517,Machine tool manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00125884,False,10.2316,4.13324,0
+TCB,v1,kint,US,ccl,BEA2017_detail,325610,Soap and cleaning compound manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00125884,False,51.2748,24.2474,0
+TCB,v1,kint,US,ccl,BEA2017_detail,339113,Surgical appliance and supplies manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00190439,False,45.488,24.9207,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,336412,Aircraft engine and engine parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00103289,False,60.5081,22.2785,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,311920,Coffee and tea manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00103289,False,17.8545,4.05801,0
+TCB,v1,kint,US,pcb,BEA2017_detail,311920,Coffee and tea manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00103289,False,17.8545,4.05801,0
+TCB,v1,kint,US,ccl,BEA2017_detail,333912,Air and gas compressor manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00103289,False,11.877,3.84207,0
+TCB,v1,kint,US,chips,BEA2017_detail,333912,Air and gas compressor manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00155149,False,11.877,3.84207,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,333912,Air and gas compressor manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00103289,False,11.877,3.84207,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,333912,Air and gas compressor manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00103289,False,11.877,3.84207,0
+TCB,v1,kint,US,pcb,BEA2017_detail,333912,Air and gas compressor manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00103289,False,11.877,3.84207,0
+TCB,v1,kint,US,ccl,BEA2017_detail,336412,Aircraft engine and engine parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00103289,False,60.5081,22.2785,0
+TCB,v1,kint,US,chips,BEA2017_detail,336412,Aircraft engine and engine parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00567185,False,60.5081,22.2785,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,336412,Aircraft engine and engine parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00103289,False,60.5081,22.2785,0
+TCB,v1,kint,US,chips,BEA2017_detail,325610,Soap and cleaning compound manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00752855,False,51.2748,24.2474,0
+TCB,v1,kint,US,pcb,BEA2017_detail,336412,Aircraft engine and engine parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00103289,False,60.5081,22.2785,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,336412,Aircraft engine and engine parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.273366,False,60.5081,22.2785,0
+TCB,v1,kint,US,ccl,BEA2017_detail,333314,Optical instrument and lens manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000839224,False,6.369,2.69321,0
+TCB,v1,kint,US,chips,BEA2017_detail,333314,Optical instrument and lens manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00279777,False,6.369,2.69321,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,333314,Optical instrument and lens manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000839224,False,6.369,2.69321,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,333314,Optical instrument and lens manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000839224,False,6.369,2.69321,0
+TCB,v1,kint,US,optics,BEA2017_detail,333314,Optical instrument and lens manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.242158,False,6.369,2.69321,0
+TCB,v1,kint,US,pcb,BEA2017_detail,333314,Optical instrument and lens manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000839224,False,6.369,2.69321,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,333314,Optical instrument and lens manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.000256758,False,6.369,2.69321,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,311920,Coffee and tea manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00103289,False,17.8545,4.05801,0
+TCB,v1,kint,US,ccl,BEA2017_detail,311920,Coffee and tea manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00103289,False,17.8545,4.05801,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,336411,Aircraft manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.124574,False,193.934,90.287,0
+TCB,v1,kint,US,pcb,BEA2017_detail,336411,Aircraft manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00106517,False,193.934,90.287,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,325610,Soap and cleaning compound manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00125884,False,51.2748,24.2474,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,325610,Soap and cleaning compound manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00125884,False,51.2748,24.2474,0
+TCB,v1,kint,US,pcb,BEA2017_detail,325610,Soap and cleaning compound manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00125884,False,51.2748,24.2474,0
+TCB,v1,kint,US,ccl,BEA2017_detail,335930,Wiring device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00122656,False,18.5585,9.51602,0
+TCB,v1,kint,US,chips,BEA2017_detail,335930,Wiring device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00498512,False,18.5585,9.51602,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,335930,Wiring device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00122656,False,18.5585,9.51602,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,335930,Wiring device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00122656,False,18.5585,9.51602,0
+TCB,v1,kint,US,pcb,BEA2017_detail,335930,Wiring device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00122656,False,18.5585,9.51602,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,335930,Wiring device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00174967,False,18.5585,9.51602,0
+TCB,v1,kint,US,ccl,BEA2017_detail,3259A0,All other chemical product and preparation manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00106517,False,55.5809,18.4279,0
+TCB,v1,kint,US,chips,BEA2017_detail,331110,Iron and steel mills and ferroalloy manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00289951,False,114.243,25.6753,0
+TCB,v1,kint,US,fluorspar,BEA2017_detail,331110,Iron and steel mills and ferroalloy manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.331056,False,114.243,25.6753,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,331110,Iron and steel mills and ferroalloy manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00119428,False,114.243,25.6753,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,331110,Iron and steel mills and ferroalloy manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00119428,False,114.243,25.6753,0
+TCB,v1,kint,US,pcb,BEA2017_detail,331110,Iron and steel mills and ferroalloy manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00119428,False,114.243,25.6753,0
+TCB,v1,kint,US,ccl,BEA2017_detail,336411,Aircraft manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00106517,False,193.934,90.287,0
+TCB,v1,kint,US,chips,BEA2017_detail,336411,Aircraft manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0144721,False,193.934,90.287,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,336411,Aircraft manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00106517,False,193.934,90.287,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,336411,Aircraft manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00106517,False,193.934,90.287,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,339113,Surgical appliance and supplies manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00190439,False,45.488,24.9207,0
+TCB,v1,kint,US,pcb,BEA2017_detail,312200,Tobacco product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00193667,False,61.4922,38.3795,0
+TCB,v1,kint,US,ccl,BEA2017_detail,336413,Other aircraft parts and auxiliary equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00400245,False,48.1552,21.2485,0
+TCB,v1,kint,US,ccl,BEA2017_detail,336310,Motor vehicle gasoline engine and engine parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00313095,False,51.7209,10.6819,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,33451A,"Watch, clock, and other measuring and controlling device manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00358284,False,17.1154,10.6843,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,33451A,"Watch, clock, and other measuring and controlling device manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00358284,False,17.1154,10.6843,0
+TCB,v1,kint,US,pcb,BEA2017_detail,33451A,"Watch, clock, and other measuring and controlling device manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00358284,False,17.1154,10.6843,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,33451A,"Watch, clock, and other measuring and controlling device manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00144561,False,17.1154,10.6843,0
+TCB,v1,kint,US,ccl,BEA2017_detail,325190,Other basic organic chemical manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00316323,False,150.762,37.4247,0
+TCB,v1,kint,US,chips,BEA2017_detail,325190,Other basic organic chemical manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00508686,False,150.762,37.4247,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,325190,Other basic organic chemical manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00316323,False,150.762,37.4247,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,325190,Other basic organic chemical manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00316323,False,150.762,37.4247,0
+TCB,v1,kint,US,pcb,BEA2017_detail,325190,Other basic organic chemical manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00316323,False,150.762,37.4247,0
+TCB,v1,kint,US,chips,BEA2017_detail,336310,Motor vehicle gasoline engine and engine parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00821528,False,51.7209,10.6819,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334515,Electricity and signal testing instruments manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00309867,False,15.6139,9.8739,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,336310,Motor vehicle gasoline engine and engine parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00313095,False,51.7209,10.6819,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,336310,Motor vehicle gasoline engine and engine parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00313095,False,51.7209,10.6819,0
+TCB,v1,kint,US,pcb,BEA2017_detail,336310,Motor vehicle gasoline engine and engine parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00313095,False,51.7209,10.6819,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,336310,Motor vehicle gasoline engine and engine parts manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0011049,False,51.7209,10.6819,0
+TCB,v1,kint,US,ccl,BEA2017_detail,33399A,Other general purpose machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00313095,False,29.9714,11.4474,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,33399A,Other general purpose machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00313095,False,29.9714,11.4474,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,33399A,Other general purpose machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00313095,False,29.9714,11.4474,0
+TCB,v1,kint,US,pcb,BEA2017_detail,33399A,Other general purpose machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00313095,False,29.9714,11.4474,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,33399A,Other general purpose machinery manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0736014,False,29.9714,11.4474,0
+TCB,v1,kint,US,chips,BEA2017_detail,33451A,"Watch, clock, and other measuring and controlling device manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00361167,False,17.1154,10.6843,0
+TCB,v1,kint,US,ccl,BEA2017_detail,33451A,"Watch, clock, and other measuring and controlling device manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00358284,False,17.1154,10.6843,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,334513,Industrial process variable instruments manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0012337,False,14.8735,10.5242,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334513,Industrial process variable instruments manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00371195,False,14.8735,10.5242,0
+TCB,v1,kint,US,chips,BEA2017_detail,336413,Other aircraft parts and auxiliary equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00139889,False,48.1552,21.2485,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,336413,Other aircraft parts and auxiliary equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00400245,False,48.1552,21.2485,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,336413,Other aircraft parts and auxiliary equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00400245,False,48.1552,21.2485,0
+TCB,v1,kint,US,pcb,BEA2017_detail,336413,Other aircraft parts and auxiliary equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00400245,False,48.1552,21.2485,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,336413,Other aircraft parts and auxiliary equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0131332,False,48.1552,21.2485,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334512,Automatic environmental control manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00390562,False,4.1427,2.8764,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334512,Automatic environmental control manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00390562,False,4.1427,2.8764,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334512,Automatic environmental control manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00390562,False,4.1427,2.8764,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334512,Automatic environmental control manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00390562,False,4.1427,2.8764,0
+TCB,v1,kint,US,ccl,BEA2017_detail,333618,Other engine equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00387334,False,33.2635,7.39786,0
+TCB,v1,kint,US,chips,BEA2017_detail,333618,Other engine equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00495969,False,33.2635,7.39786,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,333618,Other engine equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00387334,False,33.2635,7.39786,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,333618,Other engine equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00387334,False,33.2635,7.39786,0
+TCB,v1,kint,US,pcb,BEA2017_detail,333618,Other engine equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00387334,False,33.2635,7.39786,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,333618,Other engine equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0148774,False,33.2635,7.39786,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,333618,Other engine equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0176798,False,33.2635,7.39786,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334513,Industrial process variable instruments manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00371195,False,14.8735,10.5242,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334513,Industrial process variable instruments manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00371195,False,14.8735,10.5242,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334513,Industrial process variable instruments manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00371195,False,14.8735,10.5242,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334515,Electricity and signal testing instruments manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00309867,False,15.6139,9.8739,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334515,Electricity and signal testing instruments manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00309867,False,15.6139,9.8739,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,312200,Tobacco product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00193667,False,61.4922,38.3795,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,334118,Computer terminals and other computer peripheral equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00565509,False,11.3467,6.92229,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,335314,Relay and industrial control manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00296956,False,13.8297,6.24293,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,335314,Relay and industrial control manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00296956,False,13.8297,6.24293,0
+TCB,v1,kint,US,pcb,BEA2017_detail,335314,Relay and industrial control manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00296956,False,13.8297,6.24293,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,335314,Relay and industrial control manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00718943,False,13.8297,6.24293,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334118,Computer terminals and other computer peripheral equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00258223,False,11.3467,6.92229,0
+TCB,v1,kint,US,chips,BEA2017_detail,334118,Computer terminals and other computer peripheral equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00353537,False,11.3467,6.92229,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334118,Computer terminals and other computer peripheral equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00258223,False,11.3467,6.92229,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334118,Computer terminals and other computer peripheral equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00258223,False,11.3467,6.92229,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334118,Computer terminals and other computer peripheral equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00258223,False,11.3467,6.92229,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334514,Totalizing fluid meter and counting device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00245312,False,7.65524,3.87726,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334515,Electricity and signal testing instruments manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00309867,False,15.6139,9.8739,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334514,Totalizing fluid meter and counting device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00245312,False,7.65524,3.87726,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334514,Totalizing fluid meter and counting device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00245312,False,7.65524,3.87726,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334514,Totalizing fluid meter and counting device manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00245312,False,7.65524,3.87726,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334290,Other communications equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00229173,False,7.06399,4.54813,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334290,Other communications equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00229173,False,7.06399,4.54813,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334290,Other communications equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00229173,False,7.06399,4.54813,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334290,Other communications equipment manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00229173,False,7.06399,4.54813,0
+TCB,v1,kint,US,ccl,BEA2017_detail,312200,Tobacco product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00193667,False,61.4922,38.3795,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,312200,Tobacco product manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00193667,False,61.4922,38.3795,0
+TCB,v1,kint,US,ccl,BEA2017_detail,335314,Relay and industrial control manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00296956,False,13.8297,6.24293,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,333914,"Measuring, dispensing, and other pumping equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00269491,False,22.7077,8.59159,0
+TCB,v1,kint,US,pcb,BEA2017_detail,333914,"Measuring, dispensing, and other pumping equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00303412,False,22.7077,8.59159,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,333914,"Measuring, dispensing, and other pumping equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00303412,False,22.7077,8.59159,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,334515,Electricity and signal testing instruments manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00193532,False,15.6139,9.8739,0
+TCB,v1,kint,US,ccl,BEA2017_detail,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00309867,False,43.1191,15.7322,0
+TCB,v1,kint,US,chips,BEA2017_detail,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.0025943,False,43.1191,15.7322,0
+TCB,v1,kint,US,fluorspar,BEA2017_detail,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.0895842,False,43.1191,15.7322,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00309867,False,43.1191,15.7322,0
+TCB,v1,kint,US,hf,BEA2017_detail,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.135623,False,43.1191,15.7322,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00309867,False,43.1191,15.7322,0
+TCB,v1,kint,US,optics,BEA2017_detail,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0,False,43.1191,15.7322,0
+TCB,v1,kint,US,pcb,BEA2017_detail,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00309867,False,43.1191,15.7322,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00246618,False,43.1191,15.7322,0
+TCB,v1,kint,US,turbine_parts,BEA2017_detail,333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0,False,43.1191,15.7322,0
+TCB,v1,kint,US,ccl,BEA2017_detail,334210,Telephone apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0030664,False,10.2537,6.232,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,334210,Telephone apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0030664,False,10.2537,6.232,0
+TCB,v1,kint,US,mlcc,BEA2017_detail,334210,Telephone apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0030664,False,10.2537,6.232,0
+TCB,v1,kint,US,pcb,BEA2017_detail,334210,Telephone apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.0030664,False,10.2537,6.232,0
+TCB,v1,kint,US,power_supply,BEA2017_detail,334210,Telephone apparatus manufacturing,0,0,rc.depth.tcb.entity=0,0.5,0,0.00115074,False,10.2537,6.232,0
+TCB,v1,kint,US,ccl,BEA2017_detail,333914,"Measuring, dispensing, and other pumping equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00303412,False,22.7077,8.59159,0
+TCB,v1,kint,US,chips,BEA2017_detail,333914,"Measuring, dispensing, and other pumping equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00480708,False,22.7077,8.59159,0
+TCB,v1,kint,US,glass_fabric,BEA2017_detail,333914,"Measuring, dispensing, and other pumping equipment manufacturing",0,0,rc.depth.tcb.entity=0,0.5,0,0.00303412,False,22.7077,8.59159,0
+TCB,v1,kint,US,optics_module,BEA2017_detail,518200,"Data processing, hosting, and related services",0,0,rc.depth.tcb.entity=0,0.5,0,0.597244,True,227.23,115.729,0

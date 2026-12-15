@@ -1,0 +1,12 @@
+# FY27 NDAA Sec. 10321 1758A(e): named state lower threshold (Commerce sets the aggregate compute threshold below the IFR's 12M TPP)
+id: remote_ndaa10321e_lowthr
+kind: policy
+label: "FY27 NDAA Sec. 10321 §1758A(e) remote access: lower compute threshold"
+status: example
+base: remote_ndaa10321e
+sources: [D-RS-P2NDAA-01a, P2N-D03]
+hits:
+  china:
+    reach:CHIPS_rented: nonfab.rented.reach.NDAA10321e.lower
+note: >-
+  Lane P2NDAA (D-RS-P2NDAA-01a iii): a = 0.25 + 0.75 x rule_reach on its draw: 0.25 of what the 19 Nov rule leaves.

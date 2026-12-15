@@ -1,0 +1,11 @@
+param_id,before,after,status,why
+west.gallium.pre_cut,0.2|0.85|0.97,0.15|0.5|0.97,applied,move central
+retal.TC.depth.metals,0.55|0.9|1,0.15|0.75|1,applied,move central
+retal.TC.depth,0.25|0.9|1,0.15|0.9|1,applied,widen
+retal.R2.depth,0.81|0.9|1,0.6|0.9|1,applied,widen
+retal.R1.depth,0.25|0.5|0.8,0.25|0.5|1,applied,widen
+west.gallium.china_share,0.3|0.7|0.98,0.3|0.7|0.98,applied,re-base
+west.gallium.reroute,0|0.4|1.0,0|0.4|1.0,applied,re-base
+concession.retal_relief,0|0.6|1,0|0.6|1,applied,keep
+west.gallium.soften_full_q,16|28|60,16|28|60,applied,keep
+node.JP.gallium.upstream,0.2|0.4|0.65,0.2|0.4|0.65,applied,keep

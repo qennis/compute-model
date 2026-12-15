@@ -1,0 +1,10 @@
+stg_id,house_id,action,supersedes,corrected_fields,quote_words,locator_status,token_check,capture_id,capture_id_hand_attached,staged_notes_replaced
+STG-DB24-001,QS-DB24-001,new (RS-PAP2B),,low: '6000' -> '';uncertainty_type: 'lower bound' -> 'upper bound',24,normalised,PASS,C-8e57a6d9718911d0,,False
+STG-DB24-002,QS-DB24-002,new (RS-PAP2B),,uncertainty_type: 'point' -> 'upper bound',9,exact,PASS,C-8e57a6d9718911d0,,False
+STG-DB24-003,QS-DB24-003,new (RS-PAP2B),,page_or_figure: 'p.1 (129530S-1) §1' -> 'p.4 (129530S-4) §2.2';quote: staged quote (14 words) -> new quote (13 words; in the claims file),13,normalised,PASS,C-8e57a6d9718911d0,,False
+STG-DB24-004,QS-DB24-004,new (RS-PAP2B),,low: '38' -> '';high: '57' -> '',24,normalised,PASS,C-8e57a6d9718911d0,,True
+STG-DB24-005,QS-DB24-005,new (RS-PAP2B),,"quantity: 'Correctable overlay attributed to fab-side feedback control (APC) and in-line feedforwards' -> 'Correctable (low-frequency) overlay improvement attributed mainly to overlay feedback control (APC), in-line feedforwards (reticle- and lens-heating control) and improved alignment / image-align sensors';quote: staged quote (46 words) -> new quote (22 words; in the claims file)",22,normalised,PASS,C-8e57a6d9718911d0,,True
+STG-DB24-006,QS-DB24-006,new (RS-PAP2B),,"quantity: 'High-frequency overlay residual requires vendor hardware and grid calibration' -> 'Reduction of the high-frequency overlay residual needs scanner hardware improvements combined with system metrology, especially spatial high-frequency grid calibrations';quote: staged quote (35 words) -> new quote (24 words; in the claims file)",24,normalised,PASS,C-8e57a6d9718911d0,,True
+STG-DB24-007,QS-DB24-007,new (RS-PAP2B),,page_or_figure: 'p.5 (129530S-5) Fig. 4' -> 'p.4 (129530S-4) Fig. 4',19,exact,PASS,C-8e57a6d9718911d0,,False
+,RLB-002-l1,supersedes (capture reference only),RLB-002,,15,not found,PASS,,C-ff47c72e4c124c19,False
+,RLB-003-l1,supersedes (capture reference only),RLB-003,,20,not found,"FAIL (evkit text); PASS on pdftotext, whitespace collapsed",,C-ff47c72e4c124c19,False

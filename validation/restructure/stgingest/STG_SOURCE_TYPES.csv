@@ -1,0 +1,96 @@
+source_type,rows,mapped_to,status
+LinkedIn profile,2,(no fitting label: for main),UNMAPPED
+OEM conference slides,4,OEM presentation,mapped
+OEM presentation,3,OEM presentation,existing label
+OEM presentation (SEC exhibit),2,OEM presentation,mapped
+OEM press release,3,OEM press release,existing label
+OEM web page,6,OEM web page,existing label
+aggregator (citing 20-F),2,aggregator article,mapped
+analyst newsletter (free portion),38,analyst newsletter (public part),mapped
+analyst press release,1,analyst press release,existing label
+analyst product page,1,analyst newsletter (public part),mapped
+analyst report,2,analyst report,existing label
+analyst report (abstract),1,analyst report,mapped
+analyst report (relay),1,broker report (relay),mapped
+analyst report (summary),1,analyst report,mapped
+blog (pseudonymous industry engineer),5,blog / expert essay,mapped
+company IR reply,2,company Q&A (exchange platform),mapped
+company IR reply (relay),1,news relay of the firm's investor-platform answer,mapped
+company database,1,(no fitting label: for main),UNMAPPED
+company filing,2,company filing,existing label
+company web page (recruitment),1,job posting,mapped
+conference presentation (OEM),1,OEM presentation,mapped
+conference slides,3,company presentation,mapped
+conference talk page,1,(no fitting label: for main),UNMAPPED
+dataset documentation (relay),2,research organisation methodology,mapped
+derivation,26,derivation,existing label
+earnings call transcript,1,earnings call transcript,existing label
+exchange inquiry reply,3,exchange inquiry reply,existing label
+expert blog,7,blog / expert essay,mapped
+government answer to parliamentary questions,2,parliamentary answer,mapped
+government document,1,government document,existing label
+government press release,2,government press release,existing label
+government procurement notice,3,tender,mapped
+government procurement notice (mirror),1,tender,mapped
+government report,6,government report,existing label
+government tender platform (award notice),8,tender award record,mapped
+government tender platform (tender attachment),8,tender,mapped
+interview transcript,1,interview transcript,existing label
+investor Q&A (question text),1,company Q&A (exchange platform),mapped
+investor presentation,6,IR presentation,mapped
+investor presentation (OEM),2,OEM presentation,mapped
+investor question on company IR platform,1,company Q&A (exchange platform),mapped
+job posting,2,job posting,existing label
+job posting (OEM),3,job posting,mapped
+job posting (aggregator),3,job posting,mapped
+job posting (company careers site),1,job posting,mapped
+job posting (repost),1,job posting,mapped
+law-firm commentary,1,law-firm note,mapped
+legislative record,3,legislative record,existing label
+news,54,news,existing label
+news (analyst site relay),1,news relaying an analyst,mapped
+news (customs data),1,news (customs statistics relayed),mapped
+news (expert opinion),1,news,mapped
+news (institutional),1,news,mapped
+news (interview),1,news (interview),existing label
+"news (newsletter, quoting event)",1,news,mapped
+news (regional),1,news,mapped
+news (relay of The Information),1,news (relay),mapped
+news (relay of analyst estimate),1,news relaying a broker estimate,mapped
+news (relay of earnings call),5,news (relays company call),mapped
+news (relay),17,news (relay),existing label
+news (relaying analyst),2,news relaying an analyst,mapped
+news (retranslated transcript),1,news (machine-translated),mapped
+news (single unnamed source),1,news (unnamed sources),mapped
+news (unnamed experts),1,news (unnamed sources),mapped
+news (wire),2,news (wire),existing label
+"news (wire, syndicated)",1,news (wire),mapped
+official statistics (customs),494,official statistics (customs),existing label
+official web page,1,official web page,existing label
+patent,30,patent,existing label
+patent (mirror site),1,patent,mapped
+peer-reviewed conference paper (SPIE),59,peer-reviewed conference paper (SPIE),existing label
+peer-reviewed conference paper (SPIE) (abstract),1,"peer-reviewed conference paper (SPIE), abstract",mapped
+"peer-reviewed conference paper (SPIE), OEM-authored",4,conference paper (vendor),mapped
+peer-reviewed journal article,8,journal article,mapped
+peer-reviewed journal article (abstract),1,"peer-reviewed journal article, abstract",mapped
+podcast/interview transcript,2,interview transcript,mapped
+prospectus,19,prospectus,existing label
+regulation,4,regulation,existing label
+research dataset (synthetic testbed),2,dataset,mapped
+secondary (tracker),3,tracker report,mapped
+self-written CV,1,(no fitting label: for main),UNMAPPED
+tariff database (commercial),1,(no fitting label: for main),UNMAPPED
+thesis,1,thesis,existing label
+"thesis (university, written at ASML)",2,thesis,mapped
+thesis (with company data),22,thesis,mapped
+thesis abstract,1,thesis,mapped
+think tank commentary (relay),1,think-tank commentary,mapped
+think tank report,6,think tank report,existing label
+think-tank report,32,think-tank report,existing label
+trade press,14,trade press,existing label
+trade press (relay of DigiTimes),1,trade press relay,mapped
+university facility web page,1,(no fitting label: for main),UNMAPPED
+university lab wiki,1,(no fitting label: for main),UNMAPPED
+vendor web page,4,company web page,mapped
+web article (unsourced),2,news (unsourced gloss),mapped

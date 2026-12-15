@@ -1,0 +1,18 @@
+# executive case: the executive ignores the law (zero by construction)
+id: match_exec_ignore
+kind: policy
+label: 'the executive ignores the law: no US rule, no allied filing (zero by construction)'
+status: example
+sources:
+- D261
+- D263
+- D-HC-54
+field_sources:
+  hits.china: D261
+base: match_s4281
+hits:
+  china:
+    US: 0
+    cert_scenario: C-none
+note: 'Migrated from configs/toy.yaml phase6.allied[''M-execignore''] (lane A1, D-RS-A1-01). executive case: the executive ignores the
+  law (zero by construction).'

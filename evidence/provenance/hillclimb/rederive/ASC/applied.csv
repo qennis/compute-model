@@ -1,0 +1,5 @@
+param_id,before,after,status,why
+nonfab.stockpile.end_yr,2025.9|2026.5|2027.5,2025.9|2026.5|2027.5,applied,narrow
+nonfab.stockpile.share,0|0.1|0.5,0|0.1|0.5,applied,re-base
+conv.chip_growth_q,0.01|0.1|0.2,0.01|0.1|0.2,applied,keep
+model.curve_ai,,,not applied: no such parameter,

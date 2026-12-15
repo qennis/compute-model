@@ -1,0 +1,49 @@
+state,group,key,unit,p05,p25,p50,p75,p95,n,share_draws_bind_by_2030Q4
+headline,litho,service_loss_1yr_after_cut,share of the unserviced Western AI-subfleet output,0.104207,0.164682,0.221381,0.285572,0.384621,10000,
+headline,litho,service_loss_2yr_after_cut,share of the unserviced Western AI-subfleet output,0.127393,0.194827,0.25473,0.320718,0.417145,10000,
+headline,litho,service_loss_end2030,share of the unserviced Western AI-subfleet output,0.134881,0.203694,0.265122,0.331175,0.427335,10000,
+headline,litho,tools_up_share_end2030,share of Western tools installed,0.507143,0.696966,0.829695,0.951497,1,10000,
+headline,litho,spares_bind_step,model step (0 = 2027Q1); inf: not by 2030Q4,4,5,6,8,13,10000,0.9549
+headline,litho,tools_up_share_trough_to_2030,share of Western tools installed,0.360923,0.517804,0.627817,0.746513,0.972559,10000,
+headline,etch,service_loss_1yr_after_cut,share of the unserviced Western AI-subfleet output,0.00152068,0.00446911,0.00818272,0.0139474,0.0257862,10000,
+headline,etch,service_loss_2yr_after_cut,share of the unserviced Western AI-subfleet output,0.00274678,0.00775507,0.0141719,0.0241181,0.0449034,10000,
+headline,etch,service_loss_end2030,share of the unserviced Western AI-subfleet output,0.00365714,0.0102428,0.0184226,0.0312719,0.0584671,10000,
+headline,etch,tools_up_share_end2030,share of Western tools installed,0.855757,1,1,1,1,10000,
+headline,etch,spares_bind_step,model step (0 = 2027Q1); inf: not by 2030Q4,5,11,inf,inf,inf,10000,0.3036
+headline,etch,tools_up_share_trough_to_2030,share of Western tools installed,0.718898,0.951815,1,1,1,10000,
+fade_all,litho,service_loss_1yr_after_cut,share of the unserviced Western AI-subfleet output,0.0349414,0.0562369,0.0748347,0.0968384,0.134756,10000,
+fade_all,litho,service_loss_2yr_after_cut,share of the unserviced Western AI-subfleet output,0.0522161,0.0826079,0.109906,0.143538,0.199066,10000,
+fade_all,litho,service_loss_end2030,share of the unserviced Western AI-subfleet output,0.0636403,0.10035,0.133864,0.175065,0.243806,10000,
+fade_all,litho,tools_up_share_end2030,share of Western tools installed,0.507727,0.698366,0.831945,0.954409,1,10000,
+fade_all,litho,spares_bind_step,model step (0 = 2027Q1); inf: not by 2030Q4,4,5,7,8,15,10000,0.9507
+fade_all,litho,tools_up_share_trough_to_2030,share of Western tools installed,0.361239,0.519137,0.629991,0.750776,0.985646,10000,
+fade_all,etch,service_loss_1yr_after_cut,share of the unserviced Western AI-subfleet output,0.00152068,0.00446911,0.00818272,0.0139474,0.0257862,10000,
+fade_all,etch,service_loss_2yr_after_cut,share of the unserviced Western AI-subfleet output,0.00274678,0.00775507,0.0141719,0.0241181,0.0449034,10000,
+fade_all,etch,service_loss_end2030,share of the unserviced Western AI-subfleet output,0.00365714,0.0102428,0.0184226,0.0312719,0.0584671,10000,
+fade_all,etch,tools_up_share_end2030,share of Western tools installed,0.835557,1,1,1,1,10000,
+fade_all,etch,spares_bind_step,model step (0 = 2027Q1); inf: not by 2030Q4,5,10,inf,inf,inf,10000,0.3278
+fade_all,etch,tools_up_share_trough_to_2030,share of Western tools installed,0.708138,0.93346,1,1,1,10000,
+fade_none,litho,service_loss_1yr_after_cut,share of the unserviced Western AI-subfleet output,0.114551,0.178806,0.235578,0.300119,0.398092,10000,
+fade_none,litho,service_loss_2yr_after_cut,share of the unserviced Western AI-subfleet output,0.135322,0.204794,0.265444,0.331581,0.427885,10000,
+fade_none,litho,service_loss_end2030,share of the unserviced Western AI-subfleet output,0.138456,0.210789,0.272779,0.339998,0.434187,10000,
+fade_none,litho,tools_up_share_end2030,share of Western tools installed,0.507065,0.696849,0.829559,0.95125,1,10000,
+fade_none,litho,spares_bind_step,model step (0 = 2027Q1); inf: not by 2030Q4,4,5,6,8,13,10000,0.9555
+fade_none,litho,tools_up_share_trough_to_2030,share of Western tools installed,0.360923,0.517737,0.627613,0.746012,0.970313,10000,
+fade_none,etch,service_loss_1yr_after_cut,share of the unserviced Western AI-subfleet output,0.00152068,0.00446911,0.00818272,0.0139474,0.0257862,10000,
+fade_none,etch,service_loss_2yr_after_cut,share of the unserviced Western AI-subfleet output,0.00274678,0.00775507,0.0141719,0.0241181,0.0449034,10000,
+fade_none,etch,service_loss_end2030,share of the unserviced Western AI-subfleet output,0.00365714,0.0102428,0.0184226,0.0312719,0.0584671,10000,
+fade_none,etch,tools_up_share_end2030,share of Western tools installed,0.859332,1,1,1,1,10000,
+fade_none,etch,spares_bind_step,model step (0 = 2027Q1); inf: not by 2030Q4,5,11,inf,inf,inf,10000,0.2974
+fade_none,etch,tools_up_share_trough_to_2030,share of Western tools installed,0.721329,0.955767,1,1,1,10000,
+parts_dry,litho,service_loss_1yr_after_cut,share of the unserviced Western AI-subfleet output,0.104207,0.164682,0.221381,0.285572,0.384621,10000,
+parts_dry,litho,service_loss_2yr_after_cut,share of the unserviced Western AI-subfleet output,0.127393,0.194827,0.25473,0.320718,0.417145,10000,
+parts_dry,litho,service_loss_end2030,share of the unserviced Western AI-subfleet output,0.134881,0.203694,0.265122,0.331175,0.427335,10000,
+parts_dry,litho,tools_up_share_end2030,share of Western tools installed,0.188506,0.358318,0.49257,0.624984,0.806311,10000,
+parts_dry,litho,spares_bind_step,model step (0 = 2027Q1); inf: not by 2030Q4,2,3,5,6,7,10000,0.9998
+parts_dry,litho,tools_up_share_trough_to_2030,share of Western tools installed,0.14028,0.288808,0.409311,0.525823,0.686496,10000,
+parts_dry,etch,service_loss_1yr_after_cut,share of the unserviced Western AI-subfleet output,0.00152068,0.00446911,0.00818272,0.0139474,0.0257862,10000,
+parts_dry,etch,service_loss_2yr_after_cut,share of the unserviced Western AI-subfleet output,0.00274678,0.00775507,0.0141719,0.0241181,0.0449034,10000,
+parts_dry,etch,service_loss_end2030,share of the unserviced Western AI-subfleet output,0.00365714,0.0102428,0.0184226,0.0312719,0.0584671,10000,
+parts_dry,etch,tools_up_share_end2030,share of Western tools installed,0.952149,1,1,1,1,10000,
+parts_dry,etch,spares_bind_step,model step (0 = 2027Q1); inf: not by 2030Q4,5,inf,inf,inf,inf,10000,0.2161
+parts_dry,etch,tools_up_share_trough_to_2030,share of Western tools installed,0.755665,1,1,1,1,10000,

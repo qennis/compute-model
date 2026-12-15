@@ -1,0 +1,23 @@
+{
+ "source_id": "S-51eece86d0",
+ "url": "https://www.ecfr.gov/current/title-15/section-734.3",
+ "url_normalized": "https://www.ecfr.gov/current/title-15/section-734.3",
+ "retrieved_at": "2026-10-22T15:51:43Z",
+ "method": "requests GET (identity encoding) + warcio",
+ "http_status": 200,
+ "final_url": "https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-734/section-734.3",
+ "redirects": [
+  "https://www.ecfr.gov/current/title-15/section-734.3"
+ ],
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 104026,
+ "sha256": "ae35c25880acd13ba78722602b6b2ae305ba4edbdc42282fc25ad99b37c6019a",
+ "payload": "raw/sources/S-51eece86d0/payload.html",
+ "warc": "raw/sources/S-51eece86d0/capture.warc.gz",
+ "access_status": "ok",
+ "error": "",
+ "wayback_url": "",
+ "wayback_timestamp": "",
+ "wayback_status": "",
+ "wayback_lookup": "failed: JSONDecodeError"
+}

@@ -1,0 +1,261 @@
+# WF corpus pull (west firms): identifiers and IR source configuration. Written 2026-10-26.
+#
+# Discipline (from OpticalTransceivers/transcripts_sources.yaml): every id and URL here is CONFIGURATION, established once from
+# an official list or the firm's own domain, and never constructed from a pattern at run time. A firm/class with no entry gets a
+# found=0 coverage row with the reason, not a guessed URL.
+#
+# cik: from SEC's company_tickers.json (2026-10-26), verified at run time by the submissions API's entity name.
+# edinet: from EDINET's own code list (Edinetcode.zip, 2026-10-26), matched on the 4-digit securities code.
+# fye: fiscal year-end month (the code list's 決算日 for Japan; the SEC submissions fiscalYearEnd otherwise).
+# market: which periodic regime applies (us: 10-K/10-Q; fpi: 20-F/6-K; jp: 有報/四半期/半期; eu, kr, hk, tw, au, ca).
+# calls: whether the firm holds quarterly results calls (q), half-year briefings (h), or none we know of.
+
+firms:
+  asml:        {cik: 937966,  market: fpi, fye: 12, calls: q}
+  amat:        {cik: 6951,    market: us,  fye: 10, calls: q}
+  lam:         {cik: 707549,  market: us,  fye: 6,  calls: q}
+  kla:         {cik: 319201,  market: us,  fye: 6,  calls: q}
+  tel:         {edinet: E02652, market: jp, fye: 3, calls: q}
+  screen:      {edinet: E02288, market: jp, fye: 3, calls: q}
+  kokusai:     {edinet: E37488, market: jp, fye: 3, calls: q, listed: "2023-10-25"}
+  canon:       {edinet: E02274, cik: 16988, market: jp, fye: 12, calls: q, note: "SEC 20-F/6-K until the 15F of 2024-03-07"}
+  nikon:       {edinet: E02271, market: jp, fye: 3, calls: q}
+  hitachi_ht:  {edinet: E01737, market: jp, fye: 3, calls: q, note: "Hitachi Ltd's filings (Hitachi High-Tech is a segment/subsidiary)"}
+  asmi:        {market: eu, fye: 12, calls: q}
+  ulvac:       {edinet: E01589, market: jp, fye: 6, calls: h}
+  ebara:       {edinet: E01542, market: jp, fye: 12, calls: q}
+  lasertec:    {edinet: E01991, market: jp, fye: 6, calls: q}
+  gigaphoton:  {edinet: E01532, market: jp, fye: 3, calls: q, note: "Komatsu's filings (Gigaphoton is a subsidiary)"}
+  onto:        {cik: 704532,  market: us,  fye: 12, calls: q}
+  nova:        {cik: 1109345, market: fpi, fye: 12, calls: q}
+  camtek:      {cik: 1109138, market: fpi, fye: 12, calls: q}
+  advantest:   {edinet: E01950, market: jp, fye: 3, calls: q}
+  teradyne:    {cik: 97210,   market: us,  fye: 12, calls: q}
+  disco:       {edinet: E01506, market: jp, fye: 3, calls: q}
+  accretech:   {edinet: E02289, market: jp, fye: 3, calls: q}
+  besi:        {market: eu, fye: 12, calls: q}
+  asmpt:       {market: hk, fye: 12, calls: h}
+  hanmi:       {market: kr, fye: 12, calls: none}
+  mks:         {cik: 1049502, market: us,  fye: 12, calls: q}
+  aeis:        {cik: 927003,  market: us,  fye: 12, calls: q}
+  ucti:        {cik: 1275014, market: us,  fye: 12, calls: q}
+  ichor:       {cik: 1652535, market: us,  fye: 12, calls: q}
+  entegris:    {cik: 1101302, market: us,  fye: 12, calls: q}
+  coherent:    {cik: 820318,  market: us,  fye: 6,  calls: q}
+  tokai_carbon: {edinet: E01162, market: jp, fye: 12, calls: q}
+  ferrotec:    {edinet: E02024, market: jp, fye: 3, calls: h}
+  shinetsu:    {edinet: E00776, market: jp, fye: 3, calls: q}
+  sumco:       {edinet: E02103, market: jp, fye: 12, calls: q}
+  nvidia:      {cik: 1045810, market: us,  fye: 1,  calls: q}
+  amd:         {cik: 2488,    market: us,  fye: 12, calls: q}
+  tsmc:        {cik: 1046179, market: fpi, fye: 12, calls: q}
+  skhynix:     {cik: 2120882, market: kr, fye: 12, calls: q, note: "SEC registrant from 2026 (ADR listing): F-1/424B4/6-K"}
+  samsung:     {market: kr, fye: 12, calls: q}
+  micron:      {cik: 723125,  market: us,  fye: 8,  calls: q}
+  mp:          {cik: 1801368, market: us,  fye: 12, calls: q, listed: "2020-11-17"}
+  lynas:       {market: au, fye: 6, calls: q}
+  neo:         {market: ca, fye: 12, calls: q, note: "acquired / delisted 2025? verify"}
+  proterial:   {edinet: E01244, market: jp, fye: 3, calls: none, note: "Hitachi Metals until 2023-01; unlisted since 2023"}
+  tdk:         {edinet: E01780, market: jp, fye: 3, calls: q}
+  navitas:     {cik: 1821769, market: us,  fye: 12, calls: q, listed: "2021-10-20"}
+  infineon:    {market: eu, fye: 9, calls: q}
+  vertiv:      {cik: 1674101, market: us,  fye: 12, calls: q, listed: "2020-02-07"}
+  eaton:       {cik: 1551182, market: us,  fye: 12, calls: q}
+  schneider:   {market: eu, fye: 12, calls: h}
+  gev:         {cik: 1996810, market: us,  fye: 12, calls: q, listed: "2024-04-02"}
+  hubbell:     {cik: 48898,   market: us,  fye: 12, calls: q}
+  murata:      {edinet: E01914, market: jp, fye: 3, calls: q}
+
+# Hyperscalers and AI-cloud firms (added 2026-10-26 night, block WP, for the West growth rows: capex, data-centre capacity,
+# server depreciation lives). Not in configs/corpus_firms.yaml; pipeline.corpus.west.ordered_firms reads them from here.
+# cik: SEC company_tickers.json, 2026-10-26 (MSFT, GOOGL, AMZN, META, ORCL, CRWV). EDGAR only (10-K/10-Q, 8-K 2.02 exhibits).
+extra_firms:
+  - {id: microsoft, name: Microsoft, tickers: ["MSFT"], tier: 3, cik: 789019,  market: us, fye: 6,  calls: q}
+  - {id: alphabet,  name: Alphabet,  tickers: ["GOOGL"], tier: 3, cik: 1652044, market: us, fye: 12, calls: q}
+  - {id: amazon,    name: Amazon,    tickers: ["AMZN"], tier: 3, cik: 1018724, market: us, fye: 12, calls: q}
+  - {id: meta,      name: Meta Platforms, tickers: ["META"], tier: 3, cik: 1326801, market: us, fye: 12, calls: q}
+  - {id: oracle,    name: Oracle,    tickers: ["ORCL"], tier: 3, cik: 1341439, market: us, fye: 5,  calls: q}
+  - {id: coreweave, name: CoreWeave, tickers: ["CRWV"], tier: 3, cik: 1769628, market: us, fye: 12, calls: q, listed: "2025-03-28"}
+
+tier1_order: [asml, amat, lam, kla, tel, disco, accretech, advantest, nova, camtek, onto, screen, kokusai, canon, nikon, asmi,
+              besi, asmpt, hanmi, mks, aeis, ucti, ichor, entegris, tokai_carbon, ferrotec, shinetsu, nvidia, tsmc, skhynix,
+              samsung, micron, mp, lynas, neo, navitas, infineon, vertiv, eaton]
+
+# IR sources, established 2026-10-26 from each firm's own domain (probed once by hand; pipeline/corpus/west_ir.py documents the
+# keys). A firm without an entry, or a class its entry cannot reach, gets a found=0 coverage row whose reason is in `gaps:`.
+ir:
+  asmi:
+    pages:
+      - {url: "https://www.asm.com/investors/results-center", follow: ["/downloads/"]}
+      - {url: "https://www.asm.com/investors", follow: ["/downloads/"]}
+    class_rules: [["interim[_-]report|statutory[_-]interim", "interim_report"], ["annual[_-]report", "annual_report"],
+                  ["quarterly[_-]report|reports?-(q\\d|first|second|third|fourth)|results", "earnings_release"],
+                  ["investor[_-]presentation|presentation", "earnings_slides"], ["investor[_-]day", "investor_day"]]
+    undated_ok: false
+  besi:
+    pages:
+      - {url: "https://www.besi.com/investor-relations/press-releases/", subpages: "/press-releases/20(19|2\\d)/(page/\\d+/)?$",
+         include: "/details/.*(results|announces-q\\d)", subpage_depth: 2}
+      - {url: "https://www.besi.com/investor-relations/financial-reports-and-publications/financial-reports/"}
+      - {url: "https://www.besi.com/investor-relations/financial-reports-and-publications/webcast-presentations/"}
+      - {url: "https://www.besi.com/investor-relations/financial-reports-and-publications/presentations/"}
+    exclude_more: "conference-call-and-webcast|share-repurchase"
+    class_rules: [["half[_-]year", "interim_report"], ["annual[_-]report", "annual_report"], ["webinar|presentation", "earnings_slides"],
+                  ["results", "earnings_release"]]
+  asmpt:
+    pages: [{url: "https://www.asmpt.com/en/investor-relations/financial-information/"}]
+    class_rules: [["_00522ar|annual[_-]report", "annual_report"], ["_00522ir|interim[_-]report", "interim_report"],
+                  ["presentation|slides", "earnings_slides"], ["results?[_-]announcement|_ann\\.pdf|announcement|press[_-]release", "earnings_release"]]
+    exclude_more: "/c_00522|/c0522|_cn_|_1999\\.pdf"
+  infineon:
+    pages:
+      - {url: "https://www.infineon.com/about/investor/reports-presentations/annual-reports", raw_urls: true}
+    exclude_more: "jahresabschluss|einzelabschluss|financial-data|remuneration|bekanntmachung|stimmrecht|-de\\.pdf"
+    class_rules: [["annual-report", "annual_report"], ["quarterly-report", "quarterly_report"]]
+  samsung:
+    pages:
+      - {url: "https://www.samsung.com/global/ir/financial-information/earnings-release/"}
+      - {url: "https://www.samsung.com/global/ir/reports-disclosures/business-report/"}
+      - {url: "https://www.samsung.com/global/ir/financial-information/audited-financial-statements/",
+         include: "_all[_a-z]*\\.pdf"}
+    class_rules: [["conference", "earnings_slides"], ["earnings_release", "earnings_release"], ["half_year", "interim_report"],
+                  ["interim|quarter0", "quarterly_report"], ["business_report", "annual_report"], ["_all", "quarterly_report"]]
+  lynas:
+    pages:
+      - {url: "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=LYC&timeframe=Y&year=2026"}
+      - {url: "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=LYC&timeframe=Y&year=2025"}
+      - {url: "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=LYC&timeframe=Y&year=2024"}
+      - {url: "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=LYC&timeframe=Y&year=2023"}
+      - {url: "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=LYC&timeframe=Y&year=2022"}
+      - {url: "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=LYC&timeframe=Y&year=2021"}
+      - {url: "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=LYC&timeframe=Y&year=2020"}
+      - {url: "https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=LYC&timeframe=Y&year=2019"}
+    include: "displayAnnouncement"
+    exclude_more: "substantial|director|appendix 3|cleansing|proposed issue|application for quotation|change of|becoming|ceasing|trading halt|reinstatement|letter to shareholders|voting|chair|constitution|notification"
+    resolve: 'name="pdfURL" value="([^"]+)"'
+    include_classes: [annual_report, interim_report, quarterly_report, earnings_slides, earnings_release, investor_day, call_transcript, qa_summary]
+    class_rules: [["quarterly activities|quarterly report", "quarterly_report"], ["half year|appendix 4d|4d and", "interim_report"],
+                  ["annual report|appendix 4e|4e and", "annual_report"], ["investor day|capital markets", "investor_day"],
+                  ["presentation|briefing", "earnings_slides"]]
+    undated_ok: true
+    note: "lynasrareearths.com answers 403 to the project's User-Agent; ASX announcements used (ASX shows a terms page naming the PDF URL)"
+  neo:
+    pages: [{url: "https://www.neomaterials.com/investors/", subpages: "/investors/\\d+/$", subpage_depth: 3}]
+    class_rules: [["transcript", "call_transcript"], ["mda|md&a|management.s discussion", "quarterly_report"],
+                  ["annual[_-]information[_-]form|\\baif\\b", "annual_report"], ["-fs[-_.]|financial statements|ye-fs", "quarterly_report"],
+                  ["presentation", "earnings_slides"]]
+  tsmc:
+    pages:
+      - {url: "https://investor.tsmc.com/english/quarterly-results/2024/q4", subpages: "/english/quarterly-results/20(19|2\\d)/q[1-4]$",
+         subpage_depth: 2, max_subpages: 40}
+      - {url: "https://investor.tsmc.com/english/annual-reports"}
+    exclude_more: "NYSE_Section_303A"
+    class_rules: [["transcript", "call_transcript"], ["managementreport|management report", "quarterly_report"],
+                  ["fs_audited|fs_reviewed|financial statements", "quarterly_report"], ["presentation", "earnings_slides"],
+                  ["earningsrelease|earnings release", "earnings_release"], ["annual report|annual_report|ar\\d{2}", "annual_report"]]
+  tel:
+    pages:
+      - {url: "https://www.tel.com/ir/library/report/"}
+      - {url: "https://www.tel.com/ir/library/ar/"}
+    exclude_more: "fy(4\\d|5[0-5])q|takenaka|/fy56q[123]"
+    undated_ok: false
+    class_rules: [["transcript", "call_transcript"], ["_qa_|q&a", "qa_summary"], ["tanshin", "tanshin"], ["presentation", "earnings_slides"]]
+  disco:
+    pages:
+      - {url: "https://www.disco.co.jp/eg/ir/library/fr.html", include: "/ir/library/doc/fr/.*\\.pdf"}
+      - {url: "https://www.disco.co.jp/eg/ir/library/ar.html", include: "/ir/library/doc/.*\\.pdf"}
+      - {url: "https://www.disco.co.jp/eg/ir/", include: "/ir/library/doc/.*\\.pdf"}
+    class_rules: [["/doc/fr/", "tanshin"], ["/doc/film/", "earnings_slides"], ["/doc/dar/|corporate report", "annual_report"]]
+  accretech:
+    pages:
+      - {url: "https://www.accretech.com/en/ir/library/presentation.html"}
+      - {url: "https://www.accretech.com/en/ir/library/financial_summary.html"}
+      - {url: "https://www.accretech.com/en/ir/library/securities.html"}
+      - {url: "https://www.accretech.com/en/ir/library/integrated_report.html"}
+      - {url: "https://www.accretech.com/en/ir/"}
+    class_rules: [["with notes|BR_[^/]*_E_2\\.pdf", "call_remarks"], ["/BR_|presentation", "earnings_slides"], ["/FS_|financial (statement|report)", "tanshin"],
+                  ["/SR\\d|/sr\\d|securities report", "annual_report"], ["integratedreport|integrated report", "annual_report"]]
+  advantest:
+    pages:
+      - {url: "https://www.advantest.com/en/investors/ir-library/result/"}
+      - {url: "https://www.advantest.com/en/investors/ir-library/briefing/"}
+      - {url: "https://www.advantest.com/en/investors/ir-library/annual/"}
+      - {url: "https://www.advantest.com/en/investors/ir-library/report/"}
+    fy_label_offset: 1   # Advantest labels a fiscal year by its START year (FY2025 = April 2025 to March 2026)
+    date_rules: [["_(\\d{2})(\\d{2})(\\d{2})_(?:slide|note|qa)", "20{0}-{1}-{2}"]]
+    class_rules: [["_note\\.pdf|slides and notes", "call_remarks"], ["_qa\\.pdf|q&a", "qa_summary"]]
+  screen:
+    pages:
+      - {url: "https://www.screen.co.jp/en/ir/library", follow: ["/download_file/"], subpages: "/en/ir/library/20(19|2\\d)$"}
+      - {url: "https://www.screen.co.jp/en/ir/annual", follow: ["/download_file/"]}
+    class_rules: [["presentation_note|with notes", "call_remarks"], ["ir day", "investor_day"], ["faq|q&a", "qa_summary"],
+                  ["financial report|financial results", "tanshin"]]
+  kokusai:
+    pages: [{url: "https://www.kokusai-electric.com/en/ir/", include: "eir-parts\\.net/doc/.*\\.pdf"}]
+    class_rules: [["q&a", "qa_summary"], ["presentation text", "call_transcript"]]
+    note: "the IR library is drawn by the eir-parts script (JS); only the IR top page's latest items are reachable as links"
+  canon:
+    pages:
+      - {url: "https://global.canon/en/ir/library/results.html"}
+      - {url: "https://global.canon/en/ir/library/report.html"}
+      - {url: "https://global.canon/en/ir/strategies/"}
+    class_rules: [["q&a|qa", "qa_summary"], ["-note\\.pdf|with notes|speaker", "call_remarks"], ["conf\\d|presentation", "earnings_slides"], ["rslt\\d.*-s\\.pdf|supplement", "earnings_release"],
+                  ["rslt", "earnings_release"], ["strateg", "investor_day"]]
+  nikon:
+    lang: ja
+    pages:
+      - {url: "https://www.jp.nikon.com/company/ir/ir_library/result/"}
+      - {url: "https://www.jp.nikon.com/company/ir/ir_library/sr/"}
+    class_rules: [["質疑|/qa/", "qa_summary"], ["_script|ノート付き", "call_remarks"], ["短信|qf_c", "tanshin"], ["qf_d|関係データ", "earnings_release"],
+                  ["説明会|決算報告|参考資料|first_|second_|third_|_all", "earnings_slides"], ["有価証券報告書|fr_j", "annual_report"]]
+    period_rules: [["/(\\d{2})_([1-4])qf_", "20{0}Q{1}"], ["/qa/(20\\d{2})_([1-4])q/", "{0}Q{1}"], ["/(\\d{2})first", "20{0}Q1"],
+                   ["/(\\d{2})second", "20{0}Q2"], ["/(\\d{2})third", "20{0}Q3"], ["/(\\d{2})_all", "20{0}Q4"], ["/sr/pdf/(\\d{2})fr", "FY20{0}"]]
+  tokai_carbon:
+    xj: AS04435
+    xj_lang: mixed
+    include_classes: [annual_report, interim_report, quarterly_report, tanshin, earnings_slides, earnings_release, investor_day, call_transcript, qa_summary]
+  ferrotec:
+    pages:
+      - {url: "https://www.ferrotec.co.jp/en/ir/ir_company_info_session.php"}
+      - {url: "https://www.ferrotec.co.jp/en/ir/ir_settlement.php", include: "data_file\\.php.*\\.pdf",
+         js_includes: "//ircms\\.irstreet\\.com/contents/export\\.php\\?template=\\d+&brand=\\d+&charset=\\d+&url="}
+      - {url: "https://www.ferrotec.co.jp/en/ir/"}
+    exclude_more: "catalog|kumamoto|earthquake"
+    class_rules: [["consolidated financial results|決算短信", "tanshin"], ["q&a|questions", "qa_summary"]]
+  shinetsu:
+    pages:
+      - {url: "https://www.shinetsu.co.jp/en/ir/ir-data/ir-briefing/"}
+      - {url: "https://www.shinetsu.co.jp/en/ir/ir-data/ir-annual/"}
+      - {url: "https://www.shinetsu.co.jp/en/ir/"}
+    class_rules: [["summary of telephone conference|_summary_", "qa_summary"], ["_con_e|financial data", "tanshin"], ["annual report", "annual_report"]]
+
+  # Q4 Inc. IR sites (event feed on the issuer's own host; Crawl-delay honoured). Only call texts, slides and investor-day
+  # material are taken from the feed: press releases come from EDGAR 8-K exhibits already.
+  micron:
+    q4: "https://investors.micron.com/financials/quarterly-results/default.aspx"
+    include_classes: [call_transcript, qa_summary, earnings_slides, investor_day]
+  nvidia:
+    q4: "https://investor.nvidia.com/events-and-presentations/events-and-presentations/default.aspx"
+    include_classes: [call_transcript, qa_summary, earnings_slides, investor_day]
+  entegris:
+    q4: "https://investor.entegris.com/overview/default.aspx"
+    include_classes: [call_transcript, qa_summary, earnings_slides, investor_day]
+  mp:
+    q4: "https://investors.mpmaterials.com/overview/default.aspx"
+    include_classes: [call_transcript, qa_summary, earnings_slides, investor_day]
+  vertiv:
+    q4: "https://investors.vertiv.com/overview/default.aspx"
+    include_classes: [call_transcript, qa_summary, earnings_slides, investor_day]
+
+# Classes a firm's IR source cannot reach (or no source exists), with the reason; the coverage writer uses these for found=0 rows.
+gaps:
+  asml: {ir: "investor.asml.com answers 403 to plain requests; UB (2026-10-26) took the quarterly-results page (2021 on: transcripts from 2023, prepared remarks, video transcripts, decks) and annual / statutory interim reports through evkit's unblock tier; quarters before 2021 are not listed on the IR site (EDGAR 6-K only)"}
+  skhynix: {ir: "UB (2026-10-26): results decks and press releases from the IR app's board API (homeapi.skhynix.com), periodic reports from DART under Quinn's robots.txt override; SK hynix publishes no call transcript (call audio only, out of scope)"}
+  hanmi: {ir: "hanmisemi.com (fetched through the unblock tier by UB) carries no results documents; periodic reports from DART under Quinn's robots.txt override (UB); no results calls"}
+  infineon: {quarterly: "Infineon stopped quarterly statements after FY2016 (Q1/Q3 are results releases and decks only); half-year reports, releases, decks and call statements pulled by UB from the rendered results list"}
+  kokusai: {ir: "IR library data file on ssl4.eir-parts.net (robots-disallowed) fetched by UB under Quinn's override: presentation and Q&A texts, briefing decks and tanshin since listing (2023-10)"}
+  tokai_carbon: {ir: "IR documents on contents.xj-storage.jp (robots-disallowed) fetched by UB under Quinn's override (239 files); no free call transcript or Q&A located"}
+  besi: {ir: "besi.com /fileadmin PDFs (robots-disallowed) fetched by UB under Quinn's override (annual / half-year reports, webinar decks); no free call transcript located"}
+  disco: {ir: "results decks (with and without notes) from the rendered presentation list (UB); Logmi write-ups only for two FY2019 briefings; no transcript or Q&A otherwise"}
+  schneider: {ir: "results files (releases, decks, transcripts, accounts) from the financial-results page state (UB); 2026 items not yet in the page state"}
+  lynas: {ir: "lynasrareearths.com answers 403; ASX announcements used"}

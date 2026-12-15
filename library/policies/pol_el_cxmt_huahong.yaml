@@ -1,0 +1,38 @@
+# An interviewee's alternative policy: entity-list CXMT and Hua Hong; sales stop, servicing continues.
+id: pol_el_cxmt_huahong
+kind: policy
+label: "Entity listing of CXMT and Hua Hong: tool sales to them stop, OEM servicing and spare parts continue"
+status: example
+sources: [D-RS-A1-03]
+field_sources:
+  hits.china: D-RS-A1-03
+hits:
+  china:
+    # CXMT is the model's HBM chain (hbm.growth_q: CXMT's HBM wafer starts; curve_hbm g4): every Western tool import of the five HBM
+    # groups stops, on every vendor's lever (tool:<group> covers each vendor's share, china.cut `whole`).
+    tool:hbm_tsv: 1
+    tool:hbm_depo: 1
+    tool:hbm_bond: 1
+    tool:hbm_thin: 1
+    tool:hbm_metro: 1
+    # the logic-chain groups (immersion scanners, tracks, etch): the share of China's imports that goes to CXMT and Hua Hong
+    tool:litho: el.cxmt_huahong.tool_share
+    tool:track: el.cxmt_huahong.tool_share
+    tool:etch: el.cxmt_huahong.tool_share
+    # servicing continues: no lever's OEM service or repair is denied (a tool: key alone would also cut the group's service,
+    # china.simulate `cut(lever, 'tool:<group>', 'service')`); parts are cut only through a lever or part: key, and none is set
+    service:US: 0
+    service:NL: 0
+    service:JP: 0
+    service:KR: 0
+    service:SG: 0
+    sunset: false
+note: >-
+  Lane A1, D-RS-A1-03; first new-policy test of the library. Mapping (grade D, provisional): the listing is a US rule the allies are
+  taken to follow, as the interviewee frames it ("achieves all the goals"); each lever's tool cut bites at the class row
+  scenario.cut_effectiveness.tool (leak_scope class), from scenario.cut_start_q, with no sunset. Known limits: the model has no
+  buyer dimension inside a group, so the logic-chain cut lowers every buyer's imports by the row's share (CXMT's AI lines sit in the
+  AI subfleet, Hua Hong in the rest); the surge (buying ahead between passage and the cut) is on, as for every cut. No takeover trigger (D-RS-INT-03): the
+  interviewee says the listing "achieves all the goals" without triggering a takeover (XLG claims 4, 5, 8), and the engine has no
+  takeover path for it. Report as a range (CHECK_a1): HBM chain only (pol_el_cxmt_huahong_hbm) to this entry's pro rata logic cut,
+  which lowers every buyer's logic-chain imports (AI fabs included) and so is an upper reading of the listing's effect on AI compute.

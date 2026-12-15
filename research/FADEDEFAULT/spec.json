@@ -1,0 +1,158 @@
+{
+"headline": {},
+"continuous": {
+"model": {
+"fade_form": "continuous"
+}
+},
+"headline_explicit": {
+"model": {
+"fade_form": "reach"
+}
+},
+"svc_none": {
+"model": {
+"service_mode": "none"
+}
+},
+"headline_ai_yield_half": {
+"model": {
+"cal_reach_F_ai_yield": "half"
+}
+},
+"state5_coupling_O": {
+"model": {
+"reach_coupling": "O"
+}
+},
+"F_half": {
+"model": {
+"cal_reach_F": "half"
+}
+},
+"O_half": {
+"model": {
+"cal_reach_O": "half"
+}
+},
+"both_none": {
+"model": {
+"cal_reach_F": "none",
+"cal_reach_O": "none"
+}
+},
+"both_all": {
+"model": {
+"cal_reach_F": "all",
+"cal_reach_O": "all"
+}
+},
+"parts_stocked": {
+"model": {
+"parts_supply": "stocked"
+}
+},
+"parts_dry": {
+"model": {
+"parts_supply": "dry"
+}
+},
+"alpha0": {
+"pin": {
+"litho.stage_optics.alpha": 0,
+"litho.gen_spares.alpha": 0,
+"litho.light_src.alpha": 0
+}
+},
+"lambda_0.8": {
+"pin": {
+"svc.scanner_q1.setup.lambda_q": 0.8
+}
+},
+"grid_in_F": {
+"china": {
+"reach": {
+"tier_F": [
+"dose",
+"handling",
+"grid"
+],
+"tier_O": [
+"table",
+"clamp",
+"level",
+"lens_heating_up",
+"reticle",
+"alignment",
+"lens_heating",
+"immersion",
+"immersion_up",
+"lens_ageing",
+"welle",
+"welle_up",
+"matching",
+"matching_up"
+]
+}
+}
+},
+"matching_in_F": {
+"china": {
+"reach": {
+"tier_F": [
+"dose",
+"handling",
+"matching",
+"matching_up"
+],
+"tier_O": [
+"table",
+"clamp",
+"level",
+"lens_heating_up",
+"reticle",
+"alignment",
+"lens_heating",
+"immersion",
+"immersion_up",
+"lens_ageing",
+"welle",
+"welle_up",
+"grid"
+]
+}
+}
+},
+"tiers_219": {
+"china": {
+"reach": {
+"tier_F": [
+"dose",
+"handling",
+"matching",
+"matching_up",
+"grid"
+],
+"tier_O": [
+"table",
+"clamp",
+"level",
+"lens_heating_up",
+"reticle",
+"alignment",
+"lens_heating",
+"immersion",
+"immersion_up",
+"lens_ageing",
+"welle",
+"welle_up"
+]
+}
+}
+},
+"repair_down_0": {
+"pin": {
+"svc.scanner_q1.repair_down": 0
+}
+}
+}

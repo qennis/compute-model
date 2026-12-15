@@ -1,0 +1,20 @@
+evidence_id,classes,own_status,status_in_force,derived,reading_before,fails_before,reading_after,fails_after
+Q7-A-027,shared scale,verified,verified,False,,True,declared unit scale: '84.96' x10000,False
+EVK32-W1-169,number words,corrected,corrected,True,,False,declared unit scale: 'one' (words) x1; 'two' (words) x1,False
+EVK32-Q2-1-018,number words,corrected,corrected,True,,False,declared unit scale: 'one-third' (words) x1,False
+RFUZ-F08,number words,verified,verified,True,,False,declared unit scale: 'a fifth' (words) x1,False
+RMGR-016,number words,verified,verified,False,,True,declared unit scale: 'a fifth' (words) x1,False
+PW-TRF-034,number words,verified,verified,False,,True,declared unit scale: 'three-fourths' (words) x1,False
+PW-YTT-031,number words,verified,verified,False,,True,declared unit scale: 'two-thirds' (words) x1,False
+PW-GATE-013,number words,verified,verified,False,,True,declared unit scale: 'one-third' (words) x1,False
+RT4-022,number words,verified,verified,True,,False,declared unit scale: 'two-thirds' (words) x1,False
+RT5b-023,shared scale,verified,verified,True,,False,"declared unit scale: '1,747' x0.01",False
+RT8-036,shared scale,verified,verified,True,,False,"declared unit scale: '8,541' x1",False
+RT14-039,number words,unverified,unverified,False,,True,declared unit scale: 'three dozen' (words) x1,False
+NFG-021,number words,unverified,unverified,False,,True,declared unit scale: 'one third' (words) x1,False
+USC1-CAPEX-010,number words,unverified,unverified,False,,True,declared unit scale: 'two thirds' (words) x1,False
+USC1-SUPPLY-002-c1,en dash,corrected,corrected,False,,True,"declared unit scale: midpoint of the quoted range '130,000–140,000'; '130,000' x1; '140,000' x1",False
+CONVOUT-BRK-001,en dash,unverified,unverified,False,,True,declared unit scale: midpoint of the quoted range '130万—140万'; '130' x10000; '-140' x10000,False
+CONVOUT-BRK-003,en dash;shared scale,unverified,unverified,False,,True,declared unit scale: midpoint of the quoted range '115–120 万'; '115' x10000; '120' x10000,False
+QS-USS-005,number words,unverified,unverified,False,,True,declared unit scale: 'a fifth' (words) x1,False
+QS-DR-038-l1,number words,unverified,unverified,False,,True,declared unit scale: 'one' (words) x1; 'two' (words) x1,False

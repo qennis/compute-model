@@ -1,0 +1,16 @@
+{
+ "packet_id": "8e6183c209d8f8ef9cfe",
+ "status": "accepted",
+ "grade": "D",
+ "primary": false,
+ "independence_key": "Tianxia Gongchang Research (天下工厂产业研究院), China Semiconductor Equipment Market 2026 report (own synthesis, no source named for the figure)",
+ "mapping_expr": "x / (1 - x)",
+ "mapped_low": 0.1111,
+ "mapped_high": 0.1364,
+ "source_title": "China Semiconductor Equipment Market 2026: Scale, Competition, and Localization Roadmap",
+ "source_date": "2026-05-30",
+ "better_original": "",
+ "notes": "Quote exact (table 11.4, 2025 Actual coater-developer ~10%-12%); elided text is the other table rows. Same report gives coater-developer ~10% in section 4.3 and defines penetration as domestic revenue / total China demand (value basis). Mapping s/(1-s) as for the Bernstein packet: 0.111-0.136. Grade D: part 11 of a 180-report generic industry series by a factory-database site; figures 'synthesized' from a long list of sources with none named for this number, and the report is internally inconsistent elsewhere (etch 30-35% in the table vs 25% in the conclusions; CMP 28-35% vs 20%; overall penetration ~10-12% while every major category is higher; Bernstein's overall 21%). Its 10-12% for tracks is roughly double Bernstein's 6% (packet 01db65a720e0bb6686d9). Year 2025, not the model start.",
+ "packet_sha": "8e6183c209d8f8ef9cfe",
+ "matched_independent_copy": false
+}

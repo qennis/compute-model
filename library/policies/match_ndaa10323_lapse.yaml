@@ -1,0 +1,11 @@
+# FY27 NDAA Sec. 10323, named state "lapse" (D-RS-P1NDAA-01): the controls lapse at the five-year sunset ((j)(1), p. 3882), as
+# text_hr8170_lapse reads H.R. 8170 (scenario.sunset_q quarters after the cut; beyond 2030 in every enactment state).
+id: match_ndaa10323_lapse
+kind: policy
+label: "FY27 NDAA Sec. 10323, controls lapse at the five-year sunset (variant)"
+status: example
+sources: [D-RS-P1NDAA-01]
+base: match_ndaa10323
+hits:
+  china:
+    sunset: true

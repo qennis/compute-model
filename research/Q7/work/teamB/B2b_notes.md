@@ -1,0 +1,25 @@
+# B2b notes (round 2: servicing in China)
+
+Started 2026-10-15 22:24. cand_ids B2-101+.
+
+## Log
+- DART Hanmi FY2025 (B2-101 16 partners). Hanwha Aerospace FY2025 sub list (rcpNo 20260316001112): no Semitech entry (Semitech likely under Hanwha Vision; not checked). ASMPT AR2025 note 51 (B2-102). WebSearch budget exhausted (shared 200/turn); using Chrome.
+- B2-103 Tongfu AR2025 (no servicing language); B2-104 Lam FY26 10-K; B2-105 KLA FY26 10-K (advanced-DRAM services sentence + China 30/33/43%); B2-106 AMAT FY25 10-K.
+- ACM 10-K (B2-109), eCFR Entity List toolmakers (B2-110), CXMT reg-draft prospectus 372pp search: 0 hits for BIS/Entity List/servicing/HBM/TSV (B2-111). THREAD lead posted.
+- B2-112 DISCO 有報 第87期: DISCO HI-TEC CHINA (US$8,000k, 100%, sales + 保守点検). DISCO risk section (事業等のリスク) searched for 輸出規制/米中/中国: only FX, raw-material, environment risk; no export-control or China-service statement (dead end for "suspension" evidence).
+- B2-113 K&S 10-K FY2025 (US toolmaker; names Dec 2024 HBM/SME rules; will apply for BIS licences for customers). B2-114 Besi AR2025 (China sites Suzhou/Chengdu/Leshan/Shenzhen/Shanghai; 1,964 FTEs group; China split not disclosed). B2-115 JCET AR2025: 0 hits for 出口管制/实体清单/HBM in 221 pp (negative).
+- Bing (Chrome) works without CAPTCHA but returns only legal explainers for 原厂工程师/维保 queries; no vendor-service-suspension evidence found. Unverified lead: seacycle.asia page claims a 26 Jul 2026 BIS round expanding equipment controls (low-quality source; not opened as primary; Team A/eCFR check recommended).
+- B2-116 YMTC Oct 2022 precedent (Tom's Hardware; Reuters page blocked, FT paywalled: not opened). B2-117 Hanmi/CXMT: The Bell headline has Hanmi denying CXMT is a customer ("중국과 거래하지만 CXMT 고객사 아냐"); Alpha Economy: unnamed Chinese customer, several TC bonders in 2024, testing, no 2025 orders, Hanmi declines to name customers. CONFLICT with Ajunews/SemiAnalysis relay (CXMT named) in earlier candidate; keep both.
+- eCFR Part 744 recheck: amended 2026-01-15 (744.23(d) review policy for AI chips only), 2026-07-16/08-14/08-24 (Supp 4/2, 744.7): housekeeping only; CXMT still not on Entity List; XMC listed (89 FR 96836, Footnote 5). Round 1 (Q7-B-046/049/050) already covers this: no new candidate.
+- B2-118 Hanmi withdrew dispatched engineers from SK hynix Apr 2025 (service model = dispatched engineers). B2-119 Business Post 11 May 2025: Liberty Times via Chinese media says Hanmi told Chinese makers TC bonder is US-sanctioned core equipment; industry source says untrue and supply continues (contradictory). B2-120 TEL yuho FY2025: Tokyo Electron (Shanghai) Ltd. US$6m, sales+maintenance; TEL risk text generic (0 hits for 輸出規制/HBM).
+- B2-121 K&S Suzhou 155k sq ft APS site; 2,551 FTE group. B2-122 Tongfu H1 2026 report: 0 hits export-control/Entity List; HBM only as outlook (negative). Chosun Biz 13 Aug 2026 Hanmi/Hanwha article: body paywalled, no China text (dead end).
+- B2-123 ASMPT AR2025: China 41% of revenue; Asia ex-China 24%->34% driven by TCB; 0 hits export control/Entity List/sanction.
+- B2-124 CXMT H1 2026 report (688825 now listed; 192 pp): products DDR/LPDDR only; 0 hits HBM/先进封装/TSV/出口管制/实体清单/BIS (negative, A). B2-125 CXMT 29 Sep 2026 announcement: RMB 10.8bn back-end test base phase II (DRAM test + module assembly, Hefei Feixi), RMB 5.0bn from over-raised funds; no HBM text. Mechanism text corrected to Feixi County.
+
+## End summary (B2 round 2, written 23:04)
+Candidates: 25 (B2-101..B2-125). Grades: A 20 (filings/eCFR), C 5 (single secondaries/press).
+Found: (1) China service entities for ASMPT, SUSS, DISCO, TEL, Besi, K&S from their own filings; none gives China service headcount or US-person share. (2) No vendor states a suspension/continuation of service at Tongfu, JCET, XMC or CXMT; only the 2022 YMTC precedent and contested 2025 Hanmi reports. (3) Hanmi service model is dispatched engineers, no China entity (B2-101, B2-118). (4) CXMT's first listed-company report lists no HBM and no export-control language; Tongfu/JCET likewise. (5) US toolmakers' 10-Ks tie restrictions on spares/service to China (Lam, KLA, AMAT; K&S names Dec 2024 HBM rules).
+Conflicts kept separate: Hanmi/CXMT (B2-108 SemiAnalysis relay: CXMT got bonders; B2-117 The Bell: Hanmi says CXMT is not a customer, Alpha Economy: unnamed Chinese customer, several units 2024; B2-119 supply "blocked" vs "continuing").
+Dead ends: Hanwha Semitech (no Semitech entity in Hanwha Aerospace sub list; Hanwha Vision unchecked), SEMES, EVG (private), Hanmi H1 2026 (DART blocked/empty), Reuters/FT/The Bell bodies, Bing queries for 原厂工程师/维保/撤离 returned only legal explainers, DISCO and TEL risk sections generic.
+Unverified leads: seacycle.asia claims a 26 Jul 2026 BIS round expanding equipment controls (Part 744 shows no such change; could be Part 742/774); SemiAnalysis June 2026 CXMT HBM piece; 1260H notices.
+Method notes for later rounds: eastmoney API + pdf.dfcfw.com PDFs via pdf.js work for all A-share filings; Bing in Chrome works without CAPTCHA; DART blocks bulk loops.

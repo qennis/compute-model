@@ -1,0 +1,43 @@
+{
+ "parity_chip_rate_max_abs_diff_seed1": 0.0,
+ "parity_chip_rate_max_abs_diff_seed2": 0.0,
+ "parity_chip_rate_max_abs_diff_seed3": 0.0,
+ "parity_chip_rate_max_abs_diff_seed4": 0.0,
+ "parity_chip_rate_max_abs_diff_seed5": 0.0,
+ "cut_quarter_counts": {
+  "2027Q3": 2484,
+  "2027Q4": 2542,
+  "2028Q1": 2535,
+  "2028Q2": 2439
+ },
+ "policy": "ndaa_fy27_final",
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "n_per_seed": 2000,
+ "n": 10000,
+ "states": {
+  "headline": {},
+  "fade_all": {
+   "fade_form": "reach",
+   "cal_reach_F": "all",
+   "cal_reach_O": "all"
+  },
+  "fade_none": {
+   "fade_form": "reach",
+   "cal_reach_F": "none",
+   "cal_reach_O": "none"
+  },
+  "parts_dry": {
+   "fade_form": "reach",
+   "parts_supply": "dry"
+  }
+ },
+ "decision": "D-RS-ARTFIG2-01",
+ "git_head": "c076997f",
+ "seconds": 31
+}

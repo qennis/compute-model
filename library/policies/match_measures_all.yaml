@@ -1,0 +1,18 @@
+# MATCH with RASA, the Chip Security Act and AI OVERWATCH (variant measures_all)
+id: match_measures_all
+kind: policy
+label: MATCH with RASA, the Chip Security Act and AI OVERWATCH (variant measures_all)
+status: example
+sources:
+- D261
+- D-HC-54
+- D302
+base: match_s4281
+hits: {}
+model_flags:
+  measures:
+  - RASA
+  - CSA
+  - OVERWATCH
+  licensed_cap_rise: none
+note: Migrated from configs/toy.yaml variants.measures_all applied to phase6.allied['M'] (lane A1, D-RS-A1-01).

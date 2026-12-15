@@ -1,0 +1,18 @@
+pair,q,side,old (fade_form_continuous) level p05,old (fade_form_continuous) level p50,old (fade_form_continuous) level p95,old (fade_form_continuous) level mean,new (default) level p05,new (default) level p50,new (default) level p95,new (default) level mean,paired Δ p50 (median of per-draw differences),paired Δ p05,paired Δ p95,shift in medians (shown where it differs from paired Δ by > 0.1),region,unit,paired_unit,changed,seed,draws,git
+M x TC,8,china,0.193388,0.924711,4.17413,1.35499,0.186567,0.878014,3.99784,1.30834,0,-0.268507,0.102432,,,,,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,16,china,2.48201,7.94829,15.4308,8.22676,2.48385,7.84061,15.1958,8.13656,-0.00448141,-0.872721,0.450886,-0.10768,,,,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,28,china,7.20831,18.7959,32.2541,19.2727,7.211,19.1169,32.6948,19.4324,0.189377,-0.893962,1.00055,+0.321,,,,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,8,west,0,0,1.06518,0.177622,0,0,1.06518,0.177622,0,0,0,,,,,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,16,west,0,0,1.52083,0.231773,0,0,1.52083,0.231773,0,0,0,,,,,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,28,west,0,0,1.30815,0.222075,0,0,1.30815,0.222075,0,0,0,,,,,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,8,relative,-0.30896,0.822987,3.99945,1.17737,-0.310562,0.784886,3.90884,1.13072,0,-0.268507,0.102432,,,,,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,16,relative,2.19125,7.79718,15.174,7.99499,2.19467,7.62857,15.1017,7.90478,-0.00448141,-0.872721,0.450886,-0.16861,,,,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,28,relative,6.91346,18.5189,32.2407,19.0507,6.98464,18.903,32.5179,19.2104,0.189377,-0.893962,1.00055,+0.3841,,,,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,installed_2027Q4,level,51.9684,74.0879,101.797,75.2381,51.9684,74.0879,101.797,75.2381,0,0,0,,us,M H100e,relative,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,powered_2027Q4,level,47.2859,70.0225,97.1921,71.0324,47.2859,70.0225,97.1921,71.0324,0,0,0,,us,M H100e,relative,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,installed_end2026,level,21.6647,30.4786,40.8304,30.7031,21.6647,30.4786,40.8304,30.7031,0,0,0,,us,M H100e,relative,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,installed_end2026,level,8.57486,12.0634,16.1607,12.1523,8.57486,12.0634,16.1607,12.1523,0,0,0,,us,M B300e,relative,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,installed_2027Q4,level,60.6689,86.0139,116.359,87.0974,60.6689,86.0139,116.359,87.0974,0,0,0,,west,M H100e,relative,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,powered_2027Q4,level,54.7881,80.2802,110.398,81.7513,54.7881,80.2802,110.398,81.7513,0,0,0,,west,M H100e,relative,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,installed_end2026,level,24.7391,34.5156,45.8269,34.7781,24.7391,34.5156,45.8269,34.7781,0,0,0,,west,M H100e,relative,model.fade_form: continuous -> reach,1,1000,f3f947d0
+M x TC,installed_end2026,level,9.79174,13.6613,18.1383,13.7651,9.79174,13.6613,18.1383,13.7651,0,0,0,,west,M B300e,relative,model.fade_form: continuous -> reach,1,1000,f3f947d0

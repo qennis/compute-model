@@ -1,0 +1,423 @@
+created: '2026-10-16'
+model_commit: dc73c32
+parameter_table_version: cfc1a9326b54
+draws: 1000
+condition: No new allied control on Chinese chipmaking tools (MATCH or an equivalent) takes effect before the resolution date; else the forecast is void.
+forecasts:
+- id: F1
+  statement: China's in-country AI accelerator stock (H100e) at mid-2027 over its level at end-2026
+  kind: continuous
+  model_quantity: baseline installed compute C at the start of 2027Q3 over 2027Q1 (all streams)
+  predictive:
+    q05: 1.016
+    q25: 1.1183
+    q50: 1.2563
+    q75: 1.5245
+    q95: 2.1337
+  resolution: Epoch AI's published estimate of China's in-country AI compute stock (H100e, its 8-bit metric) for 2027-06-30 divided by its estimate for 2026-12-31,
+    as first published; if Epoch publishes no such series, the Q4 method (research/Q4/work/scripts/V_build_stock.py) on Epoch's vendor data.
+  resolution_date: '2027-10-31'
+  scoring: CRPS on the ratio
+  mapping: Model compute (all streams, normalised) and Epoch's in-country H100e stock move alike; offshore rented compute is in the model and not in the observation.
+  evidence:
+  - Q4-D-001
+- id: F2
+  statement: Non-domestic share (Nvidia licensed, smuggled, rented abroad) of the AI compute China added in 2027H1
+  kind: continuous
+  model_quantity: baseline non-fab inflow over all additions, 2027Q1-Q2
+  predictive:
+    q05: 0.4186
+    q25: 0.5124
+    q50: 0.5693
+    q75: 0.6163
+    q95: 0.6712
+  resolution: Additions in H100e by stream for 2027H1 from Epoch's and IDC's published estimates (as in research/Q4 and Q4/Q6), non-domestic over all.
+  resolution_date: '2027-10-31'
+  scoring: CRPS
+  mapping: Model streams as Q6 defines them.
+  evidence:
+  - Q6-D-001
+  - Q6-D-002
+- id: F3
+  statement: Immersion scanners imported into China from the Netherlands in 2027H1 (units implied from value)
+  kind: continuous
+  model_quantity: 2 x litho.M0 (baseline immersion imports a quarter)
+  predictive:
+    q05: 17.8473
+    q25: 26.4637
+    q50: 37.3424
+    q75: 48.0372
+    q95: 57.9413
+  resolution: Dutch-origin exports to China of HS 8486.20 (CBS/Comext) January-June 2027, converted to implied immersion tools at the $75M/$12M price split, exactly
+    as trade_data/scripts/analysis.py builds A3_litho_from_NL.csv (the derivation of the litho.vintage rows).
+  resolution_date: '2027-09-30'
+  scoring: CRPS
+  mapping: The same conversion the parameter's derivation uses.
+  evidence:
+  - TRADE-A3-008
+- id: F4
+  statement: Share of China's 2027H1 immersion scanner imports going to the AI fabs (SMIC's advanced lines, the Huawei-linked fabs, CXMT)
+  kind: continuous
+  model_quantity: fleet.logic.ai_inflow_share
+  predictive:
+    q05: 0.1217
+    q25: 0.1659
+    q50: 0.2265
+    q75: 0.289
+    q95: 0.3394
+  resolution: China customs (GACC) imports of HS 8486.20.31 by importer province for 2027H1, allocated to the AI fabs as CTS Appendix E does (Shanghai SMIC share,
+    Anhui CXMT, Guangdong Huawei-linked), over the national total.
+  resolution_date: '2027-09-30'
+  scoring: CRPS
+  mapping: CTS's province-to-fab allocation (a judgement, grade C).
+  evidence:
+  - B20-010
+  - B20-011
+  - B20_inflow-017.6
+  - B20_inflow-018.6
+- id: F5
+  statement: SMIC's reported average capacity utilisation, 2027Q1 and 2027Q2
+  kind: continuous
+  model_quantity: '1 / (1 + fleet.rest.headroom): utilisation of the rest of China''s logic fleet at baseline'
+  predictive:
+    q05: 0.682
+    q25: 0.7286
+    q50: 0.8043
+    q75: 0.8925
+    q95: 0.9772
+  resolution: The simple mean of the utilisation rates in SMIC's 2027Q1 and 2027Q2 quarterly results announcements.
+  resolution_date: '2027-08-31'
+  scoring: CRPS
+  mapping: SMIC's fab utilisation stands for the rest fleet's tool utilisation (most of SMIC's capacity is mature-node, the rest fleet). SMIC reported 92.5-95.8%
+    in 2025-26 (research/Q3), so this forecast tests the rest-headroom row's wide prior.
+  evidence:
+  - Q3-D-009
+- id: F6
+  statement: A Dutch denial of a servicing licence for an NXT:1970i/1980i scanner in China is publicly reported before 2027-06-30
+  kind: binary
+  model_quantity: 'logic.pre_cut.NL = 0 (the baseline: no servicing denied under the September 2024 licence)'
+  probability: 0.05
+  resolution: A report by the Dutch government, ASML, or two independent news outlets of a refused servicing licence.
+  resolution_date: '2027-06-30'
+  scoring: Brier and log score
+  mapping: The baseline excludes the event; 0.05 is the probability the plan assigns to the model's assumption failing.
+  evidence:
+  - B5-015
+  - B17-041
+  - B17-031
+- id: F7
+  statement: Nvidia's China (incl. Hong Kong) data-center revenue in the quarter ending April 2027 (FY2028 Q1) exceeds $2 bn
+  kind: binary
+  model_quantity: P(the licensed-import cap fills) = share of draws with nonfab.licensed.u < nonfab.licensed.fill_prob
+  probability: 0.394
+  resolution: 'Nvidia''s 10-Q for FY2028 Q1: China data-center revenue if disclosed, else China revenue times the data-center share of total revenue.'
+  resolution_date: '2027-06-15'
+  scoring: Brier and log score
+  mapping: 'Ration state: licensed flow 0.01-0.15 x domestic output (0.36M H100e a quarter, Q4-D-006), under $2 bn a quarter at up to $35k per H100e; fill state:
+    0.27-0.83 x, over $2.5 bn. The price per H100e of China-market parts is an assumption.'
+  evidence:
+  - Q4-D-006
+- id: F8
+  statement: China's imports of plasma dry-etch machines (HS 84862041), calendar 2026, machines
+  kind: continuous
+  model_quantity: 1,052 (January-August 2026, observed) + 4/3 x etch.rate_q x 12,114 (September-December at the baseline's t=0 pace)
+  predictive:
+    q05: 1491.1846
+    q25: 1545.7376
+    q50: 1600.5524
+    q75: 1666.9538
+    q95: 1738.8301
+  resolution: 'Units of 84862041 imported in January-December 2026. China customs (GACC) monthly imports by commodity and trading partner (stats.customs.gov.cn),
+    unit ''u'' (machines), summed over trading partners other than China itself, as pipeline/evidence/customs_cu1.py counts them; the months as first published (a
+    month the portal never publishes: UN Comtrade''s tariff-line record of China''s imports for it).'
+  resolution_date: '2027-02-28'
+  scoring: CRPS
+  mapping: 'etch.rate_q is imports a quarter over the fleet acquired by 2027Q1, which its derivation measures China-wide on this line: 12,114 machines (CU1-002: 10,536
+    in 2019-2025 + 2026 at its January-August pace). The baseline''s pace is constant (pullforward off), so machines a quarter = etch.rate_q x 12,114. The line is
+    China-wide (every fab and node), wider than the group (the etch serving the ArFi fleet): the rate is the row''s, the fleet the line''s. Month-to-month noise (234-514
+    a quarter in 2023-2026) is not in the model. The model has no 2026: its 2027Q1 pace stands for the last four months of 2026.'
+  condition: No new allied control on Chinese chipmaking tools (MATCH or an equivalent) takes effect before the end of the forecast's period; else the forecast is
+    void.
+  evidence:
+  - CU1-002
+  - CU1-011
+- id: F9
+  statement: China's imports of plasma dry-etch machines (HS 84862041), 2027Q1, machines
+  kind: continuous
+  model_quantity: etch.rate_q x 12,114 (the baseline's import pace at t=0 = 2027Q1)
+  predictive:
+    q05: 329.3884
+    q25: 370.3032
+    q50: 411.4143
+    q75: 461.2153
+    q95: 515.1226
+  resolution: 'Units of 84862041 imported in January-March 2027. China customs (GACC) monthly imports by commodity and trading partner (stats.customs.gov.cn), unit
+    ''u'' (machines), summed over trading partners other than China itself, as pipeline/evidence/customs_cu1.py counts them; the months as first published (a month
+    the portal never publishes: UN Comtrade''s tariff-line record of China''s imports for it).'
+  resolution_date: '2027-05-31'
+  scoring: CRPS
+  mapping: 'etch.rate_q is imports a quarter over the fleet acquired by 2027Q1, which its derivation measures China-wide on this line: 12,114 machines (CU1-002: 10,536
+    in 2019-2025 + 2026 at its January-August pace). The baseline''s pace is constant (pullforward off), so machines a quarter = etch.rate_q x 12,114. The line is
+    China-wide (every fab and node), wider than the group (the etch serving the ArFi fleet): the rate is the row''s, the fleet the line''s. Month-to-month noise (234-514
+    a quarter in 2023-2026) is not in the model.'
+  condition: No new allied control on Chinese chipmaking tools (MATCH or an equivalent) takes effect before the end of the forecast's period; else the forecast is
+    void.
+  evidence:
+  - CU1-002
+  - CU1-011
+- id: F10
+  statement: China's imports of lithography machines (HS 84862031 + 84862039) from the Netherlands, calendar 2026, machines
+  kind: continuous
+  model_quantity: 117 (January-August 2026, observed) + 4/3 x litho.M0 / litho.N_W0 x 1,385.5 (September-December at the baseline's t=0 rate)
+  predictive:
+    q05: 166.475
+    q25: 182.3698
+    q50: 196.4669
+    q75: 212.0067
+    q95: 234.4562
+  resolution: 'Units of 84862031 and 84862039 imported from trading partner the Netherlands (荷兰) in January-December 2026. China customs (GACC) monthly imports by
+    commodity and trading partner (stats.customs.gov.cn), unit ''u'' (machines), summed over trading partners other than China itself, as pipeline/evidence/customs_cu1.py
+    counts them; the months as first published (a month the portal never publishes: UN Comtrade''s tariff-line record of China''s imports for it).'
+  resolution_date: '2027-02-28'
+  scoring: CRPS
+  mapping: 'The model''s lithography group is ArFi at Chinese-owned fabs (litho.M0 a quarter over litho.N_W0); the Dutch lines are a superset (dry DUV, i-line, foreign-owned
+    fabs), assumed to import at the group''s rate over their own fleet acquired by 2027Q1, 1,385.5 machines (CU1-010: 1,210 in 2019-2025 + 2026 at its January-August
+    pace), the check block CU made (docs/hillclimb/readings/CU.md section 4). Machines a quarter = litho.M0 / litho.N_W0 x 1,385.5. The model''s median rate (0.17
+    a year) is above the Dutch count''s 2026 January-August pace (0.145 a year over 1,210): the forecast tests the lithography rate against the customs count. F3
+    reads the same imports from the Dutch side, by value. The model''s 2027Q1 rate stands for the last four months of 2026.'
+  condition: No new allied control on Chinese chipmaking tools (MATCH or an equivalent) takes effect before the end of the forecast's period; else the forecast is
+    void.
+  evidence:
+  - CU1-010
+  - CU1-001
+- id: F11
+  statement: China's imports of lithography machines (HS 84862031 + 84862039) from the Netherlands, 2027Q1, machines
+  kind: continuous
+  model_quantity: litho.M0 / litho.N_W0 x 1,385.5
+  predictive:
+    q05: 37.1062
+    q25: 49.0273
+    q50: 59.6002
+    q75: 71.255
+    q95: 88.0921
+  resolution: 'Units of 84862031 and 84862039 imported from trading partner the Netherlands (荷兰) in January-March 2027. China customs (GACC) monthly imports by commodity
+    and trading partner (stats.customs.gov.cn), unit ''u'' (machines), summed over trading partners other than China itself, as pipeline/evidence/customs_cu1.py counts
+    them; the months as first published (a month the portal never publishes: UN Comtrade''s tariff-line record of China''s imports for it).'
+  resolution_date: '2027-05-31'
+  scoring: CRPS
+  mapping: 'The model''s lithography group is ArFi at Chinese-owned fabs (litho.M0 a quarter over litho.N_W0); the Dutch lines are a superset (dry DUV, i-line, foreign-owned
+    fabs), assumed to import at the group''s rate over their own fleet acquired by 2027Q1, 1,385.5 machines (CU1-010: 1,210 in 2019-2025 + 2026 at its January-August
+    pace), the check block CU made (docs/hillclimb/readings/CU.md section 4). Machines a quarter = litho.M0 / litho.N_W0 x 1,385.5. The model''s median rate (0.17
+    a year) is above the Dutch count''s 2026 January-August pace (0.145 a year over 1,210): the forecast tests the lithography rate against the customs count. F3
+    reads the same imports from the Dutch side, by value.'
+  condition: No new allied control on Chinese chipmaking tools (MATCH or an equivalent) takes effect before the end of the forecast's period; else the forecast is
+    void.
+  evidence:
+  - CU1-010
+  - CU1-001
+- id: F12
+  statement: China's share of US imports of sintered NdFeB magnets by weight (HTS 8505.11.0070), September-December 2026
+  kind: continuous
+  model_quantity: west.nd_magnet.origin_share
+  predictive:
+    q05: 0.7075
+    q25: 0.7797
+    q50: 0.8293
+    q75: 0.8739
+    q95: 0.9171
+  resolution: 'US Census Bureau international trade API (timeseries/intltrade/imports/hs), general imports by country, as first published: HS10 8505110070, GEN_QY2_MO
+    (kg) summed over September-December 2026 for CTY_CODE 5700 (China) over the same for CTY_CODE ''-'' (all countries), as pipeline/evidence/census_mg1.py computes
+    a year''s share.'
+  resolution_date: '2027-03-15'
+  scoring: CRPS
+  mapping: 'west.nd_magnet.origin_share is China''s share of the West''s NdFeB magnet supply, direct and embedded; its range covers this Census share (MG1-001 to
+    -004: 0.921, 0.889, 0.903 in 2023-2025, 0.824 in 2026 January-August). The bare-magnet share is mostly an upper proxy for the embedded one (docs/hillclimb/readings/MG.md
+    section 3.1), so a right row puts the observation in the upper part of the ensemble. Two different periods of one draw: F12 and F13 share their ensemble.'
+  condition: No Chinese export control on rare-earth magnets or their materials beyond those in force on 2026-10-23 (a suspended measure taking effect again included)
+    takes effect before the end of the forecast's period; else the forecast is void.
+  evidence:
+  - MG1-001
+  - MG1-002
+  - MG1-003
+  - MG1-004
+  - B10-032
+- id: F13
+  statement: China's share of US imports of sintered NdFeB magnets by weight (HTS 8505.11.0070), January-June 2027
+  kind: continuous
+  model_quantity: west.nd_magnet.origin_share
+  predictive:
+    q05: 0.7075
+    q25: 0.7797
+    q50: 0.8293
+    q75: 0.8739
+    q95: 0.9171
+  resolution: 'US Census Bureau international trade API (timeseries/intltrade/imports/hs), general imports by country, as first published: HS10 8505110070, GEN_QY2_MO
+    (kg) summed over January-June 2027 for CTY_CODE 5700 (China) over the same for CTY_CODE ''-'' (all countries), as pipeline/evidence/census_mg1.py computes a year''s
+    share.'
+  resolution_date: '2027-08-31'
+  scoring: CRPS
+  mapping: 'west.nd_magnet.origin_share is China''s share of the West''s NdFeB magnet supply, direct and embedded; its range covers this Census share (MG1-001 to
+    -004: 0.921, 0.889, 0.903 in 2023-2025, 0.824 in 2026 January-August). The bare-magnet share is mostly an upper proxy for the embedded one (docs/hillclimb/readings/MG.md
+    section 3.1), so a right row puts the observation in the upper part of the ensemble. Two different periods of one draw: F12 and F13 share their ensemble.'
+  condition: No Chinese export control on rare-earth magnets or their materials beyond those in force on 2026-10-23 (a suspended measure taking effect again included)
+    takes effect before the end of the forecast's period; else the forecast is void.
+  evidence:
+  - MG1-001
+  - MG1-002
+  - MG1-003
+  - MG1-004
+  - B10-032
+- id: F14
+  statement: China's share of US imports of liquid-dielectric transformers over 100 MVA by count (HTS 8504.23.0080), January-June 2027
+  kind: continuous
+  model_quantity: west.transformer.china_share
+  predictive:
+    q05: 0.0228
+    q25: 0.0384
+    q50: 0.0555
+    q75: 0.0811
+    q95: 0.123
+  resolution: 'US Census Bureau international trade API (timeseries/intltrade/imports/hs), general imports by country, as first published: HS10 8504230080, GEN_QY1_MO
+    (number of units) summed over January-June 2027 for CTY_CODE 5700 (China) over the same for CTY_CODE ''-'' (all countries).'
+  resolution_date: '2027-08-31'
+  scoring: CRPS
+  mapping: 'west.transformer.china_share is China''s share of US supply of large power transformers; its range (0.015 | 0.04 | 0.2) covers the unit shares of this
+    line (P3S-001 2.2% in 2025; TD-010 2.1%). Census''s own count: 2.7% (2023H1), 2.6%, 2.7%, 3.9%, 3.4%, 1.3% (2025H2), 6.6% (2026H1, of which March 2026 holds 68
+    of China''s 106 units, an entry TD-010 judges an error). Counted as recorded: no entry is excluded.'
+  condition: No new Chinese export control on transformers or their inputs, and no new US trade measure specific to Chinese transformers, takes effect before the
+    end of the forecast's period; else the forecast is void.
+  evidence:
+  - P3S-001
+  - TD-010
+- id: F15
+  statement: China's domestic AI chip output in 2027Q1 (calendar quarter), in million H100-equivalents
+  kind: continuous
+  model_quantity: conv.output_mh100e_q (China's domestic AI chip output per quarter at 2027Q1, M H100e; the unit of every 'quarters of t=0 output' row)
+  predictive:
+    q05: 0.2792
+    q25: 0.3235
+    q50: 0.3637
+    q75: 0.402
+    q95: 0.4492
+  resolution: 'Epoch AI''s AI chip sales data (epoch.ai/data), the 2027Q1 rows of chips made by Chinese vendors (Huawei Ascend, Cambricon, Hygon and the rest the
+    data lists), summed in Epoch''s own H100-equivalents, as first published with 2027Q1 in it. If Epoch gives half-years only, half its 2027H1 total. Cross-check,
+    not the resolution: IDC''s 2027H1 count of Chinese-vendor accelerators (via Reuters or Chinese relays) at Epoch''s H100e a unit for each product.'
+  resolution_date: '2027-10-31'
+  scoring: CRPS
+  mapping: 'The row is drawn, not computed, so the forecast tests its range against the first public measurement. The record''s measured rate for 2026H1 is 0.276M
+    H100e a quarter, all domestic vendors (RVOL-031, Epoch''s chip rows behind research/Q4/vintage_stock.csv); the range assumes output between no growth from there
+    and growth into 2027Q1 (D-HC-54: low widened 0.30 -> 0.23).'
+  condition: Epoch's H100e definition for these chips unchanged from its 2026 data (a redefinition is converted back at the ratio Epoch publishes, else the forecast
+    is void).
+  evidence:
+  - RVOL-031
+  - Q4-D-006
+  - Q4-1-035
+registrations:
+- id: R2
+  created: '2026-10-23'
+  run: p6-02e25a9d3a50
+  model_commit: fa6fa66
+  parameter_table_version: de0d9c8711b9
+  draws: 1000
+  ensemble: validation/forecast_ensembles_r2.csv
+  generator: pipeline/validation/forecasts_r2.py
+  deviation: D221
+  forecasts:
+  - F8
+  - F9
+  - F10
+  - F11
+  - F12
+  - F13
+  - F14
+  note: Each forecast carries its own condition. Not items of the calibration promotion test (analysis_plan.yaml calibration, registered before them), which reads
+    validation/forecast_ensembles.csv only.
+- id: R3
+  created: '2026-10-29'
+  run: p6-ff0103e32391
+  model_commit: d633d3ee
+  draws: 1000
+  ensemble: validation/forecast_ensembles_r3.csv
+  generator: pipeline/validation/forecasts_r3.py
+  deviation: D264
+  forecasts:
+  - F15
+  note: Block VOL's proposal F15 (D-HC-54), registered on Quinn's go-ahead of 2026-10-29. Not an item of the calibration promotion test (analysis_plan.yaml calibration,
+    registered before it), which reads validation/forecast_ensembles.csv only.
+resolutions:
+  F1:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null
+  F2:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null
+  F3:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null
+  F4:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null
+  F5:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null
+  F6:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null
+  F7:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null
+  F8:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null
+  F9:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null
+  F10:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null
+  F11:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null
+  F12:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null
+  F13:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null
+  F14:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null
+  F15:
+    observed: null
+    resolved_on: null
+    source: null
+    condition_held: null

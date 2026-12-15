@@ -1,0 +1,43 @@
+== 1. AI logic die area per GB of HBM, by product
+  910B: 10.39 mm2/GB
+  910C: 10.39 mm2/GB
+  950DT-96: 8.54 mm2/GB
+  950DT-144: 5.69 mm2/GB
+  960DT-192: 8.54 mm2/GB
+  960DT-288: 5.69 mm2/GB
+== 2. HBM supply (million GB a year)
+  stockpile: Huawei left entering 2026 44.8M GB (= 280k 910C at 0.8 packaging yield; Epoch 280k); non-Huawei 20% = 41.6M GB
+  domestic, Epoch path: total HBM wafers 83k / 240k / 697k in 2026/27/28 -> 37 / 138 / 513M GB entering packaging
+  2026 low: stockpile 45 + domestic 8 + smuggled 0 = 53M GB
+  2026 central: stockpile 90 + domestic 35 + smuggled 9 = 134M GB
+  2026 high: stockpile 110 + domestic 163 + smuggled 28 = 301M GB
+  2027 low: stockpile 0 + domestic 48 + smuggled 0 = 48M GB
+  2027 central: stockpile 0 + domestic 138 + smuggled 9 = 147M GB
+  2027 high: stockpile 0 + domestic 207 + smuggled 56 = 263M GB
+  2028 low: stockpile 0 + domestic 256 + smuggled 0 = 256M GB
+  2028 central: stockpile 0 + domestic 513 + smuggled 9 = 522M GB
+  2028 high: stockpile 0 + domestic 769 + smuggled 56 = 826M GB
+== 3. HBM-bound AI logic wafers, non-HBM term, and shares
+  2026 low: HBM-bound 0.5k wpm (~0.41M two-die-equivalent package starts) + non-HBM 1.1k = 1.7k wpm | /SMIC 60k: 0.028 | /SMIC+GD: 0.022 | CXMT 0.029 | pooled 0.026
+  2026 central: HBM-bound 4.2k wpm (~1.08M two-die-equivalent package starts) + non-HBM 2.8k = 7.0k wpm | /SMIC 60k: 0.117 | /SMIC+GD: 0.094 | CXMT 0.086 | pooled 0.090
+  2026 high: HBM-bound 15.6k wpm (~3.28M two-die-equivalent package starts) + non-HBM 3.7k = 19.3k wpm | /SMIC 60k: 0.322 | /SMIC+GD: 0.258 | CXMT 0.143 | pooled 0.198
+  2027 low: HBM-bound 0.7k wpm (~0.33M two-die-equivalent package starts) + non-HBM 0.9k = 1.6k wpm | /SMIC 80k: 0.020 | /SMIC+GD: 0.016 | CXMT 0.071 | pooled 0.045
+  2027 central: HBM-bound 3.4k wpm (~1.28M two-die-equivalent package starts) + non-HBM 2.5k = 5.9k wpm | /SMIC 80k: 0.074 | /SMIC+GD: 0.059 | CXMT 0.131 | pooled 0.097
+  2027 high: HBM-bound 13.3k wpm (~3.33M two-die-equivalent package starts) + non-HBM 7.5k = 20.7k wpm | /SMIC 80k: 0.259 | /SMIC+GD: 0.207 | CXMT 0.190 | pooled 0.199
+  2028 low: HBM-bound 3.0k wpm (~1.78M two-die-equivalent package starts) + non-HBM 0.8k = 3.8k wpm | /SMIC 100k: 0.038 | /SMIC+GD: 0.031 | CXMT 0.110 | pooled 0.072
+  2028 central: HBM-bound 10.8k wpm (~4.53M two-die-equivalent package starts) + non-HBM 2.2k = 13.1k wpm | /SMIC 100k: 0.131 | /SMIC+GD: 0.105 | CXMT 0.200 | pooled 0.155
+  2028 high: HBM-bound 41.7k wpm (~10.46M two-die-equivalent package starts) + non-HBM 7.5k = 49.1k wpm | /SMIC 100k: 0.491 | /SMIC+GD: 0.393 | CXMT 0.300 | pooled 0.344
+== 4. The row's read point (2027Q1 ~ mean of the 2026 and 2027 annual flows) and the path
+  low: pooled ceiling at 2027Q1 ~0.035 (logic fabs 0.019)
+     growth a quarter: 2026->2028 pooled 0.139, logic 0.041; 2027Q1->2028 pooled 0.127, logic 0.082; 2027->2028 pooled 0.126, logic 0.178
+  central: pooled ceiling at 2027Q1 ~0.093 (logic fabs 0.076)
+     growth a quarter: 2026->2028 pooled 0.070, logic 0.013; 2027Q1->2028 pooled 0.088, logic 0.054; 2027->2028 pooled 0.125, logic 0.155
+  high: pooled ceiling at 2027Q1 ~0.198 (logic fabs 0.233)
+     growth a quarter: 2026->2028 pooled 0.072, logic 0.054; 2027Q1->2028 pooled 0.097, logic 0.091; 2027->2028 pooled 0.148, logic 0.173
+  row: 0.05|0.10|0.33, growth 0|0.04|0.10 a quarter (params/china_fleet.csv:4-5)
+== 5. Checks against stated volumes
+  SemiAnalysis 2026, HBM-limited: ~300k 910C (RT20a-001) = 38M GB at 128 GB; our 2026 central supply 134M GB = 835k 910C-equivalents
+  Epoch 2026 HBM packages: 430k 910C + 240k + 80k 950DT-96 (RHBM2-013) = 86M GB shipped
+  Morgan Stanley 2027: 4.8M domestic AI chips (RT20a-009); our 2027 central packages incl. non-HBM: 1.77M two-die-equivalents shipped; high 4.16M
+  Morgan Stanley's own 4.8M chips over its 18k wpm x 12 = 22.2 chips a wafer (two 410 mm2 dies at yield 0.32): large packages, not small chips
+  Morgan Stanley AI wafers at SMIC 13k (2026) / 18k (2027) wpm (RVOL-013) vs our ceiling high 19.3k / 20.7k

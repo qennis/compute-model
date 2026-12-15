@@ -1,0 +1,60 @@
+input_id,countries,variant,end_use,mode,low,high,low_grade,high_grade,range_grade,basis,reason
+re_nd,US;KR;TW;NL,main,re:magnets,abs,0.37,0.95,C,C,C,record at both ends (different bases),"low: EU Table 151 Nd 37% (a region with 101 t of use); high: IEA, magnets ~95% of rare-earth value (RT10-027); DOE: 'the majority' of Nd goes to magnets. The high end is magnets' share of all rare-earth value, a different quantity: C at most (RT10c)"
+re_pr,US;KR;TW;NL,main,re:magnets,abs,0.24,0.95,C,C,C,record at both ends (different bases),"low: EU Table 151 Pr 24% (text 27%); high: as Nd (C at most, RT10c)"
+re_nd,US;KR;TW;NL,main,*nonmagnet,complement,0,0,C,C,C,complement of the magnet range,each non-magnet use runs from its EU share x (1-0.95)/(1-0.37) up to its EU share
+re_nd,JP,main,re:magnets,abs,0.8,1,D,D,D,one end judgement (grade D),"JOGMEC names one use (NdFeB magnets etc.) for Japan's 4,200 t of didymium and Nd; the 0.80 floor is a judgement"
+re_pr,US;KR;TW;NL,main,*nonmagnet,complement,0,0,C,C,C,complement of the magnet range,each non-magnet use runs from its EU share x (1-0.95)/(1-0.24) up to its EU share
+re_pr,JP,main,re:magnets,abs,0.8,1,D,D,D,one end judgement (grade D),"JOGMEC names one use (NdFeB magnets etc.) for Japan's 4,200 t of didymium and Nd; the 0.80 floor is a judgement"
+re_tb,*,main,re:magnets,abs,0.32,0.95,C,C,C,record at both ends (different bases),"low: EU Table 151 Tb 32% (lamp-phosphor years, 2016-2018); high: magnets' share of all rare-earth value (IEA), a different quantity, so C at most (RT10c)"
+re_tb,*,main,re:phosphors,abs,0,0.68,D,D,D,one end judgement (grade D),"high: EU 68% (fluorescent lamps, a shrinking use); low 0 a judgement. No optics (Faraday rotator) category in any record"
+re_dy,*,main,re:magnets,abs,0.9,1,D,D,D,one end judgement (grade D),every source agrees that Dy goes to magnets (EU 100%); the 0.90 floor is a judgement
+re_gd,*,main,re:magnets,abs,0.38,0.97,B,B,B,"record at both ends (same source, two readings)",EU CRM 2020 Figure 399 38% vs Table 151 97%
+re_gd,*,main,re:phosphors,abs,0,0.25,B,B,B,"record at both ends (same source, two readings)",Table 151 leaves 3% outside magnets; Figure 399 gives the share as high end
+re_gd,*,main,re:metallurgy,abs,0,0.3,B,B,B,"record at both ends (same source, two readings)",Table 151 leaves 3% outside magnets; Figure 399 gives the share as high end
+re_gd,*,main,gd:mri,abs,0,0.07,B,B,B,"record at both ends (same source, two readings)",Table 151 leaves 3% outside magnets; Figure 399 gives the share as high end
+re_eu,*,main,re:phosphors,abs,0.96,1,B,B,B,record at both ends,Table 151 96%; Figure 398 lighting 100%
+re_sc,*,main,sc:sofc,abs,0.5,0.91,D,D,D,one end judgement (grade D),"high: Figure 454 91% (text 90%), 2012-2016 data an expert called outdated; low: judgement, since USGS MCS 2026 names aerospace alloys first among 2025 uses"
+re_sc,*,main,sc:alsc,abs,0.09,0.5,D,D,D,one end judgement (grade D),low: Figure 454 9%; high: judgement (USGS MCS 2026: 'principal uses ... aerospace alloys and solid oxide fuel cells')
+re_ho,*,main,ree:optical_glass,abs,0,1,D,D,D,judgement (grade D),"the EU study: their use 'is too small to be estimated with accuracy' and the breakdown 'was not available at the time of writing'; the one EU column (Ho+Tm+Lu+Yb, 9 t) prints glass 100%. Uses the study lists: pigments, magnets, lasers and nuclear"
+re_tm,*,main,ree:optical_glass,abs,0,1,D,D,D,judgement (grade D),"the EU study: their use 'is too small to be estimated with accuracy' and the breakdown 'was not available at the time of writing'; the one EU column (Ho+Tm+Lu+Yb, 9 t) prints glass 100%. Uses the study lists: no real commercial use; glass, phosphors and fibre optics have potential"
+re_yb,*,main,ree:optical_glass,abs,0,1,D,D,D,judgement (grade D),"the EU study: their use 'is too small to be estimated with accuracy' and the breakdown 'was not available at the time of writing'; the one EU column (Ho+Tm+Lu+Yb, 9 t) prints glass 100%. Uses the study lists: fibre optics, lasers, photovoltaics, stress gauges"
+re_lu,*,main,ree:optical_glass,abs,0,1,D,D,D,judgement (grade D),"the EU study: their use 'is too small to be estimated with accuracy' and the breakdown 'was not available at the time of writing'; the one EU column (Ho+Tm+Lu+Yb, 9 t) prints glass 100%. Uses the study lists: phosphors, PET detectors, glass"
+re_lu,*,main,re:phosphors,abs,0,0.5,D,D,D,judgement (grade D),"the EU study: their use 'is too small to be estimated with accuracy' and the breakdown 'was not available at the time of writing'; the one EU column (Ho+Tm+Lu+Yb, 9 t) prints glass 100%. Lutetium's listed uses: phosphors, PET detectors, glass; no share for any: central 0, high 0.5 a judgement"
+re_lu,*,main,lu:pet_detectors,abs,0,0.5,D,D,D,judgement (grade D),"the EU study: their use 'is too small to be estimated with accuracy' and the breakdown 'was not available at the time of writing'; the one EU column (Ho+Tm+Lu+Yb, 9 t) prints glass 100%. Lutetium's listed uses: phosphors, PET detectors, glass; no share for any: central 0, high 0.5 a judgement"
+re_yttrium,NL,main,y:ceramics,abs,0.35,0.7,C,C,C,record at both ends (different years and categories),"low: EU 35% (2016-2018); high: the ceramic uses of the 2025 world split (sensors 48 + turbine coatings 12 + MLCC 5 = 65%), rounded up"
+re_yttrium,NL,main,y:phosphors,abs,0.2,0.46,C,C,C,verifier's range (VERIFY.md section 4),high: EU 46% in the fluorescent-lamp years; low: phosphors are inside S&P's 'others' 35% for 2025
+re_yttrium,*,alt_eu,y:ceramics,abs,0.35,0.7,C,C,C,record at both ends (different years and categories),"low: EU 35% (2016-2018); high: the ceramic uses of the 2025 world split (sensors 48 + turbine coatings 12 + MLCC 5 = 65%), rounded up"
+re_yttrium,*,alt_eu,y:phosphors,abs,0.2,0.46,C,C,C,verifier's range (VERIFY.md section 4),high: EU 46% in the fluorescent-lamp years; low: phosphors are inside S&P's 'others' 35% for 2025
+re_yttrium,US;JP;KR;TW,main,y:power_turbines,abs,0.03,0.1,D,D,D,one end judgement (grade D),central S&P 2025 7%; low: the EU split with USGS's 11 equal-weight ceramics codes puts 0.35/11 = 0.032 on turbines (a placeholder); high: judgement
+re_yttrium,US;JP;KR;TW,main,y:aero_engines,abs,0.03,0.08,D,D,D,one end judgement (grade D),"central S&P 2025 5%; low as for turbines (0.032); high: judgement; S&P's text: thermal barrier coatings ~1,000 of 7,800 t (12.8%) for aero and power together"
+re_yttrium,US;JP;KR;TW,main,other,abs,0.19,0.58,C,C,C,record at both ends,"S&P 'others' (glass, phosphors, agriculture, medical, defence) 35%; high: EU phosphors 46 + glass 4 + others 8 = 58%; low: -0.16"
+indium,US,main,in:fpd,abs,0,0.6,D,D,D,one end judgement (grade D),"the US makes no flat panels (low 0, judgement); EU 60%"
+indium,JP;KR;TW,main,in:fpd,abs,0.56,0.9,D,D,D,one end judgement (grade D),"low: world ITO 56% (2013, RT10-106); high: judgement for panel-making countries"
+tungsten,JP;KR;TW,main,w:carbides,abs,0.57,0.77,C,C,C,verifier's range around EU 67% (US 60%),US 60% vs EU 67% (7 points); +/-0.10
+antimony,JP;KR;TW,main,sb:fr,add,-0.1,0.1,C,C,C,+/-0.10 (US and EU agree within 6 points on comparable groups),additive
+antimony,JP;KR;TW,main,sb:lead_acid,add,-0.1,0.1,C,C,C,+/-0.10 (US and EU agree within 6 points on comparable groups),additive
+antimony,JP;KR;TW,main,sb:lead_alloys,add,-0.1,0.1,C,C,C,+/-0.10 (US and EU agree within 6 points on comparable groups),additive
+antimony,JP;KR;TW,main,sb:plastics,add,-0.1,0.1,C,C,C,+/-0.10 (US and EU agree within 6 points on comparable groups),additive
+antimony,JP;KR;TW,main,sb:glass_ceramics,add,-0.1,0.1,C,C,C,+/-0.10 (US and EU agree within 6 points on comparable groups),additive
+fluorspar,US;JP;KR;TW,main,fs:steel,add,-0.25,0.25,D,D,D,+/-0.25 on each main use (one split only; upper quartile of the measured gaps),additive
+fluorspar,US;JP;KR;TW,main,fs:refrig,add,-0.25,0.25,D,D,D,+/-0.25 on each main use (one split only; upper quartile of the measured gaps),additive
+fluorspar,US;JP;KR;TW,main,fs:aluminium,add,-0.25,0.25,D,D,D,+/-0.25 on each main use (one split only; upper quartile of the measured gaps),additive
+fluorspar,US;JP;KR;TW,main,fs:fluoropolymers,add,-0.25,0.25,D,D,D,+/-0.25 on each main use (one split only; upper quartile of the measured gaps),additive
+fluorspar,US;JP;KR;TW,main,fs:fluorochem,add,-0.25,0.25,D,D,D,+/-0.25 on each main use (one split only; upper quartile of the measured gaps),additive
+hf,*,main,fs:refrig,mul,0.5,1.5,D,D,D,judgement (grade D): the proxy is not a split of HF,multiplicative on the proxy share
+hf,*,main,fs:aluminium,mul,0.5,1.5,D,D,D,judgement (grade D): the proxy is not a split of HF,multiplicative on the proxy share
+hf,*,main,fs:fluoropolymers,mul,0.5,1.5,D,D,D,judgement (grade D): the proxy is not a split of HF,multiplicative on the proxy share
+hf,*,main,fs:fluorochem,mul,0.5,1.5,D,D,D,judgement (grade D): the proxy is not a split of HF,multiplicative on the proxy share
+hf,*,main,fs:uf6,mul,0.5,1.5,D,D,D,judgement (grade D): the proxy is not a split of HF,multiplicative on the proxy share
+hf,*,main,fs:alkylation,mul,0.5,1.5,D,D,D,judgement (grade D): the proxy is not a split of HF,multiplicative on the proxy share
+hf,*,main,hf:semis,abs,0,0.25,D,D,D,judgement (grade D): no share in the record,"USGS MCS 2026 names semiconductor cleaning and etching as an HF use, with no share; 0.25 is a judgement ceiling for the fab countries"
+neon,JP;NL;KR;TW,main,ne:semis,abs,0.32,0.9,A,D,D,"low end record (A), high end D","low: US 32% (USGS); high: USITC 2022 'up to 90%' (P2S-062: semiconductors' share of neon laser demand), a ledger row whose source could not be re-captured (403): D for that end (RT10c)"
+neon,JP;NL;KR;TW,main,ne:lamps,abs,0,0.53,D,D,D,one end judgement (grade D),high: US 53%; low 0: neon signs are a US-scale use not credible for Korea or Taiwan (judgement)
+neon,JP;NL;KR;TW,main,ne:pdp,abs,0,0.12,D,D,D,one end judgement (grade D),high: US 12%; low 0 judgement
+magnets,JP;NL;KR;TW,main,mag:wind,abs,0.09,0.142,B,B,B,record at both ends,Roskill 2019 9% vs DOE 2020 14.2% (world)
+magnets,US,main,mag:wind,abs,0,0.142,B,B,B,record at both ends,DOE 2020 US demand 0% vs DOE world 14.2% (Roskill 9% central)
+magnets,JP;NL;KR;TW,main,mag:ev,abs,0.061,0.09,B,B,B,record at both ends,DOE 2020 world 6.1% vs Roskill 2019 9%
+magnets,US,main,mag:ev,abs,0.061,0.112,B,B,B,record at both ends,DOE world 6.1% vs DOE US demand 11.2% (Roskill 9% central)
+magnets,JP;NL;KR;TW,sens_doe,mag:wind,abs,0.09,0.142,B,B,B,record at both ends,Roskill 2019 9% vs DOE 2020 14.2%
+magnets,JP;NL;KR;TW,sens_doe,mag:ev,abs,0.061,0.09,B,B,B,record at both ends,DOE 2020 6.1% vs Roskill 2019 9%
+magnets,US,sens_doe,mag:ce,abs,0.294,0.447,B,B,B,record at both ends,DOE US demand 44.7% counts imported goods; DOE world 29.4% as the floor for US makers

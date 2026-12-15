@@ -1,0 +1,10 @@
+claim_id,verdict,notes
+RLB-001,accept,"Quote verbatim in payload 388cf07a (Table 1, p.6; All 3.05 2.78 2.30). All 15 contributors read from the table; RSS 3.0506 / 2.7805 / 2.2992 reproduce the stated totals; linear sums 6.09 / 5.28 / 4.49 and the L-3.284 norm 2.495 recomputed. Grade B (simulated budget, fab + light-source OEM) matches RPAP-012 from the same table."
+RLB-002,accept,"Quote verbatim in payload 12853538 (IITC 2021, text before Equation (1)); the sentence continues 'random variables'. Grade A follows RPAP's precedent for ASML's own papers (RPAP-013..018, 022, 024 at A). Qualitative; no value."
+RLB-003,accept,"Quote verbatim in the same passage ('In Equation 1, errors from OPC, proximity bias, and stochastics are added linearly as they represent the systematic errors that repeat each die.'). Correctly used as the unmodelled above-RSS case."
+RLB-004,accept,"Quote verbatim in payload 11aa6865 (SPIE 2017, section 2). The same section says the first part of the equation is summed linearly for systematic and local stochastic errors, consistent with RLB-003. Grade A as RLB-002."
+RLB-005,accept,"research/Q2/model_handoff.md line 38, verbatim; the functional form in the item is the handoff's Delta_c(q) at lines 23-24. Grade C (derived handoff) right."
+RLB-006,accept,"research/Q2/model_handoff.md line 28, verbatim including the quoted words RSS and Linear."
+RLB-007,accept,"research/Q1/bracket.md line 19, verbatim. The note's reading (Q1 took multiplied yields as independence; on the curve adding D is an L-beta norm) is right."
+RLB-008,accept,"research/Q1/bracket.md line 17, verbatim; the table at line 12 gives gross yield 0.002 / 0.122 / 0.47 for (i)+(ii) and net 0.044 at line 14, as the value/low/high and item say. Grade D right (a bound, not a scenario). Ingest dry run: the unit 'per quarter (yield exponent, gross)' is kept as text (warning, not an error); acceptable."
+RLB-009,accept,"research/Q1/bracket.md line 42, verbatim including the bold markers. The note correctly limits it to common mode across tools, not to subsystems on one tool."

@@ -1,0 +1,705 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B13-005","read by a derivation","B13","","default.group.service_learn_q","2|8|20","2.0","8.0","20.0","quarters","2025-05-09","","","","B","","","T-580625e2a7","SMM relay of SMIC Q1 2025 call (opened): impact 'expected to continue for the next four to five months', then 'some time'","","","","","",""
+"B13b_subsystems-002.2","read by a derivation","B13b","scanner / light source: line-narrowing module and wavelength/bandwidth metrology","china_recal","0.2|0.5|0.8","0.2","0.5","0.8","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found. Gigaphoton SPIE abstract (snippet): line-narrowing module life 60 to 110 Bpls; Cymer 2018 via Silicon Semiconductor (opened): XLR 860ix halves bandwidth variation, which 'affects critical dimension uniformity'; CTS 2026 note 93 (local) on optics damage inside the source","","","","","",""
+"B13b_subsystems-013.2","read by a derivation","B13b","scanner / wafer handling (robots, pre-aligner, load ports)","china_recal","0.7|0.9|1.0","0.7","0.9","1.0","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found","","","","","",""
+"B13b_subsystems-020.2","read by a derivation","B13b","etch / RF delivery, endpoint and temperature calibration","china_recal","0.5|0.8|1.0","0.5","0.8","1.0","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found","","","","","",""
+"B13b_subsystems-024.2","read by a derivation","B13b","other_hbm / thinning, deposition and plating, inspection and metrology","china_recal","0.5|0.75|1.0","0.5","0.75","1.0","share","2026-10-13","","","","C","","","","Own engineering reasoning; no measured drift rate found","","","","","",""
+"B19-011","read by a derivation","B19","","allyfold.NL.solo_lag_q","0.25|0.75|3","0.25","0.75","3.0","quarters","2025","","","","C","","","T-70c46881ac","Nexperia: 46 days from the Chinese ban to the Dutch suspension (B17); B3 base rates","","","","","",""
+"B19-012","read by a derivation","B19","","allyfold.JP.solo_lag_q","0.5|2|8","0.5","2.0","8.0","quarters","2017-2026","","","","C","","","T-27841f5f34","Japan 2025-26 (no easing at 3.7 q); Korea 2017 (partial at 2.5 q, B3); my reasoning","","","","","",""
+"B2-006","read by a derivation","B2","","west.dy_magnet.stock_months","1|2.5|12","1.0","2.5","12.0","months","2026-10-12","","","","C","","","T-ad4b0d8fb8","US Census: cumulative shortfall of 1.2 months of normal NdFeB imports over Mar-Jul 2025; filings in earlier memo","","","","","",""
+"B20-012","read by a derivation","B20","","ai.divert_q","0|0.6|2.5","0.0","0.6","2.5","","2023Q1-2025Q4","","","","C","","","T-d30bd236c8","As smic.divert_q","","","","","",""
+"B21-022","cited by a handoff proposal; read by a derivation","B21","","hbm.metro.share_us","0.25|0.45|0.65","0.25","0.45","0.65","share of group","2024","","","","C","","","T-41c108fd57","The Substrate (opened, B): KLA ~63% of global metrology/inspection (2024), AMAT <8%; Onto (US) advanced-packaging inspection (recall)","","","","","",""
+"B6-016","read by a derivation","B6","","mem.cap.cover_training","0.05|0.3|0.5","0.05","0.3","0.5","","2025-09-18","","","","C","","","T-008d77f957","Huawei keynote (primary, opened): training has 'high requirements for interconnect bandwidth and memory access bandwidth'; bandwidth ratio 0.3-0.4","","","","","",""
+"B9-001","cited by a handoff proposal; read by a derivation","B9","","conv.chip_growth_q","0.01|0.07|0.13","0.01","0.07","0.13","per quarter","2026-09","","","","B","","","T-96f74b9fff","Goldman via itiger.com/news/1119315387 (opened); Epoch Huawei roadmap; chip_growth.md","","","","","",""
+"B9-002","read by a derivation","B9","","conv.growth_break_yr","2029|2031|2033","2029.0","2031.0","2033.0","year","2026-09","","","","C","","","T-bd2db99adf","Goldman unit path (growth halves after 2027); Epoch (HBM binds to 2028, then acceleration to 2030)","","","","","",""
+"B9-006","read by a derivation","B9","","hbm.growth_q","0|0.12|0.22","0.0","0.12","0.22","per quarter","2026-10","","","","C","","","T-f366f81726","chip_growth.md","","","","","",""
+"B9b-019","read by a derivation","B9b","","scenario.import_reach","0|0.4|0.85","0.0","0.4","0.85","share","2026-10","","","","C","","","T-2f0cd8301d","Component reach weighted by central flows: 0.31 without a remote-access rule, 0.52 with one (own arithmetic on Nvidia filings, BIS guidance 31 May 2026, Epoch Malaysia insight, and the leads' coefficients)","","","","","",""
+"P1A-049","read by a derivation","pair1_china_tool_parts","ESC lifetime, refurbishment and lead time","flow","Typical ESC replacement 12-24 months (case study 18 mo); refurbished ESC reaches 80-95% of new life; refurbishment turnaround 2-4 wks (complex 4-8); OEM new-ESC lead time 6-12 months; new OEM ESC $15-40k, refurbishment 30-50% of new","","","","months; USD","2026 (market report promo)","","","","C","","","S-f233d41948","ESC Refurbishment Services market summary (foriio, QY-type market report)","https://foriio.com/works/2313233","raw/sources/S-f233d41948","","","",""
+"P4S-023","read by a derivation","pair4_us_minerals_components","Tungsten","share","China ~79% of 2025 world mine output (67k of 85k t); no US mine since 2015; Feb 2025 Chinese controls; 2025 APT $331->$675/mtu, 65% concentrate $266->$551/mtu","","","","%; $/mtu","2026-01","","","","A","","","S-4b558d5625","USGS MCS 2026: Tungsten","https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tungsten.pdf","raw/sources/S-4b558d5625","","","",""
+"Q3-I-036","cited by a handoff keep row; cited by a handoff proposal","Q3","idle_underutilised / NEW_CXMT_ALL / all_tools","CXMT wafer-capacity utilisation, all three 12-inch lines (Hefei Ph1, Ph2, Beijing), and statement on idle equipment after DDR4 wafer starts stopped","85.45% (2022); 87.06% (2023); 92.46% (2024); 94.63% (2025H1)","","","","% of capacity","2022 to 2025-06-30","2024年底以来，DDR4产品停止投片导致该产品的产能利用率降低，单位折旧及摊销上升。DDR4产品停止投片后，公司会根据市场及客户需求预测，将原DDR4的产能及时调整至其他对应产品，不会涉及大量设备长时间闲置的情况。","Since end-2024 stopping DDR4 wafer starts lowered that product's utilisation; the company will re-assign the former DDR4 capacity to other products and this will not involve large amounts of equipment idle for long periods.","PDF p.38-39 (8-1-2-37/38), reply to Q3","A","","","S-6a029a875a","关于长鑫科技集团股份有限公司首次公开发行股票并在科创板上市预先审阅申请文件的第二轮问询函的回复","https://qxb-pdf-osscache.qixin.com/AnBaseinfo/4f77cb7e2aa32cc4566c529a4d4350e6.pdf","raw/sources/S-6a029a875a","build/source_text/S-6a029a875a-ffa03a3179-v3.txt","exact","research agent's saved excerpt"," 
+ 
+ 
+ 
+关于 
+长鑫科技集团股份有限公司 
+首次公开发行股票并在科创板上市
+预先审阅申请文件的第二轮问询函
+的回复 
+ 
+保荐机构（主承销商） 
+  
+北京市朝阳区建国门外大街 1 号 
+国贸大厦 2 座 27 层及 28 层 
+ 
+北京市朝阳区安立路 66 号 4 号楼 
+ 
+ 
+ 
+ 
+
+关于长鑫科技集团股份有限公司首次公开发行股票并在科创板上市预先审阅申请文件的第二轮问询函的回复 
+8-1-2-1 
+目 录 
+1. 关于控制权和股权 .................................................................................................. 3 
+2.关于前瞻性信息 ...................................................................................................... 25 
+3.关于客户和毛利率 .................................................................................................. 37 
+4.关于研发支出资本化 .............................................................................................. 42 
+5.关于关联方 .............................................................................................................. 54 
+ 
+关于长鑫科技集团股份有限公司首次公开发行股票并在科创板上市预先审阅申请文件的第二轮问询函的回复 
+8-1-2-2 
+上海证券交易所： 
+贵所于 2025 年 11 月 19 日出具的《关于长鑫科技集团股份有限公司首次公
+开发行股票并在科创板上市预先审阅申请文件的第二轮问询函》 （上证审阅 〔2025〕
+3 号） （以下简称“问询函”）已收悉。长鑫科技集团股份有限公司（以下简称
+“发行人”、“公司”） 与中国国际金融股份有限公司和中信建投证券股份有限
+公司（以下简称“保荐机构”） 、上海市锦天城律师事务所（以下简称“发行人
+律师”） "
+"Q4-3-036","cited by a handoff proposal","Q4","hbm_board_failure / A100 40GB (HBM2e) and H100 (HBM3, 96GB per the paper) / licensed","Per-GPU mean time between uncorrectable GPU-memory errors: A100 283,271 hours; H100 88,768 hours (3.2x lower). Error events that cause job failures, not replacements. Whole-GPU critical-error MTBE (system-wide) 1.4 h for A100 (14,821 errors) and 1.9 h for H100 (1,821 errors).","0.0246","0.0077","0.0246","0.0246","uncorrectable memory-error events per GPU per quarter: A100 0.0077, H100 0.0246","2.5 years to about 2024","the per GPU MTBE is 3.2 × lower on H100 GPUs at 88,768 hours versus 283,271 hours for A100 GPUs","(English original)","Sec 5 finding (i)","A","One quarter = 2,184 hours (91 days x 24). A100: 2,184/283,271 = 0.0077 events per GPU-quarter. H100: 2,184/88,768 = 0.0246 per GPU-quarter. Compare Llama 3 HBM3 interruptions (R3-001): 72/16,384 x (91.25/54) = 0.0074 per GPU-quarter, 3.3x lower than Delta's H100 memory-error rate (different definitions: Llama counts job interruptions attributed to HBM3; Delta counts uncorrectable memory error events).","","S-7d004cdf91","Story of Two GPUs: Characterizing the Resilience of Hopper H100 and Ampere A100 GPUs","https://arxiv.org/html/2503.11901v4","raw/sources/S-7d004cdf91","build/source_text/S-7d004cdf91-52ff38f7a9-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ Story of Two GPUs: Characterizing the Resilience of Hopper H100 and Ampere A100 GPUs 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Report GitHub Issue 
+ × 
+ 
+ 
+ Title: 
+ 
+ Content selection saved. Describe the issue below: 
+ Description: 
+ 
+ 
+ 
+ Submit without GitHub 
+ Submit in GitHub 
+ 
+ 
+ 
+ 
+ arXiv is now an independent nonprofit! 
+ Learn more 
+ × 
+ 
+ 
+ 
+ 
+ Back to arXiv 
+ 
+ 
+ 
+ 
+ Why HTML? 
+ 
+ 
+ 
+ 
+ Report Issue 
+ 
+ 
+ 
+ 
+ 
+ 
+ Back to Abstract 
+ 
+ 
+ 
+ 
+ 
+ 
+ Download PDF 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Abstract. 
+ 1  Introduction 
+ 2  Background 
+ 
+ 2.1  Delta  Specifications 
+ 2.2  Delta  GPU Operational Environment 
+ 2.3  NVIDIA GPU Error Categories 
+ 2.4  NVIDIA GPU Error Management 
+ 
+ 3  Methodology 
+ 
+ 3.1  Data Sources 
+ 3.2  Data Processing Pipeline 
+ 
+ 4  Characterizing GPU Resilience 
+ 
+ 4.1  Error Statistics and Result Highlights 
+ 4.2  GPU Error Propagation 
+ 
+ 4.2.1  GPU Memory-Error Propagation. 
+ 4.2.2  GPU Hardware-Error Propagation. 
+ 4.2.3  NVLink Interconnect-Error Propagation. 
+ 
+ 4.3  Examples of Error Propagation to User Jobs 
+ 
+ 5  Propagation of Errors to Jobs 
+ 
+ 5.1  Result Highlights 
+ 5.2  Job Statistics 
+ 5.3  Job Failure A"
+"Q4-3-039","cited by a handoff proposal","Q4","depreciation / servers (general, incl. AI training servers; not GPU-specific) / n/a","Change in accounting estimate effective 2024-01-01: servers' depreciation life from 3 years to 7 years (assembly equipment 5-10 to 3-7; R&D test equipment 5 to 3-5). Approved by the board (3rd board, 22nd meeting). Effect on 2024 net profit: +2,559.96 (10^4 yuan, i.e. +25.6m yuan).","28","12.0","28.0","28.0","quarters (server life 12 to 28 quarters; +16 quarters, +133%)","2024-01-01","服务器的折旧年限由 3 年变更为 7 年","Server depreciation life changed from 3 years to 7 years","PDF p.75 and p.138","A","3 years = 12 quarters; 7 years = 28 quarters; ratio 28/12 = 2.33.","","S-610d636b81","惠州市德赛西威汽车电子股份有限公司 2024年年度报告, 重要会计估计变更","https://static.cninfo.com.cn/finalpage/2025-03-15/1222806371.PDF","raw/sources/S-610d636b81","build/source_text/S-610d636b81-f623a5f3a3-v3.txt","exact","research agent's saved excerpt","惠州市德赛西威汽车电子股份有限公司 2024 年年度报告全文 
+1 
+惠州市德赛西威汽车电子股份有限公司 
+2024 年年度报告 
+2025-017 
+ 
+2025 年 3 月 
+  
+
+惠州市德赛西威汽车电子股份有限公司 2024 年年度报告全文 
+2 
+致投资者的信 
+产业新格局重塑，公司优势地位凸显 
+2024 年，全球汽车产业在智能化、网联化、电动化的浪潮中加速演进，中国汽车行业
+凭借强大的韧性与创新活力，成为这一变革的重要推动力量。新能源汽车的全面突破和智
+能化技术的快速普及仍 是行业发展的核心驱动力。在这一背景下，中国汽车行业通过产业
+链深度协同和技术创新引领重塑了新格局，为全球汽车产业变革提供了重要范本，也为未
+来的高质量发展奠定了坚实基础。 
+在中国市场，政策支持与技术创新的双轮驱动，推动智能驾驶产业迈向高质量发展新
+阶段。数据显示，2024 年中国汽车产销量分别达到 3,128.2 万辆和 3,143.6 万辆，同比增
+长 3.7%和 4.5%，出口 585.9 万辆，同比增长 19.3%。与此同时，海外市场格局也在发生深
+刻变化。欧美等发达地区加速推进电动化转型，通过政策引导和市场激励措施，推动新能
+源汽车的普及，为全球车企提供了广阔的市场空间。 
+面对行业变革，公司始终以科技创新为引擎，以客户需求为导向，在激烈的市场竞争
+中快速成长。2024 年，公司营业收入实现 276.18 亿元，同比增长 26.06%，2021 至 2024
+年复合增长率达到 42.38%。通过不断优化产品结构、提升技术实力、拓展市场空间，公司
+在全球汽车产业变革中占据了有利地位，进一步巩固了 公司在智能汽车电子领域的 领先优
+势，推动了新业务增长和市场份额的扩大。 
+科技赋能发展，聚焦汽车智能化各领域高效融合 
+公司专注于智能座舱、智能驾驶、网联服务三大核心领域，致力于打造高度集成的智
+能硬件平台与领先的软件算法体系，推动汽车智能化技术的突破与落地。作 为汽车智能化
+服务领域的先行者与创新者，公司始终站在技术发展的最前沿，凭借深厚的技术积淀和持
+续的研发投入，在行业内保持着显著的竞争优势。 
+公司始终坚持“创新驱动发展”的战略导向，将技术创新视为核心竞争力。在智能化
+1.0 的域集中时代，公司率先开发出域控制器，助力客户推进智能化进程；在智能化 2.0
+的域融合时代，公司与合作伙伴共同打造了行业最早的舱驾"
+"Q4-D-007","cited by a handoff proposal","Q4","stock_total","IDC card counts vs Epoch bottom-up flows into China","IDC/Epoch ~1.4 (2024) and ~1.6 (2025) on a consistent basis incl. other domestic vendors; ~1.7 (2024) and ~2.3 (2025) excluding them; H1 2025 ~1.6","","","","ratio of card counts","2025-12-31","","","","D","2024: IDC >2.7M vs Epoch H20 958k + Huawei 450k + Cambricon 25k + smuggled 171k = 1.60M (1.95M with the 345k IDC-derived other domestic). 2025: IDC ~4.0M vs H20 531k + Huawei 800k + Cambricon 110k + AMD 32k + smuggled 295k = 1.77M, or 2.49M with 0.72M other domestic (IDC). H1 2025: IDC >1.9M vs ~1.2M. Upside variant: IDC's excess Nvidia cards in 2025 (2.2M - 0.53M H20 - 0.29M smuggled = 1.37M) x an ASSUMED 0.15/0.36/0.73 H100e per card (L20/RTX-class to H100-class) = 0.2/0.5/1.0M H100e.","Q4-1-001;Q4-1-018;Q4-1-027;Q4-1-029;Q4-1-042;Q4-2-021;Q4-2-022","T-89f37522c0","Verifier derivation","","","","","",""
+"Q4-P19","a handoff proposal","Q4","proposed values for the model parameter conv.fu.use_share (Q4 handoff, 6. Use and idle rows under the FU definition)","conv.fu.use_share","0.8","0.3","0.8","0.95","share","2026-10-15","","","6. Use and idle rows under the FU definition","C","`conv.use_share` for the FU fleet: 0.3 / 0.8 / 0.95 (C). For the high and central: China Mobile reports in-network resource use above 90% (Q4-2-046); clusters sell out (B13); rents are rising (Q4-3-028/037). For the low: ChinaTalk's demand-side model needs a minimum installed base of only ~0.56M H100e (~0.37M actively used; Q4-2-040), about 0.24 of the FU stock in China. That is a demand floor, not a measurement.","Q4-2-046;B13-009;Q4-3-028;Q4-3-037;Q4-2-040","T-fb14cdce5e","research/Q4/model_handoff.md, section 6. Use and idle rows under the FU definition","","","","","",""
+"Q4-P20","a handoff proposal","Q4","proposed values for the model parameter conv.use_share_scattered (Q4 handoff, 6. Use and idle rows under the FU definition)","conv.use_share_scattered","0.3","0.2","0.3","0.4","share","2026-10-15","","","6. Use and idle rows under the FU definition","C","New `conv.use_share_scattered` (outside FU): 0.2 / 0.3 / 0.4 (B in B13; the Q4 additions are C): CAICT 36.8%, Inspur ~30% (B13), and a 千卡 centre below 30% (Q4-2-041). The CAICT pool is only ~0.43M card-equivalents (Q4-2-047), so its rate describes the scattered fleet, not the whole.","B13-008;B13-010;Q4-2-041;Q4-2-047","T-fb14cdce5e","research/Q4/model_handoff.md, section 6. Use and idle rows under the FU definition","","","","","",""
+"Q4-P21","a handoff proposal","Q4","proposed values for the model parameter conv.fu.idle_usable (Q4 handoff, 6. Use and idle rows under the FU definition)","conv.fu.idle_usable","0.8","0.5","0.8","1","share","2026-10-15","","","6. Use and idle rows under the FU definition","D","`conv.idle_usable`: within the FU fleet, idle capacity is the same class of chip, so 0.5 / 0.8 / 1.","","T-fb14cdce5e","research/Q4/model_handoff.md, section 6. Use and idle rows under the FU definition","","","","","",""
+"Q4-P22","a handoff proposal","Q4","proposed values for the model parameter conv.scattered_usable (Q4 handoff, 6. Use and idle rows under the FU definition)","conv.scattered_usable","0.1","0","0.1","0.3","share","2026-10-15","","","6. Use and idle rows under the FU definition","D","Add `conv.scattered_usable` 0 / 0.1 / 0.3 (D) for the excluded pool (aggregators sublet scattered GPUs; small clusters can serve inference but not frontier training).","","T-fb14cdce5e","research/Q4/model_handoff.md, section 6. Use and idle rows under the FU definition","","","","","",""
+"Q4-P23","a handoff proposal","Q4","proposed values for the model parameter conv.fu.use_share_end (Q4 handoff, 6. Use and idle rows under the FU definition)","conv.fu.use_share_end","0.9","0.8","0.9","0.97","share","2026-10-15","","","6. Use and idle rows under the FU definition","D","`conv.use_share_end` (FU) 0.8 / 0.9 / 0.97 by 2030 (D).","","T-fb14cdce5e","research/Q4/model_handoff.md, section 6. Use and idle rows under the FU definition","","","","","",""
+"Q5-R1-038","cited by a handoff proposal","Q5","fold event / E23","Commerce/BIS stops publishing Entity List additions of Chinese parties after Oct 2025 (>100 approved by interagency committee but unpublished incl. DeepSeek, CXMT); Under Secretary Kessler avoiding listings ""since late 2025"" to avoid escalation","2025-10","10.0","","2025.0","date (last additions month)","2026-06-18","The US has held off adding China’s AI startup DeepSeek, memory chipmaker CXMT and more than 100 other companies flagged as national security risks to a trade blacklist, according to two people familiar with the matter, as the Trump administration tries to avoid escalating tensions with Beijing.","","","C","","","S-bf90047b4f","DeepSeek, CXMT among Chinese firms awaiting US Entity List action (Reuters via Malay Mail, 18 Jun 2026)","https://www.malaymail.com/news/world/2026/06/18/deepseek-cxmt-among-chinese-firms-awaiting-us-entity-list-action-as-washington-weighs-trade-risks/224127","raw/sources/S-bf90047b4f","build/source_text/S-bf90047b4f-9c491019f8-v3.txt","exact","archived source (live capture)","hat matter to Malaysians. Make Malay Mail your preferred source when you search for news on Google.         First Published: Thursday, 18 Jun 2026 7:00 AM MYT           ×     Subscribe to Newsletter                         Subscribe               Commerce Department's Entity List restricts exports of US goods and technology List has not been updated since October, the longest stretch in over a decade Sources say a government committee has approved listings that have not been published Lack of additions to ‌list seen likely placing more US goods and technology in adversaries' hands Companies tagged but not listed supplied Russian drones recovered ​in Poland, source says WASHINGTON, June 18 — The US has held off adding China’s AI startup DeepSeek, memory chipmaker CXMT and more than 100 other companies flagged as national security risks to a trade blacklist, according to two people familiar with the matter, as the Trump administration tries to avoid escalating tensions with Beijing. DeepSeek, CXMT and other companies were approved by an interagency committee last year for addition to the Commerce Department’s Entity List, which is being reported for the first time.  Reuters is also exclusively reporting the large number of companies awaiting publication on the list.  DeepSeek, whose low-cost AI model sent shockwaves through the technology world in January 2025, has supported China’s military and intelligence operations, a senior US State Department official told Reuters last year, adding that the startup tried to use Southeast Asian shell companies to illegally access advanced US chips.  This year, Anthropic said it identified a campaign by DeepSeek and two other Chine"
+"Q6-1-006","cited by a handoff proposal","Q6","rule_us / rented","Earlier BIS regulatory draft (Mar 2026) reportedly withdrawn after just over a week after US AI industry opposition; Kessler (Jul 2026 House hearing) said no intent to replace the AI Diffusion Rule","","","","","qualitative","2026-03 / 2026-07","In March 2026, BIS issued another regulatory draft that was withdrawn after just over a week due to strong opposition from the US AI industry.","","sections 'A Loophole of Their Own Making' and 'Assessment'","D","","","S-9ae2a35a18","US Commerce Department Plans to Ban Remote Computing Power Leasing (Winzheng)","https://www.winzheng.com/en/article/us-commerce-remote-gpu-ban-china-ai-compute-crackdown-2026","raw/sources/S-9ae2a35a18","","exact","research agent's saved excerpt",""
+"Q6-1-023","cited by a handoff proposal","Q6","rented_growth / rented","Overseas leased capacity of Chinese hyperscalers in SemiAnalysis Datacenter Model: doubles 2026 to 2029, approaching ~4GW; EXCLUDES the hundreds of thousands of GPUs rented from Western clouds","4","","4.0","","GW leased capacity in 2029 ('approach ~4GW'); ~2 GW implied for 2026","2029 projection; report 2026-09-25","Overseas leasing by Chinese hyperscalers is set to double from 2026 to 2029 and approach ~4GW of leased capacity in our SemiAnalysis Datacenter Model.","","section 'The growth does not stop at China's border'","C","Doubling in 3 years = 26%/yr compound = ln(2)/12 = 0.058 per quarter on leased GW; linear +0.67 GW/yr. Facility GW -> H100e: if 40% GPU share of power (Epoch via Substrate) and Blackwell ~1 kW/GPU-share... I leave conversion to the draft (draft_flows.csv): at 1.06 H100e/kW IT (leads) 0.67 GW/yr x 0.8 IT/facility x 0.5 AI = 0.28M H100e/yr at 2026 chip efficiency.","","S-5608ebd184","The Chinese AI Infrastructure Boom: Introducing the SemiAnalysis China Datacenter Model (SemiAnalysis, free preview)","https://newsletter.semianalysis.com/p/the-chinese-ai-infrastructure-boom","raw/sources/S-5608ebd184","build/source_text/S-5608ebd184-ed231436e1-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ The Chinese AI Infrastructure Boom: Introducing the SemiAnalysis China Datacenter Model 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Subscribe Sign in The Chinese AI Infrastructure Boom: Introducing the SemiAnalysis China Datacenter Model 1,000+ facilities across 60+ operators mapped, built retail-first and flipped by AI, largest hyperscaler leases 1/5 national capacity, 100MW in 12 months, Eastern Data Western Compute Everlyn ,  Dylan Patel ,  and   Patrick Schaabi Sep 25, 2026 ∙  Paid 172 17 Share China sits at the frontier of the global model race. GLM 5.3 and Kimi K3 are the latest in a run of striking open-weights releases. ByteDance's Doubao serves 345M monthly users as China's ChatGPT, and Seedance is the State-Of-The-Art video generation model.  Every one of those models runs on a datacenter, and China has been building them at a pace that has gone largely unmeasured outside the country. The bigge"
+"Q6-2-027","cited by a handoff proposal","Q6","huawei_supply / licensed","Huawei roadmap dates announced 17 Sep 2026: Ascend 960DT (2 PFLOPS FP8, up to 288GB HBM, 9.6 TB/s) ready Q1 2027 (3 quarters ahead of plan); 960PR ready Q3 2027 (1 quarter ahead); 960 supernode of 4,096 cards (8 EFLOPS FP8, 1 PB HBM) air/liquid-cooled versions Q2/Q3 2027; Ascend 970 in 2028, 980 in 2029; 'one generation a year'","","","","","n/a (roadmap dates)","2026-09-17 (announcement)","华为宣布昇腾960芯片研发进度超出预期，性能实现倍增。960DT比原计划提前三个季度，2027年第一季度就绪；960PR比原计划提前一个季度，2027年第三季度就绪。未来，昇腾系列芯片将持续坚持一年一代的演进节奏。2028和2029年，华为将陆续推出昇腾970、980芯片","Huawei announced that Ascend 960 development is ahead of expectations with doubled performance. 960DT is three quarters ahead of the original plan, ready in Q1 2027; 960PR one quarter ahead, ready in Q3 2027. The Ascend line will keep a one-generation-a-year cadence; 970 and 980 follow in 2028 and 2029.","keynote: 'Ascend 960 progress ahead of schedule'","A","","","S-0b4406bd11","华为全联接大会2026开幕：轮值董事长汪涛分享华为AI战略举措 (C114)","https://www.c114.com.cn/4app/3542/a1317819.html","raw/sources/S-0b4406bd11","","exact","research agent's saved excerpt",""
+"Q6-3-010","cited by a handoff proposal","Q6","smuggled_trend / smuggled","H100e smuggled into China per year and cumulative, Monte Carlo of diversion cases + grey-market resale","480000","189000.0","480000.0","1289000.0","H100e per year, 2025 (2024: 159k [64k-419k]; cumulative to end-2025: 663k [294k-1,593k])","2025 (published Apr 2026)","Our central estimate is that roughly 660,000 H100-equivalents have been smuggled to China through the end of 2025, with substantial uncertainty (90% CI: 290,000 to 1.6 million).","","","B","none (stated). Growth 2024->2025: 480/159 = x3.0 (median) = ln(3.0)/4 = +0.27/quarter averaged over the year.","","S-fc31cc1c07","Diversion and resale: estimating compute smuggling to China (Epoch AI, Juniewicz)","https://epoch.ai/blog/chip-smuggling","raw/sources/S-fc31cc1c07","build/source_text/S-fc31cc1c07-59af0c9d20-v3.txt","exact","archived source (live capture)","91k–1,012k] 20 466k [211k–1,086k] 
+ H100e CNAS ChinaTalk Epoch 2024 103k [13k–599k] — 159k [64k–419k] 2025 — 312k [176k–565k] 480k [189k–1,289k] Cumulative — 452k [194k–1.3M] 663k [294k–1,593k] Quarterly extrapolation We produce quarterly estimates of compute smuggled in 2024 and 2025. For 2024, we allocate the annual estimate across quarters using H100 production volume, lagged by one quarter — this captures the expected vendor ramp-up over the course of the year as chip supply grows and more sellers enter the market. The resulting Q1–Q4 weights are roughly [0.18, 0.23, 0.27, 0.33]. For 2025, we allocate based on the pre-ban / ban / post-ban structure used in the resale model. 
+ Conclusion Our central estimate is that roughly 660,000 H100-equivalents have been smuggled to China through the end of 2025, with substantial uncertainty (90% CI: 290,000 to 1.6 million). At the lower end, smuggling is a meaningful but secondary channel, and most chips moving in violation of export controls have already resulted in an indictment or at least an investigation. At the upper end, smuggling exceeds legal channels as a source of AI compute within China. A big driver of this range is how much smuggling never surfaces. A 10% detection rate and a 80% detection rate imply very different totals, and the available evidence does not allow us to choose between them with confidence. The evidence from the robust gray market within China helps tighten our confidence intervals, though they remain wide. It is unclear what the future holds: smuggling increased from 2024 to 2025"
+"Q6-3-011","cited by a handoff proposal","Q6","smuggled_trend / smuggled","Epoch quarterly H100e smuggled, 2024Q1 to 2025Q4","96000","","96000.0","","H100e in 2025Q4 (series: 2024 28k,36k,43k,52k; 2025 70k,131k,117k,96k)","2025Q4","For 2025, we allocate based on the pre-ban / ban / post-ban structure used in the resale model.","","","C","Sum of 2025 quarters = 70+131+117+96 = 414k (below the 480k annual median: medians do not add). 2025Q4 annualised = 384k; 2025Q2-Q3 (H20 ban) peak 131k/117k. 2025Q4/2025Q2 = 0.73 => -0.08 per quarter over two quarters (my arithmetic).","","S-fc31cc1c07","Diversion and resale (Epoch AI), 'Estimated AI compute smuggled into China each quarter' chart","https://epoch.ai/blog/chip-smuggling","raw/sources/S-fc31cc1c07","build/source_text/S-fc31cc1c07-59af0c9d20-v3.txt","exact","archived source (live capture)","lk Epoch 2024 136k [17k–772k] — 169k [66k–440k] 2025 — 216k [123k–388k] 280k [110k–751k] Cumulative — 378k [191k–1,012k] 20 466k [211k–1,086k] 
+ H100e CNAS ChinaTalk Epoch 2024 103k [13k–599k] — 159k [64k–419k] 2025 — 312k [176k–565k] 480k [189k–1,289k] Cumulative — 452k [194k–1.3M] 663k [294k–1,593k] Quarterly extrapolation We produce quarterly estimates of compute smuggled in 2024 and 2025. For 2024, we allocate the annual estimate across quarters using H100 production volume, lagged by one quarter — this captures the expected vendor ramp-up over the course of the year as chip supply grows and more sellers enter the market. The resulting Q1–Q4 weights are roughly [0.18, 0.23, 0.27, 0.33]. For 2025, we allocate based on the pre-ban / ban / post-ban structure used in the resale model. 
+ Conclusion Our central estimate is that roughly 660,000 H100-equivalents have been smuggled to China through the end of 2025, with substantial uncertainty (90% CI: 290,000 to 1.6 million). At the lower end, smuggling is a meaningful but secondary channel, and most chips moving in violation of export controls have already resulted in an indictment or at least an investigation. At the upper end, smuggling exceeds legal channels as a source of AI compute within China. A big driver of this range is how much smuggling never surfaces. A 10% detection rate and a 80% detection rate imply very different totals, and the available evidence does not allow us to choose between them with confidence. Th"
+"Q6-3-012","cited by a handoff proposal","Q6","seizure / smuggled","detection rate of smuggled compute assumed by Epoch (share of diverted compute that surfaces in an indictment or investigation)","0.25","0.1","0.25","0.8","share (median; 90% CI)","method, 2024-2025","We consider a wide range of detection rates (90% CI: 10-80%; median 25%).","","","C","Prior from tax evasion (25%) and corporate fraud (33%) per Epoch footnote; not measured on chips. No seizure-rate data exists in the record: DOJ's one stated seizure is >$50M vs >=$160M exported (Q6R3-001).","","S-fc31cc1c07","Diversion and resale (Epoch AI)","https://epoch.ai/blog/chip-smuggling","raw/sources/S-fc31cc1c07","build/source_text/S-fc31cc1c07-59af0c9d20-v3.txt","fuzzy","archived source (live capture)","n each side of the model. Compute diversion The key uncertainties here are: 
+ What proportion of diverted compute has been detected?
+ 
+ We don’t know what proportion of smuggled compute succeeded at not triggering an investigation 
+ There may be ongoing investigations that have not yet been publicized or resulted in an indictment 14 
+ 
+ 
+ What proportion of allegedly diverted compute made it to China?
+ 
+ Attempted diversion doesn’t mean successful diversion 
+ Allegations can be false, as many cases are not yet proven in a court of law 
+ 
+ 
+ The biggest driver of uncertainty on the diversion side is that we don’t know what fraction of diversion has been observed. The large-scale smuggling schemes detected and reported so far could represent the majority of the volume, or they might be just a small fraction of the total flows. We consider a wide range of detection rates (90% CI: 10–80%; median 25% 15 ). This is higher than some other illicit flows because successfully identifying a perpetrator can provide substantial information about earlier flows. Detection is easier than interception — if a repeat offender is ever caught, this reveals previous transactions. In addition to uncertainty about detection, there is also some uncertainty around allegations. Even after indictments are made public, there is not always clear information about  how many  of  what kinds  of chips were moved  when . In the largest indictment to date,  the DOJ alleges  that $2.5"
+"Q6-3-013","cited by a handoff proposal","Q6","case / smuggled","Nvidia hardware imported since 2023 through Nov 2025 (>= 136,000 GPUs, >= $4.6bn) vs ~86,000 GPUs cataloged on site by Nvidia","136000","86000.0","136000.0","136000.0","GPUs imported (high) vs cataloged on site (low); gap ~50,000","2023 to 2025-11","Since its founding in 2023 through November of this year, Megaspeed has imported Nvidia hardware worth at least $4.6 billion, containing at least 136,000 Nvidia graphics processing units, or GPUs","","","C","Gap 136k - 86k = ~50k GPUs 'missing' (Epoch models 0-50,000 diverted, mostly Blackwell: ~111k H100e at 2.53 H100e/GPU x 0.88; Epoch table ~111k H100e for 50k chips). My subtraction.","","S-fc31cc1c07","Epoch AI footnote 9 quoting Bloomberg on Megaspeed","https://epoch.ai/blog/chip-smuggling","raw/sources/S-fc31cc1c07","build/source_text/S-fc31cc1c07-59af0c9d20-v3.txt","exact","archived source (live capture)","he detection rate is between 10-60% (90% CI), with a median of 24.5%. In addition to an overall reporting discount, for each case, there is case specific uncertainty about whether purportedly missing or attempted diverted chips made it to China.  
+ 
+ 
+ Compute capacity in the equivalent number of Nvidia H100s, based on dense 8-bit operations per second.  
+ 
+ 
+ OEM $ is Original equipment manufacturer price - resale rates could be 1.5x-2x higher and are sometimes included in parentheses when provided by the source  
+ 
+ 
+ Megaspeed and Company-1 in the Supermicro indictment appear to be different companies. Reporting suggests that Megaspeeds suppliers are  Aivres  and Nvidia directly.  
+ 
+ 
+ “Since its founding in 2023 through November of this year, Megaspeed has imported Nvidia hardware worth at least $4.6 billion, containing at least 136,000 Nvidia graphics processing units, or GPUs” … “Across the sites, Nvidia cataloged Megaspeed-owned servers and racks equivalent to some 86,000 GPUs.”  
+ 
+ 
+ Believed to have reached China, per the plea deal  
+ 
+ 
+ “When the broker who calls himself William was arranging the $120 million order for the Chinese electrical appliance company, the order was so big that it triggered a mandatory on-site inspection by personnel from Nvidia, who wanted to ensure that the costly equipment was properly installed.”  
+ 
+ 
+ For example, it is unclear what proportion of the smuggled chips observed by the Financial Times in their mid-2025 reporting on smuggling during the H20 ban period overlapped with the chips covered by the total in the subsequent"
+"Q6-D-002","cited by a handoff proposal","Q6","rented_growth / rented","SemiAnalysis overseas leased GW (2 to ~4 GW, 2026-29) converted to H100e additions per year","0.55","0.33","0.55","0.8","M H100e per year","2026-2029","","","","C","+2 GW over 3 years = 0.667 GW/yr. Epoch Blackwell-era density: 1,234 (Nusajaya), 1,140 (Kempas), 1,172 (Batam) H100e per MW of Epoch 'current power'; use 1,000-1,200. AI share of leased capacity 0.5-1.0 (not stated by SemiAnalysis). 0.667 GW x 0.5 x 1,000 = 0.33M; x 1.0 x 1,200 = 0.80M; central 0.55M. At 2026 chip efficiency; per-watt gains add 0.04-0.085/q (B9).","Q6-1-009;Q6-1-010;Q6-1-023","S-5608ebd184","Derivation from SemiAnalysis (Q6-1-023) and Epoch H100e/MW","https://newsletter.semianalysis.com/p/the-chinese-ai-infrastructure-boom","raw/sources/S-5608ebd184","build/source_text/S-5608ebd184-ed231436e1-v3.txt","","",""
+"Q6-D-003","cited by a handoff proposal","Q6","projection / smuggled","Smuggled flow as a multiple of domestic output per quarter (0.30M H100e/q), 2025 estimates","0.40","0.26","0.4","0.4","x domestic output per quarter","2025","","","","C","Epoch 2025 480k/4/300k = 0.40; ChinaTalk 312k/4/300k = 0.26; Epoch 2025Q4 allocation 96k/300k = 0.32. 90% CIs reach 1.07 (Epoch 1,289k/4/300k).","Q6-3-010;Q6-3-011","S-fc31cc1c07","Derivation from Epoch (Q6-3-010/011) and ChinaTalk","https://epoch.ai/blog/chip-smuggling","raw/sources/S-fc31cc1c07","build/source_text/S-fc31cc1c07-59af0c9d20-v3.txt","","",""
+"Q7-A-012","cited by a handoff proposal","Q7","customs / CN_ALL / wafer grinder (tariff line 84861020)","China imports on 84861020 (grinding machines FOR THE MANUFACTURE OF BOULES OR WAFERS, i.e. substrate making per tariff text), customs units, 2019-2025 all partners summed (no W00 row in file): 421/282/612/811/616/561/518 units; US$168.5/148.8/330.8/375.1/436.0/382.6/439.8m. 2025 origin by value: JPN 72% (415 u), SGP 21%, DEU 3%, KOR 1%, USA 1%. Whether HBM device-wafer backgrinders are declared here or on 84862090 is not established: upper-bound/mixed proxy only.","518","282.0","518.0","811.0","units/yr (customs)","2019-2025","CHN,DEU,M,84861020,8,2019,A,5523905.0,3.0,u,51080.0,comtrade_tariffline
+CHN,DEU,M,84861020,8,2021,A,12669827.0,10.0,u,167180.0,comtrade_tariffline
+CHN,DEU,M,84861020,8,2023,A,16022054.0,13.0,u,221149.0,comtrade_tariffline
+CHN,DEU,M,84861020,8,2024,A,23545653.0,52.0,u,305075.0,comtrade_tariffline","units by year 2019-2025: [421, 282, 612, 811, 616, 561, 518]; value USD m: [np.float64(168.5), np.float64(148.8), np.float64(330.8), np.float64(375.1), np.float64(436.0), np.float64(382.6), np.float64(439.8)]; value shares by origin 2019-2025: {""JPN"": [0.793, 0.812, 0.835, 0.726, 0.829, 0.863, 0.724], ""SGP"": [0.066, 0.116, 0.059, 0.183, 0.102, 0.053, 0.214], ""DEU"": [0.033, 0.0, 0.038, 0.041, 0.037, 0.062, 0.034], ""USA"": [0.02, 0.031, 0.002, 0.002, 0.003, 0.001, 0.009], ""KOR"": [0.03, 0.024, 0.027, 0.023, 0.015, 0.016, 0.009]}","rows reporter=CHN flow=M freq=A hs_code=84861020","A","shares computed as partner value / sum of partner values on the line-year (script work/scripts/A3_cust_cands.py; csv work/teamA/A3_china_imports_by_partner_annual.csv)","","T-d5a0ef606b","UN Comtrade tariff-line data, China imports, local copy trade_data/clean/comtrade_tl.csv","local:trade_data/clean/comtrade_tl.csv","","","exact","research agent's saved excerpt",""
+"Q7-A-015","cited by a handoff proposal","Q7","customs / CN_ALL / dry etch incl. deep silicon etch (tariff line 84862041)","China imports on 84862041 (plasma dry etch, all front-end uses), units 2019-2025: 1097/1276/1945/1599/1476/1551/1627; US$1,842.6/2,449.9/4,288.6/3,744.4/4,396.1/5,210.5/6,421.0m. 2025 origin by value MYS 39% (283 u), JPN 30% (430 u), TWN 13%, KOR 6%, USA 5% (293 u). TSV etchers are an unidentifiable subset.","1627","1097.0","1627.0","1945.0","units/yr (customs)","2019-2025","CHN,JPN,M,84862041,8,2019,A,456390273.0,141.0,u,1136581.0,comtrade_tariffline
+CHN,JPN,M,84862041,8,2021,A,1184715312.0,452.0,u,2752401.0,comtrade_tariffline
+CHN,JPN,M,84862041,8,2023,A,1514134758.0,456.0,u,4270886.0,comtrade_tariffline
+CHN,JPN,M,84862041,8,2024,A,2173960825.0,488.0,u,4071116.0,comtrade_tariffline","units by year 2019-2025: [1097, 1276, 1945, 1599, 1476, 1551, 1627]; value USD m: [np.float64(1842.6), np.float64(2449.9), np.float64(4288.6), np.float64(3744.4), np.float64(4396.1), np.float64(5210.5), np.float64(6421.0)]; value shares by origin 2019-2025: {""MYS"": [0.048, 0.063, 0.078, 0.193, 0.302, 0.24, 0.391], ""JPN"": [0.248, 0.27, 0.276, 0.311, 0.344, 0.417, 0.3], ""TWN"": [0.029, 0.069, 0.084, 0.123, 0.139, 0.166, 0.133], ""USA"": [0.446, 0.349, 0.317, 0.178, 0.083, 0.064, 0.051], ""KOR"": [0.116, 0.1, 0.132, 0.1, 0.061, 0.057, 0.063], ""SGP"": [0.08, 0.107, 0.08, 0.058, 0.043, 0.029, 0.044]}","rows reporter=CHN flow=M freq=A hs_code=84862041","A","shares computed as partner value / sum of partner values on the line-year (script work/scripts/A3_cust_cands.py; csv work/teamA/A3_china_imports_by_partner_annual.csv)","","T-d5a0ef606b","UN Comtrade tariff-line data, China imports, local copy trade_data/clean/comtrade_tl.csv","local:trade_data/clean/comtrade_tl.csv","","","exact","research agent's saved excerpt",""
+"Q7-A-019","cited by a handoff keep row; cited by a handoff proposal","Q7","customs / CN_ALL / assembly machines n.e.s. (tariff line 84864029), where die/TC bonders are expected","China imports on 84864029 (other machines for assembling/encapsulating semiconductor devices; the most plausible line for TC/die bonders, also die attach, flip-chip, sorters), units 2019-2025: 4553/7236/10312/5755/3521/3557/4008; US$657.5/842.7/1,583.6/1,253.3/898.8/866.4/1,019.7m. 2025 origin by value: CHN (re-imports of China-origin goods) 26% (1,228 u, US$269m), JPN 21%, KOR 13% (251 u, US$135.6m), AUT 9%, MYS 8%. Korean-origin value on this line: US$47.9m (2023), 118.8m (2024), 135.6m (2025).","4008","3521.0","4008.0","10312.0","units/yr (customs)","2019-2025","CHN,AUT,M,84864029,8,2019,A,7780443.0,60.0,u,107624.0,comtrade_tariffline
+CHN,AUT,M,84864029,8,2021,A,28491486.0,30.0,u,80438.0,comtrade_tariffline
+CHN,AUT,M,84864029,8,2023,A,35231054.0,69.0,u,138744.0,comtrade_tariffline
+CHN,AUT,M,84864029,8,2024,A,36754397.0,23.0,u,75131.0,comtrade_tariffline","units by year 2019-2025: [4553, 7236, 10312, 5755, 3521, 3557, 4008]; value USD m: [np.float64(657.5), np.float64(842.7), np.float64(1583.6), np.float64(1253.3), np.float64(898.8), np.float64(866.4), np.float64(1019.7)]; value shares by origin 2019-2025: {""JPN"": [0.232, 0.21, 0.273, 0.246, 0.204, 0.266, 0.207], ""CHN"": [0.186, 0.2, 0.234, 0.204, 0.12, 0.17, 0.264], ""KOR"": [0.099, 0.086, 0.088, 0.097, 0.053, 0.137, 0.133], ""AUT"": [0.012, 0.018, 0.018, 0.016, 0.039, 0.042, 0.086], ""NLD"": [0.024, 0.085, 0.04, 0.05, 0.104, 0.005, 0.008], ""SGP"": [0.019, 0.047, 0.033, 0.058, 0.088, 0.061, 0.057]}","rows reporter=CHN flow=M freq=A hs_code=84864029","A","shares computed as partner value / sum of partner values on the line-year (script work/scripts/A3_cust_cands.py; csv work/teamA/A3_china_imports_by_partner_annual.csv)","","T-d5a0ef606b","UN Comtrade tariff-line data, China imports, local copy trade_data/clean/comtrade_tl.csv","local:trade_data/clean/comtrade_tl.csv","","","exact","research agent's saved excerpt",""
+"Q7-A-090","cited by a handoff keep row; cited by a handoff proposal","Q7","vendor_mix / CXMT_HBM_BE / Hanmi TC bonders at CXMT (several units delivered 2024) and use for small-volume HBM3E","Claim (one story): SemiAnalysis (June 2026, paid section, not opened) 'confirmed' Hanmi delivered several TC bonders to CXMT in 2024, as relayed by Ajunews 2026-09-02 (Beijing columnist). Counter-claim kept: The Bell 2025-06-23 headline rates the CXMT-delivery report '[일부사실]' (partly true) with Hanmi saying 'we trade with China but CXMT is not a customer' (Team B B2-117/B3-107, Team C C2-113 = same item). Both may hold if tools reached CXMT via a third party or the denial means 'not a direct customer'. Whether Hanmi tools run CXMT's HBM3E line is unconfirmed (Ajunews; both companies declined comment).","","","","","qualitative ('several' units; delivered 2024)","2026-09-02 (article); delivery in 2024","반도체 전문 분석업체 세미애널리시스도 2026년 6월 CXMT의 HBM 공급망을 분석하면서 한미반도체가 2024년 CXMT에 여러 대의 TC 본더를 납품한 사실을 확인했다고 밝혔다","The semiconductor analysis firm SemiAnalysis also said, in its June 2026 analysis of CXMT's HBM supply chain, that it had confirmed Hanmi Semiconductor delivered several TC bonders to CXMT in 2024.","article body paras 3-6","C","","Q7-A-032;Q7-A-067","S-d9dff66278","[조용성의 현실중국] CXMT의 HBM3E 생산, TC본더는 어디서 조달했나","https://www.ajunews.com/view/20260902122111400","raw/sources/S-d9dff66278","build/source_text/S-d9dff66278-632635eeef-v3.txt","exact","archived source (live capture)","3 상용화 일정이 불투명하다는 평가를 받았다. 대만 매체 디지타임스는 CXMT의 HBM3 양산이 2026년에도 어려울 가능성이 있다고 보도했고, 중국 업계에서는 발열과 낮은 수율 문제가 안정적 생산을 가로막고 있다는 분석도 나왔다. HBM은 HBM2, HBM2E, HBM3, HBM3E, HBM4 순으로 세대를 거듭하며 발전해 왔다. HBM3E는 HBM3의 성능을 높인 개선형 제품이다. CXMT는 HBM3 대량 양산 단계를 거치지 않고, 축적된 기술을 활용해 HBM3E의 소량 생산 단계까지 갈 수 있었던 것으로 풀이된다. 
+ 
+관심은 자연스럽게 장비로 옮겨간다. HBM 생산에는 D램을 수직으로 쌓아 접합하는 열압착 본더(TC 본더)가 필수적이다. TC 본더 시장은 사실상 한미반도체가 독점해 왔다. 미국은 2024년 12월 대중 반도체 장비 규제를 강화하면서 중국 기업들에 대한 첨단 반도체 장비 반입을 금지시켰다. 이어 2025년 5월에는 한미반도체가 중국 고객들에게 TC 본더 출하를 중단하겠다고 통보했다는 보도가 나왔다.  
+ 
+ 
+ 
+ 관련기사 韓 금융권 해킹 악용 '아르텍스'…중국서 유료 플랫폼으로 재출시 중국 국가발전개혁위원회, 석유제품 가격 조정 보류 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+IT 전문 블로거 노마드세미는 2025년 6월 게시한 글에서 CXMT가 한미반도체의 TC 본더를 선제적으로 구매해 비축하고 있을 것이라고 분석했다. 반도체 전문 분석업체 세미애널리시스도 2026년 6월 CXMT의 HBM 공급망을 분석하면서 한미반도체가 2024년 CXMT에 여러 대의 TC 본더를 납품한 사실을 확인했다고 밝혔다.  
+ 
+두 자료를 종합하면, CXMT가 2024년에 이미 납품받은 한미반도체의 TC 본더를 수출 통제와 출하 중단이 본격화되기 전에 확보해 놓았다가 이번 HBM3E 소량 생산에 활용했을 가능성이 제기된다. 다만 현재 HBM3E 생산 라인에 한미반도체 장비가 실제로 가동되고 있는지는 공식적으로 확인되지 않았다. CXMT와 한미반도체 모두 관련 문의에 논평을 거부하고 있다.  
+ 
+한편 CXMT는 27일 상하이거래소 커촹반(科創板, 과학기술주 전용 거래시장)에 상장됐다. 상장을 통해 CXMT는 666억 위안(13조5700억원)을 조달했다. CXMT는 조달된 자금을 생산능력 확대, 연구개발 확대에 사용할 것이라고 밝혔다. 특히 투자의 상당부분이 HBM 개발에 투입될 것으로 예상된다. 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ #CXMT 
+ #HBM3E 
+ #TC본더 
+ 
+ 
+ 
+ 
+ 좋아요 0 
+ 나빠요 1 
+ 
+   
+ ©'5개국어 글로벌 경제신문' 아주경제. 무단전재·재배포 금지 
+ 
+ 
+ 
+ 
+ 댓글 0 
+ 
+ 
+ 
+ 
+ 
+ 
+ 0  / 300 
+ 등록 
+ 
+ 
+ 
+ 
+ 
+ 더보기 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+   
+ 
+ 
+ 추천  기사 
+ 
+ 
+ 
+ 시한 지났는데 전공의 복귀"
+"Q7-C-016","cited by a handoff proposal","Q7","readiness / CN_ALL / TCB thermo-compression bonder (fluxless / plasma)","H1 2026 report: TCB bonder 'continues sampling/proofing with multiple customers' (customers unnamed); names HBM 3D stacking, CoWoS/CoPoS, CPO as target uses. No units, orders or revenue given for TCB. Same report: separate high-speed eutectic die bonder orders exceeded RMB 100M in H1 2026 (power/discrete, not HBM)","","","","","","2026-06-30","公司与多家客户持续开展打样验证工作。","The company continues sampling/proofing work with multiple customers.","pdf.js p13","A","","","S-91300af82f","快克智能装备股份有限公司2026年半年度报告","https://pdf.dfcfw.com/pdf/H2_AN202608261828484836_1.pdf","raw/sources/S-91300af82f","build/source_text/S-91300af82f-833df06c73-v3.txt","exact","research agent's saved excerpt","快克智能装备股份有限公司2026 年半年度报告
+1 / 168
+公司代码：603203 公司简称：快克智能
+快克智能装备股份有限公司
+2026 年半年度报告
+快克智能装备股份有限公司2026 年半年度报告
+2 / 168
+重要提示
+一、 本公司董事会及董事、高级管理人员保证半年度报告内容的真实性、准确性、完整性，不存
+在虚假记载、误导性陈述或重大遗漏，并承担个别和连带的法律责任。
+二、 公司全体董事出席董事会会议。
+三、 本半年度报告未经审计。
+四、 公司负责人戚国强、主管会计工作负责人蒋素蕾及会计机构负责人（会计主管人员）殷文贤
+声明：保证半年度报告中财务报告的真实、准确、完整。
+五、 董事会决议通过的本报告期利润分配预案或公积金转增股本预案
+公司2026年半年度拟以实施权益分派股权登记日的股本为基数，向股东每10股派发现金红利0.7
+元（含税）。本年度不送红股，剩余未分配利润结转至下半年度。
+六、 前瞻性陈述的风险声明
+√适用 □不适用
+本报告内容涉及的未来计划、规划等前瞻性陈述，因存在不确定性，不构成公司对投资者的实质
+承诺，请投资者注意投资风险。
+七、 是否存在被控股股东及其他关联方非经营性占用资金情况
+否
+八、 是否存在违反规定决策程序对外提供担保的情况
+否
+九、 是否存在半数以上董事无法保证公司所披露半年度报告的真实性、准确性和完整性
+否
+十、 重大风险提示
+公司已在本报告中详细描述存在的行业风险、市场风险等，具体详见“第三节 管理层经营与分
+析”之“五、其他披露事项”之“（一）可能面对的风险”相关内容。
+十一、 其他
+□适用 √不适用
+快克智能装备股份有限公司2026 年半年度报告
+3 / 168
+目录
+第一节 释义 .................................................................... 4
+第二节 公司简介和主要财务指标 ..................................................6
+第三节 管理层讨论与分析 ........................................................9
+第四节 公司治理、环境和社会 ...................................................21
+第五节 重要事项 ............................................................... 24
+第六节 股份变动及股东情况 .....................................................3"
+"Q7-C-017","cited by a handoff proposal","Q7","qualification / CN_ALL / TCB thermal-compression bonder","Sample-validation with 'a few customers' (几家客户), as of 2026-05-13 investor-platform reply; no unit, customer or HBM-specific statement","","","","","","2026-05-13","公司的TCB热压键合设备正与几家客户进行打样验证。","The company's TCB thermal-compression bonding equipment is undergoing sample validation with several customers.","article body","C","","","S-32fb1e4f3f","打破海外高端市场垄断，快克智能，TCB热压键合设备进入客户打样验证 (Toutiao relay of investor-platform reply)","https://www.toutiao.com/article/7639282919822983730/","raw/sources/S-32fb1e4f3f","build/source_text/S-32fb1e4f3f-2f6268358c-v3.txt","exact","research agent's saved excerpt","   "
+"Q7-C-107","cited by a handoff keep row; cited by a handoff proposal","Q7","ramp_rate / CN_ALL / thin-film deposition (PECVD/ALD/SACVD), generic fab tool","Piotech's own stated duration of the customer-fab qualification cycle: first order from a new customer or for a new process, from requirements to final acceptance; and repeat order, from shipment to acceptance","","6.0","","24.0","months, first/new-process order: 6-24 'or longer'; repeat order, shipment to acceptance: 3-24","2022-04 (prospectus; data to 2021-09)","对于新客户的首台订单或新工艺订单设备，一般从前期的客户需求沟通、方案设计、样机试制、场内工艺测试与调优到客户端样机安装调试、工艺验证到最后的工艺验证和产品验收通过，整个流程可能需要 6-24 个月甚至更长时间。对于重复订单设备，由于已通过客户工艺验证，新到设备的工艺技术一般无需做较大改动，从出货到设备验收通常需要 3-24 个月的时间。","For a new customer's first order or a new-process order, the whole flow from requirements, design, prototype, in-house process tuning, on-site installation and process validation to acceptance may take 6-24 months or longer. For repeat orders (process already validated), shipment to acceptance usually takes 3-24 months.","PDF p.5, risk factor (三)产品验收周期较长风险","A","","","S-2056541d29","拓荆科技首次公开发行股票并在科创板上市招股说明书 (STAR IPO prospectus)","https://static.cninfo.com.cn/finalpage/2022-04-14/1212913465.PDF","raw/sources/S-2056541d29","build/source_text/S-2056541d29-665af58eeb-v3.txt","exact","research agent's saved excerpt","本次股票发行后拟在科创板市场上市，该市场具有较高的投资风险。科创板
+公司具有研发投入大、经营风险高、业绩不稳定、退市风险高等特点，投资者面
+临较大的市场风险。 投资者应充分了解科创板市场的投资风险及本公司所披露的
+风险因素，审慎作出投资决定。 
+ 
+ 
+ 
+ 
+ 
+拓荆科技股份有限公司 
+（辽宁省沈阳市浑南区水家 900 号） 
+首次公开发行股票并在科创板上市招股说明书 
+  
+ 
+ 
+ 
+ 
+保荐机构（主承销商） 
+ 
+（深圳市福田区福田街道福华一路 111 号） 
+ 
+联席主承销商 
+ 
+（北京市西城区阜成门外大街 29 号 1-9 层） 
+
+拓荆科技股份有限公司                                                              招股说明书 
+1-1-1 
+发行人声明 
+中国证监会、交易所对本次发行所作的任何决定或意见，均不表明其对注册
+申请文件及所披露信息的真实性、准确性、完整性作出保证，也不表明其对发行
+人的盈利能力、投资价值或者对投资者的收益作出实质性判断或保证。任何与之
+相反的声明均属虚假不实陈述。 
+根据《证券法》的规定，股票依法发行后，发行人经营与收益的变化，由发
+行人自行负责；投资者自主判断发行人的投资价值，自主作出投资决策，自行承
+担股票依法发行后因发行人经营与收益变化或者股票价格变动引致的投资风险。 
+发行人及全体董事、监事、高级管理人员承诺招股说明书及其他信息披露资
+料不存在虚假记载、误导性陈述或重大遗漏，并对其真实性、准确性、完整性承
+担个别和连带的法律责任。 
+发行人第一大股东承诺本招股说明书不存在虚假记载、 误导性陈述或重大遗
+漏，并对其真实性、准确性、完整性承担个别和连带的法律责任。 
+公司负责人和主管会计工作的负责人、 会计机构负责人保证招股说明书中财
+务会计资料真实、完整。 
+发行人及全体董事、监事、高级管理人员以及保荐人、承销的证券公司承诺
+因发行人招股说明书及其他信息披露资料有虚假记载、误导性陈述或者重大遗
+漏，致使投资者在证券发行和交易中遭受损失的，将依法赔偿投资者损失。 
+保荐人及证券服务机构承诺因其为发行人本次公开发行制作、 出具的文件有
+虚假记载、误导性陈述或者重大遗漏，给投资者造成损失的，将依法赔偿投资者
+损失。 
+拓荆科技股份有限公司                                                              招股说明书 
+1-1-2 
+本次发行概览 
+发行股票类型 人民币普通股（A股） 
+发行股数、股东公开发售股数
+（如有） 
+本次公开发行股票采用公开发行新股方式，公开发行
+3,161.9800万股，占发行后总股本的 25.00%。本次发行中，
+公司股东不进行公开发售股份。 
+每股面值 人民币 1.00元 
+每股发行价格 人民币 71.88元 
+发行日期 2022年 4月 8日 
+拟上市的证券交易所和板块 上海证券交易所科创板 
+发行后总股本 12,647.8797万股 
+保荐机构（主承销商） 招商证券股份有限公司 
+联席主承销商 国开证券股份有限公司 
+发"
+"Q7-C-130","cited by a handoff proposal","Q7","shipments / CXMT_HBM_BE / TC bonder (Hanmi; TC-NCF class, model not stated)","Korean column (Ajunews, 2026-09-02): SemiAnalysis, analysing CXMT's HBM supply chain in June 2026, 'confirmed' that Hanmi delivered multiple (여러 대, number not given) TC bonders to CXMT in 2024; Nomad Semi (June 2025) had argued CXMT was stockpiling Hanmi TC bonders ahead of export curbs; Hanmi told Chinese customers in May 2025 it would stop TC-bonder shipments (reported). The Information (31 Aug 2026, relayed) reports CXMT has begun small-volume HBM3E production, in qualification at T-Head (Alibaba) and Cambricon, possible use in 2027 products. The column states it is NOT officially confirmed that Hanmi tools run on the HBM3E line; CXMT and Hanmi declined comment. No count of tools.","","","","","","2026-09-02","세미애널리시스도 2026년 6월 CXMT의 HBM 공급망을 분석하면서 한미반도체가 2024년 CXMT에 여러 대의 TC 본더를 납품한 사실을 확인했다고 밝혔다.","SemiAnalysis, analysing CXMT's HBM supply chain in June 2026, said it had confirmed that Hanmi supplied several TC bonders to CXMT in 2024.","article body paras 4-5","C","","","S-d9dff66278","[조용성의 현실중국] CXMT의 HBM3E 생산, TC본더는 어디서 조달했나","https://www.ajunews.com/view/20260902122111400","raw/sources/S-d9dff66278","build/source_text/S-d9dff66278-632635eeef-v3.txt","exact","archived source (live capture)","명하다는 평가를 받았다. 대만 매체 디지타임스는 CXMT의 HBM3 양산이 2026년에도 어려울 가능성이 있다고 보도했고, 중국 업계에서는 발열과 낮은 수율 문제가 안정적 생산을 가로막고 있다는 분석도 나왔다. HBM은 HBM2, HBM2E, HBM3, HBM3E, HBM4 순으로 세대를 거듭하며 발전해 왔다. HBM3E는 HBM3의 성능을 높인 개선형 제품이다. CXMT는 HBM3 대량 양산 단계를 거치지 않고, 축적된 기술을 활용해 HBM3E의 소량 생산 단계까지 갈 수 있었던 것으로 풀이된다. 
+ 
+관심은 자연스럽게 장비로 옮겨간다. HBM 생산에는 D램을 수직으로 쌓아 접합하는 열압착 본더(TC 본더)가 필수적이다. TC 본더 시장은 사실상 한미반도체가 독점해 왔다. 미국은 2024년 12월 대중 반도체 장비 규제를 강화하면서 중국 기업들에 대한 첨단 반도체 장비 반입을 금지시켰다. 이어 2025년 5월에는 한미반도체가 중국 고객들에게 TC 본더 출하를 중단하겠다고 통보했다는 보도가 나왔다.  
+ 
+ 
+ 
+ 관련기사 韓 금융권 해킹 악용 '아르텍스'…중국서 유료 플랫폼으로 재출시 중국 국가발전개혁위원회, 석유제품 가격 조정 보류 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+IT 전문 블로거 노마드세미는 2025년 6월 게시한 글에서 CXMT가 한미반도체의 TC 본더를 선제적으로 구매해 비축하고 있을 것이라고 분석했다. 반도체 전문 분석업체 세미애널리시스도 2026년 6월 CXMT의 HBM 공급망을 분석하면서 한미반도체가 2024년 CXMT에 여러 대의 TC 본더를 납품한 사실을 확인했다고 밝혔다.  
+ 
+두 자료를 종합하면, CXMT가 2024년에 이미 납품받은 한미반도체의 TC 본더를 수출 통제와 출하 중단이 본격화되기 전에 확보해 놓았다가 이번 HBM3E 소량 생산에 활용했을 가능성이 제기된다. 다만 현재 HBM3E 생산 라인에 한미반도체 장비가 실제로 가동되고 있는지는 공식적으로 확인되지 않았다. CXMT와 한미반도체 모두 관련 문의에 논평을 거부하고 있다.  
+ 
+한편 CXMT는 27일 상하이거래소 커촹반(科創板, 과학기술주 전용 거래시장)에 상장됐다. 상장을 통해 CXMT는 666억 위안(13조5700억원)을 조달했다. CXMT는 조달된 자금을 생산능력 확대, 연구개발 확대에 사용할 것이라고 밝혔다. 특히 투자의 상당부분이 HBM 개발에 투입될 것으로 예상된다. 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ #CXMT 
+ #HBM3E 
+ #TC본더 
+ 
+ 
+ 
+ 
+ 좋아요 0 
+ 나빠요 1 
+ 
+   
+ ©'5개국어 글로벌 경제신문' 아주경제. 무단전재·재배포 금지 
+ 
+ 
+ 
+ 
+ 댓글 0 
+ 
+ 
+ 
+ 
+ 
+ 
+ 0  / 300 
+ 등록 
+ 
+ 
+ 
+ 
+ 
+ 더보기 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+   
+ 
+ 
+ 추천  기사 
+ 
+ 
+ 
+ 시한 지났는데 전공의 복귀 "
+"W1-120","cited by a handoff proposal","Q1","software and calibration","Baseline-reset interval of scanner stability module","approximately each day; 'typically every few days'","1.0","","3.0","days between baseline resets","2015-02-03","on a regular basis (typically every few days)","","Description > Background; Detailed Description","A","Background: module drives system toward baseline 'approximately each day'; detailed description: 'typically every few days'. Range 1-3 days is my reading of those two phrases.","","S-c8b3bc57f2","US8947643B2 (ASML)","https://patents.google.com/patent/US8947643B2/en","raw/sources/S-c8b3bc57f2","build/source_text/S-c8b3bc57f2-50f91e6329-v3.txt","exact","archived source (live capture)","rs and scanning functionality (when referring to “scanners” it should be appreciated that this encompasses all the scan modes and functionality described herein and other scanning functionalities). Improvements to the scanner's focus and overlay (layer-to-layer alignment) uniformity have recently been achieved by the BaselinerTM scanner stability module, leading to an optimized process window for a given feature size and chip application, enabling the continuation the creation of smaller, more advanced chips. 
+ 
+ 
+ 
+ the scanner stability module 
+ greatly reduces these production stoppages. 
+ 
+ 
+ 
+ the scanner stability module 
+ automatically drives the system towards a pre-defined baseline on a regular basis (typically every few days). To do this, it retrieves standard measurements taken from one or more monitor wafers using a metrology tool. The monitor wafer is exposed using a special reticle containing special scatterometry marks. From that day's measurements, the scanner stability module determines how far the system has drifted from its baseline. It then calculates wafer-level overlay and focus correction sets. The lithography system then converts these correction sets into specific corrections for each exposure on subsequent production wafers. 
+ 
+ 
+ 
+ overlay grid matching 
+ All scanner grids are intentionally offset a little, such that all scanners more or less have the same (average) grid for overlay. This grid i"

@@ -1,0 +1,50 @@
+# evkit's configuration (docs/evkit/README.md). Copy to evkit.toml. No secrets here: API keys come only from the environment (.env),
+# never from this file. Relative paths are relative to this file's directory (the repository root).
+
+# The capture store: content-addressed, append-only. Its payloads stay local (gitignored); its hash-chained index.jsonl is tracked
+# and committed with every campaign, to anchor capture integrity outside the store.
+store = "evidence/evkit/store"
+
+# The pre-registration anchor: every campaign's plan is registered here before its first query. Tracked; commit it with every
+# campaign. (Exported as EVKIT_PLAN_REGISTRY unless the environment already sets it.)
+plan_registry = "evidence/evkit/plans.jsonl"
+
+# The project's evidence tables: `evkit propose` passes each parameter's existing graded evidence (its derivation's evidence ids)
+# into the range rule, so a new claim cannot quietly overrule what justified the current range.
+evidence_tables = "evidence/tables"
+
+# The project's own data as a second corpus (`evkit search <campaign> data "<regex>"`): the trade series and the research tables
+# (csv, tsv, json, txt files). Cite a file through a manual capture of it: evkit capture match:<path> --manual <path>.
+data_corpus = ["trade_data/out", "research"]
+
+# Sent to every site evkit fetches from; SEC requires a contact address in it. Confirmed by Quinn on 2026-10-22: a burner address
+# whose inbox nobody reads, so it goes only where nothing sent to it needs reading (this field). evkit refuses every live request
+# while the value is the placeholder TO-BE-CONFIRMED.
+user_agent = "MATCH-research/0.1 (contact: TO-BE-CONFIRMED)"
+
+# The recording proxy (`make warcprox`); the browser tier goes through it so its bytes are archived at the wire.
+warcprox = "http://127.0.0.1:8765"
+
+default_gap_s = 3.0
+
+[host_gaps]
+"www.sec.gov" = 0.5
+"efts.sec.gov" = 0.5
+"www.federalregister.gov" = 1.0
+"www.ecfr.gov" = 1.0
+"web.archive.org" = 2.0
+
+# Hosts that refuse identity encoding (the fetcher's default, so the payload is stored as served): eCFR's versioner answers HTTP 406
+# "This endpoint requires response compression" (docs/evkit/SMOKE.md). The WARC keeps the compressed body, the payload the decoded one.
+[accept_encoding]
+"www.ecfr.gov" = "gzip, deflate"
+
+# The unblock tier (pipeline/evkit/unblock.py): a commercial unblocker, last in the router's order, for public pages that refuse evkit's
+# own tiers. Allowed by Quinn in writing on 2026-10-22 for every domain on the vendor's free plan. A payment method is on the account:
+# Quinn asked to stay well below the free 5,000 credits a month, so the cap is 3,000 (every request counted, failed ones too). Credentials only in .env, named in pipeline/evkit/unblock.py.
+[unblock]
+enabled = true
+vendor = "brightdata"
+zone = "unlock"                         # the Web Unlocker zone in the Bright Data dashboard (a name, not a secret)
+domains = ["*"]
+monthly_cap = 3000                       # requests a month, counted before sending; the free pool (5,000) is shared

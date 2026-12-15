@@ -1,0 +1,16 @@
+# companion: S. 4281 plus a chip and cloud lever (NOT IN BILL TEXT)
+id: match_s4281_chips
+kind: policy
+label: S. 4281 plus a chip and cloud lever (NOT IN BILL TEXT)
+status: example
+sources:
+- D081
+- D031
+field_sources:
+  hits.china: D081
+base: match_s4281
+hits:
+  china:
+    CHIPS: 1
+note: 'Migrated from configs/toy.yaml phase6.allied[''M+chips''] (lane A1, D-RS-A1-01). companion: S. 4281 plus a chip and cloud lever
+  (NOT IN BILL TEXT).'

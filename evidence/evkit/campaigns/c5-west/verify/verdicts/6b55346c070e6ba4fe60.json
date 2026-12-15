@@ -1,0 +1,16 @@
+{
+ "packet_id": "6b55346c070e6ba4fe60",
+ "status": "needs-human",
+ "grade": "C",
+ "primary": false,
+ "independence_key": "Bloom Energy (company statement: 55-day Oracle deployment, press release 13 Apr 2026)",
+ "mapping_expr": "",
+ "mapped_low": 0.6,
+ "mapped_high": 0.6,
+ "source_title": "Bloom Energy vs. the grid: why data centers are choosing... (The Motley Fool, 31 Jul 2026)",
+ "source_date": "2026-07-31",
+ "better_original": "https://www.bloomenergy.com/news/bloom-energy-and-oracle-expand-strategic-partnership-to-deploy-up-to-2-8-gw-to-accelerate-ai-infrastructure-build-out/",
+ "notes": "Checked the capture: quote exact in 'Why hyperscalers are turning to Bloom Energy's fuel cells'; the Fool gives no source, it relays Bloom. Opened the original by WebFetch: Bloom release of 13 Apr 2026 says it 'delivered a fully operational fuel cell system to Oracle in just 55 days - more than a month ahead of the anticipated 90-day deployment schedule'; it does not say from what event the 55 days run or the system size. Researcher should re-file against the Bloom release (the producer's own statement, would grade B). Fit: a realised order/start-to-power time for the fastest on-site gas option at one site; excludes the time from a storage shortfall to the order, and is one vendor case, not a switch after a solar-plus-storage shortfall; the extractor says it bounds the lower end but files a point value. 55/365x4 = 0.603 quarters, unit-factor; whether and how a lower-end case constrains the range is a person's call. Grade C as filed (relay without method); not independent of 61c036867d1508ba780a's producer (both Bloom/Oracle).",
+ "packet_sha": "6b55346c070e6ba4fe60",
+ "matched_independent_copy": false
+}

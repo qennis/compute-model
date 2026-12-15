@@ -1,0 +1,2535 @@
+"evidence_id","why","collection","item","quantity","value_text","low","value","high","unit_text","as_of","quote","quote_en","locator","grade","derivation","depends_on","source_id","source_title","url","archived_dir","archived_text","quote_check","text_basis","passage_around_quote"
+"B11-015","read by a derivation","B11","","node.JP.inp.upstream_china","0|0.2|0.6","0.0","0.2","0.6","","2026-10-13","","","","C","","","T-93aab0c9c2","reasoning; no source","","","","","",""
+"B11-016","read by a derivation","B11","","node.JP.faraday.upstream_china","0.3|0.7|1.0","0.3","0.7","1.0","","2026-10-13","","","","C","","","T-93aab0c9c2","reasoning; no source","","","","","",""
+"B13c-003","read by a derivation","B13c","","svc.scanner.lens.drift_q","0|0.023|0.11","0.0","0.023","0.11","share per quarter","2026-10-14","","","","D","","","T-157b04150f","Q1 rows illumination and dose (0.005), lens ageing (0.01), lens heating (yield 0.002 + uptime 0.001), lens contamination WELLE (0.0025 + 0.0025), summed over both channels as phase 4 did","","","","","",""
+"B15-030","read by a derivation","B15","","realloc.rest_floor","0.3|0.6|0.9","0.3","0.6","0.9","share of baseline output","2022-04-28; 2026","","","","C","","","S-5065e85d5e","Kommersant via https://airfreight.news/articles/full/russia-may-need-half-its-planes-for-spare-parts-kommersant-reports ; TrendForce 2026-03-31 (Nikkei); SMIC Q2 2026 call via The Standard","https://airfreight.news/articles/full/russia-may-need-half-its-planes-for-spare-parts-kommersant-reports","raw/sources/S-5065e85d5e","","","",""
+"B18-031","read by a derivation","B18","","node.JP.tungsten.upstream","0.3|0.75|0.95","0.3","0.75","0.95","share","2026-08-10","","","","C","","","T-a03c7e7368","Same sources as node.JP.wf6.passthrough","","","","","",""
+"B19-015","read by a derivation","B19","","allyfold.JP.solo_relief_goods","0|0.25|0.7","0.0","0.25","0.7","share","2026","","","","C","","","T-33f28f631d","my reasoning on the Japan record","","","","","",""
+"B21_tools-003.1","cited by a handoff proposal","B21","CXMT / TSV Cu fill plating","tool count","2-8 implied (12-cell tools at 7-14k wafers/month)","","","","systems","","","","","C","","","","Own reasoning; ICViews/36kr 2025-12-15","","","","","",""
+"B3-006","read by a derivation","B3","","west.electronics.soften_full_q","5|10|16","5.0","10.0","16.0","quarters","2026-10-12","","","","B","","","L-90937e5a25","Nexperia: about 5 quarters to normal (research/west_softeners.md)","","research/west_softeners.md","","","",""
+"B4-004","read by a derivation","B4","","west.inp.stock_months","1|2|6","1.0","2.0","6.0","months","2026-08-13","","","","C","","","T-b802ede234","AXT filings; Reuters 2026-06-11 (Sumitomo: no production impact)","","","","","",""
+"B4-008","read by a derivation","B4","","west.gallium.stock_months","1.5|2.2|6","1.5","2.2","6.0","months","2026-02","","","","A","","","T-3e191bd74b","USGS MCS 2026 gallium (opened)","","","","","",""
+"B9-005","cited by a handoff proposal; read by a derivation","B9","","conv.import_growth_q","-0.06|0|0.12","-0.06","0.0","0.12","per quarter","2026-10","","","","C","","","T-c364776ba4","SemiAnalysis via TNW (leased GW doubling in 3 years = 0.06) times compute per watt x1.2-1.4/yr (Epoch CSV summed; Epoch insight)","","","","","",""
+"B9b-005","read by a derivation","B9b","","nonfab.stockpile.share","0|0.1|0.5","0.0","0.1","0.5","x fab output per quarter at 2027Q1","2026-09","","","","B","","","T-b6d378bec9","Epoch AI, epoch.ai/publications/huaweis-roadmap-to-2031 (4 Sep 2026, opened): stockpile 'fully spent in 2026', remaining foreign HBM entering 2026 supports 280k-430k 910C; The Substrate 2 Jun 2026 (opened): 2.9M TSMC dies, 13M HBM stacks; SemiAnalysis Sep 2025 (leads)","","","","","",""
+"B9b-007","cited by a handoff proposal; read by a derivation","B9b","","nonfab.rented.share","0.17|0.42|1.0","0.17","0.42","1.0","x fab output per quarter at 2027Q1","2026-09","","","","C","","","T-fc73250b75","SemiAnalysis via TNW/DCD/SCMP (Sep 2026; relays, snippets): overseas leasing by Chinese hyperscalers doubles 2026-29 to about 4 GW, excluding GPUs rented from Western clouds; The Substrate 22 May 2026 (opened): stock at least 670k H100e; ChinaTalk (opened): stock 1.03M (0.6-1.8M); Tencent-Oracle 100,000 chips (leads)","","","","","",""
+"P1A-007","read by a derivation","pair1_china_tool_parts","ESC global market and supplier concentration","share","Global ESC market $1.327bn (2025); NGK, Shinko, TOTO, NTK, Entegris = 75.98% of revenue; Japan = 84.68% of global production; China mainland market $108M","","","","USD; %","2026 (FY2025 data)","","","","B","","","S-a10cd2ac74","Guojin Securities ESC industry report (citing QY Research)","https://pdf.dfcfw.com/pdf/H3_AP202608121827883377_1.pdf","raw/sources/S-a10cd2ac74","","","",""
+"P1A-008","read by a derivation","pair1_china_tool_parts","ESC qualification time","substitution","2-3 years typical; AlN multi-zone harder","","","","years","2026","","","","B","","","S-a10cd2ac74","Guojin Securities ESC industry report","https://pdf.dfcfw.com/pdf/H3_AP202608121827883377_1.pdf","raw/sources/S-a10cd2ac74","","","",""
+"P2A-045","read by a derivation","pair2_china_litho_materials","Gigaphoton GT66A maintenance cycle","flow","GT66A ArFi source qualified into HVM (Oct 2021); maintenance cycle extended 30% via 'highly durable components'","","","","% interval change","2021-10-26","","","","B","","","S-f4de702a47","Gigaphoton press release (BusinessWire)","https://www.businesswire.com/news/home/20211026005537/en/The-Latest-%E2%80%9CState-of-the-Art%E2%80%9D-ArF-Immersion-Lithography-Light-Source-%E2%80%9CGT66A%E2%80%9D-Qualified-Into-HVM","raw/sources/S-f4de702a47","","","",""
+"P3S-054","read by a derivation","pair3_us_grid_power","US energy storage installations","flow","57.6 GWh installed 2025 (+30%; utility ~50 GWh); 70 GWh forecast 2026; storage is the 2nd most common onsite DC power source after gas turbines; FEOC + tariffs create a 2026 'bottleneck' for certified modules","","","","GWh/yr","Feb 2026","","","","B","","","S-a5423a3c73","SEIA/Benchmark US Energy Storage Market Outlook via pv magazine USA; WoodMac","https://pv-magazine-usa.com/2026/02/23/u-s-energy-storage-shatters-records-with-58-gwh-installed-in-2025/","raw/sources/S-a5423a3c73","","","",""
+"P3S-066","read by a derivation","pair3_us_grid_power","US BESS cell supply (domestic vs imported)","substitution","Domestic BESS cell manufacturing capacity ~20 GWh (Mar 2026; zero in 2024), ~1/3 of domestic demand; imports supplied ~2/3 of US cell supply in 2025; system-level (pack/integration) capacity ~70 GWh; coalition expects cell capacity to grow ~5x and possibly exceed demand by end-2026","","","","GWh","Mar 19 2026","","","","B","","","S-6f42bebcab","US Energy Storage Coalition via GuruFocus/Yahoo Finance","https://finance.yahoo.com/sectors/energy/articles/us-battery-capacity-hits-100-132253545.html","raw/sources/S-6f42bebcab","","","",""
+"P4S-019","read by a derivation","pair4_us_minerals_components","Gallium","share","China 99% of world primary low-purity Ga (capacity ~1,600 t of ~1,700 t, 94%); US net import reliance 100%; US consumption ~19 t (73% ICs, 26% optoelectronics); no government stockpile; no old-scrap recycling","","","","%; t","2026-01","","","","A","","","S-63b0211caa","USGS MCS 2026: Gallium","https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf","raw/sources/S-63b0211caa","","","",""
+"P4S-020","read by a derivation","pair4_us_minerals_components","Gallium","natural_experiment","After Dec 2024 ban, US Ga metal imports 2025e 25 t (>2x 2024's 11 t); unit value $439->$580/kg (+30%); GaAs wafer imports -24%","","","","t; $/kg","2026-01","","","","A","","","S-63b0211caa","USGS MCS 2026: Gallium","https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf","raw/sources/S-63b0211caa","","","",""
+"P4S-038","read by a derivation","pair4_us_minerals_components","Gallium - US consumer stocks","stock","US consumer yearend Ga stocks ~3,400 kg (2025e; 3,410 kg 2024) vs reported consumption 19,000 kg = ~2.1 months; USGS gives no explanation for 2025 import doubling; GaAs wafer imports 110 t gross ($120M), -24%","","","","kg; months","2026-01","","","","A","","","S-63b0211caa","USGS MCS 2026: Gallium","https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf","raw/sources/S-63b0211caa","","","",""
+"Q3-D-091","cited by a handoff keep row","Q3","whole_tools / NEW_DEHUAI / all_tools","Rongxin Semiconductor (荣芯半导体, Huai'an) bought the failed Dehuai fab's whole assets at auction in Aug 2021 (same site, tools left in place; 57 tool sets installed at end-2020 per D3-008), 'sorted out and expanded' the production tools, formed a team and completed process development and product verification; first products entered volume production 10 Oct 2022, deliveries to customers by end-2022. Acquisition-to-first-volume-production = about 14 months (about 5 quarters). This is reuse in place of a stalled 12-inch CIS/specialty fab, not a move between fabs; node 55nm class, not leading edge.","14","14.0","14.0","14.0","months from asset purchase (Aug 2021) to first volume production (10 Oct 2022)","2022-10","公司于同年8月经拍卖获得位于江苏省淮安市的原德淮资产，并对生产设备进行了整理和扩充，组建团队完成工艺开发和产品验证。","In August of the same year the company acquired the former Dehuai assets in Huai'an by auction, sorted out and expanded the production equipment, and formed a team that completed process development and product verification.","article body","B","Aug 2021 (auction) to 10 Oct 2022 (first volume production) = 14 months.","Q3-D-056","S-2515830bbd","荣芯半导体首批产品量产，年底前交付客户 (爱集微, citing company)","https://laoyaoba.com/n/834686","raw/sources/S-2515830bbd","build/source_text/S-2515830bbd-c806b47fae-v3.txt","exact","archived source (live capture)","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 荣芯半导体首批产品量产，年底前交付客户 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 荣芯半导体首批产品量产，年底前交付客户 
+ 
+ 
+ 
+ 作者： 
+ 刘沁宇 
+ 
+							2022-10-11
+						 
+ 
+ 
+ 
+							相关舆情
+						 
+ 
+							AI解读
+						 
+ 
+							生成海报
+						 
+ 
+ 
+ 
+ 
+ 来源：爱集微 
+ #荣芯半导体# 
+ #量产# 
+ 
+ 
+ 
+ 
+ 评论 
+ 
+ 
+ 
+ 收藏 
+ 
+ 
+ 
+ 点赞 
+ 
+ 
+ 
+ 4.8w 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 荣芯半导体官方消息显示，10月10日，首批产品正式量产，并将于年底前向客户交付。 
+ 荣芯半导体成立于2021年4月，荣芯半导体消息显示，公司于同年8月经拍卖获得位于江苏省淮安市的原德淮资产，并对生产设备进行了整理和扩充，组建团队完成工艺开发和产品验证。 
+ 据了解，荣芯主营业务为12英寸晶圆制造及晶圆级封装测试，下游产品为图像传感器、显示驱动、功率器件、电源管理、快速闪存器等高性能模拟芯片。公司与国内一线芯片设计公司形成“高度绑定的虚拟IDM合作模式”，进行深度的资本和业务绑定，技术合作研发，为公司提供基础订单保障，确保公司能够顺利地实现产能爬坡和规模量产。（校对/韩秀荣） 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 责编： 
+ 韩秀荣 
+ 
+ 
+ 来源：爱集微 
+ #荣芯半导体# 
+ #量产# 
+ 
+ 
+ 
+ 
+ 收藏 
+ 
+ 
+ 点赞 
+ 
+ 
+ 
+ 
+ 分享至： 
+ 
+ 
+ 
+ 
+ 微信扫一扫分享 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ THE END 
+ *此内容为集微网原创，著作权归集微网所有，爱集微，爱原创 
+ 
+ 
+ 
+ 相关推荐 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+								三菱汽车将量产人形机器人，明年投产
+							 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+								万源通：二阶HDI已量产交付，三阶产品打样中
+							 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+								新恒汇拟1亿元认购荣芯半导体股权，需股东会审议
+							 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+								荣芯半导体公布2025年度审计报告及财务报表，展现财务状况与经营成果
+							 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+								新恒汇拟1亿元认购荣芯半导体股权，需股东会审议
+							 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+								北京君正拟2亿元增资荣芯半导体，布局半导体产业链"
+"Q4-3-026","cited by a handoff proposal","Q4","scarcity_keep / NVIDIA V100 (P2s/P2vs/P2v), P100 (P1), T4 (Pi1/Pi2/G6) instance families; M60 (G1, retired) / licensed","State of Huawei Cloud ECS GPU instance families: P2s (V100) is listed as 'main-sale' (主售) on a page updated 2026-04-14; P2vs, P2v, P1 are also listed as instance types; the retired list (updated 2026-09-15) contains only G1 (Tesla M60, 2015) among GPU families.","","","","","qualitative: V100 instance family (chip launched 2017-05) still main-sale in 2026-04, about 35 quarters on; one GPU family (M60, 2015) retired","2026-04-14 and 2026-09-15","本文所列实例规格已全部停售。您可以通过“变更云服务器规格”切换至在售实例使用。","All instance types listed in this article have been discontinued. You can switch to an instance type on sale by changing the ECS flavor.","instance overview table; retired list","A","V100 launch 2017-05 (Nvidia); page date 2026-04-14: 107 months = 35.7 quarters. M60 launched 2015-08; retired by 2026-09 (no stop-sale date shown) so at least 45 quarters.","","S-8502296b4e","Huawei Cloud ECS GPU加速型 instance list; 已停售的实例规格","https://support.huaweicloud.com/productdesc-ecs/ecs_01_0045.html","raw/sources/S-8502296b4e","build/source_text/S-8502296b4e-570437b509-v3.txt","exact","research agent's saved excerpt","            GPU加速型_实例规格（x86）_实例类型和规格_产品介绍_弹性云服务器 ECS-华为云                                                                                                         检测到您已登录华为云国际站账号，为了您更好的体验，建议您访问国际站服务网站  https://www.huaweicloud.com/intl/zh-cn         不再显示此消息               中国站       中国站     简体中文         International     English   Bahasa Indonesia   Español   Português   Türkçe   عربي   ไทย   简体中文   日本語         Europe     English   Deutsch   Español   Français   Nederlands             华为云App                             智果园           活动           产品           解决方案           定价           云商店           伙伴           开发者           服务           了解华为云                                           清空 最近搜索           快速链接     云耀云服务器L实例   免费试用   云服务器   域名   云速建站                 使用云宝助手，探索更多专业内容                                                   售前咨询         950808 转 1                 预约咨询           售后服务         工单提交           建议反馈         我有建议             文档   备案   控制台             账号中心       费用与成本       待支付订单   待续费产品   未读消息     工单管理   管理控制台       注册   登录       登录    注册               购物车          admin         账号中心         未实名认证   已实名认证       费用与成本     待支付订单 0   待续费产品 0   未读消息 0     伙伴中心   云商店买家中心   云商店卖家中心     实时客服     工单管理     开发者空间    "
+"Q5-P30","a handoff proposal","Q5","proposed values for the model parameter allyfold.JP.solo_prob (Q5 handoff, An ally folding alone (`allyfold.<NL|JP>.solo_*`))","allyfold.JP.solo_prob","0.1","0.02","0.1","0.45","share","","","","An ally folding alone (`allyfold.<NL|JP>.solo_*`)","C","0.02 / 0.1 / 0.45 (central lowered). Japan has been censored at 335 days under the deepest targeted cut in the record with no easing (E27). Japan also held through the 2023 seafood ban (B3). The high end is kept for the Taiwan-specific nature of the 2025–26 dispute.","Q5-R1-046","T-e6e7b28461","research/Q5/model_handoff.md, section An ally folding alone (`allyfold.<NL|JP>.solo_*`)","","","","","",""
+"Q5-R1-004","cited by a handoff proposal","Q5","trigger / E01","Trump tweet: work with Xi to give ZTE a way back into business; Commerce told to get it done","2018-05-13","","","","date","2018-05-14","President Xi of China, and I, are working together to give massive Chinese phone company, ZTE, a way to get back into business, fast. Too many jobs in China lost. Commerce Department has been instructed to get it done!","","","B","","","S-11136c718b","President Trump Puts America First On Hold To Save Chinese Jobs (NPR)","https://www.npr.org/sections/thetwo-way/2018/05/14/610891747/president-trump-puts-america-first-on-hold-to-save-chinese-jobs","raw/sources/S-11136c718b","build/source_text/S-11136c718b-4fdbabb1ae-v3.txt","exact","archived source (live capture)","t it done,"" Trump  tweeted .   ZTE had originally been fined for illegal sales to Iran and North Korea, and the company agreed to take corrective action. When U.S. regulators found the company had not complied with that settlement, they went further and blocked U.S. suppliers from selling parts to ZTE. That was described as a ""death sentence"" for the company, which employs some 70,000 people.   ""ZTE did do some inappropriate things,"" Ross told the National Press Club Monday. ""They've admitted to that. The question is, are there alternative remedies to the one that we had originally put forward. And that's the area we will be exploring very, very rapidly.""   
+ Sponsor Message 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ President Xi of China, and I, are working together to give massive Chinese phone company, ZTE, a way to get back into business, fast. Too many jobs in China lost. Commerce Department has been instructed to get it done! — Donald J. Trump (@realDonaldTrump)  May 13, 2018 
+ 
+ 
+ 
+ 
+ China and the United States are working well together on trade, but past negotiations have been so one sided in favor of China, for so many years, that it is hard for them to make a deal that benefits both countries. But be cool, it will all work out! — Donald J. Trump (@realDonaldTrump)  May 13, 2018 
+ 
+ 
+ 
+ The conciliatory gesture comes as U.S. officials are preparing to hold wide-ranging talks in Washington, D.C., later this week with China's top economic official, Liu He.   A White House spokesman said that ZTE is just one piece of a rapidly changing puzzle.   ""It's part of the U.S. relationship with China, which is complex,"""
+"Q5-R1-019","cited by a handoff proposal","Q5","fold event / E12","BIS final rule: one-year suspension of Affiliates Rule, effective 10 Nov 2025 to 9 Nov 2026 absent extension","2025-11-10","","","","date","2025-11-12","Effective November 10, 2025, the amendments to 15 CFR parts 732, 734, 736, 744, and 748 in the interim final rule published at 90 FR 47201, on September 30, 2025, are stayed until November 9, 2026.","","","A","","","S-ca45857ee0","One Year Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities, 90 FR 50857","https://www.federalregister.gov/api/v1/documents/2025-19846.json?fields[]=title&fields[]=publication_date&fields[]=effective_on&fields[]=abstract&fields[]=citation&fields[]=dates","raw/sources/S-ca45857ee0","build/source_text/S-ca45857ee0-d2165076d8-v3.txt","exact","archived source (live capture)","gencies/industry-and-security-bureau"",""json_url"":""https://www.federalregister.gov/api/v1/agencies/241"",""parent_id"":54,""slug"":""industry-and-security-bureau""}],""body_html_url"":""https://www.federalregister.gov/documents/full_text/html/2025/11/12/2025-19846.html"",""cfr_references"":[{""chapter"":null,""citation_url"":null,""part"":""732"",""title"":15},{""chapter"":null,""citation_url"":null,""part"":""734"",""title"":15},{""chapter"":null,""citation_url"":null,""part"":""736"",""title"":15},{""chapter"":null,""citation_url"":null,""part"":""744"",""title"":15},{""chapter"":null,""citation_url"":null,""part"":""748"",""title"":15}],""citation"":""90 FR 50857"",""comment_url"":null,""comments_close_on"":null,""correction_of"":null,""corrections"":[],""dates"":""Effective November 10, 2025, the amendments to 15 CFR parts 732, 734, 736, 744, and 748 in the interim final rule published at 90 FR 47201, on September 30, 2025, are stayed until November 9, 2026."",""disposition_notes"":null,""docket_ids"":[""Docket No. 251106-0169""],""dockets"":[{""supporting_documents"":[],""agency_name"":""BIS"",""documents"":[{""comment_count"":0,""comment_start_date"":""2025-11-12"",""updated_at"":""2025-11-17T11:56:27.858-05:00"",""comment_url"":""https://www.regulations.gov/commenton/BIS-2025-0017-0023"",""allow_late_comments"":false,""id"":""BIS-2025-0017-0023"",""comment_end_date"":null,""regulations_dot_gov_open_for_comment"":false}],""supporting_documents_count"":0,""id"":""BIS-2025-0017"",""title"":""Expansion of End-User Controls to Cover Affiliates of Certain Listed Entities""}],""document_number"":""2025-19846"",""effective_on"":""2025-11-10"",""end_page"":50858,""executive_order_notes"":null,""executive_order_nu"
+"Q5-R2-069","cited by a handoff proposal","Q5","fold event / CAATSA231","Mandatory sanctions statute left unimposed for 17 months without a waiver; Congress had to add a 30-day mandate (FY2021 NDAA) to force imposition on Turkey","S-400 delivery Jul 2019; NDAA Dec 11 2020; sanctions imposed Dec 2020","","","","","2021-04-07","The Trump Administration delayed imposing or waiving sanctions until the passage of the 2021 National Defense Authorization Act on December 11, 2020, which mandated that the Trump Administration impose CAATSA sanctions on Turkey within 30 days of the bill's passage.","","section ""Whom Has the U.S. Sanctioned Under CAATSA?""","C","","","S-96565a3497","Heritage Foundation, Smith, U.S. CAATSA Sanctions and India: Waivers and Geopolitical Considerations","https://www.heritage.org/asia/report/us-caatsa-sanctions-and-india-waivers-and-geopolitical-considerations","raw/sources/S-96565a3497","","not checkable","none",""
+"Q5-R3-012","cited by a handoff proposal","Q5","market / metaculus-45414-trump-tighten-controls-2027","Metaculus community prediction: P(Trump administration issues a new binding rule tightening advanced-computing or SME export controls on China before 1 Jan 2027)","0.437","","0.437","","probability","2026-10-15","Will the Trump administration issue a new binding rule tightening advanced-computing or semiconductor-equipment export controls for China before January 1, 2027?","","question header: ""43.7% CHANCE"", ""10.7% this week"", 14 forecasters","A","","","S-b403a04f58","Will Trump tighten chip export controls for China before 2027? (Metaculus Q45414)","https://www.metaculus.com/questions/45414/will-trump-tighten-chip-export-controls-for-china-before-2027/","raw/sources/S-b403a04f58","","not checkable","none",""
+"Q6-1-011","cited by a handoff proposal","Q6","revocability / rented","68.4 MW of Bridge Malaysian capacity allocated to Megaspeed, since given to Zenlayer (Bridge memo to lenders, Feb 2026, per Bloomberg); reported 9 Apr 2026","68.4","","68.4","","MW","2026-02 (memo); 2026-04-09 (report)","Singapore-based provider Megaspeed International Pte had been allocated 68.4MW of capacity at one of Bridge's Malaysian data centers. This capacity has since been given to cloud computing company Zenlayer, according to a memo sent by Bridge to its lenders in February, Bloomberg claims.","","paras 2-3, 6","C","","","S-dd7ff99fb5","Bridge Data Centres removes Southeast Asian provider amidst probe into chip smuggling - report (DCD, relaying Bloomberg)","https://www.datacenterdynamics.com/en/news/bridge-data-centres-removes-southeast-asian-provider-amidst-probe-into-chip-smuggling-report/","raw/sources/S-dd7ff99fb5","build/source_text/S-dd7ff99fb5-cd8f93cc69-v3.txt","exact","archived source (live capture)","2027 
+ 
+ 
+ 
+ 
+ AI Cities | Rio de Janeiro 2027 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Yotta 2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Close modal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Search Suggestions 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+   News 
+ 
+   The Compute, Storage & Networking Channel 
+ 
+ 
+ 
+ Bridge Data Centres removes Southeast Asian provider amidst probe into chip smuggling - report 
+ 
+ Investigations ongoing 
+ 
+ 
+ April 09, 2026 
+ 
+ By 
+ 
+ 
+ Jason Ma 
+ 
+ 
+ 
+ 
+ 
+ 
+         
+            Have your say
+        
+     
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ APAC-based Bridge Data Centres has removed a Southeast Asian provider from its data centers amidst a probe into chip smuggling, according to a Bloomberg  report . Singapore-based provider Megaspeed International Pte had been allocated 68.4MW of capacity at one of Bridge's Malaysian data centers. This capacity has since been given to cloud computing company Zenlayer, according to a memo sent by Bridge to its lenders in February, Bloomberg claims. Megaspeed denies any ties to smuggling.  DCD  was unable to independently verify Bloomberg's report.  Bridge told  DCD  in a statement: ""For confidentiality reasons, we do not comment on specific commercial matters."" 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ – Bridge Data Centres 
+ 
+ 
+ 
+ Bridge  has been looking to fund its expansion by seeking loans, and it was reported last month that the company was in talks with lenders for a loan of up to $6 billion. Although Bridge did not provide a reason for the switch, Megaspeed has been under investigation by American and Singaporean authorities after a New York Times  report  last October alleged that the company had violated US export controls. The report claims that Meg"
+"Q6-1-014","cited by a handoff proposal","Q6","rule_us / rented","S. 3519 (Senate Remote Access Security Act): introduced 12/17/2025, referred to Senate Banking; no further action as of 2026-10-15. Narrow definition: remote access by a 'foreign person of concern' via IaaS, only 'if the Secretary determines that the use of the item has demonstrated a serious risk' through CBRN-lowering model training, offensive cyber, or rights-violating surveillance","","","","","qualitative (bill status and scope)","2026-10-15","if the Secretary determines that the use of the item has demonstrated a serious risk to the national security or foreign policy of the United States through the use of software, such as by—","","Sec. 2(a)(15)(A); All Actions","A","","","S-38e695c107","S.3519 - Remote Access Security Act, text and actions (Congress.gov)","https://www.congress.gov/bill/119th-congress/senate-bill/3519/text","raw/sources/S-38e695c107","","exact","research agent's saved excerpt",""
+"Q6-2-038","cited by a handoff proposal","Q6","projection / licensed","Observed licensed-import rate under rationing, CY2025Q4-CY2026Q3, as a multiple of Chinese fab output per quarter (0.30M H100e/qtr base from nonfab.licensed.share unit)","0.03","0.0","0.03","0.07","x fab output per quarter (H100e basis)","2026-08","about 20,000 H200 delivered by mid-August 2026 (Q6R2-003); AMD MI308 China revenue ~$390M in Q4 2025 and ~$100M guided for Q1 2026 (Q6R2-007/008)","","n/a","C","[verifier-corrected] H200: 0 (Feb-Jun 2026), ~20k in the quarter to Jul/Aug 2026 = 0.067 of 0.30M, guided 0 for Aug-Oct: 3-quarter average 20/3/300 = 0.022. MI308: $390M Q4 2025 at assumed $10-15k = 26-39k units x 0.33 = 0.03-0.04; ~$100M Q1 2026 = ~0.01. Range 0.0-0.07, central 0.03.","","T-627ec8abbf","Derived from Q6R2-003, Q6R2-007, Q6R2-008, Q6R2-001","derived: see derivation (inputs are opened sources Q6R2-003/007/008/001)","","","mismatch","research agent's saved excerpt",""
+"Q7-A-001","cited by a handoff keep row","Q7","capacity / TONGFU / HBM chiplet advanced-packaging line (site: Nantong Tongfu, Suzhou-Nantong Sci-Tech Park, Jiangda Rd 99, plant 3A)","Design/approved capability of the Nantong Tongfu HBM-chiplet line: 36,000 wafers/yr packaged (~3,000/month), stated as about 2 million blocks; total investment RMB 1,059.28m incl. USD 101.21m foreign-exchange (import) budget; fixed assets RMB 975.30m; status trial production, not yet accepted (Nov 2024). Product is labelled 高带宽存储芯粒 throughout; customer not named.","36000","","36000.0","","wafers/yr (product wafers packaged; ~3,000/month)","2024-11 (report date); EIA approved 2024-03-15","形成年封装高带宽存储芯粒产品 3.6 万片（折 200 万块）的能力。项目总投资 105928 万元（用汇10121 万美元），其中项目固定资产投资 97530 万元，其他投资 8398 万元。","The project forms an annual capability to package 36,000 wafers (about 2 million units) of high-bandwidth-memory chiplet product. Total investment RMB 1,059.28m (foreign-exchange funded USD 101.21m), of which fixed assets RMB 975.30m.","PDF p.5 (printed p.1) 项目概况","A","","","S-bce1427158","南通通富微电子有限公司高带宽存储芯粒先进封装技术研发和产线建设项目 一般变动环境影响分析 (Tongfu Nantong HBM chiplet project general-change EIA analysis)","https://www.tfme.com/news/1380.html","raw/sources/S-bce1427158","build/source_text/S-bce1427158-b6044c1e8e-v3.txt","exact","research agent's saved excerpt","
+ 南通通富微电子有限公司高带宽存储芯粒先进封装技术研发和产线建设项目 一般变动环境影响分析-通富微电子股份有限公司 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页 
+ 
+ 
+ 
+ 
+ 
+ 
+ 关于我们 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公司简介 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 企业文化 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公司荣誉 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 25周年专栏 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 联系我们 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公司动态 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公司要闻 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 党工团风采 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 招贤纳士 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 招标公告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 产品技术 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 封装品种 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 测试能力 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 技术优势 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 质保方针 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 方针目标 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 质量管理策略 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 车载品 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 质量证书 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 环境管理 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 环境公告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 投资者关系 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 定期报告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 内部制度 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 客户服务 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RoHS查询 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WIPReport 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Language 
+ 
+ 
+ 
+ 
+ 中文版 
+ 
+ 
+ 
+ 
+ English 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 确认 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                            质保方针
+                             
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+   
+ 
+ 
+ 
+    质保方针
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+    方针目标
+         
+ 
+ 
+ 
+ 
+ 
+    质量管理策略
+         
+ 
+ 
+ 
+ 
+ 
+    车载品
+         
+ 
+ 
+ 
+ 
+ 
+    质量证书
+         
+ 
+ 
+ 
+ 
+ 
+    环境管理
+         
+ 
+ 
+ 
+ 
+ 
+    环境公告
+         
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+    南通通富微电子有限公司高带宽存储芯粒先进封装技术研发和产线建设项目 一般变动环境影响分析
+ 
+ 
+ 
+    发布时间：
+ 
+ 2025-01-24 
+ 
+ 
+    南通通富微电子有限公司高带宽存储芯"
+"Q7-A-004","cited by a handoff proposal","Q7","tool_count / TONGFU / 全自动硅晶圆减薄贴膜一体机 (integrated wafer thinning/grinding + tape-mount machine)","1 unit in EIA design table (unchanged); the process figure shows two thinning steps (圆片减薄 on the glass-bonded wafer, and 圆片减薄 after nine-layer stack)","1","","1.0","","units","2024-11","全自动硅晶圆减薄贴膜一体机 1 1 未变化","Automatic silicon-wafer thinning-and-tape-mounting integrated machine: 1 (EIA) / 1 (now) / unchanged","PDF p.13 (printed p.9); process figure PDF p.19","A","","","S-bce1427158","南通通富微电子 高带宽存储芯粒先进封装 一般变动环境影响分析 表2.3-5","https://www.tfme.com/news/1380.html","raw/sources/S-bce1427158","build/source_text/S-bce1427158-b6044c1e8e-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 质量管理策略 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 车载品 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 质量证书 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 环境管理 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 环境公告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 投资者关系 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 定期报告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 内部制度 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 客户服务 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RoHS查询 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WIPReport 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Language 
+ 
+ 
+ 
+ 
+ 中文版 
+ 
+ 
+ 
+ 
+ English 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 确认 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                            质保方针
+                             
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+   
+ 
+ 
+ 
+    质保方针
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+    方针目标
+         
+ 
+ 
+ 
+ 
+ 
+    质量管理策略
+         
+ 
+ 
+ 
+ 
+ 
+    车载品
+         
+ 
+ 
+ 
+ 
+ 
+    质量证书
+         
+ 
+ 
+ 
+ 
+ 
+    环境管理
+         
+ 
+ 
+ 
+ 
+ 
+    环境公告
+         
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+    南通通富微电子有限公司高带宽存储芯粒先进封装技术研发和产线建设项目 一般变动环境影响分析
+ 
+ 
+ 
+    发布时间：
+ 
+ 2025-01-24 
+ 
+ 
+    南通通富微电子有限公司高带宽存储芯粒先进封装技术研发和产线建设项目一般变动环境影响分析公示
+ 
+ 
+ 南通通富微电子有限公司高带宽存储芯粒先进封装技术研发和产线建设项目一般变动环境影响分析公示 
+ 
+ 返回列表  → 
+ 
+ 
+ 
+        附件
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  南通通富微电子一般变动环境影响分析报告（最终版）  
+ 
+ 
+ 
+  文件大小:  
+  2.1MB  
+ 
+ 
+ 
+ 预览 
+ 下载 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  全选  
+ 
+ 
+  下载  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+        关注微信公众号
+ 
+ 
+
+  
+        通富微电子股份有限公司
+ 
+ 通富微电 
+ 
+ 
+ 
+ 
+ 
+        地址：中国江苏省南通市崇川路288号
+ 
+ 
+ 
+ 
+ 
+ 
+        邮编：226004
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+        Email：sales.enquiry@tfme.com
+         
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 关于我们 
+ 
+"
+"Q7-A-006","cited by a handoff proposal","Q7","tool_count / TONGFU / inspection/metrology rows (2D/3D AOI, ring-level AOI, X-ray, optical measurement, film-thickness, ultrasonic defect, non-pattern wafer surface inspection)","29 units across 12 row types (AOI 2D 3+2+2=7; AOI 3D 3; ring-level AOI 2+2=4; X-ray 1+1=2; wafer-level optical measurement 1+1+1=3; 3D optical 2; multifunction metrology 2; ultrasonic defect 2; non-pattern surface inspection 1; film thickness 1; fluorescent-coating thickness 1; sheet resistance 1); excluding 4 microscopes, ball-shear tester, contact-angle gauge, titrator, CVS analyser","29","29.0","29.0","33.0","units (台/套)","2024-11","全自动外观检查机(2D) 3 3 未变化 ... 全自动外观检查机(3D) 3 3 未变化 ... 全自动 X 射线检查机 1 1 未变化 ... 超声波缺陷检验机 2 2 未变化 ... 3D 光学量测仪 2 2 未变化","AOI 2D 3; AOI 3D 3; X-ray 1; ultrasonic defect inspection 2; 3D optical measurement 2 (all unchanged)","PDF pp.12-14","A","Sum of row quantities in 表2.3-5 (PDF pp.12-14) for inspection/metrology-type rows: 2+(3+2+2)+3+(2+2)+(1+1)+(1+1+1)+2+2+1+1+1+1 = 29; adding 4 microscopes gives 33. The full table sums to 100 units (101 after +1 DHF cleaner; script work/scripts/A2_tongfu_sum.py).","","S-bce1427158","南通通富微电子 高带宽存储芯粒先进封装 一般变动环境影响分析 表2.3-5","https://www.tfme.com/news/1380.html","raw/sources/S-bce1427158","build/source_text/S-bce1427158-b6044c1e8e-v3.txt","exact","research agent's saved excerpt","
+ 南通通富微电子有限公司高带宽存储芯粒先进封装技术研发和产线建设项目 一般变动环境影响分析-通富微电子股份有限公司 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页 
+ 
+ 
+ 
+ 
+ 
+ 
+ 关于我们 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公司简介 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 企业文化 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公司荣誉 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 25周年专栏 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 联系我们 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公司动态 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公司要闻 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 党工团风采 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 招贤纳士 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 招标公告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 产品技术 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 封装品种 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 测试能力 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 技术优势 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 质保方针 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 方针目标 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 质量管理策略 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 车载品 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 质量证书 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 环境管理 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 环境公告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 投资者关系 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 定期报告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 内部制度 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 客户服务 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RoHS查询 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WIPReport 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Language 
+ 
+ 
+ 
+ 
+ 中文版 
+ 
+ 
+ 
+ 
+ English 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 确认 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                            质保方针
+                             
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+   
+ 
+ 
+ 
+    质保方针
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+    方针目标
+         
+ 
+ 
+ 
+ 
+ 
+    质量管理策略
+         
+ 
+ 
+ 
+ 
+ 
+    车载品
+         
+ 
+ 
+ 
+ 
+ 
+    质量证书
+         
+ 
+ 
+ 
+ 
+ 
+    环境管理
+         
+ 
+ 
+ 
+ 
+ 
+    环境公告
+         
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+    南通通富微电子有限公司高带宽存储芯粒先进封装技术研发和产线建设项目 一般变动环境影响分析
+ 
+ 
+ 
+    发布时间：
+ 
+ 2025-01-24 
+ 
+ 
+    南通通富微电子有限公司高带宽存储芯粒先进封装技术研发和产线建设项目一般变动环境影响分析公示
+ 
+ 
+ 南通通富微电子有限公司高带宽存储芯粒先进封装技术研发和产线建设项目一般变动环境影响分析公示 
+ 
+ 返回列表  → 
+ 
+ 
+ 
+        附件
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  南通通富微电子一般变动环境影响分析报告（最终版）  
+ 
+ 
+ 
+  文件大小:  
+  2.1MB  
+ 
+ 
+ 
+ 预览 
+ 下载 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  全选  
+ 
+ 
+  下载  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+      "
+"Q7-A-007","cited by a handoff proposal","Q7","throughput / TONGFU / TCB bonder count vs line wafer capacity (derived)","Implied die-attach operations per TCB bonder per year at the planned line output (36,000 wafers/yr; 5 bonders); assumptions: 8-9 attach operations per stack or 400-600 gross dies per wafer","","2.9","","4.3","million die-attach operations per bonder per year (derived); equivalent 400-600 UPH at 7,200 h/yr","2024-11","形成年封装高带宽存储芯粒产品 3.6 万片（折 200 万块）的能力。 / 高精度自动热压键合机 5 5 未变化","Capability to package 36,000 wafers (about 2 million blocks) per year / TCB bonder 5 (unchanged)","PDF pp.5, 13","C","Blocks route: 2.0M blocks/yr x 8-9 attaches / 5 bonders = 3.2-3.6M/bonder/yr. Wafer route: 36,000 x 400-600 dies / 5 = 2.9-4.3M. Verifier added: at 7,200 operating h/yr (600 h/month) that is 400-600 die attaches per hour per bonder (2.9M/7,200 = 403; 4.3M/7,200 = 597). Valid only if all 5 TCBs do every die attach at design capacity; if the line uses flux+mass reflow with the TCBs as placement tools, the per-tool figure is a placement rate, not a TC bond rate.","","S-bce1427158","derived from A2-001 and A2-002 (Tongfu Nantong EIA general-change analysis)","https://www.tfme.com/news/1380.html","raw/sources/S-bce1427158","build/source_text/S-bce1427158-b6044c1e8e-v3.txt","mismatch","archived source (live capture)","
+ 南通通富微电子有限公司高带宽存储芯粒先进封装技术研发和产线建设项目 一般变动环境影响分析-通富微电子股份有限公司 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 首页 
+ 
+ 
+ 
+ 
+ 
+ 
+ 关于我们 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公司简介 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 企业文化 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公司荣誉 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 25周年专栏 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 联系我们 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公司动态 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公司要闻 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 党工团风采 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 招贤纳士 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 招标公告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 产品技术 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 封装品种 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 测试能力 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 技术优势 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 质保方针 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 方针目标 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 质量管理策略 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 车载品 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 质量证书 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 环境管理 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 环境公告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 投资者关系 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 公告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 定期报告 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 内部制度 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 客户服务 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RoHS查询 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WIPReport 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Language 
+ 
+ 
+ 
+ 
+ 中文版 
+ 
+ 
+ 
+ 
+ English 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 确认 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                            质"
+"Q7-C-118","cited by a handoff proposal","Q7","readiness / CN_ALL / advanced-packaging tools: TSV etch, CuBS PVD integrated, Cu plating, metrology, hybrid bonding (AMEC product scope)","AMEC says domestic advanced-packaging demand pulls TSV, CuBS PVD, copper plating, metrology and hybrid-bonding tools, and its H1 2026 new orders in advanced packaging grew 'substantially' y/y (no number)","","","","","","2026-08-25","中微公司在先进封装类设备展开布局，随着国内先进封装市场的大发展，对 TSV硅通孔、CuBS PVD 集成设备、镀铜设备、量检测设备、混合键合等设备均有拉动。2026 年上半年，公司在先进封装领域的新签订单同比实现大幅增长。","AMEC is deploying advanced-packaging equipment; the growth of the domestic advanced-packaging market pulls TSV, CuBS PVD integrated tools, copper plating tools, metrology and hybrid bonding. In H1 2026 the company's new orders in advanced packaging rose sharply year on year.","Q5 answer","A","","Q7-C-033","S-f06ac6d83e","中微公司:2026年08月投资者关系活动记录表","https://data.eastmoney.com/notices/detail/688012/AN202608251828402260.html","raw/sources/S-f06ac6d83e","build/source_text/S-f06ac6d83e-f245433cc7-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 中微公司（688012）公告正文 _ 数据中心 _ 东方财富网 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 财经   
+ 焦点 
+ 股票 
+ 新股 
+ 
+ 期指 
+ 期权 
+ 行情 
+ 数据 
+ 全球 
+ 美股 
+ 港股 
+ 期货 
+ 外汇 
+ 黄金 
+ 银行 
+ 基金 
+ 理财 
+ 保险 
+ 债券 
+ 视频 
+ 股吧 
+ 基金吧 
+ 博客 
+ 搜索 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 数据中心 
+ 
+ 
+ 
+ 全球财经快讯 
+ 行情中心 
+ Choice数据 
+ 妙想大模型 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+            ﻿ 特色 龙虎榜单 融资融券 股权质押 大宗交易 机构调研 期指持仓 公告大全 条件选股 财报 业绩报表 最新预告 分红送配 研报 个股研报 行业研报 盈利预测 新股 新股申购 新股日历 新股上会 资金 大盘资金 个股资金 板块资金 沪 港 通 基金 基金净值 基金定投 基金排行 经济 CPI PPI PMI GDP LPR 房价 
+ 
+ 
+ 
+ 
+ 行情中心 
+ 
+ 
+ 指数 | 期指 | 期权 | 个股 | 板块 | 排行 | 新股 | 基金 | 港股 | 美股 | 期货 | 外汇 | 黄金 | 自选股 | 自选基金 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 东方财富网  >
+         数据中心  >  公告大全  >
+         
+            中微公司
+          >
+        中微公司-公告正文
+     
+ 
+ 
+ 
+ 
+ 
+ 中微公司(688012) 公告正文
+         
+ 
+ 
+ 重要股东股权质押数据全览     
+         点击查看中微公司更多公告 
+ 
+ 个股公告查询： 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ - 
+ 
+ 查看PDF原文
+                 
+ 
+ 
+ 公告日期： - 
+ 
+ 当前第 1 页   上一页   下一页 
+ 共 页 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [点击查看PDF原文] 
+ 
+ 
+ 郑重声明： 本网不保证其真实性和客观性，一切有关该股的有效信息，以交易所的公告为准，敬请投资者注意风险。 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                        中微公司
+                     
+                        688012
+          "
+"Q7-C-119","cited by a handoff proposal","Q7","readiness / CN_ALL / AMEC supply chain: overseas core parts buffer vs domestic substitution","AMEC pre-stocks overseas core components against orders ('strategic stocking') while introducing domestic parts; 100% on-time delivery to date; ~800 reaction STATIONS (反应台, not chambers) delivered cumulatively to its most advanced overseas logic customer; >8,800 reaction stations in volume production on 220+ lines worldwide by 2026-06","800","","800.0","","reaction stations (反应台), cumulative, overseas advanced-logic customer","2026-08-25","我们会根据订单情况提前做好海外核心零部件的战略备库。公司与国产供应商进行广泛合作，持续推进国产方案的导入","We will, according to order levels, stock up strategically in advance on overseas core components. The company is cooperating widely with domestic suppliers and continuing to introduce domestic solutions.","Q2 and Q3 answers","A","","","S-f06ac6d83e","中微公司:2026年08月投资者关系活动记录表","https://data.eastmoney.com/notices/detail/688012/AN202608251828402260.html","raw/sources/S-f06ac6d83e","build/source_text/S-f06ac6d83e-f245433cc7-v3.txt","exact","research agent's saved excerpt","
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 中微公司（688012）公告正文 _ 数据中心 _ 东方财富网 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 财经   
+ 焦点 
+ 股票 
+ 新股 
+ 
+ 期指 
+ 期权 
+ 行情 
+ 数据 
+ 全球 
+ 美股 
+ 港股 
+ 期货 
+ 外汇 
+ 黄金 
+ 银行 
+ 基金 
+ 理财 
+ 保险 
+ 债券 
+ 视频 
+ 股吧 
+ 基金吧 
+ 博客 
+ 搜索 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 数据中心 
+ 
+ 
+ 
+ 全球财经快讯 
+ 行情中心 
+ Choice数据 
+ 妙想大模型 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+            ﻿ 特色 龙虎榜单 融资融券 股权质押 大宗交易 机构调研 期指持仓 公告大全 条件选股 财报 业绩报表 最新预告 分红送配 研报 个股研报 行业研报 盈利预测 新股 新股申购 新股日历 新股上会 资金 大盘资金 个股资金 板块资金 沪 港 通 基金 基金净值 基金定投 基金排行 经济 CPI PPI PMI GDP LPR 房价 
+ 
+ 
+ 
+ 
+ 行情中心 
+ 
+ 
+ 指数 | 期指 | 期权 | 个股 | 板块 | 排行 | 新股 | 基金 | 港股 | 美股 | 期货 | 外汇 | 黄金 | 自选股 | 自选基金 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 东方财富网  >
+         数据中心  >  公告大全  >
+         
+            中微公司
+          >
+        中微公司-公告正文
+     
+ 
+ 
+ 
+ 
+ 
+ 中微公司(688012) 公告正文
+         
+ 
+ 
+ 重要股东股权质押数据全览     
+         点击查看中微公司更多公告 
+ 
+ 个股公告查询： 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ - 
+ 
+ 查看PDF原文
+                 
+ 
+ 
+ 公告日期： - 
+ 
+ 当前第 1 页   上一页   下一页 
+ 共 页 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [点击查看PDF原文] 
+ 
+ 
+ 郑重声明： 本网不保证其真实性和客观性，一切有关该股的有效信息，以交易所的公告为准，敬请投资者注意风险。 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                        中微公司
+                     
+                     "
+"Q7-P25","a handoff proposal","Q7","proposed values for the model parameter ally.leakage.KR (Q7 handoff, 3. A KR/SG lever at covered facilities)","ally.leakage.KR","0.7","0.45","0.7","0.9","share","2026-10-16","","","3. A KR/SG lever at covered facilities","D","`ally.leakage.KR` = 0.45 | 0.7 | 0.9 (grade D). The B17 reference points are 0.45 (the run-off under a ban) and 0.88-0.9 (case-by-case licensing). The central sits between them because enforcing the EAR extraterritorially against non-US firms has no precedent in B17. (This corrects an earlier 0.4 central, which was below both reference points.)","B17-027;B17-029;B17-030","T-de8049adbb","research/Q7/model_handoff.md, section 3. A KR/SG lever at covered facilities","","","","","",""
+"TRADE-A3-001","read by a derivation","TRADE","2019","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-f5ae16960b","trade_data/scripts/analysis.py output: Dutch-origin litho exports to China by year, implied immersion tools","","trade_data/out/A3_litho_from_NL.csv","","","",""
+"TRADE-A3-002","read by a derivation","TRADE","2020","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-f5ae16960b","trade_data/scripts/analysis.py output: Dutch-origin litho exports to China by year, implied immersion tools","","trade_data/out/A3_litho_from_NL.csv","","","",""
+"TRADE-A3-003","read by a derivation","TRADE","2021","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-f5ae16960b","trade_data/scripts/analysis.py output: Dutch-origin litho exports to China by year, implied immersion tools","","trade_data/out/A3_litho_from_NL.csv","","","",""
+"TRADE-A3-004","read by a derivation","TRADE","2022","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-f5ae16960b","trade_data/scripts/analysis.py output: Dutch-origin litho exports to China by year, implied immersion tools","","trade_data/out/A3_litho_from_NL.csv","","","",""
+"TRADE-A3-005","read by a derivation","TRADE","2023","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-f5ae16960b","trade_data/scripts/analysis.py output: Dutch-origin litho exports to China by year, implied immersion tools","","trade_data/out/A3_litho_from_NL.csv","","","",""
+"TRADE-A3-006","read by a derivation","TRADE","2024","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-f5ae16960b","trade_data/scripts/analysis.py output: Dutch-origin litho exports to China by year, implied immersion tools","","trade_data/out/A3_litho_from_NL.csv","","","",""
+"TRADE-A3-007","read by a derivation","TRADE","2025","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-f5ae16960b","trade_data/scripts/analysis.py output: Dutch-origin litho exports to China by year, implied immersion tools","","trade_data/out/A3_litho_from_NL.csv","","","",""
+"TRADE-A3-008","read by a derivation","TRADE","2019-2025","table row (all columns in legacy_fields)","","","","","","","","","","","","","L-f5ae16960b","trade_data/scripts/analysis.py output: Dutch-origin litho exports to China by year, implied immersion tools","","trade_data/out/A3_litho_from_NL.csv","","","",""

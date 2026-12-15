@@ -1,0 +1,14 @@
+# D-RS-B4A-05: anchored v1, the default from D-RS-B4A-02 to D-RS-B4A-05, as a NAMED SLICE beside the headline,
+# never drawn into it or averaged with it. model.fleet_wear anchored: by_group's split of each tool group; the rest rebalanced from its
+# own baseline balance, each group at F x bu / r (F = the chain's min of r / bu over its min of 1 / bu). It wears the rest at F but
+# costs it at out["rest"] (two rest outputs per run, D-RS-B4A-03), and its slack comes from the model's baseline utilisation bu, not
+# from the reported fab utilisation behind fleet.rest.headroom. Against the default (consistent), M x TC realloc_none relative months,
+# paired median: +0.07 at q16 (p05 -0.34, p95 +1.60) and +0.40 at q28 (p95 +4.28) (CONSISTENT_SLICE_SIZES.csv).
+# Not a response China chooses: a model reading. Both engines.
+id: fleet_wear_anchored_v1
+kind: response
+label: "Anchored fleet wear v1, the default before D-RS-B4A-05 (named slice beside the headline; not a response China chooses)"
+status: example
+sources: [D-RS-B4A-01, D-RS-B4A-02, D-RS-B4A-03, D-RS-B4A-05]
+hits: {}
+model_flags: {fleet_wear: anchored}

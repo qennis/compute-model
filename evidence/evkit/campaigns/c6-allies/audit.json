@@ -1,0 +1,25 @@
+{
+ "queries": 26,
+ "unplanned_queries": 10,
+ "results": 317,
+ "seen": 260,
+ "captured": 51,
+ "packets": 1,
+ "packets_passed": 1,
+ "by_direction": {
+  "unclear": 1
+ },
+ "queries_per_packet": 26.0,
+ "direction_seen": {
+  "confirms": 9,
+  "none": 9,
+  "unclear": 4
+ },
+ "widen_filed_vs_seen": null,
+ "preregistered": "yes",
+ "zero_hit_queries_by_param": {
+  "ally.leakage.NL": 4,
+  "ally.leakage.decay_q": 2
+ },
+ "notes": 17
+}

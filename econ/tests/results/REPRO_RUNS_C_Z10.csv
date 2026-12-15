@@ -1,0 +1,120 @@
+check,state,seed,Tc,stat,memo,new,new_full,passed,wall_s,detail
+arrays,C0_S1_tolerated,1,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,6.8,
+arrays,C0_S1_tolerated_origin,1,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,7.1,
+arrays,C0_S4_policed,1,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,7.0,
+arrays,S2_tolerated,1,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,58.3,
+arrays,S2_policed,1,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,57.8,
+arrays,S0q_squeezed,1,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,55.8,
+arrays,S4_policed,1,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,82.8,
+arrays,C0_S1_tolerated,2,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,6.3,
+arrays,C0_S1_tolerated_origin,2,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,6.3,
+arrays,C0_S4_policed,2,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,6.3,
+arrays,S2_tolerated,2,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,49.1,
+arrays,S2_policed,2,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,49.4,
+arrays,S0q_squeezed,2,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,46.4,
+arrays,S4_policed,2,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,73.6,
+arrays,C0_S1_tolerated,3,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,6.2,
+arrays,C0_S1_tolerated_origin,3,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,6.3,
+arrays,C0_S4_policed,3,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,6.2,
+arrays,S2_tolerated,3,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,48.5,
+arrays,S2_policed,3,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,48.7,
+arrays,S0q_squeezed,3,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,46.5,
+arrays,S4_policed,3,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,73.4,
+arrays,C0_S1_tolerated,4,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,6.2,
+arrays,C0_S1_tolerated_origin,4,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,6.2,
+arrays,C0_S4_policed,4,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,6.2,
+arrays,S2_tolerated,4,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,47.5,
+arrays,S2_policed,4,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,48.0,
+arrays,S0q_squeezed,4,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,45.8,
+arrays,S4_policed,4,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,73.3,
+arrays,C0_S1_tolerated,5,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,6.0,
+arrays,C0_S1_tolerated_origin,5,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,6.1,
+arrays,C0_S4_policed,5,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,5.9,
+arrays,S2_tolerated,5,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,49.3,
+arrays,S2_policed,5,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,49.4,
+arrays,S0q_squeezed,5,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,47.5,
+arrays,S4_policed,5,,,,"32/32 sector arrays, 22/22 step arrays, 6/6 csv identical",,True,67.5,
+pooled,C0_S1_tolerated,"1,2,3,4,5",Tc0,median,0,0,0.0,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated,"1,2,3,4,5",Tc0,q05,0,0,0.0,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated,"1,2,3,4,5",Tc0,q95,0,0,0.0,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated,"1,2,3,4,5",Tc0,mean,0,0,0.0,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated,"1,2,3,4,5",Tc3,median,0,0,0.0,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated,"1,2,3,4,5",Tc3,q05,0,0,0.0,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated,"1,2,3,4,5",Tc3,q95,0,0,0.0,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated,"1,2,3,4,5",Tc3,mean,0,0,0.0,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated,"1,2,3,4,5",Tcinf,median,0,0,0.0,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated,"1,2,3,4,5",Tcinf,q05,0,0,0.0,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated,"1,2,3,4,5",Tcinf,q95,0,0,0.0,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated,"1,2,3,4,5",Tcinf,mean,0,0,0.0,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated_origin,"1,2,3,4,5",Tc0,median,12.1499,12.1499,12.149916842230706,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated_origin,"1,2,3,4,5",Tc0,q05,5.31994,5.31994,5.3199439248557265,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated_origin,"1,2,3,4,5",Tc0,q95,33.9448,33.9448,33.94484036799828,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated_origin,"1,2,3,4,5",Tc0,mean,17.1745,17.1745,17.17452781861847,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated_origin,"1,2,3,4,5",Tc3,median,15.4128,15.4128,15.412794385848866,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated_origin,"1,2,3,4,5",Tc3,q05,6.11178,6.11178,6.1117754211898,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated_origin,"1,2,3,4,5",Tc3,q95,60.4685,60.4685,60.46848202397267,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated_origin,"1,2,3,4,5",Tc3,mean,22.9178,22.9178,22.917819552369913,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated_origin,"1,2,3,4,5",Tcinf,median,18.8735,18.8735,18.873450426697623,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated_origin,"1,2,3,4,5",Tcinf,q05,6.48136,6.48136,6.4813575862500015,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated_origin,"1,2,3,4,5",Tcinf,q95,105.858,105.858,105.85842771595489,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S1_tolerated_origin,"1,2,3,4,5",Tcinf,mean,32.5526,32.5526,32.55261949530461,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S4_policed,"1,2,3,4,5",Tc0,median,170.181,170.181,170.18138031564342,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S4_policed,"1,2,3,4,5",Tc0,q05,63.6073,63.6073,63.60732475989364,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S4_policed,"1,2,3,4,5",Tc0,q95,475.269,475.269,475.26863907115086,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S4_policed,"1,2,3,4,5",Tc0,mean,206.837,206.837,206.83717883536116,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S4_policed,"1,2,3,4,5",Tc3,median,187.75,187.75,187.75030049605775,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S4_policed,"1,2,3,4,5",Tc3,q05,69.957,69.957,69.95700351692375,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S4_policed,"1,2,3,4,5",Tc3,q95,516.467,516.467,516.4673386441998,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S4_policed,"1,2,3,4,5",Tc3,mean,226.438,226.438,226.43812337484286,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S4_policed,"1,2,3,4,5",Tcinf,median,226.214,226.214,226.21447131783717,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S4_policed,"1,2,3,4,5",Tcinf,q05,77.2128,77.2128,77.21280925523713,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S4_policed,"1,2,3,4,5",Tcinf,q95,635.522,635.522,635.5220379285181,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,C0_S4_policed,"1,2,3,4,5",Tcinf,mean,275.625,275.625,275.62507827965766,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_tolerated,"1,2,3,4,5",Tc0,median,446.712,446.712,446.7121622031129,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_tolerated,"1,2,3,4,5",Tc0,q05,261.707,261.707,261.7067420351401,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_tolerated,"1,2,3,4,5",Tc0,q95,934.101,934.101,934.101322313764,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_tolerated,"1,2,3,4,5",Tc0,mean,501.173,501.173,501.17274323343725,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_tolerated,"1,2,3,4,5",Tc3,median,543.547,543.547,543.5473539916053,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_tolerated,"1,2,3,4,5",Tc3,q05,320.723,320.723,320.72273888678615,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_tolerated,"1,2,3,4,5",Tc3,q95,1064.44,1064.44,1064.4398960839665,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_tolerated,"1,2,3,4,5",Tc3,mean,596.147,596.147,596.1468266540157,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_tolerated,"1,2,3,4,5",Tcinf,median,674.768,674.768,674.7684749647613,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_tolerated,"1,2,3,4,5",Tcinf,q05,387.944,387.944,387.944091542533,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_tolerated,"1,2,3,4,5",Tcinf,q95,1280.05,1280.05,1280.0514027478125,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_tolerated,"1,2,3,4,5",Tcinf,mean,733.665,733.665,733.66487049808,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_policed,"1,2,3,4,5",Tc0,median,879.411,879.411,879.4111684616244,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_policed,"1,2,3,4,5",Tc0,q05,517.223,517.223,517.2226568743175,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_policed,"1,2,3,4,5",Tc0,q95,1855.82,1855.82,1855.8196943640464,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_policed,"1,2,3,4,5",Tc0,mean,989.84,989.84,989.840300146832,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_policed,"1,2,3,4,5",Tc3,median,995.668,995.668,995.6675912672247,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_policed,"1,2,3,4,5",Tc3,q05,594.197,594.197,594.1969576437075,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_policed,"1,2,3,4,5",Tc3,q95,2021.36,2021.36,2021.3554421963872,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_policed,"1,2,3,4,5",Tc3,mean,1105.49,1105.49,1105.4860446593807,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_policed,"1,2,3,4,5",Tcinf,median,1283.63,1283.63,1283.6281644467886,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_policed,"1,2,3,4,5",Tcinf,q05,750.302,750.302,750.3022162841432,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_policed,"1,2,3,4,5",Tcinf,q95,2463.31,2463.31,2463.309200906974,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S2_policed,"1,2,3,4,5",Tcinf,mean,1400.96,1400.96,1400.9609385881529,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S0q_squeezed,"1,2,3,4,5",Tc0,median,4683.67,4683.67,4683.670292231723,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S0q_squeezed,"1,2,3,4,5",Tc0,q05,2925.01,2925.01,2925.0149257911607,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S0q_squeezed,"1,2,3,4,5",Tc0,q95,7407.39,7407.39,7407.38916815202,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S0q_squeezed,"1,2,3,4,5",Tc0,mean,4870.27,4870.27,4870.274248271238,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S0q_squeezed,"1,2,3,4,5",Tc3,median,7001.98,7001.98,7001.984728940585,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S0q_squeezed,"1,2,3,4,5",Tc3,q05,4197.12,4197.12,4197.122454571105,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S0q_squeezed,"1,2,3,4,5",Tc3,q95,12267.6,12267.6,12267.561645344704,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S0q_squeezed,"1,2,3,4,5",Tc3,mean,7437.87,7437.87,7437.869266427112,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S0q_squeezed,"1,2,3,4,5",Tcinf,median,12391.8,12391.8,12391.847424703814,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S0q_squeezed,"1,2,3,4,5",Tcinf,q05,7191.11,7191.11,7191.109035701194,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S0q_squeezed,"1,2,3,4,5",Tcinf,q95,25552.5,25552.5,25552.493150693495,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S0q_squeezed,"1,2,3,4,5",Tcinf,mean,13816.6,13816.6,13816.60251978358,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S4_policed,"1,2,3,4,5",Tc0,median,13500.3,13500.3,13500.272224258122,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S4_policed,"1,2,3,4,5",Tc0,q05,7992.93,7992.93,7992.933501705527,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S4_policed,"1,2,3,4,5",Tc0,q95,22563.5,22563.5,22563.501791155028,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S4_policed,"1,2,3,4,5",Tc0,mean,14177.2,14177.2,14177.150848899484,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S4_policed,"1,2,3,4,5",Tc3,median,20685.1,20685.1,20685.052050074137,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S4_policed,"1,2,3,4,5",Tc3,q05,12106.7,12106.7,12106.66077875513,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S4_policed,"1,2,3,4,5",Tc3,q95,32714.6,32714.6,32714.600636218674,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S4_policed,"1,2,3,4,5",Tc3,mean,21330.6,21330.6,21330.64507331056,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S4_policed,"1,2,3,4,5",Tcinf,median,38196,38196,38196.012583386655,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S4_policed,"1,2,3,4,5",Tcinf,q05,21171.6,21171.6,21171.588310566272,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S4_policed,"1,2,3,4,5",Tcinf,q95,64011.5,64011.5,64011.50238718172,True,,%.6g of the mean of the per-seed values = the table's printed cell
+pooled,S4_policed,"1,2,3,4,5",Tcinf,mean,39748.8,39748.8,39748.77309961484,True,,%.6g of the mean of the per-seed values = the table's printed cell

@@ -1,0 +1,20 @@
+param_id,status,why,before,after
+retal.stock.ndfeb.US,not applied: no such parameter,,,
+retal.stock.ndfeb.KR,not applied: no such parameter,,,
+retal.stock.hre.JP,not applied: no such parameter,,,
+retal.stock.ndfeb.NL,not applied: no such parameter,,,
+retal.stock.gallium.US,not applied: no such parameter,,,
+retal.stock.graphite.KR,not applied: no such parameter,,,
+retal.stockpile.release.US,not applied: no such parameter,,,
+retal.stockpile.JP,not applied: no such parameter,,,
+retal.stockpile.KR,not applied: no such parameter,,,
+retal.reroute.gallium.US,not applied: no such parameter,,,
+retal.reroute.germanium.US,not applied: no such parameter,,,
+retal.reroute.ndfeb.US,not applied: no such parameter,,,
+retal.reroute.yttria.JP,not applied: no such parameter,,,
+retal.reroute.hre.JP,not applied: no such parameter,,,
+retal.sub.hre_free.lag_q,not applied: no such parameter,,,
+west.yttrium.reroute,applied,flag (no change),0|0.4|0.8,0|0.4|0.8
+west.germanium.reroute,not applied: derivation fails,'central',0|0.2|1.0,
+west.gallium.reroute,not applied: verdict reject,"Nothing to do, and unsafe as written. (1) The correction it asks for is already in the row's derivation: block GA (2026-10-27) replaced B4-006 with B4-006-c2 and corrected 'China exported under 1 t a year to everyone' on the two-line figures (94.4, 44.7, 60.9, 73.4 t). (2) The proposal cites the superseded id B4-006. (3) adopt_claim reads the first evidence id; with RT4-026 first it would return 1|7.1|7.1. Leave the row and its derivation untouched.",,
+west.gallium.stock_months,applied,keep,1.5|2.2|6,1.5|2.2|6

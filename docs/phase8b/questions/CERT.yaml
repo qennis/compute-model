@@ -1,0 +1,26 @@
+# Block CERT's genuine judgement calls for Quinn (phase 8b). Readings: docs/phase8b/readings/CERT.md.
+- title: KR and SG imposed leakage (phase 8 question 1, asked again)
+  text: >-
+    Both options are now settings: model.kr_sg_imposed equal (default, as phase 8 ran: KR and SG have no imposed-extra row, so imposed
+    equals certified) and jp_copy (variant kr_sg_imposed_jp: ally.imposed_extra.KR and .SG, copies of ally.imposed_extra.JP, 0 | 0.3 |
+    0.7). Under the new default certification scenario (C-B-fast) every allied lever is imposed throughout, so the rows would act in
+    every draw, not only in the late-certification window. Size of the difference (scratchpad run, not cited: 200 draws, lead slice,
+    the S. 4281 pair, relative delay on installed compute, jp_copy less equal, paired): at 8, 16 and 28 quarters the median difference
+    is 0.0 months under both C-B-fast and phase 8's rule, the 5th-95th percentile within -0.001 to 0 months, and no draw differs by more
+    than a month (the medians move by at most 0.015 months: fold, 16 quarters, C-B-fast). The Korean and Singaporean bonders almost never
+    bind the outcome. Keep the default (equal), or adopt the JP copy for consistency with NL and JP?
+- title: What leakage the C-A scenario's ally layer carries
+  text: >-
+    Q8's C-A is "the ally's own controls only", filed on the broad reading of "same practical effect" (counsel Q1). The model's C-A uses
+    the certified leakage rows (ally.leakage.NL 0.1 | 0.45 | 0.9, .JP 0.2 | 0.6 | 1.0), which describe a mirror of the US rules with a
+    policy of denial. An (A) certification on present Dutch law (case-by-case licensing, no denial policy) would let more through (B17:
+    0.88-0.9 of the flow), the high end of those rows. As built, C-A cuts a little more than C-B-fast (the certified leakage is below the
+    imposed one: on the 200-draw check, hold, no reallocation, 16 quarters, both about 17 months). Keep C-A on the mirror rows (an ally
+    certified under (A) adopts mirror-strength controls), or give C-A rows of its own for an ally that keeps case-by-case licensing
+    (e.g. leakage at B17's case-by-case 0.88-0.9 with no run-off), which would make C-A the weaker bound?
+  status: decided
+  decided: >-
+    D-HC-02 (docs/hillclimb/DECISIONS.md; Quinn's standing instruction to decide on logic and evidence): rows of its own. model.ca_layer
+    own (default): C-A reads ally.leakage_ca.NL (0.8 | 0.9 | 1.0, grade B: B17-029, -030, -031) and ally.leakage_ca.JP (0.2 | 0.9 | 1.0,
+    grade C: B17-032, -033), KR and SG the NL row, with no run-off (B17-034); the mirror rows stay the variant ca_mirror (in the
+    robustness set as cert_CA_mirror). Deviations D203, D204; block CA, docs/hillclimb/readings/CA.md.

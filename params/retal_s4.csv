@@ -1,0 +1,7 @@
+param,block,value_low,value_central,value_high,unit,placeholder,ledger_id,note
+retal.TCB.depth.ree,retal_s4,0.35,0.495,0.925,share,n,,"TCB (months): depth of the cut on the West's Ann. 18 inputs (nd_magnet, dy_magnet, yttrium), read by the text TCB."
+retal.TCB.depth.metals,retal_s4,0.24,0.475,0.9,share,y,,"TCB (months): depth of the cut on the West's gallium and germanium (Ann. 46 para. 2, a US-only ban), read by the text TCB."
+retal.TCB.depth.nexperia,retal_s4,0.5,0.7,0.8,share,n,,"TCB (months): depth of the Nexperia-type plant bans on legacy chips, attached to TCB by case (west.v4.tai_chips)."
+retal.TCB.cascade,retal_s4,0,0.3,1,share,n,,"TCB (months): the text's cascade (Ann. 61's foreign-direct rule), read by the text TCB."
+retal.TAI.depth,retal_s4,1,1,1,share,n,,"TAI, TAI-n (months): depth of the cut on every West input the case names (1 by the case's definition), read by the texts."
+retal.C1.depth.art4,retal_s4,0.2,0.5,0.9,share,n,,"C1 (months, D333): depth of Ann. 61 art. 4 on the West tool gate (fabtool), read by the text C1 and C2; mirrors rc.depth.c1.art4."

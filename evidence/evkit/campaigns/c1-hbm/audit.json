@@ -1,0 +1,31 @@
+{
+ "queries": 45,
+ "unplanned_queries": 3,
+ "results": 476,
+ "seen": 437,
+ "captured": 23,
+ "packets": 8,
+ "packets_passed": 6,
+ "by_direction": {
+  "widens": 6,
+  "unclear": 2
+ },
+ "queries_per_packet": 5.62,
+ "direction_seen": {
+  "none": 10,
+  "unclear": 5,
+  "widens": 2,
+  "confirms": 3,
+  "narrows": 1,
+  "shifts": 1
+ },
+ "widen_filed_vs_seen": 3.0,
+ "preregistered": "yes",
+ "zero_hit_queries_by_param": {
+  "hbm_thin.A_ramp_q": 1,
+  "hbm_bond.tau_D_rel": 1,
+  "hbm.bond.share_us": 1,
+  "hbm_metro.sensor_module.omega_q": 1
+ },
+ "notes": 13
+}

@@ -1,0 +1,17 @@
+# phase 2-3 text: H.R. 8170 as introduced (denial; sunset stops new actions only)
+id: text_hr8170
+kind: policy
+label: 'H.R. 8170 as introduced: denial; sunset stops new actions only'
+status: example
+sources:
+- D082
+- D093
+- D025
+base: text_s4281
+hits:
+  china:
+    sunset: false
+    service:NL: scenario.service_denial.presumption
+    service:JP: scenario.service_denial.presumption
+note: 'Migrated from configs/toy.yaml phase2.allied[''HR8170''] (lane A1, D-RS-A1-01). phase 2-3 text: H.R. 8170 as introduced (denial;
+  sunset stops new actions only).'

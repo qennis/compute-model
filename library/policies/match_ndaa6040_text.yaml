@@ -1,0 +1,13 @@
+# Integration A3 (D-RS-INT-A3-03): SA 6691 sec. 6040 as written, without the Chip Security Act and AI OVERWATCH measures: the policy
+# basis of the lithowar cells (main's items_lithowar.json: variant ndaa_text_measures + {measures: []}). Those cells also hold
+# scenario.cut_start_q = 2 (2027Q3) and nonfab.rented.rule_prob = 1; both are parameter-table overrides the runner applies
+# (pipeline.validation.int_a3 lithowar), not fields of this entry (timing / leakage map no literal today).
+id: match_ndaa6040_text
+kind: policy
+label: "SA 6691 sec. 6040 as written (C-B-fast), no CSA / OVERWATCH measures (the lithowar basis)"
+status: example
+base: match_ndaa6040_text_measures
+sources: [D-RS-INT-A3-03]
+hits: {}
+model_flags:
+  measures: []

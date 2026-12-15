@@ -1,0 +1,40 @@
+evidence_id,hand_attached,result,reason,basis,action,in_force_id,own_status,status_in_force
+B3-J-028-v1,,PASS,,corpus payload (filings_west),verified (registered verifier PASS),B3-J-028-v1,unverified,verified
+QS-CTS-023-l3,,PASS,,evkit capture C-30c06042cf3acd52,verified (registered verifier PASS),QS-CTS-023-l3,unverified,verified
+QS-CTS-022-l3,,PASS,,evkit capture C-30c06042cf3acd52,verified (registered verifier PASS),QS-CTS-022-l3,unverified,verified
+RC-024-l3,,PASS,,evkit capture C-4779f0618b2c7c1a,verified (registered verifier PASS),RC-024-l3,unverified,verified
+QS-HH-009-l2,,PASS,,evkit capture C-47b18899eafdd256,verified (registered verifier PASS),QS-HH-009-l2,unverified,verified
+QS-HH-003-l2,,PASS,,evkit capture C-4cc3dac626907d8a,verified (registered verifier PASS),QS-HH-003-l2,unverified,verified
+QS-HH-007-l2,,PASS,,evkit capture C-5c4717af73f515f1,verified (registered verifier PASS),QS-HH-007-l2,unverified,verified
+QS-HH-002-l2,,PASS,,evkit capture C-68411ea58c50baba,verified (registered verifier PASS),QS-HH-002-l2,unverified,verified
+QS-HH-011-l2,,PASS,,evkit capture C-6ddf66b104431433,verified (registered verifier PASS),QS-HH-011-l2,unverified,verified
+QS-HH-015-l2,,PASS,,evkit capture C-99f8b8973775ed13,verified (registered verifier PASS),QS-HH-015-l2,unverified,verified
+QS-SP-011-l4,,FAIL,"(a) the row states sha256 3c23db9eaaa1, not the copy's 2c6d9622850f",evkit capture C-9c83048bb793d420,kept as before PAY-03 (the row it superseded was already 'unverified'; no lift),QS-SP-011-l4,unverified,unverified
+QS-SP-010-l4,,FAIL,"(a) the row states sha256 3c23db9eaaa1, not the copy's 2c6d9622850f",evkit capture C-9c83048bb793d420,kept as before PAY-03 (the row it superseded was already 'unverified'; no lift),QS-SP-010-l4,unverified,unverified
+RC-003-n1,,PASS,,evkit capture C-a0125f21c12993ea,verified (registered verifier PASS),RC-003-n1,unverified,verified
+RC-003-l1,,PASS,,evkit capture C-a0125f21c12993ea,verified (registered verifier PASS),RC-003-l1,unverified,verified
+RC-005-l3,,PASS,,evkit capture C-abd714b47b81c2af,verified (registered verifier PASS),RC-005-l3,unverified,verified
+RC-020-l2,,PASS,,evkit capture C-bbdac6d4c53cb8b4,verified (registered verifier PASS),RC-020-l2,unverified,verified
+QS-HH-005-l2,,PASS,,evkit capture C-c85c5a79ecfca55f,verified (registered verifier PASS),QS-HH-005-l2,unverified,verified
+QS-HH-013-l2,,PASS,,evkit capture C-fc11bea71afa9252,verified (registered verifier PASS),QS-HH-013-l2,unverified,verified
+QS-RW-026-l2,y,FAIL,(b) quote not found,evkit capture C-83798d416343004a (hand-attached),re-flagged: superseded by QS-RW-026-l3 (unverified: no capture),QS-RW-026-l3,unverified: no capture,unverified: no capture
+QS-PAP2-004-l1,y,FAIL,(b) quote not found,evkit capture C-97fc793b0355ae78 (hand-attached),re-flagged: superseded by QS-PAP2-004-l2 (unverified: no capture),QS-PAP2-004-l2,unverified: no capture,unverified: no capture
+QS-PAP2-005-l1,y,FAIL,(b) quote not found,evkit capture C-97fc793b0355ae78 (hand-attached),re-flagged: superseded by QS-PAP2-005-l2 (unverified: no capture),QS-PAP2-005-l2,unverified: no capture,unverified: no capture
+QS-PAP2-013-l1,y,FAIL,(b) quote not found,evkit capture C-97fc793b0355ae78 (hand-attached),re-flagged: superseded by QS-PAP2-013-l2 (unverified: no capture),QS-PAP2-013-l2,unverified: no capture,unverified: no capture
+QS-FR-037-l3,y,FAIL,(b) quote meaning differs (word change: produce -> nt of the center at sandia duce is not in the aligned passage),evkit capture C-8ce53b501cae3d30 (hand-attached),re-flagged: superseded by QS-FR-037-l4 (unverified: no capture),QS-FR-037-l4,unverified: no capture,unverified: no capture
+QS-FR-015-l3,y,FAIL,(b) quote not found,evkit capture C-c56ef91c3295e3af (hand-attached),re-flagged: superseded by QS-FR-015-l4 (unverified: no capture),QS-FR-015-l4,unverified: no capture,unverified: no capture
+QS-RT-021-l2,y,PASS,,evkit capture C-03943befd57edff3 (hand-attached),verified (registered verifier PASS),QS-RT-021-l2,unverified,verified
+QS-PAP2-059-l1,y,FAIL,(b) quote not found,evkit capture C-e3f4a01b7e6fd2c4 (hand-attached),re-flagged: superseded by QS-PAP2-059-l2 (unverified: no capture),QS-PAP2-059-l2,unverified: no capture,unverified: no capture
+QS-PAP2-058-l1,y,FAIL,(b) quote not found,evkit capture C-e3f4a01b7e6fd2c4 (hand-attached),re-flagged: superseded by QS-PAP2-058-l2 (unverified: no capture),QS-PAP2-058-l2,unverified: no capture,unverified: no capture
+QS-PAP2-057-l1,y,FAIL,(b) quote not found,evkit capture C-e3f4a01b7e6fd2c4 (hand-attached),re-flagged: superseded by QS-PAP2-057-l2 (unverified: no capture),QS-PAP2-057-l2,unverified: no capture,unverified: no capture
+QS-PAP2-055-l1,y,FAIL,(b) quote not found,evkit capture C-e3f4a01b7e6fd2c4 (hand-attached),re-flagged: superseded by QS-PAP2-055-l2 (unverified: no capture),QS-PAP2-055-l2,unverified: no capture,unverified: no capture
+QS-PAP2-054-l1,y,FAIL,(b) quote not found,evkit capture C-e3f4a01b7e6fd2c4 (hand-attached),re-flagged: superseded by QS-PAP2-054-l2 (unverified: no capture),QS-PAP2-054-l2,unverified: no capture,unverified: no capture
+QS-PAP2-053-l1,y,FAIL,(b) quote not found,evkit capture C-e3f4a01b7e6fd2c4 (hand-attached),re-flagged: superseded by QS-PAP2-053-l2 (unverified: no capture),QS-PAP2-053-l2,unverified: no capture,unverified: no capture
+QS-PAP2-052-l1,y,FAIL,(b) quote not found,evkit capture C-e3f4a01b7e6fd2c4 (hand-attached),re-flagged: superseded by QS-PAP2-052-l2 (unverified: no capture),QS-PAP2-052-l2,unverified: no capture,unverified: no capture
+QS-PAP2-056-l1,y,FAIL,(b) quote not found,evkit capture C-e3f4a01b7e6fd2c4 (hand-attached),re-flagged: superseded by QS-PAP2-056-l2 (unverified: no capture),QS-PAP2-056-l2,unverified: no capture,unverified: no capture
+QS-FR-004a-l2,y,FAIL,"(a) the row states sha256 9c104e1286db, not the copy's 5edc9ecc3ed7; (b) quote not found",evkit capture C-4717910ff7882230 (hand-attached),re-flagged: superseded by QS-FR-004a-l3 (unverified: no capture),QS-FR-004a-l3,unverified: no capture,unverified: no capture
+QS-FR-004b-l2,y,FAIL,"(a) the row states sha256 9c104e1286db, not the copy's 5edc9ecc3ed7; (b) quote not found",evkit capture C-4717910ff7882230 (hand-attached),re-flagged: superseded by QS-FR-004b-l3 (unverified: no capture),QS-FR-004b-l3,unverified: no capture,unverified: no capture
+QS-SEMI-010-l2,y,FAIL,"(a) capture C-ede3709eb9985b13 is of https://substack-post-media.s3.amazonaws.com/public/images/6489670c-ac91-4620-9a21-94f4a554b74b_1024x301.png, not of the row's URL https://newsletter.semianalysis.com/p/huawei-ascend-production-ramp; (b) quote not found",evkit capture C-ede3709eb9985b13 (hand-attached),kept 'unverified' with its capture: visual line recorded (lifts nothing mechanically),QS-SEMI-010-l2,unverified,unverified
+QS-SEMI-011-l2,y,FAIL,"(a) capture C-f882642bea359a2a is of https://substack-post-media.s3.amazonaws.com/public/images/ab82fa42-76b8-4cf1-861d-2561586f98e8_1024x554.png, not of the row's URL https://newsletter.semianalysis.com/p/huawei-ascend-production-ramp; (b) quote not found; (c) value 0.35 not among the quote's numbers at the row's declared unit scale",evkit capture C-f882642bea359a2a (hand-attached),kept 'unverified' with its capture: visual line recorded (lifts nothing mechanically),QS-SEMI-011-l2,unverified,unverified
+QS-PAP2-078-l1,y,FAIL,(b) quote not found,evkit capture C-5ed3dcbcd736efe4 (hand-attached),kept 'unverified' with its capture: visual line recorded (lifts nothing mechanically),QS-PAP2-078-l1,unverified,unverified
+FADE-207-05-f1-l1,y,FAIL,"(a) capture C-0c56afd73d773b87 is of https://doi.org/10.1109/asmc.2011.5898173, not of the row's URL https://doi.org/10.1109/ASMC.2011.5898173; (b) quote not found",evkit capture C-0c56afd73d773b87 (hand-attached),re-flagged: superseded by FADE-207-05-f1-l2 (unverified: no capture),FADE-207-05-f1-l2,unverified: no capture,unverified: no capture

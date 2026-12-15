@@ -1,0 +1,28 @@
+check,table_or_case,before,after
+"export, rows with a hit (D-RS-TX-01d detector)",derivations,21,0
+"export, rows with a hit (D-RS-TX-01d detector)",deviations,3,0
+"export, rows with a hit (D-RS-TX-01d detector)",evidence,3,0
+"export, rows with a hit (D-RS-TX-01d detector)",interview_targets,1,0
+"export, rows with a hit (D-RS-TX-01d detector)",open_questions,5,0
+"export, rows with a hit (D-RS-TX-01d detector)",parameters,3,0
+"export, rows with a hit (D-RS-TX-01d detector)",sources,2,0
+planted leak (TX-R2-03 set + lane's),9-word verbatim run,1,1
+planted leak (TX-R2-03 set + lane's),7-word run in quotation marks,1,1
+planted leak (TX-R2-03 set + lane's),7-word run without quotation marks,0,1
+planted leak (TX-R2-03 set + lane's),9-word run with one word changed,0,1
+planted leak (TX-R2-03 set + lane's),an internal row's item copied whole,0,1
+planted leak (TX-R2-03 set + lane's),'in the interview he puts it at',0,1
+planted leak (TX-R2-03 set + lane's),"a 4 December call, the interviewer named",0,1
+planted leak (TX-R2-03 set + lane's),'the 4 Dec conversation (not public)',0,1
+planted leak (TX-R2-03 set + lane's),'the private interview',0,1
+planted leak (TX-R2-03 set + lane's),an XLG id followed by its figure,0,1
+planted leak (TX-R2-03 set + lane's),lane: 'the 4 Dec interview',1,1
+planted leak (TX-R2-03 set + lane's),a 16-word interview sentence that no XLG quote holds [needs the transcript],0,1
+round 3: export rows with a hit or an unwithheld registered cell (D-RS-TX-01g detector + register),derivations,3,0
+round 3: export rows with a hit or an unwithheld registered cell (D-RS-TX-01g detector + register),deviations,5,0
+round 3: export rows with a hit or an unwithheld registered cell (D-RS-TX-01g detector + register),evidence,1,0
+round 3: export rows with a hit or an unwithheld registered cell (D-RS-TX-01g detector + register),open_questions,5,0
+round 3: export rows with a hit or an unwithheld registered cell (D-RS-TX-01g detector + register),parameters,1,0
+"round 3: Fable's 19 probes (TX-R3-02), caught",all 19,6,19
+round 3: cells withheld in the export (WITHHELD_CELLS.csv),all tables,38,58
+after the integration merge (e891d2e9): export rows with a hit (D-RS-TX-01i),evidence,8,0

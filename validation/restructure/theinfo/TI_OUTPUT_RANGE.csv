@@ -1,0 +1,11 @@
+param,in_force_range,method,row,grade,reading,consistent
+conv.output_mh100e_q,0.19|0.36|0.66,judgement,QS-TI-001,B,"release 1Q27, no volume: timing only; consistent (release is not ramp)",yes (qualitative: no TI row states an output number)
+conv.output_mh100e_q,0.19|0.36|0.66,judgement,QS-TI-002,C,"960DT mostly to DeepSeek: early 960DT volume small; consistent with a 2027Q1 mostly 950-class, inside the range",yes (qualitative: no TI row states an output number)
+conv.output_mh100e_q,0.19|0.36|0.66,judgement,QS-TI-020,C,"960DT on Korean HBM, customers source memory: high end contingent on HBM supply; consistent with a wide high",yes (qualitative: no TI row states an output number)
+conv.output_mh100e_q,0.19|0.36|0.66,judgement,QS-TI-004,B,"950DT scale supply from the turn of the year, demand unmet: supply-constrained 2027Q1; consistent, no number",yes (qualitative: no TI row states an output number)
+conv.output_mh100e_q,0.19|0.36|0.66,judgement,QS-TI-003,C,950DT supernodes shipping 'at high volume' (anonymous): more optimistic than Xu; no number; inside the range,yes (qualitative: no TI row states an output number)
+conv.output_mh100e_q,0.19|0.36|0.66,judgement,QS-TI-021a,B,950DT price up on HBM cost: HBM binding; no number; consistent,yes (qualitative: no TI row states an output number)
+conv.output_mh100e_q,0.19|0.36|0.66,judgement,QS-TI-021b,C,half of H100 raw speed: corroborates the 0.505 per-chip factor (TI_RRFIX.csv); does not move the row,yes (qualitative: no TI row states an output number)
+conv.output_mh100e_q,0.19|0.36|0.66,judgement,QS-TI-022,B,960DT doubles HBM per chip: each 960DT draws more scarce HBM; no number; consistent,yes (qualitative: no TI row states an output number)
+conv.output_mh100e_q,0.19|0.36|0.66,judgement,QS-TI-005,C,"DeepSeek needs >10k 950DTs: demand, not output; not a bound on the row",yes (qualitative: no TI row states an output number)
+conv.output_mh100e_q,0.19|0.36|0.66,judgement,QS-TI-006,B,"Epoch relay B300 ~7x Ascend 950 (precision unstated, FP4-consistent): per-chip context; does not move the row",yes (qualitative: no TI row states an output number)

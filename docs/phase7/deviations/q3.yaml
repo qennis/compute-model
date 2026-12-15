@@ -1,0 +1,74 @@
+# Phase 7, block Q3 (research/Q3/model_handoff.md; evidence/proposals/Q3.yaml): the block's structural changes, for the main session
+# to merge into analysis_plan/deviations.yaml (TOY_MODEL_PHASE7.md B.2). Each is behind a flag whose default is the new rule, with the
+# old rule kept as a named variant (configs/toy.yaml). No ensemble was run before or for them: their effect is first recorded by the
+# chain of effects after the merge.
+- id: P7-Q3-01
+  type: new
+  date: '2026-10-16'
+  change: >-
+    Imported Western tools join the working fleet after a qualification lag, fleet.import_qual_lag_q (new row, 2 | 5 | 8 quarters,
+    rounded to whole steps). In china._groups a group's tool arrivals (M_g, the tools added to its Western fleet each step) are its
+    imports of that many quarters earlier, cut or not; for the first quarters they are the imports already in the pipeline at t=0,
+    at the t=0 import rate (before any cut). The by-vendor fleet that weights the service loss (tool_vendors and service_vendors
+    share) mirrors the working fleet and follows the same arrivals. The domestic response (alpha_tool, delta_tool_q) still follows the
+    imports lost, domestic tools keep their own qual_lag_q, and a new tool still arrives with its parts installed (when it joins the
+    fleet). A constant import rate arrives at the same rate, so the baseline is unchanged except where imports change with time (with
+    pullforward on it is the lagged pullforward path; surge tools also arrive after the lag). Under a cut the working fleet keeps
+    growing for the lag, then follows the cut. One older test (tests/test_model.py,
+    test_tool_vendors_cut_only_the_joining_vendors_imports) is pinned to `import_qual: arrival`, the setting it was written for: under
+    the pipeline the working fleet keeps its pre-cut vendor mix for the lag, so its check one quarter into the cut is an equality
+    (tests/test_phase7_q3.py checks the pipeline's own case).
+  reason: >-
+    The Q3 handoff, section 4 point 3: "Imported tools sit 2.5-28 months between arrival and production (CIP dwell ...). If the model
+    counts imports as productive on arrival, a lag of about 2-8 quarters on `ai_inflow` would match the record." The model counted
+    them productive on arrival. Reading (logged as a question): the handoff names ai_inflow, the AI fabs' share of new imports; the
+    model's AI fabs take their share of the fleet's imports and each group's fleet is one pool, so the lag on all of a group's Western
+    imports is the closest implementable reading. The handoff states no central: the midpoint, drawn uniform. Adopted under Quinn's
+    decision 10. The SMIC and YMTC backtests (configs/smic.yaml, ymtc.yaml) do not set the flag and keep the rule before.
+  results_seen_first: 'no'
+  flag_or_variant: '`import_qual: pipeline` (default); variant `import_qual_arrival` (`import_qual: arrival`, the rule before)'
+  evidence: Q3-P39 (research/Q3/model_handoff.md, section 4. Structural points for the modeller, point 3; claims Q3-I-049, Q3-I-093,
+    Q3-I-087, Q3-I-088, Q3-I-089)
+- id: P7-Q3-02
+  type: new
+  date: '2026-10-16'
+  change: >-
+    Idle tools by kind, read only under idle_tools (a variant, off by default). The idle pool at the AI fabs and the far pool (whole
+    tools moved in at no cost to the rest) are under-used capacity (kind 3: the existing idle.<group>.share rows, idle.logic.share
+    relabelled as scanner and track slack behind the etch constraint) plus warehoused tools (kind 1: new row idle.warehoused.share,
+    0 | 0 | 0.1). Kind 2 (installed, not qualified) is the qualification pipeline of P7-Q3-01, not a pool. Kind 1 is treated as kind 3
+    is: at the AI fabs from the cut, in the far pool on the whole-tool channel's lag, reach and derate; it has no installation lag of
+    its own. With idle.warehoused.share at 0 the pools are phase 6's exactly.
+  reason: >-
+    The Q3 handoff, section 2, splits the idle-tool evidence by kind (fleet_split.md section 4): kind 1, warehoused (no front-end tool
+    uninstalled at Hua Hong Wuxi Fab 7's acceptance, 10% at CR Micro Chongqing's, the one strategic stockpile absorbed by SMIC SN2 in
+    2025Q1); kind 2, installed not qualified, "a pipeline, not a pool"; kind 3, under-utilised wafer capacity; and it asks to relabel
+    idle.logic.share as scanner and track slack behind the etch constraint (Q3-P08). idle.warehoused.share is a phase-7 row, not a
+    handoff proposal: a bounding on that evidence (pipeline.derivations.methods:range_of_values, which checks that the measured values,
+    Q3-I-008 and Q3-I-017, lie in the range), grade C.
+  results_seen_first: 'no'
+  flag_or_variant: '`idle_kinds: true` (default, read only under `idle_tools`); variant `idle_one_pool` (`idle_tools: true, idle_kinds:
+    false`: the idle_tools variant of phases 4 to 6)'
+  evidence: research/Q3/model_handoff.md, section 2. Idle tools; Q3-P08 (idle.logic.share, relabelled), Q3-P09 (idle.etch.share); the
+    new row idle.warehoused.share (not a proposal) on Q3-I-008, Q3-I-017 and Q3-D-053 (with Q3-I-001..007)
+- id: P7-Q3-03
+  type: new
+  date: '2026-10-16'
+  change: >-
+    The mix channel for the HBM groups. What it moves to an HBM group yields realloc.mix.yield.hbm (new row, 0.25 | 0.2915 | 0.333)
+    of its throughput, while the donor, the same fabs' other products, loses all of it (in china.simulate's allocate, the effect of
+    the mix channel's take; its price stays 1). The HBM groups also get their own mix lag and ramp (new rows realloc.mix.lag_q.hbm
+    1 | 2 | 4 and realloc.mix.ramp_q.hbm 2 | 5 | 8), read through the group, chain, common lookup every channel uses since FIX-008,
+    so with no flag of their own: before them the HBM groups read the common rows.
+  reason: >-
+    The Q3 handoff, section 3 (the HBM mix row) and section 4 point 4: "If the HBM chain converts DRAM wafers, apply 1/3-1/4 bits per
+    wafer moved." Reading (logged as a question): the model's mix channel for an HBM group moves the AI fabs' other-product capacity
+    (CXMT's commodity DRAM) to AI HBM, the reading closest to the handoff's "count 1/3-1/4 of commodity bits per wafer moved"
+    (SUMMARY.md); the factor is applied to the mix channel only, since parts, consumables and whole tools are not wafers converted.
+    The handoff states no central: the midpoint, drawn uniform. The lag and ramp are the handoff's analogue (an upper bound on speed
+    for CXMT). Adopted under Quinn's decision 10.
+  results_seen_first: 'no'
+  flag_or_variant: '`realloc_hbm_yield: true` (default); variant `realloc_hbm_yield_off`; the HBM lag and ramp rows need no flag (the
+    chain of effects leaves them out before the Q3 step)'
+  evidence: Q3-P16, Q3-P17, Q3-P18 (research/Q3/model_handoff.md, section 3. Reallocation, the HBM mix row; section 4. Structural
+    points for the modeller, point 4)

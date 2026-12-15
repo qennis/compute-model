@@ -1,0 +1,178 @@
+split_id,input_scope,geo,end_use,value,unit,basis,year,evidence_id,note
+S_RE_US2021,rare earths (all REE),US,re:catalysts,0.74,share,USGS estimated end-use distribution (basis not stated; REO content assumed),2021,RT10-001,US consumption excludes magnets imported inside finished goods (USGS MCS 2023 and 2026 say so)
+S_RE_US2021,rare earths (all REE),US,re:glass_ceramics,0.10,share,USGS estimated end-use distribution (basis not stated),2021,RT10-002,
+S_RE_US2021,rare earths (all REE),US,re:metallurgy,0.06,share,USGS estimated end-use distribution (basis not stated),2021,RT10-003,
+S_RE_US2021,rare earths (all REE),US,re:polishing,0.04,share,USGS estimated end-use distribution (basis not stated),2021,RT10-004,
+S_RE_US2021,rare earths (all REE),US,other,0.06,share,USGS estimated end-use distribution (basis not stated),2021,RT10-005,
+S_RE_WORLD2019,rare earths (all REE),WORLD,re:magnets,0.29,share,REO tonnes (global consumption 139551 t),2019,RT10-007,read from a pie chart (EU CRM 2020 factsheets Fig. 386 right; Eurostat/EURARE/Roskill)
+S_RE_WORLD2019,rare earths (all REE),WORLD,re:catalysts,0.21,share,REO tonnes,2019,RT10-008,
+S_RE_WORLD2019,rare earths (all REE),WORLD,re:polishing,0.13,share,REO tonnes,2019,RT10-009,
+S_RE_WORLD2019,rare earths (all REE),WORLD,re:metallurgy,0.08,share,REO tonnes,2019,RT10-010,
+S_RE_WORLD2019,rare earths (all REE),WORLD,re:glass,0.08,share,REO tonnes,2019,RT10-011,
+S_RE_WORLD2019,rare earths (all REE),WORLD,re:batteries,0.07,share,REO tonnes,2019,RT10-012,
+S_RE_WORLD2019,rare earths (all REE),WORLD,re:ceramics,0.04,share,REO tonnes,2019,RT10-013,
+S_RE_WORLD2019,rare earths (all REE),WORLD,re:phosphors,0.01,share,REO tonnes,2019,RT10-014,
+S_RE_WORLD2019,rare earths (all REE),WORLD,re:pigments,0.004,share,REO tonnes,2019,RT10-015,
+S_RE_WORLD2019,rare earths (all REE),WORLD,other,0.09,share,REO tonnes,2019,RT10-016,
+S_RE_EU2016_18,rare earths (all REE),EU,re:auto_catalysts,0.27,share,REO tonnes (EU consumption 4734 t REO),2016-2018,RT10-017,read from a pie chart (Fig. 385)
+S_RE_EU2016_18,rare earths (all REE),EU,re:glass,0.19,share,REO tonnes,2016-2018,RT10-018,
+S_RE_EU2016_18,rare earths (all REE),EU,re:fcc,0.16,share,REO tonnes,2016-2018,RT10-019,
+S_RE_EU2016_18,rare earths (all REE),EU,other,0.07,share,REO tonnes,2016-2018,RT10-020,
+S_RE_EU2016_18,rare earths (all REE),EU,re:phosphors_pigments,0.06,share,REO tonnes,2016-2018,RT10-021,
+S_RE_EU2016_18,rare earths (all REE),EU,re:ceramics,0.06,share,REO tonnes,2016-2018,RT10-022,
+S_RE_EU2016_18,rare earths (all REE),EU,re:metallurgy,0.06,share,REO tonnes,2016-2018,RT10-023,
+S_RE_EU2016_18,rare earths (all REE),EU,re:batteries,0.06,share,REO tonnes,2016-2018,RT10-024,
+S_RE_EU2016_18,rare earths (all REE),EU,re:magnets,0.04,share,REO tonnes,2016-2018,RT10-025,
+S_RE_EU2016_18,rare earths (all REE),EU,re:polishing,0.03,share,REO tonnes,2016-2018,RT10-026,
+S_RE_JP,rare earths (all REE),JP,jp_re:ndfeb,4200,tonnes,element demand in tonnes (didymium and neodymium); normalised over the seven elements JOGMEC gives,not stated (JOGMEC deck of June 2023),RT10-052,JOGMEC gives no demand for Tb Dy Pr Gd ferrocerium ('-'): those are absent from the denominator
+S_RE_JP,rare earths (all REE),JP,jp_re:smco,80,tonnes,element demand in tonnes (samarium),not stated (June 2023 deck),RT10-053,
+S_RE_JP,rare earths (all REE),JP,jp_re:nimh,3550,tonnes,element demand in tonnes (mischmetal),not stated (June 2023 deck),RT10-054,
+S_RE_JP,rare earths (all REE),JP,jp_re:ce_mixed,6500,tonnes,element demand in tonnes (cerium),not stated (June 2023 deck),RT10-055,
+S_RE_JP,rare earths (all REE),JP,jp_re:la_mixed,1370,tonnes,element demand in tonnes (lanthanum),not stated (June 2023 deck),RT10-056,
+S_RE_JP,rare earths (all REE),JP,jp_re:y_mixed,1160,tonnes,element demand in tonnes (yttrium),not stated (June 2023 deck),RT10-057,
+S_RE_JP,rare earths (all REE),JP,jp_re:eu_phosphor,9,tonnes,element demand in tonnes (europium),not stated (June 2023 deck),RT10-058,
+S_Y_EU,yttrium,EU,y:phosphors,0.46,share,element tonnes,2016-2018,RT10-029,
+S_Y_EU,yttrium,EU,y:ceramics,0.35,share,element tonnes,2016-2018,RT10-030,
+S_Y_EU,yttrium,EU,other,0.08,share,element tonnes,2016-2018,RT10-031,
+S_Y_EU,yttrium,EU,y:batteries,0.07,share,element tonnes,2016-2018,RT10-032,
+S_Y_EU,yttrium,EU,y:glass,0.04,share,element tonnes,2016-2018,RT10-033,
+S_ND_EU,neodymium,EU,re:magnets,0.37,share,element tonnes (EU use 101 t),2016-2018,RT10-034,shares in the source sum to 0.97 (rounding); not renormalised
+S_ND_EU,neodymium,EU,re:metallurgy,0.12,share,element tonnes,2016-2018,RT10-035,
+S_ND_EU,neodymium,EU,re:batteries,0.13,share,element tonnes,2016-2018,RT10-036,
+S_ND_EU,neodymium,EU,re:auto_catalysts,0.06,share,element tonnes,2016-2018,RT10-037,
+S_ND_EU,neodymium,EU,re:glass,0.08,share,element tonnes,2016-2018,RT10-038,
+S_ND_EU,neodymium,EU,re:ceramics,0.11,share,element tonnes,2016-2018,RT10-039,
+S_ND_EU,neodymium,EU,other,0.10,share,element tonnes,2016-2018,RT10-040,
+S_PR_EU,praseodymium,EU,re:magnets,0.24,share,element tonnes (EU use 41 t),2016-2018,RT10-041,
+S_PR_EU,praseodymium,EU,re:metallurgy,0.11,share,element tonnes,2016-2018,RT10-042,
+S_PR_EU,praseodymium,EU,re:batteries,0.12,share,element tonnes,2016-2018,RT10-043,
+S_PR_EU,praseodymium,EU,re:auto_catalysts,0.10,share,element tonnes,2016-2018,RT10-044,
+S_PR_EU,praseodymium,EU,re:polishing,0.10,share,element tonnes,2016-2018,RT10-045,
+S_PR_EU,praseodymium,EU,re:glass,0.08,share,element tonnes,2016-2018,RT10-046,
+S_PR_EU,praseodymium,EU,re:ceramics,0.15,share,element tonnes,2016-2018,RT10-047,
+S_PR_EU,praseodymium,EU,other,0.10,share,element tonnes,2016-2018,RT10-048,
+S_DY_EU,dysprosium,EU,re:magnets,1.00,share,element tonnes (EU use 14 t),2016-2018,RT10-049,
+S_TB_EU,terbium,EU,re:magnets,0.32,share,element tonnes (EU use 23 t),2016-2018,RT10-050,
+S_TB_EU,terbium,EU,re:phosphors,0.68,share,element tonnes,2016-2018,RT10-051,
+S_NDPR_JP,neodymium and praseodymium,JP,re:magnets,1.00,share,element tonnes (didymium and neodymium demand 4200 t),not stated (June 2023 deck),RT10-052,WRITER READING: JOGMEC lists didymium/neodymium demand against the use 'ネオジム磁石等' (NdFeB magnets etc.) only; the whole of it is assigned to magnets
+S_MAG_WORLD2020,NdFeB magnets,WORLD,mag:wind,0.142,share,kt of magnet,2020,RT10-059,DOE labels the row 'Offshore wind turbines'
+S_MAG_WORLD2020,NdFeB magnets,WORLD,mag:ev,0.061,share,kt of magnet,2020,RT10-060,
+S_MAG_WORLD2020,NdFeB magnets,WORLD,mag:ce,0.294,share,kt of magnet,2020,RT10-061,consumer electronics (hard disk drives; cell phones; loudspeakers; other)
+S_MAG_WORLD2020,NdFeB magnets,WORLD,mag:indmotor,0.302,share,kt of magnet,2020,RT10-062,
+S_MAG_WORLD2020,NdFeB magnets,WORLD,mag:veh_nondrive,0.079,share,kt of magnet,2020,RT10-063,
+S_MAG_WORLD2020,NdFeB magnets,WORLD,mag:other_sintered,0.055,share,kt of magnet,2020,RT10-064,power tools; electric bikes
+S_MAG_WORLD2020,NdFeB magnets,WORLD,mag:bonded,0.067,share,kt of magnet,2020,RT10-065,
+S_MAG_US2020,NdFeB magnets,US,mag:wind,0.0,share,kt of magnet (US demand 16.1 kt),2020,RT10-066,
+S_MAG_US2020,NdFeB magnets,US,mag:ev,0.112,share,kt of magnet,2020,RT10-067,
+S_MAG_US2020,NdFeB magnets,US,mag:ce,0.447,share,kt of magnet,2020,RT10-068,
+S_MAG_US2020,NdFeB magnets,US,mag:indmotor,0.304,share,kt of magnet,2020,RT10-069,
+S_MAG_US2020,NdFeB magnets,US,mag:veh_nondrive,0.093,share,kt of magnet,2020,RT10-070,
+S_MAG_US2020,NdFeB magnets,US,mag:other_sintered,0.006,share,kt of magnet,2020,RT10-071,
+S_MAG_US2020,NdFeB magnets,US,mag:bonded,0.037,share,kt of magnet,2020,RT10-072,
+S_GA_US2025,gallium,US,ga:ic,0.73,share,share of domestic consumption (gallium content),2025,RT2-016,
+S_GA_US2025,gallium,US,ga:opto,0.26,share,share of domestic consumption (gallium content),2025,RT2-017,
+S_GA_US2025,gallium,US,other,0.01,share,residual 1 - 0.73 - 0.26,2025,RT2-016;RT2-017,residual computed here; MCS 2025 gave R&D 1% for 2024 (RT10-075)
+S_GA_EU,gallium,EU,ga:ic,0.70,share,share of EU consumption,2012-2016,RT10-076,
+S_GA_EU,gallium,EU,ga:lighting,0.25,share,share of EU consumption,2012-2016,RT10-077,
+S_GA_EU,gallium,EU,ga:cigs,0.05,share,share of EU consumption,2012-2016,RT10-078,
+S_GA_WORLD2019,gallium,WORLD,ga:ic,0.50,share,share of global use (USGS 2019 data as charted by the EU),about 2018,RT10-079,read from a pie chart (Fig. 136 right); 'Integrated circuits FETSs'
+S_GA_WORLD2019,gallium,WORLD,ga:lighting,0.38,share,share of global use,about 2018,RT10-080,
+S_GA_WORLD2019,gallium,WORLD,ga:cigs,0.04,share,share of global use,about 2018,RT10-081,
+S_GA_WORLD2019,gallium,WORLD,re:magnets,0.03,share,share of global use,about 2018,RT10-082,gallium additive in NdFeB magnets: routed to the magnet maker
+S_GA_WORLD2019,gallium,WORLD,other,0.03,share,share of global use,about 2018,RT10-083,
+S_GA_WORLD2019,gallium,WORLD,ga:other_sc,0.02,share,share of global use,about 2018,RT10-084,'Other SC/SI'
+S_GE_EU,germanium,EU,ge:fibre,0.40,share,share of EU use,2012-2016,RT10-085,
+S_GE_EU,germanium,EU,ge:ir,0.47,share,share of EU use,2012-2016,RT10-086,
+S_GE_EU,germanium,EU,ge:solar,0.13,share,share of EU use,2012-2016,RT10-087,
+S_GE_WORLD2016,germanium,WORLD,ge:fibre,0.24,share,share of global use (Asian Metal via the EU factsheet),2016,RT10-088,
+S_GE_WORLD2016,germanium,WORLD,ge:ir,0.23,share,share of global use,2016,RT10-089,
+S_GE_WORLD2016,germanium,WORLD,ge:catalyst,0.31,share,share of global use,2016,RT10-090,
+S_GE_WORLD2016,germanium,WORLD,ge:solar,0.12,share,share of global use,2016,RT10-091,
+S_GE_WORLD2016,germanium,WORLD,other,0.10,share,share of global use,2016,RT10-092,
+S_SB_US2025,antimony,US,sb:us_metal_fr,0.49,share,share of US use,2025,RT2-018,"USGS category 'metal products, including flame retardants'"
+S_SB_US2025,antimony,US,sb:us_lead_ammo,0.40,share,share of US use,2025,RT2-019,
+S_SB_US2025,antimony,US,sb:us_nonmetal,0.11,share,share of US use,2025,RT2-020,
+S_SB_EU,antimony,EU,sb:fr,0.43,share,share of EU use (EU consumption 649 t),2012-2016,RT10-094,
+S_SB_EU,antimony,EU,sb:lead_acid,0.32,share,share of EU use,2012-2016,RT10-095,
+S_SB_EU,antimony,EU,sb:lead_alloys,0.14,share,share of EU use,2012-2016,RT10-096,
+S_SB_EU,antimony,EU,sb:plastics,0.06,share,share of EU use,2012-2016,RT10-097,
+S_SB_EU,antimony,EU,sb:glass_ceramics,0.05,share,share of EU use,2012-2016,RT10-098,
+S_IN_EU,indium,EU,in:fpd,0.60,share,share of EU use (EU consumption 64 t),2012-2016,RT10-099,read from a pie chart (Fig. 161)
+S_IN_EU,indium,EU,in:solders,0.11,share,share of EU use,2012-2016,RT10-100,
+S_IN_EU,indium,EU,in:pv,0.09,share,share of EU use,2012-2016,RT10-101,
+S_IN_EU,indium,EU,in:tim,0.07,share,share of EU use,2012-2016,RT10-102,
+S_IN_EU,indium,EU,in:batteries,0.06,share,share of EU use,2012-2016,RT10-103,
+S_IN_EU,indium,EU,in:alloys,0.04,share,share of EU use,2012-2016,RT10-104,
+S_IN_EU,indium,EU,in:semis,0.03,share,share of EU use,2012-2016,RT10-105,
+S_FS_EU,fluorspar,EU,fs:steel,0.36,share,share of EU use (EU consumption 755 kt CaF2),2012-2016,RT10-107,read from a pie chart (Fig. 127)
+S_FS_EU,fluorspar,EU,fs:refrig,0.18,share,share of EU use,2012-2016,RT10-108,
+S_FS_EU,fluorspar,EU,fs:aluminium,0.15,share,share of EU use,2012-2016,RT10-109,
+S_FS_EU,fluorspar,EU,fs:fluoropolymers,0.11,share,share of EU use,2012-2016,RT10-110,
+S_FS_EU,fluorspar,EU,fs:fluorochem,0.10,share,share of EU use,2012-2016,RT10-111,
+S_FS_EU,fluorspar,EU,fs:uf6,0.06,share,share of EU use,2012-2016,RT10-112,
+S_FS_EU,fluorspar,EU,fs:alkylation,0.03,share,share of EU use,2012-2016,RT10-113,
+S_HF_PROXY,hydrogen fluoride (proxy),EU,fs:refrig,0.18,weight,EU fluorspar split without steel and iron making (metallurgical-grade spar does not pass through HF); renormalised by the script,2012-2016,RT10-108,WRITER READING: material proxy; the source gives no HF split
+S_HF_PROXY,hydrogen fluoride (proxy),EU,fs:aluminium,0.15,weight,as above,2012-2016,RT10-109,
+S_HF_PROXY,hydrogen fluoride (proxy),EU,fs:fluoropolymers,0.11,weight,as above,2012-2016,RT10-110,
+S_HF_PROXY,hydrogen fluoride (proxy),EU,fs:fluorochem,0.10,weight,as above,2012-2016,RT10-111,
+S_HF_PROXY,hydrogen fluoride (proxy),EU,fs:uf6,0.06,weight,as above,2012-2016,RT10-112,
+S_HF_PROXY,hydrogen fluoride (proxy),EU,fs:alkylation,0.03,weight,as above,2012-2016,RT10-113,
+S_GR_EU2016,natural graphite,EU,gr:refractories,0.54,share,share of EU use (EU consumption 86 kt),2016,RT10-114,
+S_GR_EU2016,natural graphite,EU,gr:batteries,0.06,share,share of EU use,2016,RT10-115,
+S_GR_EU2016,natural graphite,EU,gr:friction,0.08,share,share of EU use,2016,RT10-116,
+S_GR_EU2016,natural graphite,EU,gr:lubricants,0.05,share,share of EU use,2016,RT10-117,
+S_GR_EU2016,natural graphite,EU,other,0.27,share,share of EU use,2016,RT10-118,'Miscellaneous' (the EU could not assign it)
+S_W_US2025,tungsten,US,w:carbides,0.60,share,share of US consumption,2025,RT2-021,
+S_W_US2025,tungsten,US,other,0.40,share,"residual: 'alloys and specialty steels; electrodes, filaments, wires...; chemicals', not split by USGS",2025,RT2-021,
+S_W_EU,tungsten,EU,w:carbides,0.67,share,share of EU consumption,2012-2016,RT10-123,
+S_W_EU,tungsten,EU,w:metal,0.11,share,share of EU consumption,2012-2016,RT10-124,
+S_W_EU,tungsten,EU,w:alloys,0.03,share,share of EU consumption,2012-2016,RT10-125,
+S_W_EU,tungsten,EU,w:steels,0.08,share,share of EU consumption,2012-2016,RT10-126,
+S_W_EU,tungsten,EU,w:chemicals,0.11,share,share of EU consumption,2012-2016,RT10-127,
+S_NE_US2025,neon,US,ne:lamps,0.53,share,share of US quantity used,2025,RT2-023,
+S_NE_US2025,neon,US,ne:semis,0.32,share,share of US quantity used,2025,RT2-022,
+S_NE_US2025,neon,US,ne:pdp,0.12,share,share of US quantity used,2025,RT10-128,
+S_NE_US2025,neon,US,other,0.03,share,share of US quantity used,2025,RT10-129,
+S_GR_WORLD2014,natural graphite,WORLD,gr:refractories,0.52,share,share of global consumption (Figure 200 data labels),2014,RT10b-047,"Figure 200 labels; the text beside it says refractories 54%, foundries 15% (RT10-119, 120)"
+S_GR_WORLD2014,natural graphite,WORLD,gr:foundries,0.14,share,share of global consumption (Figure 200 data labels),2014,RT10b-048,
+S_GR_WORLD2014,natural graphite,WORLD,gr:batteries,0.08,share,share of global consumption (Figure 200 data labels),2014,RT10b-049,
+S_GR_WORLD2014,natural graphite,WORLD,gr:friction,0.05,share,share of global consumption (Figure 200 data labels),2014,RT10b-050,
+S_GR_WORLD2014,natural graphite,WORLD,gr:lubricants,0.05,share,share of global consumption (Figure 200 data labels),2014,RT10b-051,
+S_GR_WORLD2014,natural graphite,WORLD,gr:recarburising,0.04,share,share of global consumption (Figure 200 data labels),2014,RT10b-052,
+S_GR_WORLD2014,natural graphite,WORLD,gr:pencils,0.04,share,share of global consumption (Figure 200 data labels),2014,RT10b-053,
+S_GR_WORLD2014,natural graphite,WORLD,gr:shapes,0.01,share,share of global consumption (Figure 200 data labels),2014,RT10b-054,
+S_GR_WORLD2014,natural graphite,WORLD,other,0.07,share,share of global consumption (Figure 200 data labels),2014,RT10b-055,
+S_LU_EU,lutetium,EU,ree:optical_glass,1.00,share,EU column Ho+Tm+Lu+Yb (9 t together); not estimated by the study,2016-2018,RT10b-023,grade-D judgement row (RT10c)
+S_LU_EU,lutetium,EU,re:phosphors,0,share,"listed use, no share: central 0, range 0-0.5 (grade D)",2016-2018,RT10c-014,
+S_LU_EU,lutetium,EU,lu:pet_detectors,0,share,"listed use, no share: central 0, range 0-0.5 (grade D)",2016-2018,RT10c-014,
+S_SM_EU,samarium,EU,re:magnets_smco,0.97,share,element tonnes (EU CRM 2020 Table 151); EU use 6 t,2016-2018,RT10b-015,"Figure 404 agrees (magnets 97%, medical and optical 3%)"
+S_SM_EU,samarium,EU,sm:med_optical,0.03,share,element tonnes (EU CRM 2020 Table 151),2016-2018,RT10b-016,Table 151 'Others'; Figure 404 and Table 162 call it medical and optical
+S_GD_EU,gadolinium,EU,re:magnets,0.38,share,EU use of Gd (Figure 399 labels); EU use 12 t,2016-2018,RT10b-030,"Table 151 prints magnets 97%, others 3% for Gd (RT10b-017, 018): the same source gives two splits"
+S_GD_EU,gadolinium,EU,re:phosphors,0.25,share,Figure 399,2016-2018,RT10b-031,
+S_GD_EU,gadolinium,EU,re:metallurgy,0.30,share,Figure 399,2016-2018,RT10b-032,
+S_GD_EU,gadolinium,EU,gd:mri,0.07,share,Figure 399,2016-2018,RT10b-033,
+S_ER_EU,erbium,EU,ree:optical_glass,0.74,share,element tonnes (EU CRM 2020 Table 151); EU use 9 t,2016-2018,RT10b-019,"glass for optical applications (fibre amplifiers, lasers)"
+S_ER_EU,erbium,EU,re:phosphors,0.26,share,element tonnes (EU CRM 2020 Table 151),2016-2018,RT10b-020,
+S_EU_EU,europium,EU,re:phosphors,0.96,share,element tonnes (EU CRM 2020 Table 151); EU use 23 t,2016-2018,RT10b-021,Figure 398 prints lighting 100% (RT10b-034)
+S_EU_EU,europium,EU,other,0.04,share,element tonnes (EU CRM 2020 Table 151),2016-2018,RT10b-022,
+S_HOGRP_EU,"holmium, thulium, lutetium, ytterbium (one column)",EU,ree:optical_glass,1.00,share,element tonnes (EU CRM 2020 Table 151); EU use 9 t,2016-2018,RT10b-023,"the EU text: use 'too small to be estimated with accuracy'; uses named: Ho pigments, magnets, lasers, nuclear; Tm none; Yb fibre optics, lasers; Lu phosphors, PET detectors, glass"
+S_SC_W,scandium,WORLD,sc:sofc,0.91,share,global end uses (Figure 454 labels; the chart notes EU consumption 13.7 t/y),2012-2016,RT10b-035,the text gives 90% (RT10b-037)
+S_SC_W,scandium,WORLD,sc:alsc,0.09,share,Figure 454,2012-2016,RT10b-036,
+S_Y_WORLD2025,yttrium,WORLD,y:sensors,0.48,share,"share of global Y oxide demand, tonnes (7,800 t)",2025,RT10b-040,O2 and NOx emission sensors (vehicles)
+S_Y_WORLD2025,yttrium,WORLD,y:power_turbines,0.07,share,"share of global Y oxide demand, tonnes (7,800 t)",2025,RT10b-041,power generation gas turbine coatings
+S_Y_WORLD2025,yttrium,WORLD,y:aero_engines,0.05,share,"share of global Y oxide demand, tonnes (7,800 t)",2025,RT10b-042,commercial aircraft (engine) coatings
+S_Y_WORLD2025,yttrium,WORLD,y:mlcc,0.05,share,"share of global Y oxide demand, tonnes (7,800 t)",2025,RT10b-043,multilayer ceramic capacitors
+S_Y_WORLD2025,yttrium,WORLD,other,0.35,share,"share of global Y oxide demand, tonnes (7,800 t)",2025,RT10b-044,"glass additives, phosphors, agriculture, medical and defence"
+S_MAG_WORLD2019R,NdFeB magnets,WORLD,mag:ev,0.09,share,"share of global NdFeB demand, tonnes (118,047 t in 2019)",2019,RT10b-001,
+S_MAG_WORLD2019R,NdFeB magnets,WORLD,mag:veh_nondrive,0.09,share,"share of global NdFeB demand, tonnes (118,047 t in 2019)",2019,RT10b-002,'Other automotive' read as non-drivetrain vehicle motors
+S_MAG_WORLD2019R,NdFeB magnets,WORLD,mag:eps,0.03,share,"share of global NdFeB demand, tonnes (118,047 t in 2019)",2019,RT10b-003,
+S_MAG_WORLD2019R,NdFeB magnets,WORLD,mag:ebikes,0.03,share,"share of global NdFeB demand, tonnes (118,047 t in 2019)",2019,RT10b-004,
+S_MAG_WORLD2019R,NdFeB magnets,WORLD,mag:trains,0.003,share,"share of global NdFeB demand, tonnes (118,047 t in 2019)",2019,RT10b-005,
+S_MAG_WORLD2019R,NdFeB magnets,WORLD,mag:other_ce,0.21,share,"share of global NdFeB demand, tonnes (118,047 t in 2019)",2019,RT10b-006,
+S_MAG_WORLD2019R,NdFeB magnets,WORLD,mag:wind,0.09,share,"share of global NdFeB demand, tonnes (118,047 t in 2019)",2019,RT10b-007,
+S_MAG_WORLD2019R,NdFeB magnets,WORLD,mag:aircon,0.08,share,"share of global NdFeB demand, tonnes (118,047 t in 2019)",2019,RT10b-008,
+S_MAG_WORLD2019R,NdFeB magnets,WORLD,mag:acoustic,0.05,share,"share of global NdFeB demand, tonnes (118,047 t in 2019)",2019,RT10b-009,
+S_MAG_WORLD2019R,NdFeB magnets,WORLD,mag:hdd,0.04,share,"share of global NdFeB demand, tonnes (118,047 t in 2019)",2019,RT10b-010,
+S_MAG_WORLD2019R,NdFeB magnets,WORLD,mag:robotics,0.01,share,"share of global NdFeB demand, tonnes (118,047 t in 2019)",2019,RT10b-011,
+S_MAG_WORLD2019R,NdFeB magnets,WORLD,other,0.28,share,"share of global NdFeB demand, tonnes (118,047 t in 2019)",2019,RT10b-012,
+S_HF_PROXY,hydrogen fluoride (proxy),EU,hf:semis,0,weight,"no share in the record: central 0, range 0 to 0.25 (grade D, build/in/ranges.csv)",,RT10b-071,"USGS MCS 2026: HF 'essential in the cleaning and etching process during semiconductor manufacturing' (RT10b-071), no share"

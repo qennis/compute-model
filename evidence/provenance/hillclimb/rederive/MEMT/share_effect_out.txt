@@ -1,0 +1,24 @@
+256 draws, seed 11, share basis flow; alt_inference_value drawn median 0.616
+scenario | quarter | delay constant median | share median | share - constant: p5 | median | mean | p95 | max | share of |d| > 0.05
+M | 16 | 8.997 | 9.257 | -0.209 | 0.000 | 0.229 | 1.271 | 2.356 | 0.562
+M | 8 | 0.881 | 0.990 | -0.056 | 0.000 | 0.079 | 0.504 | 0.859 | 0.379
+M-mix | 16 | 1.254 | 1.135 | -0.458 | 0.000 | 0.029 | 0.592 | 1.655 | 0.473
+M-mix | 8 | 0.075 | 0.075 | -0.034 | 0.000 | 0.011 | 0.170 | 0.761 | 0.156
+M-full | 16 | 0.004 | 0.002 | -0.639 | -0.001 | -0.069 | 0.162 | 1.652 | 0.348
+M-full | 8 | -0.005 | -0.006 | -0.030 | 0.000 | -0.005 | 0.018 | 0.201 | 0.066
+constant M q16 delay: p5 3.769 median 8.997 p95 16.183
+constant M-full q16 delay: p5 -0.034 median 0.004 p95 2.143
+share M q16 delay: p5 3.744 median 9.257 p95 16.154
+share M-full q16 delay: p5 -0.031 median 0.002 p95 1.767
+512 draws, seed 5, share basis flow; alt_inference_value drawn median 0.614
+scenario | quarter | delay constant median | share median | share - constant: p5 | median | mean | p95 | max | share of |d| > 0.05
+M | 16 | 8.746 | 9.013 | -0.248 | 0.000 | 0.200 | 1.130 | 2.889 | 0.572
+M | 8 | 0.686 | 0.740 | -0.055 | 0.000 | 0.065 | 0.438 | 0.926 | 0.342
+M-mix | 16 | 1.167 | 1.159 | -0.431 | 0.000 | 0.019 | 0.535 | 3.238 | 0.410
+M-mix | 8 | 0.068 | 0.066 | -0.049 | 0.000 | 0.010 | 0.117 | 0.739 | 0.131
+M-full | 16 | 0.001 | 0.001 | -0.611 | 0.000 | -0.061 | 0.196 | 0.860 | 0.301
+M-full | 8 | -0.004 | -0.005 | -0.034 | 0.000 | -0.002 | 0.026 | 0.392 | 0.057
+constant M q16 delay: p5 3.603 median 8.746 p95 15.687
+constant M-full q16 delay: p5 -0.048 median 0.001 p95 2.328
+share M q16 delay: p5 3.683 median 9.013 p95 15.798
+share M-full q16 delay: p5 -0.050 median 0.001 p95 1.889

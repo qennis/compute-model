@@ -1,0 +1,19 @@
+{
+ "tarball": "raw_payloads.tar.gz",
+ "sha256": "905a684a773f2d73c9811f00303165cc572d52c01d0df936f3c25bb6ef63c618",
+ "bytes": 1050662206,
+ "files": 4351,
+ "payload_bytes": 2333969731,
+ "files_hashed_in_raw_manifests": 1710,
+ "created": "2026-10-16T16:19:41Z",
+ "git_commit": "1d557adeb05b00aea8926c233e042f4c7e3eee2b",
+ "raw_manifests": {
+  "raw/bills/MANIFEST.csv": "f45d79636aead71c979e26dbf51c1b75fb5721dde56588d256caf9ac1a6c84ff",
+  "raw/manifests/legacy.csv": "ce827d08e708010a41b01d6c7a2c631ccdf7c7306297b90f02081f36ea33ec12",
+  "raw/manifests/sources.csv": "6893d346605b0296ba67a640e1c475275934b133f002108991d8adbcbb1620b4",
+  "raw/manifests/trade.csv": "dd0c8d49c34f61dd34088c5728fb051e539f63ce0c222790dfb42a4a67900da7"
+ },
+ "format": "POSIX pax tar, members sorted by path, mtime 0, uid/gid 0, mode 0644; gzip level 6, no name, mtime 0",
+ "where": "Not uploaded: Quinn chooses the destination (decision 5; `make backup REMOTE=<rclone remote:path>`). A local copy is kept outside the repository (the phase-7 session's scratchpad); re-bundling at 3a6cd15 gave the same tarball byte for byte.",
+ "restore": "`make restore FROM=<bundle directory>` restored and verified every file in a fresh clone (E.2)."
+}

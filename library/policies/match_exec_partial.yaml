@@ -1,0 +1,22 @@
+# executive case: enforces in part (late rules, waivers, no allied filing)
+id: match_exec_partial
+kind: policy
+label: 'the executive enforces in part: the US rules late, waivers give back enf.relief_*, no allied filing'
+status: example
+sources:
+- D261
+- D263
+- D-HC-54
+field_sources:
+  hits.china: D261
+base: match_s4281
+hits:
+  china:
+    cert_scenario: C-none
+    concession_q: 0
+    relief_levers: US
+    relief:goods: enf.relief_goods
+    relief:service: enf.relief_service
+    lag:US: enf.us_slip_q
+note: 'Migrated from configs/toy.yaml phase6.allied[''M-execpartial''] (lane A1, D-RS-A1-01). executive case: enforces in part (late
+  rules, waivers, no allied filing).'

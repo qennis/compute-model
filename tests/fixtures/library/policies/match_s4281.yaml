@@ -1,0 +1,21 @@
+# Test fixture (library/ lane A0): SPEC_v1 section 1's example, with its bare literal sourced through field_sources.
+id: match_s4281
+kind: policy
+label: "S. 4281 as written"
+status: example
+sources: [D-HC-50, P1S-026]
+field_sources:
+  hits.china.US: P1S-026
+hits:
+  china:
+    US: 1
+    service:US: scenario.service_denial
+  west: {}
+  west_econ: {}
+timing: {start: scenario.cut_start_q, end: null, ramp_q: {value: 0, source: D-HC-50}}
+leakage: {tool: scenario.cut_effectiveness.tool, part: scenario.cut_effectiveness.part, service: scenario.cut_effectiveness.service}
+base: null
+triggers:
+  - {entry: retal_tc, when: always}
+  - {entry: fold_concession, when: "p=fold.prob", u: fold.u, at_q: fold.q}
+model_flags: {}

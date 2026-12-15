@@ -1,0 +1,26 @@
+# An interviewee's second alternative policy, with the takeover trigger: a full immersion sales ban, mature-node fabs included.
+id: pol_immersion_sales_ban_all
+kind: policy
+label: "Full immersion scanner sales ban to China, mature-node fabs included; servicing and spare parts continue"
+status: example
+sources: [D-RS-A1-03, D082]
+field_sources:
+  hits.china: D-RS-A1-03
+hits:
+  china:
+    # every Western immersion scanner import stops, the AI subfleet and the rest alike. The scanner group's one tool lever is NL
+    # (litho.tool_lever, P2S-001: ASML; Nikon and the US reach through the FDPR are not modelled separately)
+    tool:litho: 1
+    # the Dutch rule's route (as the 2023 rule): the goods cut binds at the aligned share, after the waiver
+    eff:NL: scenario.eff.aligned
+    lag:NL: scenario.waiver_q
+    # a sales ban only: ASML's service and repair are not denied
+    service:NL: 0
+    sunset: false
+note: >-
+  Lane A1, D-RS-A1-03; first new-policy test of the library. Takeover (D-RS-INT-03, reconciled with D-RS-INT-TAKEOVER): A1's own takeover rows and
+  library trigger are dropped; the one takeover row set is lane E2's (takeover.u, takeover.p_ban 0.25 | 0.55 | 0.9, grade C, the
+  interviewee's "maybe, at least 50/50", XLG claim 5), and no cell draws it (no mixture: D-HC-21, the range rule). This entry is the
+  ban without a takeover; the takeover reading is a separate conditional cell, the ban with the spec takeover_no_unlock and the
+  takeover taken as given ("conditional on a takeover; its probability is not estimated"), once that spec is built. A service cut triggers a
+  takeover "certainly" (not this entry). Grade C for the mapping (one lever group, the existing aligned-goods and waiver rows).

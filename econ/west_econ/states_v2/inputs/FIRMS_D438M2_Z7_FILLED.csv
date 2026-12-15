@@ -1,0 +1,47 @@
+firm,country,input,user_key,field,columns,written,range_lo,range_hi,point_or_range,grade,source,note
+Ford,US,magnets_DyTb_SmCo,mv_powertrain_336350,delay,delay_lo;delay_hi,"[0.7, 1.9]",0.7,1.9,range,C,FA024; LC009 (FIRM_LICENCES); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"0.7 the class floor (VW, LC009), 1.9 the firm-specific bound (4 Apr - 2 Jun 2025, 59 days)"
+Ford,US,magnets_DyTb_SmCo,mv_powertrain_336350,cover_m,cover_m_lo;cover_m_hi,"[1.5, 1.9]",1.5,1.9,range,C,T2b:S04;T2b:S05;SV023 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"implied, 4 Apr 2025 to the late-May Chicago halt (46-57 days); one plant, first binding part; point-in-time"
+General Motors,US,magnets_DyTb_SmCo,mv_powertrain_336350,delay,delay_lo;delay_hi,"[0.7, 1.9]",0.7,1.9,range,C,FA024; LC009 (FIRM_LICENCES); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"0.7 the class floor (VW, LC009), 1.9 the firm-specific bound (4 Apr - 2 Jun 2025, 59 days)"
+General Motors,US,magnets_DyTb_SmCo,mv_powertrain_336350,qual_m,qual_m,"54 (point: midpoint of [48, 60])",48,60,point (schema),C,SS005;SS006 (FIRM_SOURCING_SUBST); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"the MP route, contract 2021-22 to commercial Q4 2026, plant build included"
+Honda,US,magnets_DyTb_SmCo,mv_powertrain_336350,none,,,,,,,,no firm-specific information
+Hyundai Motor Group (Hyundai + Kia),US,magnets_DyTb_SmCo,mv_powertrain_336350,none,,,,,,,,no firm-specific information
+Nissan,US,magnets_DyTb_SmCo,mv_powertrain_336350,none,,,,,,,,no firm-specific information
+Stellantis,US,magnets_DyTb_SmCo,mv_powertrain_336350,delay,delay_lo;delay_hi,"[0.7, 1.9]",0.7,1.9,range,C,FA024; LC009 (FIRM_LICENCES); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"0.7 the class floor (VW, LC009), 1.9 the firm-specific bound (4 Apr - 2 Jun 2025, 59 days)"
+Subaru,US,magnets_DyTb_SmCo,mv_powertrain_336350,none,,,,,,,,no firm-specific information
+Tesla,US,magnets_DyTb_SmCo,mv_powertrain_336350,none,,,,,,,,no firm-specific information
+Toyota,US,magnets_DyTb_SmCo,mv_powertrain_336350,none,,,,,,,,no firm-specific information
+BMW,US,magnets_civil,autos_336111_336112,va_share,va_share,"0.0455 (point: midpoint of [0.037, 0.054])",0.037,0.054,point (schema),C,F004;SV025 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,US autos_336111_336112: units x average transaction price proxy
+BMW,US,magnets_civil,auto_parts_3363A0_336320,none,,,,,,,,no firm-specific information
+Ford,US,magnets_civil,autos_336111_336112,delay,delay_lo;delay_hi,"[0.7, 1.9]",0.7,1.9,range,C,FA024; LC009 (FIRM_LICENCES); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"0.7 the class floor (VW, LC009), 1.9 the firm-specific bound (4 Apr - 2 Jun 2025, 59 days)"
+Ford,US,magnets_civil,autos_336111_336112,cover_m,cover_m_lo;cover_m_hi,"[1.5, 1.9]",1.5,1.9,range,C,T2b:S04;T2b:S05;SV023 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"implied, 4 Apr 2025 to the late-May Chicago halt (46-57 days); one plant, first binding part; point-in-time"
+Ford,US,magnets_civil,autos_336111_336112,va_share,va_share,"0.211 (point: midpoint of [0.194, 0.228])",0.194,0.228,point (schema),C,F004;SV025 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,US autos_336111_336112: units x average transaction price proxy
+Ford,US,magnets_civil,auto_parts_3363A0_336320,delay,delay_lo;delay_hi,"[0.7, 1.9]",0.7,1.9,range,C,FA024; LC009 (FIRM_LICENCES); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"0.7 the class floor (VW, LC009), 1.9 the firm-specific bound (4 Apr - 2 Jun 2025, 59 days)"
+Ford,US,magnets_civil,auto_parts_3363A0_336320,cover_m,cover_m_lo;cover_m_hi,"[1.5, 1.9]",1.5,1.9,range,C,T2b:S04;T2b:S05;SV023 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"implied, 4 Apr 2025 to the late-May Chicago halt (46-57 days); one plant, first binding part; point-in-time"
+General Motors,US,magnets_civil,autos_336111_336112,delay,delay_lo;delay_hi,"[0.7, 1.9]",0.7,1.9,range,C,FA024; LC009 (FIRM_LICENCES); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"0.7 the class floor (VW, LC009), 1.9 the firm-specific bound (4 Apr - 2 Jun 2025, 59 days)"
+General Motors,US,magnets_civil,autos_336111_336112,qual_m,qual_m,"54 (point: midpoint of [48, 60])",48,60,point (schema),C,SS005;SS006 (FIRM_SOURCING_SUBST); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"the MP route, contract 2021-22 to commercial Q4 2026, plant build included"
+General Motors,US,magnets_civil,autos_336111_336112,va_share,va_share,"0.1695 (point: midpoint of [0.161, 0.178])",0.161,0.178,point (schema),C,F004;SV025 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,US autos_336111_336112: units x average transaction price proxy
+General Motors,US,magnets_civil,auto_parts_3363A0_336320,delay,delay_lo;delay_hi,"[0.7, 1.9]",0.7,1.9,range,C,FA024; LC009 (FIRM_LICENCES); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"0.7 the class floor (VW, LC009), 1.9 the firm-specific bound (4 Apr - 2 Jun 2025, 59 days)"
+General Motors,US,magnets_civil,auto_parts_3363A0_336320,qual_m,qual_m,"54 (point: midpoint of [48, 60])",48,60,point (schema),C,SS005;SS006 (FIRM_SOURCING_SUBST); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"the MP route, contract 2021-22 to commercial Q4 2026, plant build included"
+Honda,US,magnets_civil,autos_336111_336112,va_share,va_share,"0.084 (point: midpoint of [0.073, 0.095])",0.073,0.095,point (schema),C,F004;SV025 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,US autos_336111_336112: units x average transaction price proxy
+Honda,US,magnets_civil,auto_parts_3363A0_336320,none,,,,,,,,no firm-specific information
+Hyundai Motor Group (Hyundai + Kia),US,magnets_civil,autos_336111_336112,va_share,va_share,"0.0635 (point: midpoint of [0.052, 0.075])",0.052,0.075,point (schema),C,F004;SV025 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,US autos_336111_336112: units x average transaction price proxy
+Hyundai Motor Group (Hyundai + Kia),US,magnets_civil,auto_parts_3363A0_336320,none,,,,,,,,no firm-specific information
+Nissan,US,magnets_civil,autos_336111_336112,va_share,va_share,"0.0405 (point: midpoint of [0.032, 0.049])",0.032,0.049,point (schema),C,F004;SV025 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,US autos_336111_336112: units x average transaction price proxy; low end 0.032 per the manufacturer table (verifier's correction of 0.031)
+Nissan,US,magnets_civil,auto_parts_3363A0_336320,none,,,,,,,,no firm-specific information
+Stellantis,US,magnets_civil,autos_336111_336112,delay,delay_lo;delay_hi,"[0.7, 1.9]",0.7,1.9,range,C,FA024; LC009 (FIRM_LICENCES); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"0.7 the class floor (VW, LC009), 1.9 the firm-specific bound (4 Apr - 2 Jun 2025, 59 days)"
+Stellantis,US,magnets_civil,autos_336111_336112,va_share,va_share,"0.105 (point: midpoint of [0.091, 0.119])",0.091,0.119,point (schema),C,F004;SV025 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,US autos_336111_336112: units x average transaction price proxy
+Stellantis,US,magnets_civil,auto_parts_3363A0_336320,delay,delay_lo;delay_hi,"[0.7, 1.9]",0.7,1.9,range,C,FA024; LC009 (FIRM_LICENCES); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"0.7 the class floor (VW, LC009), 1.9 the firm-specific bound (4 Apr - 2 Jun 2025, 59 days)"
+Subaru,US,magnets_civil,autos_336111_336112,va_share,va_share,"0.0285 (point: midpoint of [0.023, 0.034])",0.023,0.034,point (schema),C,F004;SV025 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,US autos_336111_336112: units x average transaction price proxy
+Subaru,US,magnets_civil,auto_parts_3363A0_336320,none,,,,,,,,no firm-specific information
+Tesla,US,magnets_civil,autos_336111_336112,va_share,va_share,"0.073 (point: midpoint of [0.062, 0.084])",0.062,0.084,point (schema),C,F004;SV025 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,US autos_336111_336112: units x average transaction price proxy
+Tesla,US,magnets_civil,auto_parts_3363A0_336320,none,,,,,,,,no firm-specific information
+Toyota,US,magnets_civil,autos_336111_336112,va_share,va_share,"0.119 (point: midpoint of [0.105, 0.133])",0.105,0.133,point (schema),C,F004;SV025 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,US autos_336111_336112: units x average transaction price proxy
+Toyota,US,magnets_civil,auto_parts_3363A0_336320,none,,,,,,,,no firm-specific information
+Toyota,JP,magnets,hybrids_351101,va_share,va_share,"0.39 (point: midpoint of [0.38, 0.4])",0.38,0.4,point (schema),C,F011;F012;F013;F014;F015 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"JP cars_351102 + hybrids_351101 together (units); same value on each line, the maker split unsourced"
+Toyota,JP,magnets,cars_351102,va_share,va_share,"0.39 (point: midpoint of [0.38, 0.4])",0.38,0.4,point (schema),C,F011;F012;F013;F014;F015 (FIRM_STOCKS_VA); VERIFY_FIRM_SPECIFIC 2d95bba SUMMARY,"JP cars_351102 + hybrids_351101 together (units); same value on each line, the maker split unsourced"
+Toyota,JP,magnets,auto_parts_353102,none,,,,,,,,no firm-specific information
+Toyota,JP,magnets_DyTb_SmCo,auto_parts_353102,none,,,,,,,,no firm-specific information
+Hyundai Motor Group (Hyundai + Kia),KR,magnets,autos_c29,none,,,,,,,,no firm-specific information
+Hyundai Motor Group (Hyundai + Kia),KR,magnets_DyTb_SmCo,motor_vehicles_c29,none,,,,,,,,no firm-specific information
+Toyota,JP,heavy_re_dy_tb,hybrids_351101,none,,,,,,,,no firm-specific information
+Toyota,JP,heavy_re_dy_tb,auto_parts_353102,none,,,,,,,,no firm-specific information

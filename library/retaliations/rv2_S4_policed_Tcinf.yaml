@@ -1,0 +1,11 @@
+# S4_policed, contract variant Tcinf (the allocation stage-1 period; D-RS-A2-03).
+id: rv2_S4_policed_Tcinf
+kind: retaliation
+label: "full crackdown: legal texts lapse plus a policed squeeze (S4); pro rata throughout (Tcinf)"
+status: example
+base: rv2_S4_policed
+sources: [D-RS-A2-03]
+hits:
+  west_econ:
+    rows:
+      contract: we.contract.Tcinf

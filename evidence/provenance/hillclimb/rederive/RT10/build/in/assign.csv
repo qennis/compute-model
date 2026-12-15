@@ -1,0 +1,106 @@
+input_id,country,split_id,basis_flag,note
+re_compounds,US,S_RE_US2021,COUNTRY,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_compounds,JP,S_RE_JP,COUNTRY,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_compounds,NL,S_RE_EU2016_18,EU_FOR_NL,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_compounds,KR,S_RE_WORLD2019,WORLD,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_compounds,TW,S_RE_WORLD2019,WORLD,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_metals,US,S_RE_US2021,COUNTRY,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_metals,JP,S_RE_JP,COUNTRY,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_metals,NL,S_RE_EU2016_18,EU_FOR_NL,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_metals,KR,S_RE_WORLD2019,WORLD,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_metals,TW,S_RE_WORLD2019,WORLD,RT2b inputs re_compounds and re_metals: one rare-earth split serves both (no source splits compounds from metals)
+re_yttrium,US,S_Y_EU,EU_AS_WORLD,USGS (US and world) and JOGMEC (JP) list yttrium uses without shares
+re_yttrium,JP,S_Y_EU,EU_AS_WORLD,USGS (US and world) and JOGMEC (JP) list yttrium uses without shares
+re_yttrium,NL,S_Y_EU,EU_FOR_NL,USGS (US and world) and JOGMEC (JP) list yttrium uses without shares
+re_yttrium,KR,S_Y_EU,EU_AS_WORLD,USGS (US and world) and JOGMEC (JP) list yttrium uses without shares
+re_yttrium,TW,S_Y_EU,EU_AS_WORLD,USGS (US and world) and JOGMEC (JP) list yttrium uses without shares
+re_nd,US,S_ND_EU,EU_AS_WORLD,no world element split found; the EU split reflects a region that makes few magnets
+re_nd,JP,S_NDPR_JP,COUNTRY,no world element split found; the EU split reflects a region that makes few magnets
+re_nd,NL,S_ND_EU,EU_FOR_NL,no world element split found; the EU split reflects a region that makes few magnets
+re_nd,KR,S_ND_EU,EU_AS_WORLD,no world element split found; the EU split reflects a region that makes few magnets
+re_nd,TW,S_ND_EU,EU_AS_WORLD,no world element split found; the EU split reflects a region that makes few magnets
+re_pr,US,S_PR_EU,EU_AS_WORLD,no world element split found; the EU split reflects a region that makes few magnets
+re_pr,JP,S_NDPR_JP,COUNTRY,no world element split found; the EU split reflects a region that makes few magnets
+re_pr,NL,S_PR_EU,EU_FOR_NL,no world element split found; the EU split reflects a region that makes few magnets
+re_pr,KR,S_PR_EU,EU_AS_WORLD,no world element split found; the EU split reflects a region that makes few magnets
+re_pr,TW,S_PR_EU,EU_AS_WORLD,no world element split found; the EU split reflects a region that makes few magnets
+re_dy,US,S_DY_EU,EU_AS_WORLD,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_dy,JP,S_DY_EU,EU_AS_WORLD,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_dy,NL,S_DY_EU,EU_FOR_NL,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_dy,KR,S_DY_EU,EU_AS_WORLD,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_dy,TW,S_DY_EU,EU_AS_WORLD,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_tb,US,S_TB_EU,EU_AS_WORLD,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_tb,JP,S_TB_EU,EU_AS_WORLD,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_tb,NL,S_TB_EU,EU_FOR_NL,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_tb,KR,S_TB_EU,EU_AS_WORLD,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+re_tb,TW,S_TB_EU,EU_AS_WORLD,JOGMEC gives no Japanese demand for Dy or Tb ('-')
+magnets,US,S_MAG_US2020,COUNTRY,NdFeB only (DOE)
+magnets,JP,S_MAG_WORLD2020,WORLD,NdFeB only (DOE)
+magnets,NL,S_MAG_WORLD2020,WORLD,NdFeB only (DOE)
+magnets,KR,S_MAG_WORLD2020,WORLD,NdFeB only (DOE)
+magnets,TW,S_MAG_WORLD2020,WORLD,NdFeB only (DOE)
+magnets_smco,US,,NONE,no SmCo application split found
+magnets_smco,JP,,NONE,no SmCo application split found
+magnets_smco,NL,,NONE,no SmCo application split found
+magnets_smco,KR,,NONE,no SmCo application split found
+magnets_smco,TW,,NONE,no SmCo application split found
+gallium,US,S_GA_US2025,COUNTRY,
+gallium,JP,S_GA_WORLD2019,WORLD,
+gallium,NL,S_GA_EU,EU_FOR_NL,
+gallium,KR,S_GA_WORLD2019,WORLD,
+gallium,TW,S_GA_WORLD2019,WORLD,
+germanium,US,S_GE_WORLD2016,WORLD,USGS MCS lists US uses without shares
+germanium,JP,S_GE_WORLD2016,WORLD,USGS MCS lists US uses without shares
+germanium,NL,S_GE_EU,EU_FOR_NL,USGS MCS lists US uses without shares
+germanium,KR,S_GE_WORLD2016,WORLD,USGS MCS lists US uses without shares
+germanium,TW,S_GE_WORLD2016,WORLD,USGS MCS lists US uses without shares
+antimony,US,S_SB_US2025,COUNTRY,
+antimony,JP,S_SB_EU,EU_AS_WORLD,
+antimony,NL,S_SB_EU,EU_FOR_NL,
+antimony,KR,S_SB_EU,EU_AS_WORLD,
+antimony,TW,S_SB_EU,EU_AS_WORLD,
+superhard,US,,NONE,USGS lists the consuming sectors of industrial diamond without shares
+superhard,JP,,NONE,USGS lists the consuming sectors of industrial diamond without shares
+superhard,NL,,NONE,USGS lists the consuming sectors of industrial diamond without shares
+superhard,KR,,NONE,USGS lists the consuming sectors of industrial diamond without shares
+superhard,TW,,NONE,USGS lists the consuming sectors of industrial diamond without shares
+graphite_natural,US,S_GR_WORLD2014,WORLD,world split is 2014 (before the battery growth): stale
+graphite_natural,JP,S_GR_WORLD2014,WORLD,world split is 2014 (before the battery growth): stale
+graphite_natural,NL,S_GR_EU2016,EU_FOR_NL,world split is 2014 (before the battery growth): stale
+graphite_natural,KR,S_GR_WORLD2014,WORLD,world split is 2014 (before the battery growth): stale
+graphite_natural,TW,S_GR_WORLD2014,WORLD,world split is 2014 (before the battery growth): stale
+graphite_artificial,US,,NONE,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+graphite_artificial,JP,,NONE,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+graphite_artificial,NL,,NONE,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+graphite_artificial,KR,,NONE,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+graphite_artificial,TW,,NONE,no synthetic-graphite split found; the natural-graphite split is not a proxy (electrodes and anodes dominate synthetic)
+indium,US,S_IN_EU,EU_AS_WORLD,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+indium,JP,S_IN_EU,EU_AS_WORLD,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+indium,NL,S_IN_EU,EU_FOR_NL,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+indium,KR,S_IN_EU,EU_AS_WORLD,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+indium,TW,S_IN_EU,EU_AS_WORLD,"world: only ITO 56% (2013, RT10-106); USGS: no end-use data (RT10-093)"
+fluorspar,US,S_FS_EU,EU_AS_WORLD,USGS lists uses without shares
+fluorspar,JP,S_FS_EU,EU_AS_WORLD,USGS lists uses without shares
+fluorspar,NL,S_FS_EU,EU_FOR_NL,USGS lists uses without shares
+fluorspar,KR,S_FS_EU,EU_AS_WORLD,USGS lists uses without shares
+fluorspar,TW,S_FS_EU,EU_AS_WORLD,USGS lists uses without shares
+hf,US,S_HF_PROXY,MATERIAL_PROXY,"no HF split found: EU fluorspar split without steel, the writer's reading"
+hf,JP,S_HF_PROXY,MATERIAL_PROXY,"no HF split found: EU fluorspar split without steel, the writer's reading"
+hf,NL,S_HF_PROXY,MATERIAL_PROXY,"no HF split found: EU fluorspar split without steel, the writer's reading"
+hf,KR,S_HF_PROXY,MATERIAL_PROXY,"no HF split found: EU fluorspar split without steel, the writer's reading"
+hf,TW,S_HF_PROXY,MATERIAL_PROXY,"no HF split found: EU fluorspar split without steel, the writer's reading"
+tungsten,US,S_W_US2025,COUNTRY,
+tungsten,JP,S_W_EU,EU_AS_WORLD,
+tungsten,NL,S_W_EU,EU_FOR_NL,
+tungsten,KR,S_W_EU,EU_AS_WORLD,
+tungsten,TW,S_W_EU,EU_AS_WORLD,
+wf6,US,,NONE,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+wf6,JP,,NONE,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+wf6,NL,,NONE,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+wf6,KR,,NONE,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+wf6,TW,,NONE,"no WF6 split found (USGS maps tungsten chemicals to 334413 among others, without shares)"
+neon,US,S_NE_US2025,COUNTRY,only USGS (US) states neon uses
+neon,JP,S_NE_US2025,US_AS_WORLD,only USGS (US) states neon uses
+neon,NL,S_NE_US2025,US_AS_WORLD,only USGS (US) states neon uses
+neon,KR,S_NE_US2025,US_AS_WORLD,only USGS (US) states neon uses
+neon,TW,S_NE_US2025,US_AS_WORLD,only USGS (US) states neon uses

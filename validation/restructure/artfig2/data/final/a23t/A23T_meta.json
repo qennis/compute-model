@@ -1,0 +1,26 @@
+{
+ "fig": "a23t",
+ "policy": "ndaa_fy27_final",
+ "states": {
+  "pkg": [
+   "realloc_none",
+   null
+  ],
+  "usonly": [
+   "realloc_none",
+   "usonly"
+  ]
+ },
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "n": 10000,
+ "build": "bb59b233",
+ "run_id": "artfig2-a23t seeds 1-5 n 10000 (model bb59b233, ndaa_fy27_final, realloc none, R0, China only)",
+ "end2030_check_max_abs": 0.0,
+ "seconds": 10
+}
