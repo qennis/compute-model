@@ -24,6 +24,7 @@ import pandas as pd  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import a23_a27_states as st  # noqa: E402
+from rgids import stock_tag  # noqa: E402  (the stock definition's wording, stockdef.py via rgids)
 
 SEEDS = (1, 2, 3, 4, 5)
 STEPS = {"2028": 8, "2030": 16}  # calendar steps: end-2028Q4, end-2030Q4 (the grid export's delay at step s)
@@ -184,7 +185,7 @@ def run_a27b(gb, cfg0, table, grid, lib, a, checks):
     D["synergy"] = D["all"] - (D["goods"] + D["parts_only"] + D["service_only"])
     D["synergy_k"] = D["all"] - (D["tools_k"] + D["parts_only"] + D["service_only"])
     D["goods_minus_tools_k"] = D["goods"] - D["tools_k"]
-    unit = "months behind China's no-new-controls path, end-2030 (frontier-usable installed)"
+    unit = f"months behind China's no-new-controls path, end-2030 ({stock_tag()})"  # stockdef wording; 9 Dec: frontier-usable installed
     K = [dict(key=f"layers_{s}_2030", state=s, unit=unit, **quant(D[s])) for s in A27B]
     for k, u in (
         ("synergy", "months, per run: all - (goods + parts_only + service_only)"),
@@ -239,7 +240,7 @@ def run_rental(gb, cfg0, table, grid, lib, a, checks):
                     label=lab,
                     cls="named state (range only)",
                     date=f"end-{y}Q4",
-                    unit="months behind China's no-new-controls path (frontier-usable installed)" + (", per run vs the package" if "minus" in k else ""),
+                    unit=f"months behind China's no-new-controls path ({stock_tag()})" + (", per run vs the package" if "minus" in k else ""),
                     p05=q["p05"],
                     p95=q["p95"],
                     n=q["n"],

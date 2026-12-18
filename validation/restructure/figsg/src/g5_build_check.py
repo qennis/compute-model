@@ -1,13 +1,19 @@
 """G5_BUILD_CHECK.csv: every baseline array of the 8 Dec export (grid-20261208-f247787f-qx) vs this build's canonical export (build_cfg),
-max abs / rel difference and end-column medians. usage: g5_build_check.py OUT_DIR"""
+max abs / rel difference and end-column medians. usage: g5_build_check.py OUT_DIR
+The 8 Dec export ($MATCH_G5_OLD_EXPORT, default <data_dir>/qexport/grid-20261208-f247787f-qx) was deleted in Dec 2026: when it is
+missing the script says so and exits 0 without writing (run_pack.sh then copies no G5_BUILD_CHECK.csv)."""
 
 import csv
+import os
 import sys
 from pathlib import Path
 import numpy as np
 from build_cfg import CANON, RUN, Q
 
-OLD = Q / "grid-20261208-f247787f-qx"
+OLD = Path(os.environ.get("MATCH_G5_OLD_EXPORT") or Q / "grid-20261208-f247787f-qx").expanduser()
+if not (OLD / "baseline/s1.npz").exists():
+    print(f"G5_BUILD_CHECK SKIPPED: the 8 Dec export {OLD} is gone (set MATCH_G5_OLD_EXPORT to compare against another export)")
+    sys.exit(0)
 L = lambda r, k: np.concatenate([np.load(r / "baseline" / f"s{s}.npz")[k] for s in range(1, 6)]).astype(float)
 keys = sorted(set(np.load(OLD / "baseline/s1.npz").files) & set(np.load(CANON / "baseline/s1.npz").files))
 rows = []

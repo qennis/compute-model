@@ -21,7 +21,8 @@ retires from the removed pool leaves the migrated part on the same clock), compu
 that w = 1 gives removed exactly.
 
 Rows: nonfab.rented.us_migr.m_<state> (named states zero / quarter / half / cts, D-RS-USS-01a, selected by model.rented_us_migr_m, the pattern of
-svc.<table>.setup.p_<slice>: point values, never drawn), nonfab.rented.us_migr.lag_q and nonfab.rented.us_migr.ramp_q (quarters).
+svc.<table>.setup.p_<slice>: point values, never drawn; and drawn, D-PILZ-MERGE-REMOTE-01: m_drawn is a ranged row, so m is (N,), one
+value per draw), nonfab.rented.us_migr.lag_q and nonfab.rented.us_migr.ramp_q (quarters).
 Every function here is elementwise over draws, so china.simulate (one draw) and bchina (numpy and kernel paths) share it.
 """
 
@@ -30,7 +31,8 @@ from __future__ import annotations
 import numpy as np
 
 MODES = ("none", "share")
-STATES = ("zero", "quarter", "half", "cts")  # D-RS-USS-01a, 02: 0 / 0.25 / 0.5 / 0.64 (CTS's one-fifth net cut at our rule_reach 0.55)
+STATES = ("zero", "quarter", "half", "cts", "drawn")  # D-RS-USS-01a, 02: 0 / 0.25 / 0.5 / 0.64 (CTS's one-fifth net cut at our rule_reach 0.55);
+# drawn (D-PILZ-MERGE-REMOTE-01): nonfab.rented.us_migr.m_drawn, a ranged row drawn per draw (the point states stay as named scenarios)
 CLOCKS = ("step", "increment")  # D-RS-USS-02 item 3
 PREFIX = "nonfab.rented.us_migr."
 ROWS = tuple(f"{PREFIX}m_{s}" for s in STATES) + (f"{PREFIX}lag_q", f"{PREFIX}ramp_q")
@@ -74,7 +76,8 @@ def _num(p, name):
 
 
 def rows(p, cfg_model):
-    """(m, lag_q, ramp_q) of this run: m the named state's point value (never drawn), lag and ramp as drawn (scalars or (N,))."""
+    """(m, lag_q, ramp_q) of this run: m the named state's point value (never drawn), or under state drawn the row's per-draw value
+    (D-PILZ-MERGE-REMOTE-01); lag and ramp as drawn (scalars or (N,))."""
     m = _num(p, f"{PREFIX}m_{state(cfg_model)}")
     lag, ramp = _num(p, f"{PREFIX}lag_q"), _num(p, f"{PREFIX}ramp_q")
     assert np.all((m >= 0) & (m <= 1)), f"{PREFIX}m_{state(cfg_model)} must lie in [0, 1], got {m}"

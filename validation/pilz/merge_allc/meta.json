@@ -1,0 +1,75 @@
+{
+ "head": "ee040ff9",
+ "n": 2000,
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "defs": {
+  "headline": {
+   "stock_def": "all",
+   "fu_threshold": "T2k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "row"
+  },
+  "stock_all": {
+   "stock_def": "all",
+   "fu_threshold": "T2k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "row"
+  },
+  "stock_fu_t2k": {
+   "stock_def": "fu",
+   "fu_threshold": "T2k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "row"
+  },
+  "fu_1k": {
+   "stock_def": "fu",
+   "fu_threshold": "T1k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "row"
+  },
+  "fu_10k": {
+   "stock_def": "fu",
+   "fu_threshold": "T10k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "row"
+  },
+  "stock_pen_s1": {
+   "stock_def": "fu_pen",
+   "fu_threshold": "T2k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "s1"
+  },
+  "stock_pen_s2": {
+   "stock_def": "fu_pen",
+   "fu_threshold": "T2k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "s2"
+  },
+  "stock_pen_s3": {
+   "stock_def": "fu_pen",
+   "fu_threshold": "T2k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "s3"
+  },
+  "pen_lane_retired": {
+   "stock_def": "fu_pen",
+   "fu_threshold": "T2k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "row"
+  },
+  "stock_in_china": {
+   "stock_def": "all",
+   "fu_threshold": "T2k",
+   "stock_scope": "in_china",
+   "small_cluster_d": "row"
+  }
+ },
+ "entry": "ndaa_fy27_final",
+ "seconds": 103
+}

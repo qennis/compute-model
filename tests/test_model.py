@@ -55,8 +55,17 @@ def setup():
     c3 = variant_cfg(variant_cfg(cfg, "phase3"), "no_stockpile")  # D-HC-49: buying ahead (off until then) raises compute before a cut
     # D-RS-C2-14: the West core is the default since; these tests are of the build-out block, run as the variant west_core_buildout
     # D-RS-RED-04: nonfab_unit x_unit, the rule these tests were written under (D-RS-F1R-01; F1R-01a item 3 pattern)
+    # D-PILZ-MERGE-SMUGGLING-01/-02: smuggled_anchor fab, the rule these tests were written under (same pattern); the default (world)
+    # is checked on its own in tests/test_pilz_smuggling.py, including the response's small non-monotonicity (D-PILZ-MERGE-SMUGGLING-02)
     return (
-        c3 | {"model": c3["model"] | cfg["variants"]["chip_stock_p6"] | cfg["variants"]["west_core_buildout"] | cfg["variants"]["nonfab_unit_x"]},
+        c3
+        | {
+            "model": c3["model"]
+            | cfg["variants"]["chip_stock_p6"]
+            | cfg["variants"]["west_core_buildout"]
+            | cfg["variants"]["nonfab_unit_x"]
+            | cfg["variants"]["smuggled_fab"]
+        },
         table,
         make_grid(cfg["horizon"]),
     )
@@ -928,7 +937,8 @@ def test_common_factor_moves_softeners_together_and_keeps_their_ranges(setup):
     names, free = sample(table, 400, seed=3)
     for corr in (0.0, 1.0):
         fixed = table.copy()
-        fixed.loc[[g["corr"] for g in common.values()], ["value_low", "value_central", "value_high"]] = ["", str(corr), ""]
+        # a group whose copula rows the table lacks (chip_split until its rows are derived) has no members and is skipped
+        fixed.loc[[g["corr"] for g in common.values() if g["corr"] in fixed.index], ["value_low", "value_central", "value_high"]] = ["", str(corr), ""]
         n2, X = sample(fixed, 400, seed=3, common=common)
         col = lambda k: X[:, n2.index(k)]
         assert all(r[k][0] - TOL <= col(k).min() and col(k).max() <= r[k][2] + TOL for k in n2)
@@ -3089,7 +3099,9 @@ def test_licensed_state_and_its_concession(setup4):
     cfg, table, grid = setup4
     p = values(table)
     for state, share in (("ration", "nonfab.licensed.share_ration"), ("fill", "nonfab.licensed.share_fill")):
-        c = cfg | {"model": cfg["model"] | {"licensed_state": state, "licensed_cap": False}}
+        # licensed_hk_stock off: the stream's own rule (D-PILZ-MERGE-H200-05's Hong Kong landing replaces 2027's flow by design;
+        # tests/test_pilz_merge_h200.py)
+        c = cfg | {"model": cfg["model"] | {"licensed_state": state, "licensed_cap": False, "licensed_hk_stock": "off"}}
         base = china.simulate(p, c, grid)
         assert np.isclose(
             base["nonfab"]["licensed"][0], p[share] * china.nonfab_unit(p, c)[0] * base["chip_rate"][0]

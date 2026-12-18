@@ -13,8 +13,8 @@ usage: python validation/restructure/artfig/src/a17_methods.py OUT_DIR"""
 from __future__ import annotations
 
 import glob
-import os
 import re
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -23,6 +23,10 @@ LANE = Path(__file__).resolve().parents[1]
 REPO = LANE.parents[2]
 sys.path[:0] = [str(LANE / "src"), str(REPO), str(REPO / "grid")]
 import pandas as pd  # noqa: E402
+import packenv  # noqa: E402
+from datetime import datetime  # noqa: E402
+
+COUNT_DATE = datetime.strptime(packenv.PACK_DATE, "%d %b %Y").strftime("%Y-%m-%d")  # the counts are of this tree, as of the pack date
 from artstyle import C, finish, frame  # noqa: E402
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch  # noqa: E402
 
@@ -42,7 +46,7 @@ def facts():
     dec = len(re.findall(r"^- id:", (REPO / "analysis_plan/decisions.yaml").read_text(), re.M))
     dev = len(re.findall(r"^- id:", (REPO / "analysis_plan/deviations.yaml").read_text(), re.M))
     # the model build = the last commit that touched anything outside the figure scripts (figure commits add only figure code)
-    label = os.environ.get("MATCH_A17_LABEL")  # the release names its tree (release 1.0.0: one commit, no figure-branch history)
+    label = os.environ.get("MATCH_A17_LABEL")  # names the tree (e.g. "compute-model 1.1.0") when it is not a figure-branch checkout
     head = label or subprocess.run(
         ["git", "-C", str(REPO), "log", "-1", "--format=%h", "--abbrev=8", "--", ".", ":(exclude)validation/restructure/artfig"], capture_output=True, text=True
     ).stdout.strip()
@@ -51,7 +55,7 @@ def facts():
         capture_output=True,
         text=True,
     ).stdout.strip()
-    assert label or not dirty, f"model files differ from {head}: {dirty[:200]}"
+    assert not dirty or os.environ.get("MATCH_A17_ALLOW_DIRTY"), f"model files differ from {head}: {dirty[:200]}"
     rows = [
         ("param_rows_total", "parameter rows in the canonical table", len(t)),
         ("param_rows_ranged", "parameter rows with a range (low < high)", int((hi > lo).sum())),
@@ -72,7 +76,7 @@ def facts():
             key=k,
             quantity=q,
             scenario_state="model build",
-            date="2026-12-09",
+            date=COUNT_DATE,
             unit="count",
             p50=v,
             n_draws="",
@@ -101,7 +105,7 @@ def main(out: Path, article: str = "", facts_csv: str = ""):
     if facts_csv:  # the counts as published (no recount of this checkout)
         P_ = pd.read_csv(facts_csv)
         head = f"pinned from {Path(facts_csv).name}"
-        nums = [dict(key=r.x, quantity=r.x_label, scenario_state="model build", date="2026-12-09", unit="count", p50=int(r.p50), n_draws="",
+        nums = [dict(key=r.x, quantity=r.x_label, scenario_state="model build", date=COUNT_DATE, unit="count", p50=int(r.p50), n_draws="",
                      run_id=head, source_column="a17_methods.py --facts") for r in P_.itertuples()]
     else:
         nums, head = facts()

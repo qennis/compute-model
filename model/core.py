@@ -238,6 +238,8 @@ def sample(table, n, seed, dist="uniform", common=None, triangular=(), split=(),
     # a group's correlation row is read as it is drawn (its own family; under the old uniform default the same as before)
     at = lambda row: _from_quantile(u[row], *r[row], tri(row)) if row in r else np.full(n, float(table.value_central[row]))
     for name, (group, sign) in common_groups(table, common).items():
+        if common[group]["corr"] not in table.index:  # a group whose copula rows the table lacks (not yet derived) couples nothing
+            continue
         u[name] = couple(u[name], sign, factor(common[group]["factor"]), at(common[group]["corr"]))
     for name, anchor in (tied or {}).items():
         if name not in r:
@@ -418,6 +420,7 @@ def _tc_groups(cfg):
 # D-RS-P2NDAA-01a iii: the FY27 NDAA 1758A(e) threshold states, each a reach row nonfab.rented.reach.NDAA10321e<state>
 # tied to nonfab.rented.rule_reach (tied_rows): "" same threshold (i 0.1, central), ".lower" lower threshold (i 0.25)
 NDAA10321E_STATES = ("", ".lower")
+MIRROR_YEARS = (2024, 2025, 2026, 2027, 2028, 2029, 2030)  # west_core.MIRROR_YEARS (D-PILZ-MERGE-MIRROR-01)
 STOCK0_ANCHOR = "conv.N_Z0_quarters"
 STOCK0_TIED = (
     "conv.fu.N_Z0_quarters.T1k",
@@ -446,6 +449,14 @@ def tied_rows(cfg):
     # quantile (one uniform, comonotone), so a narrower list never names more in any draw (its range lies below: 0.3 | 0.5 | 0.7 against
     # 0.6 | 0.8 | 0.95)
     twins["west.named_share.narrow"] = "west.named_share"
+    # D-PILZ-WAFER-02 (model.chip_gain_form factors, china.split_gain): the baseline's AI-share factor and the scenarios' AI-subfleet
+    # growth share one quantile (comonotone), so the AI share the output grows by and the one the scenarios' subfleet follows move together
+    twins["split.ai_share.g_near"] = "fleet.logic.ai_use_growth_q"
+    # D-PILZ-MERGE-MIRROR-01 (model.us_stock_mirror; west_core.mirror_share): the US large-cluster share is one uncertainty, every
+    # year's row at the 2026 row's quantile (comonotone), each through its own range
+    for y in MIRROR_YEARS:
+        if y != 2026:
+            twins[f"west_core.us_fu_share.T2k.{y}"] = "west_core.us_fu_share.T2k.2026"
     # block LU (model/cert.py, model.leak_rows): each .leak_units twin shares its value row's quantile (one uniform, comonotone), so the
     # variant's per-draw differences are at a common quantile and the units row never exceeds the value row where its range lies below
     twins["ally.leakage_ca.NL.leak_units"] = "ally.leakage_ca.NL"
@@ -1240,6 +1251,25 @@ def unread_rows(cfg: dict, params: Iterable[str]) -> dict[str, str]:
         out["conv.chip_growth_tool_share"] = (
             "model.chip_growth_cut: none and chip_growth_hbm: all (or logic outside bottleneck_mode min) read no tool share of chip growth"
         )
+    # chip_gain_form (lane wafer pilz-5; china.split_gain): the factor rows are read only under factors, which reads neither the lumped
+    # rate nor its tool share
+    if m.get("chip_gain_form", "lumped") == "factors":
+        for row in ("conv.chip_growth_q", "conv.chip_growth_tool_share"):
+            out[row] = "model.chip_gain_form: factors reads compute per chip made from its factor rows (china.split_gain), not the lumped rate"
+    else:
+        for row in params:
+            if row.startswith("split.") and row.split(".")[1] in ("ai_share", "die_yield", "pkg_yield", "per_area"):
+                out[row] = "model.chip_gain_form: lumped reads compute per chip made from conv.chip_growth_q, not the factor rows"
+    # D-PILZ-CHIPGAIN-01 / -02: the chip-series rates are read only under chip_growth_basis series (which reads them in place of
+    # conv.chip_growth_q); the four-die packaging rows only under pkg_penalty four_die
+    if m.get("chip_growth_basis", "flat") == "series":
+        out["conv.chip_growth_q"] = "model.chip_growth_basis: series reads conv.chipser.near_q and conv.chipser.late_q in its place"
+    else:
+        for row in ("conv.chipser.near_q", "conv.chipser.late_q"):
+            out[row] = "model.chip_growth_basis: flat reads conv.chip_growth_q"
+    if m.get("pkg_penalty", "none") != "four_die":
+        for row in ("conv.pkg4.loss", "conv.pkg4.start_yr", "conv.pkg4.ramp_q", "conv.pkg4.huawei_share"):
+            out[row] = "model.pkg_penalty: none applies no packaging-yield penalty"
     # block DR: the demand response's rows are read only under demand_response on, the compliant cards' starting stock only under
     # compliant_stock0 in
     if m.get("demand_response", "off") not in ("on", True):
@@ -1268,10 +1298,26 @@ def unread_rows(cfg: dict, params: Iterable[str]) -> dict[str, str]:
     # at the configuration's threshold
     tier = m.get("fu_threshold", "T2k")
     for t in ("T1k", "T2k", "T10k"):
-        if m.get("stock_def", "all") != "fu" or m.get("rent_fu_bound", "one") != "record":
+        if m.get("stock_def", "all") not in ("fu", "fu_pen") or m.get("rent_fu_bound", "one") != "record":
             out[f"conv.fu.rent_share_max.{t}"] = "model.rent_fu_bound: one (or stock_def all) bounds the leased share of the starting stock at 1"
         elif t != tier:
             out[f"conv.fu.rent_share_max.{t}"] = f"model.fu_threshold: {tier} reads conv.fu.rent_share_max.{tier}"
+    # D-PILZ-ALLCOMPUTE-02: the small-cluster discount is read only under stock_def fu_pen (china.stock_pen)
+    if m.get("stock_def", "all") != "fu_pen":
+        out["conv.small_cluster_value"] = "model.stock_def: fu and all read no discount on the chips outside the frontier-usable stock"
+    # D-PILZ-MERGE-ALLCOMPUTE-01: under fu_pen, model.small_cluster_d picks the row (row) or a conditional scenario's rows (s1..s3)
+    from .china import SCV_ROWS
+    sd, scd = m.get("stock_def", "all"), m.get("small_cluster_d", "row")
+    read = set(SCV_ROWS.get(scd, ())) if sd == "fu_pen" else set()
+    for r in sorted(set().union(*SCV_ROWS.values()) - read):
+        out.setdefault(r, f"model.stock_def: {sd} reads no small-cluster value" if sd != "fu_pen" else
+                       f"model.small_cluster_d: {scd} does not read this row (s1..s3 read their conv.scv rows, row conv.small_cluster_value)")
+    # D-PILZ-MERGE-MIRROR-01: the US large-cluster share rows are read only under model.us_stock_mirror on with stock_def fu or fu_pen
+    # (west_core.mirror_factor); under fu_pen the comparisons read the same d rows China reads (conv.small_cluster_value under
+    # small_cluster_d row, the scenario's conv.scv rows under s1..s3: west_core.mirror_d, D-PILZ-MERGE-INTEG-01)
+    if m.get("us_stock_mirror", "off") not in ("on", True) or m.get("stock_def", "all") not in ("fu", "fu_pen") or m.get("fu_threshold", "T2k") != "T2k":
+        for y in MIRROR_YEARS:
+            out[f"west_core.us_fu_share.T2k.{y}"] = "model.us_stock_mirror: off (or stock_def all, or a threshold other than T2k, which west_core.mirror_factor refuses) reads no US large-cluster share"
     # v3 change 1 (D-HC-61; china.runoff_table): the rented run-off's rows are read only under model.rented_runoff other than none (the
     # rule before, or no key); grandfather reads no wind-down, wind no contract term, and neither the branch's draw
     ro = m.get("rented_runoff", "none")
@@ -1294,7 +1340,7 @@ def unread_rows(cfg: dict, params: Iterable[str]) -> dict[str, str]:
     # D-RS-USS-01 (model/us_migration.py): the US-site migration's rows are read only under rented_us_migration share, and
     # then only the named state of m that model.rented_us_migr_m selects
     usm_mode, usm_state = m.get("rented_us_migration", "none"), m.get("rented_us_migr_m", "quarter")
-    for st in ("zero", "quarter", "half", "cts"):
+    for st in ("zero", "quarter", "half", "cts", "drawn"):  # model.us_migration.STATES (drawn: D-PILZ-MERGE-REMOTE-01)
         row = f"nonfab.rented.us_migr.m_{st}"
         if row in params and (usm_mode != "share" or st != usm_state):
             out[row] = (
@@ -1607,7 +1653,7 @@ def quantile_columns(table, cfg, r, names, U, coupled=False):
         common = cfg["stochastic"].get("common") or {}
         factor = lambda k: u[k] if k in u else float(table.value_central[k]) if k in table.index else 0.5
         for k, (group, sign) in common_groups(table, common).items():
-            if k in u:
+            if k in u and common[group]["corr"] in table.index:  # as sample: a group without its copula rows couples nothing
                 u[k] = couple(u[k], sign, factor(common[group]["factor"]), val(common[group]["corr"]))
     for k, a in screen_ties(cfg, r).items():
         if a in u and k not in u:

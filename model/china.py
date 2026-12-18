@@ -43,6 +43,76 @@ def nonfab_keys(model: dict) -> tuple:
     return NONFAB + (COMPLIANT,) if model.get("compliant", "none") == "stream" else NONFAB
 
 
+def stock_pen(model: dict, p: dict):
+    """D-PILZ-ALLCOMPUTE-02 (PILZ-1234 lane 3): stock_def fu_pen, the penalised all-compute stock. The frontier-usable stock at
+    model.fu_threshold plus the chips it leaves out (the scattered pool: of the starting stock and of every stream's addition) at the
+    per-draw discount d = conv.small_cluster_value: every FU weight w becomes w + d x (1 - w) and the FU starting stock n0 becomes
+    n0 + d x (n_all - n0); the rest (1 - d) stays the scattered pool. d = 0 is fu bit for bit, d = 1 is the all-chips count (with the
+    FU fleet's use rows). d is conv.small_cluster_value under model.small_cluster_d row (the key's default; the lane's retired
+    judgement), or the conditional scenario's per-draw value under s1 | s2 | s3 (D-PILZ-MERGE-ALLCOMPUTE-01; small_cluster_d below).
+    Returns d, or None when the stock is not fu_pen."""
+    if model.get("stock_def", "all") != "fu_pen":
+        return None
+    sc = model.get("small_cluster_d", "row")
+    if sc == "row":
+        return p["conv.small_cluster_value"]
+    return small_cluster_d(p, sc, small_cluster_R(model, p))
+
+
+# D-PILZ-MERGE-ALLCOMPUTE-01 (the merge debate's ruling, debates/merge_allcompute_ruling.csv): the small-cluster value cannot be
+# derived from evidence, so the headline counts every chip (stock_def all). The penalised stock stays as three NAMED CONDITIONAL
+# scenarios (model.small_cluster_d s1 | s2 | s3, variants stock_pen_s1..s3), each labelled with its unevidenced assumption, none
+# central: d = A x e + (1 - A) x v_rem per draw, A = min(1, s / (1 - s) x R) the share of the scattered pool frontier work absorbs,
+# s = i + (1 - i)(1 - f_t) q the share of a lab's compute that runs on clusters under the threshold (i inference, PZAC-017; f_t final
+# runs' share of R&D, Q4-2-045 / B8-016; q the small-cluster share of the other R&D: 0 in s1 / s2, conv.scv.q_other in s3, no
+# evidence), R = FU / (all - FU) of the draw's starting stock, e = conv.scv.util (PZAC-011), v_rem = M^(-ln 1.5 / ln 8) x e the value
+# of a chip in island pretraining over M = n_run / n_island islands (PZAC-002 / PZAC-008; Q4-2-050 ladder), 0 in s1. The rollout term
+# f_t x r x rho of the debate's s (mean about 0.006 of s, at most about 0.023) is left out. R is the starting stock's ratio, held
+# over the horizon. "row" reads conv.small_cluster_value (the lane's retired
+# judgement 0.02|0.5|1.0, D-PILZ-ALLCOMPUTE-02/-03; not reported).
+SCV_ROWS = {
+    "row": ("conv.small_cluster_value",),
+    "s1": ("conv.scv.infer_share", "conv.scv.util"),
+    "s2": ("conv.scv.infer_share", "conv.scv.util", "conv.scv.n_run", "conv.scv.n_island"),
+    "s3": ("conv.scv.infer_share", "conv.scv.final_run_share", "conv.scv.q_other", "conv.scv.util", "conv.scv.n_run", "conv.scv.n_island"),
+}
+DILOCO_EXP = math.log(1.5) / math.log(8)  # PZAC-002: 1 to 8 islands costs 1.5x training compute; M^-0.195 (6x at 10,000, PZAC-002)
+
+
+def small_cluster_R(model: dict, p: dict):
+    """R = FU / (all - FU) of the draw's starting stock (stock_scope in_china: the in-China rows), the scattered pool's size against
+    the FU stock; inf where the FU stock is every chip."""
+    if model.get("stock_scope", "with_offshore") == "in_china":
+        fu0, all0 = p["conv.fu.N_Z0_quarters.T2k.in_china"], p["conv.N_Z0_quarters.in_china"]
+    else:
+        fu0, all0 = p[f"conv.fu.N_Z0_quarters.{model.get('fu_threshold', 'T2k')}"], p["conv.N_Z0_quarters"]
+    fu0, all0 = np.asarray(fu0, float), np.asarray(all0, float)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        return np.where(all0 > fu0, fu0 / np.where(all0 > fu0, all0 - fu0, 1.0), np.inf)
+
+
+def small_cluster_d(p: dict, scenario: str, R):
+    """The per-draw small-cluster value d of a conditional scenario s1 | s2 | s3 (see SCV_ROWS above)."""
+    i, e = np.asarray(p["conv.scv.infer_share"], float), np.asarray(p["conv.scv.util"], float)
+    q = (1 - np.asarray(p["conv.scv.final_run_share"], float)) * np.asarray(p["conv.scv.q_other"], float) if scenario == "s3" else 0.0
+    s = i + (1 - i) * q
+    A = np.minimum(1.0, np.where(np.isfinite(R), s / (1 - s) * np.where(np.isfinite(R), R, 0.0), 1.0))
+    if scenario == "s1":
+        v = 0.0
+    elif scenario in ("s2", "s3"):
+        M = np.maximum(np.asarray(p["conv.scv.n_run"], float) / np.asarray(p["conv.scv.n_island"], float), 1.0)
+        v = M ** (-DILOCO_EXP) * e
+    else:
+        raise ValueError(f"model.small_cluster_d: {scenario!r} is not row, s1, s2 or s3")
+    d = A * e + (1 - A) * v
+    return float(d) if np.ndim(d) == 0 else d
+
+
+def pen_w(w, d):
+    """A weight (an FU share) under stock_def fu_pen: w + d x (1 - w); w itself when d is None (stock_pen)."""
+    return w if d is None else w + d * (1 - w)
+
+
 KR_SG = ("KR", "SG")  # hbm_kr_sg (flag, phase 7, Q7): the Korean and Singaporean levers on the HBM bonders
 
 
@@ -75,6 +145,87 @@ def nonfab_unit(p, cfg):
         return 1.0, (p["nonfab.x_unit_mh100e"] if "nonfab.x_unit_mh100e" in p else None)
     out = p["conv.output_mh100e_q"]
     return (p["nonfab.x_unit_mh100e"] / out if mode == "output" else 1.0), out
+
+
+SMUGGLED_ANCHORS = ("fab", "world")
+SMUGGLED_ANCHOR_OFFSET_Q = 2.5  # quarters from mid-2026 (the anchor year's middle) to the middle of 2027Q1 (the first step's flow)
+
+
+def smuggled_anchor(cfg) -> str:
+    """model.smuggled_anchor (flag; D-PILZ-SMUGGLING-01): fab (the rule before, and a config without the key) or world."""
+    mode = (cfg.get("model") or {}).get("smuggled_anchor", "fab")
+    assert mode in SMUGGLED_ANCHORS, f"model.smuggled_anchor: {mode!r} is not one of {SMUGGLED_ANCHORS}"
+    return mode
+
+
+SMUGGLED_RESPONSES = ("share", "replace")
+
+
+def smuggled_response(cfg) -> str:
+    """model.smuggled_response (flag; D-PILZ-MERGE-SMUGGLING-03): how far the demand response's smuggled channel can go.
+    share (the rule before, and a config without the key): smuggled additions rise by nonfab.smuggled.e_short x the lagged shortfall
+    s x the stream, within the stock's gap to the baseline (FX11). replace: the same, and the chips that rise adds at step t are also
+    at most the domestic output the cut took at t - L (w_made x (made_baseline - made) x dt at the step s is read on) less what the
+    licensed response added this step: at most one smuggled chip per domestic chip lost, so a deeper cut cannot be answered by more
+    chips than it took, whatever the stream's anchor."""
+    mode = (cfg.get("model") or {}).get("smuggled_response", "share")
+    assert mode in SMUGGLED_RESPONSES, f"model.smuggled_response: {mode!r} is not one of {SMUGGLED_RESPONSES}"
+    return mode
+
+
+LICENSED_HK_STOCKS = ("off", "land")
+HK_STOCK_LAND_Q = 4.0  # quarters: the HK stock's admitted part lands over calendar 2027 (2027Q1-Q4), the row's own year
+
+
+def licensed_hk_stock(cfg) -> str:
+    """model.licensed_hk_stock (flag; D-PILZ-MERGE-H200-02): off (the rule before, and a config without the key) or land."""
+    mode = (cfg.get("model") or {}).get("licensed_hk_stock", "off")
+    assert mode in LICENSED_HK_STOCKS, f"model.licensed_hk_stock: {mode!r} is not one of {LICENSED_HK_STOCKS}"
+    return mode
+
+
+def hk_stock_q(p, cap_unit):
+    """model.licensed_hk_stock land (D-PILZ-MERGE-H200-02): the part of the US-licensed H200 stock held in Hong Kong that Beijing's
+    gates let into use in China (Hong Kong data centres included) during 2027, in the licensed stream's unit (quarters of t=0 output):
+    h200.hk_stock_m (M H200) x h200.hk_admit_2027 (share) x conv.h100e_per_h200 / cap_unit. A draw's scalar or a batch's (N,)."""
+    assert cap_unit is not None, "model.licensed_hk_stock land needs the cap's unit (nonfab_unit)"
+    for k in ("h200.hk_stock_m", "h200.hk_admit_2027", "conv.h100e_per_h200"):
+        assert k in p, f"model.licensed_hk_stock land reads {k} (params/fill237.csv, params/pilz_h200.csv since D-PILZ-MERGE-H200-05)"
+    return p["h200.hk_stock_m"] * p["h200.hk_admit_2027"] * p["conv.h100e_per_h200"] / cap_unit
+
+
+def world_ai_volume(p, cfg, grid):
+    """Global AI-chip volume by step, M H100e a quarter, (N, T) (a batch) or (T,) (one draw's scalars): the West core's world shipments
+    of US-designed AI accelerators plus Chinese designers' sales (west_core.shipments: CTS Table A38's TrendForce series
+    west_core.sales.<y> / west_core.cn_sales.<y> to 2027, x west_core.sales_scale, then west_core.ship_growth_yr a year; never cut: the
+    baseline series, as drawn; Chinese designers' sales scaled as model.west_core_cn_scale says), x west_core.h100e_per_b300e (one B300e = 5,000 dense FP8 TFLOP/s = 2.52653 H100e: MATCH's 8-bit dense
+    basis, 1,979 TFLOP/s an H100e). The same draws' rows the West core reads, so the share multiplies a series drawn consistently with it."""
+    from . import west_core
+
+    if grid.spq != 1:
+        raise NotImplementedError("model.smuggled_anchor world: quarterly grid only (steps_per_quarter 1), as west_core.shipments")
+    keys = [k for k in p if k.startswith("west_core.")]
+    P1 = {k: np.ravel(np.asarray(p[k], dtype=float)) for k in keys}
+    N = max(len(v) for v in P1.values())
+    S0, _, CN, _, c0 = west_core.shipments(P1, cfg, grid, {}, N)
+    k = np.ravel(np.asarray(p["west_core.h100e_per_b300e"], dtype=float))
+    W = (S0 + CN)[:, c0 : c0 + grid.n] * k[:, None] / 1e6
+    return W if any(np.ndim(p[k_]) for k_ in keys) else W[0]
+
+
+def smuggled_world_stream(p, cfg, grid):
+    """model.smuggled_anchor world (D-PILZ-SMUGGLING-01): the smuggled stream as a share of global AI-chip volume, in the share rows'
+    unit (nonfab.x_unit_mh100e M H100e a quarter; nonfab_unit converts it as every stream). Share during the quarter = the 2026 share
+    nonfab.smuggled.world_share x (1 + nonfab.smuggled.world_drift_near) ** (2.5 + min(q, 4)) x (1 + nonfab.smuggled.world_drift_late)
+    ** max(q - 4, 0), q the quarters since 2027Q1 (2.5: mid-2026 to the middle of 2027Q1; near: to end-2027, late: 2028 on), times
+    world_ai_volume. Works on a draw's scalars (T,) or a batch's (N, 1) columns (N, T)."""
+    q = np.arange(grid.n) * grid.dt_q
+    share = (
+        p["nonfab.smuggled.world_share"]
+        * (1 + p["nonfab.smuggled.world_drift_near"]) ** (SMUGGLED_ANCHOR_OFFSET_Q + np.minimum(q, 4.0))
+        * (1 + p["nonfab.smuggled.world_drift_late"]) ** np.maximum(q - 4.0, 0.0)
+    )
+    return share * world_ai_volume(p, cfg, grid) / p["nonfab.x_unit_mh100e"]
 
 
 def licensed_stock_flow(eased, stock_q, n_steps, dt):
@@ -139,6 +290,7 @@ def demand_setup(p, cfg, grid, policy, state, capped, c_A, risen, T):
         latch=cfg["model"].get("licensed_lift", "quarterly") == "latch",
         lifted=False,
         held=cfg["model"].get("response_cap", "step") == "held",
+        repl=smuggled_response(cfg) == "replace",
     )
     if dr["switch"]:
         q = np.arange(T) * grid.dt_q
@@ -497,6 +649,83 @@ def _grown(p, cfg, grid, rate, quarters):
         late = np.maximum(0.0, quarters - max(0.0, p["conv.growth_break_yr"] - grid.year[0]) * grid.dt_q / grid.dt_yr)
         gain = gain * ((1 + rate * p["conv.growth_late_share"]) / (1 + rate)) ** late
     return gain
+
+
+# chip_gain_form factors (flag, lane wafer pilz-5): the factor rows of compute per chip made. Each pair is a growth a quarter before
+# and after model.chip_gain_break; the logic factors (the AI share of the logic fleet's wafers, die yield) are more good dies a
+# wafer start, each needing its HBM stack, the design factors (package yield, compute per die area) compute per chip.
+SPLIT_LOGIC_ROWS = (("split.ai_share.g_near", "split.ai_share.g_late"), ("split.die_yield.g_near", "split.die_yield.g_late"))
+SPLIT_DESIGN_ROWS = (("split.pkg_yield.g_near", "split.pkg_yield.g_late"), ("split.per_area.g_near", "split.per_area.g_late"))
+# each factor's optional ceiling on its index, split.<factor>.max_index (a share or a yield cannot pass it; no row: no cap)
+SPLIT_FACTORS = ("ai_share", "die_yield", "pkg_yield", "per_area")
+SPLIT_CAP_ROWS = tuple(f"split.{f}.max_index" for f in SPLIT_FACTORS)
+
+
+def split_gain(p, cfg, grid, T):
+    """chip_gain_form factors: (lgain, dgain), the logic and design paths of compute per chip made over steps 0..T-1, each exactly
+    1 at t=0. With x = t x grid.dt_q quarters from the start and xb the quarters to model.chip_gain_break (default 2030.0; a break
+    before the start is a break at the start), a factor I(a, b) = (1 + a)^min(x, xb) x (1 + b)^max(x - xb, 0), capped at
+    split.<factor>.max_index where that row exists (factors ai_share, die_yield, pkg_yield, per_area);
+    lgain = I(ai share) x I(die yield), dgain = I(package yield) x I(compute per die area). (The four-die packaging penalty is not
+    here: it is its own flag, a multiplier on made.) Per-draw numbers may be floats (china.simulate: (T,) paths) or (N, 1) arrays
+    (bchina: (N, T) paths); the one function serves both, so they compute the same numbers."""
+    rows = [r for pair in SPLIT_LOGIC_ROWS + SPLIT_DESIGN_ROWS for r in pair]
+    if lack := [r for r in rows if r not in p]:
+        raise KeyError(f"model.chip_gain_form factors reads the factor rows, and the parameters lack {lack}")
+    v = lambda r: np.asarray(p[r], dtype=float)  # noqa: E731
+    qy = grid.dt_q / grid.dt_yr  # quarters a year
+    x = np.arange(T) * grid.dt_q
+    xb = max(0.0, float(cfg["model"].get("chip_gain_break", 2030.0)) - grid.year[0]) * qy
+    near, late = np.minimum(x, xb), np.maximum(x - xb, 0.0)
+
+    def idx(k, a, b):
+        i = (1 + v(a)) ** near * (1 + v(b)) ** late
+        return i if p.get(SPLIT_CAP_ROWS[k]) is None else np.minimum(i, v(SPLIT_CAP_ROWS[k]))
+
+    lgain = idx(0, *SPLIT_LOGIC_ROWS[0]) * idx(1, *SPLIT_LOGIC_ROWS[1])
+    dgain = idx(2, *SPLIT_DESIGN_ROWS[0]) * idx(3, *SPLIT_DESIGN_ROWS[1])
+    return lgain, dgain
+
+
+def chip_gain_form(cfg):
+    """model.chip_gain_form: lumped (default) or factors; factors refuses chip_growth_cut (its slipped roadmap is one lumped rate)."""
+    form = cfg["model"].get("chip_gain_form", "lumped")
+    if form not in ("lumped", "factors"):
+        raise ValueError(f"model.chip_gain_form must be lumped or factors, not {form!r}")
+    if form == "factors" and cfg["model"].get("chip_growth_cut", "none") != "none":
+        raise ValueError("model.chip_gain_form factors does not run under chip_growth_cut (the slip is a lumped roadmap); set chip_growth_cut: none")
+    return form
+
+
+def _chip_grown(p, cfg, grid, quarters):
+    """Cumulative gain in compute per chip made after `quarters` (model.baseline_growth true or chip).
+    chip_growth_basis (flag, D-PILZ-CHIPGAIN-01). flat (default, the rule before): conv.chip_growth_q, shaped by _grown (growth_phase
+    two: its share conv.growth_late_share from conv.growth_break_yr on). series (variant chip_growth_series): the rate derived from
+    the historical chip series (validation/pilz/chipgain), conv.chipser.near_q up to conv.growth_break_yr and conv.chipser.late_q from
+    then on (growth_phase two; constant: the near rate throughout). Its own late rate, so hbm.growth_q's late share is untouched."""
+    if cfg["model"].get("chip_growth_basis", "flat") != "series":
+        return _grown(p, cfg, grid, p["conv.chip_growth_q"], quarters)
+    near = p["conv.chipser.near_q"]
+    gain = (1 + near) ** quarters
+    if cfg["model"].get("growth_phase", "constant") == "two":
+        late = np.maximum(0.0, quarters - max(0.0, p["conv.growth_break_yr"] - grid.year[0]) * grid.dt_q / grid.dt_yr)
+        gain = gain * ((1 + p["conv.chipser.late_q"]) / (1 + near)) ** late
+    return gain
+
+
+def pkg_mult(p, cfg, grid, T):
+    """Packaging-yield multiplier on compute per chip made, by step (D-PILZ-CHIPGAIN-02). pkg_penalty (flag). none (default, the
+    rule before): 1. four_die (variant pkg_four_die): Ascends with four compute dies a package (the 960 and 970 on one expert call,
+    RASC-015/016) lose the share conv.pkg4.loss of good compute in assembly relative to the two-compute-die 950 the t=0 output is
+    calibrated on; the four-die share of output rises linearly from 0 at conv.pkg4.start_yr (the 960's date on Huawei's roadmap) to 1
+    over conv.pkg4.ramp_q quarters, on Huawei's share of China's domestic AI-chip output (conv.pkg4.huawei_share; the other designers
+    keep their packages): 1 - loss x share x huawei_share. Lost packages take their good dies with them, so it multiplies the chips
+    made whichever chain binds; wear and utilisation are untouched (the dies were processed)."""
+    if cfg["model"].get("pkg_penalty", "none") != "four_die":
+        return np.ones(T)
+    yrs = np.asarray(grid.year[:T], dtype=float)  # decimal year at the start of each step
+    share = np.clip((yrs - p["conv.pkg4.start_yr"]) / max(p["conv.pkg4.ramp_q"] / 4.0, 1e-9), 0.0, 1.0)
+    return 1.0 - p["conv.pkg4.loss"] * share * p["conv.pkg4.huawei_share"]
 
 
 def active(cfg):
@@ -1922,11 +2151,54 @@ def _chain_output(p, groups, U, N, lg, t, need=None, mode="min", mem=None, lgain
             r = min([chips[g] / b[t] for g, b in mem["tsv"].items() if b[t] > 0] or [1.0])
             alt = alt * min(1.0, r)
         mem["fitted"] = min(short - mem["drawn"], alt * logic)
-        extra = mem["drawn"] + _alt_value(mem, t, min(hm, logic)) * mem["fitted"]
+        if "capc" in mem:
+            # nonhbm_count full (D-PILZ-BANDWIDTH-01): a chip without HBM counts at its full logic-die compute, and China absorbs at
+            # most capc[t] x rate0 of them a quarter (the demand limit, in chip_rate's units; x lgain in the logic chain's grown units)
+            mem["fitted"] = min(mem["fitted"], mem["capc"][t] * mem["rate0"] * (lgain if lgain is not None else 1.0))
+            counted = mem["fitted"]
+        else:
+            counted = _alt_value(mem, t, min(hm, logic)) * mem["fitted"]
+        mem["counted"] = counted  # output only (D-PILZ-BANDWIDTH-01): the non-HBM chips' counted compute, read by the bandwidth levels
+        extra = mem["drawn"] + counted
         mem["extra"] = extra  # output only (D-RS-TF-03): the outside memory the HBM side adds, read by simulate's `side`
     out = _bottleneck(p, groups, chips, lg, mode, extra, hcap)
     util = {g: min(1.0, out / chips[g]) if chips[g] > 0 else 1.0 for g in groups}
     return cap, chips, out, util, down
+
+
+def nonhbm_full(cfg_model) -> bool:
+    """model.nonhbm_count (D-PILZ-BANDWIDTH-01): tier (default, also when absent) or full; any other value raises."""
+    v = (cfg_model or {}).get("nonhbm_count", "tier")
+    if v not in ("tier", "full"):
+        raise ValueError(f"model.nonhbm_count must be tier or full, got {v!r}")
+    return v == "full"
+
+
+def nonhbm_capc(p, cfg, T):
+    """The memory block's demand-limit keys under model.nonhbm_count full ({} under tier): capc (T,) per draw, the non-HBM chips China
+    absorbs a quarter in quarters of t=0 output (nonhbm.demand_cap_mcards_yr / 4 x nonhbm.h100e_per_card0 / conv.output_mh100e_q),
+    constant in cards, so growing in H100e with compute per chip made. Bottleneck min only (the fixed point of rate0 is solved for it)."""
+    if not nonhbm_full(cfg["model"]):
+        return {}
+    if cfg["model"].get("bottleneck_mode", "min") != "min":
+        raise ValueError("model.nonhbm_count full needs bottleneck_mode min")
+    c = p["nonhbm.demand_cap_mcards_yr"] / 4.0 * p["nonhbm.h100e_per_card0"] / p["conv.output_mh100e_q"]
+    c = np.asarray(c, dtype=float)
+    return {"capc": np.full(T, float(c)) if c.size == 1 and c.ndim == 0 else np.repeat(c.reshape(-1, 1), T, axis=1), "rate0": np.inf}
+
+
+def nonhbm_rate0(run_t0, mem):
+    """rate0 under model.nonhbm_count full (FIX-102's t=0 output with the memory fill), where the demand limit reads rate0 itself:
+    out(r) = min(logic, A + min(B, c r)) at t=0, with A the HBM tiers' chips and B the non-HBM chips before the limit. One call with
+    no limit gives U = A + B (or the logic chain's output, B = 0); if c U >= B the limit does not bind and rate0 = U, else rate0 is the
+    fixed point A / (1 - c) (c < 1 there, since c U < B <= U). run_t0(mem) -> (output, fitted); works on numbers or arrays."""
+    m0 = dict(mem, rate0=np.inf)
+    U, B = run_t0(m0)
+    c = np.asarray(mem["capc"])[..., 0]
+    A = U - B
+    with np.errstate(divide="ignore", invalid="ignore"):
+        fix = A / (1.0 - c)
+    return np.where(c * U >= B, U, fix) if np.ndim(U) else (U if c * U >= B else float(fix))
 
 
 def _alt_value(mem, t, h):
@@ -2525,14 +2797,19 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
             s["exposure"] = u0[s["group"]]
             s["f0"] = float((s["inst"] * s["q"]).sum()) * s["exposure"]
     # stock_def (flag, phase 7; research/Q4/model_handoff.md sections 1, 2, 6, 7): what the chip stock counts. all: every chip (the rule
-    # before). fu (default): the frontier-usable (FU) stock: accelerators in clusters of at least model.fu_threshold (T1k | T2k | T10k)
+    # before phase 7, and the default again since D-PILZ-MERGE-ALLCOMPUTE-01). fu (the default from phase 7 to the merge; variant
+    # stock_fu_t2k): the frontier-usable (FU) stock: accelerators in clusters of at least model.fu_threshold (T1k | T2k | T10k)
     # owned or rented by organisations that train or serve frontier-class models, plus compute rented abroad. Its starting stock is
     # conv.fu.N_Z0_quarters.<T> quarters of t=0 output, and what enters it is weighted by its FU share `w`: domestic output, and with it
     # the stockpile of foreign-made dies (domestic output: Q6), by conv.fu.share_new.<T>; licensed and smuggled imports by
     # nonfab.<k>.fu_share.<T>; rented compute by nonfab.rented.fu_share. Retirement, the scarcity response, efficiency by cohort, power
     # and compute then run on the counted stock as they run on every chip under all; out["made"], out["inflow"] and out["nonfab"] stay
     # every chip (what China adds). The chips left out are the scattered pool (_scattered), read only by compute in use.
-    fu = cfg["model"].get("stock_def", "all") == "fu"
+    # stock_def fu_pen (D-PILZ-ALLCOMPUTE-02; stock_pen): the FU stock's rules, with what it leaves out counted at the per-draw value d
+    # of model.small_cluster_d (row: conv.small_cluster_value; s1..s3: small_cluster_d) (weights and starting stock through pen_w; the
+    # scattered pool keeps the rest).
+    fu = cfg["model"].get("stock_def", "all") in ("fu", "fu_pen")
+    pen = stock_pen(cfg["model"], p)
     tier = cfg["model"].get("fu_threshold", "T2k")
     nf = nonfab_keys(cfg["model"])
     w = {k: 1.0 for k in ("made",) + nf}
@@ -2546,6 +2823,7 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
         )
         if COMPLIANT in nf:
             w[COMPLIANT] = p[f"nonfab.compliant.fu_share.{tier}"]
+        w = {k: pen_w(v, pen) for k, v in w.items()}
     n0 = p[f"conv.fu.N_Z0_quarters.{tier}"] if fu else p["conv.N_Z0_quarters"]
     # stock_scope (flag, phase 8, Q18; Q4-P03, Q4-P07, research/Q4/model_handoff.md section 2): with_offshore (default):
     # the stock includes compute rented abroad, as above. in_china (variant stock_in_china): the stock in China only: the starting stock
@@ -2558,6 +2836,8 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
         assert not fu or tier == "T2k", f"stock_scope in_china has no in-China frontier-usable starting stock at {tier} (Q4 gives T2k only)"
         n_all = p["conv.N_Z0_quarters.in_china"]
         n0 = p["conv.fu.N_Z0_quarters.T2k.in_china"] if fu else n_all
+    if pen is not None:  # stock_def fu_pen: the starting stock's scattered part at the discount
+        n0 = n0 + pen * (n_all - n0)
     # stock_idc high (variant, phase 7; Q4 section 2): IDC counts about 1.4-1.6 times Epoch's cards into China, mostly Nvidia, so the
     # starting stock gains conv.idc_extra M H100e at conv.output_mh100e_q M H100e a quarter of t=0 output (under fu at the licensed
     # imports' FU share). none: the stock as researched.
@@ -2571,7 +2851,7 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
     # FU share nonfab.compliant.fu_share.<T> (the rest joins the scattered pool). none (variant compliant_stock0_none): the rule before.
     cs0 = p["conv.compliant_stock0"] / p["conv.output_mh100e_q"] if cfg["model"].get("compliant_stock0", "none") == "in" else 0.0
     if cs0:
-        n0 = n0 + cs0 * (p[f"nonfab.compliant.fu_share.{tier}"] if fu else 1.0)
+        n0 = n0 + cs0 * (pen_w(p[f"nonfab.compliant.fu_share.{tier}"], pen) if fu else 1.0)
     absolute = cfg["model"].get("import_shape", "share") == "absolute"
     # Reach of a scenario's CHIPS lever by step (reach is this lever's own leak: cut_effectiveness is not applied again).
     # A measure beside the bill (block BILLS, D260) is its own lever on one stream: CHIPS_<stream> (rented, licensed, smuggled,
@@ -2626,6 +2906,13 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
         # hbm.backend_headroom's calibration leaves the 950PR out). off (default): none of it is touched by a cut on HBM tools.
         if cfg["model"].get("alt_tier_tsv", "off") == "on" and not policy:
             mem["tsv"] = {g: base["chips"][g] for g, gs in groups.items() if gs["chain"] == "hbm"}
+        # nonhbm_count (flag, D-PILZ-BANDWIDTH-01): full, a chip the HBM tiers cannot supply is built with non-HBM memory (LPDDR-class,
+        # HiBL) and counts at its full logic-die compute (CTS's treatment), not at the capacity tier's value, but China absorbs at most
+        # nonhbm.demand_cap_mcards_yr million such chips a year (the demand limit; RTX-class cards are the analogy), each of
+        # nonhbm.h100e_per_card0 H100e at t=0 and growing with compute per chip made: capc = cards a quarter x H100e a card / the t=0
+        # output (conv.output_mh100e_q), in quarters of t=0 output a quarter. tier (default; the rule before; also a config without
+        # the key): the capacity tier's value (_alt_value), no demand limit.
+        mem.update(nonhbm_capc(p, cfg, T))
     # FIX-102 (D350): the starting stock is n0 quarters of t=0 OUTPUT, the baseline's chip_rate[0] (the chain's minimum WITH the memory
     # fill), the unit of every stream (start = chip_rate[0]) and of conv.N_Z0_quarters / conv.output_mh100e_q (2027Q1 domestic output).
     # output0 is that minimum without the memory input (HBM-bound under memory_tiers); the memory stock and flow keep it (FIX-083).
@@ -2636,7 +2923,19 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
     if cfg["model"].get("stock0_basis", "output") == "output":
         rate0 = output0
     else:
-        rate0 = base["rate0"] if not policy else _chain_output(p, groups, N, N, lg, 0, mode=mode, mem=dict(mem) if mem is not None else None)[2]
+        if not policy:
+            rate0 = base["rate0"]
+        elif mem is not None and "capc" in mem:  # nonhbm_count full: the demand limit reads rate0 (nonhbm_rate0's fixed point)
+
+            def _t0(m_):
+                r_ = _chain_output(p, groups, N, N, lg, 0, mode=mode, mem=m_)
+                return r_[2], m_["fitted"]
+
+            rate0 = nonhbm_rate0(_t0, mem)
+        else:
+            rate0 = _chain_output(p, groups, N, N, lg, 0, mode=mode, mem=dict(mem) if mem is not None else None)[2]
+    if mem is not None and "capc" in mem:
+        mem["rate0"] = rate0  # nonhbm_count full: the limit in the run's units (a scenario's, its baseline's rate0)
     n_z = n0 * rate0  # chip stock, in quarters of t=0 output
     # eta_mode vintage: chips keep the efficiency they were made with; bins run from best to worst.
     effs = p["conv.eta_Z0"] * (1 - p["conv.gamma"] * np.linspace(0.0, 1.0, ETA_BINS))
@@ -2647,7 +2946,17 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
     # baseline_growth (flag): compute per chip made (yield, node, design, share of the fleet on AI chips) grows by
     # conv.chip_growth_q a quarter, for the baseline and every scenario alike. The stock is then in compute units;
     # non-fab compute is not scaled by it.
-    chip_gain = _grown(p, cfg, grid, p["conv.chip_growth_q"], np.arange(T) * dt) if cfg["model"].get("baseline_growth") in (True, "chip") else np.ones(T)
+    # chip_gain_form (flag, lane wafer pilz-5). lumped (default): as above. factors (variant chip_gain_factors): compute per chip made
+    # is the product of a logic path lg_arr (the AI share of the logic fleet's wafers, die yield: more good dies, each needing its HBM
+    # stack, in place of gain^s) and a design path dg_arr (package yield, compute per die area: in place of gain^(1 - s));
+    # split_gain. conv.chip_growth_q and conv.chip_growth_tool_share are not read; chip_growth_cut refused.
+    factors = chip_gain_form(cfg) == "factors"
+    if not factors:
+        chip_gain = _chip_grown(p, cfg, grid, np.arange(T) * dt) if cfg["model"].get("baseline_growth") in (True, "chip") else np.ones(T)
+    else:
+        lg_arr, dg_arr = split_gain(p, cfg, grid, T) if cfg["model"].get("baseline_growth") in (True, "chip") else (np.ones(T), np.ones(T))
+        chip_gain = lg_arr * dg_arr
+    pkg = pkg_mult(p, cfg, grid, T)  # pkg_penalty (flag; pkg_mult): 1 under none
     # chip_growth_cut (flag): the share conv.chip_growth_tool_share of that growth (node migration, yield learning on
     # multi-patterning) needs Western tools, so a scenario's roadmap slips: each quarter it advances by only
     # 1 - share x loss while the cut lasts. shortfall: loss is how far litho throughput falls short of what the baseline
@@ -2708,6 +3017,12 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
                     * (1 + p[f"nonfab.{k}.growth_q_near"]) ** np.minimum(quarters_, 4.0)
                     * (1 + p[f"nonfab.{k}.growth_q_late"]) ** np.maximum(quarters_ - 4.0, 0.0)
                 )
+        # smuggled_anchor (flag, D-PILZ-SMUGGLING-01): world, the smuggled stream is a share of global AI-chip volume by quarter
+        # (smuggled_world_stream: nonfab.smuggled.world_share in 2026, drifting at world_drift_near / _late, x the West core's world
+        # shipments in H100e), so it grows with world output; fab (the rule before, and a config without the key): the share rows
+        # above, a multiple of 2027Q1 domestic output. The lever's and the measures' reach and the demand response act on it as before.
+        if smuggled_anchor(cfg) == "world":
+            streams["smuggled"] = smuggled_world_stream(p, cfg, grid)
         # licensed_cap (flag, phase 7; Q6 section 2), in a drawn state: the ration level grows at nonfab.licensed.growth_q_ration; the fill
         # state is the flow nonfab.licensed.share_fill, flat, until the cumulative flow reaches the cap nonfab.licensed.cap (below), then
         # nothing. false: both states grow at nonfab.licensed.growth_q, with no cap (phase 4). uniform (phase 3) has no state and no cap.
@@ -2754,13 +3069,27 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
         if not policy and "licensed_add" in c_A:
             risen = np.clip(np.cumsum(eased) * dt / max(p["concession.licensed_ramp_q"], dt), 0.0, 1.0)
             streams["licensed"] = streams["licensed"] * (1 + add() * risen / lic)
+        # licensed_hk_stock land (flag; D-PILZ-MERGE-H200-02): in every run (the baseline too), the admitted part of the Hong Kong H200
+        # stock lands evenly over 2027 IN PLACE of the scheduled licensed flow (the same inventory, D-RS-FILL237-01d's netting), before the cap
+        hk = (
+            licensed_stock_flow(np.ones(T, bool), hk_stock_q(p, cap_unit), grid.steps(HK_STOCK_LAND_Q), dt)
+            if licensed_hk_stock(cfg) == "land"
+            else None
+        )
         if not policy and "licensed_stock" in c_A:  # D-RS-FILL237-01/01d: a one-off stock released with the concession, netted, before the cap
             assert cap_unit is not None, "licensed_stock needs the cap's unit (nonfab_unit)"
-            stock_q = val(c_A["licensed_stock"]) * val(c_A["licensed_stock_per_unit"]) / cap_unit
+            stock = val(c_A["licensed_stock"])
+            if hk is not None and c_A["licensed_stock"] == "h200.hk_stock_m":  # D-PILZ-MERGE-H200-02: the fold releases the rest
+                stock = stock * (1.0 - p["h200.hk_admit_2027"])
+            stock_q = stock * val(c_A["licensed_stock_per_unit"]) / cap_unit
             # D-RS-FILL237-01d: in place of the scheduled flow in the landing quarters (the same inventory), not on top
             # D-RS-FILL238-02: licensed_stock_start_q (quarters after 2027Q1): the window opens at that step in every run, not at the fold
             land_from = steps_ >= grid.steps(val(c_A["licensed_stock_start_q"])) if "licensed_stock_start_q" in c_A else eased
-            streams["licensed"] = np.maximum(streams["licensed"], licensed_stock_flow(land_from, stock_q, grid.steps(val(c_A["licensed_stock_land_q"])), dt))
+            fold = licensed_stock_flow(land_from, stock_q, grid.steps(val(c_A["licensed_stock_land_q"])), dt)
+            streams["licensed"] = np.maximum(streams["licensed"], fold if hk is None else fold + hk)  # disjoint chips: they add
+            hk = None
+        if hk is not None:
+            streams["licensed"] = np.maximum(streams["licensed"], hk)
         if capped and (state == "fill" or licensed_cap_mode(cfg) == "all"):
             # The cap (M H100e) in quarters of t=0 output at cap_unit M H100e a quarter (nonfab_unit: conv.output_mh100e_q, the draw's,
             # by default from D-RS-F1R-01; nonfab.x_unit_mh100e, Q6's 0.30, the rule before). It binds on the
@@ -2913,6 +3242,7 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
         rented=z(),
         mem_drawn=z(),
         mem_fitted=z(),
+        mem_counted=z(),
         exog=exog,
         rate0=rate0,
         U={g: {"W": z(), "D": z()} for g in groups},
@@ -3000,7 +3330,10 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
         out["litho_raw"][t] = _litho_raw(groups, UA, lg, t)
         # capacity_need: litho falls short when its throughput drops below what the baseline used.
         need = (out["litho_raw"][t] if policy else base["litho_need"][t]) if by_need else None
-        lgain = chip_gain[t] ** p["conv.chip_growth_tool_share"] if hbm_logic else None
+        if factors:  # chip_gain_form factors: the logic path
+            lgain = lg_arr[t] if hbm_logic else None
+        else:
+            lgain = chip_gain[t] ** p["conv.chip_growth_tool_share"] if hbm_logic else None
         cap, chips, chip_rate, util, down = _chain_output(p, groups, UA, N, lg, t, need, mode, mem, lgain, hcap)
         # output only (D-RS-TF-03): the side bottleneck mode min binds on, the weakest logic group or "hbm" (the weakest HBM group plus
         # the outside memory), and the HBM side's chips (grown units as chips); read by tests, by nothing in the model
@@ -3014,8 +3347,10 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
         if mem is not None:
             mem["stock"] = max(0.0, mem["stock"] + (mem["flow"][t] - mem["drawn"]) * dt)
             out["mem_drawn"][t], out["mem_fitted"][t] = mem["drawn"], mem["fitted"]
+            out["mem_counted"][t] = mem["counted"]  # D-PILZ-BANDWIDTH-01, output only: the non-HBM chips' counted compute
             if hbm_logic:  # FX13 (AR13 F5): the fitted memory in chip_rate's units (ungrown), as phase2's mem_fitted_share divides
                 out["mem_fitted"][t] = mem["fitted"] / lgain
+                out["mem_counted"][t] = mem["counted"] / lgain
         out["W_L"][t] = min(c for g, c in cap.items() if groups[g]["chain"] == "logic")
         out["H"][t] = min([c for g, c in cap.items() if groups[g]["chain"] == "hbm"] or [np.nan]) * p["conv.y_H"]
         out["eta"][t] = p["conv.eta_Z0"] * (1 - p["conv.gamma"] * down)
@@ -3155,6 +3490,9 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
                 x_s = streams["smuggled"][t]
                 d_s = w["smuggled"] * start * (1 - reach["smuggled"][t]) * dt
                 lim = gap / d_s if d_s > 0 else np.inf
+                if dr["repl"] and d_s > 0:  # smuggled_response replace (D-PILZ-MERGE-SMUGGLING-03): at most the lagged lost output
+                    lost = w["made"] * (base["made"][tl] - out["made"][tl]) * dt if tl >= 0 else 0.0
+                    lim = min(lim, max(0.0, lost - added) / d_s)
                 streams["smuggled"][t] = x_s + lim if x_s * dr["e_s"] * s_ > lim else x_s * (1 + dr["e_s"] * s_)
                 added = added + d_s * (streams["smuggled"][t] - x_s)
             for k in nf:
@@ -3166,12 +3504,16 @@ def simulate(p, cfg, grid, c_A=None, base=None, rng=None):
         out["inflow"][t] = inflow + leased * (1 - rent_cut[t])
         made = chip_rate * chip_gain[t]
         if hbm_logic:  # chip_growth_hbm logic (block CGH; see above): the output in grown logic units x gain^(1 - s)
-            made = out_l * chip_gain[t] ** (1 - p["conv.chip_growth_tool_share"])
+            if factors:  # chip_gain_form factors: the design path
+                made = out_l * dg_arr[t]
+            else:
+                made = out_l * chip_gain[t] ** (1 - p["conv.chip_growth_tool_share"])
         if slip_mode != "none":
-            made = chip_rate * _grown(p, cfg, grid, p["conv.chip_growth_q"], t * dt - slip)  # growth_phase two: a slipped roadmap reaches the break later
+            made = chip_rate * _chip_grown(p, cfg, grid, t * dt - slip)  # growth_phase two: a slipped roadmap reaches the break later
             loss = slip_cut[t] if slip_mode == "tools" else started[t] * max(0.0, 1.0 - out["litho_raw"][t] / max(base["litho_need"][t], EPS))
             slip += p["conv.chip_growth_tool_share"] * min(1.0, loss) * dt
             out["slip"][t] = slip
+        made = made * pkg[t]  # pkg_penalty (flag): x 1 under none, bit for bit
         out["made"][t] = made
         entered[t] = made_in = w["made"] * made
         if fu:

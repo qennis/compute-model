@@ -1,7 +1,7 @@
 """The effect (D-RS-USS-01/01a) of model.rented_us_migration share, per named state of m, on pt_headline's draws.
 
 For each state (quarter 0.25, half 0.5, cts 0.64 by default) and each timing (central: lag and ramp held at their centrals; range: drawn
-over their ranges), runs pipeline.restructure.pt_headline with old = the config (rented_us_migration none) and new =
+over their ranges), runs pipeline.restructure.pt_headline with old = rented_us_migration none (stated explicitly since D-PILZ-MERGE-REMOTE-01 made share the default) and new =
 --new-model rented_us_migration=share --new-model rented_us_migr_m=<state>, on the same seed and draws, with the nonfab.rented.us_migr.*
 rows set in a scratch copy of the parameter table held in memory (never written to params/): from the committed table when its rows
 are set (the evidence derived), or from --set row=low|central|high (a scratch value, labelled in the output's `changed` column).
@@ -111,6 +111,8 @@ def _run(a, sets) -> None:
                     str(a.n),
                     "--seed",
                     str(a.seed),
+                    "--old-model",
+                    "rented_us_migration=none",  # D-PILZ-MERGE-REMOTE-01: the config's default is share (drawn) since; old = no migration
                     "--new-model",
                     "rented_us_migration=share",
                     "--new-model",
@@ -123,7 +125,7 @@ def _run(a, sets) -> None:
             c = slice_cfg(dict(cfg, phase2=dict(cfg["phase6"])), *LEAD)
             grid = core.make_grid(c["horizon"])
             table = core.apply_overrides(core.load_params(c["params_dir"]), c.get("overrides"))
-            arms = {"old": c, "new": dict(c, model=dict(c["model"], rented_us_migration="share", rented_us_migr_m=state, **extra))}
+            arms = {"old": dict(c, model=dict(c["model"], rented_us_migration="none")), "new": dict(c, model=dict(c["model"], rented_us_migration="share", rented_us_migr_m=state, **extra))}
             res = {}
             for which, cc in arms.items():
                 names, X = core.sample(table, a.n, a.seed, *core.sampling_args(cc))

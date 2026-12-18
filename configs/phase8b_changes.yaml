@@ -917,3 +917,55 @@ changes:
   # D-RS-LAGFIX-03 (lead, 2026-12-09): lane MDSWEEP's one moved value, conv.rho_phys high 0.003 -> 0.004 (D-RS-MDSWEEP-01a / 01c);
   # MDSWEEP's other re-derived rows move notes, sources or grades only.
   - conv.rho_phys
+  # D-PILZ-WAFER-02 (lane wafer, PILZ-5, 2026-12-17): the compute-per-wafer split's 17 new rows, read only under model.chip_gain_form
+  # factors (and the g_hist rows only by validation/pilz/wafer/backtest.py); no existing value changes.
+  - split.ai_share.g_near
+  - split.ai_share.g_late
+  - split.ai_share.g_hist
+  - split.ai_share.max_index
+  - split.die_yield.g_near
+  - split.die_yield.g_late
+  - split.die_yield.g_hist
+  - split.die_yield.max_index
+  - split.pkg_yield.g_near
+  - split.pkg_yield.g_late
+  - split.pkg_yield.g_hist
+  - split.pkg_yield.max_index
+  - split.per_area.g_near
+  - split.per_area.g_late
+  - split.per_area.g_hist
+  - sample.chip_split.factor
+  - sample.chip_split.corr
+  # D-PILZ-MERGE-INTEG-03 (merge lane, PILZ-MERGE, 2026-12-18): the other Pilz lanes' and merge workers' new rows, each read only under
+  # its flag (chipgain D-PILZ-CHIPGAIN-01/-02; allcompute D-PILZ-ALLCOMPUTE-02 and D-PILZ-MERGE-ALLCOMPUTE-01; smuggling
+  # D-PILZ-SMUGGLING-01; bandwidth D-PILZ-BANDWIDTH-02; mirror D-PILZ-MERGE-MIRROR-02; remote D-PILZ-MERGE-REMOTE-01, read under
+  # rented_us_migr_m drawn) or moved from params_resp/ (the Hong Kong H200 rows, D-PILZ-MERGE-H200-05); no existing value changes.
+  - conv.chipser.near_q
+  - conv.chipser.late_q
+  - conv.pkg4.huawei_share
+  - conv.pkg4.loss
+  - conv.pkg4.ramp_q
+  - conv.pkg4.start_yr
+  - conv.small_cluster_value
+  - conv.scv.infer_share
+  - conv.scv.final_run_share
+  - conv.scv.util
+  - conv.scv.n_run
+  - conv.scv.n_island
+  - conv.scv.q_other
+  - nonfab.smuggled.world_share
+  - nonfab.smuggled.world_drift_near
+  - nonfab.smuggled.world_drift_late
+  - nonhbm.demand_cap_mcards_yr
+  - nonhbm.h100e_per_card0
+  - west_core.us_fu_share.T2k.2024
+  - west_core.us_fu_share.T2k.2025
+  - west_core.us_fu_share.T2k.2026
+  - west_core.us_fu_share.T2k.2027
+  - west_core.us_fu_share.T2k.2028
+  - west_core.us_fu_share.T2k.2029
+  - west_core.us_fu_share.T2k.2030
+  - conv.h100e_per_h200
+  - h200.hk_stock_m
+  - h200.hk_admit_2027
+  - nonfab.rented.us_migr.m_drawn

@@ -2,16 +2,19 @@
 page = the page number printed in the report's footer. Each point names the text line(s) it comes from; the script checks that the
 median and interval tokens appear verbatim on those lines and writes the quote (the line's own text, <=25 words).
 Units: B300e (8-bit); H100e columns at west_core.h100e_per_b300e = 2.52653 (params/west_core.csv:21, read by grid/build.py:1569).
-Run: python src/cts_points.py  ->  CTS_POINTS.csv"""
+Run: python src/cts_points.py  ->  <MATCH_FIGSG_WORK>/CTS_POINTS.csv (default validation/pilz/merge_cts/figsg_inputs; pages.py there
+reads the report text from $MATCH_CTS_TEXT or <comms_dir>/to_mini/ct_style/cts_netassessment_text.txt)"""
 
 import csv
 import re
 import sys
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_cfg import WORK as HERE  # noqa: E402  (the figsg inputs folder; was the figsg folder itself)
+
 sys.path.insert(0, str(HERE))
-from pages import L, page
+from pages import L, page  # noqa: E402
 
 HB = 2.52653
 YE = [2026, 2027, 2028, 2029, 2030]

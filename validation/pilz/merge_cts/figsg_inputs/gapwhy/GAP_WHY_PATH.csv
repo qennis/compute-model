@@ -1,0 +1,24 @@
+factor,unit,side,y2027,y2028,y2029,y2030,source,note
+domestic output during the year,M H100e,ours,1.817,3.112,5.257,8.337,"export grid-20261208-f247787f-qx-all, median of 10,000 draws",
+domestic output during the year,M H100e,cts,2.779,4.042,13.643,48.004,"CTS p116-117 (1.1, 1.6, 5.4, 19M B300e) x 2.52653",2027 is the TrendForce forecast x 1.35; 2028-30 the wafer formula
+"domestic output during the year, probe (100 draws)",M H100e,ours,1.772,3.095,5.231,8.472,"probe, HBM cap on",for comparison with the export row
+advanced-logic capacity,"index, 2027Q1 capped output = 1",ours,1.083,1.263,1.455,1.666,"probe: logic-chain bottleneck with HBM cap off, annual average",PROVISIONAL: export pending
+"advanced-logic capacity (tools only, W_L)","index, 2027Q1 = 1",ours,1.057,1.222,1.406,1.593,probe,
+"advanced-logic capacity, 7nm and below","thousand wafers a month, mid-year",cts,,111,143,177,CTS p117 fn124,"mean of analyst, UBS, Goldman Sachs; 2027 not published as a mid-year figure (end-2027: 97k)"
+compute per unit of capacity,"index, 2027Q1 = 1",ours,1.164,1.703,2.486,3.437,probe: made / chip_rate (conv.chip_growth_q),"one parameter for AI share, yields and chip performance"
+share of advanced wafers used for AI chips,share,cts,,0.24,0.34,0.38,CTS p117 fn126 (DUVi report),10% in 2026
+chips per wafer,chips,cts,,40,40,40,CTS p117 fn126,"80 dies, two per chip"
+die yield,share,cts,,0.45,0.56,0.65,CTS p117 fn126,"32% in 2026, 69% by 2031"
+packaging yield,share,cts,,0.83,0.9,0.96,CTS p117 fn126,"75% in 2026, 98% by 2031"
+B300e per chip,B300e,cts,,0.35,0.49,0.95,CTS p117 fn125,"Huawei roadmap, mean of full and 76%"
+product of CTS central inputs,M B300e,cts,,1.672,5.763,19.138,computed from the rows above,"CTS states 1.7M, 5.8M, 19M (p117-118)"
+"HBM cap on / off (capped over uncapped output), median of per-draw ratio",ratio,ours,0.956,0.993,1.0,1.0,probe,PROVISIONAL: export pending
+"HBM cap on / off, ratio of medians",ratio,ours,0.905,0.939,0.92,0.949,probe,PROVISIONAL: export pending
+share of draws where the HBM cap lowers the year output,share,ours,0.68,0.57,0.44,0.38,probe,PROVISIONAL: export pending
+"share of output built with non-HBM (capacity-tier) memory, mean over draws",share,ours,0.291,0.254,0.212,0.18,probe: mem_fitted / chip_rate,median is 0.19 in 2027 and 0 in 2030; counted at part value
+"share of output on imported / stockpiled HBM, mean over draws",share,ours,0.08,0.028,0.02,0.016,probe: mem_drawn / chip_rate,
+share of output shipped without HBM,share,cts,0.25,,,0.8,"CTS p116 fn121 (2027), p118 (2030)",counted as full compute; 2028-29 not published
+domestic HBM chain capacity,"index, 2027Q1 = 1",ours,1.247,2.176,3.796,6.342,probe (H),hbm.growth_q
+Chinese-made HBM reaching chips,M 12-high stacks,cts,2.5,9,19,30,CTS p118 fn130,Epoch method to 2028; 2029-30 assumed
+imported HBM,M stacks,cts,15,14,14,14,"CTS p117 fn123, p118 fn129",held at the 2027 volume; no source forecasts it
+"output if HBM limited it (Table G6 variant), 2030 inferred",M H100e,cts,,,,18.55,CTS Table G6 p126; 19M x 17/44,"inference from the published advantage ratios, not a published figure"

@@ -1,0 +1,17 @@
+fit,y,fixed_effects,n_chips,chips,slope_log_per_yr,x_per_yr,rate_q,rate_q_p05,rate_q_p95,note
+pkg,ops8_tops,,29,T4;A100;A10;H100 SXM;H200;L40S;L4;B200;B300;Rubin (VR200);MI250X;MI300X;MI325X;MI355X;Gaudi2;Gaudi3;TPU v4;TPU v5e;TPU v6e;TPU v7 Ironwood;Ascend 910;Ascend 910B;Ascend 910C;Ascend 950PR;Ascend 960;Ascend 970;Biren BR100;Cambricon Siyuan 590;Moore Threads MTT S4000,0.36766,1.4444,0.096273,0.071141,0.13221,"8-bit dense ops per package, every chip in the package fit (Western and Chinese)"
+pkg_nonhuawei,ops8_tops,,23,T4;A100;A10;H100 SXM;H200;L40S;L4;B200;B300;Rubin (VR200);MI250X;MI300X;MI325X;MI355X;Gaudi2;Gaudi3;TPU v4;TPU v5e;TPU v6e;TPU v7 Ironwood;Biren BR100;Cambricon Siyuan 590;Moore Threads MTT S4000,0.51457,1.6729,0.13728,0.10055,0.18257,the same without Huawei
+pkg_nvidia_flagship,ops8_tops,,6,T4;A100;H100 SXM;B200;B300;Rubin (VR200),0.53518,1.7078,0.14316,0.10345,0.16642,"NVIDIA's datacenter line with an 8-bit path, T4 to Rubin"
+area,compute_area_mm2,,13,T4;A100;A10;H100 SXM;L40S;L4;MI250X;TPU v5e;Ascend 910;Ascend 910B;Ascend 950PR;Ascend 970;Biren BR100,0.10408,1.1097,0.026362,-0.018807,0.042364,compute silicon per package (chips with a die area)
+per_mm2,ops_per_mm2,,13,T4;A100;A10;H100 SXM;L40S;L4;MI250X;TPU v5e;Ascend 910;Ascend 910B;Ascend 950PR;Ascend 970;Biren BR100,0.14045,1.1508,0.035736,0.012144,0.075856,ops per mm2 of compute silicon (in_area_fit; nodes mixed)
+same_node,ops_per_mm2,node_class,12,T4;A100;A10;H100 SXM;L40S;L4;MI250X;Ascend 910;Ascend 910B;Ascend 950PR;Ascend 970;Biren BR100,-0.027812,0.97257,-0.0069289,-0.17427,0.096391,within-node-class slope of ops per mm2: design at a fixed node
+same_node_nonhuawei,ops_per_mm2,node_class,8,T4;A100;A10;H100 SXM;L40S;L4;MI250X;Biren BR100,0.085717,1.0895,0.021661,-0.22316,0.79719,the same without Huawei
+per_btr,ops_per_btr,,13,T4;A100;A10;H100 SXM;L40S;L4;B200;Rubin (VR200);MI250X;MI300X;MI355X;TPU v4;Biren BR100,0.19079,1.2102,0.048853,0.023314,0.073999,"ops per transistor (design and formats; AMD's counts include IO dies), without the re-released same silicon (H200, B300, MI325X): the rate china_rate.py reads"
+per_btr_all,ops_per_btr,,16,T4;A100;A10;H100 SXM;H200;L40S;L4;B200;B300;Rubin (VR200);MI250X;MI300X;MI325X;MI355X;TPU v4;Biren BR100,0.18208,1.1997,0.046571,0.029739,0.069675,the same with the re-released same silicon kept (for comparison)
+per_btr_nvidia,ops_per_btr,,10,T4;A100;A10;H100 SXM;H200;L40S;L4;B200;B300;Rubin (VR200),0.1771,1.1938,0.04527,0.023524,0.075725,"NVIDIA only, T4 to Rubin"
+density,density_mtr_mm2,,8,T4;A100;A10;H100 SXM;L40S;L4;MI250X;Biren BR100,0.30187,1.3524,0.078387,0.045602,0.14074,realised transistors per mm2 (the node and the layout)
+huawei_pkg,ops8_tops,,6,Ascend 910;Ascend 910B;Ascend 910C;Ascend 950PR;Ascend 960;Ascend 970,0.20711,1.2301,0.053141,0.034969,0.079852,Huawei 910 (2019) to 970 (2028 roadmap)
+huawei_per_mm2,ops_per_mm2,,4,Ascend 910;Ascend 910B;Ascend 950PR;Ascend 970,0.030916,1.0314,0.0077589,0.0029097,0.019933,"Huawei per mm2, 910 / 910B / 950 / 970 (nodes: TSMC N7+, SMIC N+2, N+3)"
+huawei_same_node,ops_per_mm2,,2,Ascend 910B;Ascend 950PR,0.024448,1.0247,0.0061307,0.0061307,0.0061307,Huawei at SMIC N+2: 910B (2023) to 950 (2026)
+huawei_roadmap_pkg,ops8_tops,,3,Ascend 950PR;Ascend 960;Ascend 970,0.49191,1.6354,0.13086,0.10409,0.18921,"Huawei roadmap per package, 950 (2026Q1) to 970 (2028Q4)"
+huawei_roadmap_per_mm2,ops_per_mm2,,2,Ascend 950PR;Ascend 970,0.078948,1.0821,0.019933,0.019933,0.019933,"Huawei roadmap per mm2, 950 (N+2) to 970 (N+3): design and one node step"

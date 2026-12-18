@@ -20,7 +20,7 @@ DATA_EXT = REPO / "data_ext"
 
 
 def _root(env: str, legacy: str, local: Path) -> Path:
-    """The environment variable if set, else the folder inside the checkout (release 1.0.0: the maintainer's legacy folders in
+    """The environment variable if set, else the folder inside the checkout (release: the maintainer's legacy folders in
     the home directory are no longer consulted, so a clone never reads data from outside itself unless told to)."""
     v = os.environ.get(env)
     if v:

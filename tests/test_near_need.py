@@ -74,6 +74,12 @@ def test_config_and_records():
         "west_reroute": "instant",
         "cut_start_floor": "none",
         "lag_rule": "lagfix02",
+        "smuggled_anchor": "fab",  # D-PILZ-MERGE-SMUGGLING-01/-02: the chain steps carry the smuggled stream before the flip
+        "smuggled_response": "share",  # D-PILZ-MERGE-SMUGGLING-03: and its response before the one-for-one bound
+        "stock_def": "fu",  # D-PILZ-MERGE-INTEG-06: and the other PILZ flips' rules before
+        "licensed_hk_stock": "off",
+        "rented_us_migration": "none",
+        "us_stock_mirror": "off",
         "near_need": "pool",
     }
     assert yaml.safe_load(open("configs/phase8b_changes.yaml"))["changes"]["R2 near need"] == []

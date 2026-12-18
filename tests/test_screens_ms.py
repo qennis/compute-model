@@ -19,6 +19,8 @@ from pipeline.validation import voi as VOI
 D = "retal.TC.depth"
 TIED = {D + ".metals", D + ".ree", D + ".cells"}  # .cells: its own group under model.tc_cells own (hill-climb MT; default)
 S4_TIED = {"west.named_share.narrow"}  # retaliation build S4: at west.named_share's quantile under every setting
+# D-PILZ-MERGE-MIRROR-01: the US large-cluster share rows at the 2026 row's quantile (read here: stock_fu_t2k, us_stock_mirror on)
+MIRROR_TIED = {f"west_core.us_fu_share.T2k.{y}" for y in (2024, 2025, 2027, 2028, 2029, 2030)}
 # D-RS-BF-01 item 4: under model.stock0_draw comonotone (the default) the starting-stock rows are drawn at conv.N_Z0_quarters' quantile
 STOCK0_TIED = {
     "conv.fu.N_Z0_quarters.T1k",
@@ -32,6 +34,8 @@ STOCK0_TIED = {
 @pytest.fixture(scope="module")
 def setup():
     cfg = yaml.safe_load(open("configs/toy.yaml"))
+    # D-PILZ-MERGE-ALLCOMPUTE-01: the screens' expected sets were written on the frontier-usable default (variant stock_fu_t2k now)
+    cfg = dict(cfg, model=dict(cfg["model"], **cfg["variants"]["stock_fu_t2k"]))
     table = apply_overrides(load_params(cfg["params_dir"]), cfg.get("overrides"))
     return table, cfg, make_grid(cfg["horizon"])
 
@@ -40,7 +44,7 @@ def test_screened_on_the_current_config(setup):
     table, cfg, _ = setup
     r = ranged(table)
     s = screened(cfg, r)
-    assert {k for k, v in s.items() if v.startswith("tied to ")} == TIED | S4_TIED | STOCK0_TIED and s[D + ".ree"] == "tied to " + D
+    assert {k for k, v in s.items() if v.startswith("tied to ")} == TIED | S4_TIED | STOCK0_TIED | MIRROR_TIED and s[D + ".ree"] == "tied to " + D
     assert s["etch.M0_rel"] == "unread under model.import_rate: own"
     assert s["west.nd_magnet.china_share"] == "unread under model.nd_magnet_share: split"
     assert {"hbm_thin.wheel_blade.cover_scale", "ally.leakage.decay_q"} <= set(s) and D not in s
@@ -104,7 +108,7 @@ def test_phase2_morris_drops_unread_and_tied_rows(setup, monkeypatch):
     assert dict(zip(listed.param, listed.screened_out)) == s and listed.mu_star.isna().all()
     names, X = seen[0]
     assert (
-        not set(names[: len(r) - len(s)]) & set(s) and set(names[len(r) - len(s) :]) == TIED | S4_TIED | STOCK0_TIED
+        not set(names[: len(r) - len(s)]) & set(s) and set(names[len(r) - len(s) :]) == TIED | S4_TIED | STOCK0_TIED | MIRROR_TIED
     )  # S4: the narrow named share; D-RS-BF-01
     # the outcome is the tied row alone: its whole effect lands on the anchor, as the model draws them
     top = f[f.output == f.output.iloc[0]].sort_values("mu_star", ascending=False)

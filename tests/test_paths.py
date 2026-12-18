@@ -1,4 +1,4 @@
-"""pipeline.paths (D-RS-RELCLEAN-02; release 1.0.0): each external root is the environment variable if set, else a folder in the
+"""pipeline.paths (D-RS-RELCLEAN-02; the release): each external root is the environment variable if set, else a folder in the
 checkout (data/ for the data root, which the release ships); the maintainer's legacy home folders are not consulted. grid.build's
 preflight names every missing input with the command that makes it."""
 
@@ -29,7 +29,7 @@ def test_resolution_order(tmp_path, monkeypatch, fn, env, legacy, local):
     monkeypatch.delenv(env, raising=False)
     assert fn() == local  # nothing set: inside the checkout
     (home / legacy).mkdir()
-    assert fn() == local  # release 1.0.0: a legacy home folder is not read
+    assert fn() == local  # release: a legacy home folder is not read
     monkeypatch.setenv(env, str(tmp_path / "elsewhere"))
     assert fn() == tmp_path / "elsewhere"
 
@@ -65,7 +65,7 @@ def test_grid_preflight(monkeypatch, tmp_path):
 
 
 def test_grid_inputs_are_the_shipped_data():
-    """With nothing set, grid.build reads its external inputs from the shipped data/ folder (release 1.0.0)."""
+    """With nothing set, grid.build reads its external inputs from the shipped data/ folder (the release)."""
     import os
 
     import grid.build as gb

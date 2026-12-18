@@ -1,0 +1,12 @@
+row,factor,old_p05,old_p50,old_p95,old_ratio_cts_over_ours,old_log_share_of_gap,new_p05,new_p50,new_p95,new_ratio_cts_over_ours,new_log_share_of_gap,cts_value,n_draws,code_sha
+total,TOTAL: domestic AI-chip output during 2030 (M H100e),3.743,8.3374,18.9445,5.7577,,3.8851,7.9591,15.7152,6.0313,,48.004,10000,469bf371
+1,Level: output during 2027 (M H100e),1.1813,1.8174,2.6135,1.5291,0.243,1.1684,1.8063,2.5932,1.5385,0.24,2.779,10000,469bf371
+2,Growth 2027 to 2028 (x),1.3846,1.7184,2.1283,0.8467,-0.095,1.4003,1.6996,2.0648,0.8561,-0.086,1.455,10000,469bf371
+3,"Advanced-logic wafer capacity (W_L), growth 2028 to 2030 (x)",1.2104,1.3075,1.428,1.2199,0.114,1.2104,1.3075,1.428,1.2199,0.111,1.595,10000,469bf371
+4,"Compute per wafer start for AI, growth 2028 to 2030 (x)",1.3377,2.0297,3.1992,3.5375,0.722,1.4213,1.9684,2.7148,3.6476,0.72,7.18,10000,469bf371
+4a,  of which (i) AI share of wafers (x),nan,nan,nan,nan,,1.0039,1.3419,1.771,1.1797,0.092,1.583,10000,469bf371
+4b,  of which (ii) die yield (x),nan,nan,nan,nan,,1.0484,1.1912,1.3397,1.2122,0.107,1.444,10000,469bf371
+4c,  of which (iii) packaging yield (x),nan,nan,nan,nan,,1.0128,1.0532,1.0936,1.0986,0.052,1.157,10000,469bf371
+4d,  of which (iv) compute per mm2 / per chip (x),nan,nan,nan,nan,,0.9745,1.1801,1.4241,2.2998,0.463,2.714,10000,469bf371
+5,"HBM / memory gate and the rest, change 2028 to 2030 (x)",0.9255,0.9997,1.1266,1.0003,0.0,0.9082,0.999,1.1254,1.001,0.001,1.0,10000,469bf371
+note,old = conv.chip_growth_q lumped (the model today); new = model.chip_gain_form factors (D-PILZ-WAFER-02); rows 1-5 multiply to the total up to the median-of-products residual; CTS values from cts_pack_2026-12-09 GAP_WHY.csv (B300e x 2.52653 H100e); 4a-4d are CTS-side only for the old row (ours not separate),,,,,,,,,,,,10000,469bf371

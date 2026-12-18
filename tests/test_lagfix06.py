@@ -182,7 +182,9 @@ def test_the_config_names_the_rule_and_the_pins_restore_the_one_before():
     c = pins.apply_cfg(cfg, "pre_lagfix06")
     # D-RS-A5COMBO-01: pre_lagfix06 is the _cov239c state, before LAGFIX-06 and the cut-start floor: those two keys and nothing else
     assert c["model"]["cut_start_floor"] == "none"
-    two = ("lag_rule", "cut_start_floor")
+    two = ("lag_rule", "cut_start_floor", *pins.PILZ_BEFORE)  # D-PILZ-MERGE-SMUGGLING-01, -03, -INTEG-06: the PILZ flips came after both states
+    assert c["model"]["smuggled_anchor"] == "fab" and c["model"]["smuggled_response"] == "share"
+    assert all(c["model"][k] == v for k, v in pins.PILZ_BEFORE.items())
     assert {k: v for k, v in c["model"].items() if k not in two} == {k: v for k, v in cfg["model"].items() if k not in two}
 
 

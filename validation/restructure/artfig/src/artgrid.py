@@ -28,12 +28,16 @@ _sys.path.append(str(REPO))  # the repo root, for pipeline.paths
 from pipeline.paths import data_dir  # noqa: E402
 
 INTEG = Path(_os.environ["MATCH_ARTFIG_INTEG"]) if _os.environ.get("MATCH_ARTFIG_INTEG") else REPO  # the release tree (D-RS-RELCLEAN-03)
-GRID_CSV = Path(_os.environ["MATCH_GRID_CSV"]) if _os.environ.get("MATCH_GRID_CSV") else REPO / "grid/GRID.csv"  # the final GRID (make setup)
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
+import packenv  # noqa: E402  (the one place for the run identity: MATCH_BUILD, MATCH_GRID_RUN, MATCH_QEXPORT, MATCH_GRID_CSV)
+import stockdef  # noqa: E402  (the headline stock definition's wording)
 
-BUILD = _os.environ.get("MATCH_BUILD", "bb59b233")  # the model build; MATCH_BUILD overrides it (one switch, shared with build_pack.py)
-RUN = f"grid-20261209-{BUILD}"
-QX = Path(_os.environ["MATCH_QEXPORT"]) if _os.environ.get("MATCH_QEXPORT") else data_dir() / f"qexport/{RUN}"  # tools/reproduce.sh sets it
-QXR = data_dir() / f"qexport/{RUN}-realloc"  # from build cc616859 on, the realloc states are in QX (load() looks there first)
+GRID_CSV = packenv.GRID_CSV  # the final GRID (MATCH_GRID_CSV overrides)
+
+BUILD = packenv.BUILD  # the model build; MATCH_BUILD overrides it (one switch, shared with build_pack.py)
+RUN = packenv.GRID_RUN  # default grid-20261209-<BUILD>; MATCH_GRID_RUN overrides
+QX = packenv.QEXPORT  # MATCH_QEXPORT overrides (tools/reproduce.sh sets it)
+QXR = Path(f"{QX}-realloc")  # from build cc616859 on, the realloc states are in QX (load() looks there first)
 if not QXR.exists():
     QXR = QX
 SEEDS = (1, 2, 3, 4, 5)
@@ -71,6 +75,15 @@ def load(combo: str, keys=None) -> dict:
     zs = [np.load(root / combo / f"s{s}.npz") for s in SEEDS]
     ks = keys or zs[0].files
     return {k: np.concatenate([z[k] for z in zs]) for k in ks}
+
+
+def us_key(combo: str, key: str) -> str:
+    """D-PILZ-MERGE-MIRROR-01 (model.us_stock_mirror): the US comparison series of an export key us_installed_<x>: its mirrored twin
+    us_installed_mirror_<x> (the US on China's stock definition) when the export holds it, else the key itself (an export made with
+    the flag off: the all-chips US, the published basis)."""
+    root = QX if (QX / combo).exists() else QXR
+    twin = key.replace("us_installed_", "us_installed_mirror_", 1)
+    return twin if twin in np.load(root / combo / f"s{SEEDS[0]}.npz").files else key
 
 
 def manifest(realloc=False):

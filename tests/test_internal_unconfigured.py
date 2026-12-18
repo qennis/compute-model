@@ -74,6 +74,6 @@ def test_configured_but_missing_still_fails_closed(unconfigured, monkeypatch):
 def test_local_config_file_is_read(unconfigured, monkeypatch):
     priv = unconfigured / "match_private"
     priv.mkdir()
-    monkeypatch.setenv("MATCH_PRIVATE_DIR", str(priv))  # release 1.0.0: the private root is set, not found in the home folder
+    monkeypatch.setenv("MATCH_PRIVATE_DIR", str(priv))  # release: the private root is set, not found in the home folder
     (priv / "match_local.cfg").write_text(f"# comment\n{V.IDENTITY_ENV}={unconfigured / 'list.txt'}\n")
     assert V.setting(V.IDENTITY_ENV) == str(unconfigured / "list.txt") and V.configured()

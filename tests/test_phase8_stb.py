@@ -82,6 +82,8 @@ HBM = ("hbm_tsv", "hbm_depo", "hbm_bond", "hbm_thin", "hbm_metro")
 @pytest.fixture(scope="module")
 def setup():
     cfg = yaml.safe_load(open(ROOT / "configs/toy.yaml"))
+    # D-PILZ-MERGE-ALLCOMPUTE-01: block STB's in-China rows are tested on the frontier-usable stock (the default before; stock_fu_t2k)
+    cfg = dict(cfg, model=dict(cfg["model"], **cfg["variants"]["stock_fu_t2k"]))
     return cfg, load_params(ROOT / cfg["params_dir"]), make_grid(cfg["horizon"])
 
 

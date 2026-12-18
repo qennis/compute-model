@@ -5,7 +5,7 @@ seeds 1-5 x 2,000 draws, old = west_core.sales.2022-2027 set back to 42e3ce37's 
 table. It skips bseries.series (the delay rows), which the levels don't use. Writes nothing in the worktree.
 
 usage (from the worktree root, with PYTHONPATH set to it):
-    python ~/match_release/work/figsg/src/eundo_p10p90.py OUTDIR
+    python <repo>/validation/restructure/figsg/src/eundo_p10p90.py OUTDIR
 writes OUTDIR/EUNDO_LEVELS_P10P90.csv (old_/new_ p05 p10 p50 p90 p95 mean per region x quantity x unit, plus a check
 against the frozen EUNDO_EFFECT.csv's old_p05/p50/p95) and OUTDIR/eundo_levels_draws.npz (per-draw arrays)."""
 

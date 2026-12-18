@@ -1,0 +1,103 @@
+{
+ "head": "11ebc515",
+ "n": 2000,
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "defs": {
+  "headline": {
+   "stock_def": "all",
+   "fu_threshold": "T2k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "row",
+   "us_stock_mirror": "on"
+  },
+  "stock_fu_t2k": {
+   "stock_def": "fu",
+   "fu_threshold": "T2k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "row",
+   "us_stock_mirror": "on"
+  },
+  "fu_1k": {
+   "stock_def": "fu",
+   "fu_threshold": "T1k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "row",
+   "us_stock_mirror": "on"
+  },
+  "fu_10k": {
+   "stock_def": "fu",
+   "fu_threshold": "T10k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "row",
+   "us_stock_mirror": "on"
+  },
+  "stock_pen_s1": {
+   "stock_def": "fu_pen",
+   "fu_threshold": "T2k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "s1",
+   "us_stock_mirror": "on"
+  },
+  "stock_pen_s2": {
+   "stock_def": "fu_pen",
+   "fu_threshold": "T2k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "s2",
+   "us_stock_mirror": "on"
+  },
+  "stock_pen_s3": {
+   "stock_def": "fu_pen",
+   "fu_threshold": "T2k",
+   "stock_scope": "with_offshore",
+   "small_cluster_d": "s3",
+   "us_stock_mirror": "on"
+  },
+  "stock_in_china": {
+   "stock_def": "all",
+   "fu_threshold": "T2k",
+   "stock_scope": "in_china",
+   "small_cluster_d": "row",
+   "us_stock_mirror": "on"
+  }
+ },
+ "entry": "ndaa_fy27_final",
+ "qexport": "~/match_data/qexport/grid-20261218-4b99f683",
+ "checks": {
+  "s1": {
+   "nnc": 0.0,
+   "pkg": 0.0,
+   "factor_minus_1": 0.0
+  },
+  "s2": {
+   "nnc": 0.0,
+   "pkg": 0.0,
+   "factor_minus_1": 0.0
+  },
+  "s3": {
+   "nnc": 0.0,
+   "pkg": 0.0,
+   "factor_minus_1": 0.0
+  },
+  "s4": {
+   "nnc": 0.0,
+   "pkg": 0.0,
+   "factor_minus_1": 0.0
+  },
+  "s5": {
+   "nnc": 0.0,
+   "pkg": 0.0,
+   "factor_minus_1": 0.0
+  }
+ },
+ "no_mirror": {
+  "fu_1k": "model.us_stock_mirror on: no US large-cluster rows at fu_threshold 'T1k' (T2k only)",
+  "fu_10k": "model.us_stock_mirror on: no US large-cluster rows at fu_threshold 'T10k' (T2k only)"
+ },
+ "seconds": 130
+}

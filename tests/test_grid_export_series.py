@@ -116,7 +116,7 @@ def test_set_model_is_off_by_default_and_export_only(monkeypatch):
 
 def test_added_q_by_source_sums_to_total(tiny):
     _p, _f, out, m, _l = tiny
-    assert m["china_sources"]["domestic_production_keys"] == ["domestic"] and m["china_sources"]["stock_def"] == "fu"
+    assert m["china_sources"]["domestic_production_keys"] == ["domestic"] and m["china_sources"]["stock_def"] == "all"  # D-PILZ-MERGE-ALLCOMPUTE-01
     with np.load(out / HEAD / "s1.npz") as z:
         for lev in ("baseline", "shocked"):
             parts = [z[f"china_added_q_{src}_{lev}"] for src in b.SRC]

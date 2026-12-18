@@ -69,6 +69,12 @@ def test_flag_variant_sets_chain_rows_and_unread():
         "west_reroute": "instant",
         "cut_start_floor": "none",
         "lag_rule": "lagfix02",
+        "smuggled_anchor": "fab",  # D-PILZ-MERGE-SMUGGLING-01/-02: the chain steps carry the smuggled stream before the flip
+        "smuggled_response": "share",  # D-PILZ-MERGE-SMUGGLING-03: and its response before the one-for-one bound
+        "stock_def": "fu",  # D-PILZ-MERGE-INTEG-06: and the other PILZ flips' rules before
+        "licensed_hk_stock": "off",
+        "rented_us_migration": "none",
+        "us_stock_mirror": "off",
         "rf_ramp": "endpoints",
         "response_cap": "step",
         "hbm_beta": "logic",
@@ -86,6 +92,12 @@ def test_flag_variant_sets_chain_rows_and_unread():
         "west_reroute": "instant",
         "cut_start_floor": "none",
         "lag_rule": "lagfix02",
+        "smuggled_anchor": "fab",  # D-PILZ-MERGE-SMUGGLING-01/-02: the chain steps carry the smuggled stream before the flip
+        "smuggled_response": "share",  # D-PILZ-MERGE-SMUGGLING-03: and its response before the one-for-one bound
+        "stock_def": "fu",  # D-PILZ-MERGE-INTEG-06: and the other PILZ flips' rules before
+        "licensed_hk_stock": "off",
+        "rented_us_migration": "none",
+        "us_stock_mirror": "off",
         "hbm_import_pace": "flat",
         "rf_ramp": "endpoints",
         "response_cap": "step",

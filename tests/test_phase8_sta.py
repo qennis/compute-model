@@ -281,7 +281,8 @@ def test_the_cap_rise_row_is_a_grade_d_judgement(default):
 
 def test_the_all_chips_series_leaves_the_frontier_usable_series_unchanged(default, draws):
     cfg, _, grid = default
-    c6 = dict(cfg, phase2=cfg["phase6"])
+    # D-PILZ-MERGE-ALLCOMPUTE-01: all chips is the default; the series beside the FU stock is read under the named variant stock_fu_t2k
+    c6 = dict(variant_cfg(cfg, "stock_fu_t2k"), phase2=cfg["phase6"])
     pairs = [("M", "TC"), ("M-full", "TC"), ("M-fold", "TCf"), ("M-noJP", "R0")]
     for p in draws[:2]:
         on, _ = phase2.series(p, c6, grid, pairs, stock_all=True)
@@ -303,7 +304,8 @@ def test_the_all_chips_series_leaves_the_frontier_usable_series_unchanged(defaul
 
 def test_which_texts_get_the_all_chips_series(default):
     cfg, _, _ = default
-    c6 = dict(cfg, phase2=cfg["phase6"])
+    assert phase2.stock_all_names(dict(cfg, phase2=cfg["phase6"]), [("M", "TC")]) == set()  # the default (all) counts every chip already
+    c6 = dict(variant_cfg(cfg, "stock_fu_t2k"), phase2=cfg["phase6"])  # D-PILZ-MERGE-ALLCOMPUTE-01: the FU stock is a named variant
     pairs = [("M", "TC"), ("M-noJP", "R0")]
     head = {a for a, _ in (tuple(x) for x in cfg["phase6"]["report"]["headline"])}
     # phase 8b: and the headline's texts under each certification scenario (phase6.cert_report)

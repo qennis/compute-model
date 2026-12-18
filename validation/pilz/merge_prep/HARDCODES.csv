@@ -1,0 +1,91 @@
+file,line,old_literal,now_reads,default
+validation/restructure/artfig/src/build_pack.py,29,"BUILD_X = os.environ.get(""MATCH_BUILD"", ""bb59b233"")",packenv.BUILD (MATCH_BUILD),bb59b233
+validation/restructure/artfig/src/build_pack.py,34,"GRID_COMMIT = ""57576bbe""",packenv.GRID_COMMIT (MATCH_GRID_COMMIT),57576bbe (for bb59b233; none for another build)
+validation/restructure/artfig/src/build_pack.py,35,"DATED = ""Estimates as of 9 Dec 2026 ({w}; FY27 NDAA final text of 8 Dec 2026).""",packenv.ESTIMATES_AS_OF (MATCH_PACK_DATE) + packenv.NDAA_TEXT (MATCH_NDAA_TEXT),Estimates as of 9 Dec 2026 / FY27 NDAA final text of 8 Dec 2026
+validation/restructure/artfig/src/build_pack.py,42,"""Sourced data as of 9 Dec 2026; no model estimate.""",packenv.PACK_DATE (MATCH_PACK_DATE),9 Dec 2026
+validation/restructure/artfig/src/build_pack.py,45,"f""model code {b} (grid outputs committed at {GRID_COMMIT})""",packenv.build_words(b) (commit only for the registered build; was 57576bbe for any build),model code bb59b233 (grid outputs committed at 57576bbe)
+validation/restructure/artfig/src/build_pack.py,30,"""98a6372d"" (A11/A12/A21 build, 3 captions + dated())",LEFT as a named constant RETAL_BUILD: the retaliation dollar runs have no grid dependency (section 2a),98a6372d
+validation/restructure/artfig/src/build_pack.py,349,"GRUN = f""Run grid-20261209-{BUILD_X} (...; per-run export ~/match_data/qexport/grid-20261209-{BUILD_X}).""","packenv.GRID_RUN (MATCH_GRID_RUN / MATCH_GRID_DATE / MATCH_BUILD) + packenv.QEXPORT (MATCH_QEXPORT, home shown as ~)",grid-20261209-bb59b233; ~/match_data/qexport/grid-20261209-bb59b233
+validation/restructure/artfig/src/build_pack.py,146,"footnote A3.2 '(24-25% of model runs each, run grid-20261209-bb59b233)'",packenv.GRID_RUN (the 24-25% figure itself is typed text),grid-20261209-bb59b233
+validation/restructure/artfig/src/build_pack.py,234,footnote A17.1 'model code {BUILD_X} (grid outputs committed at {GRID_COMMIT})',packenv.build_words() (the settings values 1.3 quarters etc. stay typed text),model code bb59b233 (grid outputs committed at 57576bbe)
+validation/restructure/artfig/src/build_pack.py,242,footnote A17.3 'model code ... merged into the figure branch as fddc657e; ... tree_dirty true ...',verbatim when BUILD == bb59b233 (9 Dec provenance note); else 'Model-size counts from <packenv.build_words()>: ...',old text
+validation/restructure/artfig/src/build_pack.py,251,"footnote A17.4 'Reproducibility, as of 9 Dec 2026 (what is true now ...)'","LEFT: a dated statement of the 9 Dec state (release not cut, Linux failure); rewrite by hand for a new pack",9 Dec 2026
+validation/restructure/artfig/src/build_pack.py,428,"footnote A18.1 'run grid-20261209-bb59b233 (per-run export), re-rendered 9 Dec (A5)'",packenv.GRID_RUN; 're-rendered 9 Dec (A5)' LEFT (history of the A5 re-render; A18 is NOT USED),grid-20261209-bb59b233
+validation/restructure/artfig/src/build_pack.py,343,GBASIS 'China alone; frontier-usable installed AI compute; ...',stockdef: fu -> HEADLINE_SHORT + ' installed AI compute' (old text); all -> HEADLINE_LABEL,frontier-usable installed AI compute (9 Dec export manifest stock_def fu)
+validation/restructure/artfig/src/build_pack.py,377,"A13 caption '(the US and allies, frontier-usable)'",{stock} = stockdef.HEADLINE_SHORT (format key in caption()),frontier-usable
+validation/restructure/artfig/src/build_pack.py,386,"A15 caption 'China alone vs the US alone, frontier-usable.'",{stock} = stockdef.HEADLINE_SHORT,frontier-usable
+validation/restructure/artfig/src/build_pack.py,446,captions.txt written without a tail,packenv.with_tail() on every build_pack caption (MATCH_CAPTION_TAIL); merge_side_files applies it to side caption blocks too,empty tail (old text)
+validation/restructure/artfig/src/build_pack.py,114,"'captured 9 Dec 2026' (A3/A22 captions and footnotes), 'downloaded 8 Oct 2026', GACC probe '(9 Dec 2026)', ~/match_data/captures_2026-12-09_artfig",LEFT: facts about captures,-
+validation/restructure/artfig/src/build_pack.py,363,"typed numbers in CAPTIONS / FOOTNOTES (A8 1.8 / 8.4 months, A15 34x / 45x, A13 '>99%', A3.2 '24-25%', A11/A12/A21 dollars, A17 1,397 of 1,699)","LEFT: typed text, not ids; grid-figure numbers will be stale on a new grid and must be re-typed from ARTICLE_NUMBERS",-
+validation/restructure/artfig/src/artstyle.py,34,"NDAA_TEXT = ""FY27 NDAA final text of 8 Dec 2026""",packenv.NDAA_TEXT (MATCH_NDAA_TEXT),FY27 NDAA final text of 8 Dec 2026
+validation/restructure/artfig/src/artstyle.py,36,"GRID_COMMIT = {""bb59b233"": ""57576bbe""}",packenv: {OLD_BUILD: OLD_GRID_COMMIT} + {BUILD: GRID_COMMIT} when known,"{""bb59b233"": ""57576bbe""}"
+validation/restructure/artfig/src/artstyle.py,43,"f""Estimates as of 9 Dec 2026 ({w}; {NDAA_TEXT}).""","packenv.dated(build) (MATCH_PACK_DATE, build_words)",Estimates as of 9 Dec 2026 (model code bb59b233 (grid outputs committed at 57576bbe); FY27 NDAA final text of 8 Dec 2026).
+validation/restructure/artfig/src/merge_text.py,42,captions re-formatted inline (no tail),build_pack.caption() (tail via packenv.with_tail),empty tail
+validation/restructure/artfig/src/merge_text.py,46,side-file caption blocks verbatim,packenv.with_tail() on every side block (idempotent); asserts the tail ends every block exactly once when set,empty tail = verbatim
+validation/restructure/artfig/src/grid_levels.py,115,"A1 subtitle 'Installed AI compute; China alone, frontier-usable'",stockdef.HEADLINE_SHORT,frontier-usable
+validation/restructure/artfig/src/grid_levels.py,171,"A1 y axis 'Installed AI compute, million H100e'",fu: old label; all: stockdef.HEADLINE_UNIT (capitalised) - the axis states the definition,"Installed AI compute, million H100e"
+validation/restructure/artfig/src/grid_levels.py,182,"ARTICLE_NUMBERS quantity 'China's installed AI compute, end-<y>, <k> (China alone, frontier-usable)'",stockdef.HEADLINE_SHORT,frontier-usable
+validation/restructure/artfig/src/grid_levels.py,307,"A26 subtitle 'China alone, frontier-usable.'",stockdef.HEADLINE_SHORT,frontier-usable
+validation/restructure/artfig/src/grid_levels.py,334,"A26 y axis 'Million H100-equivalents, log scale'","fu: old label; all: stockdef.HEADLINE_UNIT + ', log scale'","Million H100-equivalents, log scale"
+validation/restructure/artfig/src/grid_levels.py,3,"module docstring 'frontier-usable stock, stock_def fu' and run grid-20261209-1857fdc1",LEFT: history docstring,-
+validation/restructure/artfig/src/grid_figs.py,40,BASIS = 'China alone; frontier-usable installed AI compute; months behind ...' (A2/A8/A14 data-csv delay_basis and quantity text),stockdef: fu -> old text; all -> HEADLINE_LABEL,frontier-usable installed AI compute
+validation/restructure/artfig/src/grid_figs.py,172,A2 legacy subtitle 'China alone; frontier-usable.',stockdef.HEADLINE_SHORT,frontier-usable
+validation/restructure/artfig/src/grid_figs.py,542,A14 legacy subtitle 'China alone; frontier-usable.',stockdef.HEADLINE_SHORT,frontier-usable
+validation/restructure/artfig/src/grid_figs.py,574,A25 legacy subtitle 'China alone; frontier-usable.',stockdef.HEADLINE_SHORT,frontier-usable
+validation/restructure/artfig/src/grid_figs.py,693,A15 subtitle 'China alone vs the US alone; frontier-usable;',stockdef.HEADLINE_SHORT,frontier-usable
+validation/restructure/artfig/src/grid_figs.py,733,"lead_years_* quantity '(China alone vs US alone, frontier-usable; ...'",stockdef.HEADLINE_SHORT,frontier-usable
+validation/restructure/artfig/src/grid_figs.py,782,domestic_share_adds_* quantity 'additions to its frontier-usable stock',fu: 'frontier-usable stock'; all: 'installed AI chips (all cluster sizes)',frontier-usable stock
+validation/restructure/artfig/src/grid_figs.py,7,"module docstring (frontier-usable, run grid-20261209-1857fdc1)",LEFT: history docstring,-
+validation/restructure/artfig/src/fill_a2.py,9,"X = ""~/match_data/qexport/grid-20261209-cc616859""",LEFT: hand-typed FILL_A2_figs rows computed on that export (values and the source path belong together; superseded by rgnum/build_fill_a2.py); also O writes straight into article_pack_2026-12-09,cc616859
+validation/restructure/artfig/src/fill_a2.py,78,unit 'share of China's end-2026 frontier-usable compute',LEFT: the denominator of a hand-typed value computed on the fu export; relabelling it would misstate its basis,frontier-usable
+validation/restructure/artfig/src/a11_a12_truce.py,44,"BUILD = ""98a6372d""","LEFT: retaliation dollar runs, no grid dependency",98a6372d
+validation/restructure/artfig/src/a3_timeline.py,54,run id via artgrid.RUN,already packenv (artgrid),grid-20261209-bb59b233
+validation/restructure/rgnum/src/rgids.py,22,(new) rgnum helper,"rgids.py: model_checkout(), AT, QX, GRID_NOTE (MATCH_GRID_NOTE), RGNUM_OUT (MATCH_RGNUM_OUT), stock_tag(); all from packenv / stockdef",see file
+validation/restructure/rgnum/src/build_article_numbers.py,17,"RID = ""grid-20261209-bb59b233""",packenv.GRID_RUN,grid-20261209-bb59b233
+validation/restructure/rgnum/src/build_article_numbers.py,181,"""build bb59b233"": ""model code bb59b233 (grid outputs committed at 57576bbe)""",kept + added f'build {BUILD}' -> packenv.build_words(),same mapping
+validation/restructure/rgnum/src/build_article_numbers.py,161,"CK / ""checkout fddc657e"" mapping / c7aa4461",LEFT: applies only to the 9 Dec figure-branch rows (run_id containing c7aa4461); a no-op for a new build,-
+validation/restructure/rgnum/src/build_article_numbers.py,75,status 'changed vs _pre_a5',LEFT: status label of OLD_CSV comparison (OLD_CSV is argv),-
+validation/restructure/rgnum/src/build_fill_a2.py,27,'model code bb59b233 (checkout 57576bbe)' (3 places),rgids.model_checkout() (packenv BUILD + GRID_COMMIT),model code bb59b233 (checkout 57576bbe)
+validation/restructure/rgnum/src/build_fill_a2.py,28,'~/match_data/scratch_gate/suite_combo_a5b.log',env MATCH_SUITE_LOG,~/match_data/scratch_gate/suite_combo_a5b.log
+validation/restructure/rgnum/src/build_fill_a2.py,29,"FIN = ""filled; final grid (cov239 + CUTSTART + LAGFIX-06)""",rgids.GRID_NOTE (MATCH_GRID_NOTE),cov239 + CUTSTART + LAGFIX-06
+validation/restructure/rgnum/src/build_fill_a2.py,34,'at 57576bbe (+1 since 65052c38: h200.hk_stock_m ...)',rgids.AT (GRID_COMMIT or BUILD); the '+1 since 65052c38' note only for the 9 Dec build,57576bbe
+validation/restructure/rgnum/src/build_fill_a2.py,42,'at 57576bbe' (n_params_retal); 'unchanged since 2249cd91' kept,rgids.AT; 'unchanged since 2249cd91' LEFT (true while params_retal/ is untouched: check on a new build),57576bbe
+validation/restructure/rgnum/src/build_fill_a2.py,48,'at 57576bbe' (n_test_functions),rgids.AT,57576bbe
+validation/restructure/rgnum/src/build_fill_a2.py,52,"'confirmation full suite on 57576bbe' (suite text itself = argv SUITE_TEXT, kept)","rgids.AT + MATCH_SUITE_LOG; the no-suite branch keeps the combo-a5 3,205/19 history only for the 9 Dec build",57576bbe
+validation/restructure/rgnum/src/build_fill_a2.py,89,"'~/match_data/rgnum_bb59b233/fill/FILL_RENTAL_keys.csv' and run_id replace('model 57576bbe', ...)","RG_DIR argv (home as ~); replace(f'model {AT}', model_checkout())",~/match_data/rgnum_bb59b233 when RG_DIR is that dir
+validation/restructure/rgnum/src/build_fill_a2.py,94,'~/match_data/artfig2_bb59b233/fill/FILL_REALLOC_keys.csv',REALLOC_DIR argv (home as ~),~/match_data/artfig2_bb59b233/fill
+validation/restructure/rgnum/src/build_fill_a2.py,105,QX = '~/match_data/qexport/grid-20261209-bb59b233'; 'run grid-20261209-bb59b233 ... model code bb59b233 (checkout 57576bbe); ~/match_data/rgnum_bb59b233/fill2/EXPORT_KEYS.csv',"rgids.QX (packenv.QEXPORT, ~), packenv.GRID_RUN, model_checkout(), RG_DIR",old text
+validation/restructure/rgnum/src/build_fill_a2.py,123,'grid-20261209-bb59b233's draws ... model code bb59b233 (checkout 57576bbe) ... ~/match_data/rgnum_bb59b233/fill2/HBM_LOGIC.csv',"packenv.GRID_RUN, model_checkout(), RG_DIR",old text
+validation/restructure/rgnum/src/ndaa_provisions.py,33,"""model code bb59b233 (grid outputs committed at 57576bbe)""",packenv.build_words(),model code bb59b233 (grid outputs committed at 57576bbe)
+validation/restructure/rgnum/src/ndaa_provisions.py,34,"""grid-20261209-bb59b233""",packenv.GRID_RUN,grid-20261209-bb59b233
+validation/restructure/rgnum/src/numbers_add6.py,61,".replace(""model 57576bbe"", ""model code bb59b233 (checkout 57576bbe)"")","replace(f'model {rgids.AT}', rgids.model_checkout())",same
+validation/restructure/rgnum/src/numbers_add6.py,64,"'Estimates as of 9 Dec 2026 (model code bb59b233, grid outputs committed at 57576bbe; run grid-20261209-bb59b233: cov239 + CUTSTART + LAGFIX-06; FY27 NDAA final text of 8 Dec 2026)'","packenv.ESTIMATES_AS_OF, BUILD, GRID_COMMIT, GRID_RUN, NDAA_TEXT; rgids.GRID_NOTE",old text
+validation/restructure/rgnum/src/numbers_add6.py,65,"'China alone, frontier-usable installed compute'",stockdef: fu -> old text; all -> HEADLINE_LABEL,frontier-usable installed compute
+validation/restructure/rgnum/src/changes_a5.py,24,"R = ""final model code bb59b233 (checkout 57576bbe) / grid-20261209-bb59b233 (cov239 + CUTSTART + LAGFIX-06)""","rgids.model_checkout(), packenv.GRID_RUN, rgids.GRID_NOTE",old text
+validation/restructure/rgnum/src/changes_a5.py,84,"row texts (cc616859, _pre_a5, CUTSTART counts 2,484 / 2,542 ...)",LEFT: the A5 change log's typed rows; a new pack needs its own CHANGES file,-
+validation/restructure/rgnum/src/final_numbers_diff.py,34,"PRE = P / ""_pre_a5""",--old-pack DIR / env MATCH_OLD_PACK,PACK_DIR/_pre_a5
+validation/restructure/rgnum/src/final_numbers_diff.py,35,"COV = data_dir() / ""qexport/grid-20261209-7cb3c624""",--old-qexport DIR / env MATCH_OLD_QEXPORT; COVID = its sha8 in the notes,<data_dir>/qexport/grid-20261209-7cb3c624
+validation/restructure/rgnum/src/final_numbers_diff.py,292,"'7cb3c624' context tests, driver labels cov239 / cutstart / lagfix06, 50709811, pre-cov239 sha list",LEFT: the 9 Dec attribution logic; for the new NUMBERS_DIFF.csv the driver attribution must be rewritten (only the old side's paths are settable),-
+validation/restructure/rgnum/src/fill_a3.py,23,'filled; final grid (cov239 + CUTSTART + LAGFIX-06)' (2 places),rgids.GRID_NOTE (MATCH_GRID_NOTE); run id already from EXPORT_DIR argv,cov239 + CUTSTART + LAGFIX-06
+validation/restructure/rgnum/src/a23_a27_states.py,252,unit '... end-2030 (frontier-usable installed)',rgids.stock_tag() (stockdef),frontier-usable installed
+validation/restructure/rgnum/src/addendum6.py,188,unit '... end-2030 (frontier-usable installed)',rgids.stock_tag() (stockdef),frontier-usable installed
+validation/restructure/rgnum/src/addendum6.py,243,unit '... (frontier-usable installed)',rgids.stock_tag() (stockdef),frontier-usable installed
+validation/restructure/rgnum/src/a23_a27_states.py,7,module docstring 'frontier-usable',LEFT: docstring,-
+validation/restructure/rgnum/src/qa3/q3.py,14,"QA3 = data_dir() / ""rgnum_bb59b233"" / ""qa3""",rgids.RGNUM_OUT (MATCH_RGNUM_OUT; default <data_dir>/rgnum_<BUILD>),<data_dir>/rgnum_bb59b233/qa3
+validation/restructure/rgnum/src/qa3/q4.py,15,"QA3 = data_dir() / ""rgnum_bb59b233"" / ""qa3""",rgids.RGNUM_OUT,<data_dir>/rgnum_bb59b233/qa3
+validation/restructure/rgnum/src/qa3/q4.py,24,"data_dir() / ""qexport"" / ""grid-20261209-bb59b233"" (+ message)","packenv.QEXPORT (MATCH_QEXPORT), packenv.GRID_RUN",<data_dir>/qexport/grid-20261209-bb59b233
+validation/restructure/rgnum/src/qa3/q4s.py,16,"QA3 = data_dir() / ""rgnum_bb59b233"" / ""qa3""",rgids.RGNUM_OUT,<data_dir>/rgnum_bb59b233/qa3
+validation/restructure/rgnum/src/qa3/q4fa.py,16,"QA3 = data_dir() / ""rgnum_bb59b233"" / ""qa3""",rgids.RGNUM_OUT,<data_dir>/rgnum_bb59b233/qa3
+validation/restructure/rgnum/src/qa3/q4fa.py,25,"data_dir() / ""qexport"" / ""grid-20261209-bb59b233"" (+ message)","packenv.QEXPORT, packenv.GRID_RUN",<data_dir>/qexport/grid-20261209-bb59b233
+validation/restructure/rgnum/src/qa3/make_q4_decomp.py,20,"RUN / RUNFA: 'model code bb59b233 (checkout 57576bbe) (final: cov239 + CUTSTART + LAGFIX-06)', 'qexport grid-20261209-bb59b233' (x2)","rgids.model_checkout(), GRID_NOTE, packenv.GRID_RUN",old text
+validation/restructure/rgnum/src/qa3/make_q4_decomp.py,53,'grid-20261209-bb59b233' (us_fold row),packenv.GRID_RUN,grid-20261209-bb59b233
+validation/restructure/rgnum/src/qa3/make_q4_decomp.py,142,'qexport grid-20261209-bb59b233 match_ndaa10323_fold_allies',packenv.GRID_RUN,grid-20261209-bb59b233
+validation/restructure/rgnum/src/qa3/update_qa_text.py,51,"every (old, new) pair: bb59b233, 57576bbe, GRID.csv line numbers, all numbers typed","LEFT: one-shot patch of the _pre_a5 QA text to the 9 Dec values; both sides are typed numbers, so ids from packenv would not make it reusable. A new pack needs a new patch (or regenerate MODEL_QA_A3 from q3/q4 outputs)",-
+validation/restructure/rgnum/src/chain.sh,11,WT=$HOME/match_wt/cutstart,env WT,$HOME/match_wt/cutstart
+validation/restructure/rgnum/src/chain.sh,11,OUT=$HOME/match_data/rgnum_bb59b233,"env OUT, else MATCH_RGNUM_OUT, else $HOME/match_data/rgnum_$BUILD",$HOME/match_data/rgnum_bb59b233
+validation/restructure/rgnum/src/chain.sh,12,QX=$HOME/match_data/qexport/grid-20261209-bb59b233,"env QX, else MATCH_QEXPORT, else $HOME/match_data/qexport/${MATCH_GRID_RUN:-grid-${MATCH_GRID_DATE:-20261209}-$BUILD}",$HOME/match_data/qexport/grid-20261209-bb59b233
+validation/restructure/rgnum/src/chain.sh,13,PY=$HOME/MATCH/.venv-uv/bin/python,env PY,$HOME/MATCH/.venv-uv/bin/python
+validation/restructure/rgnum/src/chain.sh,8,(implicit bb59b233),"env BUILD, else MATCH_BUILD; exported as MATCH_BUILD/MATCH_QEXPORT/MATCH_RGNUM_OUT for qa3",bb59b233
+validation/restructure/rgnum/src/chain.sh,10,"--build 57576bbe (addendum6.py, fill_a2.py)","env LABEL, else MATCH_GRID_COMMIT, else 57576bbe for bb59b233, else BUILD",57576bbe
+validation/restructure/rgnum/src/chain.sh,14,$HOME/match_data/memguard.status,env MEMGUARD,$HOME/match_data/memguard.status
+validation/restructure/rgnum/src/numbers_a5_a6_a16.py,51,"build=""d10ec50f"" default",LEFT: argv [build] overrides it (pipeline notes 2c pass $BUILD),d10ec50f

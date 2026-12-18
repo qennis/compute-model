@@ -648,7 +648,7 @@ LABEL_UNLISTED = "source not in testimony_sources.csv and not a listed document 
 
 def read_testimony(path: Path | str | None = None) -> dict[str, dict]:
     """source id -> its register row (testimony as bool). Checked: the columns, one row per source id, testimony true/false, a
-    testimony row's incentive class in CLASSES, interested_party y/n."""
+    testimony row's incentive class in B_CLASSES, interested_party y/n."""
     with open(path or TESTIMONY_TABLE, newline="") as fh:
         rd = csv.DictReader(fh)
         if rd.fieldnames != TESTIMONY_COLUMNS:
@@ -662,8 +662,10 @@ def read_testimony(path: Path | str | None = None) -> dict[str, dict]:
         if r["testimony"] not in ("true", "false") or r["interested_party"] not in ("y", "n") or not r["source_key"].strip():
             raise ValueError(f"testimony_sources.csv: {sid}: testimony true/false, interested_party y/n and a source_key are required")
         t = r["testimony"] == "true"
-        if t and r["incentive_class"] not in CLASSES:
-            raise ValueError(f"testimony_sources.csv: {sid}: a testimony source needs an incentive class in {CLASSES}")
+        # B_CLASSES, the classes the (b) rule pools (b_problems): an analyst's or researcher's statement is testimony of class
+        # "analyst" here as on a news row's quantity basis (D-PILZ-MERGE-NAMING-02); never a (c) expert class
+        if t and r["incentive_class"] not in B_CLASSES:
+            raise ValueError(f"testimony_sources.csv: {sid}: a testimony source needs an incentive class in {B_CLASSES}")
         out[sid] = {**r, "testimony": t}
     return out
 

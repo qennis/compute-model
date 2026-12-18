@@ -80,7 +80,7 @@ def A14(T, m, out):
     title = "Even with allies following, an executive fold barely moves the delay"
     sub = (
         "Months China's AI compute runs behind its no-new-controls path; bands: 5-95% of model runs (ranges only).\n"
-        "Static China (no reallocation). The fold comes with Beijing's fold retaliation."
+        "Static China (no reallocation); China's side only."
     )
     fig, (a, b) = S.frame(title, sub, S.FOOT, n_cols=2, sharey=False, left=0.07, right=0.985, wspace=0.50, width_ratios=[1.45, 1])
     x = xs(g["s10323"])
@@ -135,7 +135,7 @@ def A14(T, m, out):
                 "One way to split the remaining delay (means):\n"
                 f"{S.fmt_months(sp['total'])} months = allied rules still on {S.fmt_months(sp['A'])}\n+ no fold {S.fmt_months(sp['P'])} "
                 f"+ partial US relief {S.fmt_months(sp['R'])}\n"
-                f"+ timing {S.fmt_months(sp['T'])} + allies following {S.fmt_months(sp['E'])}.\nPer-run Shapley split, fold with allies following.",
+                f"+ timing {S.fmt_months(sp['T'])} + allies following {S.fmt_months(sp['E'])}.\nPer-run Shapley split, fold with allies following;\nparts rounded, so they may not add exactly.",
                 dict(color=C.GRAPHITE, fontsize=10.5),
             )
         )

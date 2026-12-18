@@ -35,6 +35,19 @@ QS = (0.05, 0.25, 0.5, 0.75, 0.95)
 TOL = 1e-9
 
 
+def stock_basis(qexport=None) -> str:
+    """The stock words of the delay unit (packid / stockdef): 'frontier-usable installed' under a frontier-usable export (the 9 Dec
+    wording), 'all installed AI chips' under the all-chips definition, read from the export the run is checked against."""
+    import sys  # noqa: PLC0415
+
+    here = str(Path(__file__).resolve().parent)
+    if here not in sys.path:
+        sys.path.append(here)
+    import packid  # noqa: PLC0415
+
+    return packid.stock_words("{short} installed", "{short}", qexport or None)
+
+
 def quant(x, method="linear"):
     """Quantiles (p05..p95) and the count of the non-NaN values."""
     x = np.asarray(x, float)
@@ -120,7 +133,7 @@ def main(argv=None):
         print(f"seed {seed} ({time.time() - t0:.0f} s)", flush=True)
     D2, D47 = pd.concat(A2, ignore_index=True), pd.concat(A47, ignore_index=True)
     run_id = f"artfig2-a2a4a7 seeds 1-5 n {len(D2)} (scripts {head}, model {a.build}, R0, China only)"
-    unit = "months behind China's no-new-controls path (frontier-usable installed)"
+    unit = f"months behind China's no-new-controls path ({stock_basis(a.qexport)})"
     K2 = [
         dict(key=f"delay_{short}_{y}", entry=e, date=f"end-{y}Q4", unit=unit, **quant(D2[f"delay_{short}_{y}"])) for e, short in ENTRIES.items() for y in STEPS
     ]

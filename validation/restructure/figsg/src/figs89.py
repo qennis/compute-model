@@ -16,6 +16,7 @@ usage: figs89.py OUT_DIR [G8] [G9a] [G9b]"""
 from __future__ import annotations
 
 import csv
+import os
 import sys
 from pathlib import Path
 
@@ -23,6 +24,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_cfg  # noqa: E402  (MATCH_GRID_CSV, MATCH_RUN9)
 from figs import C, finish, frame, ptitle  # noqa: E402
 from pipeline.paths import data_dir, worktrees_dir  # noqa: E402
 from matplotlib.ticker import FuncFormatter, LogLocator, NullFormatter  # noqa: E402
@@ -30,9 +32,9 @@ import matplotlib  # noqa: E402
 
 matplotlib.rcParams["text.parse_math"] = False  # dollar signs are text
 
-GRID = Path(__file__).resolve().parents[4] / "grid/GRID.csv"  # d4c87443; rv2_* cells = run a2-rv2-floor002-lfp237-05c8907d14ad
-GRID_F = worktrees_dir() / "freeze_f247787f_b/grid/GRID.csv"  # the earlier frozen grid (old G8 only)
-RUN9 = "a2-rv2-floor002-lfp237-05c8907d14ad"
+GRID = build_cfg.GRID  # MATCH_GRID_CSV, default <repo>/grid/GRID.csv (d4c87443 for the 9 Dec pack)
+GRID_F = worktrees_dir() / "freeze_f247787f_b/grid/GRID.csv"  # the earlier frozen grid (old G8 only; gone since Dec 2026)
+RUN9 = build_cfg.RUN9  # MATCH_RUN9, default a2-rv2-floor002-lfp237-05c8907d14ad (the rv2_* cells' grid part)
 V2 = Path(__file__).resolve().parents[4] / "validation/restructure/a2/V2_FLOOR_002.csv"
 SRC = "ChinaTalk compute model"
 REALLOC = [("none", "none"), ("floor", "floor"), ("mix", "mix"), ("full", "full")]
@@ -60,7 +62,7 @@ def grid():
     return pd.read_csv(GRID, dtype=str, keep_default_na=False)
 
 
-RUNS = data_dir() / "retal_v2_runs/d438/runs_c_z10f_floor002_lfp237"
+RUNS = Path(os.environ.get("MATCH_RUN9_RUNS") or data_dir() / "retal_v2_runs/d438/runs_c_z10f_floor002_lfp237").expanduser()
 PART = Path(__file__).resolve().parents[4] / "grid/parts/a2_west_econ.csv"
 HATCHED = {}  # no hatching on this build
 LFPBLOCK = {"S4_policed": "ann58_hd_lfp", "S2_policed": "ann58_anode_lfp", "S2_tolerated": "ann58_anode_lfp"}
@@ -144,6 +146,9 @@ def log_x(a):
 # ------------------------------------------------------------------------------------------------------------------------ G8 ---
 def G8(out: Path):
     """G8 from the earlier frozen grid (superseded by g8_ndaa.py)."""
+    if not GRID_F.exists():
+        print(f"G8 (old) SKIPPED: the frozen grid {GRID_F} is gone; the pack's G8 is g8_ndaa.py")
+        return None
     g = pd.read_csv(GRID_F, dtype=str, keep_default_na=False)  # superseded by g8_ndaa.py
     r = g[(g.side == "relative") & (g.axis == "months") & (g.line == "delay_installed")]
     H = [("q4", 1), ("q8", 2), ("q12", 3), ("q16", 4)]
@@ -301,7 +306,7 @@ def G9a(out: Path):
                     p50=q[1],
                     p95=q[2],
                     status=stat[(st, tc)],
-                    source=f"GRID.csv (d4c87443) rv2_{st}_{tc} west usd output_va 2027 p05/p50/p95, run {RUN9}",
+                    source=f"GRID.csv ({build_cfg.GRID_TAG}) rv2_{st}_{tc} west usd output_va 2027 p05/p50/p95, run {RUN9}",
                 )
             )
         prov = ""
@@ -353,7 +358,7 @@ def G9a(out: Path):
             p50=o[1],
             p95=o[2],
             status="ok",
-            source=f"GRID.csv (d4c87443) rv2_C0_S1_tolerated_origin_Tc3 west usd output_va 2027, run {RUN9}",
+            source=f"GRID.csv ({build_cfg.GRID_TAG}) rv2_C0_S1_tolerated_origin_Tc3 west usd output_va 2027, run {RUN9}",
         )
     )
     rows.append(
@@ -368,7 +373,7 @@ def G9a(out: Path):
             p50=z,
             p95=0,
             status="ok",
-            source=f"GRID.csv (d4c87443) rv2_C0_S1_tolerated_Tc3 west usd output_va 2027, run {RUN9}",
+            source=f"GRID.csv ({build_cfg.GRID_TAG}) rv2_C0_S1_tolerated_Tc3 west usd output_va 2027, run {RUN9}",
         )
     )
     fig.text(
@@ -417,7 +422,7 @@ def G9b(out: Path):
                     p50=q[1],
                     p95=q[2],
                     status=c.status.iloc[0],
-                    source=f"GRID.csv (d4c87443) rv2_{st}_Tc3 west usd output_va {cc} 2027 (run {c.run_id.iloc[0]})",
+                    source=f"GRID.csv ({build_cfg.GRID_TAG}) rv2_{st}_Tc3 west usd output_va {cc} 2027 (run {c.run_id.iloc[0]})",
                 )
             )
     us, jp, kr = (val[("S4_policed", k)][0][1] for k in ("US", "JP", "KR"))
@@ -490,5 +495,5 @@ if __name__ == "__main__":
     o = Path(sys.argv[1])
     only = sys.argv[2:] or ["G8", "G9a", "G9b"]
     for k in only:
-        globals()[k](o)
-        print("wrote", k)
+        if globals()[k](o) is not None:
+            print("wrote", k)

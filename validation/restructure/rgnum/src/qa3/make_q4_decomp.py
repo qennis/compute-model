@@ -4,7 +4,12 @@ Usage: python make_q4_decomp.py QA3_DIR OUT_CSV"""
 import sys
 import numpy as np
 import pandas as pd
+from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # rgnum/src
+from rgids import GRID_NOTE, GRID_RUN, model_checkout  # noqa: E402  (packenv run identity; defaults = the 9 Dec text)
+
+MC = model_checkout()  # 'model code bb59b233 (checkout 57576bbe)'
 d, out = sys.argv[1], sys.argv[2]
 D = pd.read_csv(f"{d}/q4_draws.csv")
 S = pd.read_csv(f"{d}/q4_shapley.csv")
@@ -13,13 +18,13 @@ q = lambda x: (np.median(x), np.quantile(x, 0.05), np.quantile(x, 0.95), np.mean
 r2 = lambda v: f"{v:.2f}"  # noqa: E731
 rng = lambda a, b: f"{a:.2f}-{b:.2f}"  # noqa: E731
 RUN = (
-    "run qa_a3-q4 seeds 1-5 x 2000 (grid.build.batch_P, = grid's 10,000 draws), model code bb59b233 (checkout 57576bbe) (final: cov239 + CUTSTART + LAGFIX-06), "
-    "match_ndaa10323_fold, realloc_none, R0, China only; fold reproduces qexport grid-20261209-bb59b233 match_ndaa10323_fold+retal_tcf "
+    f"run qa_a3-q4 seeds 1-5 x 2000 (grid.build.batch_P, = grid's 10,000 draws), {MC} (final: {GRID_NOTE}), "
+    f"match_ndaa10323_fold, realloc_none, R0, China only; fold reproduces qexport {GRID_RUN} match_ndaa10323_fold+retal_tcf "
     "delay_china_installed[:,16] to 0.0 on every seed; scripts validation/restructure/rgnum/src/qa3/ (branch restructure/combo-a5)"
 )
 RUNFA = (
-    "run qa_a3-q4fa seeds 1-5 x 2000, model code bb59b233 (checkout 57576bbe), match_ndaa10323_fold_allies, realloc_none, R0, China only; 32 states; "
-    "per-run sum check max abs err {e:.1e}; parity to qexport grid-20261209-bb59b233 fold_allies and fold 0.0"
+    f"run qa_a3-q4fa seeds 1-5 x 2000, {MC}, match_ndaa10323_fold_allies, realloc_none, R0, China only; 32 states; "
+    "per-run sum check max abs err {e:.1e}; parity to qexport " + GRID_RUN + " fold_allies and fold 0.0"
 )
 rows = []
 
@@ -45,7 +50,7 @@ row(
     "us_fold",
     "package - US fold, total (ndaa_fy27_final+retal_tc minus match_ndaa10323_fold+retal_tcf)",
     x,
-    f"per-run difference of qexport delay_china_installed[:,16], grid-20261209-bb59b233, 10,000 runs (mean {x.mean():.2f}); " + RUN,
+    f"per-run difference of qexport delay_china_installed[:,16], {GRID_RUN}, 10,000 runs (mean {x.mean():.2f}); " + RUN,
 )
 x = pkg - s10323
 row(
@@ -134,7 +139,7 @@ row(
     "fold_allies",
     "REMAINING fold_allies delay to explain (registered match_ndaa10323_fold_allies, end-2030)",
     F.fold_allies,
-    "qexport grid-20261209-bb59b233 match_ndaa10323_fold_allies+retal_tcf, reproduced to 0.0; " + RF,
+    f"qexport {GRID_RUN} match_ndaa10323_fold_allies+retal_tcf, reproduced to 0.0; " + RF,
 )
 row("fold_allies", "allied mirror rules stay on (relief_levers US)", F.phi_A, "Shapley over 5 switches; switch = relief_levers dropped; " + RF)
 row(

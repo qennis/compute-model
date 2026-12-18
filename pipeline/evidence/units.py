@@ -100,6 +100,8 @@ PARAM_UNITS: dict[str, tuple[str, str]] = {
     "tools (relative weights)": ("tool", "count (relative weight)"),
     "probability": ("dimensionless", "probability"),
     "share of tools": ("dimensionless", "share"),
+    "share of compute": ("dimensionless", "share"),  # conv.scv.infer_share (D-PILZ-MERGE-ALLCOMPUTE-01)
+    "accelerators": ("chip", "count"),  # conv.scv.n_run, conv.scv.n_island (D-PILZ-MERGE-ALLCOMPUTE-01)
     "share of tier drift removed": ("dimensionless", "share"),  # svc.scanner_q1.reach_* (D-RS-FADE-06)
     "share of scanner hours": ("dimensionless", "share"),  # svc.scanner_q1.repair_down (D-RS-FADE-06)
     "units/unit power": ("1/power_unit", "intensity (model units)"),
@@ -163,6 +165,9 @@ PARAM_UNITS: dict[str, tuple[str, str]] = {
     "M H100e per quarter": ("1e6 * H100e / quarter", "flow (compute)"),
     "share per year": ("1/year", "rate"),
     "W (facility) per H100e": ("watt / H100e", "intensity (facility power per compute)"),  # params_levels/ (D-RS-D1-03)
+    "TB/s per H100e": ("terabyte / second / H100e", "intensity (memory bandwidth per compute)"),  # params_levels/bandwidth.csv (D-PILZ-BANDWIDTH-03)
+    "M chips a year": ("1e6 * chip / year", "flow (chips)"),  # nonhbm.demand_cap_mcards_yr (D-PILZ-BANDWIDTH-02)
+    "H100e per chip": ("H100e / chip", "intensity (compute per chip)"),  # nonhbm.h100e_per_card0 (D-PILZ-BANDWIDTH-02)
     # D-RS-INT-07: params/west_retal.csv (west.P_W0_gw, west.v2s.*) and params/west_core.csv (D-RS-C2-14) rows; a B300e is
     # counted as a chip (its H100e content is the drawn row west_core H100e per B300e, so no fixed conversion is defined)
     "GW": ("gigawatt", "power"),

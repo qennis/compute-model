@@ -36,7 +36,14 @@ def test_a_measure_lever_reaches_only_its_stream():
     # lever's reach. The lever-reach check below runs on the floored draws with the response off.
     names, X = sample(table, 4, 21, *sampling_args(_with(cfg, cut_start_floor="none")))
     P = batch.values_batch(table, names, X)
-    c = _with(cfg, rented_rule="none")
+    # D-PILZ-MERGE-SMUGGLING-02: under smuggled_anchor world (the default) the RASA cut's rented shortfall reaches the demand response
+    # on these draws too and lifts the (larger) smuggled stream: China's reaction, not the lever's reach. So the reach check runs with
+    # the response off under the default, and with it on under the rule before (fab), as before the flip.
+    for c in (_with(cfg, rented_rule="none", demand_response="off"), _with(cfg, rented_rule="none", smuggled_anchor="fab")):
+        _reach_only_its_stream(c, table, grid, P)
+
+
+def _reach_only_its_stream(c, table, grid, P):
     for i in range(4):
         p = batch.draw(P, i)
         base = china.simulate(p, c, grid)

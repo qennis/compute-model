@@ -67,8 +67,13 @@ from . import bchina_jit as jit
 from . import cert
 from . import us_migration
 from . import reach as svc_reach
+from .china import nonhbm_capc as china_nonhbm_capc, nonhbm_rate0 as china_nonhbm_rate0  # noqa: E402
 from .china import (  # noqa: F401
     licensed_stock_flow,
+    smuggled_response,
+    HK_STOCK_LAND_Q,
+    hk_stock_q,
+    licensed_hk_stock,
     COMPLIANT,
     covered_rows_guard,
     row_terms,
@@ -85,6 +90,8 @@ from .china import (  # noqa: F401
     ageing_use,
     ally_leak_class,
     brick_clock,
+    chip_gain_form,
+    split_gain,
     buildout_on,
     buildout_pace,
     combine_rows,
@@ -104,6 +111,8 @@ from .china import (  # noqa: F401
     licensed_cap_mode,
     near_cxmt_share,
     nonfab_keys,
+    pen_w,
+    stock_pen,
     nonfab_unit,
     per_tool_gain,
     pre_cut_ai,
@@ -125,6 +134,8 @@ from .china import (  # noqa: F401
     runoff_weights,
     service_cover,
     setup_yield_rate,
+    smuggled_anchor,
+    smuggled_world_stream,
     split_cover,
     with_measures,
 )
@@ -172,6 +183,7 @@ def _demand_setup(p, cfg, grid, policy, fill, capped, c_A, risen, N, T):
         latch=cfg["model"].get("licensed_lift", "quarterly") == "latch",
         lifted=np.zeros(N, bool),
         held=cfg["model"].get("response_cap", "step") == "held",
+        repl=smuggled_response(cfg) == "replace",
         alt=np.zeros((N, T)),
         cap=np.full((N, T), np.inf),
     )
@@ -479,6 +491,28 @@ def _grown(p, cfg, grid, rate, quarters):
         late = np.maximum(0.0, quarters - _max(0.0, p["conv.growth_break_yr"] - grid.year[0]) * grid.dt_q / grid.dt_yr)
         gain = gain * ((1 + rate * p["conv.growth_late_share"]) / (1 + rate)) ** late
     return gain
+
+
+def _chip_grown(p, cfg, grid, quarters):
+    """china._chip_grown per draw (chip_growth_basis flat: _grown on conv.chip_growth_q; series: conv.chipser.near_q / late_q)."""
+    if cfg["model"].get("chip_growth_basis", "flat") != "series":
+        return _grown(p, cfg, grid, p["conv.chip_growth_q"], quarters)
+    near = p["conv.chipser.near_q"]
+    gain = (1 + near) ** quarters
+    if cfg["model"].get("growth_phase", "constant") == "two":
+        late = np.maximum(0.0, quarters - _max(0.0, p["conv.growth_break_yr"] - grid.year[0]) * grid.dt_q / grid.dt_yr)
+        gain = gain * ((1 + p["conv.chipser.late_q"]) / (1 + near)) ** late
+    return gain
+
+
+def pkg_mult(p, cfg, grid, N, T):
+    """china.pkg_mult per draw, (N, T): 1 under pkg_penalty none."""
+    if cfg["model"].get("pkg_penalty", "none") != "four_die":
+        return np.ones((N, T))
+    yrs = np.asarray(grid.year[:T], dtype=float)
+    ramp = np.maximum(np.asarray(p["conv.pkg4.ramp_q"], dtype=float) / 4.0, 1e-9)
+    share = np.clip((yrs - p["conv.pkg4.start_yr"]) / ramp, 0.0, 1.0)
+    return _nt(1.0 - p["conv.pkg4.loss"] * share * p["conv.pkg4.huawei_share"], N, T)
 
 
 def _pysum(items):
@@ -2716,16 +2750,21 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
                         r = np.where(b > 0, np.minimum(r, chips[i] / b), r)
                 alt = alt * r
             mem["fitted"] = np.minimum(short - mem["drawn"], alt * logic)
-            if "pre" in mem:  # mem_value share (block MEMT; china._alt_value)
+            if "capc" in mem:  # nonhbm_count full (china._chain_output; D-PILZ-BANDWIDTH-01): full compute, the demand limit
+                mem["fitted"] = np.minimum(mem["fitted"], mem["capc"][:, t] * mem["rate0"] * (lgain if lgain is not None else 1.0))
+                counted = mem["fitted"]
+            elif "pre" in mem:  # mem_value share (block MEMT; china._alt_value)
                 tot = np.minimum(hmin, logic) + mem["drawn"] + mem["fitted"]
                 with np.errstate(divide="ignore", invalid="ignore"):
                     f = np.where(tot > 0, mem["fitted"] / tot, 0.0)
                     q = np.where(f > mem["pre"], mem["pre"] / f, 1.0)
                 vin = q + (1 - q) * mem["dec"]
                 vin = vin + mem["better"][:, t] * np.maximum(0.0, mem["bv"] - vin)
-                extra = mem["drawn"] + (mem["inf"][:, t] * vin + (1 - mem["inf"][:, t]) * mem["tv"]) * mem["fitted"]
+                counted = (mem["inf"][:, t] * vin + (1 - mem["inf"][:, t]) * mem["tv"]) * mem["fitted"]
             else:
-                extra = mem["drawn"] + mem["alt_value"][:, t] * mem["fitted"]
+                counted = mem["alt_value"][:, t] * mem["fitted"]
+            mem["counted"] = counted  # output only (china._chain_output)
+            extra = mem["drawn"] + counted
         out_ = bottleneck(chips, extra, hc)
         with np.errstate(divide="ignore", invalid="ignore"):
             util = np.where(chips > 0, np.minimum(1.0, out_ / chips), 1.0)
@@ -2753,7 +2792,8 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
     cell_c, cell_f = np.arange(Pc * N).reshape(Pc, N), np.arange(len(flo) * N).reshape(len(flo), N)
 
     # the chip stock
-    fu = m.get("stock_def", "all") == "fu"
+    fu = m.get("stock_def", "all") in ("fu", "fu_pen")  # china.simulate: fu_pen (D-PILZ-ALLCOMPUTE-02) runs the FU rules
+    pen = stock_pen(m, p)
     tier = m.get("fu_threshold", "T2k")
     nf = nonfab_keys(m)  # china.simulate: NONFAB, and the compliant cards under model.compliant stream (block CC)
     w = {k: 1.0 for k in ("made",) + nf}
@@ -2767,6 +2807,7 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
         )
         if COMPLIANT in nf:
             w[COMPLIANT] = p[f"nonfab.compliant.fu_share.{tier}"]
+        w = {k: pen_w(v, pen) for k, v in w.items()}
     n0 = p[f"conv.fu.N_Z0_quarters.{tier}"] if fu else p["conv.N_Z0_quarters"]
     in_china = m.get("stock_scope", "with_offshore") == "in_china"
     n_all = p["conv.N_Z0_quarters"]
@@ -2774,6 +2815,8 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
         assert not fu or tier == "T2k", f"stock_scope in_china has no in-China frontier-usable starting stock at {tier} (Q4 gives T2k only)"
         n_all = p["conv.N_Z0_quarters.in_china"]
         n0 = p["conv.fu.N_Z0_quarters.T2k.in_china"] if fu else n_all
+    if pen is not None:  # china.simulate: stock_def fu_pen, the starting stock's scattered part at the discount
+        n0 = n0 + pen * (n_all - n0)
     idc = p["conv.idc_extra"] / p["conv.output_mh100e_q"] if m.get("stock_idc", "none") == "high" else 0.0
     idc_on = (np.asarray(idc) != 0) if _arr(idc) else bool(idc)
     if np.any(idc_on):
@@ -2782,7 +2825,7 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
     cs0 = p["conv.compliant_stock0"] / p["conv.output_mh100e_q"] if m.get("compliant_stock0", "none") == "in" else 0.0
     cs0_on = (np.asarray(cs0) != 0) if _arr(cs0) else bool(cs0)
     if np.any(cs0_on):
-        n0 = _where(cs0_on, n0 + cs0 * (p[f"nonfab.compliant.fu_share.{tier}"] if fu else 1.0), n0)
+        n0 = _where(cs0_on, n0 + cs0 * (pen_w(p[f"nonfab.compliant.fu_share.{tier}"], pen) if fu else 1.0), n0)
     absolute = m.get("import_shape", "share") == "absolute"
     imports = m.get("chip_imports", False)
     lever_of = lambda k: f"CHIPS_{k}" if f"CHIPS_{k}" in c_A else "CHIPS"  # noqa: E731  (china.simulate: a measure's own lever)
@@ -2821,15 +2864,38 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
             )
         if tsv_on and not policy:  # alt_tier_tsv on (china.simulate; QV): the baseline's chips by HBM group, (group, draw, step)
             mem["tsv"] = np.ascontiguousarray(np.stack([base["chips_hbm"][GN[i]] for i in hbm_i]))
+        cap_k = china_nonhbm_capc(p, cfg, T)  # nonhbm_count full (china.simulate; D-PILZ-BANDWIDTH-01)
+        if cap_k:
+            mem.update(capc=_nt(cap_k["capc"], N, T), rate0=np.full(N, np.inf))
     # FIX-102 (D350; china.simulate): the starting stock in quarters of t=0 output, the baseline's chip_rate[0] (with the memory fill),
     # computed at t=0 with the whole t=0 fleet up on a copy of the memory state; a scenario reads its baseline's
     if m.get("stock0_basis", "output") == "output":  # stock0_basis (china.simulate; D350a): output, the rule before
         rate0 = output0
     else:
-        rate0 = np.asarray(base["rate0"], dtype=float) if not policy else chain_output(NW, ND, NW, ND, 0, None, dict(mem) if mem is not None else None)[2]
+        if not policy:
+            rate0 = np.asarray(base["rate0"], dtype=float)
+        elif mem is not None and "capc" in mem:  # nonhbm_count full (china.simulate): nonhbm_rate0's fixed point
+
+            def _t0(m_):
+                r_ = chain_output(NW, ND, NW, ND, 0, None, m_)
+                return r_[2], m_["fitted"]
+
+            rate0 = china_nonhbm_rate0(_t0, mem)
+        else:
+            rate0 = chain_output(NW, ND, NW, ND, 0, None, dict(mem) if mem is not None else None)[2]
+    if mem is not None and "capc" in mem:
+        mem["rate0"] = np.asarray(rate0, dtype=float)  # nonhbm_count full: the limit in the run's units
     o0c = rate0[:, None]
     n_z = n0 * o0c  # (N, 1)
-    chip_gain = _nt(_grown(p, cfg, grid, p["conv.chip_growth_q"], np.arange(T) * dt) if m.get("baseline_growth") in (True, "chip") else np.ones(T), N, T)
+    # china.simulate's chip_gain_form: lumped (default) as above; factors, the logic path lg_arr and the design path dg_arr (split_gain)
+    factors = chip_gain_form(cfg) == "factors"
+    if not factors:
+        chip_gain = _nt(_chip_grown(p, cfg, grid, np.arange(T) * dt) if m.get("baseline_growth") in (True, "chip") else np.ones(T), N, T)
+    else:
+        lg_arr, dg_arr = split_gain(p, cfg, grid, T) if m.get("baseline_growth") in (True, "chip") else (np.ones(T), np.ones(T))
+        lg_arr, dg_arr = _nt(lg_arr, N, T), _nt(dg_arr, N, T)
+        chip_gain = _nt(lg_arr * dg_arr, N, T)
+    pkg_m = pkg_mult(p, cfg, grid, N, T)  # pkg_penalty (china.pkg_mult): ones under none
     slip_mode = m.get("chip_growth_cut", "none") if not policy and m.get("baseline_growth") in (True, "chip") else "none"
     slip_cut = (
         _nt(cut(p[f"{lg}.tool_lever"], f"tool:{lg}") * new(groups[lg]["chain"], p[f"{lg}.tool_lever"], "tool") * np.ones(T), N, T)
@@ -2845,7 +2911,8 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
         and mode == "min"
         and not (m.get("chip_growth_cut", "none") != "none" and m.get("baseline_growth") in (True, "chip"))
     )
-    s_y = n1(p["conv.chip_growth_tool_share"]) if hbm_logic else np.zeros(N)
+    s_y = n1(p["conv.chip_growth_tool_share"]) if hbm_logic and not factors else np.zeros(N)
+    gain_split = factors and hbm_logic  # chip_gain_form factors under chip_growth_hbm logic: lg_arr and dg_arr in place of gain^s, gain^(1 - s)
     components = imports and m.get("nonfab", "merged") == "components"
     rule_step = np.full(N, T)
     rule_on = np.zeros(N, bool)
@@ -2881,6 +2948,8 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
                     * (1 + p[f"nonfab.{k}.growth_q_near"]) ** np.minimum(quarters_, 4.0)
                     * (1 + p[f"nonfab.{k}.growth_q_late"]) ** np.maximum(quarters_ - 4.0, 0.0)
                 )
+        if smuggled_anchor(cfg) == "world":  # china.simulate's smuggled_anchor world (D-PILZ-SMUGGLING-01)
+            streams["smuggled"] = smuggled_world_stream(p, cfg, grid)
         capped = licensed_cap_mode(cfg) is not None and state != "uniform"
         cap_all = capped and licensed_cap_mode(cfg) == "all"  # china.simulate (FX11): the cap binds both states
         if capped:
@@ -2916,9 +2985,18 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
         if not policy and "licensed_add" in c_A:
             risen = np.clip(np.cumsum(eased, axis=1) * dt / _max(p["concession.licensed_ramp_q"], dt), 0.0, 1.0)
             streams["licensed"] = streams["licensed"] * (1 + add() * risen / lic)
+        # china.simulate's licensed_hk_stock land (D-PILZ-MERGE-H200-02): every run, the baseline too; netted, before the cap
+        hk = (
+            licensed_stock_flow(np.ones((N, T), bool), n1(hk_stock_q(p, cap_unit)), _isteps(grid, HK_STOCK_LAND_Q), dt)
+            if licensed_hk_stock(cfg) == "land"
+            else None
+        )
         if not policy and "licensed_stock" in c_A:  # china.simulate's licensed_stock (D-RS-FILL237-01): before the cap
             assert cap_unit is not None, "licensed_stock needs the cap's unit (nonfab_unit)"
-            stock_q = n1(val(c_A["licensed_stock"]) * val(c_A["licensed_stock_per_unit"]) / cap_unit)
+            stock = val(c_A["licensed_stock"])
+            if hk is not None and c_A["licensed_stock"] == "h200.hk_stock_m":  # D-PILZ-MERGE-H200-02: the fold releases the rest
+                stock = stock * (1.0 - p["h200.hk_admit_2027"])
+            stock_q = n1(stock * val(c_A["licensed_stock_per_unit"]) / cap_unit)
             n_land = _isteps(grid, val(c_A["licensed_stock_land_q"]))
             assert not _arr(n_land), "licensed_stock_land_q is one number for every draw"
             # D-RS-FILL237-01d: in place of the scheduled flow in the landing quarters (the same inventory), not on top
@@ -2927,7 +3005,11 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
                 n_start = _isteps(grid, val(c_A["licensed_stock_start_q"]))
                 assert not _arr(n_start), "licensed_stock_start_q is one number for every draw"
                 land_from = np.broadcast_to(np.arange(T) >= n_start, (N, T))
-            streams["licensed"] = np.maximum(_nt(streams["licensed"], N, T), licensed_stock_flow(land_from, stock_q, n_land, dt))
+            fold = licensed_stock_flow(land_from, stock_q, n_land, dt)
+            streams["licensed"] = np.maximum(_nt(streams["licensed"], N, T), fold if hk is None else fold + hk)  # disjoint chips: they add
+            hk = None
+        if hk is not None:
+            streams["licensed"] = np.maximum(_nt(streams["licensed"], N, T), hk)
         if capped and (cap_all or np.any(fill)):
             cap = p["nonfab.licensed.cap"] / cap_unit
             risen_n = _nt(risen, N, T)
@@ -3090,7 +3172,7 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
     if imports and absolute:
         growth_imp = n1(p["conv.import_growth_q"])
     tool_share = n1(p["conv.chip_growth_tool_share"]) if slip_mode != "none" else None
-    p_slip = {k: n1(p[k]) for k in ("conv.growth_break_yr", "conv.growth_late_share") if k in p}
+    p_slip = {k: n1(p[k]) for k in ("conv.growth_break_yr", "conv.growth_late_share", "conv.chip_growth_q", "conv.chipser.near_q", "conv.chipser.late_q") if k in p}
     rule_reach = n1(p["nonfab.rented.rule_reach"]) if components and m.get("rented_rule", "none") in ("drawn", "enacted") else None
     w_made = n1(w["made"])
     eta0, gamma = n1(p["conv.eta_Z0"]), n1(p["conv.gamma"])
@@ -3225,10 +3307,11 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
         )
         slip_two = slip_mode != "none" and cfg["model"].get("growth_phase", "constant") == "two"
         if slip_mode != "none":
-            s_rate = n1(p["conv.chip_growth_q"])
+            s_series = m.get("chip_growth_basis", "flat") == "series"  # china._chip_grown: the series' own near and late rates
+            s_rate = n1(p["conv.chipser.near_q"]) if s_series else n1(p["conv.chip_growth_q"])
             if slip_two:
                 s_brk = np.maximum(0.0, p_slip["conv.growth_break_yr"] - grid.year[0]) * grid.dt_q / grid.dt_yr
-                s_fac = (1 + s_rate * p_slip["conv.growth_late_share"]) / (1 + s_rate)
+                s_fac = (1 + n1(p["conv.chipser.late_q"])) / (1 + s_rate) if s_series else (1 + s_rate * p_slip["conv.growth_late_share"]) / (1 + s_rate)
         args = dict(
             B=_BLOCK,
             T=T,
@@ -3396,6 +3479,8 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
             mshare=kc["mshare"],
             mshr=kc["mshr"],
             mvt=kc["mvt"],
+            mcap_on=mem is not None and "capc" in mem,
+            mcap=np.ascontiguousarray(mem["capc"] * mem["rate0"][:, None]) if mem is not None and "capc" in mem else zN1,
             y_H=y_H,
             eta0=eta0,
             gamma=gamma,
@@ -3449,6 +3534,7 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
             dr_latch=bool(dr["latch"]) if dr is not None else False,
             dr_lifted=dr["lifted"] if dr is not None else np.zeros(N, bool),
             bMADE=base["made"] if dr is not None else zNT,
+            dr_repl=bool(dr["repl"]) if dr is not None else False,
             st_on=stretch is not None,
             st2=stretch if stretch is not None else zN1,
             dr_held=resp is not None,
@@ -3457,8 +3543,12 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
             wn=np.stack([wn[k] for k in nf]) if components else np.zeros((len(NONFAB), N)),
             w_made=w_made,
             chip_gain=chip_gain,
+            pkg_m=pkg_m,
             hbm_logic=hbm_logic,
             s_y=s_y,
+            gain_split=gain_split,
+            lg_arr=lg_arr if gain_split else zNT,
+            dg_arr=dg_arr if gain_split else zNT,
             slip=slip,
             slip_rate=s_rate if slip_mode != "none" else np.zeros(N),
             slip_brk=s_brk if slip_two else np.zeros(N),
@@ -3631,7 +3721,10 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
         litho_raw = (UW[lgi] * tauW[lgi] * fadeT[t, lgi] + UAD[lgi] * tauD[lgi]) * gainT[t, lgi]
         o["litho_raw"][t] = litho_raw
         need = (litho_raw if policy else b_litho_need[:, t]) if by_need else None
-        lgain = chip_gain[:, t] ** s_y if hbm_logic else None
+        if gain_split:  # chip_gain_form factors: the logic path
+            lgain = lg_arr[:, t]
+        else:
+            lgain = chip_gain[:, t] ** s_y if hbm_logic else None
         cap, chips, chip_rate, util, down = chain_output(UW, UAD, NW, ND, t, need, mem, lgain, hcap)
         if keep_hbm:
             o_hch[t] = chips[hbm_i]
@@ -3641,8 +3734,10 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
         if mem is not None:
             mem["stock"] = np.maximum(0.0, mem["stock"] + (mem["flow"][:, t] - mem["drawn"]) * dt)
             o["mem_drawn"][t], o["mem_fitted"][t] = mem["drawn"], mem["fitted"]
+            OUT[jit.O_MCOUNT][t] = mem["counted"]  # D-PILZ-BANDWIDTH-01, output only
             if hbm_logic:  # china.simulate (FX13, AR13 F5): the fitted memory in chip_rate's units
                 o["mem_fitted"][t] = mem["fitted"] / lgain
+                OUT[jit.O_MCOUNT][t] = mem["counted"] / lgain
         wl = cap[logic_i[0]]
         for i in logic_i[1:]:
             wl = np.minimum(wl, cap[i])
@@ -3817,6 +3912,10 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
                 d_s = wn["smuggled"] * start * (1 - reach_nf["smuggled"][t]) * dt
                 with np.errstate(divide="ignore", invalid="ignore"):
                     lim = np.where(d_s > 0, gap / np.where(d_s > 0, d_s, 1.0), np.inf)
+                    if dr["repl"]:  # smuggled_response replace (china.simulate, D-PILZ-MERGE-SMUGGLING-03): at most the lagged lost output
+                        lost = np.where(tl >= 0, w_made * (base["made"][ar_N, tlc] - o["made"][tlc, ar_N]) * dt, 0.0)
+                        room = np.maximum(0.0, lost - added)
+                        lim = np.where(d_s > 0, np.minimum(lim, room / np.where(d_s > 0, d_s, 1.0)), lim)
                 s_new = np.where(x_s * dr["e_s"] * s_ > lim, x_s + lim, x_s * (1 + dr["e_s"] * s_))
                 added = added + d_s * (s_new - x_s)  # (x_s is a view of the row written next)
                 streamsT["smuggled"][t] = s_new
@@ -3835,15 +3934,19 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
         o["inflow"][t] = inflow + leased * (1 - rent_cutT[t])
         made = chip_rate * chip_gain[:, t]
         if hbm_logic:  # china.simulate: the output in grown logic units x gain^(1 - s)
-            made = out_l * chip_gain[:, t] ** (1 - s_y)
+            if gain_split:  # chip_gain_form factors: the design path
+                made = out_l * dg_arr[:, t]
+            else:
+                made = out_l * chip_gain[:, t] ** (1 - s_y)
         if slip_mode != "none":
-            made = chip_rate * _grown(p_slip, cfg, grid, n1(p["conv.chip_growth_q"]), t * dt - slip)
+            made = chip_rate * _chip_grown(p_slip, cfg, grid, t * dt - slip)
             if slip_mode == "tools":
                 loss = slip_cut[:, t]
             else:
                 loss = started[:, t] * np.maximum(0.0, 1.0 - o["litho_raw"][t] / np.maximum(b_litho_need[:, t], EPS))
             slip = slip + tool_share * np.minimum(1.0, loss) * dt
             o["slip"][t] = slip
+        made = made * pkg_m[:, t]  # pkg_penalty (china.simulate): x 1 under none
         o["made"][t] = made
         entered[t] = made_in = w_made * made
         if fu:
@@ -3918,6 +4021,7 @@ def _run(p, cfg, grid, c_A, base, X, groups, parts, N, T, dt, policy, full, memo
     TT = lambda x: np.ascontiguousarray(x.T)
     out = {k: byNT(v) for k, v in o.items()}
     out["rate0"] = rate0  # FIX-102: the baseline's t=0 output, the starting stock's scale (a scenario reads it)
+    out["mem_counted"] = byNT(OUT[jit.O_MCOUNT])  # D-PILZ-BANDWIDTH-01: the non-HBM chips' counted compute (china.simulate's mem_counted)
     out["nonfab"] = {k: byNT(v) for k, v in nonfab_o.items()}
     names = [s["name"] for s in PU]
     exo = (lambda x, j: x[j]) if use_jit else (lambda x, j: TT(x[:, j]))

@@ -56,10 +56,20 @@ def draws(cfg, table, seed: int, start: int, stop: int, n_total: int = 2000):
 
 
 def levels_for(P, cfg, grid, entries, ids, rows=None):
-    """{stock: {entry: levels}}: the baseline and every entry, under the config's own stock (fu) and every chip (all)."""
+    """{stock: {entry: levels}}: the baseline and every entry, under the config's own stock (labelled by its stock_def, first) and the
+    other of fu / all beside it. Under stock_def fu_pen (D-PILZ-ALLCOMPUTE-02) the config's own stock is labelled fu_pen, with the
+    frontier-usable stock (fu) and every chip beside it. Under stock_def all (the default since D-PILZ-MERGE-ALLCOMPUTE-01) the order is
+    all, then fu (the frontier-usable stock at the config's model.fu_threshold, the named sensitivity stock_fu_t2k at T2k)."""
     allied, _, _ = specs(cfg)
     out = {}
-    for stock, c in (("fu", cfg), ("all", dict(cfg, model=dict(cfg["model"], stock_def="all")))):
+    own = cfg["model"].get("stock_def", "all")
+    fu_cfg, all_cfg = dict(cfg, model=dict(cfg["model"], stock_def="fu")), dict(cfg, model=dict(cfg["model"], stock_def="all"))
+    stocks = [("fu", cfg), ("all", all_cfg)]
+    if own == "fu_pen":
+        stocks = [("fu_pen", cfg), ("fu", fu_cfg), ("all", all_cfg)]
+    elif own == "all":
+        stocks = [("all", cfg), ("fu", fu_cfg)]
+    for stock, c in stocks:
         base = bseries._china(P, c, grid)
         out[stock] = {"baseline": china_levels(P, c, grid, base, draw_ids=ids, rows=rows)}
         for e in entries:

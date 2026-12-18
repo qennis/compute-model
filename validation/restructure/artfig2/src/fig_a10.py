@@ -67,7 +67,7 @@ def main(argv):
                     series=lab.replace("\n", " "),
                     x=y,
                     x_label=lab.replace("\n", " "),
-                    unit="USD million in the year (grid usd axis)",
+                    unit="USD million a year, 2025 dollars (grid usd axis; B16-001 fab-gate value at 2025-26 prices)",
                     p05=r.p05,
                     p25="",
                     p50="",
@@ -97,7 +97,7 @@ def main(argv):
                 series="Already lost to the package's servicing cut (non-AI fleet)",
                 x=0,
                 x_label="package's cut, non-AI fleet",
-                unit="USD million in the year (grid usd axis)",
+                unit="USD million a year, 2025 dollars (grid usd axis; B16-001 fab-gate value at 2025-26 prices)",
                 p05=f.p05,
                 p25="",
                 p50="",
@@ -117,7 +117,7 @@ def main(argv):
         a.set_xlim(0, 22)
         a.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"${v:.0f}bn"))
         a.grid(axis="y", visible=False)
-        a.set_xlabel("USD bn in the year", color=C.GRAPHITE)
+        a.set_xlabel("USD bn a year (2025 dollars)", color=C.GRAPHITE)
         S.ptitle(a, f"In {year}")
     S.finish(fig, list(axes), out, "A10")
     S.write(rows, out / "A10_data.csv")

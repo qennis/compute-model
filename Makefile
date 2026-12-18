@@ -61,7 +61,7 @@ replicate:      ## the small replication run alone (about 15 seconds)
 reproduce: grid-csv ## the article from this tree: the grid and its export, the figure lanes' runs, every figure and number, compared with outputs/ (about 45 min, JOBS=3)
 	JOBS=$(or $(JOBS),3) bash tools/reproduce.sh
 
-pipeline:       ## the pre-release Snakemake pipeline (canonical single-model runs, backtests, report); needs the run folders 1.0.0 does not ship
+pipeline:       ## the pre-release Snakemake pipeline (canonical single-model runs, backtests, report); needs the run folders the release does not ship
 	$(SNAKE)
 
 replication:    ## the reduced-draw replication of the canonical run on this platform, compared and registered (phase 7, E.1 and E.2)

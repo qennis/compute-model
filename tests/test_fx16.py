@@ -42,7 +42,9 @@ def _fx15():
     cfg = yaml.safe_load(open("configs/toy.yaml"))
     table = load_params(cfg["params_dir"])
     c3 = variant_cfg(variant_cfg(cfg, "phase3"), "no_stockpile")
-    return c3 | {"model": c3["model"] | cfg["variants"]["chip_stock_p6"] | {"growth_phase": "two"}}, table, make_grid(cfg["horizon"])
+    # D-PILZ-MERGE-SMUGGLING-01: FX15's cases and their pins were measured under smuggled_anchor fab (the rule before the flip)
+    c = c3["model"] | cfg["variants"]["chip_stock_p6"] | {"growth_phase": "two"} | cfg["variants"]["smuggled_fab"]
+    return c3 | {"model": c}, table, make_grid(cfg["horizon"])
 
 
 def test_flag_variant_sets_and_chain():
@@ -68,6 +70,12 @@ def test_flag_variant_sets_and_chain():
         "west_reroute": "instant",
         "cut_start_floor": "none",
         "lag_rule": "lagfix02",
+        "stock_def": "fu",
+        "licensed_hk_stock": "off",
+        "rented_us_migration": "none",
+        "us_stock_mirror": "off",
+        "smuggled_anchor": "fab",  # D-PILZ-MERGE-SMUGGLING-01/-02: the chain steps carry the smuggled stream before the flip
+        "smuggled_response": "share",  # D-PILZ-MERGE-SMUGGLING-03: and its response before the one-for-one bound
         "response_cap": "step",
         "hbm_beta": "logic",
         "rented_runoff": "none",
@@ -84,6 +92,12 @@ def test_flag_variant_sets_and_chain():
         "west_reroute": "instant",
         "cut_start_floor": "none",
         "lag_rule": "lagfix02",
+        "stock_def": "fu",
+        "licensed_hk_stock": "off",
+        "rented_us_migration": "none",
+        "us_stock_mirror": "off",
+        "smuggled_anchor": "fab",
+        "smuggled_response": "share",
         "hbm_beta": "logic",
         "rented_runoff": "none",
         "west_v4": [],

@@ -13,16 +13,21 @@ from __future__ import annotations
 
 import csv
 import json
+import os
 import sys
 from pathlib import Path
 
 import numpy as np
 
 HERE = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(HERE / "theme"))
 sys.path.append(str(HERE.parents[2]))  # the repo root, for pipeline.paths
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_cfg  # noqa: E402  (inputs folder WORK: MATCH_FIGSG_WORK; pack folder: MATCH_CTS_PACK_DIR)
+
+WORK = build_cfg.WORK  # CTS_POINTS.csv, HISTORY.csv, theme/ (was this folder / the release work dir)
+sys.path.insert(0, str(build_cfg.THEME))
 from chinatalk_theme import C, ct  # noqa: E402  (the style guide's module, byte-identical copy in theme/)
-from pipeline.paths import data_dir, release_dir  # noqa: E402
+from pipeline.paths import data_dir  # noqa: E402
 import matplotlib  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 import matplotlib.image as mpimg  # noqa: E402
@@ -31,8 +36,13 @@ from matplotlib.ticker import FuncFormatter, LogLocator, NullFormatter  # noqa: 
 HB = 2.52653  # west_core.h100e_per_b300e (params/west_core.csv:21; grid/build.py:1569); the export's per-draw value is checked
 PCT = (5, 10, 50, 90, 95)
 NNC = "baseline"
-HEAD = "match_ndaa10323+retal_tc"  # build 1857fdc1; G6's states were S.4281-only and are withdrawn
-PKG = {"ndaa_fy27_final+retal_tc": "FY27 NDAA package", "match_ndaa10323+retal_tc": "FY27 NDAA Sec. 10323"}
+# The NDAA combos read beside CTS. Default: the +retal_tc combos (the 9 Dec / first 18 Dec packs: US / West with the truce
+# collapse). D-PILZ-MERGE-PACKS-01 (18 Dec): MATCH_CTS_PKG_COMBO=ndaa_fy27_final, MATCH_CTS_M23_COMBO=match_ndaa10323 with
+# MATCH_QEXPORT = the no-retaliation view written by validation/pilz/merge_packs/src/noretal_twin.py (US unshocked, as NDAA A15).
+PKG_C = os.environ.get("MATCH_CTS_PKG_COMBO", "ndaa_fy27_final+retal_tc")
+M23_C = os.environ.get("MATCH_CTS_M23_COMBO", "match_ndaa10323+retal_tc")
+HEAD = M23_C  # build 1857fdc1; G6's states were S.4281-only and are withdrawn
+PKG = {PKG_C: "FY27 NDAA package", M23_C: "FY27 NDAA Sec. 10323"}
 CTS_C = "#3A3A3A"  # one CTS encoding: hollow graphite, shape by scenario
 CTS_MK = {"No new controls": "o", "Estimate": "o", "Targeted controls": "D", "Comprehensive controls": "s"}
 matplotlib.rcParams["svg.fonttype"] = "none"
@@ -49,11 +59,17 @@ def cn_basis(E):
 
 SRC_CTS = "ChinaTalk compute model; CTS net assessment (Pilz & Khan, 3 Dec 2026)"
 X0, X1 = 2023.75, 2031.0  # G1 window: end-2023 to end-2030 (decimal: end of year Y = Y + 1)
-COMPARISON = release_dir() / "cts_pack/comparison.csv"
-NAMED = release_dir() / "chinatalk-compute-model/results/named_states.csv"
+NAMED = build_cfg.NAMED
+
+
+def comparison_csv() -> Path:
+    """The pack's comparison.csv (read when a figure needs it, so the pack folder is resolved only then)."""
+    return build_cfg.pack_dir() / "comparison.csv"
+
+
 EUNDO = HERE.parents[2] / "validation/restructure/eundo/EUNDO_EFFECT.csv"  # integration copy, md5 f2f4f925 (identical to the frozen file)
 EUNDO_P1090 = data_dir() / "qexport/eundo_p10p90/EUNDO_LEVELS_P10P90.csv"
-LOGO = HERE / "theme" / "ChinaTalkMugWiderTransparent-3.png"
+LOGO = build_cfg.THEME / "ChinaTalkMugWiderTransparent-3.png"
 
 
 # ------------------------------------------------------------------------------------------------------------------ data ---
@@ -99,8 +115,11 @@ class Export:
         return next((x for x in self.extra if (x.root / combo).is_dir()), self)
 
     def rid(self, combo):
-        """Run id of the export holding combo."""
-        return self.owner(combo).m.get("run_id")
+        """Run id of the export holding combo (a constructed no-retaliation twin says so: D-PILZ-MERGE-PACKS-01)."""
+        o = self.owner(combo)
+        if "noretal_view" in o.m and not (o.root / combo).is_symlink() and (o.root / combo).is_dir():
+            return f"{o.m.get('run_id')}; {combo} = no-retaliation twin built from {combo}+retal_tc by noretal_twin.py"
+        return o.m.get("run_id")
 
     def pkgs(self):
         """The packages (combo, label) this export carries."""
@@ -140,6 +159,13 @@ class Export:
         """Whether combo's shocked China path is exported."""
         return self.has(combo, "china_installed_total_shocked")
 
+    def ae_label(self):
+        """Plain words for china(combo) (installed total less rented abroad) on this export's stock definition
+        (manifest china_sources.stock_def; the grid default is 'all' since D-PILZ-MERGE-ALLCOMPUTE-01)."""
+        sd = (self.m.get("china_sources") or {}).get("stock_def", "fu")
+        return {"all": "all chips, less rented abroad (compliant cards included)",
+                "fu": "frontier-usable chips, less rented abroad"}.get(sd, f"installed chips ({sd}), less rented abroad")
+
     def china(self, combo, basis="ae"):
         """basis 'ae': CTS's basis (pathways A-E): installed total less rented_abroad; 'full': the grid's installed total."""
         lv = self.lev(combo)
@@ -173,7 +199,7 @@ class Export:
             return c, sc, u, su, "all chips in China (CTS scope)"
         c, sc = self.china(combo)
         u, su = self.us(combo)
-        return c, sc, u, su, "grid default basis (stock_def fu) less rented abroad"
+        return c, sc, u, su, self.ae_label()
 
     def china_all(self):
         """The builder's CTS-scope China stock (stock_def all, in China less compliant cards; no-new-controls only, D-RS-QX-01's
@@ -302,7 +328,7 @@ class Rows:
 
 def cts_points():
     """All rows of CTS_POINTS.csv."""
-    return list(csv.DictReader(open(HERE / "CTS_POINTS.csv", encoding="utf-8")))
+    return list(csv.DictReader(open(WORK / "CTS_POINTS.csv", encoding="utf-8")))
 
 
 def cts(pts, prefix):
@@ -486,7 +512,7 @@ def ptitle(a, text, color=C.INK):
 def G1(E: Export, out: Path, stub: bool):
     """Installed AI compute, end-2023 to end-2030, log scale; one panel per path (no new controls + the packages the all-chips run has)."""
     R, pts = Rows("G1"), cts_points()
-    hist = [r for r in csv.DictReader(open(HERE / "HISTORY.csv")) if r["use_in_g1"] == "plot"]  # the junction-check row is data only
+    hist = [r for r in csv.DictReader(open(WORK / "HISTORY.csv")) if r["use_in_g1"] == "plot"]  # the junction-check row is data only
     panels = [(NNC, "No new controls")] + E.pk_all()
     nr, nc = (2, 2) if len(panels) <= 4 else (2, 3)
     cn0, s_cn0, us0, s_us0, basis0 = E.cn(NNC)
@@ -602,7 +628,7 @@ def G1(E: Export, out: Path, stub: bool):
             r["p90_m_h100e"],
             source=f"CTS_POINTS {r['point_id']} (p{r['page']})",
         )
-    for h in csv.DictReader(open(HERE / "HISTORY.csv")):
+    for h in csv.DictReader(open(WORK / "HISTORY.csv")):
         if h["use_in_g1"].startswith("plot"):
             R.rows.append(
                 dict(
@@ -623,11 +649,27 @@ def G1(E: Export, out: Path, stub: bool):
                     source=f"HISTORY {h['evidence_id']}",
                 )
             )
+    for combo, name in panels[1:]:  # the cut per draw: the G1 title and caption quote its end-2030 p50 with p05-p95
+        cn, s_cn, _u, _su, basis = E.cn(combo)
+        cut = 1.0 - cn / cn0  # paired: the package and no new controls on the same draw
+        R.add_q(
+            name,
+            f"Cut in China's installed compute vs no new controls, paired per draw, {basis}",
+            combo,
+            x,
+            qs(cut),
+            "share",
+            cut.shape[0],
+            f"1 - ({s_cn}) / ({s_cn0}), per draw",
+            extra="data file only; title and caption: end-2030 p50 (p05-p95)",
+        )
+        R.d(f"cut in China's installed compute at end-2030 vs no new controls, paired per draw, median, {name}",
+            float(np.median(cut[:, -1])), "median over draws of 1 - package / no new controls (same draw), end-2030 (step 16)")
     for combo, name in panels:
         gb, s_gb = E.china(combo)
         R.add_q(
             name,
-            "China installed, grid default basis (stock_def fu) less rented abroad",
+            "China installed, " + E.ae_label(),
             combo,
             x,
             qs(gb),
@@ -794,7 +836,7 @@ def G3(E: Export, out: Path, stub: bool):
         mg, sg = multiple(E, combo, "ae")
         R.add_q(
             name,
-            "ours, multiple on the grid default basis (stock_def fu) less rented abroad",
+            "ours, multiple on " + E.ae_label(),
             combo,
             x,
             qs(mg[:, ye]),
@@ -979,7 +1021,7 @@ def G4(E: Export, out: Path, stub: bool):
 
 def independence():
     """comparison.csv's independence flag per row id."""
-    return {r["row_id"]: r["independent"] for r in csv.DictReader(open(COMPARISON, encoding="utf-8"))}
+    return {r["row_id"]: r["independent"] for r in csv.DictReader(open(comparison_csv(), encoding="utf-8"))}
 
 
 def G5(E: Export, out: Path, stub: bool):
@@ -1112,7 +1154,7 @@ def G5(E: Export, out: Path, stub: bool):
     gb, sgb = E.china(NNC)
     R.add_q(
         "China installed (excl. rented abroad)",
-        "ours, grid default basis (stock_def fu) less rented abroad",
+        "ours, " + E.ae_label(),
         NNC,
         x,
         {k: v / HB for k, v in qs(gb[:, ye]).items()},

@@ -178,8 +178,11 @@ def _weights(p, cfg, N):
     """The run's weights `w` on what enters the counted stock (china.simulate: 1 under stock_def all; FU shares under fu)."""
     m = cfg["model"]
     tier = m.get("fu_threshold", "T2k")
-    if m.get("stock_def", "all") != "fu":
+    if m.get("stock_def", "all") not in ("fu", "fu_pen"):
         return {k: np.ones(N) for k in ("made", "licensed", "smuggled", "stockpile", "rented", "compliant")}, False, tier
+    from model.china import pen_w, stock_pen  # stock_def fu_pen (D-PILZ-ALLCOMPUTE-02): the FU weights at w + d x (1 - w)
+
+    pen = stock_pen(m, p)
     w = dict(
         made=p[f"conv.fu.share_new.{tier}"],
         licensed=p[f"nonfab.licensed.fu_share.{tier}"],
@@ -188,7 +191,7 @@ def _weights(p, cfg, N):
         rented=p["nonfab.rented.fu_share"],
         compliant=p.get(f"nonfab.compliant.fu_share.{tier}", 1.0),
     )
-    return {k: _n(v, N) for k, v in w.items()}, True, tier
+    return {k: _n(pen_w(v, pen), N) for k, v in w.items()}, True, tier
 
 
 def stock0(p, cfg, rows, N, split=None):
@@ -200,6 +203,10 @@ def stock0(p, cfg, rows, N, split=None):
     n0 = _n(p[f"conv.fu.N_Z0_quarters.{tier}"] if fu else p["conv.N_Z0_quarters"], N)
     if in_china:
         n0 = _n(p["conv.fu.N_Z0_quarters.T2k.in_china"] if fu else p["conv.N_Z0_quarters.in_china"], N)
+    if fu and m.get("stock_def", "all") == "fu_pen":  # china.simulate: the starting stock's scattered part at the discount
+        n_all = _n(p["conv.N_Z0_quarters.in_china"] if in_china else p["conv.N_Z0_quarters"], N)
+        from model.china import stock_pen  # the per-draw d of model.small_cluster_d (D-PILZ-MERGE-ALLCOMPUTE-01)
+        n0 = n0 + _n(stock_pen(m, p), N) * (n_all - n0)
     out = p["conv.output_mh100e_q"]
     idc = _n(p["conv.idc_extra"], N) / _n(out, N) if m.get("stock_idc", "none") == "high" else np.zeros(N)
     idc_in = idc * w["licensed"]

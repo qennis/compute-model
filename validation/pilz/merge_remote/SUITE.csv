@@ -1,0 +1,23 @@
+test,status_at_13f127ab_plus_fixes,cause
+tests/evkit/test_evk31.py::test_the_mislabelled_cts_title_is_corrected,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_domw.py::test_d345_dom_n0_off_is_the_previous_default_bit_for_bit,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_dy_magnet_split.py::test_earlier_chain_steps_keep_origin_shares_old_values,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_evidence.py::test_tables_satisfy_their_schemas,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_grid_figures.py::test_docs_hook_writes_and_links_the_figures,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_model.py::test_phase7_chain_starts_from_the_canonical_run,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_no_md_data.py::test_no_new_md_citations[derivation_via_evidence],fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_phase8_chain.py::test_every_changed_row_belongs_to_a_step,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_phase8_voi.py::test_the_decision_register_holds_every_entry_once_blockquoted_ones_included,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_phase8b_chain.py::test_every_changed_row_belongs_to_a_step,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_pins.py::test_pre_0a0b_table_differs_from_the_old_one_only_by_fadeswitchs_moved_rows,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_d348.py::test_the_variant_is_the_previous_default_bit_for_bit,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_properties.py::test_zero_cuts_give_zero_delay,fixed in this lane,fixed (1e-12 tolerance under migration; rounding of the order the migrated compute is added)
+tests/test_self_authored.py::test_the_register_lists_every_row_of_ours,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_self_authored.py::test_the_check_catches_an_unlisted_row,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_source_corrections.py::test_repository_corrections_apply,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_properties.py::test_a_deeper_allied_cut_never_raises_china_compute,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_database.py::test_every_parameter_has_exactly_one_derivation_that_reproduces_it,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_database.py::test_the_data_dictionary_describes_every_table,fails on pilz/candidate 1b26f3c4 too,pre-existing (lead suite_merged.log or rerun on 1b26f3c4)
+tests/test_phase7_q4q6.py (3 tests),"fixed in this lane (failed after the default change, pass now)",old fixtures and the rule-step test pinned to rented_us_migration none; zero-cut equality to 1e-12
+tests/test_fill237_invariance.py (2),"fixed in this lane (failed after the default change, pass now)",fixture predates migration: rented_us_migration none
+tests/test_cov239_realloc_coverage.py (2),"fixed in this lane (failed after the default change, pass now)",fixture predates migration: rented_us_migration none

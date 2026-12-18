@@ -1,0 +1,33 @@
+{
+ "git_head": "24659771",
+ "dirty_tracked": true,
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "n": 2000,
+ "variants": {
+  "old": {},
+  "series": {
+   "chip_growth_basis": "series"
+  },
+  "pkg": {
+   "pkg_penalty": "four_die"
+  },
+  "both": {
+   "chip_growth_basis": "series",
+   "pkg_penalty": "four_die"
+  }
+ },
+ "entry": "ndaa_fy27_final",
+ "cfg_model_entry": {
+  "bill_text": "NDAA10323",
+  "cert_scenario": "{'NL': 'C-B-fast', 'JP': 'C-B-fast', 'rest': 'as_NL'}",
+  "ca_layer": "mirror",
+  "licensed_cap_rise": "none"
+ },
+ "seconds": 16
+}

@@ -2,17 +2,17 @@
 # no export hook for US-located data centres (IFR_PARSE 2.3, IFR-13). A share m of the leased compute the drawn rule removes re-enters
 # China's stock at US-located sites after nonfab.rented.us_migr.lag_q quarters, over a linear ramp of nonfab.rented.us_migr.ramp_q, in
 # the baseline and every scenario alike; the West's stock is unchanged (D-RS-USS-01c item 2). A NAMED STATE of m
-# (model.rented_us_migr_m zero: nonfab.rented.us_migr.m_zero = 0, no new Chinese US lease observed since 19 Nov (QS-USS-016 is an expectation)), a library scenario beside the headline: off by
-# default (model.rented_us_migration none), never drawn, never averaged. Assumes no US-site closer. Clock: increment, each removed
-# increment on its own lag and ramp (D-RS-USS-02 item 3); at m = 0 both clocks give 0 (bit for bit the default).
-# Effect on the headline pair, M x TC relative delay in months, paired against the default, median (p05 to p95), 1,000 draws seed 1, lag
+# (model.rented_us_migr_m zero: nonfab.rented.us_migr.m_zero = 0, no new Chinese US lease observed since 19 Nov (QS-USS-016 is an expectation)), a library scenario beside the headline (since D-PILZ-MERGE-REMOTE-01 the default
+# draws m per draw, nonfab.rented.us_migr.m_drawn; before it rented_us_migration none), never drawn, never averaged. Assumes no US-site closer. Clock: increment, each removed
+# increment on its own lag and ramp (D-RS-USS-02 item 3); at m = 0 both clocks give 0 (bit for bit no migration, the default before D-PILZ-MERGE-REMOTE-01).
+# Effect on the headline pair, M x TC relative delay in months, paired against no migration (the default before D-PILZ-MERGE-REMOTE-01, not the drawn default), median (p05 to p95), 1,000 draws seed 1, lag
 # and ramp drawn (validation/restructure/ussite/ussite_zero_range_<clock>.csv):
-#   both clocks: 0 at every quarter, bit for bit the default (tests/test_us_site_migration.py, flag off vs m = 0).
+#   both clocks: 0 at every quarter, bit for bit no migration (tests/test_us_site_migration.py, flag off vs m = 0).
 id: us_site_migration_zero
 kind: response
 label: "US-site migration of rule-removed rented compute, m = 0 (zero state; assumes no US-site closer)"
 status: stub
 sources: [D-RS-USS-01, D-RS-USS-01a, D-RS-USS-01b, D-RS-USS-02, IFR-13, QS-USS-005, QS-USS-011]
 hits: {}
-note: "Bit for bit the default (m = 0, tested under both clocks): a stub, not built, so the grid does not repeat the default."
+note: "Bit for bit no migration (m = 0, tested under both clocks), the default before D-PILZ-MERGE-REMOTE-01 (variant us_site_migration_none). Still a stub; since the default now draws m, the grid has no no-migration scenario unless this entry is built (the lead decides)."
 model_flags: {rented_us_migration: share, rented_us_migr_m: zero, rented_us_migr_clock: increment}

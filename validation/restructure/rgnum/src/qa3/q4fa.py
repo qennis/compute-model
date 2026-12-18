@@ -9,9 +9,11 @@ import pandas as pd
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # this checkout's rgnum/src (was the cutstart worktree's copy; D-RS-RELCLEAN-02)
-from pipeline.paths import data_dir, require  # noqa: E402
+from pipeline.paths import require  # noqa: E402
 
-QA3 = data_dir() / "rgnum_bb59b233" / "qa3"  # outputs (D-RS-RELCLEAN-02: pipeline.paths)
+from rgids import GRID_RUN, QEXPORT, RGNUM_OUT  # noqa: E402,F401  (packenv run identity; MATCH_RGNUM_OUT, MATCH_QEXPORT, MATCH_GRID_RUN)
+
+QA3 = RGNUM_OUT / "qa3"  # outputs (D-RS-RELCLEAN-02: pipeline.paths); default <data_dir>/rgnum_bb59b233/qa3
 import a23_a27_states as st
 from model import bseries
 from model.phase2 import lag_basis
@@ -20,8 +22,8 @@ gb, cfg0, table, grid, lib = st.setup()
 N = 2000
 QX = str(
     require(
-        data_dir() / "qexport" / "grid-20261209-bb59b233",
-        "the per-draw export of grid-20261209-bb59b233",
+        QEXPORT,  # default <data_dir>/qexport/grid-20261209-bb59b233
+        f"the per-draw export of {GRID_RUN}",
         "the grid.build --export-series command in grid/GRID_MANIFEST.json",
     )
 )

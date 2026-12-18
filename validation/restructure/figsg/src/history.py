@@ -3,9 +3,12 @@ Reads ~/match_wt/qexport/evidence/tables/evidence.csv (by evidence_id); writes H
 each row is one evidence row's own value; rows without a usable total say why."""
 
 import csv
+import sys
 from pathlib import Path
 
-from pipeline.paths import worktrees_dir
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_cfg import WORK as _WORK  # noqa: E402
+from pipeline.paths import worktrees_dir  # noqa: E402
 
 EV = worktrees_dir() / "qexport/evidence/tables/evidence.csv"
 HB = 2.52653
@@ -225,7 +228,7 @@ for eid, reg, d, dd, v, lo, hi, basis, who, use, note in ROWS + GAPS:
     )
     if eid:
         assert r, eid
-with open(Path(__file__).resolve().parents[1] / "HISTORY.csv", "w", newline="") as f:
+with open(_WORK / "HISTORY.csv", "w", newline="") as f:  # MATCH_FIGSG_WORK (default validation/pilz/merge_cts/figsg_inputs)
     w = csv.DictWriter(f, fieldnames=list(out[0].keys()))
     w.writeheader()
     w.writerows(out)

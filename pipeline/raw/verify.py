@@ -35,7 +35,7 @@ def check(root: Path, require_payloads: bool = False) -> tuple[int, int, list[st
     """(files verified, payloads not present, problems) for the raw layer under root."""
     checked = missing = 0
     bad: list[str] = []
-    mo = root / "raw/MANIFEST_MANIFEST_ONLY.csv"  # release 1.0.0: linked by URL and hash, not redistributed
+    mo = root / "raw/MANIFEST_MANIFEST_ONLY.csv"  # release: linked by URL and hash, not redistributed
     not_shipped = {r["path"] for r in csv.DictReader(open(mo, newline=""))} if mo.exists() else set()
     for manifest, path_col, sha_col in MANIFESTS:
         m = root / manifest

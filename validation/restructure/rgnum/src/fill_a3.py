@@ -10,6 +10,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import grid_a3  # noqa: E402
+from rgids import GRID_NOTE  # noqa: E402  (MATCH_GRID_NOTE; default cov239 + CUTSTART + LAGFIX-06)
 
 exp, work, out = sys.argv[1:4]
 grid_a3.main(exp, work)
@@ -19,7 +20,7 @@ rid = Path(exp).name
 F["source"] = F.source.str.replace(
     "validation/restructure/artfig2/src/grid_a3.py", "validation/restructure/rgnum/src/fill_a3.py (grid_a3.py, branch restructure/combo-a5)"
 )
-F.loc[F.key != "delay_fold_h200_2030", "status"] = "filled; final grid (cov239 + CUTSTART + LAGFIX-06)"
+F.loc[F.key != "delay_fold_h200_2030", "status"] = f"filled; final grid ({GRID_NOTE})"
 rows = []
 for s in ("none", "floor", "mix", "full"):
     x = grid_a3.load(exp, f"ndaa_fy27_final+retal_tc+realloc_{s}", "delay_china_installed")
@@ -36,7 +37,7 @@ for s in ("none", "floor", "mix", "full"):
                 f"ndaa_fy27_final+retal_tc+realloc_{s}",
                 stat="5-95 range only",
                 source=f"~/match_data/qexport/{rid} (D-RS-QX-01) delay_china_installed[:, {c}]; run {rid} seeds 1-5 n {v.size}",
-                status="filled; final grid (cov239 + CUTSTART + LAGFIX-06)",
+                status=f"filled; final grid ({GRID_NOTE})",
             )
         )
 F = pd.concat([F, pd.DataFrame(rows)], ignore_index=True)

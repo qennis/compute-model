@@ -16,7 +16,7 @@ Decisions: analysis_plan/decisions.yaml D-RS-GRID-01 .. D-RS-GRID-10. In short:
   * The side an entry does not shock is not_built in an entry-alone combo (no China cells for a retaliation alone, no West compute
     cells for a policy alone): never a zero by construction (D-RS-GRID-02).
   * Engines (D-RS-GRID-03): months and compute_pct from the default config (model.bseries.series at the phase-6 lead slice: the
-    registered headline's model; West = the build-out); China h100e / gw from the D1 levels post-processor (stock_def fu) on the same runs;
+    registered headline's model; West = the build-out); China h100e / gw from the D1 levels post-processor (the config's stock_def: all by default since D-PILZ-MERGE-ALLCOMPUTE-01, fu before) on the same runs;
     West h100e / gw from the C2 min-of-paths core (model.west_core stockflow, a levels-only run beside the default; provisional
     while the flag is off by default); v2 states' West months from the B1 runner (variant main), their West h100e / gw from the C2
     core on B1's texts.
@@ -1109,8 +1109,22 @@ def export_columns(labels) -> dict:
     }
 
 
-def export_arrays(L, W, wkey, s, cut, ids, labels, cts_series=None) -> dict:
-    """One combo-seed's arrays, read from the same objects core_job's cells read (no recomputation)."""
+def mirror_of(Pd, cfg, n, labels):
+    """export_arrays' mirror argument (D-PILZ-MERGE-MIRROR-01): None under model.us_stock_mirror off (the export unchanged), else the
+    per-draw factor at the export's quarter ends and at end-2026 (west_core.mirror_factor; ones under stock_def all)."""
+    from model import west_core
+
+    if not west_core.mirror_on(cfg):
+        return None
+    t = west_core.quarter_end_years(labels)
+    return {"q": west_core.mirror_factor(Pd, cfg, n, t), "end2026": west_core.mirror_factor(Pd, cfg, n, [2027.0])[:, 0]}
+
+
+def export_arrays(L, W, wkey, s, cut, ids, labels, cts_series=None, mirror=None) -> dict:
+    """One combo-seed's arrays, read from the same objects core_job's cells read (no recomputation). mirror (D-PILZ-MERGE-MIRROR-01,
+    model.us_stock_mirror on): {"q": (N, quarters) factor, "end2026": (N,)} from west_core.mirror_factor; adds the US and West
+    installed stock on China's stock definition, {us,west}_installed_mirror_{baseline,shocked} and _end2026_baseline (the all-chips
+    lines are unchanged); None: nothing added."""
     jl = labels.index(EXPORT_LAST)
     ns, nq = cn_level_step(jl) + 1, jl + 1
     n = len(cut)
@@ -1135,6 +1149,12 @@ def export_arrays(L, W, wkey, s, cut, ids, labels, cts_series=None) -> dict:
             out[f"us_{ln}_shocked"] = W[f"{wkey}|us_{ln}"][:, :nq] / div
     for r_ in ("us", "west"):
         out[f"{r_}_installed_end2026_baseline"] = W[f"cts|{r_}|installed_end2026"] / 1e6
+    if mirror is not None:  # D-PILZ-MERGE-MIRROR-01: the West carries the US share (no allied rows; allies are 12-14% of it)
+        for r_ in ("us", "west"):
+            out[f"{r_}_installed_mirror_end2026_baseline"] = out[f"{r_}_installed_end2026_baseline"] * mirror["end2026"]
+            for lev in ("baseline", "shocked"):
+                if f"{r_}_installed_{lev}" in out:
+                    out[f"{r_}_installed_mirror_{lev}"] = out[f"{r_}_installed_{lev}"] * mirror["q"][:, :nq]
     out["h100e_per_b300e"] = W["cts|h100e_per_b300e"]
     cols = cut[:, None] + np.arange(s[EXPORT_DELAYS[0]].shape[1])[None, :]
     keep = cols < ns
@@ -1159,7 +1179,7 @@ def export_family(key: str) -> str:
         return "china_flow"
     if key.startswith("china_") or key == "cts_china_scope_all_baseline":
         return "china_level"
-    if key.endswith("_installed_end2026_baseline"):
+    if key.endswith(("_installed_end2026_baseline", "_installed_mirror_end2026_baseline")):
         return "west_t0"
     return "west_level"
 
@@ -1215,12 +1235,19 @@ def export_manifest(root, run_id, seeds, n, tree, combos=EXPORT_COMBOS) -> dict:
             "domestic_production_keys": ["domestic"],
             "domestic_incl_foreign_dies_keys": ["domestic", "stockpile"],
             "added_q_basis": (
-                "what enters the counted stock in the quarter: under stock_def fu (the default) at each "
+                "what enters the counted stock in the quarter: under stock_def fu (the default before D-PILZ-MERGE-ALLCOMPUTE-01) at each "
                 "stream's FU share, not every chip made; under stock_def all, every chip"
             ),
             "stock_def": setup()[0]["model"].get("stock_def", "all"),
         },
         "regions": {"west_*": "the C2 core's West (US + allies; the GRID's west cells)", "us_*": "the C2 core's US alone (west_core['us'])"},
+        **({} if setup()[0]["model"].get("us_stock_mirror", "off") in ("off", False) else {"mirror": (
+            "D-PILZ-MERGE-MIRROR-01 (model.us_stock_mirror on): us|west_installed_mirror_* "
+            "are the all-chips us|west_installed_* x west_core.mirror_factor, the US stock on China's stock definition (stock_def fu: x the US "
+            "large-cluster share west_core.us_fu_share.T2k.<y>; fu_pen: x s + d (1 - s), d west_core.mirror_d: China's conv.small_cluster_value on the draw under small_cluster_d row, "
+            "the s1..s3 scenario formula with the US's own R = s / (1 - s) under the scenarios, D-PILZ-MERGE-INTEG-01; "
+            "all: x 1). Every China-vs-US comparison (multiple, years behind, US level beside China) reads them when present"
+        )}),
         "combos": {
             EXPORT_BASELINE: "no new controls: the baseline arrays of " + "+".join(HEADLINE) + " (cfg_model {}, the config's own)",
             **{k: "package paired with its trigger retaliation, as in GRID.csv; baseline arrays are this combo's own (its cfg_model)" for k in combos},
@@ -1251,7 +1278,7 @@ def export_manifest(root, run_id, seeds, n, tree, combos=EXPORT_COMBOS) -> dict:
         "cts_multiple": (
             "the builder's CTS inputs (cts_table / china_cts_points) are baseline-only: US installed (us_installed_*) and "
             "China's Q4-scope stock under stock_def all (cts_china_scope_all_baseline). Under a package the builder has no "
-            "stock_def-all China series; china_installed_total_* (stock_def fu, the grid's h100e cells) is what exists"
+            "stock_def-all China series; china_installed_total_* (the config's stock_def, the grid's h100e cells) is what exists"
         ),
         "quarter_labels": labels[: labels.index(EXPORT_LAST) + 1],
         "columns": export_columns(labels),
@@ -1300,6 +1327,7 @@ def core_job(args) -> str:
     cts: dict = defaultdict(list)
     fade: dict = defaultdict(list)
     xab: dict = defaultdict(list)  # (combo, year, sector) -> per-seed x (the extra pool rented abroad, summed over the year)
+    wmir: dict = defaultdict(list)  # (combo, line, horizon, level) -> per-seed West on China's stock definition (us_stock_mirror on)
     d1gap = 0.0
     for seed in seeds:
         P = batch_P(table, cfg, seed, n)
@@ -1406,8 +1434,9 @@ def core_job(args) -> str:
                     acc[(k, "china", "gw", "installed_power_derived", lab, lev, "")].append(L[lev]["gw_installed_power"]["total"][rowsN, j])
             # West levels (C2 core; H100e -> M H100e) and relative h100e
             wkey = f"core|{r}|{int(sunset_of(cfg, c['c_A']))}" if r != "R0" else None
+            mir = mirror_of(Pd, cfg, n, labels)  # D-PILZ-MERGE-MIRROR-01: None under model.us_stock_mirror off
             if export and k in export_combos:  # D-RS-QX-01: the arrays above, as the cells read them, per draw
-                xs = export_arrays(L, W, wkey, s, cut, ids, labels, cts_series if k == "+".join(HEADLINE) else None)
+                xs = export_arrays(L, W, wkey, s, cut, ids, labels, cts_series if k == "+".join(HEADLINE) else None, mir)
                 export_write(export, k, seed, xs)
                 if k == "+".join(HEADLINE):  # the no-new-controls path: this combo's baseline (cfg_model {}: the config's own)
                     export_write(export, EXPORT_BASELINE, seed, {k_: v_ for k_, v_ in xs.items() if not k_.endswith("_shocked") and k_ not in EXPORT_DELAYS})
@@ -1418,6 +1447,10 @@ def core_job(args) -> str:
                         b, sh_ = W[f"core|base|{ln}"][rowsN, j] / div, W[f"{wkey}|{ln}"][rowsN, j] / div
                         acc[(k, "west", "h100e" if ln not in ("installed_power", "power_short") else "gw", ln, lab, "baseline", "")].append(b)
                         acc[(k, "west", "h100e" if ln not in ("installed_power", "power_short") else "gw", ln, lab, "shocked", "")].append(sh_)
+                        if mir is not None and ln in ("installed", "in_use", "added_q"):  # D-PILZ-MERGE-MIRROR-01: the relative h100e cells
+                            f_ = mir["q"][rowsN, np.minimum(j, mir["q"].shape[1] - 1)]
+                            wmir[(k, ln, lab, "baseline")].append(b * f_)
+                            wmir[(k, ln, lab, "shocked")].append(sh_ * f_)
             # usd (USD million)
             ann = lambda share, val, cut=cut: rest.annual_usd(share, val, cut, START_YEAR)
             if "rest_loss" in s:
@@ -1540,7 +1573,10 @@ def core_job(args) -> str:
             if side == "west" and line in ("installed", "in_use", "added_q") and (k, "china", "h100e", line, hz_, "baseline", "") in acc:
                 cb = np.concatenate(acc[(k, "china", "h100e", line, hz_, "baseline", "")])
                 cs = np.concatenate(acc[(k, "china", "h100e", line, hz_, "shocked", "")])
-                w.add_relative(c["entry"], k, "h100e", line, hz_, (cb, cs), (x, sh_), grade="D", status="provisional")
+                wr = (x, sh_)
+                if (k, line, hz_, "baseline") in wmir:  # D-PILZ-MERGE-MIRROR-01: China against the West on the same stock definition
+                    wr = (np.concatenate(wmir[(k, line, hz_, "baseline")]), np.concatenate(wmir[(k, line, hz_, "shocked")]))
+                w.add_relative(c["entry"], k, "h100e", line, hz_, (cb, cs), wr, grade="D", status="provisional")
             if side == "west" and line == "installed":  # the supply path is the installed stock (D-RS-C2-09)
                 w.add_levels(c["entry"], k, "west", "h100e", "supply_capacity", hz_, x, sh_, grade=grade, status=status)
             continue

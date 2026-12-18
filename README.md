@@ -4,12 +4,15 @@ A stock-and-flow Monte Carlo model of how much the FY27 NDAA's chip and chipmaki
 10323) delay China's installed AI compute, net of China's response (reallocating tools to its AI fabs, domestic substitution) and of
 Chinese retaliation on the West's inputs. Every parameter is derived from captured evidence (`evidence/`), every modelling choice is
 a numbered decision (`analysis_plan/decisions.yaml`), and every result is per run: each scenario is run 10,000 times (seeds 1-5 x
-2,000) and figures report the median and the 5th-95th percentile. This repository is release 1.0.0: the model, its evidence base,
-the final results grid (run `grid-20261209-bb59b233`, re-built here as `grid-20261214-v1.0.0`), and the code and inputs that make
+2,000) and figures report the median and the 5th-95th percentile. This repository is release 1.1.0: the model, its evidence base,
+the final results grid (run `grid-20261218-4b99f683`), and the code and inputs that make
 every number and figure of the ChinaTalk article. The code and folders keep the working name MATCH.
 
-**Headline.** The FY27 NDAA package alone delays China's installed AI compute by a median 8.4 months at end-2030 (5-95%: 3.0 to
-15.6 months; key `delay_ndaa_2030` in `outputs/ARTICLE_NUMBERS.csv`). Sec. 10323 alone: 7.4 months (2.1 to 14.5).
+**Headline.** The FY27 NDAA package alone delays China's installed AI compute (all AI chips, in H100-equivalents) by a median
+7.0 months at end-2030 (5-95%: 2.6 to 13.0 months; key `delay_ndaa_2030` in `outputs/ARTICLE_NUMBERS.csv`). Sec. 10323 alone:
+4.9 months (1.2 to 11.2). Every China-vs-US comparison counts both sides on the same stock definition; the frontier-usable stock
+(clusters of 2,000 or more accelerators) and the other definitions are named sensitivities (`outputs/STOCK_DEFINITIONS.csv`).
+What changed since 1.0.0, and every published number that moved: `CHANGELOG.md`.
 
 ## Quick start
 
@@ -58,8 +61,10 @@ the captures are in `data/captures_2026-12-09_artfig/` with the sha256 listed in
 | `analysis_plan/` | the frozen analysis plan, the deviations from it, and the decision register (`decisions.yaml`) |
 | `econ/`, `draws/`, `pipeline/` | the West's dollar-loss engine, the shared draw index, and everything around the model (raw layer, evidence, derivations, runs, validation, reports) |
 | `validation/restructure/artfig`, `artfig2`, `rgnum` | the figure and article-number scripts (captions cite them by these paths) |
+| `validation/pilz/` | the 1.1.0 changes (stock definition and US mirror, smuggling, bandwidth, per-chip gain, wafer split, H200s in Hong Kong, remote access): each change's code, results (`RESULTS.csv`), checks and debate records |
+| `CHANGELOG.md`, `docs/numbers_diff_1.1.0.csv` | every change by release; every number 1.0.0 published, old and new, with the reason |
 | `raw/` | the raw layer: `bills/` (bill texts), `sources/` and `trade/` (the archived sources and trade-data responses that can be redistributed), `legacy/`, `manifests/` (every raw file with its SHA-256, shipped or not), and the release manifests below |
-| `data/` | the inputs the grid and the figures read that are not model code: the B1 per-run cuts, the West step-draw files of the dollar runs (`a2-rv2-floor002-lfp237-05c8907d14ad`, build 98a6372d), the per-run arrays of A11/A12/A21, the FY27 NDAA text capture, the A3/A20 retaliation evidence rows, the A22/A24 captures that can be redistributed |
+| `data/` | the inputs the grid and the figures read that are not model code: the B1 per-run cuts, the West step-draw files of the dollar runs (`a2-rv2-floor002-lfp237-05c8907d14ad`, build 98a6372d), the per-run arrays of A11/A12/A21, the FY27 NDAA text capture, the A3/A20 retaliation evidence rows, the A22/A24 captures that can be redistributed, and the Epoch AI datasets (CC BY 4.0) the 1.1.0 evidence reads (`data/captures_2026-12-1*`) |
 | `tests/` | the test suite |
 | `docs/` | methods, ODD, model card, data dictionary, assumption register, gap list |
 | `research/`, `sourcing/`, `pair*/`, `_shared/`, `trade_data/` | the research behind the evidence, and the trade-data scripts |
@@ -71,12 +76,12 @@ name the maintainer's working folders, which are not part of the release.
 
 ## What ships, what is linked, what is withheld
 
-**Shipped** (`raw/MANIFEST_SHIPPED.csv`, 2,757 files: path, bytes, SHA-256, category, URL, Wayback link, retrieval time): the
+**Shipped** (`raw/MANIFEST_SHIPPED.csv`, 2,767 files: path, bytes, SHA-256, category, URL, Wayback link, retrieval time): the
 2,736 raw-layer files that can be redistributed (government documents, company filings and disclosures, statistics, open-licence
-pages; about 0.95 GB in `raw/sources/` and `raw/trade/`), and the 21 captures and statistics the figures read that can be redistributed (US government documents, GACC
-statistics, ChinaTalk's own article; `data/`, `raw/trade_v2/gacc/`).
+pages; about 0.95 GB in `raw/sources/` and `raw/trade/`), and the 31 captures and statistics the figures and the evidence read that can be redistributed (US government documents, GACC
+statistics, ChinaTalk's own article, Epoch AI datasets; `data/`, `raw/trade_v2/gacc/`).
 
-**Linked, not rehosted** (`raw/MANIFEST_MANIFEST_ONLY.csv`, 4,895 files: URL, SHA-256, Wayback link where known, retrieval time):
+**Linked, not rehosted** (`raw/MANIFEST_MANIFEST_ONLY.csv`, 5,556 files: URL, SHA-256, Wayback link where known, retrieval time):
 third-party copyrighted pages and documents (news, company pages that are not filings, broker research, transcripts, licensed
 papers), the research agents' source excerpts and the saved copies of sources inside provenance records, archived pages that embed a
 site's own client-side API key or a session token, and two public sources: the website of the pseudonymous source "Lithos" (Lithos Graphein, 'The
@@ -88,12 +93,13 @@ shipped either.
 
 **UN Comtrade.** Comtrade's terms allow re-dissemination of at most 100,000 records; the project pulled about 1.5 million distinct
 records. No Comtrade response and no record-level table derived from them ships. `raw/COMTRADE_QUERIES.csv` lists every query
-(549, with the file's SHA-256 and retrieval time), and `trade_data/scripts/` re-pulls them with your own API key (`.env.example`);
+(630, with the file's SHA-256 and retrieval time), and `trade_data/scripts/` re-pulls them with your own API key (`.env.example`);
 the aggregated series the evidence cites (`trade_data/out/`) ship.
 
 **Withheld** (not shipped, not listed):
 - paid SemiAnalysis reports and excerpts, and the SemiAnalysis newsletter captures (paid and free pages could not be told apart);
-- a private interview of 4 Dec 2026 with a practitioner, its transcript and claims files;
+- a private interview of 4 Dec 2026 with a practitioner, its transcript and claims files (the 17 Dec 2026 call with Konstantin
+  Pilz (CTS) is not withheld: it is cited by name as "Konstantin Pilz (CTS), conversation with the author, 17 Dec 2026");
 - an unpublished internal brief on the FY27 NDAA provisions' history (its capture manifest row stays, marked).
 
 The evidence rows that cite withheld material keep their ids, values, units, grades and source titles, so every derivation and every
@@ -128,25 +134,9 @@ archived third-party pages or words the generic rule misreads).
 Every number in the text is a row of `outputs/ARTICLE_NUMBERS.csv` (key, quantity, scenario, date, unit, p05-p95, runs, run id,
 source column). The captions (`outputs/captions.txt`) name the script and data file of each figure.
 
-## Changes since the published article pack (9 Dec 2026)
+## Changes
 
-- Two small model corrections, approved for 1.0.0 (decision `D-RS-RCREG-02`, results in `-02a`): a level below everything the
-  no-new-controls path showed is dated from the path's start (LAGFIX-06 fix B), and the start of the `overwatch_ndaa10321_tighten`
-  state (Sec. 10321 thresholds lowered from month 18) is counted from the rounded cut, so it falls within half a quarter of the
-  statutory date. Only that named state's grid rows move (268 rows); no article number and no figure changes.
-- A10's grey bars (what the package's servicing cut removes from China's non-AI fleet) are the paired reading against the same package
-  with no service fade on the same runs, in place of the capped upper reading (decision `D-RS-A10PAIR-01`;
-  `validation/restructure/a10pair/`): 2028 $0-6.1bn and 2030 $2.0-11bn (5th-95th percentile; was $0-7.3bn and $3.7-17bn). The grid's
-  `fade_loss` rest-fleet cells of the headline package (4 rows) carry the same reading.
-- A1 and A15 show the FY27 NDAA package alone, with no retaliation (decision `D-RS-NORETAL-01`; retaliation is the companion
-  article's subject): the US line is the US's no-new-controls path, which the package does not change. China's numbers are
-  unchanged; the end-2030 US/China multiple under the package moves from 45.2x to 45.5x (5-95%: 23-89) and US installed compute at
-  end-2030 from 509 to 513 million H100e (median). A17 stays the full model diagram.
-- The 32 evidence rows quoting primary legal text (S. 4281, H.R. 8170 and its House substitute, the Congressional Record of 14 Jul
-  2026), ungraded before, are graded A. No derivation cites them: no parameter's grade or value changes.
-- A17 counts the model as released (tests and decisions of this tree).
-- The parameter generator sorts duplicate parameter rows stably (`sort_values(kind="stable")`), so `make params` gives the same
-  bytes on Linux and macOS.
+Every change by release, with the published numbers that moved, is in `CHANGELOG.md`.
 
 ## Licences
 
@@ -158,4 +148,4 @@ source column). The captions (`outputs/captions.txt`) name the script and data f
 
 ## Citation
 
-Quinn Ennis (ChinaTalk), *ChinaTalk compute model*, version 1.0.0, released 9 December 2026. See `CITATION.cff`.
+Quinn Ennis (ChinaTalk), *ChinaTalk compute model*, version 1.1.0, released 19 December 2026. See `CITATION.cff`.

@@ -4,6 +4,9 @@ import sys
 from pathlib import Path
 import pandas as pd
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from rgids import GRID_NOTE, GRID_RUN, model_checkout  # noqa: E402
+
 P = Path(sys.argv[1])
 D = pd.read_csv(P / "FINAL_NUMBERS_DIFF.csv")
 
@@ -18,7 +21,7 @@ def n(f):  # noqa: E302
     )
 
 
-R = "final model code bb59b233 (checkout 57576bbe) / grid-20261209-bb59b233 (cov239 + CUTSTART + LAGFIX-06)"
+R = f"final {model_checkout()} / {GRID_RUN} ({GRID_NOTE})"  # packenv / rgids; default = the 9 Dec text
 rows = [
     (
         "ARTICLE_NUMBERS.csv",

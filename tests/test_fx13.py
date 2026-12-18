@@ -28,12 +28,20 @@ D345A = {
     "west_reroute": "instant",
     "cut_start_floor": "none",
     "lag_rule": "lagfix02",
+    "smuggled_anchor": "fab",  # D-PILZ-MERGE-SMUGGLING-01/-02: the chain steps carry the smuggled stream before the flip
+    "smuggled_response": "share",  # D-PILZ-MERGE-SMUGGLING-03: and its response before the one-for-one bound
+    "stock_def": "fu",  # D-PILZ-MERGE-INTEG-06: and the other PILZ flips' rules before
+    "licensed_hk_stock": "off",
+    "rented_us_migration": "none",
+    "us_stock_mirror": "off",
 }  # D345a: every chain8b step carries D339's rule before
 
 
 @functools.cache
 def _setup():
     cfg = yaml.safe_load(open("configs/toy.yaml"))
+    # D-PILZ-MERGE-ALLCOMPUTE-01: FX13's bound is on the frontier-usable stock (the default before; variant stock_fu_t2k)
+    cfg = dict(cfg, model=dict(cfg["model"], **cfg["variants"]["stock_fu_t2k"]))
     table = apply_overrides(load_params(cfg["params_dir"]), cfg.get("overrides"))
     return dict(cfg, phase2=cfg["phase6"]), table, make_grid(cfg["horizon"])
 
@@ -81,6 +89,12 @@ def test_flags_variants_sets_chain_and_unread_rows():
             "west_reroute": "instant",
             "cut_start_floor": "none",
             "lag_rule": "lagfix02",
+            "smuggled_anchor": "fab",  # D-PILZ-MERGE-SMUGGLING-01/-02: the chain steps carry the smuggled stream before the flip
+            "smuggled_response": "share",  # D-PILZ-MERGE-SMUGGLING-03: and its response before the one-for-one bound
+            "stock_def": "fu",  # D-PILZ-MERGE-INTEG-06: and the other PILZ flips' rules before
+            "licensed_hk_stock": "off",
+            "rented_us_migration": "none",
+            "us_stock_mirror": "off",
             "rent_fu_bound": "one",
             "licensed_lift": "quarterly",
         }
@@ -98,6 +112,12 @@ def test_flags_variants_sets_chain_and_unread_rows():
             "west_reroute": "instant",
             "cut_start_floor": "none",
             "lag_rule": "lagfix02",
+            "smuggled_anchor": "fab",  # D-PILZ-MERGE-SMUGGLING-01/-02: the chain steps carry the smuggled stream before the flip
+            "smuggled_response": "share",  # D-PILZ-MERGE-SMUGGLING-03: and its response before the one-for-one bound
+            "stock_def": "fu",  # D-PILZ-MERGE-INTEG-06: and the other PILZ flips' rules before
+            "licensed_hk_stock": "off",
+            "rented_us_migration": "none",
+            "us_stock_mirror": "off",
             "licensed_lift": "quarterly",
         }
         | obc

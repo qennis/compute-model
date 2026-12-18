@@ -97,13 +97,27 @@ def test_the_variant_is_the_previous_default_bit_for_bit():
     assert new["model"].pop("cut_start_floor") == "none"
     # D-RS-RED-07/08: ussite's keys (D-RS-USS-01/02); none is the rule before (no migration), m and clock are read only under share
     assert {k: new["model"].pop(k) for k in ("rented_us_migration", "rented_us_migr_m", "rented_us_migr_clock")} == {
-        "rented_us_migration": "none",
-        "rented_us_migr_m": "quarter",
+        "rented_us_migration": "share",  # D-PILZ-MERGE-REMOTE-01: share at the drawn m is the default since; none the rule before
+        "rented_us_migr_m": "drawn",
         "rented_us_migr_clock": "increment",
     }
     # D-RS-LAGFIX-06c: lag_rule is read only by the delay lookup (phase2.lag / bseries.lag), never by china.simulate; lagfix06 is
     # the code's reading of a config without it
     assert new["model"].pop("lag_rule") == "lagfix06"
+    # D-PILZ-WAFER-02: chip_gain_form lumped (the default) is the rule before; chip_gain_break is read only under factors
+    assert new["model"].pop("chip_gain_form") == "lumped" and new["model"].pop("chip_gain_break") == 2030.0
+    # D-PILZ-MERGE-INTEG-02: the Pilz lanes' and merge workers' keys. stock_def fu at T2k (variant stock_fu_t2k) is the rule before
+    # D-PILZ-MERGE-ALLCOMPUTE-01; licensed_hk_stock off (D-PILZ-MERGE-H200-05) and us_stock_mirror off (D-PILZ-MERGE-MIRROR-01) are the
+    # rule before and the code's reading of a config without them; nonhbm_count tier, chip_growth_basis flat, pkg_penalty none (the
+    # lanes' defaults) and small_cluster_d row (read only under fu_pen) are the code's reading of a config without them
+    new = variant_cfg(variant_cfg(variant_cfg(new, "stock_fu_t2k"), "licensed_hk_stock_off"), "us_mirror_off")
+    assert new["model"]["stock_def"] == "fu" and new["model"].get("fu_threshold", "T2k") == old["model"].get("fu_threshold", "T2k") == "T2k"
+    assert {k: new["model"].pop(k) for k in ("licensed_hk_stock", "us_stock_mirror", "nonhbm_count", "chip_growth_basis", "pkg_penalty", "small_cluster_d")} == {
+        "licensed_hk_stock": "off", "us_stock_mirror": "off", "nonhbm_count": "tier", "chip_growth_basis": "flat", "pkg_penalty": "none", "small_cluster_d": "row"}
+    # D-PILZ-MERGE-SMUGGLING-01: smuggled_anchor world is the default since the merge, and a config without it reads fab, the rule before
+    assert new["model"].pop("smuggled_anchor") == "world"
+    # D-PILZ-MERGE-SMUGGLING-03: smuggled_response replace is the default since -03, and a config without it reads share, the rule before
+    assert new["model"].pop("smuggled_response") == "replace"
     assert new["model"].pop("stock0_basis") == "output" and new["model"].pop("west_reroute") == "instant" and new["model"] == old["model"]
     p = values(table)
     specs = phase2.specs(dict(cfg, phase2=cfg["phase6"]))[0]

@@ -2734,12 +2734,18 @@ def direction_items(run_dir: Path, cfg: dict, params_used: pd.DataFrame, resist:
         + ", `mem.alt_inference_value`), which makes an HBM cut cheaper for China"
     )
     fu, fr = _central(params_used, "conv.fu.share_new.T2k"), _central(params_used, "nonfab.rented.fu_share")
-    down.append(
-        "compute rented abroad counts in full in the frontier-usable stock"
-        + (f" (share {fr})" if fr else "")
-        + " and the bill does not cut it (Commerce's remote-access rule cuts it in the baseline "
-        "and every scenario alike, D287), while domestic output counts at a share" + (f" (central {fu})" if fu else "") + ", which dilutes the bill's cut"
-    )
+    if (cfg.get("model") or {}).get("stock_def", "all") == "all":  # D-PILZ-MERGE-ALLCOMPUTE-01: every chip counts in full
+        down.append(
+            "compute rented abroad counts in China's stock and the bill does not cut it (Commerce's remote-access rule cuts it in the "
+            "baseline and every scenario alike, D287)"
+        )
+    else:
+        down.append(
+            "compute rented abroad counts in full in the frontier-usable stock"
+            + (f" (share {fr})" if fr else "")
+            + " and the bill does not cut it (Commerce's remote-access rule cuts it in the baseline "
+            "and every scenario alike, D287), while domestic output counts at a share" + (f" (central {fu})" if fu else "") + ", which dilutes the bill's cut"
+        )
     gg = _central(params_used, "west.gate_growth")
     down.append(
         "the West's data-centre power additions grow slowly"
@@ -3436,6 +3442,9 @@ def held_has(run_dir: Path, block: str) -> bool:
 PART_WORDS = {"light_src": "the light source", "resist": "the resist supply"}
 
 
+STOCK_WORDS = {"fu": "frontier-usable ", "fu_pen": "penalised all-compute "}  # the starting stock's name by model.stock_def (all: none)
+
+
 def leased_share(run_dir: Path, cfg: dict, params_used: pd.DataFrame) -> np.ndarray | None:
     """Per draw, the leased part of China's starting stock as china.simulate sets it (conv.rent_stock0 x conv.N_Z0_quarters x
     nonfab.rented.fu_share over the frontier-usable starting stock under stock_def fu, with the compliant cards' and the IDC upside's
@@ -3455,25 +3464,37 @@ def leased_share(run_dir: Path, cfg: dict, params_used: pd.DataFrame) -> np.ndar
         return np.full(len(X), float(v)) if v not in ("", None) else None
 
     tier = m.get("fu_threshold", "T2k")
-    fu = m.get("stock_def", "all") == "fu"
+    fu = m.get("stock_def", "all") in ("fu", "fu_pen")
+    # stock_def fu_pen (D-PILZ-ALLCOMPUTE-02; china.stock_pen): the FU weights at w + d(1 - w), the FU starting stock at FU + d(all - FU)
+    d = None
+    if m.get("stock_def", "all") == "fu_pen":  # model.small_cluster_d (D-PILZ-MERGE-ALLCOMPUTE-01): the row or a scenario's per-draw d
+        from model.china import SCV_ROWS, stock_pen
+        need = SCV_ROWS[m.get("small_cluster_d", "row")] + ("conv.N_Z0_quarters", "conv.N_Z0_quarters.in_china", f"conv.fu.N_Z0_quarters.{tier}",
+                                                          "conv.fu.N_Z0_quarters.T2k.in_china")
+        rows_d = {k: row(k) for k in need}
+        if all(v is not None for k, v in rows_d.items() if k in SCV_ROWS[m.get("small_cluster_d", "row")]):
+            d = np.broadcast_to(np.asarray(stock_pen(m, rows_d), float), (len(X),))
+    pen = (lambda w: w) if d is None else (lambda w: w + d * (1 - w))  # noqa: E731
     r0, nz0 = row("conv.rent_stock0"), row("conv.N_Z0_quarters")
     if r0 is None or nz0 is None:
         return None
     if not fu and m.get("compliant_stock0", "none") != "in" and m.get("stock_idc", "none") != "high":
         return r0
     n0, wr = (row(f"conv.fu.N_Z0_quarters.{tier}"), row("nonfab.rented.fu_share")) if fu else (nz0, np.ones(len(X)))
-    if n0 is None or wr is None:
+    if n0 is None or wr is None or (fu and d is None and m.get("stock_def") == "fu_pen"):
         return None
+    if d is not None:
+        n0, wr = n0 + d * (nz0 - n0), pen(wr)
     if m.get("compliant_stock0", "none") == "in":
         cs0, out_q, wc = row("conv.compliant_stock0"), row("conv.output_mh100e_q"), row(f"nonfab.compliant.fu_share.{tier}")
         if cs0 is None or out_q is None or wc is None:
             return None
-        n0 = n0 + cs0 / out_q * (wc if fu else 1.0)
+        n0 = n0 + cs0 / out_q * (pen(wc) if fu else 1.0)
     if m.get("stock_idc", "none") == "high":
         idc, out_q, wl = row("conv.idc_extra"), row("conv.output_mh100e_q"), row(f"nonfab.licensed.fu_share.{tier}")
         if idc is None or out_q is None or wl is None:
             return None
-        n0 = n0 + idc / out_q * (wl if fu else 1.0)
+        n0 = n0 + idc / out_q * (pen(wl) if fu else 1.0)
     top = row(f"conv.fu.rent_share_max.{tier}") if fu and m.get("rent_fu_bound", "one") == "record" else None
     return np.minimum(top if top is not None else 1.0, r0 * nz0 * wr / n0)
 
@@ -3489,7 +3510,7 @@ def lag_basis_sentence(s: Sources) -> str:
     if sh is not None and len(sh):
         rr = s.params_used.set_index("param").value_central.get("nonfab.rented.rule_reach", "")
         why = (
-            f" (compute rented abroad is a median {np.median(sh):.0%} of China's {'frontier-usable ' if m.get('stock_def') == 'fu' else ''}"
+            f" (compute rented abroad is a median {np.median(sh):.0%} of China's {STOCK_WORDS.get(m.get('stock_def'), '')}"
             f"starting stock, 5-95% {np.quantile(sh, 0.05):.0%} to {np.quantile(sh, 0.95):.0%}"
             + (f", and the rule takes a central {float(rr):.0%} of it" if rr not in ("", None) else "")
             + ")"

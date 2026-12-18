@@ -5,8 +5,14 @@ Usage:
     python realloc_coverage.py PRE_A5_COVERAGE_CSV FINAL_FILL_KEYS_CSV FINAL_A10_DATA_CSV FINAL_QEXPORT_DIR FINAL_RUN_LABEL OUT_CSV
 The old and cov239-only columns are copied from the pack's _pre_a5/REALLOC_COVERAGE_A4.csv (its old_value / new_value); the final
 column is recomputed from the final fill run, the final A10_data.csv and the final per-draw export.
+
+PILZ-MERGE prep (18 Dec 2026): A10's grey rows may be the paired reading (D-RS-A10PAIR-01: source 'a10pair A10PAIR_keys.csv
+fade_loss_rest_fleet_usd_<y>_paired ...'), read under the grid key fade_loss_rest_fleet_usd_<y> and labelled A10PAIR_keys.csv; the
+floor reallocation state is withdrawn (release-clean ae4e0a0b): a state whose export dir is absent is skipped, and the old keys with no
+final value are written as 'withdrawn (floor state dropped)' when they are floor keys (any other missing key still stops the script).
 """
 
+import re
 import sys
 from pathlib import Path
 
@@ -36,9 +42,13 @@ def main(pre, fill, a10, qx, label, out):
     for k in K.index:
         new[k] = (fmt(k, K.loc[k]), run_fill)
     for _, r in A.iterrows():
-        new[f"A10 {r.source.rsplit('key ', 1)[1]} ({r.panel})"] = (f"${fmt_bn(r.p05)}-{fmt_bn(r.p95)}bn", f"{label} GRID.csv")
+        pk = re.search(r"A10PAIR_keys\.csv (fade_loss_rest_fleet_usd_\d{4})_paired", r.source)
+        key, src = (pk.group(1), "A10PAIR_keys.csv (paired)") if pk else (r.source.rsplit("key ", 1)[1], f"{label} GRID.csv")
+        new[f"A10 {key} ({r.panel})"] = (f"${fmt_bn(r.p05)}-{fmt_bn(r.p95)}bn", src)
     for s in ("none", "floor", "mix", "full"):
         c = f"ndaa_fy27_final+retal_tc+realloc_{s}"
+        if s == "floor" and not Path(f"{qx}/{c}").is_dir():  # withdrawn state, not in exports built after release-clean ae4e0a0b
+            continue
         d = np.concatenate([np.load(f"{qx}/{c}/s{i}.npz")["delay_china_installed"] for i in range(1, 6)])
         for yr, j in (("2028", 8), ("2030", 16)):
             x = d[:, j]
@@ -46,6 +56,9 @@ def main(pre, fill, a10, qx, label, out):
                 raise SystemExit(f"{c} column {j} has NaN")
             q = np.quantile(x, [0.05, 0.95])
             new[f"delay_realloc_{s}_{yr}"] = (f"{fmt_months(q[0])}-{fmt_months(q[1])} months", f"{label} export")
+    for k in set(O.key) - set(new):
+        if "floor" in k:
+            new[k] = ("withdrawn (floor state dropped)", "")
     missing = set(O.key) - set(new)
     if missing:
         raise SystemExit(f"keys without a final value: {sorted(missing)}")

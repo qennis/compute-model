@@ -1,0 +1,55 @@
+label,array,n_values,max_abs_diff,bit_identical
+release-clean ed1c2050 vs HEAD fab,base:C,10800,0,True
+release-clean ed1c2050 vs HEAD fab,base:N_Z,10800,0,True
+release-clean ed1c2050 vs HEAD fab,base:made,10800,0,True
+release-clean ed1c2050 vs HEAD fab,base:chip_rate,10800,0,True
+release-clean ed1c2050 vs HEAD fab,ndaa:C,10800,0,True
+release-clean ed1c2050 vs HEAD fab,ndaa:N_Z,10800,0,True
+release-clean ed1c2050 vs HEAD fab,ndaa:made,10800,0,True
+release-clean ed1c2050 vs HEAD fab,ndaa:chip_rate,10800,0,True
+release-clean ed1c2050 vs HEAD fab,drawn rows in both (1673),1673,0 differ,True
+release-clean ed1c2050 vs HEAD fabexplicit,base:C,10800,0,True
+release-clean ed1c2050 vs HEAD fabexplicit,base:N_Z,10800,0,True
+release-clean ed1c2050 vs HEAD fabexplicit,base:made,10800,0,True
+release-clean ed1c2050 vs HEAD fabexplicit,base:chip_rate,10800,0,True
+release-clean ed1c2050 vs HEAD fabexplicit,ndaa:C,10800,0,True
+release-clean ed1c2050 vs HEAD fabexplicit,ndaa:N_Z,10800,0,True
+release-clean ed1c2050 vs HEAD fabexplicit,ndaa:made,10800,0,True
+release-clean ed1c2050 vs HEAD fabexplicit,ndaa:chip_rate,10800,0,True
+release-clean ed1c2050 vs HEAD fabexplicit,drawn rows in both (1673),1673,0 differ,True
+release-clean ed1c2050 vs HEAD world,base:C,10800,839,False
+release-clean ed1c2050 vs HEAD world,base:N_Z,10800,839,False
+release-clean ed1c2050 vs HEAD world,base:made,10800,0,True
+release-clean ed1c2050 vs HEAD world,base:chip_rate,10800,0,True
+release-clean ed1c2050 vs HEAD world,ndaa:C,10800,748,False
+release-clean ed1c2050 vs HEAD world,ndaa:N_Z,10800,748,False
+release-clean ed1c2050 vs HEAD world,ndaa:made,10800,0,True
+release-clean ed1c2050 vs HEAD world,ndaa:chip_rate,10800,0,True
+release-clean ed1c2050 vs HEAD world,drawn rows in both (1673),1673,0 differ,True
+release-clean ed1c2050 vs HEAD chipseries,base:C,10800,1.14e+03,False
+release-clean ed1c2050 vs HEAD chipseries,base:N_Z,10800,1.14e+03,False
+release-clean ed1c2050 vs HEAD chipseries,base:made,10800,230,False
+release-clean ed1c2050 vs HEAD chipseries,base:chip_rate,10800,0.973,False
+release-clean ed1c2050 vs HEAD chipseries,ndaa:C,10800,760,False
+release-clean ed1c2050 vs HEAD chipseries,ndaa:N_Z,10800,760,False
+release-clean ed1c2050 vs HEAD chipseries,ndaa:made,10800,135,False
+release-clean ed1c2050 vs HEAD chipseries,ndaa:chip_rate,10800,0.418,False
+release-clean ed1c2050 vs HEAD chipseries,drawn rows in both (1673),1673,0 differ,True
+release-clean ed1c2050 vs HEAD pkg4,base:C,10800,55.6,False
+release-clean ed1c2050 vs HEAD pkg4,base:N_Z,10800,55.6,False
+release-clean ed1c2050 vs HEAD pkg4,base:made,10800,13.4,False
+release-clean ed1c2050 vs HEAD pkg4,base:chip_rate,10800,0,True
+release-clean ed1c2050 vs HEAD pkg4,ndaa:C,10800,26.8,False
+release-clean ed1c2050 vs HEAD pkg4,ndaa:N_Z,10800,26.8,False
+release-clean ed1c2050 vs HEAD pkg4,ndaa:made,10800,6.44,False
+release-clean ed1c2050 vs HEAD pkg4,ndaa:chip_rate,10800,0,True
+release-clean ed1c2050 vs HEAD pkg4,drawn rows in both (1673),1673,0 differ,True
+release-clean ed1c2050 vs HEAD factors,base:C,10800,1.19e+03,False
+release-clean ed1c2050 vs HEAD factors,base:N_Z,10800,1.19e+03,False
+release-clean ed1c2050 vs HEAD factors,base:made,10800,329,False
+release-clean ed1c2050 vs HEAD factors,base:chip_rate,10800,0.805,False
+release-clean ed1c2050 vs HEAD factors,ndaa:C,10800,790,False
+release-clean ed1c2050 vs HEAD factors,ndaa:N_Z,10800,790,False
+release-clean ed1c2050 vs HEAD factors,ndaa:made,10800,143,False
+release-clean ed1c2050 vs HEAD factors,ndaa:chip_rate,10800,0.358,False
+release-clean ed1c2050 vs HEAD factors,drawn rows in both (1673),1673,0 differ,True

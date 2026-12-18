@@ -2,40 +2,48 @@
 grid-20261209-1857fdc1: A1 (x4), A2, A8, A9, A13, A14, A15, A18, A25, A26, NDAA_PROVISIONS.csv + captions.txt, footnotes.txt, ARTICLE_NUMBERS.csv,
 COMPLIANCE.csv. Figures go to OUT/figures/; a copy of every data CSV and the numbers go to validation/restructure/artfig/data/ (rule 6).
 
-usage: python validation/restructure/artfig/src/build_pack.py OUT_DIR"""
+usage: python validation/restructure/artfig/src/build_pack.py OUT_DIR
+Run identity (grid run, build, export, dates, caption tail) from packenv.py: MATCH_BUILD, MATCH_GRID_DATE, MATCH_GRID_RUN,
+MATCH_GRID_COMMIT, MATCH_QEXPORT, MATCH_GRID_CSV, MATCH_PACK_DATE, MATCH_NDAA_TEXT, MATCH_CAPTION_TAIL (defaults = the 9 Dec pack);
+the stock-definition wording from stockdef.py (MATCH_STOCK_DEF, MATCH_STOCK_LABEL)."""
 
 from __future__ import annotations
 
+import os
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
-import os
 import numpy as np
 import pandas as pd
-
-BUILD_X = os.environ.get("MATCH_BUILD", "bb59b233")  # the GRID-export build (one switch, shared with artgrid.py)
 
 LANE = Path(__file__).resolve().parents[1]
 REPO = LANE.parents[2]
 sys.path.append(str(REPO))  # the repo root, for pipeline.paths
 from pipeline.paths import release_dir  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import packenv  # noqa: E402  (the one place for the run identity; defaults = the 9 Dec pack)
+import stockdef  # noqa: E402  (the headline stock definition's wording)
+
+BUILD_X = packenv.BUILD  # the GRID-export build (MATCH_BUILD; one switch, shared with artgrid.py)
+RETAL_BUILD = "98a6372d"  # the retaliation dollar runs' build (A11/A12/A21): no grid dependency, fixed
+
 SRC = "validation/restructure/artfig/src"
 DATA = "validation/restructure/artfig/data"
-GRID_COMMIT = "57576bbe"
-DATED = "Estimates as of 9 Dec 2026 ({w}; FY27 NDAA final text of 8 Dec 2026)."
+GRID_COMMIT = packenv.GRID_COMMIT  # MATCH_GRID_COMMIT; default 57576bbe for bb59b233
+DATED = f"{packenv.ESTIMATES_AS_OF} ({{w}}; {packenv.NDAA_TEXT})."
 
 
 def dated(b):
     """One build-id wording everywhere: grid figures cite model code + the grid-output commit; the retaliation
     dollar figures cite the build of their runs."""
     if not b:
-        return "Sourced data as of 9 Dec 2026; no model estimate."
-    if b == "98a6372d":
-        return DATED.format(w="retaliation dollar runs at build 98a6372d")
-    return DATED.format(w=f"model code {b} (grid outputs committed at {GRID_COMMIT})")
+        return f"Sourced data as of {packenv.PACK_DATE}; no model estimate."
+    if b == RETAL_BUILD:
+        return DATED.format(w=f"retaliation dollar runs at build {RETAL_BUILD}")
+    return DATED.format(w=packenv.build_words(b))
 
 
 NCOLS = ["key", "quantity", "scenario_state", "date", "unit", "p05", "p25", "p50", "p75", "p95", "n_draws", "run_id", "source_column"]
@@ -54,13 +62,13 @@ CAPTIONS = {
         "We estimate the West's value added lost if neither truce suspension is renewed: the October 2025 package and the "
         "US-only ban return together. West = the US, Japan, South Korea, the Netherlands and Taiwan. Bars span the 5th-95th "
         "percentile of 10,000 model runs (named states: no central value); darker bars: first 12 months (2027), lighter: first "
-        "24 months (2027-28). West total, first 12 months: $320M-$1.1bn leaky, $770M-$2.3bn strict. Assumptions: two "
+        "24 months (2027-28). West total, first 12 months, 2025 dollars: $320M-$1.1bn leaky, $770M-$2.3bn strict. Assumptions: two "
         "enforcement states shown separately (leaky: rerouting tolerated; strict: third-country routes policed); contracts "
         "re-priced pro rata after 3 months; no retaliation beyond the two truce packages. * US uses, no industry row: the US-only ban's residual US use "
         "(mostly antimony), which has no industry in the input-output tables (footnote A11.4). Each package alone and China's other "
         "options are in footnote A11.3 (not drawn). {dated} Code: {src}/a11_a12_truce.py; "
         "data: {data}/A11_data.csv.",
-        "98a6372d",
+        RETAL_BUILD,
     ),
     "A12": (
         "The same two states by economy. Japan's share of the West's first-12-month loss, per run: 26-77% leaky, 15-58% "
@@ -68,7 +76,7 @@ CAPTIONS = {
         "leaky-state model runs and 45% of strict-state model runs. Shares of model runs are not probabilities. Bars span the "
         "5th-95th percentile of 10,000 model runs (named states: no central value); one colour per economy, darker: first 12 "
         "months (2027), lighter: first 24 months (2027-28). {dated} Code: {src}/a11_a12_truce.py; data: {data}/A12_data.csv.",
-        "98a6372d",
+        RETAL_BUILD,
     ),
     "A19": (
         "China's monthly exports of rare-earth permanent magnets (GACC code 85051110, the rare-earth line of HS 8505.11), "
@@ -96,7 +104,7 @@ CAPTIONS = {
         "packages lapse, leaky $320M-$1.1bn and strict $770M-$2.3bn; a licence squeeze with every text renewed $4.2bn-$12bn; "
         "a crackdown (texts lapse plus policing) $12bn-$33bn. A targeted cut of AI inputs (optics, boards, fab materials) is not in "
         "the dollar model: the model measures it in months of Western compute delay (0.3-6.0 at end-2030), so it is not shown. {dated} Code: {src}/a21_options.py; data: {data}/A21_data.csv.",
-        "98a6372d",
+        RETAL_BUILD,
     ),
     "A22": (
         "Each Chinese export control of 2025 (red) and the US concessions that followed (blue), with the calendar days between them by our "
@@ -119,13 +127,32 @@ CAPTIONS = {
         BUILD_X,
     ),
     "A17": (
-        "How the ChinaTalk compute model is built. Most inputs carry a range (1,397 of 1,699 parameter rows; the rest are "
+        "How the ChinaTalk compute model is built. Most inputs carry a range (1,441 of 1,743 parameter rows; the rest are "
         "fixed values); the grid runs each scenario 10,000 times, and figures report the median and the 5th-95th "
         "percentile of those runs (a figure run at fewer draws says so). Model size counted from this build. {dated} "
         "Code: {src}/a17_methods.py; data: {data}/A17_data.csv.",
         BUILD_X,
     ),
 }
+
+def _repro_now() -> str:
+    """A17.4 on a new build: only what this tree and the release folder show (MATCH_PUBLIC_RELEASE: tools/reproduce.sh, the manifest-only
+    captures). Without the release folder (e.g. a fresh clone) the same facts without the capture count; never a placeholder (packs2,
+    lead: the facts-based wording is accepted, no HAND-CHECK / PLEASE CONFIRM text in a pack)."""
+    rel = Path(os.environ.get("MATCH_PUBLIC_RELEASE", "<offload volume>/release/compute-model"))  # the published 1.0.0 folder (read only)
+    mo = rel / "raw" / "MANIFEST_MANIFEST_ONLY.csv"
+    if not ((rel / "tools" / "reproduce.sh").exists() and mo.exists()):
+        return (f"Reproducibility, as of {packenv.PACK_DATE}: compute-model ships tools/reproduce.sh, which rebuilds the grid, the "
+                "figure lanes and the article numbers from a checkout and compares them with the release's outputs; this pack was "
+                f"rebuilt with it on model code {packenv.BUILD}. Third-party source captures that cannot be redistributed are listed by "
+                "address and hash only (raw/MANIFEST_MANIFEST_ONLY.csv), so not every source is saved in the public repository.")
+    n_mo = sum(1 for _ in open(mo)) - 1
+    return (f"Reproducibility, as of {packenv.PACK_DATE}: compute-model 1.0.0 ships tools/reproduce.sh, which rebuilds the grid, the "
+            "figure lanes and the article numbers from a checkout and compares them with the release's outputs; this pack was rebuilt "
+            f"with it on model code {packenv.BUILD} (article numbers: no problems; what moved from 1.0.0 is listed in NUMBERS_DIFF.csv). "
+            f"In 1.0.0, {n_mo:,} third-party source captures are listed by address and hash only (raw/MANIFEST_MANIFEST_ONLY.csv), "
+            "so not every source is saved in the public repository.")
+
 
 FOOTNOTES = {
     "A3": [
@@ -136,7 +163,7 @@ FOOTNOTES = {
         "RV2D425C-MOFCOM59-suspension, grade A, verified); retaliation repository b115381.",
         "Assumptions. Enactment date: a pre-registered judgement (grade D), central 22 Dec 2026, range 15 Dec 2026-31 Jan 2027 "
         "(library/params/a1_policies.csv ndaa10323.enact_q); it is not a forecast. The model's cut start (params/scenario.csv "
-        "scenario.cut_start_q) is conditioned on the run's statutory floor (enactment + 150 days, the first whole quarter after it; D-RS-CUTSTART-01), so each quarter from 2027Q3 to 2028Q2 gets an equal share of model runs (24-25% of model runs each, run grid-20261209-bb59b233); "
+        "scenario.cut_start_q) is conditioned on the run's statutory floor (enactment + 150 days, the first whole quarter after it; D-RS-CUTSTART-01), so each quarter from 2027Q3 to 2028Q2 gets an equal share of model runs (24-25% of model runs each, run " f"{packenv.GRID_RUN}); "
         "the model starts remote access about 1.4 quarters and AI OVERWATCH about 2.1 quarters after their statutory dates at the "
         "central (D-RS-FIX237-06).",
         "Correction to the brief: Sec. 10321's denials do not expire at 18 months. 1758A has no sunset; from 18 months after "
@@ -161,9 +188,9 @@ FOOTNOTES = {
         "(D-RS-A2-04). Graphite enters only as the October package's anode block; the US-only ban's stricter graphite review is "
         "not modelled. Two US industries are hit by both states through different inputs: semiconductors (334413) and "
         "wire and cable (335920). Their losses are added without a joint cap. Combining them as independent shares instead "
-        "would lower the strict total by at most $0.7M in any run (<1%); in the leaky state the US-only ban adds nothing to them.",
+        "would lower the strict total by at most $0.7M (2025 dollars) in any run (<1%); in the leaky state the US-only ban adds nothing to them.",
         "Context, not drawn (ranges only: 5th-95th percentile, first 12 months). Each package alone: the US-only ban adds nothing "
-        "in the leaky state (zero in every model run; rerouting covers it) and $74M-$570M in the strict state. Other options "
+        "in the leaky state (zero in every model run; rerouting covers it) and $74M-$570M in the strict state (2025 dollars, as every dollar figure in this note). Other options "
         "China has, for scale only and not part of the truce collapse: a licence squeeze with every text renewed $4.2bn-$12bn; a "
         "crackdown, i.e. the texts lapse plus policing of named buyers, $12bn-$33bn. A targeted cut of AI inputs (optics, boards, "
         "fab materials) is not in the dollar model: the model measures it in months of Western compute delay, 0.3-6.0 at end-2030 "
@@ -175,13 +202,13 @@ FOOTNOTES = {
         "a2-rv2-floor002-lfp237-05c8907d14ad, restructure/lfp237 98a6372d) and the unchanged US-only-ban states "
         "(runs_c_z10f_floor002). Value added at 2025 prices.",
         "Sensitivity. The largest driver shown is the enforcement state: strict instead of leaky moves the West's first-12-month "
-        "loss from $320M-$1.1bn to $770M-$2.3bn. The ranking of inputs within a state is in A16 (separate lane).",
+        "loss from $320M-$1.1bn to $770M-$2.3bn (2025 dollars). The ranking of inputs within a state is in A16 (separate lane).",
     ],
     "A12": [
         "Same runs and method as A11. Each economy's range is across runs for that economy alone.",
         "The US share of the first-12-month loss: 4-27% leaky, 17-60% strict (5th-95th percentile, per run). Shares of model runs "
         "(e.g. 'Japan higher in 45% of model runs') describe the model's spread, not probabilities.",
-        "Sensitivity. As A11: the enforcement state moves the US loss most ($26M-$150M leaky vs $220M-$890M strict in the first 12 months).",
+        "Sensitivity. As A11: the enforcement state moves the US loss most (2025 dollars: $26M-$150M leaky vs $220M-$890M strict in the first 12 months).",
     ],
     "A19": [
         "World = the sum of every partner row in the GACC pull (the query has no world row). Oct-Dec 2025 agree to the tonne with "
@@ -200,7 +227,7 @@ FOOTNOTES = {
     ],
     "A21": [
         "Run a2-rv2-floor002-lfp237-05c8907d14ad (draws_lfp237.npz, keys <state>|output_va/year_1/ALL), contract variant Tc3. "
-        "Crackdown by economy (crackdown_y1_by_economy_* in ARTICLE_NUMBERS): US $3.4bn-$18bn, Japan $3.1bn-$8.3bn, South Korea "
+        "Crackdown by economy (crackdown_y1_by_economy_* in ARTICLE_NUMBERS), 2025 dollars: US $3.4bn-$18bn, Japan $3.1bn-$8.3bn, South Korea "
         "$1.3bn-$13bn, Netherlands $38M-$900M, Taiwan $2M-$62M (5th-95th percentile, first 12 months).",
         "The targeted AI-input cut is not in the dollar model. Its library state (a targeted cut on the AI build-out: optics, "
         "boards, fab materials) is measured in months of Western compute delay: 0.3-6.0 months at end-2030 (5th-95th "
@@ -224,24 +251,33 @@ FOOTNOTES = {
         "presumption of denial).",
     ],
     "A17": [
-        f"Current model settings named in the article (model code {BUILD_X} (grid outputs committed at {GRID_COMMIT})): grandfather window ally.leakage.window_q 1.3 quarters "
+        f"Current model settings named in the article ({packenv.build_words(BUILD_X)}): grandfather window ally.leakage.window_q 1.3 quarters "
         "(about 4 months; assumed range 1-4 quarters, 3-12 months); servicing denied = case-by-case denial 0.5 (0.1-1) "
         "(under Sec. 10323 the denial share is the bite; the general servicing cut effectiveness is not applied); servicing fade in the 'reach' form (model.fade_form: reach, "
         "fab-run calibrations kept: cal_reach_F all; ASML-gated: cal_reach_O none).",
         "Reallocation responses (library/responses): none = fabs keep their product mix (static China); mix = AI work first within "
         "each fab; full = AI first call on every tool across the fleet; floor = fleet-wide AI priority until non-AI output would "
         "fall below realloc.rest_floor of baseline, 0.6 (assumed range 0.3-0.9, grade C, by analogy).",
-        f"Model-size counts from model code {BUILD_X} (grid outputs committed at {GRID_COMMIT}, merged into the figure branch as "
-        "fddc657e; the per-run export's manifest records tree_dirty true because it was written before those grid outputs "
-        "were committed, and the two commits differ only in grid/ output files): parameter rows in the parameter table "
+        (
+            f"Model-size counts from model code {BUILD_X} (grid outputs committed at {GRID_COMMIT}, merged into the figure branch as "
+            "fddc657e; the per-run export's manifest records tree_dirty true because it was written before those grid outputs "
+            "were committed, and the two commits differ only in grid/ output files): "
+            if BUILD_X == packenv.OLD_BUILD  # the 9 Dec build's provenance note, kept verbatim
+            else f"Model-size counts from {packenv.build_words(BUILD_X)}: "
+        )
+        + "parameter rows in the parameter table "
         "(grid/build.py setup), ranged rows (low < high), evidence claims (evidence/tables/evidence.csv), test functions "
         "(tests/), decisions (analysis_plan/decisions.yaml). Grades by row are in ARTICLE_NUMBERS.csv.",
-        "Reproducibility, as of 9 Dec 2026 (what is true now, not a claim about a shipped release): the release is not cut yet. "
-        "An outsider reproduction from a clean checkout has been attempted; its log shows the parameter build (make params) "
-        "failing on Linux x86_64, so a rebuild on another machine is not yet shown. The retaliation engine's working tree "
-        "(retal_v2) is outside git. Some source captures are still missing, so not every source is saved. 35 core parameter rows "
-        "cited working notes (.md) rather than captured sources until the MDSWEEP fix, which re-derived them from captures and "
-        "is merged into this build.",
+        (
+            "Reproducibility, as of 9 Dec 2026 (what is true now, not a claim about a shipped release): the release is not cut yet. "
+            "An outsider reproduction from a clean checkout has been attempted; its log shows the parameter build (make params) "
+            "failing on Linux x86_64, so a rebuild on another machine is not yet shown. The retaliation engine's working tree "
+            "(retal_v2) is outside git. Some source captures are still missing, so not every source is saved. 35 core parameter rows "
+            "cited working notes (.md) rather than captured sources until the MDSWEEP fix, which re-derived them from captures and "
+            "is merged into this build."
+            if BUILD_X == packenv.OLD_BUILD
+            else _repro_now()
+        ),
     ],
 }
 
@@ -320,53 +356,62 @@ RULES = {
 }
 
 
+def _tilde(p) -> str:
+    """A path as printed in captions: the home directory as ~ (the 9 Dec text's '~/match_data/qexport/...')."""
+    p, h = str(p), str(Path.home())
+    return "~" + p[len(h):] if p == h or p.startswith(h + "/") else p
+
+
+# the headline stock definition stated in the grid captions (stockdef: follows the export's manifest, so the 9 Dec fu export keeps
+# its 'frontier-usable installed AI compute' wording; an all-chips export states the full definition)
+_STOCK_BASIS = f"{stockdef.HEADLINE_SHORT} installed AI compute" if stockdef.HEADLINE_DEF == "fu" else stockdef.HEADLINE_LABEL
 GBASIS = (
-    "China alone; frontier-usable installed AI compute; delay = months behind China's own no-new-controls path, "
-    "computed per run. Static China = fabs keep their product mix (no reallocation). On this build the truce collapse "
-    "leaves China's delay unchanged, so the package's China rows are the same with or without it."
+    f"China alone; {_STOCK_BASIS}; delay = months behind China's own no-new-controls path, "
+    "computed per run. Static China = fabs keep their product mix (no reallocation). No retaliation in this article."
 )
-GRUN = f"Run grid-20261209-{BUILD_X} (10,000 runs per state; per-run export ~/match_data/qexport/grid-20261209-{BUILD_X})."
+GRUN = f"Run {packenv.GRID_RUN} (10,000 runs per state; per-run export {_tilde(packenv.QEXPORT)})."
 CAPTIONS.update(
     {
         "A1": (
             "We estimate China's installed AI compute, end-2026 to end-2030, with no new controls and under the FY27 NDAA package; "
             "four files: China alone (linear, log) and with the US alone on the same axis (linear, log). Line: median; band: 5th-95th "
             "percentile of 10,000 model runs. The package is shown with static China (no reallocation); reallocation is in A9. "
-            "US = under the package and the truce collapse. "
+            "US = the US with no new controls (the package alone does not change it; no retaliation in this article). Second output, memory bandwidth of the same chips: China's end-2030 installed TB/s is 185M (113-317) with no new controls and 137M (84-231) under the package (TBS_NUMBERS.csv). "
             "The export starts at end-2026; 2023-2026 history is not drawn. Points are quarter boundaries (the end of each quarter); the first point at which the package line leaves the no-new-controls line, end-2027Q2 (30 Jun / 1 Jul 2027) in runs whose cuts start in 2027Q3, is the day the leased-access cut (Sec. 10321(e)) takes effect, never before enactment + 150 days. {basis} {grun} {dated} Code: {src}/grid_levels.py; "
             "data: {data}/A1_china_data.csv etc.",
             BUILD_X,
         ),
         "A8": (
             "We estimate China's delay by quarter under the FY27 NDAA package and under Sec. 10323 alone, static China, to end-2030. "
-            "Package: median 1.8 months at end-2028 (5-95%: 0.4-5.4) and 8.4 at end-2030 (3.0-15.6); Sec. 10323 alone 1.1 (<0.1-4.6) "
-            "and 7.4 (2.1-14.5). Line: median; band (package) and dotted lines (Sec. 10323): 5th-95th percentile of 10,000 model runs. "
+            "Package: median 1.5 months at end-2028 (5-95%: 0.3-4.6) and 7.0 at end-2030 (2.6-13.0); Sec. 10323 alone 0.9 (<0.1-3.7) "
+            "and 4.9 (1.2-11.2). Line: median; band (package) and dotted lines (Sec. 10323): 5th-95th percentile of 10,000 model runs. "
             "Points are quarter boundaries (the end of each quarter); the first non-zero package point, end-2027Q2 (30 Jun / 1 Jul 2027) in runs whose cuts start in 2027Q3, is the day the leased-access cut (Sec. 10321(e)) takes effect, never before enactment + 150 days. {basis} {grun} {dated} Code: {src}/grid_figs.py; data: {data}/A8_data.csv.",
             BUILD_X,
         ),
         "A9": (
             "We estimate China's delay under the package by how China reallocates its fabs: none (static China; median + band), "
-            "floor (fleet-wide AI priority down to a floor on non-AI output, 60%, assumed range 30-90%), mix (AI work first within "
-            "each fab) and full (AI first call on every tool), at end-2030 (end-2028 in the data file). Floor, mix and full are named "
-            "states: 5th-95th percentile of 10,000 model runs only. {basis} {grun} {dated} Code: {src}/grid_levels.py; data: {data}/A9_data.csv.",
+            "mix (AI work first within each fab) and full (AI first call on every tool), at end-2030 (end-2028 in the data file). "
+            "Mix and full are named states: 5th-95th percentile of 10,000 model runs only (the fleet-wide 'floor' state is withdrawn). {basis} {grun} {dated} Code: {src}/grid_levels.py; data: {data}/A9_data.csv.",
             BUILD_X,
         ),
         "A13": (
             "Months behind each side's own no-new-controls path: China under the FY27 NDAA package (static China) and the West (the US "
-            "and allies, frontier-usable) under the truce collapse paired with it. The net gap is China's delay minus the "
+            "and allies, {stock}) under the truce collapse paired with it. The net gap is China's delay minus the "
             "West's in the same run; China's delay exceeds the West's in more than 99% of model runs at end-2028 and at end-2030 "
-            "(shares of model runs, not probabilities). China: median + 5th-95th percentile; the West and the net gap: range only "
-            "(named retaliation state). Retaliation's dollar costs are in A11/A12. Points are quarter boundaries (the end of each quarter); the first non-zero package point, end-2027Q2 (30 Jun / 1 Jul 2027) in runs whose cuts start in 2027Q3, is the day the leased-access cut (Sec. 10321(e)) takes effect, never before enactment + 150 days. {basis} {grun} {dated} Code: {src}/grid_figs.py; "
+            "(shares of model runs, not probabilities). China: median + 5th-95th percentile; the West: range only (named retaliation state); the net gap per run is not "
+            "drawn (its 5th-95th percentile is in A13_data.csv and ARTICLE_NUMBERS net_gap_2028 / net_gap_2030). Retaliation's dollar costs are in A11/A12. Points are quarter boundaries (the end of each quarter); the first non-zero package point, end-2027Q2 (30 Jun / 1 Jul 2027) in runs whose cuts start in 2027Q3, is the day the leased-access cut (Sec. 10321(e)) takes effect, never before enactment + 150 days. {basis} {grun} {dated} Code: {src}/grid_figs.py; "
             "data: {data}/A13_data.csv.",
             BUILD_X,
         ),
         "A15": (
             "US installed AI compute as a multiple of China's, and years since the US had China's level, no new controls vs the FY27 "
-            "NDAA package (static China). China alone vs the US alone, frontier-usable. End-2030: multiple 34x (5-95%: 17-68) with no "
-            "new controls, 45x (23-89) under the package; years behind 4.9 (4.3-5.6) and 5.2 (4.6-5.8); the package adds 0.3 years "
-            "(<0.1-0.5) per run. Years behind reads the export's observed US path (end-2026 to end-2030, 4.0 years in-sample); a China "
+            "NDAA package (static China). China alone vs the US alone, {stock}. End-2030: multiple 15x (5-95%: 8-27) with no "
+            "new controls, 19x (11-34) under the package; years behind 4.1 (3.6-4.6) and 4.4 (3.8-4.9); the package adds 0.2 years "
+            "(0.1-0.5) per run. On memory bandwidth (TB/s) of the same chips, the second output, the US has 5.7x China's installed "
+            "TB/s at end-2030 with no new controls (5-95%: 2.8-10.8), against 15x in H100e (TBS_NUMBERS.csv). "
+            "Years behind reads the export's observed US path (end-2026 to end-2030, 4.0 years in-sample); a China "
             "level below the US's end-2026 level is dated before end-2026 at the US path's first-year rate (2.7x a year at the median). "
-            "This is the low end: at the US's 2027-30 average rate (1.9x a year) it would be 5.4 years with no new controls (5.9 under "
+            "This is the low end: at the US's 2027-30 average rate (1.9x a year) it would be 4.2 years with no new controls (4.5 under "
             "the package). Line: median; band: 5th-95th percentile of 10,000 model runs. {basis} {grun} {dated} "
             "Code: {src}/grid_figs.py; data: {data}/A15_data.csv.",
             BUILD_X,
@@ -398,12 +443,14 @@ FOOTNOTES.update(
             "D-ART-A15-YB-01: the observed US path in-sample, extrapolation before end-2026 at the US's first-year rate; equal per run "
             "to model.phase2.lag's lagfix02 lookup on the level basis). An independent review found the model's current lookup "
             "(LAGFIX-06 rule (i)) wrong for this use: it extrapolates back from each date at the first-year rate and so reads the four "
-            "observed US years as about 2.6, discontinuous at the US's first point. At end-2030, 4.0 of the 4.9 years (no new "
-            "controls) are in-sample; end-2026 and end-2027 medians 2.4 and 3.1 years with no new controls. The US path is "
-            "the export's us_installed (under the package and the truce collapse for the package line; baseline for no new controls)."
+            "observed US years as about 2.6, discontinuous at the US's first point. At end-2030, 4.0 of the 4.1 years (no new "
+            "controls) are in-sample; end-2026 and end-2027 medians 1.8 and 2.4 years with no new controls. The US path is "
+            "the export's us_installed with no new controls for both lines (the package alone does not change the US; no retaliation in this article)."
         ],
         "A18": [
-            "Shares and ranges are across model runs, not probabilities. Rows are not additive. Not used in the article; run grid-20261209-bb59b233 (per-run export), re-rendered 9 Dec (A5)."
+            "Shares and ranges are across model runs, not probabilities. Rows are not additive. Not used in the article; run "
+            f"{packenv.GRID_RUN} (per-run export), re-rendered "
+            + ("9 Dec (A5)." if BUILD_X == packenv.OLD_BUILD else f"{packenv.PACK_DATE}.")
         ],
     }
 )
@@ -421,6 +468,14 @@ for k in ("A1", "A2", "A8", "A9", "A13", "A14", "A15", "A18", "A25", "A26"):
     ]
 
 
+def caption(k: str, t: str, b) -> str:
+    """One caption block as written to captions.txt: id, text with its dating sentence, and the item-12 tail
+    (packenv.with_tail: MATCH_CAPTION_TAIL, appended once; empty = the 9 Dec text)."""
+    # the retaliation companion's figures (A13, A18) carry retaliation states: no "No retaliation in this article." there
+    basis = GBASIS.replace(" No retaliation in this article.", "") if k in ("A13", "A18") else GBASIS
+    return packenv.with_tail(f"{k}. " + t.format(dated=dated(b), src=SRC, data=DATA, basis=basis, grun=GRUN, stock=stockdef.HEADLINE_SHORT))
+
+
 MARK = "<!-- side files merged by build_pack.py below; regenerated on every run -->"
 
 
@@ -430,8 +485,11 @@ def merge_side_files(out: Path):
     merge is idempotent) and to STATUS.md below MARK (the part below MARK is replaced on every run), so a rerun never drops them."""
     for name in ("captions", "footnotes"):
         for side in sorted(out.glob(f"{name}_*.txt")):
+            text = side.read_text().rstrip("\n")
+            if name == "captions":  # every caption block ends with the item-12 tail once (idempotent; empty tail = unchanged)
+                text = "\n\n".join(packenv.with_tail(blk) if blk.strip() else blk for blk in text.split("\n\n"))
             with open(out / f"{name}.txt", "a") as f:
-                f.write(side.read_text().rstrip("\n") + "\n\n")
+                f.write(text + "\n\n")
     for name in ("ARTICLE_NUMBERS", "COMPLIANCE"):
         main_ = pd.read_csv(out / f"{name}.csv")
         sides = []
@@ -497,7 +555,7 @@ def main(out: Path):
             if not any((out / "figures").glob(f"{k}.png")) and not any((out / "figures").glob(f"{k}_*.png")):
                 f.write(f"{k}. NOT BUILT on this run.\n\n")
                 continue
-            f.write(f"{k}. " + t.format(dated=dated(b), src=SRC, data=DATA, basis=GBASIS, grun=GRUN) + "\n\n")
+            f.write(caption(k, t, b) + "\n\n")
     with open(out / "footnotes.txt", "w") as f:
         for k, ns in FOOTNOTES.items():
             for i, n in enumerate(ns, 1):
@@ -510,14 +568,21 @@ def main(out: Path):
             rows.append(dict(figure=fig, rule=i, result=st, note=note))
     pd.DataFrame(rows).to_csv(out / "COMPLIANCE.csv", index=False)
     merge_side_files(out)
-    d = LANE / "data"
-    d.mkdir(exist_ok=True)
-    for p in (out / "figures").glob("A*_data.csv"):
-        shutil.copy2(p, d / p.name)
-    shutil.copy2(out / "ARTICLE_NUMBERS.csv", d / "ARTICLE_NUMBERS_now.csv")
-    shutil.copy2(out / "NDAA_PROVISIONS.csv", d / "NDAA_PROVISIONS.csv")
-    sup = release_dir() / "cts_pack/supporting"
-    if sup.is_dir():
+    if packenv.BUILD == packenv.OLD_BUILD and not os.environ.get("MATCH_CTS_PACK_DIR"):  # the 9 Dec behaviour (rule 6 copies, CTS pack)
+        d = LANE / "data"
+        d.mkdir(exist_ok=True)
+        for p in (out / "figures").glob("A*_data.csv"):
+            shutil.copy2(p, d / p.name)
+        shutil.copy2(out / "ARTICLE_NUMBERS.csv", d / "ARTICLE_NUMBERS_now.csv")
+        shutil.copy2(out / "NDAA_PROVISIONS.csv", d / "NDAA_PROVISIONS.csv")
+        sup = release_dir() / "cts_pack/supporting"
+        if sup.is_dir():
+            shutil.copy2(out / "NDAA_PROVISIONS.csv", sup / "NDAA_PROVISIONS.csv")
+    elif os.environ.get("MATCH_CTS_PACK_DIR"):  # a new build: the tree stays clean; the CTS pack copy goes only to the named new pack
+        sup = Path(os.environ["MATCH_CTS_PACK_DIR"]).expanduser() / "supporting"
+        if "2026-12-09" in str(sup):
+            raise SystemExit(f"refusing to write into the 9 Dec CTS pack: {sup}")
+        sup.mkdir(parents=True, exist_ok=True)
         shutil.copy2(out / "NDAA_PROVISIONS.csv", sup / "NDAA_PROVISIONS.csv")
 
 

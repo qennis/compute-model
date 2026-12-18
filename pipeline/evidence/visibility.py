@@ -225,6 +225,10 @@ ALLOW = (
     ("evidence", re.compile(r"^RNDM-008$"), {"quote_en", "verifier_notes", "notes", "legacy_fields"}),  # an Asian Metal interviewee
     ("evidence", re.compile(r"^TX-SCA-04$"), {"notes", "legacy_fields"}),  # 'the practitioner evidence' = the public podcast rows
     ("evidence", re.compile(r"^CONVOUT-BRK-002$"), {"quantity", "legacy_fields"}),  # a public earnings-call summary dated 4 Dec
+    # D-PILZ-MERGE-NAMING-01: the 17 Dec 2026 call with Konstantin Pilz (T-882b5fab56), cleared for public attribution by Quinn;
+    # its source type "expert interview (one person, relayed)" names the kind of source, not the 4 Dec interview
+    ("evidence", re.compile(r"^PILZSMUG-01[0-3]$"), {"source_type", "legacy_fields"}),
+    ("sources", re.compile(r"^T-882b5fab56$"), {"source_type"}),
     ("open_questions", re.compile(r"^OQ-153$"), {"question"}),  # project question wording shared with an XLG quantity
     ("open_questions_by_voi", re.compile(r"^OQ-153$"), {"question"}),
 )

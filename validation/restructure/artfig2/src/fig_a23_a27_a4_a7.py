@@ -20,7 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import artstyle as S  # noqa: E402
 from artstyle import C, plt  # noqa: E402
 
-BASIS = "China alone, frontier-usable installed compute"
+BASIS = f"China alone, {S.packid.stock_words()}"  # stockdef: the 9 Dec wording under a frontier-usable export, else the label
 
 
 def src(build):

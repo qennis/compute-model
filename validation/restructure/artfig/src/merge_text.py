@@ -7,7 +7,9 @@ footnotes.txt = build_pack's own footnotes (build_pack.FOOTNOTES) + every footno
 Nothing is hand-copied: a figure that another script renders has no entry in build_pack.py. The script asserts that
   - every figure id A1-A27 has a caption, and each caption block id (A1, A16a, ...) appears exactly once;
   - build_pack's caption ids and the side files' caption ids do not overlap, and no footnote id (e.g. A3.6) appears twice;
-  - every side-file block (caption paragraph; footnote file) is byte-identical in the merged file.
+  - every side-file block (caption paragraph; footnote file) is byte-identical in the merged file (after the tail below);
+  - every caption block ends with the item-12 caption tail (packenv MATCH_CAPTION_TAIL) exactly once: the tail is applied
+    here, idempotently (packenv.with_tail), to build_pack's blocks and to every side-file block. Empty tail = old text.
 
 usage: python merge_text.py <pack dir>
 """
@@ -18,6 +20,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import build_pack as B  # noqa: E402
+from packenv import public_paths, with_tail  # noqa: E402
 
 CAP_ID = re.compile(r"^(A(\d+)[a-z]?)\. ")
 
@@ -36,9 +39,11 @@ def cap_id(block):
 
 def main(pack: Path):
     """Merge the captions and footnotes into the pack, with the checks above."""
-    mine = [f"{k}. " + t.format(dated=B.dated(b), src=B.SRC, data=B.DATA, basis=B.GBASIS, grun=B.GRUN) for k, (t, b) in B.CAPTIONS.items()]
+    mine = [B.caption(k, t, b) for k, (t, b) in B.CAPTIONS.items()]
     side_caps = sorted(pack.glob("captions_*.txt"))
-    side = [blk for p in side_caps for blk in cap_blocks(p.read_text())]
+    # every caption ends with the item-12 tail exactly once: with_tail is idempotent, so a side file written with or without it
+    # gives the same block (MATCH_CAPTION_TAIL empty = the side blocks verbatim)
+    side = [with_tail(blk) for p in side_caps for blk in cap_blocks(p.read_text())]
     mine_ids = {cap_id(b)[0] for b in mine}
     side_ids = {cap_id(b)[0] for b in side}
     assert not mine_ids & side_ids, f"caption ids in both figA and a side file: {sorted(mine_ids & side_ids)}"
@@ -54,6 +59,10 @@ def main(pack: Path):
     caps = "\n\n".join(blocks) + "\n"
     for b in side:
         assert b in caps, f"side-file caption block not byte-identical: {b[:60]!r}"
+    tail = B.packenv.CAPTION_TAIL.strip()
+    if tail:
+        bad = [cap_id(b)[0] for b in blocks if not b.rstrip().endswith(tail) or b.count(tail) != 1]
+        assert not bad, f"caption tail not exactly once at the end of: {bad}"
 
     lines = []
     for k, ns in B.FOOTNOTES.items():
@@ -68,7 +77,7 @@ def main(pack: Path):
         assert p.read_text().strip("\n") in fns, f"side footnote file not byte-identical: {p.name}"
 
     (pack / "captions.txt").write_text(caps)
-    (pack / "footnotes.txt").write_text(fns)
+    (pack / "footnotes.txt").write_text(public_paths(fns))  # MATCH_PUBLIC_DATA: local data paths as the public repo's (no-op unset)
     print(
         f"captions: {len(blocks)} blocks ({len(mine)} figA, {len(side)} from {[p.name for p in side_caps]}); "
         f"footnotes: {len(B.FOOTNOTES)} figA figures + {[p.name for p in side_fn]}"

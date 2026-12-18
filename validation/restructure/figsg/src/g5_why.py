@@ -2,11 +2,18 @@
 Left: a log-scale bridge from our 2030 made-in-China output to CTS's, one step per factor of gapwhy/GAP_WHY.csv; the compute-per-
 AI-wafer step is split into CTS's four ramps (gapwhy/GAP_WHY_PATH.csv) less our one growth rate. Right: the HBM effect.
 Reads no export (the old G5 rows are carried over from the pack's G5_data.csv as plotted=False).
-usage: g5_why.py OUT_DIR [--hbmoff=<ratio> --hbmoff-src=<text>]   (default: the probe ratio 1.054, marked provisional)"""
+usage: g5_why.py OUT_DIR [--hbmoff=<ratio> --hbmoff-src=<text>] [--gapwhy=DIR]   (default: the probe ratio 1.054, marked provisional)
+
+Inputs (PILZ-MERGE prep, 18 Dec 2026; env overrides, defaults = the 8 Dec run): GAP_WHY.csv / GAP_WHY_PATH.csv from --gapwhy=DIR or
+$MATCH_GAPWHY_DIR, else build_cfg.GAPWHY (<MATCH_FIGSG_WORK>/gapwhy); the old G5 data $MATCH_G5_OLD_DATA (p10 / p90 of the 2030
+endpoints); params/china_conversion.csv of the 8 Dec freeze $MATCH_G5_CONV; with --hbmoff the exports $MATCH_G5_QALL / $MATCH_G5_QOFF
+(grid-20261208-f247787f-qx-all / -hbmoff). Those 8 Dec inputs were deleted in Dec 2026: when any input is missing the script prints
+what is missing and exits 0 without drawing (G5 in the 9 Dec pack is the 8 Dec file; the 18 Dec pack carries GAP_WHY only)."""
 
 import sys
 import csv
 import math
+import os
 from pathlib import Path
 import numpy as np
 import matplotlib.patches as mpatches
@@ -14,15 +21,21 @@ import matplotlib.patches as mpatches
 sys.path.insert(0, str(Path(__file__).parent))
 import figs as F
 from figs import C, frame, finish, log_y, SRC_CTS
+import build_cfg
 from pipeline.paths import comms_dir, data_dir, release_dir, worktrees_dir
 
-HERE = Path(__file__).parents[1]
-GW = HERE / "gapwhy" / "GAP_WHY.csv"
-GP = HERE / "gapwhy" / "GAP_WHY_PATH.csv"
-OLD = release_dir() / "cts_pack/figures/_withdrawn_2026-12-08/G5_v236_data.csv"
+
+def _p(env, default):
+    return Path(os.environ.get(env) or default).expanduser()
+
+
+GWD = _p("MATCH_GAPWHY_DIR", build_cfg.GAPWHY)
+GW = GWD / "GAP_WHY.csv"
+GP = GWD / "GAP_WHY_PATH.csv"
+OLD = _p("MATCH_G5_OLD_DATA", release_dir() / "cts_pack/figures/_withdrawn_2026-12-08/G5_v236_data.csv")
 HB = 2.52653
-CTSTXT = comms_dir() / "to_mini/ct_style/cts_netassessment_text.txt"
-CONV = worktrees_dir() / "freeze_f247787f_b/params/china_conversion.csv"
+CTSTXT = _p("MATCH_CTS_TEXT", comms_dir() / "to_mini/ct_style/cts_netassessment_text.txt")
+CONV = _p("MATCH_G5_CONV", worktrees_dir() / "freeze_f247787f_b/params/china_conversion.csv")
 FOOT = ""
 
 
@@ -31,8 +44,8 @@ def rows_by_prefix(path):
     return list(csv.DictReader(open(path, encoding="utf-8")))
 
 
-QALL = data_dir() / "qexport/grid-20261208-f247787f-qx-all"
-QOFF = data_dir() / "qexport/grid-20261208-f247787f-qx-hbmoff"
+QALL = _p("MATCH_G5_QALL", data_dir() / "qexport/grid-20261208-f247787f-qx-all")
+QOFF = _p("MATCH_G5_QOFF", data_dir() / "qexport/grid-20261208-f247787f-qx-hbmoff")
 
 
 def yearly(root):
@@ -53,6 +66,13 @@ def yearly(root):
 def main(out, hbm_off=None, hbm_src=None):
     """Draw G5 (bridge and HBM panel) and write its data files into out."""
     out = Path(out)
+    need = [GW, GP, OLD, CONV, CTSTXT] + ([QALL / "manifest.json", QOFF / "manifest.json"] if hbm_off is not None else [])
+    gone = [str(x) for x in need if not x.exists()]
+    if gone:
+        print("G5 (g5_why.py) SKIPPED, nothing drawn: inputs missing (the 8 Dec run's files were deleted; see the docstring):")
+        for x in gone:
+            print("  missing", x)
+        return None
     out.mkdir(parents=True, exist_ok=True)
     W = rows_by_prefix(GW)
     P = rows_by_prefix(GP)
@@ -110,7 +130,11 @@ def main(out, hbm_off=None, hbm_src=None):
     old = list(csv.DictReader(open(OLD, encoding="utf-8")))
     o30 = next(r for r in old if r["panel"] == "Made-in-China output" and r["series"].startswith("ours") and r["date"] == "end-2030")
     c30 = next(r for r in old if r["panel"] == "Made-in-China output" and r["series"] == "CTS" and r["date"] == "end-2030")
-    assert abs(float(o30["p50"]) - ours) < 1e-3 and abs(float(c30["p50"]) - cts30) < 1e-3
+    if not (abs(float(o30["p50"]) - ours) < 1e-3 and abs(float(c30["p50"]) - cts30) < 1e-3):
+        print(f"G5 (g5_why.py) SKIPPED, nothing drawn: {OLD.name}'s 2030 medians (ours {float(o30['p50']):.3f}, CTS {float(c30['p50']):.3f}) "
+              f"are not {GW}'s (ours {ours:.3f}, CTS {cts30:.3f}); the HBM panel's p10 / p90 must come from the same run: set "
+              "MATCH_G5_OLD_DATA to a G5 data file of that run")
+        return None
 
     R = F.Rows("G5")
     R.add_pt("Bridge", "ours: made-in-China output during 2030 (start)", "No new controls", 2031.0, "M H100e", ours, source=w("TOTAL")["ours_basis"])
@@ -354,4 +378,7 @@ def main(out, hbm_off=None, hbm_src=None):
 
 if __name__ == "__main__":
     kw = {a.split("=", 1)[0]: a.split("=", 1)[1] for a in sys.argv[2:] if "=" in a}
+    if "--gapwhy" in kw:
+        GWD = Path(kw["--gapwhy"]).expanduser()
+        GW, GP = GWD / "GAP_WHY.csv", GWD / "GAP_WHY_PATH.csv"
     main(sys.argv[1], float(kw["--hbmoff"]) if "--hbmoff" in kw else None, kw.get("--hbmoff-src"))

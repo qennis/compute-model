@@ -33,6 +33,10 @@ from pathlib import Path
 os.environ.setdefault("NUMBA_NUM_THREADS", "1")
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
+import sys  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from rgids import stock_tag  # noqa: E402  (the stock definition's wording, stockdef.py via rgids)
 
 SEEDS = (1, 2, 3, 4, 5)  # grid.build's seeds (D-RS-ARTFIG2-01b)
 END2030 = 16  # calendar quarter index of end-2030 (step 0 = end-2026)
@@ -245,7 +249,7 @@ def quant(x) -> dict:
 def keys(fig, D: pd.DataFrame) -> list[dict]:
     """The figure's key rows (quantiles per key) from the per-run draws D."""
     rows = []
-    unit = "months behind China's no-new-controls path, end-2030 (frontier-usable installed)"
+    unit = f"months behind China's no-new-controls path, end-2030 ({stock_tag()})"  # stockdef wording; 9 Dec: frontier-usable installed
     if fig == "a23":
         for r in ("none", "mix"):
             pk, us = D[f"pkg_{r}"].to_numpy(), D[f"usonly_{r}"].to_numpy()

@@ -57,7 +57,9 @@ def test_zero_cuts_give_zero_delay(model, seed):
     bz, bw = china.simulate(p, cfg, grid), west.simulate(p, cfg, grid)
     z = china.simulate(p, cfg, grid, {"US": 0.0, "NL": 0.0, "JP": 0.0}, base=bz)
     w = west.simulate(p, cfg, grid, {j: 0.0 for j in cfg["west"]["sites_p3"]["site"]}, base=bw)
-    assert np.array_equal(z["C"], bz["C"])
+    # D-PILZ-MERGE-REMOTE-01: under US-site migration (the default) the baseline adds the migrated compute to N_Z after its loop and a
+    # scenario reads it inside its leased compute, so China's C agrees to rounding (about 1e-14), not bit for bit
+    assert np.allclose(z["C"], bz["C"], rtol=1e-12, atol=1e-12)
     assert np.array_equal(w["C"], bw["C"])
     d, _ = phase2.lag(z["C"][grid.quarter_steps], bz["C"][grid.quarter_steps])
     assert np.allclose(d, 0.0, atol=1e-12)

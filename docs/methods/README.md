@@ -30,7 +30,7 @@ uv run --offline python docs/methods/tools/build_choices.py --run runs/<run-id>
 python3 docs/methods/tools/params_appendix.py --run runs/<run-id>
 ```
 
-`build_choices.py` also reads side runs from `../MATCH_notes/runs_review/round3/RESULTS.csv` if present (`--review` to change; skipped
+`build_choices.py` also reads side runs from `[internal notes (not shipped)]` if present (`--review` to change; skipped
 if absent): only the `rented_rule: none` alternative comes from there, on its own stated basis. MATH.md, DIAGRAMS.md and
 VALIDATION.md are hand-maintained: after a code change, re-check the cited lines (the diff of `model/` since d41bc8fd shows which).
 
@@ -73,4 +73,4 @@ Open:
 - `share_sign_disagree` (headline_grid6.csv) is not defined in MATH.md. The recompute's reading differs from the grid by one draw at y4.
 - How `nonfab_<k>_2027/2030` aggregate over time is not stated in 6.16. The data fit a calendar-year sum with one common denominator.
 
-Scripts and outputs are in `MATCH_notes/methods_final/recompute/`, outside the repo.
+Scripts and outputs are in `[internal notes (not shipped)]/`, outside the repo.

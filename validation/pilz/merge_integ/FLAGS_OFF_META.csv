@@ -1,0 +1,8 @@
+key,value
+head_dumped,5df7873b (tree at the dump; code identical to d80fb531 for the model: later commits touch evidence tables and visibility only)
+reference,release-clean ed1c2050 (git archive into scratch; PYTHONPATH confirmed to load its grid/model)
+combo,ndaa_fy27_final (no-new-controls baseline arm 'base' and the package arm 'ndaa')
+draws,seed 1 x 300 (grid.build.batch_P); reduced-draw check as the brief allows
+arrays,"C, N_Z, made, chip_rate (300 x 36 each) and every numeric drawn row present in both trees (1,673)"
+labels,"fab: HEAD with smuggled_anchor fab (every other flag at its toy.yaml default); fabexplicit: also chip_growth_basis flat, pkg_penalty none, chip_gain_form lumped, nonhbm_count tier set explicitly; world: HEAD's new default; chipseries / pkg4 / factors: each flag on (must differ)"
+commands,"validation/pilz/merge_integ/src/flags_off_dump.py --n 300 [--model JSON] in each tree; flags_off_compare.py REF NEW LABEL"

@@ -421,3 +421,88 @@ def simulate_batch(P, cfg, grid, c_Z=None, base=None, lean=False):
             r: {k: v for k, v in d.items() if k in ("gw0", "kw_scale", "gw", "pw_end", "inflow", "supply", "installed", "powered")} for r, d in core.items()
         }
     return bwest._used(_merge(bo, core, cfg), P, cfg, base, N)
+
+
+# D-PILZ-MERGE-MIRROR-01 (Quinn, 18 Dec 2026: "it should mirror"): model.us_stock_mirror. The core above counts every chip the US
+# (and the West) installs: shipments x end-location share, lagged and retired (levels: supply = world x _share; inflow = supply), with
+# no cluster-size data, so China's frontier-usable threshold was never applied to it. Under us_stock_mirror on, every China-vs-US
+# comparison reads the US (West) stock on China's stock definition, per draw: the all-chips stock x mirror_factor, where
+#   stock_def all     1 (every chip on both sides)
+#   stock_def fu      s, the US share of installed H100e in clusters of >= model.fu_threshold accelerators (west_core.us_fu_share.T2k.<y>,
+#                     year-end y, linear between year-ends; one quantile for every year, tied in the core module's tied_rows)
+#   stock_def fu_pen  s + d (1 - s), d = mirror_d: under small_cluster_d row the draw's conv.small_cluster_value (the SAME draw China's
+#                     penalised stock reads); under s1 | s2 | s3 the scenario's formula with the US's own R = s / (1 - s)
+#                     (D-PILZ-MERGE-INTEG-01)
+# off (the rule before): 1 in every variant. The core's own lines (installed, powered, the months axis) are not changed: only the
+# comparison series (grid.build export us_/west_installed_mirror_*, the article's multiples and years behind) read the factor.
+MIRROR_FLAG = "us_stock_mirror"
+MIRROR_YEARS = (2024, 2025, 2026, 2027, 2028, 2029, 2030)
+MIRROR_ANCHOR = "west_core.us_fu_share.T2k.2026"
+
+
+def mirror_rows(threshold: str = "T2k") -> tuple:
+    return tuple(f"west_core.us_fu_share.{threshold}.{y}" for y in MIRROR_YEARS)
+
+
+def mirror_on(cfg) -> bool:
+    v = (cfg.get("model") or {}).get(MIRROR_FLAG, "off")
+    v = {True: "on", False: "off"}.get(v, v) if isinstance(v, bool) else v  # YAML 1.1 reads a bare on / off as a boolean
+    if v not in ("on", "off"):
+        raise ValueError(f"model.{MIRROR_FLAG}: {v!r} (on | off)")
+    return v == "on"
+
+
+def mirror_share(P, N, t_end):
+    """(N, len(t_end)): the US large-cluster share s at times t_end (years; the end of year y is y + 1, the end of quarter q of y is
+    y + q / 4), linear between year-ends, held flat outside 2024-2030."""
+    xs = np.array([y + 1.0 for y in MIRROR_YEARS])
+    S = np.column_stack([_vec(P[r], N) for r in mirror_rows()])
+    t = np.clip(np.asarray(t_end, dtype=float), xs[0], xs[-1])
+    out = np.empty((N, len(t)))
+    for j, tj in enumerate(t):
+        i = min(int(np.searchsorted(xs, tj, side="right")) - 1, len(xs) - 2)
+        w = (tj - xs[i]) / (xs[i + 1] - xs[i])
+        out[:, j] = (1 - w) * S[:, i] + w * S[:, i + 1]
+    return out
+
+
+def mirror_factor(P, cfg, N, t_end):
+    """(N, len(t_end)): what multiplies the US (West) all-chips stock so it is counted on China's stock definition (see above); ones
+    under us_stock_mirror off or stock_def all. Raises for a threshold with no US rows (T1k, T10k): no evidence at those sizes."""
+    m = cfg.get("model") or {}
+    one = np.ones((N, len(np.atleast_1d(t_end))))
+    sd = m.get("stock_def", "all")
+    if not mirror_on(cfg) or sd == "all":
+        return one
+    if sd not in ("fu", "fu_pen"):
+        raise ValueError(f"model.stock_def {sd!r}: us_stock_mirror knows all | fu | fu_pen")
+    if m.get("fu_threshold", "T2k") != "T2k":
+        raise ValueError(f"model.us_stock_mirror on: no US large-cluster rows at fu_threshold {m.get('fu_threshold')!r} (T2k only)")
+    s = mirror_share(P, N, np.atleast_1d(t_end))
+    if sd == "fu":
+        return s
+    return s + mirror_d(P, m, N)[:, None] * (1 - s)
+
+
+def mirror_d(P, m, N):
+    """(N,): the value d of a US chip outside the large clusters under stock_def fu_pen (D-PILZ-MERGE-INTEG-01). Under
+    model.small_cluster_d row: the draw's conv.small_cluster_value (the SAME draw China reads; the mirror lane's rule). Under a
+    conditional scenario s1 | s2 | s3: the scenario's formula (china.small_cluster_d) on the SAME draws of its conv.scv rows as China,
+    with the US's own R = s / (1 - s), s the US large-cluster share at end-2026 (the starting stock, as China's R is its starting
+    stock's FU / (all - FU)), held over the horizon; R = inf (A = 1) where s = 1."""
+    sc = m.get("small_cluster_d", "row")
+    if sc == "row":
+        return _vec(P["conv.small_cluster_value"], N)
+    from .china import SCV_ROWS, small_cluster_d
+
+    if sc not in SCV_ROWS:
+        raise ValueError(f"model.small_cluster_d: {sc!r} is not row, s1, s2 or s3")
+    s0 = mirror_share(P, N, [2027.0])[:, 0]
+    with np.errstate(divide="ignore", invalid="ignore"):
+        R = np.where(s0 < 1.0, s0 / np.where(s0 < 1.0, 1.0 - s0, 1.0), np.inf)
+    return np.broadcast_to(np.asarray(small_cluster_d({r: _vec(P[r], N) for r in SCV_ROWS[sc]}, sc, R), dtype=float), (N,)).astype(float)
+
+
+def quarter_end_years(labels) -> np.ndarray:
+    """Times (years) of the ends of quarters labelled 'YYYYQn': y + n / 4."""
+    return np.array([int(lab[:4]) + int(lab[-1]) / 4.0 for lab in labels])

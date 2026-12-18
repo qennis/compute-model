@@ -20,6 +20,10 @@ LANE = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(LANE / "src")]
 import artgrid as G  # noqa: E402
 from artstyle import C, SRC_MODEL, finish, fmt_months, frame, nolabel, range_bar, write  # noqa: E402
+import stockdef  # noqa: E402  (the one headline stock definition; follows the export's manifest, so the 9 Dec fu export keeps its wording)
+
+STOCK = stockdef.HEADLINE_SHORT  # "frontier-usable" (9 Dec export) | "all installed AI chips"
+FU = stockdef.HEADLINE_DEF == "fu"
 
 PKG = "ndaa_fy27_final+retal_tc"
 RL = {k: f"ndaa_fy27_final+retal_tc+realloc_{k}" for k in ("none", "floor", "mix", "full")}
@@ -46,12 +50,10 @@ def have_realloc():
 
 def levels():
     """Per-draw installed levels (China and the US, no new controls and the package, plus the reallocation states if present)."""
-    z = G.load(
-        PKG,
-        ["china_installed_total_baseline", "china_installed_total_shocked", "us_installed_baseline", "us_installed_shocked", "us_installed_end2026_baseline"],
-    )
-    us_b = np.column_stack([z["us_installed_end2026_baseline"], z["us_installed_baseline"]])
-    us_s = np.column_stack([z["us_installed_end2026_baseline"], z["us_installed_shocked"]])
+    uk = {k: G.us_key(PKG, k) for k in ("us_installed_baseline", "us_installed_shocked", "us_installed_end2026_baseline")}  # D-PILZ-MERGE-MIRROR-01
+    z = G.load(PKG, ["china_installed_total_baseline", "china_installed_total_shocked", *uk.values()])
+    us_b = np.column_stack([z[uk["us_installed_end2026_baseline"]], z[uk["us_installed_baseline"]]])
+    us_s = np.column_stack([z[uk["us_installed_end2026_baseline"]], z[uk["us_installed_shocked"]]])
     # D-RS-NORETAL-01: no retaliation in the NDAA article; the package alone does not act on the West, so its US path is us_b
     out = {"cn_nnc": z["china_installed_total_baseline"], "cn_ndaa": z["china_installed_total_shocked"], "us_nnc": us_b, "us_ndaa": us_b, "us_tc": us_s}
     if have_realloc():
@@ -108,7 +110,7 @@ def a1(out, L):
     """No reallocation lines (one thing at a time: the package vs no new controls); reallocation is A9."""
     for name, us, log in (("A1_china", False, False), ("A1_china_log", False, True), ("A1_us", True, False), ("A1_us_log", True, True)):
         sub = (
-            "Installed AI compute; China alone, frontier-usable"
+            f"Installed AI compute; China alone, {STOCK}"
             + ("; the US alone" if us else "")
             + ".\n"
             + "Line: median; band: 5th-95th percentile of 10,000 runs. Package: static China (no reallocation)."
@@ -164,7 +166,7 @@ def a1(out, L):
         a.set_xticks(TICKS[0])
         a.set_xticklabels(TICKS[1])
         a.set_xlim(0, 16)
-        a.set_ylabel("Installed AI compute, million H100e" + (" (log scale)" if log else ""))
+        a.set_ylabel(("Installed AI compute, million H100e" if FU else stockdef.HEADLINE_UNIT[0].upper() + stockdef.HEADLINE_UNIT[1:]) + (" (log scale)" if log else ""))
         a.set_xlabel("Quarter end")
         a.yaxis.set_major_formatter(
             __import__("matplotlib").ticker.FuncFormatter(lambda v, _: "0" if v == 0 else (f"{v:,.0f}" if v >= 1 else f"{v:g}"))
@@ -175,7 +177,7 @@ def a1(out, L):
         for y in ("2028", "2030"):
             num(
                 f"china_installed_{k}_{y}",
-                f"China's installed AI compute, end-{y}, {k} (China alone, frontier-usable)",
+                f"China's installed AI compute, end-{y}, {k} (China alone, {STOCK})",
                 PKG,
                 f"end-{y}",
                 "M H100e",
@@ -300,7 +302,7 @@ def a26(out, L):
 
     fig, axes = frame(
         "Reallocation keeps China's AI compute near its no-new-controls path",
-        "China alone, frontier-usable. Line: median; band: 5th-95th percentile of 10,000 runs.\nReallocation states (named): range only, dashed edges.",
+        f"China alone, {STOCK}. Line: median; band: 5th-95th percentile of 10,000 runs.\nReallocation states (named): range only, dashed edges.",
         FOOT,
         right=0.76,
     )
@@ -327,7 +329,7 @@ def a26(out, L):
     a.yaxis.set_minor_locator(NullLocator())
     a.yaxis.set_minor_formatter(NullFormatter())
     a.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}"))
-    a.set_ylabel("Million H100-equivalents, log scale", fontsize=11, color=C.GRAPHITE)
+    a.set_ylabel("Million H100-equivalents, log scale" if FU else f"{stockdef.HEADLINE_UNIT[0].upper() + stockdef.HEADLINE_UNIT[1:]}, log scale", fontsize=11, color=C.GRAPHITE)
     a.set_xlabel("Quarter end", fontsize=11, color=C.GRAPHITE)
     for key, lab, col, med in (
         ("cn_nnc", "No new controls", C.GRAPHITE, True),

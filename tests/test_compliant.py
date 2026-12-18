@@ -80,6 +80,7 @@ def test_the_stream_adds_to_the_inflow_and_the_rest_is_unchanged():
 
 def test_fu_counts_the_stream_at_its_own_share():
     cfg, table, grid = _setup()
+    cfg = dict(cfg, model=dict(cfg["model"], stock_def="fu", fu_threshold="T2k"))  # D-PILZ-MERGE-ALLCOMPUTE-01: stock_fu_t2k (fu was the default)
     P = _P(table, cfg, 3, 47)
     assert cfg["model"]["stock_def"] == "fu"
     tier = cfg["model"].get("fu_threshold", "T2k")

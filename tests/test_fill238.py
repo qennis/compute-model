@@ -24,7 +24,9 @@ def _setup():
 def _inputs(pid):
     gb, cfg, _, _, lib = _setup()
     mi = gb._mi(lib, pid)
-    return dict(mi.c_A), dict(cfg, model=dict(cfg["model"], **mi.cfg_model))
+    # D-PILZ-MERGE-H200-05: these tests pin the release-state rules of FILL237/238, made before the Hong Kong H200 landing became the
+    # default; they run in that state (licensed_hk_stock off). The landing itself is tests/test_pilz_merge_h200.py's.
+    return dict(mi.c_A), dict(cfg, model=dict(cfg["model"], licensed_hk_stock="off", **mi.cfg_model))
 
 
 @functools.cache

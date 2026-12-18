@@ -32,6 +32,9 @@ QUOTIENTS = {
     # D-RS-RRTRIAGE-05c: China's direct WF6 share = X / (world - D_cn), X = Jan-Sep 2026 exports annualised (RWFI-004, RRTL-006,
     # tonnes), world demand NFG-017 (t/year), times shares (NFG-011, NFG-014): tonnes over tonnes, a share
     **{p: "tonne / tonne" for p in ("west.wf6.china_share", "rc.share.wf6.us", "rc.share.wf6.jp", "rc.share.wf6.nl", "rc.share.wf6.kr", "rc.share.wf6.tw")},
+    # D-PILZ-MERGE-ALLCOMPUTE-01: inference's share of a frontier lab's compute = inference spend / (inference + R&D spend), OpenAI 2024
+    # (PZAC-017, USD bn over USD bn): a share
+    "conv.scv.infer_share": "USD / USD",
 }
 # Quotients of LIKE quantities (D-RS-RRTRIAGE-05c, -06): param id -> (the input names the formula annualises, the period). Every
 # evidence id the formula's inputs name must have a valid unit, and every input of non-zero dimension must share one dimension
@@ -41,13 +44,14 @@ LIKE_TERMS = {
     "parts.stocked.scale.stage_optics": ((), None),
     "parts.stocked.scale.gen_spares": ((), None),
     **{p: (("jj", "au", "se"), "year") for p in QUOTIENTS if QUOTIENTS[p] == "tonne / tonne"},
+    "conv.scv.infer_share": ((), None),  # three spends of one year, no window: every input one unit (USD bn)
 }
 
 
 def test_quotients_have_their_declared_dimension():
     """Each allow-listed quotient: a computed derivation whose formula divides, and whose parameter unit has the dimension of the
     quotient of its declared units."""
-    assert len(QUOTIENTS) == 9  # 3, plus the six WF6 rows (D-RS-RRTRIAGE-05c)
+    assert len(QUOTIENTS) == 10  # 3, plus the six WF6 rows (D-RS-RRTRIAGE-05c), plus conv.scv.infer_share (D-PILZ-MERGE-ALLCOMPUTE-01)
     der = pd.read_csv(ROOT / "evidence" / "tables" / "derivations.csv", dtype=str, keep_default_na=False).set_index("param_id")
     rows = pd.read_csv(ROOT / "evidence" / "tables" / "parameter_rows.csv", dtype=str, keep_default_na=False).set_index("param_id")
     ev = pd.read_csv(ROOT / "evidence" / "tables" / "evidence.csv", dtype=str, keep_default_na=False).set_index("evidence_id")
@@ -56,7 +60,7 @@ def test_quotients_have_their_declared_dimension():
         assert d.function == "pipeline.derivations.methods:computed"
         assert all("/" in f for f in json.loads(d.args)["formula"].values())
         assert dimensionality(PARAM_UNITS[rows.loc[pid, "unit"]][0]) == dimensionality(units)
-    assert set(LIKE_TERMS) <= set(QUOTIENTS) and len(LIKE_TERMS) == 8
+    assert set(LIKE_TERMS) <= set(QUOTIENTS) and len(LIKE_TERMS) == 9
     for pid, (windowed, period) in LIKE_TERMS.items():  # a like-quantity quotient: every term's unit, one dimension
         inputs = json.loads(der.loc[pid, "args"])["inputs"]
         assert set(windowed) <= set(inputs), pid

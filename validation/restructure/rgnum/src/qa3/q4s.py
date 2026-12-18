@@ -9,9 +9,11 @@ import pandas as pd
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # this checkout's rgnum/src (was the cutstart worktree's copy; D-RS-RELCLEAN-02)
-from pipeline.paths import data_dir  # noqa: E402
+import pipeline.paths  # noqa: E402,F401  (the repo root on the path; data_dir via rgids)
 
-QA3 = data_dir() / "rgnum_bb59b233" / "qa3"  # outputs (D-RS-RELCLEAN-02: pipeline.paths)
+from rgids import GRID_RUN, QEXPORT, RGNUM_OUT  # noqa: E402,F401  (packenv run identity; MATCH_RGNUM_OUT, MATCH_QEXPORT, MATCH_GRID_RUN)
+
+QA3 = RGNUM_OUT / "qa3"  # outputs (D-RS-RELCLEAN-02: pipeline.paths); default <data_dir>/rgnum_bb59b233/qa3
 import a23_a27_states as st
 from model import bseries
 from model.phase2 import lag_basis

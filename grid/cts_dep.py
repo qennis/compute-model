@@ -54,7 +54,7 @@ SUPPLY_LINES = ("installed", "added_q", "supply_capacity")
 POWER_MODES = ("anchored", "margin", "evidence")
 
 
-TIMES = Path("grid/inputs/cts_status_file_times.csv")  # release 1.0.0: each status file's last commit time in the project history
+TIMES = Path("grid/inputs/cts_status_file_times.csv")  # release: each status file's last commit time in the project history
 
 
 def _commit_time(path: Path, root: Path) -> float:

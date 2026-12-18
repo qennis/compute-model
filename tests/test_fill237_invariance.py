@@ -56,8 +56,11 @@ def snapshot(policies=None, model_extra=None):
 def test_existing_draws_and_states_equal_the_code_before(fixture):
     old = np.load(fixture, allow_pickle=False)
     pols = [str(p) for p in old["policies"]]
-    # D-RS-A5COMBO-01a: both fixtures predate the statutory cut-start floor (D-RS-CUTSTART-01), so the check runs on the draw before
-    new = snapshot(pols, {"cut_start_floor": "none"})
+    # D-RS-A5COMBO-01a: both fixtures predate the statutory cut-start floor (D-RS-CUTSTART-01), so the check runs on the draw before;
+    # and before the PILZ merge's default flips (D-PILZ-MERGE-INTEG-05: replicate.PRE_PILZ_MERGE, the state the fixtures were made in)
+    from pipeline.runs.replicate import PRE_PILZ_MERGE
+
+    new = snapshot(pols, {"cut_start_floor": "none", **PRE_PILZ_MERGE})
     keys = [str(k) for k in old["keys"]]
     assert set(keys) <= {str(k) for k in new["keys"]}
     bad = [k for k in keys if not np.array_equal(old[f"P:{k}"], new[f"P:{k}"])]
@@ -66,7 +69,7 @@ def test_existing_draws_and_states_equal_the_code_before(fixture):
     if fixture == FIXTURE_FILL238:
         assert {"match_ndaa10323_fold_h200", "ndaa_fy27_final"} <= set(pols)
     # D-RS-RCREG-02: since these fixtures were made, the tighten state's start is counted from the rounded cut (owner's decision,
-    # release 1.0.0); it is checked apart: same shape, and equal before its first possible start (enactment + 18 months, q6 - 1)
+    # the release); it is checked apart: same shape, and equal before its first possible start (enactment + 18 months, q6 - 1)
     changed = {"overwatch_ndaa10321_tighten"}
     bad = [p for p in pols if p not in changed for v in ("C", "NZ") if not np.array_equal(old[f"{v}:{p}"], new[f"{v}:{p}"], equal_nan=True)]
     assert not bad, f"existing states differ from the code before: {bad[:6]}"

@@ -16,6 +16,8 @@ from model.core import EPS, apply_overrides, load_params, make_grid, sample, sam
 @functools.cache
 def _setup():
     cfg = yaml.safe_load(open("configs/toy.yaml"))
+    # D-PILZ-MERGE-ALLCOMPUTE-01: written on the frontier-usable default (variant stock_fu_t2k now)
+    cfg = dict(cfg, model=dict(cfg["model"], **cfg["variants"]["stock_fu_t2k"]))
     table = apply_overrides(load_params(cfg["params_dir"]), cfg.get("overrides"))
     return dict(cfg, phase2=cfg["phase6"]), table, make_grid(cfg["horizon"])
 
@@ -82,8 +84,11 @@ def test_baseline_untouched_and_off_is_the_rule_before():
             assert np.array_equal(z0[k], zo[k]), k
 
 
-def test_response_lifts_rationing_within_the_cap_and_never_lowers_a_stream():
+@pytest.mark.parametrize("mode", ["replace", "share"])
+def test_response_lifts_rationing_within_the_cap_and_never_lowers_a_stream(mode):
+    # D-PILZ-MERGE-SMUGGLING-03: under the default (replace) and the rule before (share)
     cfg, _, grid = _setup()
+    cfg = _with(cfg, smuggled_response=mode)
     # D-RS-A5COMBO-01a: pinned to the draw before the floor. The check needs, in every draw, steps before the licensed switch where
     # the shortfall is all smuggled's; seed 67's draws were chosen with their cut at 2027Q1-Q2, and the floor (2027Q3 on) leaves one
     # draw without such a window. The response's mechanics do not depend on the cut quarter, so the draws are kept, not the check moved.
@@ -111,7 +116,17 @@ def test_response_lifts_rationing_within_the_cap_and_never_lowers_a_stream():
         # where the stock is short of the baseline's by more than the response adds (FX11's cap does not bind)
         ok &= (on["nonfab"]["smuggled"] - no["nonfab"]["smuggled"]) * grid.dt_q * w_s(p, cfg) < np.maximum(0.0, base["N_Z"] - on["N_Z"]) * (1 - 1e-9)
         ok &= np.cumsum(on["nonfab"]["licensed"] != no["nonfab"]["licensed"]) == 0  # before the switch: the whole shortfall is smuggled's
-        assert ok.any()
+        if mode == "replace":  # D-PILZ-MERGE-SMUGGLING-03: where the one-for-one bound binds, the extra chips are the domestic chips lost
+            w_m = p[f"conv.fu.share_new.{cfg['model'].get('fu_threshold', 'T2k')}"] if cfg["model"].get("stock_def") == "fu" else 1.0
+            lost = np.concatenate((np.zeros(L), (base["made"] - on["made"])[:-L])) * w_m * grid.dt_q
+            extra = (on["nonfab"]["smuggled"] - no["nonfab"]["smuggled"]) * grid.dt_q * w_s(p, cfg)
+            free = extra < lost * (1 - 1e-9)
+            assert np.all(extra <= np.maximum(lost, 0.0) * (1 + 1e-9) + 1e-15)  # never more than one chip per chip lost
+            assert np.allclose(extra[ok & ~free], np.maximum(lost, 0.0)[ok & ~free], rtol=1e-9, atol=0)
+            assert (ok & ~free).any() or (ok & free).any()
+            ok &= free
+        else:
+            assert ok.any()
         assert np.allclose(on["nonfab"]["smuggled"][ok] / no["nonfab"]["smuggled"][ok], (1 + p["nonfab.smuggled.e_short"] * s_l)[ok], rtol=1e-12)
         # within the cap: where the response raises the licensed flow, every licensed chip so far stays within the US cap
         start = base["chip_rate"][0]

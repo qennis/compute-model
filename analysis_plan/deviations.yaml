@@ -5288,8 +5288,8 @@ deviations:
   decided_by: the lead, on Quinn's instruction (16 Nov 2026); layout calls are the lead's, not Quinn's
   status_now: default
   new_plan_sha256: 57194f6b53495a16eaf61476ba7beeb9028ff9e0e519f5d43e7c25d20b0304f2
-  notes: 'Rollback point: tag pre-cleanup-20261116. Material moved out of the repository is in /Users/q/Projects/MATCH_notes/reference;
-    local copies of removed material in /Users/q/Projects/MATCH_notes/attic until Quinn empties it. D288-D295 and D-HC-70 are on the
+  notes: 'Rollback point: tag pre-cleanup-20261116. Material moved out of the repository is in [internal notes (not shipped)];
+    local copies of removed material in [internal notes (not shipped)] until Quinn empties it. D288-D295 and D-HC-70 are on the
     Mac mini, not yet merged.'
 - id: D288
   type: new
@@ -5516,7 +5516,7 @@ deviations:
     feedback) do not measure it, and the expert questions on rework vs downtime are open. The old central had no support, so it moves
     (CONVENTIONS sec. 2, census rule 3, by analogy: an unsupported central moves whatever the grade; the width is kept).'
   flag_or_variant: none (a parameter row). The old central's states are reported as held slices litho.beta 0.5 and 1.5 beside the headline
-    (runs_review; MATCH_notes/runs_review/round1).
+    (runs_review; [internal notes (not shipped)]).
   results_seen_first: 'yes: the held slices at beta 0 / 0.5 / 1.5 were seen (that is the bar''s size test, registered before they ran);
     the new canonical run had not been made'
   decided_by: the lead, applying the review's pre-registered bar; an other-model verifier (Fable) checked the row against its evidence;
@@ -5588,7 +5588,7 @@ deviations:
   decided_by: the lead (fix round 2), on the verifier's finding and the records; not approved by Quinn
   status_now: default
   new_plan_sha256: c147efa9a5438e93e4c12d0e4ce9b99e6e0fa2b48ade554d485ee55ba4c7581d
-  notes: 'Toy measurement as registered (200 paired draws, TC, relative delay installed; MATCH_notes/runs_review/round2/out_toy/toy_near_need_effect.csv):
+  notes: 'Toy measurement as registered (200 paired draws, TC, relative delay installed; [internal notes (not shipped)]):
     M unchanged (0 at 8/16/24 q); M-mix median 0.05 -> 0.05 / 1.03 -> 0.85 / 3.80 -> 2.72, paired change mean -0.03 / -0.71 / -1.99,
     p5 -0.00 / -3.72 / -6.57, p95 0, draws moved > 0.05: 5% / 34% / 63%; M-floor 16 q 4.61 -> 3.84 (mean -0.29), 24 q mean -0.69; M-full
     24 q mean -0.29 (12% moved). Never up. near_need pool reproduces the old code on these draws exactly. Under M-mix the logic AI subfleet''s
@@ -5699,7 +5699,7 @@ deviations:
   phase: article framing (D-HC-77; Quinn's decisions of 17 Nov 2026)
   category: scenario setting for the article cells (no model code, parameter row or configuration file changed)
   change: 'Article cells only: scenario.cut_start_q held at 2 (MATCH''s cuts begin 2027Q3 in every draw) instead of drawn uniform over
-    -0.49|2|5.49 (2027Q1-2028Q2), applied as an in-memory override in the side runs (MATCH_notes/runs_framing, items/items_framing.json
+    -0.49|2|5.49 (2027Q1-2028Q2), applied as an in-memory override in the side runs ([internal notes (not shipped)], items/items_framing.json
     and tools/side_cal.py; footnote cells gw_f / gw_s hold it at 3, 2027Q4). Bases: SA 6691 sec. 6040 (ndaa_text_measures, measures
     []) with C-B-fast and with C-B-slow, side by side. Results reported by calendar quarter, installed, per-draw statistics (D-HC-77).'
   reason: 'Quinn (17 Nov 2026): "Assume MATCH is enacted in the NDAA before the end of 2026. Use the calendar clock." With enactment
@@ -6761,7 +6761,7 @@ deviations:
     in model/china.py and model/bchina.py alike (bchina_jit.py takes n_z as given). The memory stock and flow keep their deliberate
     output0 basis (FIX-083). Test: stock0 = n0 x chip_rate[0] in both paths, and batch equals per draw. docs/methods/MATH.md:933-937
     ("the same chip units") to be corrected by main.'
-  reason: 'An overnight review (MATCH_notes/review/night2/rental.csv RN-01) and two independent verifiers (main''s Opus, verify_top5.csv
+  reason: 'An overnight review ([internal notes (not shipped)] RN-01) and two independent verifiers (main''s Opus, verify_top5.csv
     RN-01; the lead''s Opus on the batch path, notes/rederive/UNITCHK_BATCH.md) confirm: the stock parameter is ''chip stock at 2027Q1
     in quarters of 2027Q1 OUTPUT'' and conv.fu.N_Z0_quarters.T2k was derived in units of IFP''s total domestic AI output (0.36M H100e/q),
     i.e. chip_rate[0], not output0. chip_rate[0]/output0 = 1.00/1.06/1.45/2.00/2.69 at p10/p25/p50/p75/p90 (exactly 1 with memory tiers
@@ -7010,7 +7010,7 @@ deviations:
     changes in params/*.csv; any snapshot or test moved by it is a recorded consequence named in a D308a with old and new values, re-pinned
     only where it is a registry of measured values, never an invariant; a canonical rebuild follows.'
   flag_or_variant: none (a parameter range; the before-range 0.8|1|1 is logged in the row's reason)
-  results_seen_first: 'yes: a 10,000-draw measurement exists (MATCH_notes/packs/rule_article/RULE_PACK.md): the rule alone by end-2028
+  results_seen_first: 'yes: a 10,000-draw measurement exists ([internal notes (not shipped)]): the rule alone by end-2028
     goes from 5.09 to 5.22 months with rule_prob held at 1 on the old code, and from 5.96 to 6.04 on the fixed code (FIX-102).'
   decided_by: Quinn (D-HC-79)
   status_now: registered
@@ -7054,7 +7054,7 @@ deviations:
     test is listed with its old and new value and re-pinned only where it is a registry of measured values, never an invariant; the
     replication snapshot is updated as a recorded consequence with the moved rows named (D309a); a canonical rebuild follows.'
   flag_or_variant: model.west_perf embodied2 (default) / fleet (variant west_perf_fleet, in the set)
-  results_seen_first: 'yes: the C12M 10,000-draw measurement on the retaliation build (MATCH_notes/retal_final/FINAL_RETAL.md 3.3; morning
+  results_seen_first: 'yes: the C12M 10,000-draw measurement on the retaliation build ([internal notes (not shipped)] 3.3; morning
     list item 2): C2''s West delay 1.4 / 4.3 / 5.3 months at 2028 / 2030 / 2032 on fleet against 2.3 / 6.6 / 7.7 embodied; MATCH-mix
     net of C2 at 2032 -0.90 (fleet) against -2.94 (embodied2).'
   decided_by: Quinn (D-HC-87)
@@ -7247,11 +7247,11 @@ deviations:
     a fade scenario also tears down the groups a brick would lock (scanners), scaled per draw by k, the most of the group''s service
     cut over the horizon. model/china.py (_groups) and model/bchina.py (_groups), bit-for-bit parity checked on the canonical default
     min configuration (6 draws, every allied text; flag denial alone and with service_local). Not in configs/toy.yaml: read only under
-    --set or a side run''s item (MATCH_notes/runs_match items_lithowar.json). Evidence added the same day: FQ1130-001..004 (Fouquet
+    --set or a side run''s item ([internal notes (not shipped)] items_lithowar.json). Evidence added the same day: FQ1130-001..004 (Fouquet
     on servicing, 16 Nov 2026; collection fouquet1130; graded by an advocate/skeptic debate, lead ruling; no parameter change).'
   reason: 'Quinn asked whether the model lets servicing denial (not only a brick) drive teardown and reverse engineering, and asked
     for the variant with ASML local staff kept on (service_local). Result (side runs, 1,000 and 10,000 draws): at most -0.3 months on
-    MATCH alone, about 0 under AI work first (MATCH_notes/packs/match_alone/MATCH_PACK.md section 5).'
+    MATCH alone, about 0 under AI work first ([internal notes (not shipped)] section 5).'
   flag_or_variant: model.teardown denial (side runs only)
   results_seen_first: no (the flag was written before its first run)
   decided_by: main, at Quinn's request
@@ -8409,4 +8409,140 @@ deviations:
   results_seen_first: validation/restructure/b4a/CONSISTENT_MEASURE.csv, CONSISTENT_SLICE_SIZES.csv
   decided_by: main
   status_now: ruled
+  new_plan_sha256: c147efa9a5438e93e4c12d0e4ce9b99e6e0fa2b48ade554d485ee55ba4c7581d
+- id: D-PILZ-MERGE-ALLCOMPUTE-DEV-01
+  type: changed default (model.stock_def fu -> all)
+  date: '2026-12-18'
+  phase: PILZ-MERGE item 2 (Quinn via BLOB-PILZ-MERGE), the debate's ruling D-PILZ-MERGE-ALLCOMPUTE-01; filed with the switch on branch pilz/m-allc
+  category: model structure (what China's chip stock counts)
+  change: 'configs/toy.yaml model.stock_def: all (every chip at full value, H100e, installed, with compute rented abroad) becomes the
+    default; fu at T2k (the frontier-usable stock, clusters >= 2,000 accelerators at frontier-class owners, the default since phase 7
+    and the published basis) becomes the named sensitivity stock_fu_t2k, and fu_1k / fu_10k name stock_def fu explicitly. The
+    penalised stock is three named conditional scenarios stock_pen_s1 / _s2 / _s3 (new key model.small_cluster_d, default row, read
+    only under fu_pen; six new rows conv.scv.*). The lane''s conv.small_cluster_value 0.02|0.5|1.0 (D-PILZ-ALLCOMPUTE-02/-03) is
+    retired (kept for the lane''s reproduction under small_cluster_d row; not reported). configs/toy.yaml''s pin is updated in the same
+    commit. pipeline.levels.extract.levels_for labels the config''s own stock by its stock_def (all, then fu, under the new default).
+    Replication: the default''s snapshot is re-taken as tests/snapshots/replicate_headline_40_allchips.csv; every earlier snapshot is
+    kept unchanged and checked in the frontier-usable state it was taken in (pipeline.runs.replicate PRE_ALLCHIPS: stock_def fu, T2k on
+    top of its variant or pin), and _a5 is reproduced by the variant stock_fu_t2k (byte copy _stock_fu_t2k). Tests reading the FU
+    default now name it (test_phase8_sta, test_compliant, test_pilz_allcompute). Variants defined on the FU default
+    (rent_fu_bound_one, stock_all_unreported, report_stock_all, stock_in_china''s FU row, stock_idc_high''s FU share) now act on the
+    all-chips stock or are no-ops under it; to run one on the old basis, combine it with stock_fu_t2k (a+b).'
+  reason: 'Quinn: the 0.5 small-cluster value is arbitrary; derive it or make the headline all chips (the US side''s and CTS''s
+    convention). Two-round advocate / skeptic debate and an independent judge (validation/pilz/debates/pilz_merge_2026-12-18/
+    merge_allcompute_*.csv): not derivable (q, reassignment, island pretraining and e are material and unevidenced), so all chips.
+    It is also like for like with the US side, which counts every US chip installed in the US, so the published multiple and years
+    behind no longer compare unlike definitions (item 7).'
+  disclosed: 'Levels move a lot, the delay hardly: see D-PILZ-MERGE-ALLCOMPUTE-01a and validation/pilz/merge_allc/STOCK_DEFINITIONS.csv
+    (end-2026 no-new-controls stock about 6.1M H100e all chips against 3.3M FU-T2k). The headline is an upper bound on
+    frontier-relevant compute; idleness and placement stay in compute in use. Other merge workers flip other defaults (smuggling);
+    the replication snapshot and the toy.yaml pin are re-taken again at integration.'
+  flag_or_variant: model.stock_def (default all); named variants stock_fu_t2k, fu_1k, fu_10k, stock_pen_s1, stock_pen_s2, stock_pen_s3
+  results_seen_first: 'yes: the lane''s 10,000-draw results under fu, fu_pen and all (D-PILZ-ALLCOMPUTE-02a) were known; the ruling
+    was settled by the debate on the evidence, not on the numbers (debate brief: do not pick a definition by its size)'
+  decided_by: debate (two agents, two rounds) and an independent judge, on Quinn's instruction (BLOB-PILZ-MERGE item 2)
+  status_now: registered (filed with the switch)
+  new_plan_sha256: c147efa9a5438e93e4c12d0e4ce9b99e6e0fa2b48ade554d485ee55ba4c7581d
+- id: D-PILZ-MERGE-MIRROR-DEV-01
+  type: changed
+  date: '2026-12-18'
+  phase: PILZ-MERGE (BLOB-PILZ-MERGE item 7), mirror lane
+  category: model
+  change: 'New flag model.us_stock_mirror, default on (configs/toy.yaml; off = variant us_mirror_off, the rule before, bit for bit):
+    every China-vs-US comparison (multiple, years behind, US level beside China, the GRID''s relative h100e cells) counts the US and
+    West on China''s stock definition per draw (x 1 under stock_def all, x the US large-cluster share west_core.us_fu_share.T2k.<y>
+    under fu, x s + d (1 - s) under fu_pen with China''s own d). Seven new rows west_core.us_fu_share.T2k.2024..2030
+    (params/pilz_mirror.csv, by derivation). D-PILZ-MERGE-MIRROR-01, -02.'
+  reason: 'Quinn, 17 Dec 2026: the US side should mirror the China stock definition (BLOB-PILZ-MERGE item 7). The
+    published multiples and years behind compared China''s frontier-usable stock with the all-chips US.'
+  flag_or_variant: model.us_stock_mirror (default on; variant us_mirror_off)
+  results_seen_first: 'yes: the allcompute lane''s symmetric sensitivity (US x an assumed 0.5-0.9) was seen before this filing'
+  decided_by: Quinn (the rule); the mirror lane (the rows)
+  status_now: registered
+  new_plan_sha256: c147efa9a5438e93e4c12d0e4ce9b99e6e0fa2b48ade554d485ee55ba4c7581d
+- id: D-PILZ-MERGE-H200-DEV-05
+  type: changed
+  date: '2026-12-18'
+  phase: PILZ-MERGE (BLOB-PILZ-MERGE item 8), merge lane
+  category: model
+  change: 'model.licensed_hk_stock land becomes the default (configs/toy.yaml; off = variant licensed_hk_stock_off, the rule before,
+    bit for bit; a config without the key reads off): the admitted part of the US-licensed H200 stock held in Hong Kong,
+    h200.hk_stock_m x h200.hk_admit_2027 x conv.h100e_per_h200, lands over 2027 in every run including the no-new-controls baseline.
+    Its three rows move from params_resp/ to params/ (params/fill237.csv, params/pilz_h200.csv; values unchanged).
+    D-PILZ-MERGE-H200-02, -05.'
+  reason: 'BLOB-PILZ-MERGE item 8 (Quinn: re-derive the licensed-stock rows; the lead''s call on the default per the h200 worker''s
+    recommendation): the stock is real, exported and licensed, and part of the world with no new controls.'
+  disclosed: 'Small: end-2027 China stock about +0.035M H100e (0 to +0.19) under the FU stock, delay +0.0 months; re-measured on the
+    rebuilt grid.'
+  flag_or_variant: model.licensed_hk_stock (default land; variant licensed_hk_stock_off)
+  results_seen_first: 'yes: the h200 worker''s land-minus-off results (validation/pilz/merge_h200/RESULTS.csv) were known'
+  decided_by: the PILZ-MERGE lead (item 8 delegated), on the h200 worker's recommendation
+  status_now: registered
+  new_plan_sha256: c147efa9a5438e93e4c12d0e4ce9b99e6e0fa2b48ade554d485ee55ba4c7581d
+- id: D-PILZ-MERGE-REMOTE-DEV-01
+  type: changed default (model.rented_us_migration none -> share at rented_us_migr_m drawn)
+  date: '2026-12-18'
+  phase: PILZ-MERGE (Quinn's BLOB-PILZ-MERGE item 9), lane remote, before the canonical grid rebuild
+  category: parameter range and model default (US-site migration of rule-removed rented compute)
+  change: 'The default changes from no migration (m = 0 as a point, model.rented_us_migration none) to migration at a share m drawn per
+    draw from nonfab.rented.us_migr.m_drawn 0 | 0 | 0.64 (PERT, mode 0; model.rented_us_migration share, rented_us_migr_m drawn, the
+    increment clock). The rule before is the variant us_site_migration_none, bit for bit (replicate_headline_40_us_site_migration_none.csv,
+    a byte copy of replicate_headline_40_a5.csv); the default snapshot is re-taken as replicate_headline_40_remote01.csv.'
+  reason: 'Quinn (17 Dec 2026, BLOB-PILZ-MERGE item 9): the default m = 0 rests on about a month without a known lease; if the evidence
+    stays thin, widen the range rather than keep a point default. The refresh (PILZREM-*, D-PILZ-MERGE-REMOTE-01) found no observed
+    lease, so the central stays 0 and the range widens to CTS''s one-fifth reading at our rule_reach (widen-only, CONVENTIONS section 2 (a)).'
+  flag_or_variant: model.rented_us_migration / model.rented_us_migr_m (variant us_site_migration_none = the rule before)
+  results_seen_first: 'yes: a 300-draw development run (seed 1) and the replicate difference against the a5 snapshot (largest 0.616)
+    were seen before filing; the instruction to widen if thin predates both'
+  decided_by: Quinn's instruction (item 9), applied by the PILZ-MERGE remote lane; the lead integrates
+  status_now: registered (filed before the final 10,000-draw run)
+  new_plan_sha256: c147efa9a5438e93e4c12d0e4ce9b99e6e0fa2b48ade554d485ee55ba4c7581d
+- id: D-PILZ-MERGE-SMUGGLING-DEV-01
+  type: changed default (model.smuggled_anchor fab -> world)
+  date: '2026-12-18'
+  phase: PILZ merge (BLOB-PILZ-MERGE item 1), integration lane, filed with the switch
+  category: model structure (non-fab smuggled stream)
+  change: 'model.smuggled_anchor: world (D-PILZ-SMUGGLING-01, rows D-PILZ-SMUGGLING-02/-03 as amended by -05) becomes the default in
+    configs/toy.yaml (pin updated in tests/pinned_configs_sha256.txt); fab, the rule before (smuggled additions a multiple of 2027Q1
+    domestic output), becomes the named variant smuggled_fab and stays the behaviour of a config without the key. The default''s
+    replication snapshot is a new file (tests/snapshots/replicate_headline_40_pilzmerge.csv); the old default''s _a5 file is kept
+    unchanged and variant smuggled_fab reproduces it (largest difference 3.6e-15); the pins pre_0a0b and pre_lagfix06 carry
+    smuggled_anchor fab (both states predate the flip), and the branch-state checks of D-RS-A5COMBO-01 run with +smuggled_fab.'
+  reason: 'Quinn''s ruling (BLOB-PILZ-MERGE item 1, 17 Dec 2026: approved), on the lane''s proposal
+    (D-PILZ-SMUGGLING-01, -05): the evidence frames smuggling as a share of world AI-chip output (PILZSMUG-001, -002, -005), and the
+    rule before falls in absolute terms while world output grows several-fold.'
+  disclosed: 'HEADLINE EFFECT (D-PILZ-SMUGGLING-05; seeds 1-5 x 2,000, paired, ndaa_fy27_final R0, validation/pilz/smuggling/RESULTS.csv):
+    delay_ndaa_2030 8.4 (3.0-15.6) -> 7.0 (2.7-13.1) months, paired diff -0.75 (-5.2 to +0.4); delay_ndaa_2028 1.8 -> 1.7, diff -0.09
+    (-0.93 to +0.18); measured from the cut (relative months): q16 11.0 (4.3-19.9) -> 9.0 (3.6-16.6), paired diff -1.10 (-7.63 to
+    +0.37); q28 21.0 (9.6-37.1) -> 15.6 (4.2-29.3), paired diff -3.10 (-20.9 to +0.19); no-new-controls China stock end-2030 14.8 ->
+    17.2 M H100e; gross smuggled inflow 2030 0.31 -> 2.24 M H100e. MONOTONICITY (D-PILZ-MERGE-SMUGGLING-02): under world the demand
+    response''s smuggled channel can leave China slightly more compute under a deeper cut (at most +0.87% at a step, A2 against half
+    of it, 12 draws), never above the baseline; exact under fab. OPEN (D-PILZ-SMUGGLING-05 (4), kept open by D-PILZ-MERGE-SMUGGLING-01): the world volume reads the uncut West series, so under a
+    retaliation text that cuts West shipments the pool of chips to smuggle does not shrink.'
+  flag_or_variant: model.smuggled_anchor (default world); named variant smuggled_fab
+  results_seen_first: 'yes: D-PILZ-SMUGGLING-01/-05 results (RESULTS.csv) were seen before the ruling'
+  decided_by: Quinn (BLOB-PILZ-MERGE item 1), filed by the PILZ-merge integration lane
+  status_now: registered (filed with the switch)
+  new_plan_sha256: c147efa9a5438e93e4c12d0e4ce9b99e6e0fa2b48ade554d485ee55ba4c7581d
+- id: D-PILZ-MERGE-SMUGGLING-DEV-03
+  type: changed default (model.smuggled_response share -> replace)
+  date: '2026-12-18'
+  phase: PILZ merge, lane smresp (D-PILZ-MERGE-SMUGGLING-02's open question), filed with the switch
+  category: model structure (demand response, smuggled channel)
+  change: 'New flag model.smuggled_response (china.smuggled_response). replace, the new default in configs/toy.yaml (pin updated): the
+    demand response''s extra smuggled chips at step t are at most the domestic chips the cut took at t - L (w_made x (made(baseline) -
+    made) x dt) less the licensed response''s chips that step, on top of the stock-gap cap. share (variant smuggled_response_share, and
+    a config without the key) is the rule before, bit for bit. smuggled_fab now also sets share; the 26 later chain8b steps carry it.
+    New default replication snapshot tests/snapshots/replicate_headline_40_pilzsmresp.csv; _pilzcand and every earlier file are
+    checked with share (replicate.SNAPSHOT_STATE).'
+  reason: 'D-PILZ-MERGE-SMUGGLING-03: under the world anchor the unbounded response over-replaced (more than one smuggled chip per
+    domestic chip lost), so a deeper cut could leave China more compute than a shallower one (up to +0.98% of C); e_short was judged
+    on a fab-sized stream and nothing in the record supports more than one-for-one against a domestic shortfall. Two-round debate and
+    judge (validation/pilz/debates/pilz_merge_2026-12-18/merge_smresp_*.csv). Effect on ndaa_fy27_final (10,000 paired draws): medians unchanged at one decimal; the low
+    tail moves (q28 p05 3.4 -> 4.7 months; end-2030 p05 2.5 -> 2.6).'
+  disclosed: 'to be reported as the named sensitivity smuggled_response_share wherever low-tail delays are quoted'
+  flag_or_variant: model.smuggled_response (default replace); named variant smuggled_response_share
+  results_seen_first: 'debate: the paired 500- and 10,000-draw results were seen by both debaters and the judge before the ruling'
+  decided_by: PILZ-merge lane smresp (debate + independent judge; lead integrates)
+  status_now: registered (filed with the switch)
   new_plan_sha256: c147efa9a5438e93e4c12d0e4ce9b99e6e0fa2b48ade554d485ee55ba4c7581d

@@ -7,7 +7,12 @@ with the main driver attributed by evidence:
           quantiles by <= 0.06 months at any step and 0 at end-2029/2030; so China delay keys are not lagfix06's. Years-behind
           (China vs US lookup) keys are lagfix06 (the old lookup on the same export gives 4.94 vs 3.6).
   cutstart: everything else that moved (levers start 2027Q3-2028Q2 instead of 2027Q1-2028Q2).
-Usage: python final_numbers_diff.py PACK_DIR RG_DIR OUT_CSV"""
+Usage: python final_numbers_diff.py PACK_DIR RG_DIR OUT_CSV [--old-pack DIR] [--old-qexport DIR]
+  --old-pack    (env MATCH_OLD_PACK)     the OLD side's pack files; default PACK_DIR/_pre_a5 (the 9 Dec run). For the new
+                NUMBERS_DIFF.csv: the Dec 9 pack ($MATCH_COMMS_DIR/outbox/article_pack_2026-12-09), PACK_DIR = the new pack.
+  --old-qexport (env MATCH_OLD_QEXPORT)  the intermediate per-run export the grid-read keys are recomputed on for the driver split;
+                default <data_dir>/qexport/grid-20261209-7cb3c624 (the cov239-only run). The driver labels (cov239 / cutstart /
+                lagfix06) and their '7cb3c624' context tests below are the 9 Dec attribution and stay as written."""
 
 import re
 import sys
@@ -16,9 +21,19 @@ import numpy as np
 import pandas as pd
 from pipeline.paths import data_dir
 
-P, RG, OUT = Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3]
-PRE = P / "_pre_a5"
-COV = data_dir() / "qexport/grid-20261209-7cb3c624"
+import os  # noqa: E402
+
+_argv = sys.argv[1:]
+_opt = {}
+for _flag in ("--old-pack", "--old-qexport"):
+    if _flag in _argv:
+        _i = _argv.index(_flag)
+        _opt[_flag] = _argv[_i + 1]
+        del _argv[_i : _i + 2]
+P, RG, OUT = Path(_argv[0]), Path(_argv[1]), _argv[2]
+PRE = Path(_opt.get("--old-pack") or os.environ.get("MATCH_OLD_PACK") or P / "_pre_a5")
+COV = Path(_opt.get("--old-qexport") or os.environ.get("MATCH_OLD_QEXPORT") or data_dir() / "qexport/grid-20261209-7cb3c624")
+COVID = COV.name.rsplit("-", 1)[-1]  # '7cb3c624' by default: the recomputation run named in the notes
 NUMRE = re.compile(r"(?<![\w.])[-−]?\d[\d,]*\.?\d*(?:e[-+]?\d+)?")
 QRE = re.compile(r"\b(20\d\d)Q([1-4])\b")
 QC = ["p05", "p25", "p50", "p75", "p95"]
@@ -283,7 +298,7 @@ for i, r in D.iterrows():
             ok = ~(np.isnan(o) | np.isnan(n))
             a, b = np.max(np.abs(cvv[ok] - o[ok])), np.max(np.abs(n[ok] - cvv[ok]))
             drv = "cov239" if a > 3 * b else "cutstart" if b > 3 * a else "mixed"
-            note = f"recomputed on 7cb3c624: old->cov239-only {a:.3g}, cov239-only->final {b:.3g}"
+            note = f"recomputed on {COVID}: old->cov239-only {a:.3g}, cov239-only->final {b:.3g}"
         elif floorfull and "realloc_cost_usd" in k and ("_floor" in k or "_full" in k) and k in O.index and k in N.index:
             global_ = None
             if GC is None:
@@ -302,7 +317,7 @@ for i, r in D.iterrows():
             ok = ~(np.isnan(o) | np.isnan(n) | np.isnan(c))
             a, b = np.max(np.abs(c[ok] - o[ok])), np.max(np.abs(n[ok] - c[ok]))
             drv = "cov239" if a > 3 * b else "cutstart" if b > 3 * a else "mixed"
-            note = f"7cb3c624 GRID.csv cell: old->cov239-only {a:.3g}, cov239-only->final {b:.3g}"
+            note = f"{COVID} GRID.csv cell: old->cov239-only {a:.3g}, cov239-only->final {b:.3g}"
         elif floorfull and re.search(r"floor|full", head):
             drv, note = "mixed", "realloc floor/full state from a pre-cov239 run: cov239 and the cut start both move it (no cov239-only rerun of this key)"
         else:

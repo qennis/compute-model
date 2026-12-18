@@ -48,7 +48,24 @@ def test_pre_0a0b_table_differs_from_the_old_one_only_by_fadeswitchs_moved_rows(
     assert [r for r in common if tuple(now.loc[r, cols]) != tuple(old.loc[r, cols])] == []
     assert set(old.index) <= set(now.index)
     moved = pd.read_csv(ROOT / "params" / "fade_reach.csv", dtype=str, keep_default_na=False).param
-    assert sorted(set(now.index) - set(old.index)) == sorted(moved)
+    # D-PILZ-WAFER-02: the chip_gain_form factor rows (params/china_split.csv) and their copula rows, read only under factors
+    split = pd.read_csv(ROOT / "params" / "china_split.csv", dtype=str, keep_default_na=False).param
+    # D-PILZ-MERGE-ALLCOMPUTE-01: the penalised stock's scenario rows (params/pilz_merge_allcompute.csv), read only under fu_pen s1..s3
+    scv = pd.read_csv(ROOT / "params" / "pilz_merge_allcompute.csv", dtype=str, keep_default_na=False).param
+    # D-PILZ-MERGE-MIRROR-02: the US large-cluster share rows (params/pilz_mirror.csv), read only under us_stock_mirror on
+    mirror = pd.read_csv(ROOT / "params" / "pilz_mirror.csv", dtype=str, keep_default_na=False).param
+    # D-PILZ-MERGE-H200-05: the Hong Kong H200 rows, moved from params_resp/ (params/fill237.csv, params/pilz_h200.csv)
+    h200 = set(pd.read_csv(ROOT / "params" / "fill237.csv", dtype=str, keep_default_na=False).param) | set(
+        pd.read_csv(ROOT / "params" / "pilz_h200.csv", dtype=str, keep_default_na=False).param)
+    # the Pilz lanes' flag rows (each read only under its lane's flag; D-PILZ-MERGE-INTEG-03): allcompute's and smuggling's own files,
+    # chipgain's per-chip series and four-die rows (D-PILZ-CHIPGAIN-01/-02), bandwidth's non-HBM rows (D-PILZ-BANDWIDTH-02)
+    pilz = set(pd.read_csv(ROOT / "params" / "pilz_allcompute.csv", dtype=str, keep_default_na=False).param) | set(
+        pd.read_csv(ROOT / "params" / "pilz_smuggling.csv", dtype=str, keep_default_na=False).param) | {
+        "conv.chipser.late_q", "conv.chipser.near_q", "conv.pkg4.huawei_share", "conv.pkg4.loss", "conv.pkg4.ramp_q", "conv.pkg4.start_yr",
+        "nonhbm.demand_cap_mcards_yr", "nonhbm.h100e_per_card0",
+        "nonfab.rented.us_migr.m_drawn"}  # remote's drawn migration share (D-PILZ-MERGE-REMOTE-01), read only under rented_us_migr_m drawn
+    added = sorted(set(moved) | set(split) | set(scv) | set(mirror) | h200 | pilz | {"sample.chip_split.factor", "sample.chip_split.corr"})
+    assert sorted(set(now.index) - set(old.index)) == added
     assert set(moved) <= set(_git_csvs(pins.PRE_0A0B_COMMIT, "params_resp").index)
 
 

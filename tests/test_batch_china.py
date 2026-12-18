@@ -92,7 +92,7 @@ FAST = [
     "robustness tool_vendors_hbm ces",
     "robustness draws_uniform min",
     "slice p high litho",
-    "slice p low defect stock_all",
+    "robustness fu_1k min",  # stock_def fu (the non-default since D-PILZ-MERGE-ALLCOMPUTE-01; the stock_all slice is the default now and dedupes away)
     "chain chain_r2",
     "robustness cert_CBpartial min",
     "cert NL C-A, JP C-B-partial, rest C-B-slow",
@@ -296,7 +296,7 @@ def test_power_budget_binding():
         "robustness retire_constant min",
         "robustness memory_hbm_only min",
         "robustness nonfab_merged min",
-        "slice p low defect stock_all",
+        "robustness fu_1k min",  # stock_def fu (the non-default since D-PILZ-MERGE-ALLCOMPUTE-01; the stock_all slice is the default now and dedupes away)
         "integer_tools",
         "robustness idle_tools min",
         "robustness idle_tools_gross min",

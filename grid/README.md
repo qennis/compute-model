@@ -3,10 +3,10 @@
 The results grid (restructure SPEC_v1 §3). `GRID.csv` is a long-format table with one row per cell (every entry × every
 cell). Lanes write partial grids, and integration merges them (`merge_grids`; a cell has exactly one producer).
 
-**Headline cell (pending canonical).** The headline is combo `match_s4281+retal_tc`, months `delay_installed` q16, side
-`relative`. On the candidate grid run grid-20261205-fffbc899 (a build label until the freeze registers the canonical run at the frozen sha (Sunday about 22:00 ET))
-it is a median of 7.25 months (5-95%: 2.10 to 14.27; seeds 1-5 x 2,000). At q28 it is 17.71; China's own delay at q16 is 7.45 (2.34
-to 14.39).
+**Headline cell.** The headline is combo `match_s4281+retal_tc`, months `delay_installed` q16, side `relative`. On the canonical
+grid run grid-20261218-4b99f683 (registered 18 Dec 2026, run_roles seq 53; commit 4b99f683, the 1.1.0 model: all-chips stock, mirrored US,
+smuggling as a share of world volume with the bounded response, H200 Hong Kong stock, drawn remote-access migration) it is a median of
+5.1 months (5-95%: 1.0 to 11.9; seeds 1-5 x 2,000). At q28 it is 10.8; China's own delay at q16 is 5.2 (1.3 to 12.0).
 
 The manifest's `headline.why_it_moved` gives the drift step by step (`validation/restructure/waterfall/WATERFALL.csv`;
 D-RS-GRID-41, -41a), starting from p6-c9e2eca0895e's 8.20. That 8.20 was a high 1,000-draw median: its code on these draws gives
@@ -162,7 +162,7 @@ counting (`model.ties`). They apply to months cells only.
 - `GRID_MANIFEST.json`: run id, commit, module shas, inputs, row counts by status and by tier x status, the provisional reason
   codes of tiers 1-4, the headline by side beside the canonical runs, the fade gaps, and the governing decisions. Two fields say what
   the run is:
-  - `canonical_role` says whether the run is canonical. For grid-20261205-fffbc899 it is none yet (pending canonical).
+  - `canonical_role` says whether the run is canonical. grid-20261218-4b99f683, the run this release ships, is canonical (evidence/tables/run_roles.csv seq 53).
   - `pending` lists the combos not built: `pol_immersion_sales_ban_all+takeover_no_unlock` and `pol_roadmap_nodes`.
 
 ## API (import from `grid`)

@@ -55,6 +55,21 @@ LABEL = {  # plain names (rows' notes in params / library/params); range = the r
     "scenario.cut_effectiveness.tool": "Share of cut tools that stop reaching China",
     "hbm_thin.wheel_blade.alpha": "Share of lost HBM thinning wheels replaced at home",
     "etch.sic_ring.alpha": "Share of lost etch SiC rings replaced at home",
+    # PILZ merge (18 Dec): inputs that entered the tornado / VOI lists under the smuggling world (D-PILZ-MERGE-SMUGGLING-01)
+    "nonfab.smuggled.reach.ndaa_fy27_pkg": "Share of smuggled compute the package removes",
+    "nonfab.smuggled.reach.csa10301": "Share of smuggled compute the Chip Security Act removes",
+    "nonfab.smuggled.world_share": "China's 2026 smuggled share of world AI-chip volume",
+    "nonfab.smuggled.world_drift_near": "Quarterly drift of that smuggled share to end-2027",
+    "nonfab.smuggled.e_short": "Response of smuggling to China's shortfall (elasticity)",
+    "west_core.ship_growth_yr": "Yearly growth of US AI-chip shipments from 2028",
+    "conv.output_mh100e_q": "China's own AI-chip output per quarter at 2027Q1",
+    "etch.esc.alpha": "Share of lost etch chucks (ESCs) replaced at home",
+    "etch.esc.delta_q": "Quarters to replace etch chucks (ESCs)",
+    "etch.esc.r_keep": "Etch chuck (ESC) repair capability kept after the cut",
+    "service.etch.cover": "Chinese servicing cover of etch tools at the cut",
+    "service.etch.cover_growth_q": "Growth of Chinese etch-tool servicing per quarter",
+    "svc.etch.rf.recal": "Etch RF and endpoint drift China can correct",
+    "svc.scanner.diagnostics.recal": "Scanner diagnostics drift China can correct",
 }
 STATE_NAME = {
     "headline": "Headline (fab runs its own calibrations)",
@@ -73,6 +88,9 @@ SHORT = {
     "conv.chip_growth_q": "chip compute growth",
     "litho.resist.delta_q": "resist replacement time",
     "service.scanner.cover_max": "Chinese scanner servicing",
+    "nonfab.smuggled.reach.ndaa_fy27_pkg": "the package's smuggling cut",
+    "nonfab.smuggled.world_share": "China's smuggled share",
+    "west_core.ship_growth_yr": "US shipment growth",
 }
 
 
@@ -87,8 +105,8 @@ def fmt(v, sig=2):
 
 
 def dated(build):
-    """The dating sentence of the figure source line."""
-    return f"Estimates as of 9 Dec 2026 (model code {build} (grid outputs committed at 57576bbe); FY27 NDAA final text of 8 Dec 2026)"
+    """The dating sentence of the figure source line (artstyle.dated, i.e. packenv, without its closing full stop)."""
+    return S.dated(build).removesuffix(".")
 
 
 def qx(label):

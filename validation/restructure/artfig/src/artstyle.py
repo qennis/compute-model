@@ -28,16 +28,19 @@ import matplotlib.pyplot as plt  # noqa: E402,F401
 
 matplotlib.rcParams["text.parse_math"] = False  # dollar signs are text
 SRC_MODEL = "ChinaTalk compute model"
-NDAA_TEXT = "FY27 NDAA final text of 8 Dec 2026"
-GRID_COMMIT = {"bb59b233": "57576bbe"}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import packenv  # noqa: E402  (the one place for the run identity; defaults = the 9 Dec pack)
+
+NDAA_TEXT = packenv.NDAA_TEXT  # MATCH_NDAA_TEXT
+# build -> commit holding its grid outputs: the 9 Dec build, plus the current build when MATCH_GRID_COMMIT / packenv knows it
+GRID_COMMIT = {packenv.OLD_BUILD: packenv.OLD_GRID_COMMIT, **({packenv.BUILD: packenv.GRID_COMMIT} if packenv.GRID_COMMIT else {})}
 COLS = ["figure", "panel", "series", "x", "x_label", "unit", "p05", "p25", "p50", "p75", "p95", "n_draws", "plotted", "status", "source"]
 
 
-def dated(build: str) -> str:
-    """Rule 5: the dating sentence every caption carries."""
+def dated(build: str | None = None) -> str:
+    """Rule 5: the dating sentence every caption carries (packenv.dated: MATCH_PACK_DATE, MATCH_NDAA_TEXT, the build wording)."""
     # one build-id wording: grid builds name the model code and the commit holding their grid outputs
-    w = f"model code {build} (grid outputs committed at {GRID_COMMIT[build]})" if build in GRID_COMMIT else f"model code {build}"
-    return f"Estimates as of 9 Dec 2026 ({w}; {NDAA_TEXT})."
+    return packenv.dated(build)
 
 
 # Printed precision (Quinn, 10 Dec 2026: "we should not be publishing two decimal places for months anywhere. We do not have 7hr

@@ -10,8 +10,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import figs as F
-
-from pipeline.paths import release_dir
+import build_cfg
 
 DATES = (("end-2027", 2028.0, "end-2027Q4"), ("end-2028", 2029.0, "end-2028Q4"), ("end-2030", 2031.0, "end-2030Q4"))
 
@@ -20,7 +19,7 @@ def main(argv):
     """Write headline.csv from the canonical and all-chips exports named in argv."""
     lst = lambda k: [Path(p).expanduser() for a in argv if a.startswith(k) for p in a.split("=", 1)[1].split(",") if p]
     pos = [a for a in argv if not a.startswith("--")]
-    out = next((Path(a.split("=", 1)[1]).expanduser() for a in argv if a.startswith("--out=")), release_dir() / "cts_pack" / "headline.csv")
+    out = next((Path(a.split("=", 1)[1]).expanduser() for a in argv if a.startswith("--out=")), build_cfg.pack_dir() / "headline.csv")
     E = F.Export(Path(pos[0]).expanduser(), None, Path(pos[1]).expanduser(), extra=lst("--extra="), all_extra=lst("--all-extra="))
     pts = F.cts_points()
     hist = [(xx, m) for xx, m, lo, hi, r in F.cts(pts, "HIST-US") if xx < 2027.0 - 1e-9]

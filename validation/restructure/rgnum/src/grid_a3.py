@@ -107,6 +107,26 @@ FILL_DIFFS = [
 ]
 
 
+
+def _m1(v: float) -> str:
+    """Months at most 1 decimal (artstyle.fmt_months): 0 -> '0'; 0 < |v| < 0.1 -> '<0.1' / '>-0.1'."""
+    v = float(v)
+    if v == 0:
+        return "0"
+    if abs(v) < 0.1:
+        return "<0.1" if v > 0 else ">-0.1"
+    return f"{v:.1f}"
+
+
+def _diff_text(r) -> str:
+    """FILL_A3 named-state difference text. MATCH_MONTHS_1DP=1 (PILZ-MERGE packs3, final check A06; set by merge_packs env.sh): months
+    at most 1 decimal (the precision rule); unset: the earlier 2-decimal text (older packs rebuild bit for bit)."""
+    import os
+    if os.environ.get("MATCH_MONTHS_1DP", "") == "1":
+        return f"{_m1(r.p05)} to {_m1(r.p95)} months (5-95%); mean {_m1(r['mean'])}; {100 * r.share_zero:.0f}% of runs at 0"
+    return f"{r.p05:.2f} to {r.p95:.2f} months (5-95%); mean {r['mean']:.2f}; {100 * r.share_zero:.0f}% of runs at 0"
+
+
 def fill(d, out):
     """FILL_A3.csv rows from A3G_series.csv."""
     d = Path(d)
@@ -136,7 +156,7 @@ def fill(d, out):
             rows.append(
                 dict(
                     key=f"{key}_{yr}",
-                    value_text=f"{r.p05:.2f} to {r.p95:.2f} months (5-95%); mean {r['mean']:.2f}; {100 * r.share_zero:.0f}% of runs at 0",
+                    value_text=_diff_text(r),
                     unit=unit.format(f"end-{yr}", lab + ", same runs (negative = less delay)"),
                     stat="5-95 + mean (named-state difference)",
                     source=src,

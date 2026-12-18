@@ -479,8 +479,9 @@ def cohort_f0(inst, qu, qstart, starts, seg, expo, f0):
 O_NZ, O_SLIP, O_WL, O_H, O_ETA, O_LRAW, O_LNEED, O_CRATE, O_INFLOW, O_MADE, O_RENTED, O_MDRAWN, O_MFITTED = range(13)
 O_NF = 13  # 13..17: the non-fab streams (china.nonfab_keys order: NONFAB, then the compliant cards under model.compliant stream)
 O_KSHARE, O_ENTERED, O_SCAT = 18, 19, 20
+O_MCOUNT = 21  # D-PILZ-BANDWIDTH-01: the non-HBM chips' counted compute (china.simulate's mem_counted)
 O_KEYS = ("N_Z", "slip", "W_L", "H", "eta", "litho_raw", "litho_need", "chip_rate", "inflow", "made", "rented", "mem_drawn", "mem_fitted")
-O_LEN = 21
+O_LEN = 22
 # rows of R (6, G, N, T): the reallocation's series
 R_KEYS = ("raw_ai", "raw_rest", "raw_rest_even", "moved", "short", "near_used")
 # rows of OP (6, T, Pn, N): the parts' series (full=True)
@@ -885,6 +886,8 @@ def _chain_block(
     mshare,
     mshr,
     mvt,
+    mcap_on,
+    mcap,
     mdt,
     y_H,
     eta0,
@@ -900,6 +903,8 @@ def _chain_block(
     hbm_logic,
     chip_gain,
     s_y,
+    gain_split,
+    lg_arr,
     tsv_on,
     btsv,
     keep_hbm,
@@ -926,7 +931,10 @@ def _chain_block(
             chips[g, i] = c / per_chip[g, i]
         lgn = 1.0
         if hbm_logic:  # chip_growth_hbm logic (block CGH): the logic chain's chips in grown units (x gain^s)
-            lgn = chip_gain[i, t] ** s_y[i]
+            if gain_split:  # chip_gain_form factors: the logic path
+                lgn = lg_arr[i, t]
+            else:
+                lgn = chip_gain[i, t] ** s_y[i]
             for k in range(logic_i.shape[0]):
                 chips[logic_i[k], i] = chips[logic_i[k], i] * lgn
         if keep_hbm:  # alt_tier_tsv on (QV): the baseline keeps its chips by HBM group
@@ -953,19 +961,25 @@ def _chain_block(
                         r = _mn(r, chips[hbm_i[k], i] / b)
                 alt = alt * r
             fitted = _mn(sh - drawn, alt * logic)
-            if mshare:  # mem_value share (block MEMT; china._alt_value): mshr[i] = (pre, dec, bv, tv), mvt = (inference, better)
+            if mcap_on:  # nonhbm_count full (china._chain_output; D-PILZ-BANDWIDTH-01): full compute, the demand limit (capc x rate0)
+                fitted = _mn(fitted, mcap[i, t] * lgn)
+                counted = fitted
+            elif mshare:  # mem_value share (block MEMT; china._alt_value): mshr[i] = (pre, dec, bv, tv), mvt = (inference, better)
                 tot = _mn(hmin, logic) + drawn + fitted
                 f = fitted / tot if tot > 0 else 0.0
                 q = mshr[i, 0] / f if f > mshr[i, 0] else 1.0
                 vin = q + (1 - q) * mshr[i, 1]
                 vin = vin + mvt[1, i, t] * _mx(0.0, mshr[i, 2] - vin)
-                extra = drawn + (mvt[0, i, t] * vin + (1 - mvt[0, i, t]) * mshr[i, 3]) * fitted
+                counted = (mvt[0, i, t] * vin + (1 - mvt[0, i, t]) * mshr[i, 3]) * fitted
             else:
-                extra = drawn + maltv[i, t] * fitted
+                counted = maltv[i, t] * fitted
+            extra = drawn + counted
             OUT[O_MDRAWN, i, t] = drawn
             OUT[O_MFITTED, i, t] = fitted
+            OUT[O_MCOUNT, i, t] = counted
             if hbm_logic:  # china.simulate (FX13, AR13 F5): the fitted memory in chip_rate's units
                 OUT[O_MFITTED, i, t] = fitted / lgn
+                OUT[O_MCOUNT, i, t] = counted / lgn
             mstock[i] = _mx(0.0, mstock[i] + (mflow[i, t] - drawn) * mdt)
         if mode == 1:
             for k in range(logic_i.shape[0]):
@@ -1420,6 +1434,8 @@ def run_loop(
     mshare,
     mshr,
     mvt,
+    mcap_on,
+    mcap,
     y_H,
     eta0,
     gamma,
@@ -1474,6 +1490,7 @@ def run_loop(
     dr_latch,
     dr_lifted,
     bMADE,
+    dr_repl,
     dr_held,
     resp1,
     resp2,
@@ -1482,8 +1499,12 @@ def run_loop(
     wn,
     w_made,
     chip_gain,
+    pkg_m,
     hbm_logic,
     s_y,
+    gain_split,
+    lg_arr,
+    dg_arr,
     slip,
     slip_rate,
     slip_brk,
@@ -1784,6 +1805,8 @@ def run_loop(
                 mshare,
                 mshr,
                 mvt,
+                mcap_on,
+                mcap,
                 dt,
                 y_H,
                 eta0,
@@ -1799,6 +1822,8 @@ def run_loop(
                 hbm_logic,
                 chip_gain,
                 s_y,
+                gain_split,
+                lg_arr,
                 tsv_on,
                 btsv,
                 keep_hbm,
@@ -1839,7 +1864,10 @@ def run_loop(
                 chip_rate = crb[i - i0]
                 out_l = chip_rate  # chip_growth_hbm logic: the output in grown logic units; chip_rate = made / gain
                 if hbm_logic:
-                    chip_rate = out_l / chip_gain[i, t] ** s_y[i]
+                    if gain_split:  # chip_gain_form factors: the logic path
+                        chip_rate = out_l / lg_arr[i, t]
+                    else:
+                        chip_rate = out_l / chip_gain[i, t] ** s_y[i]
                 # the chip stock: rented compute, the kept old chips, N_Z
                 rented = 0.0
                 if rental and ro_on:  # china._runoff_read
@@ -2007,6 +2035,11 @@ def run_loop(
                         lim = np.inf
                         if d_s > 0:
                             lim = gap / d_s
+                        if dr_repl and d_s > 0:  # smuggled_response replace (D-PILZ-MERGE-SMUGGLING-03): at most the lagged lost output
+                            room = 0.0
+                            if tl >= 0:
+                                room = _mx(0.0, w_made[i] * (bMADE[i, tl] - OUT[O_MADE, i, tl]) * dt - added)
+                            lim = _mn(lim, room / d_s)
                         if x_s * dr_es[i] * s_ > lim:
                             streams[nf_smug, i, t] = x_s + lim
                         else:
@@ -2027,7 +2060,10 @@ def run_loop(
                 OUT[O_INFLOW, i, t] = inflow + leased * (1 - rent_cut[i, t])
                 made = chip_rate * chip_gain[i, t]
                 if hbm_logic:  # chip_growth_hbm logic (block CGH): the output in grown logic units x gain^(1 - s)
-                    made = out_l * chip_gain[i, t] ** (1 - s_y[i])
+                    if gain_split:  # chip_gain_form factors: the design path
+                        made = out_l * dg_arr[i, t]
+                    else:
+                        made = out_l * chip_gain[i, t] ** (1 - s_y[i])
                 if slip_mode != 0:
                     q_ = t * dt - slip[i]
                     gn_ = (1 + slip_rate[i]) ** q_
@@ -2041,6 +2077,7 @@ def run_loop(
                         loss = (1.0 if started[i, t] else 0.0) * _mx(0.0, 1.0 - OUT[O_LRAW, i, t] / _mx(b_need[i, t], 1e-9))
                     slip[i] = slip[i] + tool_share[i] * _mn(1.0, loss) * dt
                     OUT[O_SLIP, i, t] = slip[i]
+                made = made * pkg_m[i, t]  # pkg_penalty (china.simulate): x 1 under none
                 OUT[O_MADE, i, t] = made
                 made_in = w_made[i] * made
                 OUT[O_ENTERED, i, t] = made_in

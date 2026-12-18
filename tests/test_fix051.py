@@ -26,6 +26,9 @@ ROWS = (SHARED, *GROUPS)
 # v3 (D-HC-63, D-HC-64): ties on under every setting, so each pair's draws are paired: the seven .derisk twins with their rows, the
 # servicing compliance row with the phase-2 imposed denial row (one of each pair is unread under any setting; core.unread_rows)
 TWINS = {
+    "split.ai_share.g_near": "fleet.logic.ai_use_growth_q",  # D-PILZ-WAFER-02: factor (i) tied to the AI-use growth row
+    # D-PILZ-MERGE-MIRROR-01: every year's US large-cluster share row at the 2026 row's quantile (one uncertainty, comonotone)
+    **{f"west_core.us_fu_share.T2k.{y}": "west_core.us_fu_share.T2k.2026" for y in (2024, 2025, 2027, 2028, 2029, 2030)},
     "west.nd_magnet.soften_full_q.derisk": "west.nd_magnet.soften_full_q",
     "west.gallium.soften_full_q.derisk": "west.gallium.soften_full_q",
     **{f"west.{j}.stock_months.derisk": f"west.{j}.stock_months" for j in ("nd_magnet", "dy_magnet", "gallium", "germanium", "tungsten")},

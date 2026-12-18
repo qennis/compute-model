@@ -234,6 +234,17 @@ def cut_check(fig, rec: dict) -> dict:
     return out
 
 
+def stock_basis(qexport=None) -> str:
+    """The stock words of the delay unit (packid / stockdef): 'frontier-usable installed' under a frontier-usable export (the 9 Dec
+    wording), 'all installed AI chips' under the all-chips definition; `qexport` (an export dir) picks the export's own definition."""
+    here = str(Path(__file__).resolve().parent)
+    if here not in __import__("sys").path:
+        __import__("sys").path.append(here)
+    import packid  # noqa: PLC0415
+
+    return packid.stock_words("{short} installed", "{short}", qexport or None)
+
+
 def quant(x) -> dict:
     """Quantiles (p05..p95) and the count of the finite values."""
     x = np.asarray(x, float)
@@ -244,7 +255,7 @@ def quant(x) -> dict:
 def keys(fig, D: pd.DataFrame) -> list[dict]:
     """The per-key quantile rows of one figure from its per-run draws."""
     rows = []
-    unit = "months behind China's no-new-controls path, end-2030 (frontier-usable installed)"
+    unit = f"months behind China's no-new-controls path, end-2030 ({stock_basis()})"
     if fig == "a23":
         for r in ("none", "mix"):
             pk, us = D[f"pkg_{r}"].to_numpy(), D[f"usonly_{r}"].to_numpy()

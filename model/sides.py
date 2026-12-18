@@ -73,7 +73,8 @@ WEST_ONLY = (
     "west_buyer_target",  # the named buyers' scope (core.v4_text; west._sites)
     "retal_rows",  # D323, S6 wiring (core.retal_rows)
     "west_case_texts",  # D333 (core.case_texts_on)
-    "west_core_cn_scale",  # D-RS-BF-01 item 5b (west_core.shipments)
+    # west_core_cn_scale (D-RS-BF-01 item 5b, west_core.shipments) is no longer West-only: the China block reads it under
+    # model.smuggled_anchor world (china.world_ai_volume; D-PILZ-SMUGGLING-01)
 )
 
 CHINA_ONLY = (
@@ -88,6 +89,7 @@ CHINA_ONLY = (
     "cb_service_compliance",
     "cert_scenario",
     "china_pre_cut",
+    "chip_growth_basis",
     "chip_growth_cut",
     "chip_imports",
     "compliant",
@@ -106,7 +108,7 @@ CHINA_ONLY = (
     "fleet_split",
     "foreign_fix",
     "front_end_split",
-    "fu_threshold",
+    # fu_threshold is no longer China-only: west_core.mirror_factor reads it under model.us_stock_mirror on (D-PILZ-MERGE-MIRROR-01)
     "growth_basis",
     "growth_phase",
     "hbm_backend_pre_cut",
@@ -138,6 +140,7 @@ CHINA_ONLY = (
     "leaky_cuts",
     "licensed_cap",
     "licensed_cap_rise",
+    "licensed_hk_stock",  # D-PILZ-MERGE-H200-02 (china.hk_stock_q)
     "licensed_lift",
     "licensed_state",
     "litho_uptime_floor",
@@ -151,6 +154,7 @@ CHINA_ONLY = (
     "nonfab_growth",
     "nonfab_unit",
     "overlay_mode",
+    "pkg_penalty",
     "power_stock",
     "process_node_x",
     "pullforward",
@@ -181,6 +185,8 @@ CHINA_ONLY = (
     "setup_loss",
     "setup_mode",
     "setup_p",
+    "smuggled_anchor",  # D-PILZ-SMUGGLING-01 (china.smuggled_world_stream)
+    "smuggled_response",  # D-PILZ-MERGE-SMUGGLING-03 (china.smuggled_response)
     "stock0_basis",
     "stock_age",
     "stock_idc",
@@ -264,8 +270,8 @@ def west_key(model: dict) -> str:
 # --- the check -----------------------------------------------------------------------------------------------------------------
 
 
-def _core_closure(names):
-    src = (HERE / "core.py").read_text()
+def _core_closure(names, module="core"):
+    src = (HERE / f"{module}.py").read_text()
     tree = ast.parse(src)
     funcs = {n.name: n for n in tree.body if isinstance(n, (ast.FunctionDef, ast.ClassDef))}
     seen, todo = set(), list(names)
@@ -286,6 +292,17 @@ def _core_imports(module):
     return out | set(re.findall(r"core\.(\w+)", src))
 
 
+def west_core_closure() -> dict:
+    """The west_core.py functions the China code executes {name: source} (D-PILZ-SMUGGLING-01, after the independent check: china.
+    world_ai_volume calls west_core.shipments under model.smuggled_anchor world): every `west_core.<f>` the China modules name, with the
+    module-level functions those call, transitively; so a setting read inside them counts as named by the China code and never stays
+    West-only (no China run shared across a setting that moves it)."""
+    names = set()
+    for m in CHINA_MODULES:
+        names |= set(re.findall(r"west_core\.(\w+)", (HERE / f"{m}.py").read_text()))
+    return _core_closure(names, "west_core")
+
+
 def _path_source(path):
     import importlib
 
@@ -302,7 +319,12 @@ def sources() -> tuple[str, str, dict, dict]:
     """(China code, West code, China's core functions {name: source}, West's): the text each side executes (module docstring)."""
     zc = _core_closure(set().union(*(_core_imports(m) for m in CHINA_MODULES)))
     wc = _core_closure(set().union(*(_core_imports(m) for m in WEST_MODULES)))
-    china = "\n".join((HERE / f"{m}.py").read_text() for m in CHINA_MODULES) + "\n".join(zc.values()) + _path_source(CHINA_PATH)
+    china = (
+        "\n".join((HERE / f"{m}.py").read_text() for m in CHINA_MODULES)
+        + "\n".join(zc.values())
+        + _path_source(CHINA_PATH)
+        + "\n".join(west_core_closure().values())
+    )
     west = "\n".join((HERE / f"{m}.py").read_text() for m in WEST_MODULES) + "\n".join(wc.values()) + _path_source(WEST_PATH)
     return china, west, zc, wc
 

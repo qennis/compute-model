@@ -29,16 +29,21 @@ import matplotlib.pyplot as plt  # noqa: E402,F401
 matplotlib.rcParams["text.parse_math"] = False  # dollar signs are text
 SRC_MODEL = "ChinaTalk compute model"
 FOOT = f"{SRC_MODEL}; run and code in caption"  # the footer line the artfig figures carry (Quinn, 11 Dec: A4/A5/A6 lacked it)
-NDAA_TEXT = "FY27 NDAA final text of 8 Dec 2026"
+if str(Path(__file__).resolve().parent) not in sys.path:  # packid sits beside this file (the scripts put artfig2/src first already)
+    sys.path.append(str(Path(__file__).resolve().parent))
+import packid  # noqa: E402  (packenv + stockdef: the pack's run identity and headline stock definition, one place)
+
+NDAA_TEXT = packid.NDAA_TEXT  # packenv MATCH_NDAA_TEXT; default "FY27 NDAA final text of 8 Dec 2026"
 COLS = ["figure", "panel", "series", "x", "x_label", "unit", "p05", "p25", "p50", "p75", "p95", "n_draws", "plotted", "status", "source"]
 
 
-GRID_COMMIT = "57576bbe"  # the pack's single build-id wording: model code bb59b233 (grid outputs committed at 57576bbe)
+GRID_COMMIT = packid.packenv.GRID_COMMIT  # packenv MATCH_GRID_COMMIT (default 57576bbe for model code bb59b233)
 
 
-def dated(build: str) -> str:
-    """Rule 5: the dating sentence every caption carries."""
-    return f"Estimates as of 9 Dec 2026 (model code {build} (grid outputs committed at {GRID_COMMIT}); {NDAA_TEXT})."
+def dated(build: str | None = None) -> str:
+    """Rule 5: the dating sentence every caption carries (packenv.dated: MATCH_PACK_DATE, MATCH_BUILD, MATCH_GRID_COMMIT,
+    MATCH_NDAA_TEXT; the defaults give the 9 Dec text)."""
+    return packid.dated(build)
 
 
 # Printed precision (Quinn, 10 Dec 2026: "we should not be publishing two decimal places for months anywhere. We do not have 7hr

@@ -4,7 +4,14 @@ d4c87443), the LFP237 retaliation runs and the CTS-side rows of the earlier pack
 nothing from figs.py / figs236.py / g8_ndaa.py / figs89.py / captions_1857.py. Starts the CSV afresh (the earlier rows for withdrawn
 figures and packages are dropped); numbers_check_g5why.py then adds the G5 rows. Shown values are parsed from the captions where a
 caption states them and otherwise entered here, so a changed caption needs its row checked.
-usage: numbers_check_1857.py [--allx=DIR | --draft]   (default DIR: grid-20261209-1857fdc1-all, which the pack uses; --draft checks G1 / G3 / G4 on fu less rented)"""
+usage: numbers_check_1857.py [--allx=DIR | --draft] [--no-g5-legacy]   (default DIR: build_cfg.ALLX, the all-chips export of
+MATCH_BUILD's run; --draft checks G1 / G3 / G4 on fu less rented)
+
+Folders (build_cfg; PILZ-MERGE prep 18 Dec 2026): figures from MATCH_FIGSG_OUT, pack MATCH_CTS_PACK_DIR, GRID.csv MATCH_GRID_CSV,
+retaliation part MATCH_RUN9 (+ its runs MATCH_RUN9_RUNS). The earlier pack's verified CTS-side data files: MATCH_CTS_PREV_FIGURES
+(default <pack>/figures/_withdrawn_2026-12-09; for a new pack point it at cts_pack_2026-12-09/figures). The G5 block compares to
+the 8 Dec export grid-20261208-f247787f-qx and cts_pack_2026-12-08: when those are gone (or --no-g5-legacy) its rows are written
+as SKIP with the reason, not FAIL. SKIP rows are counted apart from FAIL."""
 
 import csv
 import hashlib
@@ -16,32 +23,41 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from build_cfg import CANON, RDIR, RUN as RUN_, ALLX as ALLX_
-from pipeline.paths import comms_dir, data_dir, release_dir
+import os
 
-Q = data_dir() / "qexport"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_cfg  # noqa: E402
+from build_cfg import CANON, RDIR, RUN as RUN_, ALLX as ALLX_  # noqa: E402
+from pipeline.paths import comms_dir, data_dir  # noqa: E402
 
-assert Q == CANON.parent
+Q = data_dir() / "qexport"  # only for the 8 Dec export of the G5 legacy block
 ALLX = next(
     (Path(a.split("=", 1)[1]).expanduser() for a in sys.argv[1:] if a.startswith("--allx=")), ALLX_
 )  # the pack's G1 / G3 / G4 are on the all-chips export of build_cfg's build
 if "--draft" in sys.argv[1:]:
     ALLX = None
-GRID = Path(__file__).resolve().parents[4] / "grid/GRID.csv"
-RUNS = data_dir() / "retal_v2_runs/d438/runs_c_z10f_floor002_lfp237"
-RUN9 = "a2-rv2-floor002-lfp237-05c8907d14ad"
-OUT = release_dir() / "work/figsg/out1857"
-PK = release_dir() / "cts_pack"
-PF, WD = PK / "figures", PK / "figures/_withdrawn_2026-12-09"
+GRID = build_cfg.GRID
+RUNS = Path(os.environ.get("MATCH_RUN9_RUNS") or data_dir() / "retal_v2_runs/d438/runs_c_z10f_floor002_lfp237").expanduser()
+RUN9 = build_cfg.RUN9
+OUT = build_cfg.OUTDIR
+PK = build_cfg.pack_dir()
+PF = PK / "figures"
+WD = Path(os.environ.get("MATCH_CTS_PREV_FIGURES") or PK / "figures/_withdrawn_2026-12-09").expanduser()
 CTS_TXT = comms_dir() / "to_mini/ct_style/cts_netassessment_text.txt"
 NC = PK / "numbers_check.csv"
-PKG, M23, NNC = "ndaa_fy27_final+retal_tc", "match_ndaa10323+retal_tc", "baseline"
+PKG, M23, NNC = (os.environ.get("MATCH_CTS_PKG_COMBO", "ndaa_fy27_final+retal_tc"),
+                 os.environ.get("MATCH_CTS_M23_COMBO", "match_ndaa10323+retal_tc"), "baseline")  # D-PILZ-MERGE-PACKS-01
 rows = []
 
 
 def add(file, loc, shown, mine, src, ok):
     """Append one check row (PASS / FAIL)."""
     rows.append(dict(file=file, location=loc, shown_value=shown, rederived_value=mine, source=src, result="PASS" if ok else "FAIL"))
+
+
+def skip(file, loc, why):
+    """Append one SKIP row: the check's reference input is gone (not a pass, not a fail)."""
+    rows.append(dict(file=file, location=loc, shown_value="", rederived_value="", source=why, result="SKIP"))
 
 
 _c = {}
@@ -87,7 +103,10 @@ def china(c, root=None):
 def us(c, root=None):
     """US installed per draw: end-2026 then the core's quarter-ends."""
     r = root or CANON
-    return np.concatenate([L(r, c, "us_installed_end2026_baseline")[:, None], L(r, c, f"us_installed_{lv(c)}")], axis=1)
+    k = f"us_installed_{lv(c)}"
+    if k not in np.load(r / c / "s1.npz").files:
+        k = "us_installed_baseline"  # a combo without a West lever (no-retaliation NDAA combos, D-PILZ-MERGE-PACKS-01): unshocked US
+    return np.concatenate([L(r, c, "us_installed_end2026_baseline")[:, None], L(r, c, k)], axis=1)
 
 
 def cmp_data(fig, df, series_pred, getter, key_cols=("combo", "date"), stats=("p10", "p50", "p90"), tol=1e-9, src=""):
@@ -113,6 +132,8 @@ def cmp_data(fig, df, series_pred, getter, key_cols=("combo", "date"), stats=("p
 
 def same_cts(fig, series_pred):
     """CTS-side rows: identical to the earlier pack's verified rows (the CTS side did not change)."""
+    if not (WD / f"{fig}_data.csv").exists():
+        return skip(f"{fig}_data.csv", f"{fig} CTS-side rows = earlier pack", f"no {WD / f'{fig}_data.csv'} (set MATCH_CTS_PREV_FIGURES)")
     new, old = pd.read_csv(OUT / f"{fig}_data.csv"), pd.read_csv(WD / f"{fig}_data.csv")
     a, b = new[series_pred(new)], old[series_pred(old)]
     k = [c for c in ("series", "combo", "date") if c in a.columns]
@@ -143,13 +164,22 @@ cmp_data(
     src=f"{CANON.name} china_installed_total - rented_abroad" + ("" if draft else " - compliant (all-chips export)"),
 )
 e30 = {c: float(np.median(china(c, R)[:, 16])) for c in (NNC, M23, PKG)}
-cut = {c: 1 - e30[c] / e30[NNC] for c in e30}
+# the cut is PAIRED per draw (1 - package / no new controls on the same draw), median and 5th-95th, end-2030 (step 16)
+pcut = {c: 1 - china(c, R)[:, 16] / china(NNC, R)[:, 16] for c in (M23, PKG)}
+pq = {c: (pct(pcut[c], 5), float(np.median(pcut[c])), pct(pcut[c], 95)) for c in pcut}
+ptxt = {c: f"{pq[c][1]:.0%} (5-95%: {100 * pq[c][0]:.0f}-{pq[c][2]:.0%})" for c in pq}
 t1 = (OUT / "G1.svg").read_text(encoding="utf-8")
-add("G1.png", "title 'cuts China's AI compute by about N%'", f"{cut[PKG]:.0%}", f"{cut[PKG]:.4f}", "median paths end-2030", f"by about {cut[PKG]:.0%}" in t1)
+add("G1.png", "title 'cuts China's 2030 AI compute by N% (5-95%: a-b%)' (paired per draw)", ptxt[PKG],
+    f"{pq[PKG][1]:.4f} ({pq[PKG][0]:.4f}-{pq[PKG][2]:.4f})", "paired per draw end-2030", f"2030 AI compute by {ptxt[PKG]}" in t1)
+incap("G1", f"cuts China's AI compute by about {ptxt[PKG]}", "G1 caption: paired cut, the package")
+incap("G1", f"a paired cut of {ptxt[M23]}", "G1 caption: paired cut, Sec. 10323")
+add("G1.png / captions.txt", "G1 no ratio-of-median-paths percentage left", "absent", "", "8 Dec wording '% less;'",
+    "% less;" not in caps["G1"] and "compare median paths" not in caps["G1"])
+cmp_data("G1", g1, lambda d: d.series.str.startswith("Cut in China's installed compute vs no new controls, paired per draw"),
+         lambda r: 1 - china(r.combo, R)[:, dcol(r.date)] / china(NNC, R)[:, dcol(r.date)], stats=("p05", "p50", "p95"),
+         src="1 - china(combo) / china(no new controls), per draw")
 for c, lab in ((NNC, "no new controls"), (M23, "Sec. 10323"), (PKG, "the package")):
     add("G1.png / captions.txt", f"G1 end-2030 median, {lab}", f"{f0(e30[c])}M", f"{e30[c]:.3f}", base, f"{f0(e30[c])}M" in caps["G1"])
-for c in (M23, PKG):
-    incap("G1", f"({cut[c]:.0%} less;")
 ch = china(PKG, R)[:, 16] if R is not None else None
 for c, lab in ((NNC, "no new controls"), (PKG, "the package")):  # G1's 80% bands (both lines carry one)
     x = china(c, R)[:, 16]
@@ -199,20 +229,30 @@ add(
 incap("G2", f"back {f0(np.median(a))} months by end-2030")
 incap("G2", f"{f1(np.median(dg2(M23)[:, 16]))} months at end-2030", "G2 Sec. 10323 alone at end-2030")
 g = pd.read_csv(GRID, low_memory=False)
+NPF = {}  # paired servicing-loss cells left out per combo (D-RS-A10PAIR-01)
 for e in ("ndaa_fy27_final", "match_ndaa10323"):
     x, y = g[(g.combo == e) & (g.side == "china")], g[(g.combo == e + "+retal_tc") & (g.side == "china")]
     k = ["axis", "level", "line", "country", "sector", "firm", "horizon"]
     m = x.merge(y, on=k, suffixes=("_a", "_b"))
+    # D-RS-A10PAIR-01 (grid.build.PAIRED_FADE): the package-with-retaliation combo's fade_loss rest_fleet dollar cells are the paired
+    # reading (cut loss less the same package without service fade); the combo without retaliation keeps the capped reading. A
+    # different measurement, not a retaliation effect: compared apart (like with like only)
+    pf = (m.axis == "usd") & (m.line == "fade_loss") & (m.sector == "rest_fleet")
+    if e == "ndaa_fy27_final" and pf.any():
+        add("captions.txt", f"G2 {e}: paired servicing-loss dollar cells left out of the comparison", f"{int(pf.sum())} cells",
+            f"{int(pf.sum())} cells (paired reading on {e}+retal_tc only)", f"GRID.csv (integration {build_cfg.GRID_TAG})", True)
+        m = m[~pf]
+    NPF[e] = int(pf.sum()) if e == "ndaa_fy27_final" else 0
     d = max(float(np.nanmax(np.abs(m[c + "_a"].astype(float) - m[c + "_b"].astype(float)))) for c in ("p05", "p50", "p95"))
     add(
         "captions.txt",
         f"G2 retaliation leaves China's cells unchanged: {e}",
-        "0 difference over 338 cells",
+        f"0 difference over {338 - NPF[e]} cells",
         f"{len(m)} cells, max diff {d}",
-        "GRID.csv (integration d4c87443)",
-        len(m) == 338 and d == 0,
+        f"GRID.csv (integration {build_cfg.GRID_TAG})",
+        len(m) == 338 - NPF[e] and d == 0,
     )
-incap("G2", "0 difference over 338 cells")
+incap("G2", f"0 difference over {338 - NPF['ndaa_fy27_final']} cells" if NPF.get("ndaa_fy27_final") else "0 difference over 338 cells")
 same_cts("G2", lambda d: d.series.str.startswith("CTS-derived"))
 ct2 = g2[g2.series.str.startswith("CTS-derived") & (g2.date == "end-2030")].set_index("combo").p50
 incap("G2", f"{f0(ct2['Targeted controls'])} months for targeted and {f0(ct2['Comprehensive controls'])} for comprehensive")
@@ -281,13 +321,18 @@ add(
 )
 incap("G4", f"from {f1(nr(yb[NNC, 'end-2026'], 50))} years behind")
 incap("G4", f"to {f1(nr(yb[NNC, 'end-2030'], 50))} at end-2030")
-incap("G4", f"adds {f1(nr(yb[PKG, 'end-2030'], 50) - nr(yb[NNC, 'end-2030'], 50))} years ({f1(nr(yb[PKG, 'end-2030'], 50))}")
+_ok = np.isfinite(yb[PKG, "end-2030"]) & np.isfinite(yb[NNC, "end-2030"])
+_dd = yb[PKG, "end-2030"][_ok] - yb[NNC, "end-2030"][_ok]  # paired per draw (D-PILZ-MERGE-PACKS-01)
+incap("G4", f"adds {f1(nr(_dd, 50))} years per draw (5th-95th {f1(nr(_dd, 5))}-{f1(nr(_dd, 95))}); under the package China is {f1(nr(yb[PKG, 'end-2030'], 50))} years behind")
 same_cts("G4", lambda d: d.series.str.startswith("CTS"))
 # ================= G7
-g7n, g7o = pd.read_csv(OUT / "G7_data.csv"), pd.read_csv(WD / "G7_data.csv")
-num = [c for c in g7n.columns if c in ("p05", "p10", "p50", "p90", "p95")]
-d = float(np.nanmax(np.abs(g7n[num].to_numpy(float) - g7o[num].to_numpy(float))))
-add("G7_data.csv", "G7 values identical to the 8 Dec pack", "identical", f"max diff {d}", "_withdrawn_2026-12-09/G7_data.csv", d == 0)
+if (WD / "G7_data.csv").exists():
+    g7n, g7o = pd.read_csv(OUT / "G7_data.csv"), pd.read_csv(WD / "G7_data.csv")
+    num = [c for c in g7n.columns if c in ("p05", "p10", "p50", "p90", "p95")]
+    d = float(np.nanmax(np.abs(g7n[num].to_numpy(float) - g7o[num].to_numpy(float))))
+    add("G7_data.csv", "G7 values identical to the 8 Dec pack", "identical", f"max diff {d}", f"{WD.name}/G7_data.csv", d == 0)
+else:
+    skip("G7_data.csv", "G7 values identical to the 8 Dec pack", f"no {WD / 'G7_data.csv'} (set MATCH_CTS_PREV_FIGURES)")
 u = us(NNC)
 for lab, col, s in (("end-2026", 0, "38M"), ("end-2027", 4, "104M"), ("end-2030", 16, "513M")):
     add(
@@ -310,7 +355,8 @@ add(
 incap("G7", RUN_)
 # ================= G8
 g8 = pd.read_csv(OUT / "G8_data.csv")
-rd = lambda st: np.nan_to_num(L(RDIR, f"{PKG}+realloc_{st}", "delay_china_installed"), nan=0.0)
+G8P = "ndaa_fy27_final+retal_tc"  # G8: the realloc states exist only with retaliation (China-alone delay; China arrays equal the no-retaliation twin)
+rd = lambda st: np.nan_to_num(L(RDIR, f"{G8P}+realloc_{st}", "delay_china_installed"), nan=0.0)
 cmp_data(
     "G8",
     g8,
@@ -319,7 +365,7 @@ cmp_data(
     src=f"{RDIR.name} delay_china_installed",
 )
 nn = rd("none")
-gn = np.nan_to_num(L(RDIR, f"{PKG}+realloc_none", "delay_china_installed"), nan=0.0)
+gn = np.nan_to_num(L(RDIR, f"{G8P}+realloc_none", "delay_china_installed"), nan=0.0)
 add(
     "G8_CONSISTENCY.csv",
     "realloc none's grid delay = canonical package export's, every draw",
@@ -443,7 +489,7 @@ add(
     "runs / GRID mean",
     True,
 )
-src89 = (release_dir() / "work/figsg/src/figs89.py").read_text()
+src89 = (Path(__file__).resolve().parent / "figs89.py").read_text()
 add(
     "G9a.png / G9b.png",
     "no hatching, no PROVISIONAL marks",
@@ -465,42 +511,53 @@ for fn in ("G9a.svg", "G9b.svg"):
 # ================= G5 (figure unchanged; the earlier pack's rows carried, plus this build's check)
 OLD8 = PK / "_withdrawn_2026-12-09/numbers_check_2026-12-08.csv"
 P8 = comms_dir() / "to_main/cts_pack_2026-12-08/figures"
-for fn in ("G5.png", "G5.svg", "G5_data.csv"):
-    a_, b_ = (hashlib.sha256((dd / fn).read_bytes()).hexdigest() for dd in (PF, P8))
-    add(fn, "G5 file unchanged from the 8 Dec pack", b_[:12], a_[:12], "sha256 vs to_main/cts_pack_2026-12-08", a_ == b_)
-old8 = [
-    r
-    for r in csv.DictReader(open(OLD8))
-    if r["file"].startswith("G5") or (r["file"].startswith(("captions.txt", "alt_text.txt")) and r["location"].startswith("G5"))
-]
-for r in old8:
-    r["source"] = r["source"] + " [8 Dec check, carried: G5 unchanged]"
-    if r["file"].startswith("captions.txt") and r["shown_value"] and r["location"].startswith('G5 "'):
-        r["result"] = r["result"] if r["shown_value"] in caps["G5"] else "FAIL"
-rows.extend(old8)
-add(
-    "numbers_check.csv",
-    "G5: 8 Dec rows carried",
-    f"{len(old8)} rows",
-    f"{sum(r['result'] == 'PASS' for r in old8)} PASS",
-    str(OLD8.name),
-    len(old8) > 0 and all(r["result"] == "PASS" for r in old8),
-)
-bc = pd.read_csv(OUT / "G5_BUILD_CHECK.csv").set_index("array")
-for k in ("china_added_q_total_baseline", "cts_china_added_all_baseline", "us_installed_baseline"):
-    a_ = np.concatenate([np.load(Q / "grid-20261208-f247787f-qx/baseline" / f"s{s_}.npz")[k] for s_ in range(1, 6)]).astype(float)
-    b_ = L(CANON, NNC, k)
-    add(
-        "G5_BUILD_CHECK.csv",
-        f"G5 caption: {k} identical, 8 Dec vs this build",
-        "identical",
-        f"max diff {np.max(np.abs(a_ - b_))}",
-        "npz exports",
-        np.max(np.abs(a_ - b_)) == 0,
+OLDQX = Q / "grid-20261208-f247787f-qx"
+_g5_need = [OLDQX / "manifest.json", OLD8, P8, OUT / "G5_BUILD_CHECK.csv"]
+_g5_gone = [str(x) for x in _g5_need if not x.exists()]
+if "--no-g5-legacy" in sys.argv[1:] or _g5_gone:
+    skip(
+        "G5*",
+        "G5 legacy block (8 Dec figure carried; 8 Dec rows; G5_BUILD_CHECK vs grid-20261208-f247787f-qx)",
+        "skipped: " + ("--no-g5-legacy" if not _g5_gone else "reference inputs gone: " + "; ".join(_g5_gone)),
     )
-mx = max(float(bc.loc[k, "max_rel_diff"]) for k in bc.index if k.startswith("china_installed"))
-add("G5_BUILD_CHECK.csv", "G5 caption: China's installed stocks move by at most 1.3% in any draw", "1.3%", f"{mx:.4%}", "G5_BUILD_CHECK.csv", mx <= 0.013)
-incap("G5", "at most 1.3% in any draw")
+    print("G5 legacy block SKIPPED:", "--no-g5-legacy" if not _g5_gone else "missing " + ", ".join(_g5_gone))
+else:
+    for fn in ("G5.png", "G5.svg", "G5_data.csv"):
+        a_, b_ = (hashlib.sha256((dd / fn).read_bytes()).hexdigest() for dd in (PF, P8))
+        add(fn, "G5 file unchanged from the 8 Dec pack", b_[:12], a_[:12], "sha256 vs to_main/cts_pack_2026-12-08", a_ == b_)
+    old8 = [
+        r
+        for r in csv.DictReader(open(OLD8))
+        if r["file"].startswith("G5") or (r["file"].startswith(("captions.txt", "alt_text.txt")) and r["location"].startswith("G5"))
+    ]
+    for r in old8:
+        r["source"] = r["source"] + " [8 Dec check, carried: G5 unchanged]"
+        if r["file"].startswith("captions.txt") and r["shown_value"] and r["location"].startswith('G5 "'):
+            r["result"] = r["result"] if r["shown_value"] in caps["G5"] else "FAIL"
+    rows.extend(old8)
+    add(
+        "numbers_check.csv",
+        "G5: 8 Dec rows carried",
+        f"{len(old8)} rows",
+        f"{sum(r['result'] == 'PASS' for r in old8)} PASS",
+        str(OLD8.name),
+        len(old8) > 0 and all(r["result"] == "PASS" for r in old8),
+    )
+    bc = pd.read_csv(OUT / "G5_BUILD_CHECK.csv").set_index("array")
+    for k in ("china_added_q_total_baseline", "cts_china_added_all_baseline", "us_installed_baseline"):
+        a_ = np.concatenate([np.load(OLDQX / "baseline" / f"s{s_}.npz")[k] for s_ in range(1, 6)]).astype(float)
+        b_ = L(CANON, NNC, k)
+        add(
+            "G5_BUILD_CHECK.csv",
+            f"G5 caption: {k} identical, 8 Dec vs this build",
+            "identical",
+            f"max diff {np.max(np.abs(a_ - b_))}",
+            "npz exports",
+            np.max(np.abs(a_ - b_)) == 0,
+        )
+    mx = max(float(bc.loc[k, "max_rel_diff"]) for k in bc.index if k.startswith("china_installed"))
+    add("G5_BUILD_CHECK.csv", "G5 caption: China's installed stocks move by at most 1.3% in any draw", "1.3%", f"{mx:.4%}", "G5_BUILD_CHECK.csv", mx <= 0.013)
+    incap("G5", "at most 1.3% in any draw")
 # ================= pack-wide
 for fn in sorted(p.name for p in OUT.iterdir() if p.suffix in (".png", ".svg", ".csv", ".txt") and (PF / p.name).exists()):
     a_, b_ = (hashlib.sha256((dd / fn).read_bytes()).hexdigest() for dd in (PF, OUT))
@@ -533,7 +590,10 @@ with open(NC, "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=["file", "location", "shown_value", "rederived_value", "source", "result"])
     w.writeheader()
     w.writerows(rows)
-nf = [r for r in rows if r["result"] != "PASS"]
-print(f"{len(rows)} rows, {len(nf)} FAIL ({'DRAFT basis' if draft else 'all-chips'} for G1/G3/G4)")
+nf = [r for r in rows if r["result"] == "FAIL"]
+ns = [r for r in rows if r["result"] == "SKIP"]
+print(f"{len(rows)} rows, {len(nf)} FAIL, {len(ns)} SKIP ({'DRAFT basis' if draft else 'all-chips'} for G1/G3/G4)")
+for r in ns:
+    print("SKIP", r["file"], "|", r["location"], "|", r["source"])
 for r in nf:
     print("FAIL", r["file"], "|", r["location"], "|", r["shown_value"], "|", r["rederived_value"])

@@ -2,15 +2,19 @@
 = the figure scripts' rows (at the final code), each export/GRID row re-derived here and checked, + rows they no longer emit,
 recomputed here from the final GRID.csv / exports, + the side files ARTICLE_NUMBERS_<x>.csv (merged as build_pack.merge_side_files:
 a key from two sources kept once when the values agree). Adds a status column.
-Usage: python build_article_numbers.py FIGA_CSV OLD_CSV QEXPORT GRID_CSV OUT_CSV SIDE_CSV..."""
+Usage: python build_article_numbers.py FIGA_CSV OLD_CSV QEXPORT GRID_CSV OUT_CSV SIDE_CSV...
+Run id / build wording from artfig/src/packenv.py (MATCH_BUILD, MATCH_GRID_RUN, MATCH_GRID_COMMIT; defaults = the 9 Dec pack)."""
 
 import sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from rgids import packenv  # noqa: E402
+
 figa, old, qx, gcsv, out, *sides = sys.argv[1:]
-RID = "grid-20261209-bb59b233"
+RID = packenv.GRID_RUN  # default grid-20261209-bb59b233
 S = (1, 2, 3, 4, 5)
 ld = lambda c, k: np.concatenate([np.load(f"{qx}/{c}/s{s}.npz")[k] for s in S])  # noqa: E731
 # FIGA_CSV may be "a.csv,b.csv": the first file's row wins for a key
@@ -174,6 +178,7 @@ M["run_id"] = M.run_id.astype(str).replace(
     {
         "checkout fddc657e": "checkout fddc657e (57576bbe merged into the figure branch)",
         "build bb59b233": "model code bb59b233 (grid outputs committed at 57576bbe)",
+        f"build {packenv.BUILD}": packenv.build_words(),  # grid_figs' run_id f"build {BUILD}" (same as the line above by default)
     }
 )
 bad = M[M.status.str.contains("MISMATCH|changed vs", na=False)]

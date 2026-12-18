@@ -4,10 +4,16 @@ usage: inventory_pack.py"""
 
 import csv
 import hashlib
+import sys
+from pathlib import Path
 
-from pipeline.paths import release_dir
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_cfg import pack_dir  # noqa: E402  (MATCH_CTS_PACK_DIR; the folder must already hold an inventory.csv)
 
-PK = release_dir() / "cts_pack"
+if any(a in ("-h", "--help") for a in sys.argv[1:]):
+    print(__doc__)
+    sys.exit(0)
+PK = pack_dir()
 INV = PK / "inventory.csv"
 rows = list(csv.DictReader(open(INV, newline="")))
 cols = list(rows[0].keys())

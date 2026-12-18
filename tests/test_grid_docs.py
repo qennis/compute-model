@@ -102,7 +102,7 @@ def test_probe_largest_range_swing_is_the_file(g, texts):
     p = G.probe_rows(g)
     p = p[p.pin_kind.isin(G.RANGE_PINS) & (p.horizon == "q16")]
     top = p.loc[p.swing.abs().idxmax()]
-    assert re.search(rf"`{re.escape(top.param)}` \([^)]*\) {top.swing:+.2f} /", texts["card"])
+    assert re.search(rf"`{re.escape(top.param)}` \([^)]*\) {re.escape(f'{top.swing:+.2f}')} /", texts["card"])  # escaped: a positive swing's "+" is not a quantifier
 
 
 def test_every_open_item_is_listed(g, texts):

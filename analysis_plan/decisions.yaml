@@ -1570,9 +1570,9 @@ entries:
 
     Quinn's instruction (16 Nov 2026, through the lead): keep code, params, evidence and raw data, configs, tests, the canonical run
     p6-935d6759c35c and one fallback p6-26d4113353cf, and README-style docs; move the owner's reference material (drafts, fill and
-    footnote documents, analysis notes, research briefs, verifier write-ups) out to MATCH_notes/reference; remove superseded material
+    footnote documents, analysis notes, research briefs, verifier write-ups) out to [internal notes (not shipped)]; remove superseded material
     nothing references (git keeps it; tag pre-cleanup-20261116 is the rollback point). The calls below were the lead's, on the plan
-    MATCH_notes/cleanup/PLAN.md; none is Quinn's beyond the instruction itself.
+    [internal notes (not shipped)]; none is Quinn's beyond the instruction itself.
 
     - **Nothing the run id hashes was edited** (model/*.py, configs/toy.yaml, configs/smic.yaml, params*/, parameter_grades.csv,
       uv.lock, smic_backtest.py), nor evidence/tables: the run and SMIC ids stay p6-935d6759c35c and smic6-558dfee10c54.
@@ -1873,7 +1873,7 @@ entries:
   - D299
   - D300
   text: |
-    > **D-HC-74. Fix round 1 on the fresh-eyes review (2026-11-17; deviations D298, D299, D300; review: MATCH_notes/review/ADJUDICATION.csv and ADJUDICATION_SUMMARY.md, on run p6-935d6759c35c).**
+    > **D-HC-74. Fix round 1 on the fresh-eyes review (2026-11-17; deviations D298, D299, D300; review: [internal notes (not shipped)] and ADJUDICATION_SUMMARY.md, on run p6-935d6759c35c).**
 
     Registered before the rebuild that measures the changes. Items waiting on research on the Mac mini are not touched here:
     ai_use_share, the parts leak, the mature-node loss, servicing-compliance evidence, the IFR lease rows, rented additions.
@@ -1890,7 +1890,7 @@ entries:
        dead keys documented, not changed in code (record edits only in this round).
     4. **Docs (ADJ-16, 20, 26-28, 50, 59, 60 and the methods draft's code-vs-docs list).** ODD.md, ASSUMPTIONS.md and the model card's
        generator text brought into line with the code; the AN-TRADE IFR lease-row description marked as not run; the article's wording
-       items written as proposed line edits in MATCH_notes/packs/LINE_EDITS.csv (framing stays Quinn's), and the R034 register note
+       items written as proposed line edits in [internal notes (not shipped)] (framing stays Quinn's), and the R034 register note
        corrected (the no-rule draws are inside the quantiles).
 - id: D-HC-75
   title: 'Fix round 2: the logic chain''s reallocation need on the same CXMT-free base as its near donors (FIX-086); etch.beta and track.beta kept on the litho.beta bar; the IFR timing rows and surge.parts.multiple staged until the Mac mini''s evidence is on main'
@@ -1898,7 +1898,7 @@ entries:
   deviations:
   - D301
   text: |
-    > **D-HC-75. Fix round 2 (2026-11-17; deviation D301; queue: MATCH_notes/review/ROUND2_QUEUE.md; review: MATCH_notes/review/ADJUDICATION.csv; on canonical run p6-e55945bb05ce).**
+    > **D-HC-75. Fix round 2 (2026-11-17; deviation D301; queue: [internal notes (not shipped)]; review: [internal notes (not shipped)]; on canonical run p6-e55945bb05ce).**
 
     Registered before the toy measurement and the rebuild that measure the change. Only items whose basis is already in main's
     evidence tables are applied; the Mac mini's blocks RT13-RT19 are committed on its branch only.
@@ -1906,7 +1906,7 @@ entries:
     1. **etch.beta and track.beta (ADJ-07, open per D-HC-74).** The same pre-registered bar as litho.beta (D298): beta = 0 becomes the
        central (0|0|1.5, grade D) if holding it at 0 moves the y4 median of the canonical basis (M, rule none, bill clock, installed,
        relative delay) by >= 0.2 months and no grade-B source supports the mechanism. Held slices (side runs on the committed tree
-       ee353463, 1,000 draws, central/defect; MATCH_notes/runs_review/round2/out_pre): etch.beta 0 moves M y4 9.00 -> 8.98 (TC) and
+       ee353463, 1,000 draws, central/defect; [internal notes (not shipped)]): etch.beta 0 moves M y4 9.00 -> 8.98 (TC) and
        9.18 -> 9.09 (R0); track.beta 0 moves it 0.00 (TC and R0); both at 0 together -0.03 / -0.09; etch.beta 1.5 +0.25 / +0.23. The size
        test fails for both, so the bar is not met and both rows keep 0|0.5|1.5 (no row change; the source condition is moot). With
        litho.beta's central at 0 (D298) the logic shortfall these rows read is small. ADJ-07 is closed for the logic groups; the HBM
@@ -1928,7 +1928,7 @@ entries:
     3. **Staged, not applied (evidence not on main).** The IFR timing rows (nonfab.rented.wind_q 0.33|1.04|4; nonfab.rented.cut_lag_q
        and .RASA 0|0|0; rasa_lag_q kept with its note corrected; runoff_gf_prob's meaning change, values kept, recorded on the Mac mini
        as D-HC-80) rest on block RT16, and surge.parts.multiple 1|1.02|1.8 on block RT14; neither block's evidence rows are in main's
-       evidence tables. Written ready to apply in MATCH_notes/review/round2_staged.csv, applied after integration.
+       evidence tables. Written ready to apply in [internal notes (not shipped)], applied after integration.
     4. **Held slices, report only.** fleet.logic.ai_use_share at 0.10 / 0.20 / 0.25 (RT17: the row is kept 0.05|0.10|0.33; 0.20-0.25 is
        the evidence-anchored high) under mix on the canonical and article bases after the rebuild; no row change follows from them.
 - id: D-HC-80
@@ -1997,7 +1997,7 @@ entries:
     **Measurement, registered here before it runs:** one make reproduce; the canonical-basis headline cells (headline_grid6.csv, p central,
     defect, C-B-slow, relative delay installed, medians at 8/16/24 quarters, every regime, policy and retaliation) compared with
     p6-5e7e03ec1de0; stop rule for the convergence rounds: no headline cell moves by more than 0.3 months. The robustness verdicts compared
-    with p6-5e7e03ec1de0 and p6-e55945bb05ce. The article state-table items re-run (MATCH_notes/runs_review/round3). Reported as measured;
+    with p6-5e7e03ec1de0 and p6-e55945bb05ce. The article state-table items re-run ([internal notes (not shipped)]). Reported as measured;
     nothing tuned on them.
 - id: D-HC-77
   title: 'Quinn''s framing decisions for the article (2026-11-17): the SA 6691 sec. 6040 text with both certification speeds, MATCH enacted in December 2026 on the calendar clock, installed compute, every statistic per draw'
@@ -2007,10 +2007,10 @@ entries:
   text: |
     > **D-HC-77. Quinn's framing decisions for the article (2026-11-17; deviation D307; on canonical run p6-4199c1bd08bb, main fe30cc62).**
 
-    Quinn's answers to FRAMING_DECISIONS F1-F10 (MATCH_notes/packs/FRAMING_DECISIONS.csv; MATCH_notes/MORNING_2026-11-17.md), as given
+    Quinn's answers to FRAMING_DECISIONS F1-F10 ([internal notes (not shipped)]; [internal notes (not shipped)]), as given
     on 17 Nov 2026. Reporting and scenario-setting decisions for the article only: no model code, parameter row or configuration
     changes, so the canonical run, the repo default (S. 4281, C-B-slow, D-HC-49) and the robustness set are unchanged. The article cells
-    are side runs with explicit settings (MATCH_notes/runs_framing: items/items_framing.json, tools/side_cal.py, tools/post_framing.py;
+    are side runs with explicit settings ([internal notes (not shipped)]: items/items_framing.json, tools/side_cal.py, tools/post_framing.py;
     10,000 draws, slice central / defect).
 
     **Quinn's decisions (Quinn's words, 17 Nov 2026):**
@@ -2035,7 +2035,7 @@ entries:
     **How each is implemented (the lead, 2026-11-17):**
     - F1. Two bases: ndaa_text_measures + measures [] (C-B-fast: cert.rule_q.fast.SA6691) and the same with cert_scenario C-B-slow
       (cert.rule_q.slow); every article cell is reported on both, same draws. S. 4281 cells leave the article packs (kept in the repo and
-      in MATCH_notes/runs_10k).
+      in [internal notes (not shipped)]).
     - F2. The cut start (deviation D307). SA 6691 sec. 6040(c)(1): the US regulations "not later than 150 days after the date of the
       enactment"; (c)(2) the allied-item rules by the certification date, itself due by day 150 ((b)(3)); (c)(3) one waiver of up to 90
       days; (c)(2)(B) a 30-day deferral of the allied rules' effective date (already inside cert.rule_q.fast.SA6691 0|0.33|1.33 q). FY2023-
@@ -2226,7 +2226,7 @@ entries:
       grade-A text, so the range rule allows it.
     - **What this leaves out:** at 1, the risks to the rule LASTING (a challenge, a rescission, a trade at a summit) are modelled
       nowhere; nonfab.rented.rule_u becomes inert, and so does nonfab.rented.rasa_lag_q (live only in draws with no rule).
-    - **Results seen first:** yes. A 10,000-draw measurement (MATCH_notes/packs/rule_article/RULE_PACK.md): the rule alone by end-2028
+    - **Results seen first:** yes. A 10,000-draw measurement ([internal notes (not shipped)]): the rule alone by end-2028
       goes from 5.09 to 5.22 months on the old code and from 5.96 to 6.04 on the fixed code.
     - Registered as D308; a canonical rebuild follows.
 - id: D-HC-87
@@ -2236,7 +2236,7 @@ entries:
   - D309
   - D358
   text: |
-    > **D-HC-87. Quinn's answers to the morning list (MATCH_notes/MORNING_2026-11-18.md), 18 Nov 2026, applied on main.**
+    > **D-HC-87. Quinn's answers to the morning list ([internal notes (not shipped)]), 18 Nov 2026, applied on main.**
 
     1. **Item 2, embodied perf as the West's default:** "why would we not do this". `model.west_perf: embodied2` (D356's repaired
        mode, the FE10-1 repair) becomes the default; `fleet` stays the named variant `west_perf_fleet`, in the robustness set. Reason:
@@ -2270,14 +2270,14 @@ entries:
   - D360
   - D361
   text: |
-    > **D-HC-88. Quinn's decision on item 4 of the morning list (MATCH_notes/MORNING_2026-11-18.md), applied on main.** The item:
+    > **D-HC-88. Quinn's decision on item 4 of the morning list ([internal notes (not shipped)]), applied on main.** The item:
     > "Source the West's substitution rows (W2-09) and gate rerouting with a clock (W2-10)? Both push the targeted case's West months up
     > (+2-3 and +0.4-0.9)." Quinn: "4.yes" (18 Nov 2026) and "go for it" (19 Nov 2026).
 
     - **Inputs:** the Mac mini's block W2R (19 Nov 2026; tree w2r_62a6ac77): claims W2R09 (19) and W2R10 (12), campaigns
       w2r09-subcover and w2r10-reroute, 47 captures chained onto main's evkit index after C-715d1676cfcb9475, and 32 proposal rows
       (evidence/provenance/hillclimb/rederive/W2R/proposals.csv, column proposed_final). The readings are notes, not repo files
-      (MATCH_notes/reference/rederive/W2R/).
+      ([internal notes (not shipped)]/).
     - **The verification was not blind.** The verifier (Fable 5.2, W2R_VERIFY.md) saw the current ranges and the search logs; no
       `evkit blind` packets and no signed `evkit verdict` exist. Its verdicts (16 ACCEPT, 9 ADJUST of the value rows; 0 refused) and its
       fixes to the claims are the record; main applied its corrections to the reasons (HF completion scheduled for 2026, the germanium
@@ -3507,7 +3507,7 @@ entries:
     ## D-HC-E1-01. Expert interview (Lithos Graphein, 4 Dec 2026) ingested as one grade-C internal source; service.local_cover and service.local_lag_q widened (restructure lane E1, note 192)
     1. **Ingest.** The call of 4 Dec 2026 (Quinn with Lithos Graphein, a pseudonymous practitioner, lithowar.com) is ONE source,
        T-b6af7911ac, a title source (no URL; the transcript tool link needs owner access and is not archived), source type "expert interview
-       (pseudonymous practitioner, one person, unverified)", every row grade C, marked INTERNAL USE ONLY in the source title (public
+       (pseudonymous practitioner, one person, unverified)", every row grade C, marked as a private call in the source title (public
        attribution is Quinn's call). Rows XLG-001 to XLG-020 (collection XLG; claims file
        evidence/provenance/restructure/E1/claims_xlg.csv) cover note 192's claims #1, #2, #3, #5, #6, #7, #9 and #11. Precedent: the
        anonymous expert-call minutes of RASC-014 to RASC-016 (grade C, no URL).
@@ -11874,7 +11874,7 @@ entries:
     the archived payload XLG-*-q1 cite; internal only). His words (Lithos Graphein turns): "[withheld: private interview quote] ... [withheld: private interview quote] ... [withheld: private interview quote]. ... [withheld: private interview quote]."
     Finding: the paraphrase is his substance, not an invention. What over-reads is the form: (a) "the failure mode" is one of two
     cases he names (spares runout before reverse engineering; hard-downs needing a stage); (b) the runout case is conditional
-    ("if they didn't stockpile enough"), and he says the stockpiling and reverse engineering are probably under way. D-RS-RULE-02
+    ("[withheld: private interview wording]"), and he says the stockpiling and reverse engineering are probably under way. D-RS-RULE-02
     states both cases; D-RS-RULE-01's Lithos bullet (note 197's wording) drops the second case and the condition.
     Correction (append-only, this entry): read every citation of the paraphrase as "two cases, the runout one conditional on
     an insufficient stockpile". His public position (Semi Doped, 4 Dec 2026, D-RS-TX-01 item 7, rows TX-LP-*) is consistent with
@@ -11937,7 +11937,7 @@ entries:
           is not changed here (other lanes' rows; flagged to main): B3-L-005 and B3-L-005-c1 (4 Dec interview content on source
           ids T-149441796a / T-4730744743, which testimony_sources.csv keys to the interview but internal_sources.csv does not list;
           -c1's quote is a verbatim interview line) and FADE-203-08, -09, -10 and their -f1 rows (notes name "the Lithos
-          interview (T-b6af7911ac, XLG-*)"). E1-BIS-002's notes quote five interview words ('the Dutch rule is 1.5' (XLG-019)):
+          interview (T-b6af7911ac, XLG-*)"). E1-BIS-002's notes quote five interview words ('[withheld: private interview wording]' (XLG-019)):
           below the test's threshold; flagged only.
        c. testimony_sources.csv row S-1e87aa76ad: its basis text drops the interview link ("Lithos Graphein on the public Semi
           Doped podcast ...; key shared with his other records"). That register holds one row per source id (read_testimony
@@ -22210,3 +22210,1395 @@ entries:
     (--facts) rather than recounted. A13 (China's delay against the West's own delay under the truce collapse) is not redrawn: without
     retaliation the West's delay is zero by construction and the net gap is China's delay (A8), so it belongs to the companion article.
     Same draws, run and build (grid-20261209-bb59b233, bb59b233); no model run.
+- id: D-PILZ-SMUGGLING-01
+  title: 'model.smuggled_anchor world: the smuggled stream as a share of global AI-chip volume (PILZ-1234 lane 1); flag added, default not flipped'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-SMUGGLING-01. Owner: Quinn's PILZ-1234 job (Konstantin Pilz's critique, call of 17 Dec 2026). Change: a model flag
+    model.smuggled_anchor, read by china.simulate and bchina (china.smuggled_world_stream). [Results superseded by D-PILZ-SMUGGLING-05.] fab (the rule before; also a config without the
+    key, so configs/toy.yaml is unchanged: it is sha-pinned and its bytes are hashed into run ids; add `smuggled_anchor: fab` at
+    integration): smuggled additions are nonfab.smuggled.share x 2027Q1 domestic output, two-phase growth. world: smuggled additions in
+    quarter t = share(t) x W(t), W the global AI-chip volume in H100e (MATCH basis: 8-bit dense, 1 H100e = 1,979 TFLOP/s; 1 B300e =
+    2.52653 H100e): the West core's world shipments of US-designed accelerators plus Chinese designers' sales (west_core.shipments on the
+    same draw's rows: CTS Table A38 / TrendForce to 2027, x west_core.sales_scale, then west_core.ship_growth_yr), never cut; share(t) =
+    nonfab.smuggled.world_share x (1 + world_drift_near)^(2.5 + min(q, 4)) x (1 + world_drift_late)^max(q - 4, 0). The CHIPS lever's and
+    the measures' reach (the CSA), the demand response and the FU share act on the stream as before. model/sides.py: smuggled_anchor is
+    China-only; west_core_cn_scale is no longer West-only. Evidence that the share is the right anchor: Epoch's flows were 2.94% / 3.00% of
+    US production in 2024 / 2025 (PILZSMUG-005, IFP: "the number of available AI chips to smuggle depends on total production"); CTS
+    states its 2026 estimate and its no-new-controls projection as shares of chips sold (PILZSMUG-001, -002). Result (seeds 1-5 x 2,000,
+    paired, ndaa_fy27_final R0; validation/pilz/smuggling/RESULTS.csv): old reproduces A2_draws exactly (gap 0 on all 10,000 draws);
+    delay_ndaa_2030 8.4 (3.0-15.6) -> 7.0 (2.7-13.2) months, paired diff -0.7 (-5.3 to +0.4); delay_ndaa_2028 1.8 (0.4-5.4) -> 1.7
+    (0.4-4.8); q28 21.0 -> 15.5; China's no-new-controls stock end-2030 14.8 (9.2-24.9) -> 17.2 (10.7-28.0) M H100e; gross smuggled
+    inflow 2027 0.40 (0.17-0.73) -> 1.01 (0.37-2.15) M H100e, 2030 0.31 (0.09-0.98) -> 2.2 (0.57-7.6). Proposed as the new default
+    (the evidence frames smuggling as a share of world output, and the rule before falls in absolute terms while world output grows
+    several-fold); a default flip is a section-4 deviation for main, not made here. Results seen before this entry was written.
+- id: D-PILZ-SMUGGLING-02
+  title: 'nonfab.smuggled.world_share 0.2% | 1.05% | 3.0% (2026 share of world AI-chip volume): lead''s ruling via debate'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-SMUGGLING-02. New row, judgement (evidence/tables/derivations.csv). On the model's 2026 world denominator (44.1M H100e):
+    CTS 1.26% (220k B300e arriving, p10-p90 0.63-3.0%; 1.4% of US-designed sold), IFP 0.77% (0.20-2.95%), Grunewald 0.11%, Epoch's 2025
+    480k carried flat 1.09%, the HK-netted trade gap 1.41% (1.03-2.0%; own analysis of 16 Dec 2026, an upper reading: unit values
+    $12.5-18.4k a unit against $190-580k a server), Pilz's call about 1% (testimony). CTS, IFP and the call share an author; the trade gap
+    is self-authored, so no central is set by two independent A/B sources. Debate (advocate 1.4% -> 1.1%, skeptic 0.8% -> 1.0%, both
+    0.2-3.0% at the end): ruling 1.05% (0.2-3.0%). Reconciliation with the Malaysia / Singapore drop (PX3-NF-001 -73.9%, RWEBRE-019
+    -81.9% H1 on H1): route substitution (Thailand x4, MY+SG +2.0% Q3 on Q3, US-domestic diversion) kept the absolute 2026 flow near 2025's
+    (CTS 203k -> 220k B300e; the trade gap 500k -> 620k H100e, an upper reading), while the share fell from about 3% because world volume
+    grew 2.7x: the trade gap argues against a decline in the absolute flow, not in the share. Reconciled 2026: about 1.05% of world volume,
+    0.2-3.0% (in the model's draws 2026 inflow 0.51M H100e, 0.19-0.98M). Debate record:
+    validation/pilz/debates/pilz_1234_2026-12-17/smuggling_s2026_share.csv.
+- id: D-PILZ-SMUGGLING-03
+  title: 'nonfab.smuggled.world_drift_near -18% | -5% | +5% and world_drift_late -7% | -1% | +5% a quarter: lead''s ruling via debate'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-SMUGGLING-03. New rows, judgement. Up: CTS's no-new-controls projection, flat at 1.4% in 2027 then +0.5 points a year to 2.9%
+    in 2030 (PILZSMUG-002, a projection), China's demand (~20% of world chips, PILZSMUG-012), new routes. Down: the 2025-26 halving under
+    existing enforcement, the Nov 2026 licences biting from 2027, a 4.6x premium with flat volume (supply binds), IFP's 2027 forecast
+    (about -12% a quarter, RWEBRE-018), Pilz's call "flat or drifts down" (PILZSMUG-011). Debate finals: advocate near -14|-3|+5, late
+    -5|+0.5|+5; skeptic near -18|-7|+4, late -7|-2|+4. Ruling: near -5% (midpoint), late -1% (on the call's flat-or-down), ranges the
+    unions. [Amended by D-PILZ-SMUGGLING-05: late central -0.75%, the finals' midpoint, without the testimony.] The near drift runs to
+    2028Q1 (exponent 2.5 + min(q, 4): at the 2028Q1 step the four near quarters are done; the same convention as the old rule's
+    growth_q_near). New US law (the CSA) is the policy arm's reach, not this drift. In the model's draws the share is 1.17% (2026), 0.93% (2027),
+    0.79% (2028), 0.72% (2030) at the median, and the absolute inflow rises with world volume. Open: the skeptic's suggestion to
+    correlate the late drift with west_core.ship_growth_yr (drawn independently here). Debate record: validation/pilz/debates/pilz_1234_2026-12-17/smuggling_drift_csa.csv.
+- id: D-PILZ-SMUGGLING-04
+  title: 'Chip Security Act timing check: in force 2028Q1-2029Q4 in the model, never 2027; lag and reach kept'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-SMUGGLING-04. Check of Pilz's "the CSA bites from about 2028, not 2027" (PILZSMUG-013). In ndaa_fy27_final the smuggled lever
+    is in force at the cut start (2027Q3-2028Q2, a quarter each) + round(nonfab.smuggled.csa10301_lag_q, 2 | 2.33 | 6.33 q). On the 10,000
+    draws: 2028Q1 7.9%, Q2 20.3%, Q3 24.6%, Q4 24.9%, 2029Q1 16.7%, Q2 5.0%, Q3 0.7%, Q4 <0.1%; never in 2027 (validation/pilz/smuggling/
+    CSA_TIMING.csv). The statute's clock (one year from enactment, Dec 2026) gives about 2028Q1; the model's tie to the drawn cut start
+    is later, never earlier. Pilz's other points are in the rows already: the lag's high end allows the drain of pre-rule inventory abroad
+    ("existing chips can still move"), and the reach 0 | 0.25 | 0.5 has a zero low and sits below CTS's 50% (25-75%) for a bundle that
+    adds a US-purchase ban (PILZSMUG-003; "detects rather than prevents"). Both debate sides kept lag and reach: no change. Under the
+    world anchor the CSA alone matters more (delay_csa_2030 0.13 -> 0.60 months median), because it removes a share of a larger flow.
+- id: D-PILZ-SMUGGLING-05
+  title: 'Smuggling lane, fixes after the independent check: testimony rows internal, late drift central -0.75%, batch-sharing scan of west_core; results re-run'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-SMUGGLING-05. After the independent check (the checker's CHECK.csv; working notes, not shipped). (1) PILZSMUG-010..013
+    (the 17 Dec 2026 call, testimony naming the expert and the call) are listed in evidence/tables/internal_content_rows.csv, so the
+    public Parquet export drops them (tests/test_internal_sources.py passes). Open for Quinn: whether the expert may be named publicly; the
+    call's source row (T-882b5fab56) still carries the name in sources.csv (internal_sources.csv would drop it but needs the transcript
+    register's fields; left for main). (2) nonfab.smuggled.world_drift_late central -1% -> -0.75%, the debate finals' midpoint (advocate
+    +0.5%, skeptic -2%): the evidence-only reading, since grade-D testimony (PILZSMUG-011) may only widen; range kept -7% | +5%.
+    (3) model/sides.py: sources() adds west_core_closure(), the west_core.py functions the China modules call (shipments, _vec, _val,
+    _window, _qindex), so a setting read there is China code and never West-only (tests/test_pilz_smuggling.py). (4) Open: the world
+    volume reads the uncut series S0 (west_core.shipments' baseline); no effect on R0 (no West cut), but under a retaliation text that cuts
+    West shipments the pool of chips to smuggle would not shrink; the China run does not carry the West's c_Z, so the fix is not small.
+    Results (seeds 1-5 x 2,000 at c6c729bc, paired, ndaa_fy27_final R0; validation/pilz/smuggling/RESULTS.csv): delay_ndaa_2030 8.4
+    (3.0-15.6) -> 7.0 (2.7-13.1) months, paired diff -0.75 (-5.2 to +0.4); delay_ndaa_2028 1.8 (0.4-5.4) -> 1.7 (0.4-4.8), diff -0.09
+    (-0.93 to +0.18); q16 11.0 -> 9.0, q28 21.0 -> 15.6; no-new-controls stock end-2030 14.8 -> 17.2 M H100e; gross smuggled inflow 2027
+    0.40 -> 1.01, 2030 0.31 -> 2.24 M H100e; Chip Security Act alone delay_csa_2030 0.13 -> 0.61 months.
+- id: D-PILZ-ALLCOMPUTE-01
+  title: 'PILZ-1234 lane 3: evidence on headlining all compute (decentralised / distributed training, RL rollouts and inference on small clusters, idle Chinese capacity, the frontier-lab share of US compute) ingested; the definitions of the two sides audited'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-ALLCOMPUTE-01. Task: Quinn via BLOB-PILZ-1234 item 3 (Konstantin Pilz's critique): make the all-chips stock the headline
+    candidate if the evidence supports it, keep the frontier-usable (FU, clusters >= 2,000 accelerators, model.fu_threshold T2k) stock as
+    a named sensitivity. Evidence: 17 claims PZAC-001..017 (collection PILZ-AC; evidence/provenance/pilz/allcompute/claims_allcompute.csv,
+    quotes checked against the captures by mk_claims.py; captures with MANIFEST.csv in captures_2026-12-17_pilz/allcompute, 13 files):
+    the two Epoch pieces are Sevilla, "How far can decentralized training over the internet scale?" (29 Dec 2025; PZAC-001..004: feasible
+    at frontier scale, 1 to 8 islands costs 1.5x compute and 10,000 a naive 6x, INTELLECT-2's rollout network 4x its trainers, frontier
+    firms unlikely to use internet training) and Sevilla and Troynikov, "Could decentralized training solve AI's power problem?" (28 Oct
+    2025; PZAC-005..007: a 10 GW run over 23 hundreds-of-MW sites adds at most 5 days in 100; RL rollouts and synthetic data are easier to
+    parallelise; firms decentralise only when no other option); primary papers DiLoCo, Streaming DiLoCo, DiLoCo scaling laws, INTELLECT-1,
+    INTELLECT-2 (PZAC-008..012), a governance preprint (PZAC-013), MIT Technology Review on idle Chinese data centres (PZAC-014, -015),
+    Epoch on the frontier labs' share of world compute (PZAC-016, under half at end-2025) and OpenAI's 2024 split (PZAC-017, ~$5bn R&D,
+    ~$2bn inference). Nothing was uncapturable. Definition audit: China's installed stock under stock_def fu counts the FU stock plus
+    compute rented abroad; the US / West side (C2 core, model.west_core stockflow) counts every US-designed accelerator installed in the
+    US, with no cluster or owner filter. So the delay (China against its own path, one definition in both arms) is consistent under any
+    definition, but the US multiple and years behind (A15) compare FU China with all-chips US: inconsistent under fu, consistent under all.
+    Reproduction: validation/pilz/allcompute/src/allcompute.py runs the article's own code path (grid.build.setup / batch_P, bseries._china,
+    bseries.lag, levels.china_levels; US arrays and years_behind_us from export grid-20261209-bb59b233 / grid_figs) and reproduces the
+    export's China delay and installed arrays under fu exactly on all 10,000 draws (max difference 0.0) at release-clean ed1c2050.
+- id: D-PILZ-ALLCOMPUTE-02
+  title: 'PILZ-1234 lane 3 ruling (lead''s ruling via debate): a penalised all-compute stock (stock_def fu_pen, the chips outside the FU stock at d = conv.small_cluster_value 0.2|0.5|0.9 per draw) is the headline candidate; FU-T2k and all chips stay as named sensitivities; not flipped'
+  date: 2026-12-17
+  deviations: [D-PILZ-ALLCOMPUTE-01]
+  text: >-
+    D-PILZ-ALLCOMPUTE-02. Debate (two fresh agents, two rounds, given the evidence not a conclusion; record validation/pilz/allcompute/DEBATE.csv
+    and validation/pilz/debates/pilz_1234_2026-12-17/allcompute_headline.csv). Round 1: the advocate argued all chips (A) on definition
+    consistency with the all-chips US count (PZAC-016), offloadable inference and RL rollouts (PZAC-017, -003, -012, -006; Q4-2-027, -029)
+    and island training (PZAC-002, -008..-011); the skeptic argued FU (B) for the delay and level, as no evidence shows sub-2,000
+    clusters pretraining a frontier model (PZAC-008, -011, Q4-2-001), frontier firms prefer large sites (PZAC-004, -007) and China's
+    scattered pool is largely idle and badly built (PZAC-014, -015), conceding the FU-vs-all-US multiple is inconsistent. Round 2: both
+    moved to C, a penalised all-compute stock. The advocate conceded the pretraining point and build quality (final d 0.40, 0.20-0.75);
+    the skeptic conceded that idleness must stay out of d, since the installed counts on the FU and US sides are not use-discounted (final
+    d 0.55, 0.25-0.90, from d = A x e_inf + (1 - A) x v_rem, A = min(1, s/(1-s) x FU/(all-FU)) the offloadable work's absorption, s
+    0.2-0.5, e_inf 0.7-1.0, v_rem 0.05-0.5). Ruling: C for every headline number (one definition across the article); d = new row
+    conv.small_cluster_value 0.2|0.5|0.9 (PERT, per draw; central between the finals, nearer the skeptic's whose form excludes idleness;
+    range the union of both), judgement PZAC-J01 grade D (derivation in derivations.csv). Simplification: one drawn row, not the
+    per-draw A formula. Text caveat: the US side carries no matching discount (d_US = 1; its non-frontier compute is mostly large
+    hyperscaler capacity, an assumption without an evidence row), so the multiple and years behind lean pro-US; FU vs all-US (the
+    published basis) and all vs all bound them. Implementation: model.stock_def fu_pen (china.stock_pen / pen_w; china.simulate,
+    bchina, pipeline.levels.china; core.unread_rows reads the row only under fu_pen): every FU weight w counts at w + d(1 - w) and the
+    FU starting stock at FU + d(all - FU); the rest stays the scattered pool (compute in use unchanged in form); d = 0 is fu bit for bit
+    (tests/test_pilz_allcompute.py). The default stays stock_def fu: published grid files and configs/toy.yaml (hash-pinned) are not
+    edited; the variant is run as a model override. Proposed as the new default for the article's next build (with a toy.yaml comment
+    and a named variant stock_pen: {stock_def: fu_pen}, and the pin updated, at integration); stock_all and the FU basis remain named
+    sensitivities.
+- id: D-PILZ-ALLCOMPUTE-02a
+  title: 'Results of D-PILZ-ALLCOMPUTE-02 on ndaa_fy27_final and match_ndaa10323 (10,000 draws, paired): the delay barely moves; China''s stock rises ~1.45x; the US multiple at end-2030 falls from 45.5x to 31.2x and years behind from 5.2 to 4.8'
+  date: 2026-12-17
+  deviations: [D-PILZ-ALLCOMPUTE-02]
+  text: >-
+    D-PILZ-ALLCOMPUTE-02a. validation/pilz/allcompute/RESULTS.csv (old = fu T2k, new = fu_pen, all = stock_def all, diff = per-draw
+    variant minus old), seeds 1-5 x 2,000, the export's draws; old reproduces the published values. p50 (p05-p95): China's delay from the
+    FY27 NDAA package at end-2030 8.4 (3.0-15.6) -> 8.6 (2.9-15.8) months, per-draw move +0.1 (-0.3 to +0.8); all chips 8.7 (2.9-15.9);
+    end-2028 1.8 (0.4-5.4) -> 1.6 (0.3-5.4). Sec. 10323 alone end-2030 7.4 (2.1-14.5) -> 7.7 (2.2-14.8). China installed (no new
+    controls) end-2026 3.4 (1.8-5.9) -> 4.8 (2.3-9.1) M H100e (all 6.1); with the package end-2030 11.2 (7.0-18.5) -> 16.3 (10.2-27.3)
+    (all 21.2). US multiple end-2030 with the package 45.5x (23-89) -> 31.2x (15-62) (all 24.1x); years behind the US end-2030 with the
+    package 5.2 (4.6-5.8) -> 4.8 (4.2-5.5) (all 4.6); years the package adds 0.27 under every definition.
+- id: D-PILZ-ALLCOMPUTE-03
+  title: 'PILZ-1234 lane 3, the independent check''s six concerns: conv.small_cluster_value re-derived to 0.02|0.5|1.0 (drawn 5th-95th 0.20-0.81); decision brief and levels extract read fu_pen; a symmetric US sensitivity (assumed shares) and the US cluster-size share logged as an open evidence gap; in-use rows, provenance and the one-row simplification noted'
+  date: 2026-12-17
+  deviations: [D-PILZ-ALLCOMPUTE-02]
+  text: >-
+    D-PILZ-ALLCOMPUTE-03. (checker's CHECK.csv, working notes not shipped; no FAIL, six CONCERNs).
+    (1) Range (5c): the ruling meant 0.2-0.9 as the drawn 5th-95th, but the model reads low / high as PERT endpoints, so 0.2|0.5|0.9 drew
+    0.31-0.74. Re-derived (derivations.csv, the same judgement PZAC-J01) to endpoints 0.02|0.5|1.0, capped at 1 (d = 1 is the all-chips
+    count): drawn 5th 0.20, median 0.50, 95th 0.81. No PERT with its mode at 0.5 and its top at 1.0 reaches a 95th of 0.9; a uniform 0|1
+    would (0.05-0.95) but drops the mode near 0.5 both debaters gave, so the 95th stays 0.81, below the skeptic's 0.9 (stated, not
+    hidden). Results re-run on the full 10,000 draws (-03a). (2) Code branching on stock_def (2b): pipeline/reports/decision_brief.py
+    leased_share reads fu_pen as china.simulate does (FU weights at w + d(1 - w), starting stock FU + d(all - FU), the FU rent bound) and
+    names the stock "penalised all-compute" (STOCK_WORDS); pipeline/levels/extract.py levels_for labels a fu_pen config's own stock
+    fu_pen with fu and all beside it (default configs unchanged: fu and all). Tests in tests/test_pilz_allcompute.py. Open items for
+    integration (published figure scripts not touched): hard-coded "frontier-usable" / "stock_def fu" labels and captions in
+    validation/restructure/figsg/src (figs.py, captions_1857.py, g5_build_check.py), artfig/src (grid_figs.py BASIS and A15 captions,
+    artgrid.py, build_pack.py, grid_levels.py, fill_a2.py) and artfig2/src (a2_a4_a7.py unit string, a23_a27_states.py, addendum6.py,
+    captions_final.py, fig_a23_a27_a4_a7.py) must name the headline definition if fu_pen becomes the default. (3) Unlike definitions
+    (4, 6b-i): the US side counts all chips installed in the US; the published multiple and years behind compare frontier-usable China
+    with all-chips US, and no evidence row gives the US share of compute in large frontier-class clusters (PZAC-016 is a global owner
+    filter, the five best-resourced developers under half of world compute, not a cluster-size share). OPEN EVIDENCE GAP: the US
+    cluster-size / frontier-owner share. Named sensitivity rows (ASSUMPTIONS, no evidence row) in RESULTS.csv, keys
+    multiple_<arm>_2030_us<sh> and lead_years_<arm>_2030_us<sh>: the US all-chips count x an assumed share sh = 0.9 / 0.75 / 0.5 against
+    FU China (old), and x (sh + d(1 - sh)) with the draw's own d against fu_pen China (new). (4) Compute in use under fu_pen (2c) reuses
+    the FU fleet's use rows (conv.fu.use_share, conv.fu.idle_usable, conv.fu.use_share_end; model/china.py compute-in-use block) for a
+    counted stock that now holds discounted scattered chips, and the scattered spare is computed on the (1 - d) remainder: a known
+    approximation, left as is (compute in use is not a headline quantity here). (5) Provenance (3c, 5b): the first results were run on
+    uncommitted lane code and labelled ed1c2050; the re-run (-03a) is at the committed code, named in meta.json and run_or_sha. The
+    raw-layer copies of the 5 HTML sources (S-591e15727b, S-610fda110e, S-6d93b62b0c, S-2e5fe0eaa6, S-336095064f) were re-fetched by
+    the ingest minutes after the captures, so their sha256 differ from captures_2026-12-17_pilz/allcompute/MANIFEST.csv; every quote is
+    in both copies and the PDFs are identical. They are not swapped: the raw layer's payload, WARC and fetch.json are one archived unit
+    written by the fetch, and the captured bytes have no WARC; the evidence rows' notes name the captured file and its sha256. (6) The
+    two-part formula d = A x e_inf + (1 - A) x v_rem collapsed into one drawn row drops its per-draw link to the size of the scattered
+    pool (A rises as FU / (all - FU) rises); noted, not changed.
+- id: D-PILZ-ALLCOMPUTE-03a
+  title: 'Results of D-PILZ-ALLCOMPUTE-03 (conv.small_cluster_value 0.02|0.5|1.0), re-run at the committed code e4dd0211 on 10,000 paired draws, with the symmetric US sensitivity'
+  date: 2026-12-17
+  deviations: [D-PILZ-ALLCOMPUTE-03]
+  text: >-
+    D-PILZ-ALLCOMPUTE-03a. validation/pilz/allcompute/RESULTS.csv (old = fu T2k, new = fu_pen, all = stock_def all; diff per draw), run at
+    e4dd0211 (meta.json head; fu reproduces export grid-20261209-bb59b233 exactly on all 10,000 draws). p50 (p05-p95), old / new / all:
+    China's delay from the FY27 NDAA package end-2028 1.8 (0.4-5.4) / 1.6 (0.3-5.4) / 1.6 (0.3-5.4) months; end-2030 8.4 (3.0-15.6) / 8.6
+    (2.9-15.7) / 8.7 (2.9-15.9), per-draw move new - old +0.1 (-0.3 to +0.8). China installed end-2026 (no new controls) 3.4 (1.8-5.9) /
+    4.7 (2.3-9.1) / 6.1 (2.9-11.9) M H100e; end-2030 with the package 11.2 (7.0-18.5) / 16.2 (9.9-27.5) / 21.2 (13.3-34.8). US multiple
+    end-2030 with the package 45.5x (23-89) / 31.6x (15-64) / 24.1x (12-47); years behind the US end-2030 with the package 5.2 (4.6-5.8)
+    / 4.8 (4.2-5.5) / 4.6 (4.0-5.2). Symmetric sensitivity (ASSUMED US large-cluster share sh; no evidence row), end-2030 with the
+    package, old (FU China vs US x sh) / new (fu_pen China vs US x (sh + d(1 - sh))): sh 0.9: multiple 41.0x / 30.0x, years behind 5.1 /
+    4.8; sh 0.75: 34.2x / 27.7x, 4.9 / 4.7; sh 0.5: 22.8x / 23.5x, 4.5 / 4.6. On like definitions the two China definitions give close
+    US leads (within 0.3 years at every assumed share); the published FU-vs-all-US basis is the outlier.
+- id: D-PILZ-BANDWIDTH-01
+  title: 'Model flag model.nonhbm_count (tier | full): chips short of HBM count at full logic-die compute under a bounded demand limit; old value tier is the default, full proposed as a candidate default only'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-BANDWIDTH-01. Lane PILZ-1234 item 2 (memory bandwidth alongside FLOPs). Under memory_tiers the HBM shortfall is filled
+    first by imported HBM, then by capacity-tier chips valued at _alt_value (a share of a full chip). New flag model.nonhbm_count in
+    configs/toy.yaml: tier (old, default, bit-identical: no code path changes when tier) or full (variant nonhbm_full). Under full the
+    capacity-tier chips (LPDDR / non-HBM parts on the same logic die, e.g. Ascend 950PR) count at full H100e per die, and the count is
+    bounded per quarter by a demand limit: capc = nonhbm.demand_cap_mcards_yr / 4 x nonhbm.h100e_per_card0 / conv.output_mh100e_q (in
+    rate0 units), applied as fitted = min(fitted, capc x rate0 x lgain). rate0 (FIX-102) is found as a closed-form fixed point
+    (nonhbm_rate0) since the limit is in rate0 units. Implemented identically in model/china.py, model/bchina.py and the numba kernel
+    (model/bchina_jit.py, new OUT row O_MCOUNT = mem_counted); requires bottleneck_mode min (raises otherwise). Tests:
+    tests/test_nonhbm_count.py (flag values; per-draw vs batch under full; kernel vs numpy; the fixed point, a binding tight cap and a
+    loose cap). The toy.yaml edit (one flag line, one variant line, a comment) changes its sha256, re-pinned in
+    tests/pinned_configs_sha256.txt (2438088... -> c464413...); no other pinned file moves. Default: not flipped. Proposed as a
+    candidate default because it counts a sold product at its compute, but its effect on every headline is small (see -04), so the
+    lead may keep tier.
+- id: D-PILZ-BANDWIDTH-02
+  title: 'Non-HBM demand limit 2.5M cards/yr (1.0-5.5) and H100e per card 0.505 (0.406-0.505); lead''s ruling via debate'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-BANDWIDTH-02. Rows nonhbm.demand_cap_mcards_yr 2.5 (1.0, 5.5) and nonhbm.h100e_per_card0 0.5053 (0.4063, 0.5053), judgement
+    derivations from evidence PBW-D-001..024 (demand: inference-card and Ascend shipment guidance, 950PR/960PR roadmap, buyer orders)
+    and PBW-S-001..057 (specs), captures in captures_2026-12-17_pilz/bandwidth/{specs,demand}/ MANIFEST.csv. Advocate (final): 2.5M
+    (1.0-6.0) gross: Huawei's 950PR is a named product for inference/prefill with stated volumes and buyers can absorb it; ByteDance-scale
+    orders support the upper half. Skeptic (final): 2.0M net (0.8-4.5), or 3.0M (1.3-5.5) as a total cap: the volumes are guidance
+    not shipments, LPDDR supply also binds, and the cap must not exceed what the HBM-short die supply could be. Ruling (lead's ruling
+    via debate): 2.5M cards/yr (1.0-5.5), gross in code, since the limit applies to all counted non-HBM chips; the high end takes the
+    skeptic's total-cap value. Die count (the second judgement): 2026 one die (950PR), 2027 two (950PR, 960PR), 2028 two confirmed (970PR
+    not announced); each shares its die with an HBM twin; no other domestic maker names a non-HBM part. Debate log:
+    validation/pilz/debates/pilz_1234_2026-12-17/bandwidth_nonhbm.csv.
+- id: D-PILZ-BANDWIDTH-03
+  title: 'Bandwidth per H100e by stream (params_levels/bandwidth.csv) and the non-HBM product share; method of the bandwidth output; lead''s ruling via debate on the share'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-BANDWIDTH-03. Bandwidth is reported as a second output (M TB/s) next to H100e, computed outside the model core in
+    pipeline/levels/bandwidth.py: China's stock is rebuilt by cohort and source with the run's own retirement and response-cap removal
+    (checked against N_Z to ~1e-15 in the no-new-controls runs; package runs drift 5e-7 to 2.4e-6, see -03a) and each cohort carries TB/s per H100e of its stream (bw.dom_hbm, bw.dom_nonhbm, bw.smuggled,
+    bw.licensed, bw.compliant, bw.stockpile, bw.rented, bw.stock0.*), dated rows interpolated by year between 2027 and 2030; the
+    domestic non-HBM part is max(model HBM-short output, bw.dom.nonhbm_share x physical output), bounded by physical output (and under
+    full by the demand limit). The West stock is rebuilt from west_core inflow with _alive retirement (checked against installed to
+    ~1e-16) by vintage (bw.west.2022_24, 2025_26, 2027, 2028on). Values are TB/s per H100e from captured specs (PBW-S-*) with grouped
+    comonotone quantile draws per stream; all rows are judgement grade from captured evidence. Product non-HBM share debate: advocate
+    0.28 (0.12-0.45) 2027 and 0.22 (0.06-0.42) 2030; skeptic 0.25 (0.10-0.45) and 0.20 (0.05-0.45). Ruling (lead's ruling via
+    debate): 2027 0.26 (0.10-0.45), 2030 0.21 (0.05-0.45). The bandwidth output does not feed back into H100e. Not verified: vendor
+    bandwidth for unreleased parts (960PR, 970PR) is roadmap-stated, listed in work/bandwidth/uncapturable_*.csv where uncaptured.
+- id: D-PILZ-BANDWIDTH-04
+  title: 'Results on 10,000 draws (seeds 1-5 x 2,000), old (tier) vs new (full), paired per draw; the new rule moves the NDAA delay and the H1 gap little'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-BANDWIDTH-04. Run validation/pilz/bandwidth/src/run_bandwidth.py + summarise.py; outputs validation/pilz/bandwidth/
+    RESULTS.csv, BANDWIDTH_PATHS.csv, H1_GAP.csv, RUN_META.json. The old-flag run reproduces the published delay_ndaa_2030 8.434 (2.957-
+    15.565) exactly. NDAA (ndaa_fy27_final, static China) delay 2030, H100e: old 8.43 (2.96-15.57), new 8.67 (2.79-15.94), paired diff
+    p50 0.0 (-0.74 to +1.71); TB/s: old 8.82 (2.81-16.55), new 8.78 (2.72-16.56). China end-2030 H100e 14.83 old vs 14.75 new; TB/s 85.1
+    (50.4-152.3) old vs 81.9 (48.3-147.5) new. US end-2030 TB/s 1,051 (644-1,696); US/China end-2030 12.2x (old) / 12.7x (new) on TB/s
+    vs 34.4x / 34.6x on H100e. H1 HBM gap (made in China, M H100e) vs CTS: 2027 1.82 old, 1.86 new, CTS 2.78 (the new rule closes ~4%
+    of the gap; switching the HBM cap off closes ~16%); 2030 8.34 old, 8.16 new, CTS 48.0. The judgement rows were set by the debates
+    before these runs; a smoke on dev draws had shown the effect is small before the full run (direction seen first: yes, for the
+    flag's size only, no parameter moved after it).
+- id: D-PILZ-BANDWIDTH-02a
+  title: 'Non-HBM demand limit re-derived without the unsourced RTX netting: 2.75M cards/yr (1.0-5.5), was 2.5M'
+  date: 2026-12-17
+  deviations: [D-PILZ-BANDWIDTH-02]
+  text: >-
+    D-PILZ-BANDWIDTH-02a. The independent check found that -02's ruling netted "about 0.5M" post-freeze RTX cards a year from the
+    skeptic's 3.0M total cap with no source, while PBW-D-013 (Nvidia froze L20 / RTX Pro 5000 / RTX Pro 6000D shipments) points to a
+    smaller netted flow, nearer 3.0M. No source for the 0.5M was found, so it is dropped: the advocate's final 2.5M (1.0-6.0) and the
+    skeptic's 3.0M (1.3-5.5) total low-bandwidth cap are both gross ceilings; the central is their midpoint, 2.75M; the range is kept
+    at 1.0 (RCC-017: more than 1M low-bandwidth cards absorbed in 2026) to 5.5 (the total-cap 95th; the whole 2025 market was 4M,
+    PBW-D-001). Re-derived through validation/pilz/bandwidth/src/update_rows.py (rewrites only the named rows' lines) and
+    pipeline.derivations.generate --write; the lane's 21 rows in derivations.csv and parameter_rows.csv now end in \n like the rest
+    of each file (add_rows.py had written \r\n; no value moves from that). Set before the re-run; the cap binds at t=0 in ~2% of draws.
+- id: D-PILZ-BANDWIDTH-03a
+  title: 'bw.dom_hbm.2027 re-derived as a 2027Q1 H100e-weighted mix, 7.5 (5.6-9.85), was the 950DT alone 8.14 (4.21-9.85); bw.dom_hbm.2030 8.55 (6.0-10.55), was 7.92; the N_Z check text corrected; lead''s ruling via debate'
+  date: 2026-12-17
+  deviations: [D-PILZ-BANDWIDTH-03]
+  text: >-
+    D-PILZ-BANDWIDTH-03a. (1) The independent check flagged that bw.dom_hbm.2027 took the 950DT's 8.14 TB/s per H100e for all
+    HBM-class entries, while the 2027 mix likely still carries 910C. The row is the 2027Q1 entry mix (linear to the 2030 row at
+    2030Q1), so a short advocate/skeptic debate was run on captured volume evidence (debate log bandwidth_domhbm.csv in the lane work
+    folder): CONVOUT-BRK-001/002 (2026 Ascend ~1.3-1.4M cards: 950 series ~0.65-0.9M mostly 950PR, DT share low, 910 series
+    ~0.3-0.4M; 960 volume from July 2027), RHBM2-013 (Epoch: 2026 median 430k 910C, 320k 950DT), RHBM2-012 (Epoch: the foreign
+    HBM stockpile spent in 2026; cited as context only, it failed verification), QS-TI-004 (950DT large-scale supply from the turn of
+    the year), RT20a-005 (Huawei's share of CXMT HBM). Advocate: 8.0 (6.2-9.85), 950DT ~85% of H100e. Skeptic: 7.0 (5.6-9.85), 910C
+    35% / 950DT 50% / Cambricon 15% (Cambricon's bandwidth is not captured; both sides used it as a stated judgement). Ruling (lead's
+    ruling via debate): 7.5 (5.6-9.85), the midpoint of the final centrals, low the skeptic's 65%-910C quarter. 2030 row (2030Q1
+    entries): advocate 9.4 (7.1-10.55, 980 60% / 970 40%), skeptic 7.7 (6.0-10.0, a year's slip) conceding a slip barely lowers it;
+    ruling 8.55 (6.0-10.55). Implied 2028Q1 entries ~7.85. These move only the TB/s outputs (not H100e or the H100e delay).
+    (2) Correction to -03's rebuild check: China's rebuilt stock matches N_Z to ~1e-15 in the no-new-controls runs only; the package
+    runs drift 5e-7 to 2.4e-6 (relative, max over draws and quarters) in the first run, up to 7.2e-6 under full in the re-run (seed 5). Cause: where the demand response would lift the stock above
+    the baseline, the excess is removed from the youngest licensed / smuggled cohorts, and under retire_mode split those chips' ages
+    differ from the model's, so later steps drift. Inherited from pipeline/levels/china.py (lines 36-40, whose docstring documents up
+    to 1.4e-6); effect on the delay at most 3e-5 months. run_bandwidth.py now records the baseline and package gaps separately in
+    RUN_META.json.
+- id: D-PILZ-BANDWIDTH-04a
+  title: 'Results re-run at 8e96beec after the check fixes (-02a, -03a): H100e results move only through the demand limit; TB/s levels rise with the 2030 row; the H1 gap and the t=0 reread'
+  date: 2026-12-17
+  deviations: [D-PILZ-BANDWIDTH-04]
+  text: >-
+    D-PILZ-BANDWIDTH-04a. Same scripts and draws (seeds 1-5 x 2,000), outputs in validation/pilz/bandwidth/ replace -04's. Medians
+    (5-95). NDAA delay, H100e: 2028 old 1.76 (0.45-5.43), new 1.95 (0.45-5.79), paired diff 0.01 (-0.11 to 1.04); 2030 old 8.43
+    (2.96-15.57), new 8.70 (2.82-15.97), paired 0.0 (-0.61 to 1.81). TB/s: 2028 old 1.59 (0.31-5.73), new 1.74 (0.32-5.85), paired
+    0.01 (-0.005 to 0.58); 2030 old 8.78 (2.78-16.4), new 8.73 (2.72-16.4), paired 0.0 (-0.52 to 0.45). China end-2030 (no new
+    controls): H100e 14.8 both; TB/s 87.0 (51.4-156) old, 83.7 (49.3-152) new. US end-2030 TB/s 1,051 (644-1,696); US/China 2030 TB/s
+    11.9x old, 12.4x new; H100e 34.4x / 34.5x. H1 gap vs CTS Table G4 (now read from PBW-C-001/004; 2027 1.1M B300e x 2.5265 = 2.779 M
+    H100e, 2030 19M x 2.5265 = 48.0): made in China 2027 old 1.82, new 1.86 (closes 4.8% of the gap), HBM cap off 1.97 (16%); 2030
+    old 8.34, new 8.19, CTS 48.0. Caveat: CTS's 2027 figure is TrendForce x 1.35 for all Chinese designers, so it may include chips
+    made abroad. The t=0 reread: under full the HBM-short chips at t=0 count whole, so rate0 (FIX-102, the model unit) rises, paired
+    new / old p50 1.015, mean 1.053, p95 1.23, while the end-2026 stock and 2027Q1 output stay fixed in M H100e
+    (conv.output_mh100e_q); each later model unit is then worth fewer M H100e, which is why China's 2030 H100e and TB/s fall
+    slightly under the new rule. conv.output_mh100e_q's evidence counts every domestic die at full compute (Epoch's 950PR row,
+    Q4-1-006: 138k units = 69,732 H100e, 0.505 each = 1,000 / 1,979, the full 8-bit spec; CONVOUT-EPR-001 per-unit), so reading
+    the observed output as including non-HBM chips whole is consistent with its basis and the fixed point stands; under tier the
+    same observed output is read as fewer, partly counted chips. Rebuild vs N_Z: baselines <= 1.0e-15; package runs <= 7.2e-6
+    (-03a).
+- id: D-PILZ-CHIPGAIN-01
+  title: 'Lane PILZ-1234 chipgain: per-chip growth from a historical accelerator series behind model.chip_growth_basis (flat default, series proposed default); new rows conv.chipser.near_q and conv.chipser.late_q'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-CHIPGAIN-01. Lane PILZ-1234 item 4 (Konstantin Pilz: the model's per-chip growth is "too bearish" given Huawei's design
+    strength). The flat judgement conv.chip_growth_q (0.01|0.1|0.2 a quarter) is not edited (range rule: it moves only under (a)); a
+    new model flag model.chip_growth_basis selects the basis: flat (default, the rule before, bit-for-bit) or series (variant
+    chip_growth_series), which reads two new rows, conv.chipser.near_q to conv.growth_break_yr and conv.chipser.late_q after it under
+    growth_phase two (its own late rate; hbm.growth_q keeps conv.growth_late_share; under growth_phase constant series reads near_q
+    throughout). The same basis feeds the roadmap-slip path (chip_growth_cut) and chip_growth_hbm's split unchanged. Evidence: a
+    37-chip series (validation/pilz/chipgain/CHIP_DATASET.csv; 8-bit dense ops, release date, node, die count, die area; 241 claims
+    CHG-W-*, CHG-C-*, CHG-E-001..009, CHG-P-001..020, collection PILZ-CHG, 103 manual evkit captures) fitted in FIT.csv: per package
+    0.095 a quarter (0.070-0.131), of which die area 0.026; ops per mm2 0.036; ops per transistor 0.047 (0.030-0.070); same-node
+    fixed effects -0.007 (not identified); Huawei per mm2 0.008, 910B->950 0.006. In the model compute per chip made is per unit of
+    fab chain capacity (chip_rate is in t=0 chip units from the tool fleets), so die area and die count, which raise compute per
+    package but not per wafer, are excluded; the rate is design (ops per transistor or per mm2 at a fixed node) plus the SMIC node
+    step net of extra multipatterning plus yield, plus (D-PILZ-CHIPGAIN-07) the AI wafer share the old row's definition includes. The
+    values are ruled in D-PILZ-CHIPGAIN-03 as amended by -07. Default: see -07 (as a flag variant only; a flip would need the range
+    rule's widen-only union).
+- id: D-PILZ-CHIPGAIN-02
+  title: 'Lane PILZ-1234 chipgain: packaging-yield penalty for four-compute-die Ascends behind model.pkg_penalty (none default, not proposed as default); new rows conv.pkg4.loss, conv.pkg4.start_yr, conv.pkg4.ramp_q'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-CHIPGAIN-02. A new model flag model.pkg_penalty: none (default, bit-for-bit the rule before) or four_die (variant
+    pkg_four_die; both flags together chipgain_both). Under four_die chips made are multiplied by 1 - conv.pkg4.loss x share4(t),
+    share4 = clip((year - conv.pkg4.start_yr) / (conv.pkg4.ramp_q / 4), 0, 1), in china.simulate, bchina (numpy) and the jit kernel
+    alike, whichever chain binds. Basis: the 950 is two compute dies plus two IO dies (RASC-001, primary); four compute dies for the
+    960/970 rest on one expert call (RASC-015/016, grade C; not Dan Kim); so the penalty is sized for the 960/970 era only, on
+    known-good-die and CoWoS-L 2-die vs 4-die assembly evidence (CHG-P-001..020) and Ascend packaging yields (RASC-026 CSIS 75%,
+    QS-SEMI-011-l2 SemiAnalysis 85%/82%, RT20a-002 Epoch 80%), tied to the 960's roadmap timing (MDS-054, RASC-012/013). Values ruled
+    in D-PILZ-CHIPGAIN-04. Not proposed as default: the four-die design is a single grade-C call; it is a sensitivity.
+- id: D-PILZ-CHIPGAIN-03
+  title: 'Debate ruling (lead via debate): the SMIC node-limit discount and the design weight against Pilz''s "too bearish"; conv.chipser.near_q 0.048|0.076|0.138, conv.chipser.late_q 0.02|0.035|0.06'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-CHIPGAIN-03. Debate logged in validation/pilz/debates/pilz_1234_2026-12-17/chipgain_growth.csv (advocate faster, skeptic slower; one round, each
+    answered the other's strongest point). Advocate: design 0.025 (0.006-0.060) a quarter, world weight 0.4, node x1.20 at net 0.4,
+    late design 0.8 of near. Skeptic: design 0.010 (0-0.030), world weight 0.15, node x1.15 at net 0.25, late design 0.5 of near. Both
+    agree the Ascend per-package roadmap (950->970 about 4x, MDS-054, ROUT-008, RHBM2-019) is mostly die count and area, which the
+    model already counts as chips from wafer capacity. Ruling: design = w x world ops-per-transistor rate (bootstrap of FIT per_btr) +
+    (1 - w) x Huawei's fixed-node rate, w U(0.10, 0.45), Huawei U(0, 0.02); node one N+2 -> N+3 step U(1.10, 1.25) (QS-SEMIP-026) at a
+    net share U(0, 0.7) (Q2-2-040, Q2-2-003/004/005) over 16 quarters; yield PERT 0.03|0.05|0.11 (Q4-D-005-c1, B9-001-c1, Q2-3-009);
+    late design x U(0.4, 0.9), node U(0, 0.004) (Q2-2-036, RASC-011), yield PERT 0.01|0.02|0.035 (B9-001-c1). Monte Carlo 200,000
+    draws (validation/pilz/chipgain/src/china_rate.py, CHINA_RATE.csv): near 5/50/95 0.057|0.081|0.111, late 0.025|0.036|0.049;
+    the rows are PERT fits to those quantiles (CHG-J-001, CHG-J-002, grade D, our judgement, listed in self_authored.csv). Pilz's view
+    is carried by the 0.45 top weight on the world rate and a late design share well above the old late multiplier; against the old
+    row the near central falls (0.10 -> about 0.08) and the late central rises (about 0.033 -> 0.036). The model draws near and late
+    independently (the Monte Carlo correlates them through the design term): an open simplification.
+    Amended by D-PILZ-CHIPGAIN-07 (independent check): the AI wafer-share term added and the world rate read without re-released
+    silicon; the rows are now 0.066|0.115|0.192 and 0.021|0.045|0.087, and the comparison with the old row above no longer holds.
+- id: D-PILZ-CHIPGAIN-04
+  title: 'Debate ruling (lead via debate): the four-die packaging penalty; conv.pkg4.loss 0.005|0.05|0.35, start_yr 2027|2027.25|2028.5, ramp_q 2|7|14'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-CHIPGAIN-04. Debate logged in validation/pilz/debates/pilz_1234_2026-12-17/chipgain_pkg.csv. Large side: loss 0.15 (0.03-0.35), per bond 0.972
+    calibrated on CSIS's 75% (RASC-026), 6 added bonds (2 dies + 4 HBM, memory doubling grade A RHBM2-019), ~5-reticle package
+    (CHG-P-020), Rubin Ultra pulled back from four dies (CHG-P-007), Blackwell first-ramp hit (CHG-P-002/003/005). Small side: loss 0.05
+    (0.01-0.18), the 950 baseline already a 2+2-die CoWoS-L package (RASC-001), per attach 0.9929 from SemiAnalysis 85% -> 82%
+    (QS-SEMI-011-l2), known-good-die testing (CHG-P-016), TSMC 5.5 reticle 98-99% (CHG-P-001). Ruling: PERT 0.005|0.05|0.35 (draws
+    5/50/95 0.018|0.083|0.201): both sides' attach counts agree and the central sits between their per-attach yields, nearer the later
+    SemiAnalysis reading since the baseline carries a multi-die package and the loss is one constant; no hard 0 (both sides); the
+    advocate's 95th is the bound. Timing as both proposed: start PERT 2027|2027.25|2028.5 (960DT 2027Q1 + a quarter; 970 in 2028 as the
+    tail), ramp PERT 2|7|14 quarters. Rows CHG-J-003..005 (grade D, our judgement).
+- id: D-PILZ-CHIPGAIN-05
+  title: 'configs/toy.yaml re-pinned (tests/pinned_configs_sha256.txt) for the two new flags and three variants of D-PILZ-CHIPGAIN-01/-02'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-CHIPGAIN-05. configs/toy.yaml gains model.chip_growth_basis (flat) and model.pkg_penalty (none) with their comments, and the
+    variants chip_growth_series, pkg_four_die and chipgain_both; no existing line changes, so every existing default and variant
+    reads the same values. Its pin in tests/pinned_configs_sha256.txt is updated to the new bytes. The comment parsers that read
+    configs (spec_classes: variants comments; ti_reports) see three new variant lines that are not robustness specs of the plan.
+- id: D-PILZ-CHIPGAIN-06
+  title: 'Results of D-PILZ-CHIPGAIN-01/-02 as amended by -07/-08/-10 on ndaa_fy27_final, paired per draw (10,000 draws, seeds 1-5 x 2,000): the series variant lowers the end-2030 delay by about 0.2 month and raises China''s end-2030 stock by about 9%; the packaging penalty moves the delay by under 0.01 month and the stock by about 1%'
+  date: 2026-12-17
+  deviations: [D-PILZ-CHIPGAIN-01, D-PILZ-CHIPGAIN-02]
+  text: >-
+    D-PILZ-CHIPGAIN-06. validation/pilz/chipgain/src/run_paired.py (artfig2's a2_a4_a7 path; China only, R0, frontier-usable
+    installed; 3 x bseries.lag at steps 8 and 16), each variant differing from the released flags only in the flags it names; RESULTS.csv.
+    These are the variant's results (the series rows as drawn, conv.chipser.near_q 0.065|0.119|0.195), not those of a default flip,
+    which under strict CONVENTIONS s. 2(a) would keep conv.chip_growth_q's 0.01|0.1|0.2 (D-PILZ-CHIPGAIN-10). The old flags equal the
+    release-clean HEAD code bit for bit and reproduce the article's A2 draws (grid-20261209-bb59b233) to within 4e-15 months.
+    China's delay at end-2030, p50 (5-95): old 8.4 (3.0-15.6); series 8.2 (2.8-15.0), paired difference -0.2 (-1.8 to +0.9);
+    four_die 8.4 (3.0-15.6), +0.0 (-0.1 to +0.1); both 8.2 (2.8-15.0), -0.2 (-1.8 to +0.9). At end-2028: old 1.8 (0.4-5.4);
+    series 1.7 (0.4-5.4), -0.0 (-0.4 to +0.2); four_die 1.8 (0.5-5.4), +0.0 (-0.0 to +0.0); both 1.7 (0.4-5.4), -0.0 (-0.3 to +0.2).
+    China's stock, M H100e (the installed total N_Z converted as the grid export's china_installed_total: / rate0 x
+    conv.output_mh100e_q; corrected after the independent check, which found the first version reported the model-unit level C, about
+    2x, under this label), under the package, p50: end-2026 3.3 in every variant; end-2027 4.58 -> 4.60 / 4.58 / 4.60 (series /
+    four_die / both); end-2028 6.38 -> 6.54 / 6.35 / 6.51; end-2030 11.2 (7.0-18.5) -> 12.2 (7.7-19.5) / 11.0 (7.0-18.2) / 12.0
+    (7.6-19.1) (per-draw ratio p50 1.09 (0.80-1.48) / 0.99 / 1.07). With no new controls, end-2030: 14.8 -> 16.6 / 14.6 / 16.3.
+- id: D-PILZ-CHIPGAIN-07
+  title: 'Independent check of the chipgain lane (CHECK.csv, 2 FAIL, 6 CONCERN): the AI wafer-share term added to the series (debate ruling), the per-transistor fit without re-released silicon, TPU v6e at INT8 1836; conv.chipser.near_q 0.066|0.115|0.192, late_q 0.021|0.045|0.087; range rule for a default flip; "too bearish" restated'
+  date: 2026-12-17
+  deviations: [D-PILZ-CHIPGAIN-01, D-PILZ-CHIPGAIN-03]
+  text: >-
+    D-PILZ-CHIPGAIN-07. (1) conv.chip_growth_q is defined as yield + node + design + the share of the logic fleet on AI chips
+    (params/china_conversion.csv; model/china.py simulate), and fleet.logic.ai_use_growth_q is bookkeeping only because that row
+    carries the share's growth (china.fleet_shares). The series left the share out, so it was not like-for-like and biased low. Debate
+    validation/pilz/debates/pilz_1234_2026-12-17/chipgain_aishare.csv (advocate: s0 0.22, g 0.05, ceiling 0.60; skeptic: s0 0.20, g 0.02, ceiling 0.40, late g half).
+    Ruling: s0 PERT 0.10|0.21|0.35 (RAIU-G20 from RVOL-013 / B14_fabs-001.5-g1; B14-005-q1-g1), g PERT 0|0.035|0.09 (RAIU-G20,
+    RAIU-G22, RAIU-G23), ceiling PERT 0.30|0.50|0.80 (RMGR-103, RAIU-G23), after the break g x U(0.5,1) (RAIU-G18); the term is the
+    average growth of min(ceiling, s0 (1+g)^q) before and after a drawn break (2029|2031|2033) to 2035Q4: near 0.012|0.034|0.060,
+    late 0|0.011|0.027 (5/50/95). The saturation is modelled: by 2035 the share is 0.28|0.46|0.65. (2) Same silicon re-released
+    (H200, B300, MI325X) is dropped from the per-transistor fit china_rate.py reads (0.0466 -> 0.0489 a quarter; FIT.csv per_btr and
+    per_btr_all), the rule chip_dataset.py already applies to the area fits. (3) TPU v6e: its FP8 918 is the BF16 rate (no native FP8),
+    so the 8-bit rate is INT8 1836 (CHG-W-150); per package 0.0954 -> 0.0963 a quarter; the China rows do not read it. Result
+    (CHINA_RATE.csv): near 0.083|0.119|0.160, late 0.029|0.047|0.070; rows CHG-J-001-c1 and CHG-J-002-c1 (supersede CHG-J-001/-002,
+    grade D) as PERT 0.066|0.115|0.192 and 0.021|0.045|0.087. (4) Range rule: as a flag variant the rows stand. Flipping series to the
+    default would be a narrowing of conv.chip_growth_q (0.01|0.1|0.2) on grade-D judgement (CONVENTIONS s. 2), so it would take the
+    widen-only union: near 0.01|0.115|0.2; late 0|0.045|0.2 (the old late rate is 0.01-0.2 x conv.growth_late_share 0-1). Proposed: the
+    union, as a default only after the lead's review of this lane; not flipped here. (5) "Too bearish" restated: per unit of fab
+    capacity the evidence puts China's near rate slightly above the old central (0.115 against 0.10) and the late rate above the old
+    late central (0.045 against about 0.033), so Pilz's direction holds, modestly: China's end-2030 stock +7% at the median (ratio
+    0.79-1.45) and the end-2030 delay -0.1 month (-1.7 to +1.0). The reason is not Huawei's design strength: design per wafer is slow
+    (about 0.02 a quarter; Huawei's own fixed-node rate 0.006-0.008); the gain is the AI share of SMIC's wafers and yield. (6) Not
+    done: no verifier pass has been run on the 241 web claims (all 'unverified', all captured).
+- id: D-PILZ-CHIPGAIN-08
+  title: 'The four-die packaging penalty reaches Huawei''s share of domestic output only (new row conv.pkg4.huawei_share 0.5|0.75|0.9), and its loss counts only the two added compute-die attaches (0.005|0.03|0.2)'
+  date: 2026-12-17
+  deviations: [D-PILZ-CHIPGAIN-02, D-PILZ-CHIPGAIN-04]
+  text: >-
+    D-PILZ-CHIPGAIN-08. The independent check found the four-die share ramped to 1 on all of China's domestic chips made while the row
+    text said Huawei's output, and the loss counted about four extra HBM stacks whose doubling (RHBM2-019) comes with the 960 whatever
+    its die count. Now china.pkg_mult / bchina.pkg_mult give 1 - loss x share4(t) x conv.pkg4.huawei_share (kernel unchanged: it reads
+    the multiplier). conv.pkg4.huawei_share PERT 0.5|0.75|0.9 (CHG-J-006: IDC 2025 Huawei 812k of 1.65M domestic units 0.49, Q4-1-042,
+    Q4-1-035; CTS all designers = Huawei + Cambricon x 1.35, D1E-CTS-025; Cambricon about 10% of SMIC N+2, RT17-013). conv.pkg4.loss
+    PERT 0.005|0.03|0.2 (CHG-J-003-c1, supersedes CHG-J-003): two added compute-die attaches at 0.9929 (SemiAnalysis, QS-SEMI-011-l2)
+    to 0.972 (CSIS, RASC-026) per attach, 1.4-5.6%, bound 0.2 with the large side's interposer / first-ramp factor; logged as a second
+    ruling in validation/pilz/debates/pilz_1234_2026-12-17/chipgain_pkg.csv (both sides' own two-die arithmetic, no new debate). start_yr and ramp_q unchanged. Still
+    not proposed as default.
+- id: D-PILZ-CHIPGAIN-09
+  title: 'Note for the merge: pipeline/restructure/ti_reports.py reads configs/toy.yaml by line number (lines 418-470); the lane''s nine added model lines shift that window'
+  date: 2026-12-17
+  deviations: [D-PILZ-CHIPGAIN-05]
+  text: >-
+    D-PILZ-CHIPGAIN-09. The nine lines D-PILZ-CHIPGAIN-01/-02 add to configs/toy.yaml's model block (353-361) shift the window
+    ti_reports.py reads by line number (418-470) by nine lines. The independent check found the output unchanged (the window names no
+    country before or after), so it is not fixed here; the window should be re-anchored (to a key, or +9 lines) at merge.
+- id: D-PILZ-CHIPGAIN-10
+  title: 'Re-check of the chipgain lane (work/checks/chipgain2/CHECK.csv, no FAIL): conv.pkg4.huawei_share from the three SMIC N+2 allocation rows (0.45|0.65|0.75); AI-share ceiling at CTS Table 49''s 2035 level (0.30|0.72|0.90), conv.chipser.near_q 0.065|0.119|0.195, late_q 0.021|0.054|0.09; three open points logged; the range rule for a default flip stated strictly'
+  date: 2026-12-17
+  deviations: [D-PILZ-CHIPGAIN-07, D-PILZ-CHIPGAIN-08]
+  text: >-
+    D-PILZ-CHIPGAIN-10. (1) conv.pkg4.huawei_share's central 0.75 was CTS's Huawei + Cambricon share (D1E-CTS-025) used as Huawei
+    alone. Re-derived from the three sibling rows on SMIC N+2 allocation: Huawei 43% including Kirin and Kunpeng (RT17-012), Cambricon
+    9-11% (RT17-013), T-Head 5-8% (RT17-014): high 0.43 / (0.43 + 0.09 + 0.05) = 0.75 (all of Huawei's wafers on Ascend), central
+    0.29 / (0.29 + 0.10 + 0.065) = 0.64, taken as 0.65 (about a third of Huawei's on Kirin and Kunpeng), low 0.45 (IDC units 0.49,
+    Q4-1-042, widened for other designers): PERT 0.45|0.65|0.75 (draws 0.54|0.64|0.72), CHG-J-006-c1. (2) The AI-share ceiling's
+    central 0.50 was CTS's 2030 level; CTS Table 49 (capture C-be18e22295c9cb4a, RMGR-103's page; the table is rendered from script,
+    so evkit's text locator cannot quote it and the numbers are carried in our judgement row's derivation, read from the decoded
+    payload, as the re-check did) has the allocation track the outside-China share, 45% / 52% / 57% in 2030 and 53% / 72% / 89% in 2035.
+    Ceiling PERT 0.30|0.72|0.90: central and high at the 2035 figures, low widened to the skeptic's 0.30 (CTS's path is a scenario,
+    and phone demand at the same nodes is a sticky floor; RAIU-G23 0.355 by 2031). The term moves to near 0.012|0.037|0.064, late
+    0|0.017|0.034; totals near 0.084|0.122|0.164 (PERT 0.065|0.119|0.195, CHG-J-001-c2), late 0.033|0.054|0.076 (PERT
+    0.021|0.054|0.09, CHG-J-002-c2). (3) Logged, no code change: (a) about 80% of near_q is the AI share, yield and node, growth that
+    raises compute per die and so needs HBM per die in proportion, while conv.chip_growth_tool_share and chip_growth_hbm logic (the
+    share of chip growth that raises the logic chain only) are not tied to that composition: open for integration; (b) the AI share's
+    base is SMIC's advanced capacity while the model's output scales with the whole logic fleet of the AI fabs, so applying the share's
+    growth to all of it is an approximation; the effect is small and its sign unclear; (c) under strict CONVENTIONS s. 2(a) grade-D
+    judgement cannot move a central, so a default flip would keep conv.chip_growth_q's central and range, 0.01|0.1|0.2, for the near
+    rate (D-PILZ-CHIPGAIN-07's 0.01|0.115|0.2 union is withdrawn as the proposal), and the late rate would be drawn as it is today,
+    conv.chip_growth_q x conv.growth_late_share (0|0.33|1) from conv.growth_break_yr on, with conv.chipser.late_q unread: a flip on
+    those terms changes nothing, so the series stays a flag variant (chip_growth_series) and RESULTS.csv describes that variant.
+- id: D-PILZ-WAFER-01
+  title: 'PILZ-5 part A: the backtest of the domestic-output growth logic over 2024-26 against China''s own fabs (design after an advocate-skeptic debate)'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-WAFER-01. Owner: Quinn's PILZ-5 job (lane 5 of the Pilz follow-ups, 17 Dec 2026); lead's ruling via debate (advocate and
+    skeptic agents on one packet; their positions are in validation/pilz/debates/pilz_5_2026-12-17/backtest.csv).
+    Question: does the model's domestic-output growth logic (scanner fleet and imports, then compute per wafer start, then the HBM gate)
+    come in low on 2024-26 history once the TSMC die bank is removed? Code: validation/pilz/wafer/backtest.py (structure extended
+    backwards by baseline_path.py, which reproduces the model's baseline to 1.8e-15 for t >= 0; observations by history_series.py on
+    PW5H-001..014 and the existing rows it names). Rules. (1) Observation series: Huawei + Cambricon on China's own fabs (observed
+    output less chips on TSMC-made dies: CTS's made-abroad shares 85% (2024) and 79% (2025), PW5H-003; 2026 a 50/50 mix of CTS's
+    28% stockpiled-die share, PW5H-005, and the bank's remainder, RASC-023, as 910Cs), with a bank-consistency subset (dies left at 1
+    Jan 2026 within 0.23-1.16M, the union of CTS's 0.58-1.16M, PW5H-004, and RASC-036); Cambricon alone (all SMIC, its filings, no
+    subtraction); Huawei + Cambricon on all fabs (what a backtest without the die-bank removal would read). (2) The three years'
+    TSMC shares rest on one method, so they are drawn on a common factor (correlation 0.7; 1 as a sensitivity). (3) Primary design:
+    the model's 2025 output anchored per draw on observed 2025, ratios model / observed in 2024 and 2026 (2024 is the smallest and
+    noisiest base, so the 2024 anchor is robustness only); the backcast from the model's own 2027Q1 anchor (x a Huawei + Cambricon
+    share U(0.7, 0.9)) is shown but is circular for 2026 (the anchor's evidence is 2026 shipments). (4) HBM gate off before 2027 (the
+    2024-26 Ascends ran on the foreign stockpile, ROUT-006/007), the model's gate grown backwards as a sensitivity; the 2030 effect of
+    any change is read with the gate on (part B). (5) Pairing: model draw k (seeds 1-5 x 2,000) with observation draw k (independent).
+    (6) Verdict rule: 'low on history' if P(ratio < 1) >= 0.9 in 2026 (2025 anchor) on BOTH the bank-consistent China-fab series and
+    Cambricon; a factor is named only for the part of observed per-wafer growth beyond what the capped, evidenced split factors
+    (D-PILZ-WAFER-02) can absorb. Results: D-PILZ-WAFER-01a.
+- id: D-PILZ-WAFER-02
+  title: 'PILZ-5 part B: conv.chip_growth_q''s lumped role split into four evidenced factors behind model.chip_gain_form factors (17 new rows; values after an advocate-skeptic debate)'
+  date: 2026-12-17
+  deviations: []
+  text: >-
+    D-PILZ-WAFER-02. Lead's ruling via debate (positions in validation/pilz/debates/pilz_5_2026-12-17/split.csv).
+    Under model.chip_gain_form factors (default lumped: today's model, bit for bit) compute per wafer start is the product of four
+    index paths, each 1 at 2027Q1, near rate to model.chip_gain_break (2030.0), late rate after, capped: (i) AI wafer starts per unit
+    of the logic capacity index W_L (the AI share of SMIC-class advanced wafers, times the advanced share of the fleet, which the
+    skeptic showed was missing and is folded into (i)'s range); (ii) die yield at a fixed 410 mm2 die on N+2/N+3; (iii) packaging yield
+    of the two-compute-die package; (iv) compute per mm2 of compute-die silicon with the area-yield effect of die size (so dies per
+    package and die area cancel: the product is H100e per wafer start). Mapping: lgain = (i)(ii) on the logic chips (more good dies,
+    each needing an HBM stack), dgain = (iii)(iv) on compute per chip made (a scrapped package wastes its stacks too, so (iii) counts
+    where HBM binds). conv.chip_growth_q, conv.chip_growth_tool_share and (for the chip side) conv.growth_late_share /
+    conv.growth_break_yr are not read under factors. Values (low|central|high a quarter; near / late / history 2024Q1-2027Q1, the
+    last read only by the backtest): (i) -0.025|0.04|0.13 / -0.01|0.015|0.03 / 0|0.059|0.10, cap 2.1|3.33|5.0, drawn comonotone with
+    fleet.logic.ai_use_growth_q (core.tied_rows), so the scenarios' AI subfleet and the baseline's AI share share one quantile;
+    (ii) -0.005|0.025|0.053 / 0|0.010|0.02 / 0.01|0.045|0.091, cap 1.7|1.8|2.0; (iii) -0.002|0.0075|0.016 / 0|0.003|0.006 /
+    -0.004|0.011|0.019, cap 1.18|1.22|1.25; (iv) -0.024|0.023|0.068 / 0|0.0146|0.03 / 0.024|0.041|0.059, its forward central from
+    lane 4's chip dataset (pilz/chipgain: SMIC-node design per mm2 0.020 plus the net N+2 -> N+3 step 0.003), PROVISIONAL until lane
+    4's evidence (CHG-*) is merged and its ids are added. A one-factor copula (stochastic.common.chip_split, rows sample.chip_split.*)
+    couples (ii) and (iii) up and (iv) down (an earlier N+3 raises compute per mm2 and costs yield), so the product's spread is not
+    narrowed by independent draws. Lane 4's four-compute-die packaging penalty (model.pkg_penalty four_die, conv.pkg4.*) is consumed,
+    not duplicated: it multiplies output separately and composes with (iii). Amendments taken from the skeptic: (iv) rebuilt (the
+    placeholder's +12% per mm2 mixed contradictory sources and counted N+3 twice; CTS's per-package roadmap at a fixed 2 x 410 mm2 is not
+    a per-wafer path and is not the high end), (ii) and (iii) lows allow a reset, (i)'s own late phase and cap; from the advocate:
+    centrals kept, (ii)'s cap. Open caveat (both sides): where HBM binds, compute per HBM stack (flat 950 -> 960, at most +33% to the
+    970: ROUT-004/008/011) rather than compute per mm2 is what counts; the factors flag, like the lumped row, applies dgain whichever
+    side binds. Default: proposed as the new default at integration together with lane 4's pkg_penalty, subject to Quinn's go; not
+    flipped here (toy.yaml keeps lumped). Results: D-PILZ-WAFER-02a.
+- id: D-PILZ-WAFER-01a
+  title: 'Results of D-PILZ-WAFER-01: on its rule the model is not systematically low on 2024-26 history; it is low on Huawei''s own-fab output (the move off the TSMC die bank) and in the first ramp year'
+  date: 2026-12-17
+  deviations: [D-PILZ-WAFER-01]
+  text: >-
+    D-PILZ-WAFER-01a. validation/pilz/wafer/BACKTEST.csv and BACKTEST_DECOMP.csv (10,000 draws, seeds 1-5 x 2,000; HBM gate off before
+    2027; ratio model / observed, median (5-95)). Primary design (anchor 2025), 2026: Huawei + Cambricon on China's fabs,
+    bank-consistent draws 0.43 (0.17-1.00), P(ratio < 1) 0.95; all draws 0.61 (0.22-2.37), 0.76; Cambricon 1.06 (0.77-1.52), 0.38;
+    Huawei + Cambricon on all fabs (TSMC dies included) 1.38 (0.83-2.32), 0.15. The rule needs both primary series low, so the verdict
+    is NOT a systematic underestimate. The comonotone TSMC-share sensitivity (correlation 1) gives the same: bank-consistent 0.44
+    (0.18-0.92), P 0.96; Cambricon unchanged. Where the model is low: (a) Huawei's own-fab output, 2025 -> 2026: observed x3.2
+    against capacity x1.33, so x2.4 per wafer (0.24 a quarter) against the lumped row's 0.10 (0.04-0.16); Cambricon on the same SMIC
+    capacity needed x1.39 (0.09 a quarter), inside the row. The excess is Huawei moving its output from the TSMC die bank onto SMIC
+    wafers, i.e. the AI share of SMIC's advanced wafers (factor (i)); that level is already in the 2027Q1 anchor (conv.output_mh100e_q)
+    and the share is bounded. (b) The first ramp year: anchored on 2024, 2025 is 0.48 (0.33-0.66) of observed for Cambricon and 0.53
+    (0.19-1.36) for Huawei + Cambricon on China's fabs (observed growth x4.2-4.6 against the model's x2.2): the model has no early
+    yield / AI-share ramp from a small base. The backcast from the 2027Q1 anchor runs above history (2026 x1.8) for the same reason;
+    it is circular for 2026 and not used for the verdict.
+- id: D-PILZ-WAFER-02a
+  title: 'Results of D-PILZ-WAFER-02: the split rows fit 2024-26 better than the lumped row and leave 2030 output and the NDAA delay about where they were; GAP_WHY with the split'
+  date: 2026-12-17
+  deviations: [D-PILZ-WAFER-02]
+  text: >-
+    D-PILZ-WAFER-02a. Backtest with the split rows (history rates split.<f>.g_hist before 2027Q1): anchor 2025, 2026: bank-consistent
+    China-fab 0.53 (0.21-1.21), Cambricon 1.31 (1.00-1.84); anchor 2024, 2026: 0.33 / 0.78 (lumped 0.22 / 0.51). The pass test, set
+    here after seeing D-PILZ-WAFER-01a's lumped results (so stated as such): no worse than the lumped row on the two primary series and
+    both anchors, by the mean absolute log of the median ratio: 0.57 against 0.77, pass; the split still under-reads Huawei's own-fab
+    2026 and over-reads Cambricon's 2026 (its history sits between them). Forward (validation/pilz/wafer/RESULTS.csv; reference combo
+    ndaa_fy27_final, static China, paired per draw, 10,000 draws): China's installed delay at end-2030 8.4 (3.0-15.6) -> 8.6 (3.1-15.5)
+    months, per-draw difference +0.1 (-1.7 to +1.8); end-2028 1.8 (0.4-5.4) -> 1.7 (0.5-5.4); 2030 domestic output, all chips, 8.3
+    (3.7-18.9) -> 8.0 (3.9-15.7) M H100e (the high tail shrinks: (iv) is bounded by compute per mm2). GAP_WHY with the split
+    (GAP_WHY_PILZ5.csv; CTS 48.0 M H100e, gap x6.0, ln 1.80): compute per wafer start 2028-30 x1.97 against CTS's x7.18 is 0.72 of the
+    log gap, of which (iv) compute per chip x1.18 against x2.71 is 0.46 (CTS counts every per-package roadmap gain per wafer at a
+    constant 40 chips a wafer), (ii) die yield x1.19 against x1.44 0.11, (i) AI share x1.34 against x1.58 0.09, (iii) packaging x1.05
+    against x1.16 0.05; the 2027 level 0.24, capacity 2028-30 0.11, the 2027-28 step -0.09, the HBM gate about 0 on the median (on CTS's
+    chain an HBM limit would be worth x2.6, cts_pack GAP_WHY). Lane 4's four-die penalty is not in these numbers (pilz/chipgain not
+    merged); with it 2030 output is lower still.
+- id: D-PILZ-WAFER-01b
+  title: 'Correction to D-PILZ-WAFER-01a after the independent check: the not-systematic verdict holds on the 2025 anchor only; on the 2024 anchor the rule says low'
+  date: 2026-12-17
+  deviations: [D-PILZ-WAFER-01a]
+  text: >-
+    D-PILZ-WAFER-01b. The independent check (work/checks/CHECK.csv, pilz-5 run 1) reproduced BACKTEST.csv exactly and found that
+    D-PILZ-WAFER-01a's rule depends on the anchor year: anchored on 2025 the bank-consistent China-fab series is low (P(ratio<1) 0.95)
+    and Cambricon is not (0.38), so not systematic; anchored on 2024 both are low (P 0.98, median 0.22; P 0.99, median 0.51), so low.
+    Reading: the model's per-wafer growth (about 0.10 a quarter, lumped and the split's forward rows alike) matches the 2025-26 step
+    and is low on the 2024-25 ramp, which ran at about twice that. Sensitivity (validation/pilz/wafer/SENS_HISTRATE.csv,
+    sens_histrate.py; factors with each forward near rate set to that draw's 2024-26 history rate, caps kept; 10,000 paired draws):
+    2030 domestic output 8.3 -> 13.7 (7.6-23.4) M H100e, per draw +4.9 (-4.1 to +13.7); China's installed delay at end-2030 8.4 ->
+    8.3 (2.9-14.7) months, per draw -0.1 (-2.5 to +1.3). So a model low on history would understate output by up to about x1.6 by
+    2030, against CTS's x6, and would leave the NDAA delay about unchanged. Minor points carried: only 22% of observation draws are
+    bank-consistent (all draws: P(<1) 0.76); the 0.23M lower bound of the bank window cites RASC-036, which may not count toward the
+    range rule (bound 0.58M: P 0.949, no change); the 2027Q1 output anchor contains chips from TSMC-bank dies (pre-existing).
+- id: D-PILZ-WAFER-02b
+  title: 'Correction to D-PILZ-WAFER-02/02a after the independent check: the better backtest fit is of the history rows only; the copula narrows the product'
+  date: 2026-12-17
+  deviations: [D-PILZ-WAFER-02, D-PILZ-WAFER-02a]
+  text: >-
+    D-PILZ-WAFER-02b. (1) D-PILZ-WAFER-02a's pass (mean absolute log error 0.57 against 0.77) uses the backtest-only rows
+    split.<f>.g_hist (product about 0.165 a quarter); the forward rows the model reads (g_near, product about 0.099) run backwards give
+    the lumped row's numbers (anchor 2025: 0.43 / 1.06; anchor 2024: 0.22 / 0.51), so the split does not fit history better than
+    the lumped row, and the step from history to forward per-wafer growth at 2027Q1 (about x1.84 to x1.46 a year) is a judgement not
+    tested by the backtest. (2) D-PILZ-WAFER-02's copula sentence is reversed: coupling (iv) against (ii) and (iii) narrows the
+    product's spread (log s.d. 0.199 against 0.219 independent), so part of the smaller 2030 high tail (p95 18.9 -> 15.7) comes from
+    the copula as well as from bounding (iv). (3) Factor (iv) has no cap row (the other three do). (4) With lane 4's four-die penalty
+    (scratch merge of pilz/chipgain, not for integration; SENS_PKG4_COMBO.csv): penalty alone, delay end-2030 8.4 (diff 0.0) and 2030
+    output 8.06; split rows plus penalty, delay 8.6 (3.1-15.5), diff +0.1 (-1.6 to +1.8), 2030 output 7.66 (3.76-15.17) M H100e.
+- id: D-PILZ-MERGE-ALLCOMPUTE-01
+  title: 'PILZ-MERGE item 2 ruling (advocate / skeptic debate, two rounds, independent judge): the small-cluster value cannot be derived from the evidence, so China''s headline stock counts ALL CHIPS at full value (model.stock_def all, the default); the 2,000-accelerator stock and the penalised stock stay as named sensitivities; the lane''s 0.02|0.5|1.0 row is retired'
+  date: 2026-12-18
+  deviations: [D-PILZ-ALLCOMPUTE-02, D-PILZ-MERGE-ALLCOMPUTE-DEV-01]
+  text: >-
+    D-PILZ-MERGE-ALLCOMPUTE-01. Task: Quinn via BLOB-PILZ-MERGE item 2 (the 0.5 small-cluster value looked arbitrary): do not ship
+    conv.small_cluster_value 0.02|0.5|1.0 (D-PILZ-ALLCOMPUTE-02/-03) as the default; either derive the value from evidence, checked
+    by an independent agent, or make the headline all chips at full value (the US side's and CTS's convention). Record (CSV, columns
+    claim, evidence_ids, reasoning, position; validation/pilz/debates/pilz_merge_2026-12-18/): merge_allcompute_r1_advocate.csv,
+    merge_allcompute_r1_skeptic.csv, merge_allcompute_r2_advocate.csv, merge_allcompute_r2_skeptic.csv, merge_allcompute_ruling.csv,
+    merge_allcompute_derivation_check.csv (not triggered: the ruling is not "derived"); evidence pack allc/evidence_pack.txt; the
+    advocate's Monte Carlo allc/r1_advocate_mc.py and the skeptic's variants allc/r2_skeptic_variants.py (seed 1, 200,000 draws).
+    Round 1: the advocate derived d = A x e + (1 - A) x v_rem, A = min(1, s / (1 - s) x R), s = i + (1 - i)[f_t r rho + (1 - f_t) q],
+    v_rem = (n_run / n_island)^-0.195 x u, at 0.70 (0.58-0.82), from i 0.265-0.286 (PZAC-017), f_t 0.096-0.226 (Q4-2-045, B8-016),
+    r <= 0.17 and rho 0.5-0.8 (PZAC-017, PZAC-012, PZAC-003), e and u 0.83-0.96 (PZAC-011), the exponent from 1.5x at 8 islands
+    (PZAC-002, PZAC-008), n_run 2,048-12,000 and n_island 128-1,024 (Q4-2-050 ladder; Q4-2-001, Q4-2-039, Q4-2-027), with q (the
+    small-cluster share of the other R&D, about 2/3 of a lab's compute) set to 0 for lack of evidence; the skeptic argued every
+    material input is unevidenced on China's basis. Round 2: the advocate conceded (q = 0 is a hand setting; reassignment A, island
+    pretraining at frontier scale, island size and e have no evidence on the right basis) and moved to all chips; the skeptic
+    conceded the derivation's floor (d well above 0, the 0.02|0.5|1.0 row is dead) but not a central. Judge (independent, spot-checked
+    the quotes and re-ran both Monte Carlos): ALL_CHIPS. Only i, f_t, r, rho, the exponent and R are read off evidence or the model,
+    and apart from R they barely move d; q (d p50 0.70 at q = 0 to 0.89 at q = 1), reassignment (A = 0 gives 0.54), island
+    pretraining (v_rem = 0 gives 0.37) and e (0.52-0.74 over 0.5-1.0) are material and unevidenced. Idleness stays out of d (PZAC-014
+    belongs in compute in use). Ruling, implemented on branch pilz/m-allc: (1) configs/toy.yaml model.stock_def all is the default (the
+    pin updated in the same commit; deviation D-PILZ-MERGE-ALLCOMPUTE-DEV-01); the headline label is "China AI-chip stock, all chips,
+    H100-equivalents, installed (incl. compute rented abroad)". (2) Named sensitivity stock_fu_t2k {stock_def: fu, fu_threshold: T2k}:
+    the frontier-usable stock (clusters >= 2,000 accelerators at frontier-class owners), the old published basis, which reproduces
+    the old default bit for bit; fu_1k / fu_10k now name stock_def fu explicitly (unchanged in effect). (3) Named conditional
+    sensitivities stock_pen_s1 / _s2 / _s3 (stock_def fu_pen, new key model.small_cluster_d s1 | s2 | s3; china.small_cluster_d), d
+    computed per draw from the judge's formula with R = FU / (all - FU) of the draw's starting stock: s1 "inference-only offload, no
+    island pretraining" (q = 0, v_rem = 0), s2 "plus island pretraining at the DiLoCo penalty" (q = 0), s3 "experiments offloadable
+    too" (q = conv.scv.q_other 0|0.5|1, no evidence); none is central, s2 is not a lower bound. New rows (derivations.csv):
+    conv.scv.infer_share (PZAC-017), conv.scv.final_run_share (B8-016, Q4-2-045), conv.scv.util (PZAC-011), conv.scv.n_run (Q4-2-001,
+    Q4-2-050), conv.scv.n_island (Q4-2-039, Q4-2-027, the threshold), conv.scv.q_other (scenario definition). The debate's rollout term
+    f_t x r x rho (at most 0.005 of s) is left out. (4) conv.small_cluster_value 0.02|0.5|1.0 stays in params only so that
+    stock_def fu_pen with small_cluster_d row (the key's default) reproduces D-PILZ-ALLCOMPUTE-02a; it is retired, not a reported
+    sensitivity. (5) US mirror (built on pilz/m-mirror, not here): the headline needs no new US input (the US side already counts all
+    chips installed in the US); under stock_fu_t2k the US side must take the evidence-based US share in clusters >= 2,000 accelerators
+    at frontier-class owners; under stock_pen_s1..s3 the US side must take the same d formula and scenario rows per draw, with
+    R_US = share_US / (1 - share_US) from that share (china.small_cluster_R / small_cluster_d are importable); no cross-country ratio
+    may pair unlike definitions. Results and the one-definition table: D-PILZ-MERGE-ALLCOMPUTE-01a,
+    validation/pilz/merge_allc/STOCK_DEFINITIONS.csv.
+- id: D-PILZ-MERGE-ALLCOMPUTE-01a
+  title: 'PILZ-MERGE item 10: one China stock definition (all chips, the headline) and every other definition as a named sensitivity, on 10,000 paired draws; the lanes'' 3.3 / 3.4 / 4.7 / 6.7M end-2026 figures mapped'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-ALLCOMPUTE-DEV-01]
+  text: >-
+    D-PILZ-MERGE-ALLCOMPUTE-01a. validation/pilz/merge_allc/STOCK_DEFINITIONS.csv (built by src/build_stock_definitions.py from
+    src/stock_definitions.py's STOCK_LEVELS_raw.csv; seeds 1-5 x 2,000 = 10,000 draws, paired across definitions, at commit a6c60af4;
+    the article's code path, ndaa_fy27_final static China and its no-new-controls baseline; M H100e, median (5th-95th)). HEADLINE:
+    "China AI-chip stock, all chips, H100-equivalents, installed" (stock_def all, with compute rented abroad), no new controls:
+    end-2026 6.12 (2.89-11.88), end-2027 8.75 (5.35-14.43), end-2030 28.24 (17.69-46.63); with the package end-2030 21.17
+    (13.34-34.84). NAMED SENSITIVITIES (no new controls, end-2026 / end-2027 / end-2030; per-draw ratio to the headline at end-2030):
+    stock_fu_t2k (clusters of 2,000+, the old basis) 3.35 (1.78-5.91) / 4.63 / 14.83 (9.19-24.86), ratio 0.53 (0.45-0.61); fu_1k 3.76 / 5.26
+    / 16.94 (ratio 0.61); fu_10k 2.52 / 3.35 / 10.77 (ratio 0.38); stock_pen_s1 4.64 / 6.64 / 21.40 (d 0.47, 0.35-0.78; ratio 0.75); stock_pen_s2 5.41 / 7.73 /
+    24.98 (d 0.76, 0.66-0.87; ratio 0.89); stock_pen_s3 5.76 / 8.23 / 26.57 (d 0.88, 0.76-0.95; ratio 0.94); stock_in_china (no compute
+    rented abroad) 4.56 / 7.22 / 25.31. The scenarios' d is per draw with the draw's own R, so it differs from the judge's scalar-R
+    Monte Carlo (S1 0.37 there). THE LANES' NUMBERS: 3.3M (smuggling lane; the published export's china_installed_total) and 3.4M
+    (allcompute lane's 'old' column, median 3.346, printed 3.4: a rounding slip) are both stock_fu_t2k at end-2026, no new controls;
+    4.7M is the allcompute lane's fu_pen with the retired row 0.02|0.5|1.0 (4.71, reproduced here as pen_lane_retired); 6.7M is not a
+    definition: the chipgain lane's run['C'] in model units (quarters of t=0 output x rate0), never converted to M H100e (its
+    checker's CHECK.csv item 5b: seed 1, 6.73 model units = 3.33M H100e). The values at this commit equal the lane's at e4dd0211 on
+    the same draws (fu 3.346, fu_pen 4.707, all 6.119 at end-2026): the other lanes merged as flags only. They move again when the
+    smuggling default (item 1) and the H200 / remote-access re-derivations (items 8, 9) are integrated; the table is rebuilt by
+    re-running the two scripts. Every published number and figure must use the headline and say so in its caption or axis label
+    (the label above); the thirteen figure scripts with a hard-coded "frontier-usable" label (D-PILZ-ALLCOMPUTE-03 item 2) are the
+    integration's to relabel. US mirror (pilz/m-mirror): each sensitivity compared with the US must use the US on the same
+    definition (D-PILZ-MERGE-ALLCOMPUTE-01 item 5).
+- id: D-PILZ-MERGE-ALLCOMPUTE-01b
+  title: 'The independent check of pilz/m-allc (a6c60af4, a5368dbc): four FU-default tests updated, the screens'' unread label, the replication state order, the brief''s stock sentence, the scenario rows'' disclosures; open items listed'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-ALLCOMPUTE-DEV-01]
+  text: >-
+    D-PILZ-MERGE-ALLCOMPUTE-01b. (checker's CHECK.csv, working notes not shipped; one FAIL, 19 CONCERNs; the
+    ruling, the pin, the formula, every reader of d and STOCK_DEFINITIONS.csv against its raw levels PASS). Fixed: (1) tests written
+    on the frontier-usable default now run in the variant stock_fu_t2k (test_phase7_q4q6, test_fx13, test_phase8_stb,
+    test_demand_response, test_screens_ms), so their FU-specific checks test FU again rather than all chips against itself;
+    test_grid_export_series expects the manifest's stock_def all. (2) core.unread_rows labels the conv.scv rows in the
+    "model.<key>: <value>" form the screens parse (the variance screens crashed on the new default); a test runs the screens on it.
+    (3) pipeline.runs.replicate applies the frontier-usable state of a pre-merge snapshot before the variants, so a stock variant
+    named with it still applies. (4) The decision brief's sentence on FU shares is written only under stock_def fu / fu_pen; under all
+    it says compute rented abroad counts and the bill does not cut it. (5) Comments and grid manifest text no longer call fu the
+    default. (6) conv.scv.infer_share capped at grade C (one US lab's spending share, relayed). Disclosures (not changed): the debate's
+    rollout term left out of s is on average about 0.006 of s and at most about 0.023 (not "at most 0.005" as -01 says); R is the
+    starting stock's FU / (all - FU), held over the horizon; the scenario rows draw PERT on n_run 2048|5017|12288 and n_island
+    128|512|2000, where the debate's Monte Carlo drew log-uniform 2,048-12,000 and 128-1,024 (n_island's top 2,000 is the threshold's
+    definition, not evidence; n_run's top 12,288 is Q4-2-050's ladder, whose primary is MegaScale, Q4-2-010); together with the per-draw
+    R these explain why S1's d is 0.47 (0.35-0.78) here against the judge's 0.37. OPEN for integration: (a) under the new default the
+    grid reports no frontier-usable delay beside the headline (phase2.stock_all_names is empty under all); the FU basis is reported
+    through the named variant stock_fu_t2k (levels and delay) until a "beside" series for fu is built; (b) model.small_cluster_d
+    defaults to row, so stock_def fu_pen alone reads the retired 0.02|0.5|1.0 (kept so the lane's results reproduce; report only the
+    named s1..s3 variants); (c) the model card, phase 7 / 8 / 8b status reports, the prior-predictive check on conv.fu.use_share,
+    reconcile.py text and the thirteen figure scripts still describe the frontier-usable headline; (d) the attribution chains (chain8_*,
+    chain8b_*) and pins outside pipeline.runs.replicate do not pin stock_def, so their historical states now run on all chips;
+    (e) tests/test_model.py::test_phase7_chain_starts_from_the_canonical_run and tests/test_pins.py's added-rows test fail already at
+    1b26f3c4 (the chipgain / wafer rows); the conv.scv rows are added to test_pins' list here.
+- id: D-PILZ-MERGE-MIRROR-01
+  title: 'The US / West stock mirrors China''s stock definition in every China-vs-US comparison (model.us_stock_mirror, default on)'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-MIRROR-DEV-01]
+  text: >-
+    D-PILZ-MERGE-MIRROR-01. (BLOB-PILZ-MERGE item 7; Quinn, 17 Dec 2026: the US side should mirror the China stock definition). Why the US counted all chips: the US / West core (model/west_core.py, D-RS-C2-01..) is a supply stock: world shipments of
+    US-designed accelerators from CTS's TrendForce-based sales rows (west_core.sales.<y>, from 2022Q4, HIST_START line 74) lagged
+    (levels, line 275: world = _lagged(S + CN, L) x h100e_per_b300e), times the region's end-location share (line 294: supply = world x
+    _share, west_core.us_share x us_flow_ratio), every chip shipped installed (line 321: inflow = supply) and retired at west.hw_life_q
+    (line 325: installed = the cohorts in service). Power (GW, west_core.gw0.us) bounds only what runs, not what is counted. No row
+    carries cluster size, and model.stock_def / fu_threshold are read only by China (model/china.py, configs/toy.yaml model.stock_def),
+    so the 2,000-accelerator threshold was never applied to the US: grid.build exports the core's us_installed (grid/build.py
+    export_arrays, us_<line>_baseline from W["core|base|us_installed"]; us_installed_end2026_baseline from cts|us|installed_end2026),
+    and the article's multiple and years behind divide that by China's frontier-usable stock (validation/restructure/artfig/src/
+    grid_figs.py a15; grid_levels.py levels). Change: model.us_stock_mirror on (default; off = variant us_mirror_off, the rule before,
+    bit for bit) makes every China-vs-US comparison read the US (and West) all-chips stock x west_core.mirror_factor per draw: 1 under
+    stock_def all; s = west_core.us_fu_share.T2k.<y> (D-PILZ-MERGE-MIRROR-02) under fu; s + d (1 - s) under fu_pen, d the same draw of
+    conv.small_cluster_value that China's penalised stock reads (any d in [0, 1], incl. 0 and 1). A threshold with no US rows (T1k,
+    T10k) raises. Where: grid.build export us|west_installed_mirror_{baseline,shocked,end2026_baseline} (mirror_of / export_arrays), the
+    GRID's relative h100e cells (China / West ratio and gap: the West side mirrored), artgrid.us_key (A15 multiple and years behind,
+    A1 US levels read the mirrored twin when the export has it). Unchanged: the core's own lines (West levels, power, the West's
+    months), relative months and compute_pct (the factor is flat over end-2026..end-2030 on every draw, D-PILZ-MERGE-MIRROR-02, and
+    the same at baseline and shocked, so it cancels), the CTS comparison (its China side is all chips: factor 1). The West carries the
+    US rows (allies are 12-14% of West H100e in Epoch's clusters data, PZMR-004; a lower allied share would lower the West factor by
+    about 0.02, inside the range). Tests: tests/test_pilz_mirror.py.
+- id: D-PILZ-MERGE-MIRROR-02
+  title: 'The US large-cluster share (west_core.us_fu_share.T2k.2024..2030) from evidence, replacing the assumed 0.5-0.9'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-MIRROR-DEV-01]
+  text: >-
+    D-PILZ-MERGE-MIRROR-02. Evidence PZMR-001..030 (collection PILZ-MR; evidence/provenance/pilz/mirror/; captures
+    $MATCH_COMMS_DIR/inbox/captures_2026-12-18_pilz_merge/mirror/ with MANIFEST.csv; quotes checked against the captured text by
+    mk_claims_mirror.py). Quantity: the share of the US installed H100e at year-end in clusters of >= 2,000 accelerators owned or rented by
+    organisations that train or serve frontier-class models (China's FU definition at T2k, configs/toy.yaml model.stock_def). Three
+    readings: (a) a floor: US H100e in Epoch's AI data-centres hub (every tracked site >= 11,470 H100e) over US installed, 0.29 (end-2024),
+    0.44 (2025), 0.43 (2026; denominator the grid's own US median, so partly circular), horizon-truncated after 2027 (PZMR-008, -009,
+    -030); (b) the disclosure route: named large owners' share of non-China compute (Epoch chip owners, 0.786 end-2024, 0.824 end-2025,
+    PZMR-017) x 0.8|0.9|0.97 of their chips in >= 2k clusters + the rest x 0.15|0.3|0.5 (judged from Meta, Microsoft, AWS, CoreWeave and
+    Nvidia disclosures PZMR-021..028), 0.66|0.77|0.87 (2024), 0.69|0.80|0.89 (2025) (PZMR-029); (c) an upper reference: the
+    within-dataset share of Epoch's GPU clusters data, 0.979 / 0.984 (PZMR-003). Coverage caveat: that dataset covers an estimated
+    10-20% of aggregate GPU-cluster performance (PZMR-001) and over-samples large clusters, so (c) is used only as an upper reference, never
+    as the estimate, and the floor (a) uses the data-centres hub (45% coverage at Dec 2026, 22% in Q1 2024, PZMR-006/007) only as a floor.
+    Rows (bounding, pipeline.derivations.methods:covers_evidence): 2024 0.29|0.77|0.9; 2025 0.44|0.8|0.9; 2026-2030 0.4|0.8|0.95 (one
+    range: no owner data after 2025Q4; the low below the 2026 floor's median as its denominator is the model's own; the high below (c)).
+    One quantile per draw for every year (core.tied_rows), PERT, so the drawn share 2026-30 is 0.59|0.76|0.90 (p05|p50|p95), flat in
+    time per draw. Grade D (judged factors; one independent source family, Epoch). Range rule: a new row (the 0.5|0.75|0.9 of
+    validation/pilz/allcompute was an unsourced assumption, not a row); the central rests on one B family plus judgement, so it is
+    not narrowed further. Caveat (open): Epoch counts sites, not fabrics; a site can hold several sub-2k clusters (PZMR-010/011), which
+    the low end covers. Not captured: x.ai/colossus (403); Oracle, Nebius, Lambda, Stargate, Google TPU, Nvidia 10-K not tried.
+- id: D-PILZ-MERGE-MIRROR-03
+  title: 'Results of D-PILZ-MERGE-MIRROR-01/-02: the published multiples and years behind on like definitions; UNLIKE_PUBLISHED.csv'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-MIRROR-DEV-01]
+  text: >-
+    D-PILZ-MERGE-MIRROR-03. validation/pilz/merge_mirror (mirror.py; ndaa_fy27_final, static China, 10,000 draws seeds 1-5 x 2,000, US
+    from grid-20261209-bb59b233's export on the same draws; 5th-95th per draw, changes paired per draw). The unmirrored arm reproduces
+    the published numbers exactly (multiple end-2030 34.37 / 45.54 on the baseline US, 45.19 on the package + truce-collapse US; years
+    behind 4.94 / 5.22). Threshold China against the threshold-mirrored US (stock_def fu): US / China at end-2030 25.9x (12.4-53.0)
+    with no new controls (was 34.4x) and 34.2x (16.7-69.5) under the package (was 45.5x; per draw -10.3, -25.8 to -3.4); years behind
+    at end-2030 4.7 (4.0-5.3) and 4.9 (4.3-5.6) (were 4.9 and 5.2; per draw -0.27, -0.55 to -0.10, the same at every date since the
+    factor is flat); the years the package adds, 0.27 (0.09-0.53), unchanged (the factor cancels); US installed at end-2030 on China's
+    definition 385M H100e (225-651) against 513M. Under the other China definitions, mirrored: penalised (fu_pen) 27.6x (13.8-55.2)
+    and 4.7 years; all chips 24.1x (12.1-47.1) and 4.6 years under the package. Like for like, the three definitions give US leads
+    within 0.35 years of each other at end-2030. UNLIKE_PUBLISHED.csv: 302 published rows (article pack 2026-12-09, CTS pack 2026-12-09,
+    public repo v1.0.0, the draft build), each with its mirrored value; unchanged by construction: the CTS comparison (China all chips),
+    every delay comparison (China minus West months, the West's own delay, relative compute_pct), the AI OVERWATCH cap; the GRID's
+    relative h100e cells change by 1/s per draw and are recomputed by the rebuilt grid. Independent check
+    (work/checks/mirror/CHECK.csv): no FAIL, 10 CONCERNs, of which fixed: the export manifest's mirror note is written only under the
+    flag (the export is byte-identical with it off); unread_rows marks the rows unread at T1k / T10k (mirror_factor refuses those
+    thresholds: no US rows; the robustness variants fu_1k / fu_10k need us_mirror_off beside them); proposal.csv records the adopted
+    rows. Open: (1) the added_q (flow) and in_use lines of the GRID's relative cells carry the stock share, an approximation (new
+    cohorts are likely more concentrated in large clusters, so the flow share is if anything higher); (2) the share is drawn apart from
+    the US total, so in 1.9% of draws the mirrored end-2026 US falls below the 16.78M H100e Epoch tracks at large US sites (a hard
+    floor); (3) captions that call the US / West "frontier-usable" (A13, A15) were wrong before this change and need the definition
+    label; (4) the 2024-2025 rows feed no output (every caller reads end-2026 on); (5) Epoch counts sites, not fabrics.
+- id: D-PILZ-MERGE-H200-01
+  title: 'H200s in Hong Kong (PILZ-MERGE item 8): what "approved and warehoused" means; the licensed / billed / delivered / in-HK reconciliation from captured evidence (PMH200-*); registered before the rows change'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-H200-01. Owner: Quinn's PILZ-MERGE addendum 2, item 8 (CTS: about 600,000 US-approved H200 warehoused in Hong Kong;
+    the model held about 85k shipped-not-arrived, NVIDIA's USD 2.4bn of Aug-Oct 2026). Evidence: collection PMH200 (59 rows,
+    evidence/provenance/pilz/merge_h200/claims_pmh200.csv; captures under $MATCH_COMMS_DIR/inbox/captures_2026-12-18_pilz_merge/h200/
+    {press,filings,cfr}/MANIFEST.csv, evkit where reachable; reuters.com, ft.com and bloomberg.com originals refused by robots or
+    paywall, their syndicated copies captured, the originals listed uncapturable). Reconciliation (validation/pilz/merge_h200/
+    H200_RECON.csv): requested 3,444,160 and licensed (approved by BIS) 879,868 H200 + MI325X as of 11 May 2026 (PMH200-P06, P01,
+    HFAC's ECRA disclosure, A); the US cap is 50% of US shipments (P09, A); Beijing's approvals to buy: over 400,000 in January,
+    conditional (P15, C), expected under 200,000 in total (F2-003, C), in practice a customs bar and 'special circumstances' NDRC
+    sign-offs (P11, P12, P24); billed (sold) to China about 0.12M (0.075-0.165M) to Oct 2026 (PMH200-D01, from NVIDIA's filings and
+    calls, A/B, with an assumed USD 20-32k a chip; Lutnick's sworn 'about 127,000' sold under the licence, P38, B, inside); delivered
+    into use about 0.03M (0.02-0.05M; D02, C); billed but held in HK about 0.09M (D03: this is the model's '85k shipped-not-arrived',
+    the Q3 billing); in HK about 0.5M (FT, Aug) to 0.6M (Reuters, Nov), both one anonymous-source report each (C), owner not stated
+    (FT: 'their H200 stock'); so about 0.41M (0.255-0.575M; D04, D) of the HK stock is licensed but NOT billed to a Chinese buyer.
+    NVIDIA stopped shipping H200s into China in November 2026 and is not seeking licences for a successor (F03, F13, A). The HK stock
+    is not in HK's recorded imports of HS 8471.50/.80 (C01: USD 12.95bn in Jan-Oct 2026, below 2025's 20.45bn; transhipment or other
+    codes). So 'approved and warehoused' = US-licensed, physically in HK (outside China's customs border), mostly unbilled, awaiting
+    Beijing's import approval and, for the unbilled part, NVIDIA's willingness to ship; not delivered into China. The model's
+    end-2026 stock (Q4's composition, about 30k licensed H200; levels.stock0_share.licensed, output-only) counts none of the HK stock
+    and is not changed here.
+- id: D-PILZ-MERGE-H200-02
+  title: 'model.licensed_hk_stock (off | land): the admitted part of the HK H200 stock lands over 2027 in every run (baseline too), netted against the scheduled licensed flow, before the cap; default off (bit for bit)'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-H200-02. A flag read by china.simulate and bchina (china.licensed_hk_stock, china.hk_stock_q; CHINA_ONLY in
+    model/sides.py). off: the rule before, and a config without the key (bit for bit; tests/test_pilz_merge_h200.py). land: in every
+    run, the no-new-controls baseline included (the stock is already exported and licensed, part of the world with no new controls,
+    unlike the scenario-only release states of D-RS-FILL237-01 / D-RS-FILL238-02), h200.hk_stock_m x h200.hk_admit_2027 x
+    conv.h100e_per_h200 M H100e lands evenly over 2027Q1-Q4 (china.HK_STOCK_LAND_Q = 4, the row's own year) on the licensed stream as
+    max(scheduled flow, stock flow) (D-RS-FILL237-01d's netting: the trickle the ration state already carries is the same inventory),
+    before the cap nonfab.licensed.cap; the CHIPS lever's licensed reach then acts on it as on every licensed chip. In the two
+    release states (match_ndaa10323_fold_h200, ndaa_fy27_final_h200: licensed_stock h200.hk_stock_m) the release becomes the rest of
+    the stock, h200.hk_stock_m x (1 - h200.hk_admit_2027), added to the admitted part where both land (disjoint chips), so no chip is
+    counted twice. The rows are in params_resp/ (as fill237's), so the flag needs the grid's table (params + params_resp); a config
+    on params/ alone fails loudly. The default is not flipped here: the lead decides (D-PILZ-MERGE-H200-05).
+- id: D-PILZ-MERGE-H200-03
+  title: 'New row h200.hk_admit_2027 (0.02 | 0.15 | 1, judgement, grade D): the share of the HK H200 stock in use in China during 2027 under Beijing''s gates'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-H200-03. Derivation PMH200-D05: the billed part held in HK (0.09M) enters at 0.6 (owned by its buyers, tariff paid;
+    about 10,000 a firm let through in 2026; firms pointed to HK data centres) and the unbilled part (0.41M) at 0.05 (needs NVIDIA to
+    resume shipping, which its 10-Q says it will not, and an NDRC sign-off; the Doral readout's chip 'cooperation' against 'no
+    change' to US policy): (0.09 x 0.6 + 0.41 x 0.05) / 0.5 = 0.15, about 75,000 H200 in 2027. Low 0.02 (one more 10,000-chip
+    tranche). High 1 (CTS's no-new-controls case: all of the HK stock in use in 2027, 240k B300e), kept so the range holds CTS's
+    reading. No primary or two independent A/B sources set it: a new row's judgement central with a full 5-95 range drawn per draw
+    (PERT), grade D. CTS's 600k-in-2027 against our central 75k is the gap to report.
+- id: D-PILZ-MERGE-H200-04
+  title: 'Licensed-stock rows re-derived with PMH200: h200.hk_stock_m and nonfab.licensed.cap re-based, values kept; nonfab.licensed.share_ration widened at the low end 0.002 -> 0 (NVIDIA no longer ships licensed Hopper to China)'
+  date: 2026-12-18
+  deviations: [D-HC-41, D-RS-FILL237-01c]
+  text: >-
+    D-PILZ-MERGE-H200-04. Through derivations.csv and generate --write. (1) h200.hk_stock_m 0.4 | 0.5 | 0.7 M kept: FT's about
+    500,000 (Aug, PMH200-P23, C) and Reuters' about 600,000 (Nov, F2-001, C) are the first captured quotes placing the stock in Hong
+    Kong (D-RS-FILL237-01d had none); both grade C, one anonymous-sourced report each, so the central cannot move to 0.6 (range rule)
+    and both lie inside; the licensed total 879,868 H200 + MI325X (P01, A) less about 0.12M sold bounds the stock above the high;
+    label now 'the US-licensed H200 stock held in Hong Kong'. (2) nonfab.licensed.cap 0.4 | 0.85 | 1 M H100e kept: re-based on the
+    BIS licence total (P01, A: 879,868 approved H200 + MI325X; 3,444,160 requested) and the 50% rule (P09, A); less the 0.12M sold
+    before 2027 (D01) about 0.76M chips remain licensed (0.76-1.0M H100e at 1.0 per H200 and about 1.3 per MI325X), inside the range.
+    (3) nonfab.licensed.share_ration low 0.002 -> 0: NVIDIA's 10-Q (PMH200-F03, A) and call (F13) say it no longer ships licensed
+    Hopper to China, its outlook has none (S0-P-001) and it seeks no successor licence; a zero quarter of the licensed total is now on
+    record from Nov 2026 (the condition RTIDY's verifier named for revisiting the low). Widening needs no grade (range rule); central
+    0.03 and high 0.15 kept. This moves the default draw of one row (deviation from D-HC-41's 0.002 low); the PERT mean moves by about
+    0.0003x a quarter (about 100 H100e a quarter), negligible. nonfab.licensed.fill_prob is left as is (a probability of Beijing's
+    gate opening that NVIDIA's stance now also conditions; open, see D-PILZ-MERGE-H200-05).
+- id: D-PILZ-MERGE-H200-04a
+  title: 'Correction to D-PILZ-MERGE-H200-04 (3): nonfab.licensed.share_ration is NOT widened; left open'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-H200-04]
+  text: >-
+    D-PILZ-MERGE-H200-04a. Item (3) of D-PILZ-MERGE-H200-04 is withdrawn before any commit: widening the low 0.002 -> 0 moves a row
+    that the pre_0a0b reproduction pin (tests/test_pins.py) holds at its old values, for a PERT-mean change of about 100 H100e a
+    quarter. The evidence (PMH200-F03, F13: NVIDIA no longer ships licensed Hopper to China) is recorded for the lead; the row and
+    nonfab.licensed.fill_prob are open items (whether the ration and fill flows after 2027 should fall toward zero now that NVIDIA has
+    stopped). Items (1), (2) stand.
+- id: D-PILZ-MERGE-H200-01a
+  title: 'Corrections after the independent check (CHECK.csv: 16 PASS, 6 CONCERN, 0 FAIL): the 0.41M is a gap, not an established HK stock; PMH200-D04-c1 high 0.675; the admitted central quoted as mode and drawn median; CTS presented as a disagreement'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-H200-01, D-PILZ-MERGE-H200-03]
+  text: >-
+    D-PILZ-MERGE-H200-01a. An independent checker (scratch CHECK.csv) re-ran the off path at 1b26f3c4 and cf449ff9 (all outputs
+    identical), reproduced RESULTS.csv on 300 draws and recomputed D01-D05. Corrections. (1) D-PILZ-MERGE-H200-01's 'about 0.41M of the HK
+    stock is licensed but NOT billed' is restated: about 0.41M (0.255-0.675M) is the GAP between the reported HK stock and what NVIDIA
+    billed to Chinese buyers but did not deliver. Robust: NVIDIA billed at most about 0.165M H200 to China whatever the price per chip
+    (billing 0.5M would need about USD 6.6k a chip). Not established: that the gap sits in HK as licensed, unbilled chips; Reuters
+    (F2-001) does not say the chips are US-licensed ('approved by the US and warehoused' is CTS's wording), FT says the buyers'
+    stock, and chips billed to intermediaries headquartered outside China would not show as China revenue. (2) PMH200-D04's high used
+    Reuters' 0.6 instead of h200.hk_stock_m's 0.7: PMH200-D04-c1 (supersedes it) has 0.675; the two derivations read the -c1 row;
+    values unchanged. (3) h200.hk_admit_2027's 0.15 is the PERT mode (about 75,000 H200); the drawn median share is about 0.24 and the
+    drawn median admitted stock about 0.12M H200 (5th-95th 0.03-0.30M; RESULTS.csv h200_admitted_2027_m): both are quoted. (4) CTS's
+    'all about 600k in use in 2027' is its central no-new-controls estimate, and its licence-revoked case still has 200k (0.33-0.4 of
+    the stock); admit 1 is the PERT endpoint with near-zero weight, so CTS is a disagreement with our judgement (driven by NVIDIA's
+    stop and the billing gap), not 'our high end'. Known limits of the flag: the landing window is the grid's first four quarters
+    (2027Q1-Q4 under toy.yaml's horizon), it acts only under model.nonfab components, and the release-state guard matches the row
+    name h200.hk_stock_m. Open: provenance column says 'independent' on all PMH200 rows (NVIDIA rows are vendor, HFAC/BIS/Senate
+    rows official); the relay rows P39/P40 are marked only in notes; not used twice by any derivation.
+- id: D-PILZ-MERGE-H200-05
+  title: 'model.licensed_hk_stock land becomes the default (lead decision, BLOB-PILZ-MERGE item 8); the three rows it reads move from params_resp/ to params/ so every run path reads them'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-H200-DEV-05]
+  text: >-
+    D-PILZ-MERGE-H200-05. (merge lane; the default call D-PILZ-MERGE-H200-02 reserved for the lead). The lead decided to flip, on the
+    h200 worker's recommendation: the Hong Kong H200 stock is real, already exported and licensed, and part of the world with no new
+    controls, so the no-new-controls baseline should carry its admitted part (D-PILZ-MERGE-H200-01..04, evidence PMH200-*). Change:
+    configs/toy.yaml model.licensed_hk_stock: land (pin re-taken in the same commit); variant licensed_hk_stock_off = the rule before (a
+    config without the key also reads off, so every old run's config is unchanged). Run paths: china.hk_stock_q needs
+    h200.hk_stock_m, h200.hk_admit_2027 and conv.h100e_per_h200, which were in params_resp/ (read only by grid.build, whose
+    PARAM_DIRS add params_resp/); every other path (model runs on cfg params_dir, batch, replicate, decision brief, validation
+    scripts) reads params/ only and would fail loudly under land. Rather than change 280 callers, the two whole files move with git mv
+    (params_resp/fill237.csv -> params/fill237.csv: conv.h100e_per_h200, h200.hk_stock_m; params_resp/pilz_h200.csv ->
+    params/pilz_h200.csv: h200.hk_admit_2027) and their three parameter_rows.csv entries name the new file (the precedent is
+    D-RS-FADE-07a's fade_reach.csv move). Values, ranges and derivations are unchanged; generate --write reproduces all 7575
+    derivations; params files are byte-identical at their new paths; parameter_grades.csv re-sorts by (file, row); the parameter-table
+    version moves (the path is hashed): db135e2233b9. Draws: streams are keyed by row name, so adding rows to the default table moves no
+    other row's draw (grid.build already sampled them). Tests: test_pilz_merge_h200 now asserts land is the default, off without the key,
+    and that the rows are in the params/-only table; the release-state tests made before the landing (test_fill238, test_fill237_h200,
+    test_fill237_invariance) run in their own state, licensed_hk_stock off (D-PILZ-MERGE-INTEG-02); test_pins lists the moved rows as
+    added (as it lists fade_reach's). Effect (h200 worker, ndaa_fy27_final, 10,000 draws, under the then-default fu stock): end-2027 China
+    stock +0.035M H100e (0 to +0.19), end-2030 delay +0.0 months (0.0 to 0.3); under the all-chips headline about 15% larger, re-measured
+    by the rebuilt grid.
+- id: D-PILZ-MERGE-INTEG-01
+  title: 'Mirror under the penalised scenarios: the US d is the allcompute scenario formula on the same draws with the US''s own R = s / (1 - s); conv.small_cluster_value only under small_cluster_d row'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-MIRROR-DEV-01, D-PILZ-MERGE-ALLCOMPUTE-DEV-01]
+  text: >-
+    D-PILZ-MERGE-INTEG-01. (merge lane; reconciles D-PILZ-MERGE-ALLCOMPUTE-01 with D-PILZ-MERGE-MIRROR-01). The mirror lane's
+    west_core.mirror_factor counted the US under stock_def fu_pen as s + d (1 - s) with d China's conv.small_cluster_value, the row the
+    allcompute ruling retired (only stock_def fu_pen with small_cluster_d row still reads it; it is not reported). The reported penalised
+    variants stock_pen_s1..s3 compute China's d per draw by china.small_cluster_d, d = A e + (1 - A) v_rem, A = min(1, s_lab / (1 - s_lab)
+    x R), where R = FU / (all - FU) of China's starting stock is the only country-specific input: the lab compute split (i, f_t, q), the
+    utilisation e and the island penalty v_rem describe how a frontier lab can use chips outside large clusters, not where the chips
+    are. So the US d is the same formula on the SAME draws of the scenario's conv.scv rows, with the US's own R_US = s / (1 - s), s the US
+    large-cluster share west_core.us_fu_share.T2k at end-2026 (the starting stock, as China's R is its starting stock's), held over the
+    horizon (R = inf, A = 1, where s = 1). New west_core.mirror_d; mirror_factor = s + mirror_d (1 - s) under fu_pen; under
+    small_cluster_d row it is the mirror lane's rule unchanged (the same draw of conv.small_cluster_value). Why not China's own d: the
+    US's scattered pool is small relative to its large-cluster stock (R_US median 3.2, 5th-95th 1.4-9.1, against China's 1.4, 1.05-2.3),
+    so frontier work absorbs more of it (A larger) and it is worth more per chip; reusing China's d would undercount the US. Values
+    (seed 1 x 2,000, toy.yaml rows): d_US s1 0.86 (0.48-0.95), s2 0.87 (0.74-0.95), s3 0.89 (0.83-0.95), against d_China 0.46 (0.35-0.79),
+    0.75 (0.66-0.87), 0.88 (0.76-0.95); the US factor at end-2030 0.97 / 0.98 / 0.98 (5th 0.79 / 0.90 / 0.94). Under stock_def all the
+    factor is 1 (the headline); under stock_fu_t2k (stock_def fu, T2k) it is s; fu_1k / fu_10k keep the mirror lane's handling (they
+    raise under us_stock_mirror on, since there are no US rows at those thresholds: run them with us_mirror_off beside them). Test:
+    tests/test_pilz_mirror.py::test_pen_scenarios_use_the_scenario_formula_with_the_us_R (and the retired row moves nothing under s2).
+- id: D-PILZ-MERGE-INTEG-02
+  title: 'Old-state tests run in the state they were made in after the merge''s default flips (no assertion loosened)'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-H200-DEV-05, D-PILZ-MERGE-ALLCOMPUTE-DEV-01]
+  text: >-
+    D-PILZ-MERGE-INTEG-02. (merge lane). Tests that compare with fixtures or formulas from before a default flip now set the old flag
+    values explicitly, the way replicate.PRE_ALLCHIPS does for snapshots: tests/test_fill237_invariance.py's snapshot runs with
+    licensed_hk_stock off and replicate.PRE_ALLCHIPS_MODEL (stock_def fu, T2k) beside cut_start_floor none (its fixtures predate both;
+    the stock_def flip of D-PILZ-MERGE-ALLCOMPUTE-01 already broke it at the allc merge, found by bisecting the merges);
+    tests/test_fill238.py and tests/test_fill237_h200.py build their configs with licensed_hk_stock off (they pin FILL237 / FILL238's
+    release-state rules; the landing is tested in tests/test_pilz_merge_h200.py). Every assertion is unchanged.
+- id: D-PILZ-MERGE-INTEG-03
+  title: 'tests/test_pins.py: the pre_0a0b added-rows list names every Pilz lane''s flag rows (was failing since the lane merges)'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-INTEG-03. (merge lane). test_pre_0a0b_table_differs_from_the_old_one_only_by_fadeswitchs_moved_rows failed on the
+    candidate since the five lane merges (1b26f3c4): the lanes added rows to params/ that the list did not name. They are named now,
+    each read only under its lane's flag or a moved file: chipgain's conv.chipser.near_q / late_q and conv.pkg4.* (D-PILZ-CHIPGAIN-01,
+    -02), bandwidth's nonhbm.demand_cap_mcards_yr and nonhbm.h100e_per_card0 (D-PILZ-BANDWIDTH-02), params/pilz_allcompute.csv
+    (conv.small_cluster_value) and params/pilz_smuggling.csv (nonfab.smuggled.world_*), plus the merge workers' files
+    (pilz_merge_allcompute.csv, pilz_mirror.csv) and the H200 rows moved by D-PILZ-MERGE-H200-05. The test's other assertions (every
+    common row equal to 3659a55d^1's in every column but the note) are unchanged and pass.
+- id: D-PILZ-MERGE-INTEG-04
+  title: 'Merge test fixes without loosening: chipser derivations drop a .md-citing evidence id; the Pilz rows join phase 8b''s attribution list; d348 / d345 pin the new flags at their old values; decision headings'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-INTEG-04. (merge lane; early suite on the candidate, work/logs/suite_merged.log.) (1) tests/test_no_md_data.py
+    (derivation_via_evidence): the chipgain lane's conv.chipser.near_q and conv.chipser.late_q listed B9-001-c1 among their evidence
+    ids, an evidence row recorded as citing chip_growth.md (MD_DATA_VIOLATIONS.csv). Both derivations adopt our judgement rows
+    CHG-J-001-c2 / CHG-J-002-c2 (adopt_claim), so B9-001-c1 was a supporting citation, not an input: it is removed from their
+    evidence_ids; values, grades and every params file are unchanged (generate --write: 7575 reproduce, params byte-identical). The
+    violation list is not extended. (2) tests/test_phase8_chain, test_phase8b_chain, test_model::test_phase7_chain_starts_from_the_canonical_run
+    and test_dy_magnet_split: every new row is attributed to a change; the 28 new rows of the Pilz lanes and merge workers join the last
+    change list of configs/phase8b_changes.yaml (as the wafer lane's did), pin re-taken; no existing value moved (the differ list is
+    empty). (3) tests/test_d348.py and tests/test_domw.py (bit-for-bit to the old default): the variant chain adds stock_fu_t2k,
+    licensed_hk_stock_off and us_mirror_off, and pops the lanes' keys at their rule-before values (nonhbm_count tier, chip_growth_basis
+    flat, pkg_penalty none, small_cluster_d row), each the code's reading of a config without the key; the simulation comparison is
+    unchanged and passes. (4) tests/test_phase8_voi.py (each entry's text starts with its id and a period): seven PILZ entries
+    (D-PILZ-ALLCOMPUTE-03, D-PILZ-MERGE-ALLCOMPUTE-01b, -MIRROR-01, -H200-05, -INTEG-01..03) now read "<id>. (" in place of "<id> (";
+    no wording changed.
+- id: D-PILZ-MERGE-REMOTE-01
+  title: 'PILZ-MERGE item 9: the US-site migration share m drawn per draw (0 | 0 | 0.64) as the default, in place of the point m = 0 (rented_us_migration none); evidence refreshed since 19 Nov 2026 (PILZREM-*)'
+  date: 2026-12-18
+  deviations: [D-RS-USS-01, D-RS-USS-02]
+  text: >-
+    D-PILZ-MERGE-REMOTE-01. (deviation D-PILZ-MERGE-REMOTE-DEV-01 in analysis_plan/deviations.yaml). Quinn's item 9 (BLOB-PILZ-MERGE, 17 Dec): refresh the evidence on Chinese firms leasing US-sited compute
+    since the remote-access IFR (19 Nov 2026), re-derive m, and if the evidence stays thin widen the range rather than keep a point
+    default. (1) Evidence: 21 sources captured with evkit (MANIFEST in $MATCH_COMMS_DIR/inbox/captures_2026-12-18_pilz_merge/remote/;
+    two uncapturable, NPR and the Nasdaq Alibaba transcript, not cited), 24 rows ingested as PILZREM-001..023, -026 (collection PILZREM;
+    evidence/provenance/pilz/remote/claims_pilzrem.csv). Two ChinaTalk rows were dropped before ingest (the project's own publication;
+    its 55% reach figure may rest on this model). Finding: no new or expanded lease of US-sited (or other non-China) compute by a
+    Chinese firm is reported since 19 Nov. Reuters (16 Dec, anonymous) reports that Tencent and Alibaba "have both looked into using
+    US data centers" (PILZREM-008, -009, C). Oracle removed rule-hit contracts and re-let the capacity to others (10-Q, PILZREM-002, A;
+    CFO on the call, PILZREM-004, B), which is a removal, not a Chinese move to US sites. Lutnick testified under oath on 17 Dec that an
+    extension of the rule to domestic data centres is in interagency review and "should be coming out over the next couple of weeks"
+    (PILZREM-006, -007, B); Cotton and Moolenaar have written letters (PILZREM-011, A; -010, B). No BIS guidance on US sites (FAQ of 1 Dec,
+    PILZREM-001, A). No one other than CTS gives a migration share. (2) So the evidence stays thin: one month with no observed lease, and
+    stated interest weighed against a closer in train. Following the instruction and the range rule (CONVENTIONS section 2 (a), widen
+    only: no primary and no two independent A/B sources state m), the point m = 0 is widened to a drawn row with the central kept:
+    nonfab.rented.us_migr.m_drawn 0 | 0 | 0.64 (transformation: low and central the judgement constant 0; high round(1 - f / r, 2) with
+    f = 0.2, CTS's one-fifth net cut, QS-USS-005, and r = nonfab.rented.rule_reach central 0.55, i.e. the same number as the named state
+    m_cts). Drawn PERT with mode 0 (the config's distribution): median about 0.08, mean 0.11, 95th percentile about 0.29. The high is an
+    upper end, not a central. It counts every replacement channel CTS names (US data centres, licences, non-complying providers,
+    sub-threshold rentals) as US migration, but licences and non-compliance are already outside this model's removed pool (rule_reach =
+    scope x (1 - approval) x (1 - leakage)). Recorded, not used: CTS's own interval for the access kept, 80% (55-95%) of the access wanted
+    (Appendix G, pathway F), gives m = 0.18-0.91 at r = 0.55 with every channel counted as US. Grade D (the computed high capped at C).
+    (3) Model: model.rented_us_migr_m gains the state drawn (model/us_migration.py STATES; core.unread_rows reads m_drawn only under share
+    + drawn); m is then (N,), one value per draw, through the existing elementwise code (china.simulate, bchina numpy and kernel paths).
+    configs/toy.yaml: rented_us_migration share, rented_us_migr_m drawn (the increment clock unchanged) is the default; the variant
+    us_site_migration_none is the rule before, bit for bit (pinned in tests/test_us_site_migration.py through replicate --variant against
+    a byte copy of the a5 snapshot); us_site_migration and us_site_migration_step now name the quarter state explicitly (their meaning is
+    unchanged). Every older variant or pin snapshot is checked with us_site_migration_none applied first (pipeline/runs/replicate.py),
+    because each was taken before this default. The named point states (zero, quarter, half, cts) stay as library scenarios. Each
+    assumes no US-site closer. The closer Lutnick describes is not drawn (no policy mixture), and it is the main reason the central
+    stays 0. (4) Results are registered here before the final run: validation/pilz/merge_remote/src/run_remote.py, arms none | drawn |
+    cts, ndaa_fy27_final R0, paired per draw, seeds 1-5 x 2,000, under stock_def fu (the config's) and all; RESULTS.csv beside CTS's
+    one-fifth reading (cts arm). A 300-draw development run (seed 1) was seen before this entry: delay end-2030 paired diff drawn - none
+    median -0.02 months, cts - none -0.25 months; no-new-controls stock end-2030 +0.16 / +1.47 M H100e.
+- id: D-PILZ-MERGE-REMOTE-02
+  title: 'Results of D-PILZ-MERGE-REMOTE-01: the drawn m against no migration and against CTS''s one-fifth reading, ndaa_fy27_final R0, 10,000 paired draws'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-REMOTE-01]
+  text: >-
+    D-PILZ-MERGE-REMOTE-02. validation/pilz/merge_remote/RESULTS.csv (run_remote.py, seeds 1-5 x 2,000 at 9f92d243, clean tree;
+    medians with 5th-95th per draw; differences paired per draw). m as drawn: 0.08 (0.01-0.29), median (5th-95th). CTS's one-fifth reading at our
+    rule_reach: m = 0.64 (cts arm). Frontier-usable stock (the config's stock_def fu): delay end-2030, none 8.4 (3.0-15.6) months,
+    drawn 8.4 (3.0-15.4), cts 8.1 (3.0-14.6); paired drawn - none -0.0 (-0.4 to +0.0), i.e. about -0.02 at the median, cts - none -0.2 (-1.4 to +0.2). Delay
+    end-2028 none 1.8 (0.4-5.4), drawn 1.8 (0.5-5.4), cts 1.9 (0.6-5.1); paired drawn - none 0.0 (-0.1 to +0.1), cts - none +0.1 (-0.5 to +0.5). China's no-new-controls stock end-2027 4.6 / 4.7 /
+    5.1 M H100e, end-2030 14.8 / 15.1 / 16.3 M H100e (none / drawn / cts); paired end-2030 +0.2 (0.0-0.8) drawn, +1.4 (0.6-2.8) cts;
+    end-2026 unchanged (the rule's step is in 2027). Under stock_def all the stock differences are the same in M H100e (rented compute
+    is counted in both), and the delays move less (drawn - none -0.0, cts - none -0.1 months at end-2030). The none-fu arm reproduces
+    the smuggling lane's old A2 key (8.434 median). The migration enters the baseline and the package alike, so the delay moves far
+    less than the stock. The new default moves the headline end-2030 delay by less than 0.1 months at the median (the paired 5th percentile -0.4 months).
+- id: D-PILZ-MERGE-SMUGGLING-01
+  title: 'PILZ merge item 1: model.smuggled_anchor world is the default (fab the named variant smuggled_fab); D-PILZ-SMUGGLING-05 (4), the cut West series under retaliation, stays open'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-SMUGGLING-DEV-01]
+  text: >-
+    D-PILZ-MERGE-SMUGGLING-01. Owner: Quinn's PILZ-merge job (item 1 of the merge job: make model.smuggled_anchor world the default, with a deviation entry). Change: configs/toy.yaml model.smuggled_anchor: world (pin updated); variant smuggled_fab ({smuggled_anchor:
+    fab}) keeps the rule before reachable; china.smuggled_anchor still returns fab for a config without the key, so every old config
+    and pinned state is unchanged. Evidence for the anchor (as D-PILZ-SMUGGLING-01): PILZSMUG-001, -002 (CTS states its estimate and
+    projection as shares of chips sold), PILZSMUG-005 (Epoch's flows ~3% of US production; IFP: the chips available to smuggle depend
+    on total production); rows nonfab.smuggled.world_share 0.2|1.05|3.0% (D-PILZ-SMUGGLING-02), world_drift_near -18|-5|+5% and
+    world_drift_late -7|-0.75|+5% a quarter (D-PILZ-SMUGGLING-03, -05). Snapshots: the default's replication snapshot is the new file
+    tests/snapshots/replicate_headline_40_pilzmerge.csv; _a5 kept and reproduced by smuggled_fab (3.6e-15); pins pre_0a0b and
+    pre_lagfix06 add smuggled_anchor fab; tests/test_pilz_smuggling.py tests the new default. Effect (D-PILZ-SMUGGLING-05, 10,000
+    paired draws, ndaa_fy27_final R0): delay_ndaa_2030 8.4 (3.0-15.6) -> 7.0 (2.7-13.1) months, paired diff -0.75 (-5.2 to +0.4); the
+    rebuilt grid gives the final numbers. D-PILZ-SMUGGLING-05 (4) NOT closed (not cheap): the world volume reads west_core.shipments'
+    uncut S0 inside the China run, which receives only the allied text c_A; the West's retaliation text c_Z reaches only the West run
+    (model.bseries._china / _west are separate, and China runs are shared across retaliation texts by the batch-sharing scan in
+    model/sides.py and the grid's caches keyed by allied text). Feeding the cut series in would make China's runs depend on (allied,
+    retaliation) pairs: new plumbing through bseries (pairs, cache keys), grid.build, bchina / china.simulate signatures and the
+    sides scan, and more China runs per combo; well over two hours and risky the night before a rebuild. No effect without
+    retaliation (R0, the NDAA article); under retaliation the smuggling pool is overstated by the West's own cut share in the window
+    (the cut texts take a share of West shipments for a few quarters), so China's retaliation-arm stock leans slightly high. Left open.
+- id: D-PILZ-MERGE-WAFER-01
+  title: 'PILZ merge item 5: lane 4''s CHG-* evidence re-cited in the wafer factor (iv) rows split.per_area.g_near / g_late / g_hist (open item of D-PILZ-WAFER-02); no value moves'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-WAFER-01. Owner: Quinn's PILZ-merge job (BLOB-PILZ-MERGE item 5; open item of the PILZ-5 reply: re-cite lane 4's CHG ids for factor (iv) at integration). On the lane wafer branch the factor (iv) rows (compute per die area; read only under model.chip_gain_form
+    factors, and g_hist only by the PILZ-5 backtest) were marked PROVISIONAL on lane 4 because the CHG-* evidence was not on that
+    branch. After the merge the ids exist, so they are cited through evidence/tables/derivations.csv and pipeline.derivations.generate
+    --write (7561 derivations reproduce; no params file, no grade and no value changes; parameter-table version 8f2c4fc5a214):
+    the three rows share one reason text, so each cites the same added set: CHG-J-001-c1 (where the design and node terms are
+    defined; c2 says "as in c1"), CHG-J-001-c2 (the near Monte Carlo whose terms these are: CHINA_RATE.csv design_near p50 0.0206,
+    node_near 0.0033, so g_near's central 0.023 = 0.020 + 0.003), CHG-J-002-c2 (late: design x U(0.4, 0.9), node U(0, 0.004);
+    design_late 0.0128, node_late 0.0020), QS-SEMIP-026 and Q2-2-040 (the N+2 -> N+3 step and its net share), and Huawei's chip rows
+    CHG-E-001, CHG-C-013, -014, -016, -017, -022, -023, -028, -029 (910B -> 950PR per mm2 0.0061 a quarter in FIT_PAIRS.csv, g_hist's
+    history; the 970 roadmap row). The reason text names the ids in place of "PROVISIONAL on lane 4" (amended after the independent
+    check, which found the first list and the text out of step). Caveat: lane 4's CHG rows are verification_status unverified in evidence.csv (as ingested on pilz/chipgain), so they
+    support a judgement row that is off by default and cannot by themselves move a value.
+- id: D-PILZ-MERGE-NAMING-01
+  title: 'PILZ merge item 6: the 17 Dec 2026 call (source T-882b5fab56, testimony PILZSMUG-010..013) is public, cited as "Konstantin Pilz (CTS), conversation with the author, 17 Dec 2026"'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-NAMING-01. Owner: Quinn (BLOB-PILZ-MERGE item 6: approved naming him; citation form set in the same note). Closes
+    D-PILZ-SMUGGLING-05 (1)'s open question. Where the visibility lived: the source was never in evidence/tables/internal_sources.csv;
+    its four testimony rows were listed in evidence/tables/internal_content_rows.csv (D-PILZ-SMUGGLING-05), which
+    pipeline.evidence.visibility.internal_content_ids reads and build_db.export_parquet drops from the public Parquet export. Changes:
+    (1) PILZSMUG-010..013 removed from internal_content_rows.csv, so the export keeps them; (2) the source title becomes "Konstantin Pilz (CTS),
+    conversation with the author, 17 Dec 2026" (in the internal repository through evidence/tables/source_corrections.csv; in
+    this public tree it is written in place in sources.csv, the four evidence rows and their claims file, D-PILZ-MERGE-RELEASE-03). (3) The leak detector (visibility.Detector, built for the 4 Dec interview, which
+    stays internal) flagged the rows' source_type "expert interview (one person, relayed)" as naming an interview; the reviewed
+    allowlist visibility.ALLOW gets PILZSMUG-010..013 for source_type and legacy_fields (legacy_fields whole: the naming patterns
+    are not scanned there for these four rows) and the sources table's T-882b5fab56 source_type (else the export withholds it);
+    identity and transcript-span checks still apply (no allowlist for them). Checked: an export of the current tables holds the four rows and the new title, and no XLG
+    row; tests/test_internal_sources.py and tests/test_internal_content.py pass (21). The rows stay grade D testimony that only widens.
+- id: D-PILZ-MERGE-SOURCES-01
+  title: 'PILZ merge: two source ids registered twice by the lane merges (S-31fa26d623, S-c8f060b21e) deduplicated in sources.csv'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-SOURCES-01. The bandwidth and wafer lanes each ingested the same TrendForce (S-31fa26d623) and Tom's Hardware
+    (S-c8f060b21e) URLs; the ids are URL hashes, so after the merges sources.csv held each id twice with different titles, and
+    source_corrections.corrected() (read by build_db and the export) raised "DataFrame index must be unique". A merge resolution,
+    not a content edit: the second row of each (the wafer lane's, first cited by PW5H-002 / PW5S-002) is dropped and the first
+    (the bandwidth lane's, PBW-D-019 / PBW-S-047) kept; the evidence rows citing them are unchanged.
+- id: D-PILZ-MERGE-FLAGS-01
+  title: 'PILZ merge items 3-5 checked: nonhbm_count tier default (full the sensitivity), TB/s a second output beside H100e; chipgain and wafer flags default-off and bit for bit the old model'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-FLAGS-01. Owner: Quinn's PILZ-merge job (BLOB-PILZ-MERGE items 3-5); no choice is changed here, the merged state is
+    checked. Item 3: configs/toy.yaml keeps model.nonhbm_count tier (variant nonhbm_full the sensitivity); the bandwidth record
+    (D-PILZ-BANDWIDTH-01 "the lead may keep tier", -04/-04a "moves the NDAA delay little") proposes full only as a candidate, so
+    nothing says otherwise. TB/s is produced outside the model core by pipeline.levels.bandwidth (china_stock: China's installed
+    M H100e and M TB/s by stream and total; west_stock: US / West by vintage), driven for the article's reference path by
+    validation/pilz/bandwidth/src/run_bandwidth.py (per-draw columns cn_tbs_<base|ndaa>_<tier|full>_<year>, delay_TBs_<flag>_<2028|2030>,
+    us/west TB/s) and summarise.py (RESULTS.csv keys delay_ndaa_tbs_<y>, cn_installed_tbs_<base|ndaa>_<y>, us_installed_tbs_<y>,
+    west_installed_tbs_<y>, ratio_us_cn_tbs_<y>, ratio_west_cn_tbs_<y>, beside the h100e keys); grid.build does not call it, so the
+    figures and ARTICLE_NUMBERS take TB/s from a run_bandwidth.py run at the rebuild's commit (the 'tier' columns are the default).
+    A 200-draw smoke (seed 1) at d80fb531 (smuggled_anchor world) runs, with the rebuild-vs-N_Z gaps <= 7e-16
+    (validation/pilz/merge_integ/BW_SMOKE_META.json). Items 4 and 5: model.chip_growth_basis
+    flat, pkg_penalty none, chip_gain_form lumped are the toy.yaml defaults (variants chip_growth_series, pkg_four_die, chipgain_both,
+    chip_gain_factors). Bit for bit (China block on the reference combo; the West block, retaliation texts and the delay lookup are
+    covered only by the 40-draw replication snapshot _a5 at the lead slice): the merged tree with smuggled_anchor fab (all other flags at default, and again with the four set
+    explicitly) equals release-clean ed1c2050 on ndaa_fy27_final (baseline and package; C, N_Z, made, chip_rate; seed 1 x 300 draws;
+    every one of the 1,673 drawn rows in both trees identical), max difference 0; each flag on differs (validation/pilz/merge_integ/
+    FLAGS_OFF_CHECK.csv, FLAGS_OFF_META.csv). With smuggled_anchor fab, replication snapshot _a5 (taken before any lane) reproduces too
+    (D-PILZ-MERGE-SMUGGLING-01).
+- id: D-PILZ-MERGE-SMUGGLING-02
+  title: 'After the full suite and the independent check of the smuggled_anchor flip: old-state tests run under fab, chain variants carry it, and a small non-monotonicity of the world default under the demand response (open for the lead)'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-SMUGGLING-DEV-01]
+  text: >-
+    D-PILZ-MERGE-SMUGGLING-02. The full suite at d80fb531 (-n 2, 59 min: 32 failed, 3276 passed) against the candidate's own run
+    (14 failed) and the independent check (work/checks/integ/CHECK.csv) found tests broken by the flip. Fixes: (1) every historical
+    chain variant (chain7_*, chain8_*, chain8b_*: 70 in all; 44 merge *lagfix06_old and also get *smuggled_old, smuggled_fab anchored; the 26 later ones spell out cut_start_floor / lag_rule and get smuggled_anchor: fab beside them, checked in tests/test_phase8b_chain.py's 'later' set), so
+    the chains reproduce the runs made before the flip (configs/toy.yaml, pin updated); (2) tests built on old model states or old
+    fixtures run under fab, the rule they were written under (the D-RS-RED-04 pattern): tests/test_model.py setup (the phase-3
+    model), tests/test_fx16.py _fx15 (FX15's measured cases), tests/test_fill237_invariance.py (fixtures made before), with
+    test_cov239 and the pins as in -01; tests/test_d348.py and test_domw.py pop the four PILZ keys (chip_growth_basis flat,
+    pkg_penalty none, nonhbm_count tier: the rules before; smuggled_anchor world, whose absence reads fab, the rule before; these two
+    tests already failed on the candidate for the three lane keys); tests/test_phase7_q4q6.py's share check of the smuggled stream
+    runs under fab (world is not a share of output). (3) A finding the lane never saw (it ran the suite under fab): under world the
+    demand response's smuggled channel (nonfab.smuggled.e_short x the shortfall x the stream, capped to restore toward the baseline)
+    acts on a much larger stream, so a deeper cut can leave China slightly MORE compute at some step than a shallower one: A2
+    against half of A2, 12 draws (seed 7), at most +0.87% of C (draw 10, step 24; +0.70% on the phase-3 test model); a longer
+    economic life (keep_share 0 vs 0.6) at most 0.066% of N_Z; never above the baseline (cap held); exactly 0 under fab or with
+    demand_response off. The tests on the default keep the strict property under fab and bound it under world:
+    tests/test_phase7_q4q6.py scarcity (world within 1e-3), tests/test_measures.py lever reach (world with the response off, fab with
+    it on), and a new tests/test_pilz_smuggling.py test pins the size (0 < worst <= 2%, 0 under fab and with the response off).
+    Open for the lead / Quinn: whether the response's smuggled elasticity, calibrated when the stream was a multiple of domestic
+    output, should act on the world stream unchanged; it can move the cut-relative delays the article reads. (4) Re-run: the
+    modules touched pass (296 passed; the one failure, test_model's test_phase7_chain_starts_from_the_canonical_run, fails on the
+    candidate too: new parameter rows). Snapshot: replicate_headline_40_smuggled_fab.csv, a byte copy of _a5, so
+    `replicate --check --variant smuggled_fab` works alone.
+- id: D-PILZ-MERGE-INTEG-05
+  title: 'Replication snapshots after the PILZ merge: one new default file (_pilzcand); every earlier file checked in the state it was taken in (replicate.SNAPSHOT_STATE)'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-ALLCOMPUTE-DEV-01, D-PILZ-MERGE-SMUGGLING-DEV-01, D-PILZ-MERGE-H200-DEV-05, D-PILZ-MERGE-REMOTE-DEV-01]
+  text: >-
+    D-PILZ-MERGE-INTEG-05. (merge lane.) Three merge workers each re-took the default replication snapshot for their own flip on the
+    old base (allcompute _allchips, integ _pilzmerge, remote _remote01), with three incompatible rules for checking older files
+    (allcompute: PRE_ALLCHIPS by file name; remote: us_site_migration_none before every --variant and --pin; integ: +smuggled_fab in
+    the test calls). They are replaced by one rule in pipeline/runs/replicate.py: SNAPSHOT_STATE maps every kept file to the model keys of
+    the state it was taken in, applied before its variant and pin: every file before the PILZ merge (and the old-default variants'
+    byte copies of _a5: _stock_fu_t2k, _smuggled_fab, _us_site_migration_none) on PRE_PILZ_MERGE = stock_def fu at T2k, smuggled_anchor
+    fab, licensed_hk_stock off, rented_us_migration none; _allchips on all but stock_def; _pilzmerge on all but smuggled_anchor;
+    _remote01 on all but rented_us_migration. A file in the map is never rewritten (--update refuses). us_stock_mirror moves no
+    replication series. The candidate's default (all five flips) is a new file, tests/snapshots/replicate_headline_40_pilzcand.csv,
+    taken at the merged head; every lane file and _a5 reproduce in their states (largest difference 3.6e-15, CSV parsing). Fixture
+    tests made before the merge (test_fill237_invariance, test_cov239_realloc_coverage) run on PRE_PILZ_MERGE. Largest move of a
+    replication median against _a5: M-fold~C-B-fast x TCf relative delay at q28, 20.8 -> 11.3 months (40 draws, lead slice), mostly
+    the smuggled_anchor world flip (integ's numbers: q28 paired -3.1 months on ndaa_fy27_final). Open (not changed here): the chain7 /
+    chain8 / chain8b attribution variants carry smuggled_anchor fab (integ) but not the old stock definition, H200 landing or
+    migration (allcompute's D-PILZ-MERGE-ALLCOMPUTE-01b (d)); their first-step reproduction tests skip without the reference runs'
+    outputs.
+- id: D-PILZ-MERGE-SMUGGLING-03
+  title: 'The demand response''s smuggled channel under the world anchor: at most one smuggled chip per domestic chip the cut took (model.smuggled_response replace, default); closes D-PILZ-MERGE-SMUGGLING-02'
+  date: 2026-12-18
+  deviations: [D-PILZ-MERGE-SMUGGLING-DEV-03]
+  text: >-
+    D-PILZ-MERGE-SMUGGLING-03. Owner: PILZ-merge lane smresp (the lead's question in D-PILZ-MERGE-SMUGGLING-02 (3): should the
+    response's smuggled elasticity, set when the stream was a multiple of domestic output, act on the world stream unchanged?).
+    Settled by a two-round debate and an independent judge (validation/pilz/debates/pilz_merge_2026-12-18/merge_smresp_{r1_advocate,r1_skeptic,r2_advocate,r2_skeptic,ruling}.csv);
+    never escalated. Calibration found: nonfab.smuggled.e_short (params/hillclimb_dr.csv; derivations.csv, method judgement, 0|0.5|2,
+    block DR, re-based by D-RS-PX3-03) rests on RTT-010..014, RWEBRE-017/-019, Q6-3-007/-010/-011-c1 and PX3-NF-006: the 2025 H20
+    episode (a LICENSED-import cut of about 0.05-0.08M H100e a quarter, with Epoch's smuggled allocation 70k -> 131k H100e a quarter,
+    confounded by stockpiling; face-value ratio about 1.0-1.6 smuggled per licensed chip lost) for the high end, and the 2026
+    enforcement-limited episode for the low end; no elasticity was measured, and none against a shortfall in DOMESTIC output, the base
+    s is defined on. Under fab e x stream stayed far below domestic output; under world (stream p50 1.0M H100e in 2027, 2.2M in 2030,
+    p95 7.2M) e x s x stream can exceed the domestic chips the cut took, so the response over-replaces at the margin and a deeper cut
+    left China more compute (A2 vs half A2: up to +0.98% of C at this head, seed 7; +0.17% seeds 3/11). Ruling (both debaters converged
+    in round 2; the judge ruled on the evidence): new flag model.smuggled_response, china.smuggled_response. replace (default): the
+    response's smuggled chips at step t are also at most max(0, w_made x (made(baseline) - made)[t - L] x dt - the licensed response's
+    chips at t), on top of the stock-gap cap (FX11) and response_cap held (FX16); e_short still multiplies the live world stream.
+    share (variant smuggled_response_share; the rule before; a config without the key): no such bound, bit for bit. Option B (e on
+    the fab-anchored stream) rejected: it revives the retired share rows in a live channel and mixes anchors. The e_short row is not
+    changed (a structural flag, like FX11/FX16; not a narrowing under CONVENTIONS section 2), but the one-for-one ceiling (rho = 1) is
+    itself a judgement with no direct measurement; share stays a reported sensitivity. Code: model/china.py, model/bchina.py,
+    model/bchina_jit.py (the same formula in the three paths). Config: configs/toy.yaml smuggled_response: replace; smuggled_fab is
+    now {smuggled_anchor: fab, smuggled_response: share} (the whole rule before); the 26 later chain8b steps carry smuggled_response
+    share beside smuggled_anchor fab (tests/test_phase8b_chain.py 'later' set); pin updated. Snapshots: new default
+    tests/snapshots/replicate_headline_40_pilzsmresp.csv; _pilzcand kept and checked with share (replicate.SHARE in SNAPSHOT_STATE;
+    reproduced to 3.6e-15), every earlier file checked with share too (PRE_PILZ_MERGE includes it); _smuggled_response_share is
+    _pilzcand's byte copy. Against _pilzcand the replication moves at most 0.10 at p05/p95 and 0.02 at p50 (40 draws). Tests:
+    tests/test_pilz_smuggling.py: strict monotonicity restored under the default (A2 never above half A2 at any step, seeds 7/3/11,
+    the draws where share broke it); the share bound kept as a pinned measurement; share bit for bit the config without the key;
+    china.simulate vs bchina numpy vs kernel on 12 draws where the bound binds. Effect (10,000 paired draws, seeds 1-5 x 2000,
+    ndaa_fy27_final R0, world; validation/pilz/merge_smresp/RESULTS.csv), months, share -> replace, p05|p50|p95: end-2028
+    0.28|1.48|4.60 -> unchanged at this precision (paired diff 0|0|0, 4% of draws move, max 1.3); end-2030 2.5|7.0|13.0 -> 2.6|7.0|13.0
+    (paired 0|0|0.07, mean 0.03, 11% move, max 4.6); q16 3.3|8.8|16.4 -> 3.5|8.8|16.4 (paired 0|0|0.08); q28 3.4|15.4|29.2 ->
+    4.7|15.4|29.2 (paired 0|0|1.3, mean 0.17, 18% move, max 8.2). The response channel itself (replace minus response off) at
+    end-2030 -0.8 (-3.3 to -0.1). Under fab the bound binds in 1.5-4.3% of draws (max 0.27 months). Residual risks (ruling): the bound
+    compares lost output at t - L with additions at t (no proof of monotonicity in general, measured 0 on every draw tried); below the
+    bound e_short still scales with the world stream on no re-read evidence. Would change it: smuggled inflows measured through a
+    DOMESTIC-output shortfall (customs unit series or case data, separated from enforcement and stockpiling) above one-for-one, or a
+    modelled route-capacity state. D-PILZ-MERGE-SMUGGLING-02's open question (3) is CLOSED by this entry.
+- id: D-PILZ-MERGE-INTEG-06
+  title: 'Every historical chain step (chain7_*, chain8_*, chain8b_*) and both pins carry ALL the PILZ merge flips at their rules before, not only the smuggled stream'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-INTEG-06. (merge lane; closes D-PILZ-MERGE-INTEG-05's open item and D-PILZ-MERGE-ALLCOMPUTE-01b (d).) The attribution
+    chains decompose the reference run into named changes; every step before the last runs on the rules before every later change
+    (D360, D-RS-CUTSTART-01b (d), D-PILZ-MERGE-SMUGGLING-02 / -03). After the merge only the smuggled stream (smuggled_anchor fab,
+    smuggled_response share) was carried, so the 70 historical steps ran on the merge's new stock definition (all chips), the Hong Kong
+    H200 landing and the US-site migration, and chain7_phase6 crashed (licensed_hk_stock land needs nonfab.x_unit_mh100e, absent from
+    the phase-6 table: tests/test_phase7_q4q6.py). Change (configs/toy.yaml, pin updated; work/merge/chain_pilz_old.py, a text edit of
+    the 70 flow mappings' heads only): each chain step adds licensed_hk_stock off (D-PILZ-MERGE-H200-05), rented_us_migration none
+    (D-PILZ-MERGE-REMOTE-01), us_stock_mirror off (D-PILZ-MERGE-MIRROR-01), and stock_def fu (D-PILZ-MERGE-ALLCOMPUTE-01; fu_threshold
+    stays T2k by default) where the step sets no stock definition of its own: the five earliest phase-7 steps (chain7_phase6, _fix008,
+    _d6, _q3, _q5) keep their all-chips stock. Nothing else in the resolved config moves (checked key by key). The PILZ flips therefore
+    land in the chain's last step (variant default) with the D-RS lanes, as the smuggled flip already did. pipeline/runs/pins.py: both
+    pins (pre_0a0b, pre_lagfix06) carry the same set (PILZ_BEFORE, with smuggled_anchor fab and smuggled_response share); replicate's
+    SNAPSHOT_STATE already applied PRE_PILZ_MERGE to every pinned file, so no replication series moves. Tests: test_phase8b_chain's
+    'later' set holds the new keys for every chain step and pins the five all-chips steps; the variant-dict tests (test_drift_combine,
+    test_fx13, test_fx16, test_front_end_split, test_hbc, test_hip, test_mem_value, test_near_need, test_near_split, test_rfp,
+    test_v3_runoff) list the keys; test_lagfix06 checks the pin carries PILZ_BEFORE.
+- id: D-PILZ-MERGE-INTEG-07
+  title: 'Test and data fixes after the full suite at 7c003896 (33 failed): what each was, none weakened'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-INTEG-07. (merge lane.) (1) raw/manifests/sources.csv: commit a2bc4fa8 (mirror) regenerated the manifest from an
+    incomplete local raw/sources and dropped 35 source rows; restored from a2bc4fa8^ (CRLF kept, sorted by source_id). One evkit
+    capture id (C-3ec2307a1d7dd248, NVIDIA 10-Q, the same payload sha) was captured by both the h200 and remote lanes with different
+    WARC bytes; the manifest keeps h200's row, so the candidate's gitignored raw/sources and evkit store copies are h200's WARC and
+    capture.json (pipeline.raw.verify: 0 problems). (2) pipeline/evidence/units.py: allcompute's new units 'share of compute' and
+    'accelerators' (chips) mapped to pint. (3) evidence/tables/parameter_rows.csv: allcompute's 6 rows written with CRLF, rewritten LF
+    (D-RS-HYG-01). (4) model/sides.py: fu_threshold is no longer China-only (west_core.mirror_factor reads it); a west_core comment
+    naming core.tied_rows made the side scan treat tied_rows as a West import, reworded. (5) test_batch_china: under the stock_def all
+    default the 'slice ... stock_all' run is the default's own and dedupes out of bchina.canonical; the tests take 'robustness fu_1k
+    min' (the frontier-usable path, now the non-default) instead. (6) mirror's US large-cluster share twins (core.tied_rows) are listed
+    in test_fix051's TWINS and test_screens_ms's tied sets; test_cutstart's comparison with the old core's sampler leaves them out as it
+    already left out split.ai_share.g_near (the old core cannot know a tie added after it; every other column still bit for bit).
+    (7) test_model::test_licensed_state_and_its_concession and test_phase7_q4q6's licensed-fill test run with licensed_hk_stock off,
+    the rule they test (the landing replaces 2027's flow by design; tests/test_pilz_merge_h200.py tests the landing). (8) remote's row
+    nonfab.rented.us_migr.m_drawn joins D-PILZ-MERGE-INTEG-03's list in configs/phase8b_changes.yaml (pin) and test_pins' added rows.
+    (9) the gap-list tests failed only because a test-built evidence/match.duckdb had no quote_checks table: build/quote_checks.csv was
+    absent; `python -m pipeline.evidence.quote_check` (7 min) makes it. evidence/parquet/* are tracked release exports that
+    pipeline.evidence.build_db (run by tests/test_database.py) rewrites: restored with git checkout after each local run.
+    (10) test_properties::test_a_deeper_allied_cut_never_raises_china_compute fails identically on release-clean ed1c2050 (hypothesis
+    seed 1593, NL 0.5, part (a) with the demand response off): pre-existing, not a merge artefact; left failing and reported.
+    (11) A3 of the lead's addendum (remove evidence/provenance/pilz/merge_h200/claims_*_draft.csv) not done: they are the two inputs
+    mk_claims.py names in its usage line to rebuild claims_pmh200.csv; removing them would break that rebuild. (12) Once (2) mapped
+    'share of compute', test_units checked conv.scv.infer_share against its first evidence row's unit (PZAC-017, USD bn): the row is a
+    quotient of like quantities (inference spend over inference + R&D spend), so it joins test_units' QUOTIENTS ('USD / USD') and
+    LIKE_TERMS (every input one unit), as the WF6 shares did (D-RS-RRTRIAGE-05c); counts 9 -> 10 and 8 -> 9.
+- id: D-PILZ-MERGE-INTEG-08
+  title: 'The Pilz debate records are committed in the repo (validation/pilz/debates/), not only in the lead scratch folders'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-INTEG-08. (lead.) The decisions of the Pilz lanes and their merge cite debate CSVs by the paths of
+    the lanes' working folders, which are outside the repository, so the
+    records are copied byte for byte into validation/pilz/debates/<the same folder name>/<the same file name> (22 CSVs). In this public
+    tree the earlier entries name the committed copies (D-PILZ-MERGE-RELEASE-03).
+- id: D-PILZ-MERGE-RELEASE-01
+  title: 'The claims files of the 109 PBW-* / PW5H-* / PW5S-* evidence rows are committed (evidence/provenance/pilz/bandwidth, wafer); in this public tree the rows name them directly (D-PILZ-MERGE-RELEASE-03)'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-RELEASE-01. (release worker, for the public v1.1.0.) The bandwidth lane (PBW-*, 85 rows) and the wafer lane (PW5H-*,
+    14; PW5S-*, 10) ingested their claims from files in their working folders outside the repository: claims_pbw.csv (81) and
+    claims_cts_g4.csv (4), history_claims.csv (14) and split_claims.csv (10). The four files are committed byte for
+    byte as evidence/provenance/pilz/bandwidth/claims_pbw.csv, claims_cts_g4.csv and evidence/provenance/pilz/wafer/
+    history_claims.csv, split_claims.csv (commit ca26736f), and archive/PATH_MAPPING.csv maps each old path to its new one (action
+    moved), the mechanism pipeline.audit.path_mapping documents for paths a record keeps: the evidence table is append-only, so the
+    rows keep the path they were ingested with and are not re-ingested (their ids exist). Checked: every one of the 109 rows equals
+    its file row (legacy_fields, by legacy_row); no value, derivation or parameter moves (generate --check; params unchanged);
+    tests/test_pilz_release_fixes.py. Debate records: validation/pilz/debates/ (D-PILZ-MERGE-INTEG-08). In this public tree the 109 rows' legacy_file is the committed
+    path itself and the four mapping rows are not needed (D-PILZ-MERGE-RELEASE-03).
+- id: D-PILZ-MERGE-NAMING-02
+  title: 'The 17 Dec 2026 call (T-882b5fab56) is registered in testimony_sources.csv as testimony of class analyst; the register accepts the (b) rule''s classes'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-NAMING-02. Follows D-PILZ-MERGE-NAMING-01, which made the call public and closed D-PILZ-SMUGGLING-05 (1)'s open
+    question (whether the expert may be named): that question is settled, the four rows PILZSMUG-010..013 are public and cited as
+    "Konstantin Pilz (CTS), conversation with the author, 17 Dec 2026". Missing until now: the source was not in
+    evidence/tables/testimony_sources.csv, which the (b) rule reads for every testimony-like source (methods.judgement_replacement,
+    proposals; an unlisted one is refused). Registered: T-882b5fab56, source key pilz-cts, testimony true, class analyst, not an
+    interested party. Class: a policy researcher's estimates and assertions are not OEM, servicer or fab testimony; R2D-U01
+    (D-RS-R2D-01c) puts an analyst's forecast or bare assertion in class "analyst", which b_problems already accepts (B_CLASSES) but
+    read_testimony refused (it checked the three (c) expert classes). read_testimony now checks B_CLASSES, the classes the rule pools;
+    no other register row uses analyst, and analyst stays outside the (c) expert classes. Effect: none on any value (the four rows
+    feed judgement rows only, not a (b) replacement; generate --check unchanged); they stay grade D testimony that only widens.
+    Tests: tests/test_pilz_release_fixes.py, tests/test_elicitation_rule.py.
+- id: D-PILZ-MERGE-RELEASE-02
+  title: 'The canonical grid run grid-20261218-4b99f683 gets its evidence/tables/runs.csv row (run_roles row 53 named a run the registry did not hold)'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-RELEASE-02. (release worker.) grid.build register-canonical appends only to run_roles.csv (seq 53, commit 8fb5ceff), so
+    build_db's key check "a run role names an unregistered run" failed (tests/test_database.py errors; make release-check runs it).
+    As for the last canonical grid (D-RS-CAND-05a, row grid-20261208-f247787f), the run's runs.csv row is written from
+    grid/GRID_MANIFEST.json: git_sha 4b99f683, config_hash 22c56814c456476e (sha256 of configs/toy.yaml at 4b99f683, the rule of the
+    earlier row), param_table_version ee54be16d714, seeds 1-5 x 2,000, uv.lock sha256 b869a5248baae090, built 10:31:25Z after 1,941.5 s
+    (times local as in the earlier row), outputs grid/GRID.csv. A record of a run that exists; no output changes.
+- id: D-PILZ-MERGE-PACKS-01
+  title: 'The CTS pack''s FY27 NDAA rows use the no-retaliation US (the NDAA article''s A15 reading), and the years a package adds are paired per draw'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-PACKS-01. (lead decision, packs2 worker.) The 18 Dec CTS pack read its "FY27 NDAA package" and "FY27 NDAA Sec. 10323"
+    rows from the export's +retal_tc combos, the only ones carrying a shocked US line, so their US / West side had the truce collapse
+    while the labels named no retaliation and the NDAA article (A15) uses the no-retaliation US (us_installed_baseline; its mirror
+    twin us_installed_mirror_baseline is identical on the all-chips headline). Ruling: the CTS NDAA rows use the no-retaliation US, as
+    A15. Implementation: validation/pilz/merge_packs/src/noretal_twin.py writes a view of the export grid-20261218-4b99f683 (combo
+    folders symlinked, nothing in the export edited) in which the package is the export's own no-retaliation combo ndaa_fy27_final and
+    Sec. 10323, which has no no-retaliation combo in the export, is constructed from match_ndaa10323+retal_tc by one rule: West-side
+    *_shocked arrays dropped (US / West read their unshocked lines), delay_west_installed = d_west = 0 where defined,
+    relative_installed = delay_china_installed, China arrays untouched. The rule is checked on the package, where both combos exist:
+    applied to ndaa_fy27_final+retal_tc it reproduces ndaa_fy27_final bit for bit (305 arrays, seeds 1-5; the script stops
+    otherwise). The CTS figure scripts (validation/restructure/figsg) read the NDAA combos from MATCH_CTS_PKG_COMBO /
+    MATCH_CTS_M23_COMBO (defaults: the +retal_tc combos, so the earlier packs rebuild unchanged); G8 keeps the realloc states, which
+    exist only with retaliation and are China-alone delays (China arrays equal to the twin). Second change: G4's "the package adds N
+    years" was a difference of medians (0.3); it is now the median of the per-draw difference with its 5th-95th range, as A15:
+    0.2 years (0.1-0.5) at end-2030. Effects at end-2030, medians (p10-p90): package US 509M -> 513M H100e; US / China multiple
+    22.3x (13.8-36.4) -> 22.5x (13.9-36.6); Sec. 10323 20.9x -> 21.1x; delay China less West = China alone: package 6.8 -> 7.0 months
+    (A2 / A15: 7.0), Sec. 10323 4.7 -> 4.9; West alone 0; China levels and years behind unchanged (years behind reads CTS's US
+    history before end-2026, which the shocked line does not reach). Remaining difference from A15, by design: the CTS pack keeps
+    CTS's China scope (less rented abroad and compliant cards), CTS's US history before end-2026 and p10-p90 bands, so its multiple
+    (22.5x) and years behind (4.5) differ from A15's (19x, 4.4); the package's addition agrees (0.2 years, 0.1-0.5). Also in the CTS
+    pack: the model caption tail on every published figure's caption (captions_1857.py, MATCH_CAPTION_TAIL), comparison.txt names
+    the grid "canonical grid grid-20261218-4b99f683 (registered after its export was written)" (the export manifest says canonical
+    false; run_roles seq 53 registers it), and GAP_WHY cites model code 4b99f683 (gap_why.py cites MATCH_BUILD when the tree's model
+    files equal it; numbers unchanged). After the independent check: the CTS G3 / G4 captions say the NDAA rows use the US with no
+    retaliation and the constructed Sec. 10323 twin's source label says how it was built; the CTS G9a / G9b dollar figures are labelled
+    2025 dollars, as the retaliation companion's A11-A12 from the same LFP237 runs.
+- id: D-PILZ-MERGE-PACKS-02
+  title: 'The stock-definition sensitivities and their mirrored-US multiples are recomputed on the final model (code 4b99f683, 10,000 paired draws, no-retaliation US)'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-PACKS-02. (packs2 worker, lead item 10.) The 18 Dec article pack's STOCK_DEFINITIONS.csv quoted the named
+    sensitivities from lane runs at older commits (China: merge_allc at ee040ff9; mirrored US: merge_mirror on the 9 Dec grid). They
+    are recomputed by validation/pilz/merge_packs/src/stock_sens.py on the final model's defaults (model code 4b99f683; the run's tree
+    11ebc515 differs from it only outside the model), seeds 1-5 x 2,000 = 10,000 draws, the grid's own draws, paired per draw: China by
+    merge_allc's code path and toy.yaml variants (stock_fu_t2k, fu_1k, fu_10k, stock_pen_s1-s3, stock_in_china), entry ndaa_fy27_final
+    (static China); the US is the export's no-retaliation US (ndaa_fy27_final us_installed_baseline, as A15) x west_core.mirror_factor
+    under each definition (us_stock_mirror on); multiples, years behind (allcompute.years_behind_us, D-ART-A15-YB-01) and the paired
+    years the package adds by merge_mirror.metrics. Checks: the headline definition's China arrays equal the export's bit for bit
+    (max 0, every seed) and its mirror factor is 1. Not computed: mirrored-US numbers at T1k and T10k (west_core.mirror_factor has US
+    large-cluster rows at T2k only; China's levels are given). End-2030, medians (5th-95th): 2,000+ threshold China 17.5M (11.0-28.2)
+    nnc / 13.6M package (was 14.8 / 11.2 at ee040ff9), mirrored US 385M, multiples 22.0x (11.3-41.7) / 28.1x (15.0-52.9), years behind
+    4.5 / 4.7; headline 15.0x / 19.2x, 4.1 / 4.35 years, adds 0.23 (0.09-0.47), equal to A15. Results:
+    validation/pilz/merge_packs/stock_sens/RESULTS.csv (+ meta.json); the article pack's STOCK_DEFINITIONS.csv is built from it by
+    pack_extras.py (the old lane-run rows are used only when that file is absent).
+- id: D-PILZ-MERGE-INTEG-09
+  title: 'The FY27 NDAA package is super-additive in its parts at q16 under the new smuggling defaults (CSA x Sec. 10323 through the demand response, and the package''s own smuggled reach row); test_package_q16_central_within_its_parts_band reworded to that, with a paired model test'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-INTEG-09. (merge worker q16.) On grid-20261218-4b99f683 tests/test_ndaa_fy27_final.py::
+    test_package_q16_central_within_its_parts_band failed: China's installed-compute cut at q16 (median) is 24.80% for ndaa_fy27_final
+    against 21.88% for the sum of its parts' medians (match_ndaa10323 18.54, csa_ndaa10301 2.79, remote_ndaa10321e 0.55,
+    overwatch_ndaa10321 0.01), above the bound sum x 1.1 + 0.05 = 24.12. It passed on the old grid. Recomputed paired per draw on the
+    grid's code path and draws (validation/pilz/merge_integ/src/q16_additivity.py, 10,000 draws, seeds 1-5 x 2,000; reproduces the five
+    grid medians to 0.01; validation/pilz/merge_integ/Q16_ADDITIVITY.csv, run at 9fcf9b45, clean tree). Package minus the sum of its parts,
+    median (5th-95th): defaults 1.04 pp (-0.69 to 5.48); demand_response off 0.43 (-0.92 to 2.80); smuggled_fab (the smuggling rule
+    before) 0.20 (-0.10 to 1.28). Two terms, split by the package at the CSA part's reach row: (i) the package's own smuggled reach row
+    nonfab.smuggled.reach.ndaa_fy27_pkg (0|0.25|0.5, the CSA's 0|0.2|0.5 plus Sec. 10322(a)'s civil penalty, D-RS-FIX237-05; 10322 is
+    not one of the parts): 0.47 (-1.14 to 3.36) under the defaults, 0.38 with the response off, 0.08 under smuggled_fab (drawn at the CSA
+    row's quantile from another family, so the pair can go either way on a draw); (ii) the interaction (package at the CSA reach minus
+    the sum): 0.56 (0.06 to 2.56) under the defaults, 0.03 (0.00 to 0.19) with the response off, 0.12 under smuggled_fab; Sec. 10323 +
+    the CSA alone gives 0.54 (0.05 to 2.54), so it is the CSA x Sec. 10323 complementarity. Mechanism (the lead's hypothesis,
+    confirmed): after Sec. 10323's domestic cut the demand response adds smuggled chips (model.smuggled_response replace,
+    D-PILZ-MERGE-SMUGGLING-03) on a larger world-anchored stream (model.smuggled_anchor world, D-PILZ-MERGE-SMUGGLING-01); the CSA cuts
+    that stream, so together they take more than apart. With the response off the parts are additive. Under the new defaults both terms
+    grow because the CSA's own cut grows (0.50 to 2.79). The rest of the cell gap (2.92 against a paired 1.04) is that a sum of
+    medians (21.88) is not the median of the per-draw sum (22.81). The test's premise (sub-additivity within 10%) no longer holds by
+    design. The grid test keeps its lower bound (the largest part) and its 10% slack, and adds half the CSA part's cell to the upper
+    bound for the two smuggled-stream terms (about a quarter and a fifth of the CSA cell); 24.80 <= 25.52. A new test,
+    test_package_q16_additive_without_the_demand_response, checks the property itself, paired on seed 1 x 1,000: with the response off
+    the package at the CSA reach row is within 0.25 pp of the sum of its parts (median); with it on the excess is positive and below the
+    CSA part's own cut. No value, parameter or default moves. Independent check (subagent, read-only): same quantity as the grid cell,
+    no bug; its two points (bound too loose at the full CSA cell, results not in the repo) are taken up here.
+- id: D-PILZ-MERGE-RELEASE-03
+  title: 'The public v1.1.0 tree names repository paths, not internal scratch paths: the 109 PBW/PW5H/PW5S rows point at their committed claims files, debate records at validation/pilz/debates/'
+  date: 2026-12-18
+  deviations: []
+  text: >-
+    D-PILZ-MERGE-RELEASE-03. (release worker, final check A21.) The internal repository keeps every record as written (evidence is
+    append-only; the 109 PBW-* / PW5H-* / PW5S-* rows keep the scratch legacy_file they were ingested with and resolve through
+    archive/PATH_MAPPING.csv, D-PILZ-MERGE-RELEASE-01). The public v1.1.0 tree is a scrubbed copy, as v1.0.0 was (local paths and
+    identity terms rewritten in shipped files only): there the 109 rows' legacy_file is the committed path itself
+    (evidence/provenance/pilz/bandwidth/claims_pbw.csv, claims_cts_g4.csv; evidence/provenance/pilz/wafer/history_claims.csv,
+    split_claims.csv), the four mapping rows that only served those scratch paths are dropped, and text that cites a lane debate
+    record by its working folder names the committed copy
+    validation/pilz/debates/<lane>/<name>.csv (D-PILZ-MERGE-INTEG-08); citations of checker notes and memos that are not shipped are
+    paraphrased. tests/test_pilz_release_fixes.py selects the 109 rows by collection and id prefix, so it checks both trees (each row
+    equals its committed claims-file row). In the public tree the 17 Dec 2026 call's title is also written in place (sources.csv,
+    PILZSMUG-010..013, claims_pilzsmug.csv; the source_corrections.csv row that overlaid it is dropped), and the 4 Dec 2026
+    interview's title loses its internal handling note. No value, parameter or default moves.

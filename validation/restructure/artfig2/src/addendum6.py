@@ -184,7 +184,7 @@ def run_a27b(gb, cfg0, table, grid, lib, a, checks):
     D["synergy"] = D["all"] - (D["goods"] + D["parts_only"] + D["service_only"])
     D["synergy_k"] = D["all"] - (D["tools_k"] + D["parts_only"] + D["service_only"])
     D["goods_minus_tools_k"] = D["goods"] - D["tools_k"]
-    unit = "months behind China's no-new-controls path, end-2030 (frontier-usable installed)"
+    unit = f"months behind China's no-new-controls path, end-2030 ({st.stock_basis(a.qexport)})"
     K = [dict(key=f"layers_{s}_2030", state=s, unit=unit, **quant(D[s])) for s in A27B]
     for k, u in (
         ("synergy", "months, per run: all - (goods + parts_only + service_only)"),
@@ -239,7 +239,7 @@ def run_rental(gb, cfg0, table, grid, lib, a, checks):
                     label=lab,
                     cls="named state (range only)",
                     date=f"end-{y}Q4",
-                    unit="months behind China's no-new-controls path (frontier-usable installed)" + (", per run vs the package" if "minus" in k else ""),
+                    unit=f"months behind China's no-new-controls path ({st.stock_basis(a.qexport)})" + (", per run vs the package" if "minus" in k else ""),
                     p05=q["p05"],
                     p95=q["p95"],
                     n=q["n"],

@@ -45,7 +45,9 @@ SCEN = {
 
 
 def _cfg():
-    return yaml.safe_load(open(ROOT / "configs" / "toy.yaml"))
+    cfg = yaml.safe_load(open(ROOT / "configs" / "toy.yaml"))
+    # D-PILZ-MERGE-ALLCOMPUTE-01: the phase-7 block's tests exercise the frontier-usable stock (the default before; variant stock_fu_t2k)
+    return variant_cfg(cfg, "stock_fu_t2k")
 
 
 def _old_runs(simulate, cfg, table, grid):
@@ -55,6 +57,7 @@ def _old_runs(simulate, cfg, table, grid):
     # D-RS-INT-38: chain7_phase6 holds every later change at its old setting; the fade switch (D-RS-FADE-07, ruling 0a) came later,
     # so its rule before (fade_form continuous, variant fade_form_continuous) is pinned here too
     base_cfg = variant_cfg(variant_cfg(cfg, "chain7_phase6"), "fade_form_continuous")
+    base_cfg = variant_cfg(base_cfg, "us_site_migration_none")  # D-PILZ-MERGE-REMOTE-01 came later too: its rule before (no migration)
     out = {}
     for o, flags in OLD.items():
         c = base_cfg | {"model": base_cfg["model"] | flags}
@@ -269,7 +272,13 @@ def test_scarcity_stretches_a_scenarios_economic_life_only(default, draws):
         assert np.array_equal(b_lo["N_Z"], b_hi["N_Z"]) and np.array_equal(b_lo["C"], b_hi["C"])
         for name, c_a in SCEN.items():
             z_lo, z_hi = china.simulate(lo, cfg, grid, c_a, base=b_lo), china.simulate(hi, cfg, grid, c_a, base=b_hi)
-            assert np.all(z_hi["N_Z"] >= z_lo["N_Z"] * (1 - 1e-12))
+            # D-PILZ-MERGE-SMUGGLING-02: under smuggled_anchor world (the default) the demand response's smuggled channel, a share of a
+            # larger stream, can restore a little more for the shorter life (measured at most 0.066% of the stock on these draws, 0
+            # under fab or with the response off); exact under the rule before (fab), bounded under the default
+            assert np.all(z_hi["N_Z"] >= z_lo["N_Z"] * (1 - 1e-3))
+            f = _with(cfg, smuggled_anchor="fab")
+            fb_lo, fb_hi = china.simulate(lo, f, grid), china.simulate(hi, f, grid)
+            assert np.all(china.simulate(hi, f, grid, c_a, base=fb_hi)["N_Z"] >= china.simulate(lo, f, grid, c_a, base=fb_lo)["N_Z"] * (1 - 1e-12))
             if name != "conc":  # a licensing concession adds imports, so its stock can pass the baseline's with or without scarcity
                 assert np.all(z_hi["N_Z"] <= b_hi["N_Z"] * (1 + 1e-12)) and np.all(z_hi["C"] <= b_hi["C"] * (1 + 1e-12))
             fixed = china.simulate(hi, _with(cfg, scarce_life="none"), grid, c_a, base=b_hi)
@@ -300,7 +309,9 @@ def test_default_never_beats_the_baseline_and_a_zero_cut_is_the_baseline(default
     for p in draws:
         base = china.simulate(p, cfg, grid)
         zero = china.simulate(p, cfg, grid, {lever: 0.0 for lever in ("US", "NL", "JP", "CHIPS")}, base=base)
-        assert all(np.array_equal(zero[k], base[k]) for k in ("N_Z", "C", "C_used", "rented"))
+        # D-PILZ-MERGE-REMOTE-01: under US-site migration (the default) the baseline adds the migrated compute after its loop and a
+        # scenario reads it with its leased compute, so N_Z and C agree to rounding (about 1e-14), not bit for bit
+        assert all(np.allclose(zero[k], base[k], rtol=1e-12, atol=1e-12) for k in ("N_Z", "C", "C_used", "rented"))
         for c_a in (SCEN["cut"], SCEN["partial"]):
             z = china.simulate(p, cfg, grid, c_a, base=base)
             for k in ("N_Z", "C", "C_used", "C_used_flat", "C_used_trend"):
@@ -327,7 +338,9 @@ def test_licensed_fill_stops_at_the_cap_and_the_ration_state_grows_at_its_own_ra
     cfg, _, grid = default
     # the cap as phase 7 had it: a concession never raises it (phase 8's Q16: tests/test_phase8_sta.py)
     # FX11: the ration state as phase 7 had it, uncapped (licensed_cap true, the rule before; the cap on both: test_demand_response.py)
-    fill, ration = _with(cfg, licensed_state="fill", licensed_cap_rise="none"), _with(cfg, licensed_state="ration", licensed_cap=True)
+    # licensed_hk_stock off: the states' own rules (D-PILZ-MERGE-H200-05's Hong Kong landing replaces 2027's flow by design)
+    fill = _with(cfg, licensed_state="fill", licensed_cap_rise="none", licensed_hk_stock="off")
+    ration = _with(cfg, licensed_state="ration", licensed_cap=True, licensed_hk_stock="off")
     for p in draws:
         sc, unit = china.nonfab_unit(p, fill)  # D-RS-F1R-01: the streams x sc and the cap / unit in the model's unit
         cap = p["nonfab.licensed.cap"] / unit
@@ -350,6 +363,7 @@ def test_licensed_fill_stops_at_the_cap_and_the_ration_state_grows_at_its_own_ra
 
 def test_rented_rule_with_probability_zero_changes_nothing_and_cuts_its_reach_when_drawn(default, draws):
     cfg, _, grid = default
+    cfg = _with(cfg, rented_us_migration="none")  # D-PILZ-MERGE-REMOTE-01: the rule's own cut, without US-site migration (tested apart)
     none = _with(cfg, rented_rule="none")
     for p in draws[:5]:
         q = dict(p, **{"nonfab.rented.rule_prob": 0.0})
@@ -446,6 +460,10 @@ def test_nonfab_unit_puts_the_whole_block_in_the_draws_unit(default, draws):
         for k in o["nonfab"]:
             assert np.allclose(o["nonfab"][k], x["nonfab"][k] * sc, rtol=1e-12, atol=0), k
         # in M H100e (pipeline.levels: x / chip_rate[0] x conv.output_mh100e_q), a baseline stream at t=0 (no reach) is its share x 0.30
+        # (the smuggled share row is the stream under smuggled_anchor fab; world, the default, is a share of world volume:
+        # tests/test_pilz_smuggling.py, D-PILZ-MERGE-SMUGGLING-01)
+        of = china.simulate(p, _with(plain, smuggled_anchor="fab"), grid)
         for k in ("smuggled", "rented", "compliant"):
-            mh = o["nonfab"][k][0] / o["chip_rate"][0] * p["conv.output_mh100e_q"]
+            z = of if k == "smuggled" else o
+            mh = z["nonfab"][k][0] / z["chip_rate"][0] * p["conv.output_mh100e_q"]
             assert np.isclose(mh, p[f"nonfab.{k}.share"] * p["nonfab.x_unit_mh100e"], rtol=1e-12), k

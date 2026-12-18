@@ -247,13 +247,36 @@ def test_each_step_turns_on_one_change(setup):
     assert chains and all(cfg["variants"][name].get("west_reroute") == "instant" for name in chains)
     # D-RS-CUTSTART-01b (d): likewise every chain step carries the cut-start draw before and LAGFIX-06's lookup before; checked here,
     # then left out of the step-by-step comparisons
-    later = {"cut_start_floor": "none", "lag_rule": "lagfix02"}
+    # D-PILZ-MERGE-SMUGGLING-01/-02: and the smuggled stream before the flip (smuggled_anchor fab)
+    # D-PILZ-MERGE-SMUGGLING-03: and its response without the one-for-one bound (smuggled_response share)
+    # D-PILZ-MERGE-INTEG-06: and the other PILZ merge flips' rules before (no Hong Kong H200 landing, no US-site migration, the US stock
+    # unmirrored, and the frontier-usable stock where the step sets no stock definition of its own: the five phase-6/7 steps keep all)
+    later = {
+        "cut_start_floor": "none",
+        "lag_rule": "lagfix02",
+        "smuggled_anchor": "fab",
+        "smuggled_response": "share",
+        "licensed_hk_stock": "off",
+        "rented_us_migration": "none",
+        "us_stock_mirror": "off",
+    }
     assert all({k: cfg["variants"][name].get(k) for k in later} == later for name in chains)
+    stock = {name: cfg["variants"][name]["stock_def"] for name in chains}
+    assert {n for n, x in stock.items() if x != "fu"} == {"chain7_phase6", "chain7_fix008", "chain7_d6", "chain7_q3", "chain7_q5"}
+    assert all(stock[n] == "all" for n in ("chain7_phase6", "chain7_fix008", "chain7_d6", "chain7_q3", "chain7_q5"))  # their own (all chips)
+
+    def pilz_fu(name, k, x):  # the PILZ merge's stock rule before, left out of the step-by-step comparisons as the keys above
+        return name in chains and k == "stock_def" and x == "fu"
+
     v = {
         name: (
-            {k: x for k, x in d.items() if k not in D345_OLD and k != "west_reroute" and k not in later and not (name in d309 and k == "west_perf")}
+            {
+                k: x
+                for k, x in d.items()
+                if k not in D345_OLD and k != "west_reroute" and k not in later and not (name in d309 and k == "west_perf") and not pilz_fu(name, k, x)
+            }
             if name.startswith("chain8b_")
-            else {k: x for k, x in d.items() if not (name in chains and (k == "west_reroute" or k in later))}
+            else {k: x for k, x in d.items() if not (name in chains and (k == "west_reroute" or k in later)) and not pilz_fu(name, k, x)}
         )
         for name, d in cfg["variants"].items()
     }

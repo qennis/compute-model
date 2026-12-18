@@ -201,7 +201,11 @@ def test_legacy_reproduces_the_old_draw_bit_for_bit(setup, draws):
     old = _old_core()
     on, OX = old.sample(table, N, 1, *old.sampling_args(cfg))
     assert list(on) == list(names)
-    assert np.array_equal(OX, XL)
+    # D-PILZ-WAFER-02: split.ai_share.g_near is a tied twin of fleet.logic.ai_use_growth_q, a tie the old core does not know
+    # D-PILZ-MERGE-MIRROR-01: likewise the US large-cluster share rows other than 2026, tied to the 2026 row
+    new_ties = {"split.ai_share.g_near"} | {f"west_core.us_fu_share.T2k.{y}" for y in (2024, 2025, 2027, 2028, 2029, 2030)}
+    keep = [j for j, n in enumerate(names) if n not in new_ties]
+    assert np.array_equal(OX[:, keep], XL[:, keep])
 
 
 def test_the_map_conditions_the_old_draw_on_the_floor(setup, draws):
@@ -251,7 +255,12 @@ def test_snapshots_kept_and_new_file():
     assert hashlib.sha256(a.read_bytes()).hexdigest() == hashlib.sha256(b.read_bytes()).hexdigest()
     from pipeline.runs import replicate
 
-    assert replicate.DEFAULT_SNAPSHOT.name == "replicate_headline_40_a5.csv"  # D-RS-A5COMBO-01: the combined state's new file
+    # D-RS-A5COMBO-01: the combined state's new file was _a5; the PILZ merge's flips took _pilzcand (D-PILZ-MERGE-INTEG-05), and _a5 is
+    # kept and checked in the state before them (replicate.SNAPSHOT_STATE)
+    # D-PILZ-MERGE-SMUGGLING-03: then _pilzsmresp (smuggled_response replace); _pilzcand is checked with share
+    assert replicate.DEFAULT_SNAPSHOT.name == "replicate_headline_40_pilzsmresp.csv"
+    assert replicate.SNAPSHOT_STATE["replicate_headline_40_pilzcand.csv"] == replicate.SHARE
+    assert replicate.SNAPSHOT_STATE["replicate_headline_40_a5.csv"] == replicate.PRE_PILZ_MERGE
     assert hashlib.sha256((snaps / "replicate_headline_40_cutstart.csv").read_bytes()).hexdigest().startswith("f9adbfa7beef36e8")
 
 
@@ -270,8 +279,17 @@ def test_cut_start_legacy_reproduces_the_cov239c_snapshot():
 @pytest.mark.snapshot
 def test_each_branch_default_is_reproduced_by_its_own_state():
     """D-RS-A5COMBO-01: the floor alone (lookup before) = _cutstart; the lookup alone (draw before) = _lagfix06."""
-    _replicate("--variant", "lag_rule_lagfix02", "--snapshot", "replicate_headline_40_cutstart.csv")
-    _replicate("--variant", "cut_start_legacy", "--snapshot", "replicate_headline_40_lagfix06.csv")
+    _replicate("--variant", "lag_rule_lagfix02+smuggled_fab", "--snapshot", "replicate_headline_40_cutstart.csv")
+    _replicate("--variant", "cut_start_legacy+smuggled_fab", "--snapshot", "replicate_headline_40_lagfix06.csv")
+
+
+@pytest.mark.snapshot
+def test_smuggled_fab_reproduces_the_a5_snapshot():
+    """D-PILZ-MERGE-SMUGGLING-01: the default before the smuggled_anchor flip (_a5) is the variant smuggled_fab, bit for bit."""
+    _replicate("--variant", "smuggled_fab", "--snapshot", "replicate_headline_40_a5.csv")
+    _replicate("--variant", "smuggled_fab")  # its own snapshot, _a5's byte copy
+    snaps = ROOT / "tests" / "snapshots"
+    assert (snaps / "replicate_headline_40_smuggled_fab.csv").read_bytes() == (snaps / "replicate_headline_40_a5.csv").read_bytes()
 
 
 def test_pins_predate_the_floor():

@@ -39,9 +39,11 @@ def _base():
 
 
 def _cfg(spec="default", **model):
+    """The config (a variant of it), with migration OFF unless the test asks for it: D-PILZ-MERGE-REMOTE-01 made share at the drawn m
+    the default, and these tests compare the flag's states against none (the rule before) explicitly."""
     cfg, _, _ = _base()
     c = variant_cfg(dict(cfg, phase2=cfg["phase6"]), spec)
-    return dict(c, model=dict(c["model"], **model))
+    return dict(c, model=dict(c["model"], **dict({"rented_us_migration": "none"}, **model)))
 
 
 def _P(c, n=4, seed=29, rows=None, put=None):
@@ -107,7 +109,7 @@ def test_blank_rows_refuse_to_run():
     cfg, table, grid = _base()
     table = table.copy()
     table.loc["nonfab.rented.us_migr.m_quarter", ["value_low", "value_central", "value_high"]] = ["", "", ""]
-    c = _cfg(rented_us_migration="share")
+    c = _cfg(rented_us_migration="share", rented_us_migr_m="quarter")
     names, X = sample(table, 2, 3, *sampling_args(c))
     with pytest.raises(AssertionError, match="not set"):
         bchina.simulate(batch.values_batch(table, names, X), c, grid)
@@ -260,7 +262,9 @@ def test_increment_clock_by_hand():
 def test_config_states_and_clock():
     """The config's stated clock (D-RS-USS-02 item 3) and m_cts computed from CTS's one-fifth net cut at rule_reach's central."""
     cfg, table, _ = _base()
-    assert cfg["model"]["rented_us_migration"] == "none" and cfg["model"]["rented_us_migr_clock"] in us_migration.CLOCKS
+    assert cfg["model"]["rented_us_migration"] == "share" and cfg["model"]["rented_us_migr_m"] == "drawn"  # D-PILZ-MERGE-REMOTE-01
+    assert cfg["model"]["rented_us_migr_clock"] in us_migration.CLOCKS
+    assert variant_cfg(cfg, "us_site_migration_none")["model"]["rented_us_migration"] == "none"  # the rule before
     r = float(load_params(cfg["params_dir"]).loc["nonfab.rented.rule_reach", "value_central"])
     m = float(load_params(cfg["params_dir"]).loc["nonfab.rented.us_migr.m_cts", "value_central"])
     assert m == round(1 - 0.2 / r, 2) == 0.64
@@ -301,3 +305,70 @@ def test_increment_clock_falling_removed_pool(lag, ramp):
         "increment",
     )
     assert np.array_equal(B[0], got) and np.array_equal(B[1], got)
+
+
+# --- the drawn state (D-PILZ-MERGE-REMOTE-01) ---------------------------------------------------------------------------------------
+
+DRAWN_TEST = {"nonfab.rented.us_migr.m_drawn": [0.1, 0.3, 0.6]}  # a TEST range (the committed row's values are in params/)
+
+
+def test_drawn_m_is_one_point_state_per_draw():
+    """rented_us_migr_m drawn reads nonfab.rented.us_migr.m_drawn per draw: m is (N,), the draws' own values, and each draw's migrated
+    compute equals a point-state run at that draw's m (m_cts set to it), bit for bit, on the stated clock."""
+    _, _, grid = _base()
+    c = _cfg(rented_us_migration="share", rented_us_migr_m="drawn")
+    P = _P(c, n=4, seed=43, rows=DRAWN_TEST)
+    m, _, _ = us_migration.rows(P, c["model"])
+    assert m.shape == (4,) and np.array_equal(m, np.asarray(P["nonfab.rented.us_migr.m_drawn"], dtype=float))
+    assert np.all((m >= 0.1) & (m <= 0.6)) and len(set(m)) == 4
+    out = bchina.simulate(P, c, grid)
+    assert out["rented_us"].any()
+    for i in range(4):
+        Pi = batch.draw(P, i)
+        Pi["nonfab.rented.us_migr.m_cts"] = float(m[i])
+        pt = china.simulate(Pi, _cfg(rented_us_migration="share", rented_us_migr_m="cts"), grid)
+        assert np.allclose(pt["rented_us"], out["rented_us"][i], rtol=1e-12, atol=1e-15)
+        assert np.allclose(pt["N_Z"], out["N_Z"][i], rtol=1e-12, atol=1e-15)
+
+
+def test_engine_parity_drawn():
+    """china.simulate per draw against bchina (numpy and kernel paths) under the drawn state, bit for bit."""
+    _, _, grid = _base()
+    c = _cfg(rented_us_migration="share", rented_us_migr_m="drawn")
+    P = _P(c, n=3, seed=47, rows=DRAWN_TEST)
+    runs = {}
+    try:
+        for on in (True, False):
+            bchina_jit.ON = on
+            runs[on] = bchina.simulate(P, c, grid, full=True)
+    finally:
+        bchina_jit.ON = True
+    assert _bit_equal(runs[True], runs[False]) and runs[True]["rented_us"].any()
+    for i in range(3):
+        s = china.simulate(batch.draw(P, i), c, grid)
+        assert all(np.array_equal(s[k], runs[False][k][i]) for k in ("N_Z", "rented", "rented_us", "C"))
+
+
+def test_drawn_row_read_only_when_selected():
+    """core.unread_rows: m_drawn is unread under none and under any other state; read (absent from the map) under share + drawn."""
+    from model.core import unread_rows
+
+    cfg, table, _ = _base()
+    row = "nonfab.rented.us_migr.m_drawn"
+    assert row in table.index and float(table.loc[row, "value_high"]) > float(table.loc[row, "value_low"])  # a ranged row, drawn
+    names = list(table.index)
+    assert row not in unread_rows(dict(cfg, model=dict(cfg["model"], rented_us_migration="share", rented_us_migr_m="drawn")), names)
+    assert row in unread_rows(dict(cfg, model=dict(cfg["model"], rented_us_migration="none")), names)
+    assert row in unread_rows(dict(cfg, model=dict(cfg["model"], rented_us_migration="share", rented_us_migr_m="cts")), names)
+    assert "nonfab.rented.us_migr.m_quarter" in unread_rows(dict(cfg, model=dict(cfg["model"], rented_us_migr_m="drawn")), names)
+
+
+@pytest.mark.snapshot
+def test_rule_before_reproduces_its_snapshot():
+    """The variant us_site_migration_none (the default before D-PILZ-MERGE-REMOTE-01) reproduces the default's snapshot taken before
+    it (replicate_headline_40_us_site_migration_none.csv, a byte copy of replicate_headline_40_a5.csv at 1b26f3c4) to 1e-12."""
+    import subprocess
+    import sys
+
+    r = subprocess.run([sys.executable, "-m", "pipeline.runs.replicate", "--check", "--variant", "us_site_migration_none"], capture_output=True, text=True)
+    assert r.returncode == 0, r.stdout[-2000:] + r.stderr[-2000:]

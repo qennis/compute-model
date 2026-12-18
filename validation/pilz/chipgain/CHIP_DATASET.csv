@@ -1,0 +1,38 @@
+chip,vendor,class,release_year,release_year_ev,ops8_tops,basis,ops8_ev,h100e_per_package,node_class,node_name,node_name_ev,foundry,foundry_ev,die_count,die_count_ev,die_area_mm2,die_area_mm2_ev,compute_area_mm2,transistors_bn,transistors_bn_ev,ops_per_mm2,density_mtr_mm2,ops_per_btr,in_pkg_fit,in_area_fit,exclude_reason
+V100,NVIDIA,gpu,2017.359,CHG-W-002,125,fp16_only,CHG-W-001,,16/12nm,12nm FFN,CHG-W-006,TSMC,CHG-W-007,1,CHG-W-003,815,CHG-W-004,815,21.1,CHG-W-005,0.1534,25.9,5.924,n,n,no 8-bit tensor path (FP16 only)
+T4,NVIDIA,gpu,2018.698,CHG-W-009,130,int8,CHG-W-008,0.066,16/12nm,12nm FFN,CHG-W-013,TSMC,CHG-W-014,1,CHG-W-010,545,CHG-W-011,545,13.6,CHG-W-012,0.2385,25.0,9.559,y,y,
+A100,NVIDIA,gpu,2020.370,CHG-W-016,624,int8,CHG-W-015,0.315,7nm,N7,CHG-W-020,TSMC,CHG-W-021,1,CHG-W-017,826,CHG-W-018,826,54.2,CHG-W-019,0.7554,65.6,11.513,y,y,
+A30,NVIDIA,gpu,2021.281,CHG-W-023,330,int8,CHG-W-022,0.167,7nm,N7,CHG-W-027,TSMC,CHG-W-028,1,CHG-W-024,826,CHG-W-025,826,54.2,CHG-W-026,0.3995,65.6,6.089,n,n,derated GA100 bin (same die as A100)
+A10,NVIDIA,gpu,2021.281,CHG-W-030,250,int8,CHG-W-029,0.126,10/8nm,8N,CHG-W-034,Samsung,CHG-W-035,1,CHG-W-031,628,CHG-W-032,628,28.3,CHG-W-033,0.3981,45.1,8.834,y,y,
+H100 SXM,NVIDIA,gpu,2022.625,CHG-W-053,1979,fp8,CHG-W-036,1.000,5/4nm,4N,CHG-W-040,TSMC,CHG-W-041,1,inferred: monolithic GH100 (die area row),814,CHG-W-038,814,80,CHG-W-039,2.4312,98.3,24.738,y,y,
+H200,NVIDIA,gpu,2024.881,CHG-W-057,1979,fp8,CHG-W-055,1.000,5/4nm,4N,CHG-W-050,TSMC,CHG-W-051,1,inferred: monolithic GH100 (die area row),814,CHG-W-048,814,80,CHG-W-049,2.4312,98.3,24.738,y,n,same GH100 die as H100 (memory upgrade)
+H20,NVIDIA,gpu,2024.0,inferred: Epoch's row (2023-11-09 announcement) shipped from early 2024,296,int8,CHG-E-004,0.150,5/4nm,,,,,1,inferred: a cut-down GH100 (monolithic),814,inferred: GH100 die (CHG-W H100 rows),814,80,inferred: GH100 die (CHG-W H100 rows),0.3636,98.3,3.700,n,n,export-control derated GH100 (same die as H100)
+L40S,NVIDIA,gpu,2023.604,CHG-W-060,733,fp8,CHG-W-058,0.370,5/4nm,4N,CHG-W-070,TSMC,CHG-W-071,1,CHG-W-061,609,CHG-W-066,609,76.3,CHG-W-067,1.2036,125.3,9.607,y,y,
+L4,NVIDIA,gpu,2023.223,CHG-W-064,242.5,fp8,CHG-W-062,0.123,5/4nm,4N,CHG-W-072,TSMC,CHG-W-073,1,CHG-W-065,294,CHG-W-068,294,35.8,CHG-W-069,0.8248,121.8,6.774,y,y,
+B200,NVIDIA,gpu,2024.875,CHG-W-076,4500,fp8,CHG-W-074,2.274,5/4nm,4NP,CHG-W-082,TSMC,CHG-W-083,2,CHG-W-080,,,,208,CHG-W-081,,,21.635,y,y,
+B300,NVIDIA,gpu,2025.695,CHG-W-079,4500,fp8,CHG-W-077,2.274,5/4nm,4NP,CHG-W-086,TSMC,CHG-W-087,2,CHG-W-084,,,,208,CHG-W-085,,,21.635,y,y,
+Rubin (VR200),NVIDIA,gpu,2026.625,CHG-W-090,17500,fp8,CHG-W-088,8.843,3nm,3N,CHG-W-091,TSMC,CHG-W-092,,,,,,338,CHG-W-093,,,51.775,y,y,
+MI100,AMD,gpu,2020.876,CHG-W-095,92.3,int8,CHG-W-094,0.047,7nm,7nm,CHG-W-096,TSMC,CHG-W-097,1,CHG-W-100,750,CHG-W-098,750,25.6,CHG-W-099,0.1231,34.1,3.605,n,n,AMD page's INT8 92.3 is suspect (equals its INT4 and BF16 figures)
+MI250X,AMD,gpu,2021.854,CHG-W-102,383,int8,CHG-W-101,0.194,7nm,6nm,CHG-W-103,TSMC,CHG-W-104,2,CHG-W-105,790,CHG-W-106,1580,58,CHG-W-107,0.2424,36.7,6.603,y,y,
+MI300X,AMD,gpu,2023.932,CHG-W-110,2614.9,fp8,CHG-W-108,1.321,5/4nm,N5 (XCD) / N6 (IOD),CHG-W-111,TSMC,CHG-W-112,8,CHG-W-114,,,,153,CHG-W-113,,,17.091,y,y,
+MI325X,AMD,gpu,2024.776,CHG-W-117,2614.9,fp8,CHG-W-115,1.321,5/4nm,N5 (XCD) / N6 (IOD),CHG-W-118,TSMC,CHG-W-119,8,CHG-W-121,,,,153,CHG-W-120,,,17.091,y,n,same silicon as MI300X
+MI355X,AMD,gpu,2025.448,CHG-W-126,5000,fp8,CHG-W-124,2.527,3nm,N3P (XCD) / N6 (IOD),CHG-W-127,TSMC,CHG-W-128,8,CHG-W-130,,,,185,CHG-W-129,,,27.027,y,y,
+MI455X,AMD,gpu,,,19444,fp8,CHG-W-131,9.825,,,,,,,,,,,,,,,,n,y,
+Gaudi2,Intel,asic,2022.37,inferred: Intel launch May 2022 (Epoch row 2022-05-10),865,fp8,CHG-W-132,0.437,7nm,7nm,CHG-W-133,,,1,"inferred: monolithic (Gaudi3 is the first two-die Gaudi, CHG-W Gaudi3 die_count)",,,,,,,,,y,y,
+Gaudi3,Intel,asic,2024.500,CHG-W-138,1678,fp8,CHG-W-134,0.848,5/4nm,5nm,CHG-W-135,TSMC,CHG-W-136,2,CHG-W-137,,,,,,,,,y,y,
+TPU v4,Google,asic,2021.500,CHG-W-143,275,int8,CHG-W-139,0.139,7nm,7nm,CHG-W-140,,,,,<600,CHG-W-141,,22,CHG-W-142,,,12.500,y,y,
+TPU v5e,Google,asic,2023.500,CHG-W-146,393,int8,CHG-W-144,0.199,,,,,,1,CHG-W-147,325,CHG-W-145,325,,,1.2092,,,y,y,
+TPU v5p,Google,asic,2023.500,CHG-W-149,459,fp8_emulated,CHG-W-148,0.232,,,,,,,,,,,,,,,,n,n,FP8 emulated at the BF16 rate
+TPU v6e,Google,asic,2024.500,CHG-W-152,1836,int8,CHG-W-150,0.928,,,,,,,,,,,,,,,,y,y,
+TPU v7 Ironwood,Google,asic,2025.292,CHG-W-155,4614,fp8,CHG-W-153,2.331,,,,,,2,CHG-W-154,,,,,,,,,y,y,
+Trainium2,AWS,asic,,,1299,fp8,CHG-E-006,0.656,,,,,,,,,,,,,,,,n,y,
+Ascend 910,Huawei,asic,2019.645,CHG-C-003,512,int8,CHG-C-002,0.259,7nm,N7+ (7nm EUV),CHG-C-004,TSMC,CHG-C-005,1,CHG-C-006,456,CHG-C-007,456,,,1.1228,,,y,y,
+Ascend 910B,Huawei,asic,2023.0,inferred: CSET (CHG-C-013) 'likely released in 2022' but not marketed externally before early 2023,752,fp16x2,"derived: 2 x CHG-E-001 (DaVinci INT8 = 2 x FP16, CHG-C Ascend 910 rows 512 / 256)",0.380,SMIC 7nm (N+1/N+2),SMIC N+2 (7nm-class),CHG-C-014,SMIC,CHG-C-015,1,CHG-C-016,665.61,CHG-C-017,665.61,,,1.1298,,,y,y,
+Ascend 910C,Huawei,asic,2025.125,CHG-C-019,1504,int8,CHG-E-002,0.760,SMIC 7nm (N+1/N+2),SMIC N+2 or TSMC N7 (910B-class dies),inferred: 910B-class dies (CHG-C 910C die_count note),,,2,CHG-C-020,665.61,RASC-027,1331.22,,,1.1298,,,y,n,two 910B-class dies (same die)
+Ascend 950PR,Huawei,asic,2026.125,CHG-C-023,1000,fp8,CHG-C-022,0.505,SMIC 7nm (N+1/N+2),"SMIC N+2 (expert call; N+3 by another inference, RASC-018)",RASC-014,,,2,RASC-001,410,RASC-014,820,,,1.2195,,,y,y,
+Ascend 960,Huawei,asic,2027.125,MDS-054,2000,fp8,CHG-C-026,1.011,SMIC 7nm (N+1/N+2),"SMIC N+2 (the 950 die, expert call)",RASC-015,,,4,RASC-015,410,RASC-015,1640,,,1.2195,,,y,n,"four 950 dies (same die, expert call)"
+Ascend 970,Huawei,asic,2028.875,CHG-C-029,4000,fp8,CHG-C-028,2.021,SMIC N+3,SMIC N+3 (expert call),RASC-016,,,4,RASC-016,660,RASC-016,2640,,,1.5152,,,y,y,
+Biren BR100,Biren,gpu,2022.625,CHG-C-034,2048,int8,CHG-C-032,1.035,7nm,7nm-class,CHG-C-035,TSMC,CHG-C-036,2,CHG-C-037,537,CHG-C-038,1074,77,CHG-C-039,1.9069,71.7,26.597,y,y,
+Cambricon Siyuan 370,Cambricon,asic,2021.840,CHG-C-045,,,,,7nm,7nm,CHG-C-046,,,2,CHG-C-047,,,,39,CHG-C-048,,,,n,y,
+Cambricon Siyuan 590,Cambricon,asic,2024.625,CHG-C-052,512,int8,CHG-E-005,0.259,SMIC 7nm (N+1/N+2),SMIC N+2,CHG-C-050,SMIC,CHG-C-051,,,,,,,,,,,y,y,
+Moore Threads MTT S4000,Moore Threads,gpu,2023.967,CHG-C-056,200,int8,CHG-C-055,0.101,,,,,,,,,,,,,,,,y,y,

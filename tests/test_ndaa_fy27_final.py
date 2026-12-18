@@ -245,8 +245,59 @@ def _grid_q16(combos):
 
 def test_package_q16_central_within_its_parts_band():
     """China's installed compute (q16, % difference from baseline, central): the package's cell lies between its largest part's and
-    the sum of its parts' (standalone cells), 10% relative slack for the interactions."""
+    the sum of its parts' (standalone cells) plus the smuggled channel's excess, half the CSA part's cell (D-PILZ-MERGE-INTEG-09,
+    validation/pilz/merge_integ/Q16_ADDITIVITY.csv). The excess has two terms, both on the smuggled stream: the package's own reach row
+    (nonfab.smuggled.reach.ndaa_fy27_pkg 0.25 at the central against the CSA part's 0.2: Sec. 10322(a)'s penalty, not a part; about a
+    quarter of the CSA cell) and the CSA x Sec. 10323 complementarity through the demand response (paired median 0.56 pp, a fifth of the
+    CSA cell's 2.79). The 10% slack covers the interactions elsewhere and that a sum of medians is not the median of the sum (21.88
+    against 22.81 on grid-20261218-4b99f683)."""
     v = _grid_q16((PKG, *PARTS))
     parts = [abs(v[p]) for p in PARTS]
     pkg = abs(v[PKG])
-    assert max(parts) * 0.9 - 0.05 <= pkg <= sum(parts) * 1.1 + 0.05, (v, PKG)
+    assert max(parts) * 0.9 - 0.05 <= pkg <= sum(parts) * 1.1 + 0.05 + 0.5 * abs(v["csa_ndaa10301"]), (v, PKG)
+
+
+def _q16_paired(combos, extra, seed=1, n=1000):
+    """China's installed-compute cut at the draw's cut quarter + 16 (100 (1 - shocked / baseline), the grid's compute_pct cell on
+    one seed), per draw, for each (name, cfg_model, c_A), on the same draws; model settings `extra` on top of the defaults."""
+    import numpy as np
+
+    import grid.build as gb
+    from model import bseries
+
+    cfg0, table, grid, _ = gb.setup()
+    pr.set_cut_high(table)
+    P = gb.batch_P(table, cfg0, seed, n)
+    qs, out = grid.quarter_steps, {}
+    for k, cm, cA in combos:
+        cfg = dict(cfg0, model={**cfg0["model"], **cm, **extra})
+        Pd = bseries.derived(P, cfg)
+        cut = bseries.cut_steps(Pd, grid) // grid.spq
+        base = bseries._china(Pd, cfg, grid, None, None)
+        run = bseries._china(Pd, cfg, grid, dict(cA), base)
+        zs, z0 = bseries._level(run, "installed")[:, qs], bseries._level(base, "installed")[:, qs]
+        out[k] = 100 * (1 - (zs / z0)[np.arange(n), cut + 16])
+    return out
+
+
+def _q16_combos(lib):
+    """The parts, and the package with the CSA part's smuggled reach row (so it holds exactly its parts' channels)."""
+    pkg, csa = mi(lib, PKG), mi(lib, "csa_ndaa10301")
+    cA = {**pkg.c_A, "reach:CHIPS_smuggled": csa.c_A["reach:CHIPS_smuggled"]}
+    return [("pkg", dict(pkg.cfg_model), cA)] + [(p, dict(mi(lib, p).cfg_model), dict(mi(lib, p).c_A)) for p in PARTS]
+
+
+def test_package_q16_additive_without_the_demand_response(lib):
+    """D-PILZ-MERGE-INTEG-09: the package (at the CSA part's reach row) against the sum of its parts, paired per draw. With the demand
+    response off the parts are additive (median excess under 0.25 pp; 10,000 draws: 0.03 pp). With it on (the default) the package is
+    super-additive, the CSA x Sec. 10323 complementarity (the smuggled chips the response would add back after Sec. 10323's domestic cut,
+    which the CSA cuts; 10,000 draws: 0.56 pp, 5th-95th 0.06-2.56), and below the CSA part's own cut."""
+    import numpy as np
+
+    combos = _q16_combos(lib)
+    off = _q16_paired(combos, {"demand_response": "off"})
+    ex_off = off["pkg"] - sum(off[p] for p in PARTS)
+    assert abs(float(np.median(ex_off))) < 0.25, float(np.median(ex_off))
+    on = _q16_paired(combos, {})
+    ex_on = on["pkg"] - sum(on[p] for p in PARTS)
+    assert 0 < float(np.median(ex_on)) < float(np.median(on["csa_ndaa10301"])), (float(np.median(ex_on)), float(np.median(on["csa_ndaa10301"])))

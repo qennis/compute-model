@@ -12,6 +12,7 @@ usage: python validation/restructure/artfig/src/grid_figs.py OUT_DIR [figure ...
 
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
 
@@ -23,6 +24,9 @@ sys.path[:0] = [str(LANE / "src"), str(LANE.parents[2])]
 import artgrid as G  # noqa: E402
 from artstyle import C, SRC_MODEL, finish, fmt_months, frame, ptitle, write  # noqa: E402
 from pipeline.paths import data_dir  # noqa: E402
+import stockdef  # noqa: E402  (the one headline stock definition; follows the export's manifest, so the 9 Dec fu export keeps its wording)
+
+STOCK = stockdef.HEADLINE_SHORT  # "frontier-usable" (9 Dec export) | "all installed AI chips"
 
 PKG = "ndaa_fy27_final+retal_tc"
 # D-RS-NORETAL-01: the NDAA article carries no retaliation. The export holds the package only paired with retal_tc; China's arrays are
@@ -33,7 +37,10 @@ M23 = "match_ndaa10323+retal_tc"
 FOLD = "match_ndaa10323_fold+retal_tcf"
 STAND = "match_ndaa10323_standdown+retal_tc"
 LAPSE = "match_ndaa10323_lapse+retal_tc"
-BASIS = "China alone; frontier-usable installed AI compute; months behind its own no-new-controls path"
+BASIS = (
+    f"China alone; {STOCK + ' installed AI compute' if stockdef.HEADLINE_DEF == 'fu' else stockdef.HEADLINE_LABEL}; "
+    "months behind its own no-new-controls path"
+)
 BAND = "5th-95th percentile of 10,000 model runs"
 SRC = f"{SRC_MODEL}, run {G.RUN} (build {G.BUILD})"
 FOOT = f"{SRC_MODEL}; run and code in caption"  # no run ids in the figure footer
@@ -135,7 +142,7 @@ PROVS = [
 ]
 
 
-A2CAL = LANE.parents[2] / "validation/restructure/artfig2/data/final/a2a4a7/A2_keys.csv"  # artfig2's outputs (D-RS-ARTFIG2-04), read-only
+A2CAL = Path(os.environ["MATCH_A2CAL"]) if os.environ.get("MATCH_A2CAL") else LANE.parents[2] / "validation/restructure/artfig2/data/final/a2a4a7/A2_keys.csv"  # artfig2's outputs (D-RS-ARTFIG2-04), read-only
 A2KEY = {
     "match_ndaa10323": "delay_match10323",
     "overwatch_ndaa10321": "delay_overwatch10321",
@@ -162,7 +169,7 @@ def a2(out, g):
     k = a2_calendar()
     fig, axes = frame(
         "Sec. 10323 does most of the work in the FY27 NDAA package",
-        "China's AI compute delay, months, from each provision alone and from the package. China alone; frontier-usable.\n"
+        "Delay, months, each provision alone and the package. China alone; " + STOCK + ".\n"
         "At end-2028 and end-2030 (cut starts in a drawn quarter, 2027Q3-2028Q2). Static China (no reallocation).\n"
         f"Bars: median; whiskers: {BAND}.",
         f"{SRC}; runs artfig2-a2a4a7",
@@ -342,8 +349,10 @@ def a8(out):
     P, M = G.china_delay_path(PKG), G.china_delay_path(M23)
     labels = ["end-2026Q4"] + [f"end-{q}" for q in G.manifest()["quarter_labels"]]
     x = np.arange(17)
+    words = {3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve"}
+    med30 = float(np.median(P[:, 16]))  # end-2030Q4 (step 16); the title reads the median, never a hand-written number
     fig, axes = frame(
-        "The package delays China's AI compute by about eight months by 2030",
+        f"The package delays China's AI compute by about {words.get(round(med30), f'{med30:.0f}')} months by 2030",
         "China's delay behind its no-new-controls path; static China (no reallocation).\n"
         "Line: median; band and dotted lines: 5th-95th percentile of 10,000 runs.",
         FOOT,
@@ -532,8 +541,8 @@ def a14(out):
         out,
         "A14",
         "Folding or standing down allied servicing gives back little of Sec. 10323's delay by 2030",
-        "China's delay, months, Sec. 10323 alone and two weakening states. China alone; frontier-usable. 5-95%, 10,000 runs.\n"
-        "Central: median + range; named states: range only. Stand-down returns allied servicing only; goods stay controlled.\n"
+        "Delay, months, Sec. 10323 and two weakening states. China alone; " + STOCK + ".\n"
+        "5-95%, 10,000 runs. Central: median + range; named states: range only. Stand-down: allied servicing only.\n"
         "The 'lapse' state equals the central through 2030 (sunset Dec 2031) and is not shown.",
         items,
     )
@@ -564,7 +573,7 @@ def a25(out):
         out,
         "A25",
         "An executive fold trims China's delay only slightly",
-        "China's delay, months (negative = China ahead of its no-new-controls path). China alone; frontier-usable.\n"
+        "Delay, months (negative = ahead of the no-new-controls path). China alone; " + STOCK + ".\n"
         f"{BAND}. Central rows: median + range; the fold: range only.\n"
         "No Hong Kong H200 release state is in the library, so that case is not modelled (footnote).",
         items,
@@ -653,9 +662,10 @@ def a15(out):
     rows = []
     res = {}
     for k, c, side in (("nnc", PKG, "baseline"), ("ndaa", PKG, "shocked")):
-        z = G.load(c, [f"china_installed_total_{side}", "us_installed_baseline", "us_installed_end2026_baseline"])
+        ub, u0 = G.us_key(c, "us_installed_baseline"), G.us_key(c, "us_installed_end2026_baseline")  # mirrored US when exported
+        z = G.load(c, [f"china_installed_total_{side}", ub, u0])
         cn = z[f"china_installed_total_{side}"]  # step 0..16 = end-2026Q4..end-2030Q4
-        us = np.column_stack([z["us_installed_end2026_baseline"], z["us_installed_baseline"]])  # same 17 dates; D-RS-NORETAL-01
+        us = np.column_stack([z[u0], z[ub]])  # same 17 dates; D-RS-NORETAL-01; D-PILZ-MERGE-MIRROR-01
         mult = us / cn
         yrs = np.array([years_behind_us(cn[i], us[i]) for i in range(len(cn))])
         yav = np.array([years_behind_us(cn[i], us[i], "average")[16] for i in range(len(cn))])
@@ -683,7 +693,7 @@ def a15(out):
         )
     fig, axes = frame(
         "Even without the package, China stays years behind the US",
-        "China alone vs the US alone; frontier-usable; package with static China.\nLine: median; band: 5th-95th percentile of 10,000 runs.",
+        f"China alone vs the US alone; {STOCK}; package with static China.\nLine: median; band: 5th-95th percentile of 10,000 runs.",
         FOOT,
         n_cols=2,
         sharey=False,
@@ -723,7 +733,7 @@ def a15(out):
             num(
                 f"lead_years_{k}_{y}",
                 f"years since the US had China's installed level, end-{y}, {k} (China alone vs US alone, "
-                "frontier-usable; observed US path in-sample, levels below the US's end-2026 level extrapolated at the US path's first-year rate, D-ART-A15-YB-01)",
+                f"{STOCK}; observed US path in-sample, levels below the US's end-2026 level extrapolated at the US path's first-year rate, D-ART-A15-YB-01)",
                 PKG_ALONE,
                 f"end-{y}",
                 "years",
@@ -772,7 +782,7 @@ def extra_keys(g):
             sh = z[f"china_added_q_domestic_{side}"][:, sl].sum(1) / z[f"china_added_q_total_{side}"][:, sl].sum(1)
             num(
                 f"domestic_share_adds_{k}_{y}",
-                f"share of China's {y} additions to its frontier-usable stock from its own fabs ({'package' if k == 'ndaa' else 'no new controls'})",
+                f"share of China's {y} additions to its {STOCK + ' stock' if stockdef.HEADLINE_DEF == 'fu' else 'installed AI chips (all cluster sizes)'} from its own fabs ({'package' if k == 'ndaa' else 'no new controls'})",
                 PKG_ALONE,
                 y,
                 "share",
@@ -817,7 +827,9 @@ def covered_keys():
     facilities is drawn from params_resp/ndaa10323_text.csv (grid/build.py PARAM_DIRS reads params_resp). Range only."""
     import subprocess
 
-    show = lambda f: (G.INTEG / f).read_text()  # the release tree (its files are those of the build; git history is not shipped)
+    def show(f):  # the file at the build's commit; a tree without that commit (a release copy) reads its own files
+        r = subprocess.run(["git", "-C", str(G.INTEG), "show", f"{G.BUILD}:{f}"], capture_output=True, text=True)
+        return r.stdout if r.returncode == 0 else (G.INTEG / f).read_text()
     assert "covered_tier: prohibit" in show("library/policies/match_ndaa10323.yaml")
     assert "base: match_ndaa10323" in show("library/policies/ndaa_fy27_final.yaml")
     import io

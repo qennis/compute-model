@@ -49,7 +49,10 @@ def snapshot(extra_model=None):
 
     cfg0, table, grid, lib = gb.setup()
     # D-RS-CUTSTART-01b: the fixture predates the statutory cut-start floor, so its draws are the draw before
-    cfg0 = dict(cfg0, model=dict(cfg0["model"], cut_start_floor="none"))
+    # the fixture predates the PILZ merge's default flips (D-PILZ-MERGE-INTEG-05): it runs in the state it was taken in
+    from pipeline.runs.replicate import PRE_PILZ_MERGE
+
+    cfg0 = dict(cfg0, model=dict(cfg0["model"], cut_start_floor="none", **PRE_PILZ_MERGE))
     P = gb.batch_P(table, cfg0, SEED, N)
     flat = {}
 
@@ -71,7 +74,10 @@ def snapshot(extra_model=None):
     for cid, pol, resp, over in combos:
         mi = gb._mi(lib, pol)
         c_A, fl = combine(lib, dict(mi.c_A), resp)
-        cfg = dict(cfg0, model=dict(cfg0["model"], **mi.cfg_model, **fl, **over, **(extra_model or {})))
+        # D-PILZ-MERGE-SMUGGLING-01: the fixture predates the smuggled_anchor flip (2e160aaf ran the rule before, fab)
+        # D-PILZ-MERGE-SMUGGLING-03: and its response without the one-for-one bound (share)
+        base_model = dict(cfg0["model"], smuggled_anchor="fab", smuggled_response="share") if "smuggled_anchor" in cfg0["model"] else cfg0["model"]
+        cfg = dict(cfg0, model=dict(base_model, **mi.cfg_model, **fl, **over, **(extra_model or {})))
         Pd = bseries.derived(P, cfg)
         base = bchina.simulate(Pd, cfg, grid)
         r = bchina.simulate(Pd, cfg, grid, c_A, base=base)

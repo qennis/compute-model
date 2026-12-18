@@ -67,7 +67,7 @@ raw/intake/
 data_ext/
 .match-local.cfg
 
-# Release 1.0.0: grid/GRID.csv is unpacked from grid/GRID.csv.gz by `make setup` (GitHub's 100 MB per-file limit);
+# Release: grid/GRID.csv is unpacked from grid/GRID.csv.gz by `make setup` (GitHub's 100 MB per-file limit);
 # reproduction outputs go to build/
 grid/GRID.csv
 data/grid_scratch_*/

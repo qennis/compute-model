@@ -1,0 +1,14 @@
+from_chip,to_chip,metric,years,ratio,rate_q,why
+H100 SXM,B200,ops_per_btr,2.25,0.87457,-0.014782,NVIDIA 4N -> 4NP (same 5/4nm class): per transistor
+B200,B300,ops_per_btr,0.82,1,0,"NVIDIA 4NP, Blackwell -> Blackwell Ultra: per transistor (FP8 unchanged)"
+B300,Rubin (VR200),ops_per_btr,0.93,2.3931,0.26436,NVIDIA 4NP -> 3nm: per transistor (design; FP8 path rebuilt)
+T4,H100 SXM,ops_per_btr,3.927,2.5879,0.062403,NVIDIA 12nm -> 4N: per transistor (INT8 -> FP8 tensor cores)
+MI300X,MI355X,ops_per_btr,1.516,1.5814,0.078504,AMD N5 -> N3P XCDs: per transistor (package incl. IO dies)
+A100,H100 SXM,ops_per_mm2,2.255,3.2184,0.13836,NVIDIA N7 -> 4N: per mm2 (node + design)
+Ascend 910,Ascend 910B,ops_per_mm2,3.355,1.0062,0.00046323,Huawei TSMC N7+ -> SMIC N+2: per mm2 (a less dense node; design)
+Ascend 910B,Ascend 950PR,ops_per_mm2,3.125,1.0794,0.0061307,Huawei SMIC N+2 -> N+2: per mm2 (same node: design; INT8-equivalent -> FP8)
+Ascend 950PR,Ascend 960,ops_per_mm2,1,1,0,Huawei roadmap: the same die four times (expert call): per mm2
+Ascend 950PR,Ascend 970,ops_per_mm2,2.75,1.2425,0.019933,"Huawei roadmap: N+2 -> N+3, 410 -> 660 mm2 dies (expert call): per mm2"
+Ascend 950PR,Ascend 970,ops8_tops,2.75,4,0.13431,Huawei roadmap per package (2026Q1 -> 2028Q4)
+Ascend 910B,Ascend 970,ops8_tops,5.875,5.3191,0.07371,"Huawei per package, 910B (2023) -> 970 (2028 roadmap)"
+Ascend 910B,Ascend 970,compute_area_mm2,5.875,3.9663,0.060384,"Huawei compute silicon per package, 910B -> 970"

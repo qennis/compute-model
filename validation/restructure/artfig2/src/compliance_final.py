@@ -2,7 +2,10 @@
 longest text comment in the top title band is the title), the data-rows row recounts the rendered _data.csv and names its sources,
 and the build row names the final build and run. Every other row (style rules checked by artstyle at render) is kept as is.
 
-Usage: python compliance_final.py FIG_DIR PACK_DIR BUILD GRID_RUN
+Usage: python compliance_final.py FIG_DIR PACK_DIR [BUILD [GRID_RUN]]
+BUILD and GRID_RUN default to artfig/src/packenv.py's (MATCH_BUILD / MATCH_GRID_RUN; PILZ-MERGE prep, 18 Dec 2026). Before the
+refresh, the caption side files this pipeline writes (CAPTION_FILES in PACK_DIR) are checked for internal ids (style_guard.py); the
+script stops on a hit.
 """
 
 import re
@@ -11,8 +14,14 @@ from pathlib import Path
 
 import pandas as pd
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from packid import packenv  # noqa: E402
+from style_guard import internal_ids  # noqa: E402
+
+CAPTION_FILES = ("captions_A2_A4_A7_A23_A27.txt", "captions_A5_A6_A16.txt", "captions_A14_A25.txt")  # captions_final.py's
+
 NAMED = {
-    "A23": "pass: per-run difference from a counterfactual state (US-only), range only; mean loss 6.7 of the package's 8.7 months in the caption",
+    "A23": "pass: per-run difference from a counterfactual state (US-only), range only; mean loss 4.9 of the package's 7.3 months in the caption",
     "A27": "pass: layer states range only; median marked on the text-as-written row (the Sec. 10323 headline run) only; means that add in the caption",
 }
 NAMED_A56 = {
@@ -35,9 +44,18 @@ def title(svg: Path) -> str:
     return best[1]
 
 
-def main(figs, pack, build, grid_run):
+def check_captions(pack):
+    """Stop when a caption side file names an internal id (library entry, combo, key, 'draft')."""
+    hits = [(f, r, m) for f in CAPTION_FILES if (pack / f).exists() for r, m in internal_ids((pack / f).read_text())]
+    if hits:
+        raise SystemExit("internal ids in the captions:\n" + "\n".join(f"  {f}: [{r}] {m}" for f, r, m in hits))
+
+
+def main(figs, pack, build=None, grid_run=None):
     """Refresh the title, data-rows and build rows of each COMPLIANCE_*.csv."""
     figs, pack = Path(figs), Path(pack)
+    build, grid_run = build or packenv.BUILD, grid_run or packenv.GRID_RUN
+    check_captions(pack)
     for f in FILES:
         C = pd.read_csv(pack / f, dtype=str, keep_default_na=False)
         for i, r in C.iterrows():
@@ -63,7 +81,9 @@ def main(figs, pack, build, grid_run):
                     else f"named-state rows not range only: {sorted(set(named.plotted))}",
                 ]
             elif r.rule == "build":
-                C.loc[i, ["result", "note"]] = ["pass", f"{build} (final: cov239 + CUTSTART + LAGFIX-06; {grid_run})"]
+                old = build == packenv.OLD_BUILD  # the 9 Dec wording for the 9 Dec build
+                note = f"{build} (final: cov239 + CUTSTART + LAGFIX-06; {grid_run})" if old else f"{packenv.build_words(build)}; {grid_run}"
+                C.loc[i, ["result", "note"]] = ["pass", note]
             elif r.rule == "A3 title <= 70 characters":
                 pass
         if (C.result == "FAIL").any():

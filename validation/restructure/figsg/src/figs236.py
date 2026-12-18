@@ -10,10 +10,10 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
 import figs as F
-from figs import C, NNC, qs, frame, finish, band, year_axis, log_y, cts_points, cts, cts_pts, SRC_MODEL, SRC_CTS, independence
+from figs import PKG_C, M23_C, C, NNC, qs, frame, finish, band, year_axis, log_y, cts_points, cts, cts_pts, SRC_MODEL, SRC_CTS, independence
 
-COL = {NNC: "#5C544C", "match_ndaa10323+retal_tc": "#E7691E", "ndaa_fy27_final+retal_tc": "#810404"}  # G1's palette
-NAME = {NNC: "No new controls", "match_ndaa10323+retal_tc": "FY27 NDAA Sec. 10323", "ndaa_fy27_final+retal_tc": "FY27 NDAA package"}
+COL = {NNC: "#5C544C", M23_C: "#E7691E", PKG_C: "#810404"}  # G1's palette
+NAME = {NNC: "No new controls", M23_C: "FY27 NDAA Sec. 10323", PKG_C: "FY27 NDAA package"}
 DROP = {}  # no "+ all measures" combos on build 1857fdc1
 NP = "plotted=False (Quinn 8 Dec: no '+ all measures' lines)"
 GAP = Path(__file__).parents[1] / "GAP_DRIVER.csv"
@@ -93,10 +93,10 @@ def G2(E, out, stub):
             "months",
             d.shape[0],
             src + f" [columns {np.nonzero(sel)[0].min()}..{np.nonzero(sel)[0].max()} at the China instant; NaN before the draw's cut read as 0]",
-            extra=None if combo == "ndaa_fy27_final+retal_tc" else "plotted=False (Quinn 8 Dec: FY27 NDAA package is the only package shown)",
+            extra=None if combo == PKG_C else "plotted=False (Quinn 8 Dec: FY27 NDAA package is the only package shown)",
         )
         res[combo] = q
-    s4, nd = res["match_ndaa10323+retal_tc"]["p50"][-1], res["ndaa_fy27_final+retal_tc"]["p50"][-1]
+    s4, nd = res[M23_C]["p50"][-1], res[PKG_C]["p50"][-1]
     R.d("China-alone delay at end-2030, median, FY27 NDAA Sec. 10323", float(s4), "G2_data p50 end-2030")
     R.d("China-alone delay at end-2030, median, FY27 NDAA package", float(nd), "G2_data p50 end-2030")
     pts = cts_points()
@@ -135,7 +135,7 @@ def G2(E, out, stub):
                 hollow_m(a, t[0] + (-0.03 if mk == "s" else -0.09), mo, mk)
         last = [r for r in R.rows if r["series"].startswith(f"CTS-derived delay, {k}")][-1]["p50"]
         items.append((last, f"CTS {SHORT[k]}, derived  {last:.0f}", C.INK))
-    for combo in ("ndaa_fy27_final+retal_tc",):
+    for combo in (PKG_C,):
         q = res[combo]
         band(a, x, q, COL[combo], alpha=0.16)
         items.append((q["p50"][-1], f"{NAME[combo]}  {q['p50'][-1]:.1f}", COL[combo]))
@@ -158,7 +158,7 @@ def G3(E, out, stub):
     ye = [i for i, d in enumerate(E.cn_dates) if abs(d - round(d)) < 1e-9]
     x = E.cn_dates[ye]
     res = {}
-    for combo in (NNC, "match_ndaa10323+retal_tc", "ndaa_fy27_final+retal_tc") + tuple(DROP):
+    for combo in (NNC, M23_C, PKG_C) + tuple(DROP):
         if combo != NNC and E.allx is not None and not E.has_all(combo):  # skip packages the all-chips run lacks; without that run, E.cn's labelled fallback
             continue
         m, s_ = F.multiple(E, combo)
@@ -174,11 +174,11 @@ def G3(E, out, stub):
             "x",
             m.shape[0],
             s_,
-            extra=None if combo in (NNC, "ndaa_fy27_final+retal_tc") else "plotted=False (Quinn 8 Dec: no controls, NDAA and CTS only)",
+            extra=None if combo in (NNC, PKG_C) else "plotted=False (Quinn 8 Dec: no controls, NDAA and CTS only)",
         )
     c_nnc = cts(pts, "G1-NNC-XI")
     o30 = R.d("our US/China multiple at end-2030, no new controls (median per draw)", float(res[NNC]["p50"][-1]), "G3_data")
-    n30 = R.d("our US/China multiple at end-2030, FY27 NDAA package (median per draw)", float(res["ndaa_fy27_final+retal_tc"]["p50"][-1]), "G3_data")
+    n30 = R.d("our US/China multiple at end-2030, FY27 NDAA package (median per draw)", float(res[PKG_C]["p50"][-1]), "G3_data")
     c30 = R.d("CTS installed multiple at end-2030, no new controls", c_nnc[-1][1], f"CTS_POINTS {c_nnc[-1][4]['point_id']}")
     fig, axes = frame(
         f"Our US lead widens to {o30:.0f}× by 2030 ({n30:.0f}× with the FY27 NDAA package); CTS's narrows to {c30:.0f}×",
@@ -197,7 +197,7 @@ def G3(E, out, stub):
     )
     a = axes[0]
     items = []
-    for combo in (NNC, "ndaa_fy27_final+retal_tc"):
+    for combo in (NNC, PKG_C):
         q = res[combo]
         band(a, x, q, COL[combo], alpha=0.16)
         items.append((q["p50"][-1], f"{NAME[combo]}  {q['p50'][-1]:.0f}×", COL[combo]))
@@ -242,7 +242,7 @@ def G4(E, out, stub):
     hist = [(xx, m) for xx, m, lo, hi, r in cts(pts, "HIST-US") if xx < 2027.0 - 1e-9]
     hist_src = "; ".join(f"CTS_POINTS {r['point_id']} (p{r['page']})" for xx, m, lo, hi, r in cts(pts, "HIST-US") if xx < 2027.0 - 1e-9)
     t0 = min(xx for xx, _ in hist)
-    show = (NNC, "ndaa_fy27_final+retal_tc")
+    show = (NNC, PKG_C)
     res, med = {}, {}
     for combo in show + tuple(DROP):
         if combo != NNC and E.allx is not None and not E.has_all(combo):  # skip packages the all-chips run lacks; without that run, E.cn's labelled fallback
@@ -277,15 +277,34 @@ def G4(E, out, stub):
     R.d("years behind at end-2026, no new controls (median per draw)", first, "G4_data")
     for c in show:
         R.d(f"years behind at end-2030, {NAME[c]} (median per draw)", float(last[c]), "G4_data")
-    add = {c: float(last[c] - last[NNC]) for c in show[1:]}
+    # D-PILZ-MERGE-PACKS-01: the years a package adds are paired per draw (package minus no new controls, same draw), median and
+    # 5th-95th of the difference (draws finite in both), nearest rank; never a difference of medians (CONVENTIONS ranges rule)
+    add = {}
     for c in show[1:]:
-        R.d(f"years added by {NAME[c]} at end-2030 (difference of medians)", add[c], "package p50 - no new controls p50")
+        for (xd, Lp, _), (xn, Ln, _) in zip(res[c], res[NNC]):
+            assert abs(xd - xn) < 1e-9
+            ok = np.isfinite(Lp) & np.isfinite(Ln)
+            srt = np.sort(Lp[ok] - Ln[ok])
+            qv = {k: srt[min(int(np.floor(p / 100 * (len(srt) - 1) + 0.5)), len(srt) - 1)] for k, p in zip(("p05", "p10", "p50", "p90", "p95"), F.PCT)}
+            R.add_q(
+                NAME[c],
+                "years added by the package, paired per draw (package minus no new controls)",
+                c,
+                [xd],
+                {k: [v] for k, v in qv.items()},
+                "years",
+                int(ok.sum()),
+                f"per-draw difference of the two years-behind series above (same draw); draws finite in both: {int(ok.sum())} of {len(ok)}",
+                extra="paired per draw; not plotted",
+            )
+            add[c] = float(qv["p50"])
+        R.d(f"years added by {NAME[c]} at end-2030 (paired per draw, median)", add[c], "median over draws of package - no new controls")
     fig, axes = frame(
-        f"China slips from {first:.1f} to {last[NNC]:.1f} years behind the US by 2030; the FY27 NDAA package adds {add['ndaa_fy27_final+retal_tc']:.1f}",
+        f"China slips from {first:.1f} to {last[NNC]:.1f} years behind the US by 2030; the FY27 NDAA package adds {add[PKG_C]:.1f}",
         "Years behind: how many years earlier the US had China's installed compute at each year-end (x ticks), per draw;\n"
         "median, whisker 80%. US before end-2026: CTS's history medians (Tables A5-A14); from end-2026: ours.\n"
-        + ("China: all chips, CTS scope (excl. rented abroad)" if E.allx is not None else "DRAFT: China on the grid default basis (fu) less rented abroad")
-        + ". CTS-derived (hollow ○ ◇ □): same definition, medians.",
+        + ("China: all chips less rented abroad and compliant cards (CTS scope)" if E.allx is not None else "DRAFT: China on the grid default basis (fu) less rented abroad")
+        + ". Hollow ○ ◇ □: CTS-derived, medians.",
         SRC_CTS + ", Tables A5-A14, G1-G3",
         1,
         1,

@@ -6,15 +6,15 @@ usage: python g1_1857.py G1_DATA_CSV OUT_DIR"""
 import sys
 from pathlib import Path
 
-sys.path.append(str(Path(__file__).resolve().parents[4]))  # the repo root, for pipeline.paths
-from pipeline.paths import release_dir  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))  # figsg/src: build_cfg (MATCH_FIGSG_WORK, MATCH_BUILD ...)
+from build_cfg import ALLX, BUILD, CANON, RUN, THEME  # noqa: E402
+import os  # noqa: E402
 
-sys.path.insert(0, str(release_dir() / "work/figsg/theme"))
-import pandas as pd
-from chinatalk_theme import ct
+PKG_C = os.environ.get("MATCH_CTS_PKG_COMBO", "ndaa_fy27_final+retal_tc")  # D-PILZ-MERGE-PACKS-01
 
-sys.path.insert(0, str(release_dir() / "work/figsg/src"))
-from build_cfg import BUILD, RUN
+sys.path.insert(0, str(THEME))
+import pandas as pd  # noqa: E402
+from chinatalk_theme import ct  # noqa: E402
 
 data, out = Path(sys.argv[1]), Path(sys.argv[2])
 full = pd.read_csv(data)
@@ -22,20 +22,25 @@ pl = full[full.series.str.startswith("China installed") & full.series.str.endswi
 basis = pl.series.iloc[0]
 allchips = "all chips in China (CTS scope)" in basis
 d = pl[pl.series == basis]
-S = [("baseline", "No new controls", "#5C544C", "-", 2.6), ("ndaa_fy27_final+retal_tc", "FY27 NDAA package", "#810404", "-", 3.0)]
+S = [("baseline", "No new controls", "#5C544C", "-", 2.6), (PKG_C, "FY27 NDAA package", "#810404", "-", 3.0)]
 # Sec. 10323 alone stays in G1_data.csv and the caption; it is not drawn (the design has exactly two lines, as in to_main/g89/g1.py)
-end = {c: float(d[d.combo == c].sort_values("date_decimal").p50.iloc[-1]) for c, *_ in S}
-cut = {c: 1 - end[c] / end["baseline"] for c in end}
-title = f"By 2030 the FY27 NDAA package cuts China's AI compute by about {cut['ndaa_fy27_final+retal_tc']:.0%}"
+end = {c: float(d[d.combo == c].sort_values("date_decimal").p50.iloc[-1]) for c, *_ in S}  # median paths (the line labels)
+cut = {c: 1 - end[c] / end["baseline"] for c in end}  # ratio of median paths: printed only to the console
+# The title's cut is PAIRED per draw (figs.G1: 1 - package / no new controls on the same draw), median with its 5th-95th range
+pc = full[full.series.str.startswith("Cut in China's installed compute vs no new controls, paired per draw") & (full.combo == PKG_C)]
+pc = pc.sort_values("date_decimal").iloc[-1]
+assert pc.date == "end-2030", pc.date
+title = f"NDAA package cuts China's 2030 AI compute by {pc.p50:.0%} (5-95%: {100 * pc.p05:.0f}-{pc.p95:.0%})"
 line2 = (
-    "China: all chips in China (CTS scope); no reallocation. CTS (hollow): pathways A-E, median, 80% interval."
+    "Median; fill and dashes: each path's 80% band; no reallocation. CTS (hollow): pathways A-E, median, 80% interval."
     if allchips
     else "DRAFT basis: grid default less rented abroad, not CTS scope. CTS (hollow): China installed, pathways A-E."
 )
 fig, ax = ct.figure(
     title=title,
-    subtitle="China's installed AI compute, M H100e (log); median; fill and dashes: each path's 80% band.\n" + line2,
-    source=f"ChinaTalk compute model, model build {BUILD}, run " + (f"{RUN}-all (all-chips export)" if allchips else f"{RUN} (canonical export)"),
+    subtitle=("China's installed AI compute, M H100e (log): all chips in China less rented abroad and compliant cards (CTS scope).\n"
+              if allchips else "China's installed AI compute, M H100e (log); median; fill and dashes: each path's 80% band.\n") + line2,
+    source=f"ChinaTalk compute model, model build {BUILD}, run " + (f"{RUN}-all (all-chips export)" if (allchips and ALLX != CANON) else f"{RUN} (canonical export" + (", all chips)" if allchips else ")")),
     plot_left=0.075,
 )
 for combo, lab, col, ls, lw in S:
@@ -44,7 +49,8 @@ for combo, lab, col, ls, lw in S:
     for q in ("p10", "p90"):
         ax.plot(x.date_decimal, x[q], color=col, lw=1.0, ls=(0, (3, 2)), alpha=0.9)
     ax.plot(x.date_decimal, x.p50, color=col, ls=ls, lw=lw)
-    print(lab, round(x.p50.iloc[-1], 2), x.date.iloc[-1], f"cut {cut[combo]:.1%}")
+    print(lab, round(x.p50.iloc[-1], 2), x.date.iloc[-1], f"ratio of median paths {cut[combo]:.1%}")
+print(f"paired cut per draw, end-2030: p50 {pc.p50:.1%} (p05 {pc.p05:.1%}, p95 {pc.p95:.1%})")
 ys = []
 for v, lab, col in sorted((end[c], lab, col) for c, lab, col, *_ in S):
     y = v if not ys or v / ys[-1] >= 1.2 else ys[-1] * 1.2
@@ -100,5 +106,10 @@ ax.yaxis.set_minor_locator(FixedLocator([]))
 ax.tick_params(axis="x", pad=10)
 ax.set_ylabel("M H100e")
 fig.subplots_adjust(right=0.72)
+fig.canvas.draw()  # the one-line title must fit the page (the theme does not wrap it)
+_tt = [t for t in fig.texts if t.get_text() == title][0].get_window_extent()
+assert _tt.x1 <= fig.bbox.x1 * 0.98, f"G1 title runs off the page ({_tt.x1:.0f} > {fig.bbox.x1:.0f})"
+for _t in fig.texts:  # the subtitle lines too
+    assert _t.get_window_extent().x1 <= fig.bbox.x1 * 0.98, f"G1 text runs off the page: {_t.get_text()[:60]}"
 ct.finish(fig, ax, str(out / "G1.png"))
 fig.savefig(out / "G1.svg")
