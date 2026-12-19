@@ -3,6 +3,10 @@
 All notable changes to the ChinaTalk compute model, by public release of github.com/qennis/compute-model. Ranges are 5th-95th
 percentiles per draw (10,000 draws: seeds 1-5 x 2,000); differences are paired per draw. Dollar figures carry their dollar year.
 
+## 1.1.1 (2026-12-19)
+
+Data fix only; no model, grid or headline change. `validation/restructure/artfig2/data/A27_draws.csv` (with its `A27_keys.csv` and `A27_meta.json`) still held the 1.0.0 copy (layer means 2.58 / 5.69 / 8.34 months), while the 1.1.0 figure, caption and `outputs/figures/A27_data.csv` use the 1.1.0 draws (1.58 / 3.66 / 5.38 months, median 4.92). The stale copies are replaced with the 1.1.0 files from `final/a27/`, so re-plotting A27 from the repo matches the published figure.
+
 ## 1.1.0 (2026-12-19)
 
 Results grid: run `grid-20261218-4b99f683` (model build 4b99f683; seeds 1-5 x 2,000). Only this run ships (`grid/GRID.csv.gz`,
